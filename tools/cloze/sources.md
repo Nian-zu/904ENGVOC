@@ -862,3 +862,10 @@ D64-06 健身房關門的那一週：https://www.ey.gov.tw/Page/F7408A6FCA4B0A8A
 D64-07 道歉的六個元素：https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/；https://www.psychologicalscience.org/news/minds-business/effective-apologies-include-six-elements.html
 D64-08 最沒用的那一句話：https://www.sciencedaily.com/releases/2016/04/160412091111.htm；https://www.pon.harvard.edu/daily/conflict-resolution/the-right-way-to-say-im-sorry-nb/
 D64-09 寫一封信去謝一個人：https://ggia.berkeley.edu/practice/gratitude_letter；https://penntoday.upenn.edu/penn-in-the-news/successful-people-say-thank-you-mental-benefits-giving-thanks
+D63-01 十天之後沒有結果：https://www.unep.org/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus；https://www.aljazeera.com/news/2025/8/15/geneva-talks-on-global-plastic-pollution-treaty-collapse-without-a-deal
+D63-02 兩年半還是回到原點：https://www.iisd.org/articles/statement/no-compromise-plastics-treaty-talks-must-keep-pushing-ambition；https://iucn.org/story/202508/plastics-treaty-negotiations-end-without-agreement-geneva-yet-many-countries-and-0
+D63-03 七百個人的工作：https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/；https://www.cmswire.com/contact-center/klarna-ceo-were-giving-ai-more-customer-service-work-not-less/
+D63-04 機器編出了一條不存在的規定：https://www.cxtoday.com/contact-center/klarna-grapples-with-ai-led-customer-service-pivots-to-an-uber-type-of-setup/；https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/
+D63-05 三分之二的人寧願跟人說話：https://gizmodo.com/klarna-hiring-back-human-help-after-going-all-in-on-ai-2000600767；https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI/747586/
+D63-06 其他公司也把人請回來：https://ia.acs.org.au/article/2025/companies-backtrack-after-going-all-in-on-ai.html；https://www.ibtimes.co.uk/ai-boomerang-companies-rehire-workers-after-automation-1829393
+D63-11 寫下來的承諾為什麼比較算數：https://ggia.berkeley.edu/practice/gratitude_letter；https://pmc.ncbi.nlm.nih.gov/articles/PMC9551243
