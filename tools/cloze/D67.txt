@@ -1,0 +1,420 @@
+## 兩條海纜同時斷掉的那個早上
+Matsu is a group of small islands with about fourteen thousand people, and almost all of its [[Internet|computer|email|message]] arrives through two cables lying on the sea floor. On January 15, 2025, one of them failed completely. A week later, at about half past five in the morning, the second one reported a fault as well. Both were judged to have broken from natural ageing of the glass fibres inside, not from a ship. Chunghwa Telecom switched the islands over to microwave radio within an hour. The backup carries 12.6 gigabits a second, which is more than Matsu's usual daily peak of 9.5, so most people could still send an [[email|envelope|calendar|chore]] or pay with a card. Banks, hospitals and government offices got the bandwidth first. Nine satellite dishes were also kept ready. What nobody could do was download anything large, so for two weeks the islands were a place where a [[computer|calendar|towel|fever]] was useful but slow. A fourth cable, already being built, was due to be finished in the middle of 2026. The repair ship came from Singapore and had to wait for the sea to calm down. People sent a short [[message|towel|chore|candle]] instead of a photo. On the islands, they said the strangest part was how normal it felt to check a [[cellphone|calendar|candle|chore]] and see nothing new.
+> 1 almost all of its Internet arrives through two cables「幾乎全部的網路都靠兩條電纜送來」。computer、email、message 都不能用 all of its 這樣整體地說。
+> 2 send an email「寄一封電子郵件」。envelope、calendar、chore 都不是「寄」出去的電子東西。
+> 3 a computer was useful but slow「電腦有用但很慢」。calendar、towel、fever 都不會因為網路慢而變慢。
+> 4 check a cellphone and see nothing new「看手機，發現沒有新東西」。calendar、candle、chore 都不是會跳出新訊息的東西。
+> 5 sent a short message instead of a photo「傳一句簡短的訊息，而不是照片」。towel、chore、candle 都不是用網路傳出去的東西。
++ fibre = 纖維
++ ageing = 老化
++ bandwidth = 頻寬
++ backup = 備援
++ satellite dish = 衛星接收器
+= 馬祖是一群小島，大約住了一萬四千人，而它幾乎全部的網路都是靠兩條躺在海底的電纜送來的。2025 年 1 月 15 日，其中一條完全中斷。一週後，大約清晨五點半，第二條也回報故障。兩條都被研判是內部玻璃纖維自然老化斷裂，不是船造成的。中華電信在一小時內把離島切換到微波無線電。備援的容量是每秒 12.6 Gb，比馬祖平日的流量高峰 9.5 Gb 還多，所以大部分人還是能寄電子郵件、能刷卡。銀行、醫院和政府機關優先分到頻寬。另外還有九座衛星接收設備待命。沒有人能做的事是下載任何大檔案，所以有兩週，這些島是「電腦有用但很慢」的地方。第四條電纜本來就在建，預計 2026 年中完工。修復船從新加坡來，還得等海況平靜。大家改傳一句簡短的訊息，而不是照片。島上的人說，最奇怪的部分是「看手機，發現沒有新東西」這件事竟然那麼快就變得很正常。
+
+## 勾斷電纜的那艘漁船
+In February 2025 a trawler was fishing too close to the north coast of Taiwan. Boats of its size are not allowed to drag a net within twelve nautical miles of the shore, and it had also left its automatic identification system switched off, so nothing on a coastguard [[computer|calendar|chore|towel]] showed where it was. Its net caught the Taiwan–Matsu number two cable and broke it. Every [[cellphone|calendar|towel|chore]] on the islands lost its signal until the microwave backup took over. More than a year later a court in Shilin found the captain guilty of damaging a cable through negligence and gave him six months, which could be paid as a fine instead. The judgment is not really about one boat; it is a [[message|towel|chore|candle]] to every captain who switches that box off. Taiwan recorded four cable faults in January 2025 alone, against three in the whole of 2024, and officials say the number cut by fishing boats and cargo ships has been rising. Each fault leaves somebody on an island staring at a [[computer|calendar|towel|candle]] that will not load. Some of those cases are accidents and some are not, which is why every new fault now starts an argument before anyone has the facts. What the case did settle is simple: switching off the box that reports your position does not make you invisible on the [[Internet|email|message|cellphone]] age's maps. It only makes you the last boat anybody can rule out.
+> 1 nothing on a coastguard computer showed where it was「海巡的電腦上看不到它在哪裡」。calendar、chore、towel 都不會顯示船的位置。
+> 2 the Internet age's maps「網路時代的地圖」。email、message、cellphone 都不能這樣接 age 來指一個時代。
+> 3 Every cellphone on the islands lost its signal「島上每一支手機都沒了訊號」。calendar、towel、chore 都不會有訊號。
+> 4 it is a message to every captain「這是給每一位船長的訊息」。towel、chore、candle 都不能用來指一個警告或提醒。
+> 5 staring at a computer that will not load「盯著一台打不開網頁的電腦」。calendar、towel、candle 都不會「載入」。
++ trawler = 拖網漁船
++ nautical mile = 海里
++ negligence = 過失
++ judgment = 判決
++ rule out = 排除
+= 2025 年 2 月，一艘拖網漁船在台灣北海岸作業，離岸太近。那個噸位的船依法不得在距岸十二海里內拖網，而它還把自動識別系統關掉，所以海巡的電腦上看不到它在哪裡。它的網勾住台馬二號海纜並且弄斷了。島上每一支手機都沒了訊號，一直到微波備援接手才恢復。一年多後，士林的法院認定船長犯過失毀壞纜線罪，判他六個月，可以易科罰金。這個判決其實不是在講一艘船，它是給每一位把那個盒子關掉的船長的訊息。台灣光是 2025 年 1 月就有四次海纜故障，而 2024 年一整年是三次，官方也說被漁船和貨輪勾斷的次數在增加。每一次故障，都會讓島上某個人盯著一台打不開網頁的電腦。這些案子裡有些是意外，有些不是，所以現在每出現一次新的故障，都會在事實還沒清楚之前先吵起來。這個案子真正確定的事很簡單：把回報你位置的那個盒子關掉，並不會讓你在網路時代的地圖上消失，只會讓你變成最後一個能被排除的那艘船。
+
+## 禁令上路那一天
+On December 10, 2025, Australia became the first country in the world to stop anyone under sixteen from holding a social media account. Ten platforms were ordered to remove Australian users below that age or face fines of up to forty-nine and a half million Australian dollars. Teenagers woke up, picked up a [[cellphone|calendar|towel|candle]], and found a [[message|chore|towel|candle]] where their account used to be. Some cried. Some said they were relieved. The law leaves out online games, group chats and work networks, so a fourteen-year-old can still send an [[email|envelope|chore|towel]] or play with friends in the evening; what disappears is the public feed. The rule follows the account rather than the device, so the same wall appears on a [[computer|calendar|candle|chore]] at home. The prime minister said the point was to take power back from the companies and let young people spend time together face to face. Critics answer that the evidence is thinner than the law pretends, and that blocking people teaches nobody how to use the [[Internet|email|message|towel]] well. Other governments are watching. One Australian mother said the part she liked was not the rule itself: it was no longer having to be the only adult in the house saying no.
+> 1 picked up a cellphone「拿起手機」。calendar、towel、candle 都不是會顯示帳號訊息的東西。
+> 2 found a message where their account used to be「在原本帳號的位置看到一則訊息」。chore、towel、candle 都不會出現在螢幕上。
+> 3 send an email「寄電子郵件」，這是法律沒有禁止的。envelope、chore、towel 都不是法律會管的網路服務。
+> 4 the same wall appears on a computer at home「在家裡的電腦上也會看到同一道牆」。calendar、candle、chore 都不能登入帳號。
+> 5 how to use the Internet well「如何好好使用網路」。email、message、towel 都太小，接不上「整體怎麼用」這個意思。
++ platform = 平台
++ fine = 罰款
++ feed = 動態消息
++ device = 裝置
++ pretend = 假裝、裝作
+= 2025 年 12 月 10 日，澳洲成為世界上第一個禁止未滿十六歲的人擁有社群媒體帳號的國家。十個平台被要求移除澳洲未達該年齡的使用者，否則將面臨最高四千九百五十萬澳元的罰款。青少年醒來，拿起手機，在原本帳號的位置看到一則訊息。有人哭了。有人說鬆了一口氣。這部法律沒有管線上遊戲、群組聊天和工作用的社群網站，所以一個十四歲的人還是可以寄電子郵件、晚上還是可以跟朋友一起玩；消失的是公開的動態消息。規定是跟著帳號走，不是跟著裝置走，所以在家裡的電腦上也會看到同一道牆。總理說，重點是把權力從公司手上拿回來，讓年輕人面對面相處。批評者回應說，證據沒有這部法律假裝的那麼充分，而且把人擋在外面，並不會教任何人怎麼好好使用網路。其他國家的政府正在觀察。一位澳洲媽媽說，她喜歡的部分不是那條規定本身，而是她終於不必再當家裡唯一說不的大人。
+
+## 畫上鬍子的那些孩子
+Nobody asks a child for a passport before letting them open an account, so the Australian platforms had to guess ages instead. Some of them point the front camera at your face and let software estimate how old you look. Within days of the ban starting, children were telling reporters that they had drawn facial hair on themselves and got through. Others borrowed an older cousin's details. A system that guesses can be wrong in two directions: it lets some thirteen-year-olds in, and it locks out adults who happen to look young, who then have to prove themselves to a [[computer|calendar|towel|candle]] with a document. Age checking is the hard part of every law of this kind. If you ask for identity cards, you build a list of everybody on the [[Internet|email|message|chore]] with their real names attached, which is exactly what privacy groups fear. If you guess from a face, you get the drawn-on moustache. If you ask parents to confirm, you get the parents who click yes on a [[screen|towel|candle|chore]] without reading. The honest summary is that no [[cellphone|calendar|candle|towel]] can tell how old its owner is. It can only tell what the owner has typed, which is why the first week of the ban produced more [[message|chore|towel|candle]] threads about eyeliner than about safety.
+> 1 prove themselves to a computer「向一台電腦證明自己」。calendar、towel、candle 都不會要求你證明身分。
+> 2 everybody on the Internet with their real names「網路上每個人都掛著真名」。email、message、chore 都不是人「在上面」的空間。
+> 3 no cellphone can tell how old its owner is「沒有手機分辨得出主人幾歲」。calendar、candle、towel 都不會辨認使用者。
+> 4 more message threads about eyeliner「更多關於眼線的訊息討論」。chore、towel、candle 都不會形成討論串。
+> 5 click yes on a screen without reading「在螢幕上沒看內容就按同意」。towel、candle、chore 都不會顯示要你同意的東西。
++ estimate = 估計
++ facial hair = 臉上的毛髮
++ document = 證件
++ privacy = 隱私
++ thread = 討論串
+= 沒有人會在小孩開帳號前先要他出示護照，所以澳洲的平台只能改成「猜年齡」。有些平台把前鏡頭對著你的臉，讓軟體估計你看起來幾歲。禁令上路幾天內，就有小孩告訴記者，他們在自己臉上畫了鬍子，然後就過關了。也有人借用年紀較大的表哥的資料。會猜的系統可以往兩個方向出錯：它放進了一些十三歲的人，也擋掉了那些剛好看起來很年輕的成年人，而這些人接下來得拿證件向一台電腦證明自己。年齡查核是這類法律最難的部分。如果要求身分證，你就建立了一份網路上每個人都掛著真名的清單，而這正是隱私團體最害怕的事。如果從臉去猜，你就會得到畫上去的鬍子。如果請家長確認，你就會得到那些在螢幕上沒看內容就按同意的家長。誠實的結論是：沒有一支手機分辨得出主人幾歲，它只分辨得出主人打了什麼，這也是為什麼禁令的第一週，關於眼線的訊息討論比關於安全的還多。
+
+## 五十萬個帳號
+Six days before the Australian law started, one company began switching off the accounts of users it believed were under sixteen: about half a million of them. People were told first, by [[email|envelope|towel|candle]] and inside the app, and were offered a way to appeal if the guess was wrong. Another platform refused for a while and called the law an overreach. Half a million is a strange number to think about. It is small next to the company's billions of users and enormous next to a school. If you printed one line for each closed account, you would need a stack of paper taller than a person. Each of those lines was somebody's photographs, their group chats, the [[message|chore|towel|candle]] history with a best friend, and in some cases four or five years of a childhood kept on somebody else's [[computer|calendar|candle|towel]]. Several teenagers said the worst part was not losing the feed but losing the archive. One girl wrote that she had never thought of the app as a place where she stored things; she had thought of it as a place she visited. That is probably the most useful sentence written about the [[Internet|email|message|chore]] all year, and a fourteen-year-old wrote it on a [[cellphone|calendar|towel|candle]], in a hurry, before it shut.
+> 1 told first, by email and inside the app「先用電子郵件和 app 內通知」。envelope、towel、candle 都不是通知使用者的方式。
+> 2 the message history with a best friend「和最好的朋友之間的訊息紀錄」。chore、towel、candle 都不會留下紀錄。
+> 3 kept on somebody else's computer「存在別人的電腦上」，指雲端其實是別人的機器。calendar、candle、towel 都不能存檔案。
+> 4 the most useful sentence written about the Internet all year「今年關於網路最有用的一句話」。email、message、chore 都太小，接不上這麼大的題目。
+> 5 wrote it on a cellphone「用手機寫下來」。calendar、towel、candle 都不能用來打字。
++ appeal = 申訴
++ overreach = 過度干預
++ archive = 存檔、紀錄
++ stack = 一疊
++ in a hurry = 匆忙地
+= 澳洲法律上路前六天，有一家公司開始關掉它認為未滿十六歲的使用者帳號：大約五十萬個。這些人先被通知了，透過電子郵件和 app 內的訊息，而且如果猜錯了，可以申訴。另一個平台一度拒絕配合，說這部法律是過度干預。五十萬是一個很奇怪的數字。跟這家公司數十億的使用者相比，它很小；跟一所學校相比，它大得驚人。如果你為每個被關的帳號印一行字，你需要一疊比一個人還高的紙。那每一行都是某個人的照片、他們的群組聊天、和最好的朋友之間的訊息紀錄，有些情況下，還是四、五年的童年，存在別人的電腦上。好幾位青少年說，最難受的不是失去動態消息，而是失去那個存檔。有個女生寫道，她從來沒把那個 app 想成一個她存放東西的地方，她一直以為那是一個她去逛的地方。那大概是今年關於網路最有用的一句話，而寫下它的是一個十四歲的人，用手機，匆匆忙忙，在它關掉之前。
+
+## 丹麥也在看
+Australia went first, but it is not alone. In October 2025 Denmark proposed keeping under-fifteens off social media, with the prime minister saying the platforms were stealing childhood. In the United States the fight has mostly happened at school level instead: one city after another has banned phones during lessons, and New York went further in July 2025 and included smartwatches and tablets, because students had worked out that a watch can receive a [[message|chore|towel|candle]] just as well. Taiwan already lets each school set its own rule, which in practice means a locked box at the front of the [[classroom|calendar|candle|chore]] in some places and nothing at all in others. What all these laws share is an awkward fact: the people writing them grew up without any of this, and the people affected by them cannot vote. Nobody has asked my class what we would do. If they did, I think most of us would not vote for a ban, and most of us would admit that the first thing we touch in the morning is a [[cellphone|calendar|towel|candle]] and the last thing at night is the same [[cellphone|calendar|chore|candle]]. Both of those can be true. The honest position is that we would like someone to fix the [[Internet|email|message|towel]] without taking it away.
+> 1 a watch can receive a message「手錶也能收到訊息」。chore、towel、candle 都不會收到東西。
+> 2 a locked box at the front of the classroom「教室前面一個上鎖的箱子」。calendar、candle、chore 都不是放在教室前面收手機的地方。
+> 3 the first thing we touch in the morning is a cellphone「早上第一個碰到的東西是手機」。calendar、towel、candle 都不是這句在說的那樣東西。
+> 4 the last thing at night is the same cellphone「晚上最後一個是同一支手機」。calendar、chore、candle 都接不上「同一支」。
+> 5 fix the Internet without taking it away「把網路修好，而不是把它拿走」。email、message、towel 都太小，接不上整個環境的意思。
++ propose = 提議
++ steal = 偷走
++ smartwatch = 智慧手錶
++ affect = 影響
++ awkward = 尷尬的
+= 澳洲走在最前面，但它不是唯一一個。2025 年 10 月，丹麥提議禁止未滿十五歲的人使用社群媒體，總理說這些平台正在偷走童年。在美國，這場爭論大多發生在學校層級：一個又一個城市禁止上課時使用手機，而紐約在 2025 年 7 月更進一步，把智慧手錶和平板也納入，因為學生早就發現手錶一樣能收到訊息。台灣目前讓各校自訂規定，實際上就是有些地方在教室前面放一個上鎖的箱子，有些地方什麼都沒有。這些法律有一個共同的、尷尬的事實：寫這些法律的人成長過程中沒有這些東西，而被這些法律影響的人沒有投票權。沒有人問過我們班會怎麼做。如果真的問了，我想我們多數不會投給禁令，而我們多數也會承認，早上第一個碰到的東西是手機，晚上最後一個也是同一支手機。這兩件事可以同時是真的。誠實的立場是：我們希望有人把網路修好，而不是把它拿走。
+
+## 第一封信寄給自己
+In late 1971 an engineer named Ray Tomlinson was working at a company in Cambridge, Massachusetts, with two machines standing side by side in the same room. They were connected to each other only through ARPANET, the network that would later grow into the [[Internet|email|message|chore]]. He had written a small program for leaving notes on one machine, and he wondered whether a note could cross to the other. It could. Tomlinson is therefore the man who sent the first network [[email|envelope|towel|candle]], and he sent all the test ones to himself, rolling his chair from one [[computer|calendar|candle|chore]] to the other to see whether anything had arrived. Asked for decades afterwards what the first [[message|chore|towel|candle]] said, he answered that the tests were entirely forgettable and that he had therefore forgotten them. Some people insist it was QWERTYUIOP, the top row of the keyboard; he said it may or may not have been. Nobody had asked him to build it. He said later that it simply seemed like a neat idea. ARPANET had been running since 1969 and linked about fifteen sites, so the first [[email|envelope|chore|candle]] travelled a few feet between two machines that could have been joined by a piece of wire.
+> 1 the network that would later grow into the Internet「後來長成網際網路的那個網路」。email、message、chore 都不是由網路長成的東西。
+> 2 sent the first network email「寄出第一封網路電子郵件」。envelope、towel、candle 都不能在網路上寄。
+> 3 rolling his chair from one computer to the other「把椅子從一台電腦滑到另一台」。calendar、candle、chore 都不是會擺在桌上收信的機器。
+> 4 what the first message said「第一封訊息寫了什麼」。chore、towel、candle 都不會「寫著」內容。
+> 5 the first email travelled a few feet「第一封電子郵件只走了幾英尺」。envelope、chore、candle 都不是在兩台機器之間傳的東西。
++ engineer = 工程師
++ network = 網路
++ keyboard = 鍵盤
++ insist = 堅持說
++ neat = 很棒的、俐落的
+= 1971 年底，一位叫雷·湯林森的工程師在麻州劍橋的一家公司工作，有兩台機器並排放在同一個房間裡。它們之間唯一的連線是 ARPANET，也就是後來長成網際網路的那個網路。他寫過一個在單一機器上留言的小程式，而他想知道，一則留言能不能跨到另一台去。能。因此湯林森就是寄出第一封網路電子郵件的人，而他所有的測試信都寄給自己，把椅子從一台電腦滑到另一台，看看有沒有東西到了。之後幾十年有人問他第一封訊息寫了什麼，他回答說那些測試完全不值得記住，所以他已經忘了。有些人堅持那是 QWERTYUIOP，也就是鍵盤最上面那一排；他說有可能，也有可能不是。沒有人要求他做這個東西。他後來說，那純粹是因為看起來像個很棒的主意。ARPANET 從 1969 年就在運作，連接大約十五個據點，所以第一封電子郵件只走了幾英尺，在兩台其實用一條電線就能連起來的機器之間。
+
+## 那個沒人在用的符號
+Every address you have ever typed contains a small spiral, and somebody had to choose it. When Ray Tomlinson needed a way to say which person at which machine should get a [[message|chore|towel|candle]], he looked at the keyboard in front of him for a character that nobody was using for anything else. The at sign was sitting there doing almost nothing. It had been a merchant's mark for centuries, used in trade to mean "at the rate of", which is why it survived onto typewriters at all, and in 1971 it had no job inside a [[computer|calendar|candle|chore]] program. So he put it between the user and the host, and it has meant "at" ever since. Tomlinson said the symbol would probably have disappeared if [[email|envelope|chore|towel]] had not needed it. Instead it ended up in the collection of a museum of modern art in New York in 2010, credited to him. When he died in 2016 at the age of seventy-four, the obituaries called him the man who put the at sign in your address. Most of the people writing them had typed it that morning on a [[cellphone|calendar|candle|chore]] without noticing. One tidy detail: in 2022 a day was named after him on his birthday, April 23, for people who like to celebrate the [[Internet|email|message|chore]] by remembering who built bits of it.
+> 1 which person at which machine should get a message「哪一台機器上的哪個人該收到這則訊息」。chore、towel、candle 都不是會被寄送的東西。
+> 2 it had no job inside a computer program「在電腦程式裡沒有任何用途」。calendar、candle、chore 都不會有「程式」。
+> 3 if email had not needed it「如果電子郵件不需要它」。envelope、chore、towel 都不需要這個符號。
+> 4 typed it that morning on a cellphone「那天早上就在手機上打過它」。calendar、candle、chore 都不能用來打字。
+> 5 celebrate the Internet by remembering who built bits of it「用記住是誰造了其中一部分，來慶祝網路」。email、message、chore 都接不上這麼大的對象。
++ spiral = 螺旋
++ character = 字元
++ merchant = 商人
++ host = 主機
++ obituary = 訃聞
+= 你打過的每一個位址裡都有一個小小的螺旋，而那是有人選出來的。當雷·湯林森需要一種方式說明「哪一台機器上的哪個人」該收到這則訊息時，他看著面前的鍵盤，找一個沒有被用在別的地方的字元。@ 就擺在那裡，幾乎沒有任何工作。它幾個世紀以來是商人的記號，在貿易上用來表示「以每單位多少的價格」，這也是它能留在打字機上的原因，而在 1971 年，它在電腦程式裡沒有任何用途。於是他把它放在使用者和主機之間，從此它就表示「在」。湯林森說，如果電子郵件不需要它，這個符號大概早就消失了。結果它反而在 2010 年進了紐約一間現代藝術館的收藏，並且註明是他的功勞。他在 2016 年以七十四歲去世時，訃聞稱他是「把 @ 放進你的位址裡的人」。寫這些訃聞的人，大多當天早上就在手機上打過它，卻沒有注意到。還有一個整齊的細節：2022 年，有人用他的生日 4 月 23 日設了一個紀念日，給那些喜歡用記住是誰造了網路其中一部分，來慶祝網路的人。
+
+## 打給對手的那通電話
+On April 3, 1973, an engineer called Martin Cooper stood on Sixth Avenue in Manhattan, between 53rd and 54th Street, holding a white brick with a short aerial, and made the first public call from a handheld [[cellphone|calendar|candle|chore]]. He rang Joel Engel, who led the rival team at Bell Labs, and told him what he was calling from. Cooper has said there was silence on the other end. The prototype weighed about two and a half pounds, roughly the weight of a thick textbook, and the battery allowed thirty-five minutes of talking, which Cooper liked to point out was not a problem because nobody could hold it up for that long anyway. In 1973 there were no personal computers in homes, no digital cameras, and no public [[Internet|email|message|chore]]. It took ten more years and a hundred million dollars before Motorola could sell one, and the 1983 model cost nearly four thousand dollars. Fifty years later Cooper, still alive and still talking to reporters, says his main complaint about a modern [[cellphone|calendar|towel|candle]] is that it is not clever enough yet. He also says the thing he never predicted was that people would stare at a [[computer|calendar|candle|chore]] while walking, and that if you had told him in 1973, he would have asked why anyone would send a written [[message|chore|towel|candle]] when they could simply talk.
+> 1 the first public call from a handheld cellphone「第一通從手持式行動電話打出的公開通話」。calendar、candle、chore 都不能打電話。
+> 2 no public Internet「沒有公眾可用的網路」。email、message、chore 都不是 1973 年還不存在的那個基礎建設。
+> 3 his main complaint about a modern cellphone「他對現代手機最主要的不滿」。calendar、towel、candle 都不是他在評論的東西。
+> 4 stare at a computer while walking「邊走邊盯著一台電腦」，手機其實就是一台電腦。calendar、candle、chore 都不會讓人邊走邊盯著看。
+> 5 send a written message when they could simply talk「明明可以講話，卻傳文字訊息」。chore、towel、candle 都不是文字形式的東西。
++ aerial = 天線
++ rival = 對手的
++ prototype = 原型機
++ predict = 預測
++ complaint = 抱怨、不滿
+= 1973 年 4 月 3 日，一位叫馬丁·庫柏的工程師站在曼哈頓第六大道上、五十三街與五十四街之間，手裡拿著一塊帶著短天線的白色磚頭，打出第一通從手持式行動電話發出的公開通話。他打給貝爾實驗室對手團隊的負責人喬爾·恩格爾，告訴他自己是用什麼打的。庫柏說，電話那一端一片沉默。那台原型機重約兩磅半，差不多一本厚教科書的重量，電池可以講三十五分鐘，而庫柏喜歡說這不是問題，因為反正沒有人能把它舉那麼久。1973 年，家裡沒有個人電腦，沒有數位相機，也沒有公眾可用的網路。又花了十年和一億美元，摩托羅拉才賣得出一台，而 1983 年那款將近四千美元。五十年後，庫柏還健在，還在接受採訪，他說他對現代手機最主要的不滿是「它還不夠聰明」。他也說，他從來沒預測到的是人們會邊走邊盯著一台電腦，而如果你在 1973 年告訴他，他會問：明明可以講話，為什麼有人要傳文字訊息。
+
+## 螢幕怎麼知道你碰了哪裡
+Under the glass of a modern [[cellphone|calendar|candle|chore]] there is a grid of almost invisible wires holding a tiny amount of electric charge. Your finger is mostly salty water, and water conducts, so when you touch the glass you steal a little charge from that exact point in the grid. The controller inside notices where the charge dropped and reports a position, many times a second. This is why an old resistive screen needed you to press and a new one does not: pressing is not the point, conducting is. It is also why a woollen glove does nothing. Wool does not conduct, so as far as the [[computer|calendar|towel|candle]] is concerned your hand is not there at all, which is why gloves made for winter have a thread of metal sewn into one fingertip. Rain causes the opposite problem. A drop of water conducts too, so the grid reports touches nobody made, your [[message|chore|towel|candle]] sends itself half finished, and the keyboard appears to be possessed. None of this involves pressure, heat or magic, and none of it can tell whose finger it is. It cannot even tell a finger from a wet leaf. That is worth remembering the next time a locked [[cellphone|calendar|candle|chore]] seems to be typing on its own: your [[computer|calendar|chore|towel]] is not haunted, it is just wet.
+> 1 under the glass of a modern cellphone「現代手機的玻璃底下」。calendar、candle、chore 都沒有玻璃與感應網格。
+> 2 as far as the computer is concerned「對這台電腦來說」，手機內部就是電腦。calendar、towel、candle 都不會「認為」什麼。
+> 3 your message sends itself half finished「你的訊息自己送出去，只打了一半」。chore、towel、candle 都不會自己送出去。
+> 4 a locked cellphone seems to be typing on its own「一支鎖著的手機好像自己在打字」。calendar、candle、chore 都不會打字。
+> 5 your computer is not haunted, it is just wet「你的電腦不是被附身，只是濕了」。calendar、chore、towel 都接不上這個笑點。
++ grid = 網格
++ charge = 電荷
++ conduct = 導電
++ resistive = 電阻式的
++ possessed = 被附身的
+= 現代手機的玻璃底下，有一層幾乎看不見的導線網格，上面帶著極少量的電荷。你的手指大部分是鹽水，而水會導電，所以當你碰到玻璃，你就從網格上那個精確的點偷走了一點電荷。裡面的控制器會注意到哪裡的電荷掉了，然後回報一個位置，每秒好幾十次。這就是為什麼舊的電阻式螢幕要你用力壓，新的不用：重點不是壓，是導電。這也是為什麼羊毛手套完全沒用。羊毛不導電，所以對這台電腦來說，你的手根本不在那裡，這也是為什麼冬天用的手套會在一個指尖縫進一條金屬線。下雨則造成相反的問題。一滴水也會導電，所以網格會回報根本沒有人做的觸碰，你的訊息自己送出去、只打了一半，鍵盤看起來像被附身。這一切都跟壓力、溫度或魔法無關，而且它完全分辨不出那是誰的手指，它甚至分辨不出手指和一片濕葉子。下次一支鎖著的手機好像自己在打字時，這件事值得記住：你的電腦不是被附身，只是濕了。
+
+## 冷天為什麼突然沒電
+Take a [[cellphone|calendar|candle|chore]] out on a cold morning at the top of a mountain and it may drop from forty per cent to nothing in two minutes. The battery is not broken and the charge has not leaked away. Inside a lithium battery, charged particles have to move through a liquid to do their work, and in the cold that liquid is thicker and the particles move more slowly, so the battery cannot push as hard. The voltage sags, the [[computer|calendar|towel|candle]] inside reads that low voltage as an empty battery, and it shuts down to protect itself. Put the same phone in an inside pocket for ten minutes and a surprising amount of the charge comes back, because it never left. This is also why you should not charge a battery that is properly frozen: forcing current into cold lithium can damage it for good. Photographers in cold countries keep spare batteries against their skin for exactly this reason. So if a hiking group loses contact on a winter trip, the first explanation is usually not that somebody ignored a [[message|chore|towel|candle]]. It is five phones in five outside pockets, all claiming to be empty, and five people who assumed that a full [[cellphone|calendar|chore|candle]] in the morning meant a working [[cellphone|calendar|candle|towel]] at four in the afternoon.
+> 1 take a cellphone out on a cold morning「在寒冷的早晨把手機拿出來」。calendar、candle、chore 都不會因為冷而關機。
+> 2 the computer inside reads that low voltage as an empty battery「裡面的電腦把低電壓讀成電池沒電」。calendar、towel、candle 都不會判讀電壓。
+> 3 somebody ignored a message「有人沒理訊息」。chore、towel、candle 都不是會被已讀不回的東西。
+> 4 a full cellphone in the morning「早上一支充滿電的手機」。calendar、chore、candle 都不會有電量。
+> 5 a working cellphone at four in the afternoon「下午四點還能用的手機」。calendar、candle、towel 都接不上這個對照。
++ lithium = 鋰
++ voltage = 電壓
++ sag = 下降、垂下
++ shut down = 關機
++ current = 電流
+= 在寒冷的早晨、在山頂上把手機拿出來，它可能在兩分鐘內從百分之四十掉到沒電。電池沒有壞，電也沒有漏掉。鋰電池裡面，帶電的粒子必須穿過一種液體才能工作，而天冷時那種液體比較濃稠，粒子移動得比較慢，所以電池推不出那麼大的力。電壓下降，裡面的電腦把這個低電壓讀成「電池沒電」，於是為了保護自己而關機。把同一支手機放進內側口袋十分鐘，相當多的電量會回來，因為它本來就沒有離開。這也是為什麼你不該為一顆真的凍住的電池充電：強迫電流進入冰冷的鋰，可能會永久損壞它。寒冷國家的攝影師正是為了這個原因，把備用電池貼著皮膚放。所以如果一個登山隊在冬天的行程中失聯，第一個解釋通常不是有人沒理訊息，而是五支手機在五個外側口袋裡，全都聲稱自己沒電，以及五個人以為早上一支充滿電的手機，就等於下午四點還能用的手機。
+
+## 微波爐和你的網路搶同一條路
+A microwave oven heats food by shaking water molecules with radio waves at about 2.45 gigahertz. Ordinary home Wi-Fi uses 2.4 gigahertz. That is not a coincidence and it is not a mistake: that stretch of the radio spectrum was set aside for industrial and household equipment, so anybody could use it without a licence, and later the people building wireless [[Internet|email|message|chore]] took the free road. An oven is shielded, but no shield is perfect, and a leaky one can push enough noise into the band to slow a video or stall a download for the ninety seconds your popcorn takes. If your connection dies at the same time every evening, look at the kitchen before you blame the [[computer|calendar|towel|candle]]. The 5 gigahertz band is quieter, which is why a newer router offers two networks with almost the same name, but higher frequencies pass through walls less well, so the fast one often cannot reach the back bedroom. Baby monitors, old cordless phones and some wireless keyboards sit in the same crowded band. None of this damages a [[cellphone|calendar|chore|candle]]. It just means that the [[message|chore|towel|candle]] you are trying to send is queueing behind somebody's leftovers, which is a strange fact about the [[Internet|email|computer|chore]] that nobody mentions when they sell you a router.
+> 1 the people building wireless Internet「打造無線網路的人」。email、message、chore 都不是「被打造」的設備或系統。
+> 2 look at the kitchen before you blame the computer「怪電腦之前先看看廚房」。calendar、towel、candle 都不會被怪罪網路變慢。
+> 3 none of this damages a cellphone「這些都不會傷害手機」。calendar、chore、candle 都不會被無線電干擾。
+> 4 the message you are trying to send is queueing「你想傳的訊息在排隊」。chore、towel、candle 都不會在網路上排隊。
+> 5 a strange fact about the Internet「關於網路的一個怪知識」。email、computer、chore 都太小，接不上整個系統的意思。
++ molecule = 分子
++ spectrum = 頻譜
++ licence = 許可
++ shield = 屏蔽
++ queue = 排隊
+= 微波爐是用大約 2.45 GHz 的無線電波搖晃水分子來加熱食物的。一般家用 Wi-Fi 用 2.4 GHz。這不是巧合，也不是失誤：那一段頻譜當年被劃出來給工業和家用設備，任何人都可以不用申請許可就使用，後來打造無線網路的人就走了這條免費的路。微波爐有屏蔽，但沒有屏蔽是完美的，而一台會漏的微波爐，可以在你爆米花的那九十秒裡，把足夠的雜訊推進這個頻段，讓影片變慢或下載停住。如果你的連線每天晚上同一時間掛掉，怪電腦之前先看看廚房。5 GHz 頻段比較安靜，這也是為什麼比較新的路由器會提供兩個名字幾乎一樣的網路，但頻率越高穿牆能力越差，所以快的那個常常到不了最裡面的房間。嬰兒監視器、舊的無線電話和一些無線鍵盤也擠在同一個頻段。這些都不會傷害手機，只是表示你想傳的那則訊息，正在某人的剩菜後面排隊——這是關於網路的一個怪知識，而賣你路由器的人從來不會提。
+
+## 好球帶變成一個長方形
+From the 2026 season, a baseball player who disagrees with the umpire's call of ball or strike can do something about it. He taps his head or helmet immediately and says he is challenging, and twelve cameras around the stadium report where the ball actually went. A [[computer|calendar|towel|candle]] compares that path with a flat rectangle set across the middle of home plate, seventeen inches wide, with its top and bottom adjusted to the height of that particular batter. If any part of the ball touched any part of that shape, it is a strike. Each team starts with two challenges and keeps the ones it wins. Only the pitcher, the catcher or the batter may ask; the manager shouting from the bench cannot. Then the answer appears on the big screen in a few seconds, pushed through a private [[cellphone|calendar|candle|chore]] network, and the game carries on. Fans at home see the same graphic on a [[cellphone|calendar|towel|candle]] a second later. The system sends no [[message|chore|towel|candle]] to the umpire about the next pitch; his own judgment still starts every call. Last season about sixty per cent of all players and coaches thrown out of games were thrown out over balls and strikes, so the quiet hope is fewer arguments. The strange part is what the rectangle does to a catcher. For a century his job included making a bad pitch look good to a human being; now a [[computer|calendar|chore|candle]] is watching, and that skill is worth less than it was.
+> 1 a computer compares that path with a flat rectangle「一台電腦把球的路徑和一個平面長方形比對」。calendar、towel、candle 都不會比對資料。
+> 2 pushed through a private cellphone network「透過一個專用的行動電話網路傳送」。calendar、candle、chore 都不是網路。
+> 3 see the same graphic on a cellphone「在手機上看到同一張圖」。calendar、towel、candle 都不會顯示畫面。
+> 4 sends no message to the umpire「不會傳任何訊息給裁判」。chore、towel、candle 都不是會被傳送的東西。
+> 5 now a computer is watching「現在有一台電腦在看」。calendar、chore、candle 都不會「看」比賽。
+
++ umpire = 裁判
++ challenge = 挑戰（判決）
++ home plate = 本壘板
++ rectangle = 長方形
++ pitch = 投球
+= 從 2026 年球季開始，不同意裁判好壞球判決的球員可以做點什麼了。他立刻敲自己的頭或頭盔，說他要挑戰，球場周圍十二台攝影機就會回報球實際上走了哪裡。一台電腦把那條路徑和一個平面長方形比對，那個長方形橫在本壘板正中間，寬十七英寸，上下邊界則按那一位打者的身高調整。只要球的任何一部分碰到那個形狀的任何一部分，就是好球。每隊開賽時有兩次挑戰機會，挑戰成功的那次還留著。只有投手、捕手或打者可以要求；在休息區大叫的總教練不行。接著答案會在幾秒內出現在大螢幕上，透過一個專用的行動電話網路傳送，比賽繼續。在家裡的球迷一秒後會在手機上看到同一張圖。這個系統不會傳任何訊息給裁判、告訴他下一球該怎麼判；每一次判決還是從他自己的判斷開始。上個球季，所有被驅逐出場的球員和教練裡，大約六成是因為好壞球，所以大家悄悄期待的是爭吵會變少。奇怪的部分是這個長方形對捕手做了什麼。一個世紀以來，他的工作包含把一顆壞球「做」得讓人看起來像好球；現在有一台電腦在看，而那項技術比以前不值錢了。
+
+## 球場邊沒有人站著了
+If you watch a men's tennis match from 2025 onwards, look along the lines. The people who used to crouch there, calling balls out, are gone. The tour announced the change in 2023 and switched every event over from the 2025 season, so every out call now comes from cameras and a [[computer|calendar|towel|candle]], with the result played through the speakers in a voice that is deliberately short and loud. A chair umpire still sits above the net and still runs the match. The system was tried as early as 2017 at a tournament for young players, and it spread quickly during the pandemic years, when organisers wanted fewer people close together. Clay was the last problem, because on clay the ball leaves a mark and a human being can walk over and look at it, which is why clay tournaments argued longest. Something is lost that has nothing to do with accuracy. Being a line judge was how many officials began; now that first step is missing, and an [[email|envelope|towel|candle]] to the federation asking how to start is answered with a shorter list than before. Players seem not to miss it at all. One wrote in a [[message|chore|towel|candle]] to fans that he had spent fifteen years arguing with people who were right, and now he argues with a [[cellphone|calendar|candle|chore]] recording instead, which never argues back and never looks hurt. A ball boy told a reporter that the quietest moment in tennis is now the half second before the [[computer|calendar|chore|candle]] speaks.
+> 1 every out call now comes from cameras and a computer「每一次出界判定現在都來自攝影機和電腦」。calendar、towel、candle 都不會做判定。
+> 2 an email to the federation asking how to start「寄給協會、問怎麼入門的電子郵件」。envelope、towel、candle 都不是寄給協會的那種形式。
+> 3 wrote in a message to fans「在給粉絲的訊息裡寫道」。chore、towel、candle 都不能用來寫字給別人看。
+> 4 he argues with a cellphone recording「他現在是跟手機裡的錄音吵架」。calendar、candle、chore 都不會播放錄音。
+> 5 the half second before the computer speaks「電腦開口前的那半秒」。calendar、chore、candle 都不會發出聲音判定。
++ crouch = 蹲
++ out call = 出界判定
++ chair umpire = 主審
++ clay = 紅土
++ federation = 協會
+= 如果你看 2025 年以後的男子網球比賽，順著邊線看過去。以前蹲在那裡、喊球出界的人不見了。巡迴賽在 2023 年宣布這項改變，並從 2025 年球季起把每一站都換過來，所以現在每一次出界判定都來自攝影機和電腦，結果透過喇叭播出，用一種刻意短而大聲的聲音。主審還是坐在網子上方，還是掌控整場比賽。這套系統早在 2017 年一場為年輕球員辦的賽事就試過，而在疫情那幾年擴散得很快，因為主辦單位希望場邊站的人少一點。紅土是最後一個問題，因為在紅土上，球會留下痕跡，一個人可以走過去看，這也是為什麼有些紅土賽事爭論最久。有一樣和準確度無關的東西失去了。當線審曾經是很多裁判的起點；現在那第一階不見了，而寄給協會、問怎麼入門的電子郵件，得到的清單比以前短。球員好像完全不懷念。有位球員在給粉絲的訊息裡寫道，他花了十五年跟那些其實是對的人吵架，現在他改成跟手機裡的錄音吵架，而錄音從不回嘴，也從不露出受傷的表情。有位球僮告訴記者，現在網球場上最安靜的時刻，是電腦開口前的那半秒。
+
+## 不用手畫的那條線
+Until 2025 an offside check in the English league worked like this: the video official and an operator found the exact frame when the ball was kicked, then dragged two coloured lines across the picture by hand, one on the defender and one on the attacker. It was slow and it looked like homework. From April 12, 2025, thirty cameras in each stadium do the measuring instead, tracking the ball and up to ten thousand surface points on every player, and a [[computer|calendar|towel|candle]] suggests the kick point and draws the two lines itself. The decision is still signed off by a person, which is why the league calls it semi-automated rather than automatic. The system had already been used at the 2022 World Cup and in the Champions League, and it arrived in English football in the FA Cup in March, before its first league use in a Manchester City match, where a Crystal Palace goal was ruled out. What fans actually notice is the animation. A three-dimensional view appears in the stadium, on television, and in a short [[message|chore|towel|candle]] posted by the league's own account, so a stranger on the [[Internet|email|computer|chore]] can see what the official saw. You can be unconvinced by a line on a [[computer|calendar|chore|candle]] and still prefer it to a line drawn by a tired man with a [[cellphone|calendar|towel|candle]] buzzing in his pocket.
+> 1 a computer suggests the kick point and draws the two lines itself「電腦建議踢球的瞬間，並自己畫出兩條線」。calendar、towel、candle 都不會畫線。
+> 2 a short message posted by the league's own account「聯盟官方帳號發的一則短訊息」。chore、towel、candle 都不能被發布。
+> 3 a stranger on the Internet「網路上的一個陌生人」。email、computer、chore 都不是人「在上面」的地方。
+> 4 a line on a computer「電腦上的一條線」。calendar、chore、candle 都不會畫出越位線。
+> 5 a cellphone buzzing in his pocket「口袋裡震動的手機」。calendar、towel、candle 都不會震動。
++ offside = 越位
++ frame = 影格
++ drag = 拖曳
++ sign off = 核可
++ unconvinced = 不被說服的
+= 在 2025 年以前，英格蘭聯賽的越位檢查是這樣運作的：視訊裁判和操作員找出球被踢到的那一格畫面，然後用手把兩條彩色的線拖過畫面，一條在防守者身上，一條在進攻者身上。它很慢，而且看起來像在寫作業。從 2025 年 4 月 12 日起，每座球場三十台攝影機負責測量，追蹤球和每位球員身上多達一萬個表面點，而一台電腦會建議踢球的瞬間，並自己畫出那兩條線。判決仍然由人核可，這也是聯盟稱它為「半自動」而不是「自動」的原因。這套系統在 2022 年世界盃和歐洲冠軍聯賽就用過，三月時在足總盃進入英格蘭足球，然後在一場曼城的比賽首次用於聯賽，當時水晶宮的一顆進球被判無效。球迷真正會注意到的是那段動畫。立體的視角會出現在球場裡、電視上，以及聯盟官方帳號發的一則短訊息裡，所以網路上的一個陌生人也能看到裁判看到的東西。你可以不被電腦上的那條線說服，同時又寧願要它，而不要一個疲倦的人、口袋裡的手機還在震動時用手畫出來的線。
+
+## 選手自己按停時鐘
+In a swimming final the timing does not belong to a judge at all. At each end of the pool there is a panel fixed to the wall, and when a swimmer's hand presses it, the panel stops that swimmer's own clock. The race is therefore measured to a hundredth of a second by the eight people racing it. Officials stand behind with buttons as a backup, in case a touch is too light to register or a pad fails, and a starting block measures the exact moment a foot leaves it, which is how a false start can be proved without anybody's opinion. A [[computer|calendar|towel|candle]] collects all of it and prints the result before the swimmers have climbed out. This arrangement is the reason for one of the cruellest numbers in sport. Two swimmers can be separated by one hundredth of a second, a distance shorter than a fingernail, and in that case there is no argument to have and no [[message|chore|towel|candle]] to send to the referee. There is only the wall. Coaches film the finish on a [[cellphone|calendar|candle|chore]] anyway, out of habit, and then watch it later knowing that nothing on their [[cellphone|calendar|towel|candle]] will ever be allowed to change what the [[computer|calendar|chore|candle]] already wrote down.
+> 1 a computer collects all of it「一台電腦把這些全部收集起來」。calendar、towel、candle 都不會收集資料。
+> 2 no message to send to the referee「沒有訊息可以傳給裁判長」。chore、towel、candle 都不是會被傳送的東西。
+> 3 film the finish on a cellphone「用手機拍下終點」。calendar、candle、chore 都不能錄影。
+> 4 nothing on their cellphone「他們手機裡的任何東西」。calendar、towel、candle 都不會存著影片。
+> 5 what the computer already wrote down「電腦已經寫下的東西」。calendar、chore、candle 都不會記錄成績。
++ panel = 面板
++ register = 被記錄到
++ false start = 偷跳
++ fingernail = 指甲
++ out of habit = 出於習慣
+= 在游泳決賽裡，計時根本不屬於任何一位裁判。池子的每一端都有一片固定在牆上的面板，當選手的手按上去，那片面板就停掉那位選手自己的時鐘。因此這場比賽是由正在比賽的那八個人，以百分之一秒的精度測量出來的。裁判在後面拿著按鈕作為備援，以防觸碰太輕沒被記錄到，或是某片板子故障，而出發台則測量腳離開的精確時刻，這就是偷跳能夠在不靠任何人意見的情況下被證明的方法。一台電腦把這些全部收集起來，在選手還沒爬出水面前就印出成績。這樣的安排，正是運動裡最殘酷的數字之一的原因。兩個選手可以只差百分之一秒，一段比指甲還短的距離，而在那種情況下，沒有什麼好爭的，也沒有訊息可以傳給裁判長。只有那面牆。教練還是會用手機拍下終點，出於習慣，然後晚點再看，心裡知道他們手機裡的任何東西，都永遠不會被允許改變電腦已經寫下的東西。
+
+## 手錶裡的那個配速員
+A running watch does not know how fast you are going. It knows where it thinks you are, several times a minute, from satellites twenty thousand kilometres up, and it works out the rest by dividing. That is why your pace jumps around under trees and goes strange in a tunnel: the satellites are blocked, so the watch is guessing between two known points. Run the same loop twice and the distance can differ by thirty metres. On a treadmill there are no satellites at all, so the watch counts the swing of your arm instead and multiplies by a stride length it learned from your outdoor runs, which is why it is confident and wrong. None of this makes the watch useless. It makes it a coach that is roughly right over an hour and badly wrong over ten seconds. The sensible way to use one is to stop staring at the number, which is also the hardest advice in running. My uncle solved it by taping over the [[screen|towel|chore|candle]], leaving his [[cellphone|calendar|towel|candle]] at home, and running by breathing for a month. He got faster. Then he bought a watch that sends every run to a [[computer|calendar|chore|candle]] and shares it on the [[Internet|email|message|chore]] automatically, and within a week he was racing strangers again, which he says is the only [[message|chore|towel|candle]] his legs ever really listen to.
+> 1 taping over the screen「把螢幕用膠帶貼起來」。towel、chore、candle 都不是手錶上會顯示數字的部分。
+> 2 leaving his cellphone at home「把手機留在家裡」。calendar、towel、candle 都不是跑步時會帶著看數字的東西。
+> 3 sends every run to a computer「把每一次跑步傳到電腦上」。calendar、chore、candle 都不能接收資料。
+> 4 shares it on the Internet「分享到網路上」。email、message、chore 都不是「分享到上面」的地方。
+> 5 the only message his legs ever really listen to「他的腿唯一真的會聽的訊息」。chore、towel、candle 都不是會被「聽」的東西。
++ satellite = 衛星
++ pace = 配速
++ treadmill = 跑步機
++ stride = 步幅
++ display = 顯示螢幕
+= 跑錶並不知道你跑多快。它知道的是「它認為你在哪裡」，一分鐘幾次，從兩萬公里上空的衛星得來，剩下的靠除法算出來。這就是為什麼你的配速在樹下會亂跳、在隧道裡會變得很奇怪：衛星被遮住了，所以手錶是在兩個已知的點之間猜。同一圈跑兩次，距離可以差三十公尺。在跑步機上根本沒有衛星，所以手錶改成數你手臂的擺動，再乘上一個它從你戶外跑步學來的步幅，這就是為什麼它既自信又錯誤。這些都不表示手錶沒用，而是表示它是一個「一小時內大致正確、十秒內嚴重錯誤」的教練。使用它比較明智的方式是不要一直盯著數字，而這也是跑步裡最難的建議。我舅舅的解法是把顯示螢幕貼起來，把手機留在家裡，整個月靠呼吸跑。他變快了。後來他買了一支會把每一次跑步傳到電腦上、並自動分享到網路上的手錶，一週內他又開始跟陌生人比賽了，而他說那是他的腿唯一真的會聽的訊息。
+
+## 從五分鐘到三十秒
+The reason football changed its offside system was not accuracy. It was waiting. A difficult check could take four or five minutes, with twenty-two players standing around, a crowd that had already celebrated a goal, and a stadium screen showing nothing. The new system cut the average check by about thirty seconds and much more than that in the awkward cases. Thirty seconds does not sound like a reform until you have stood in a crowd during one. There is also an older wound. In October 2023 a goal was wrongly disallowed at a London ground because of what two officials said to each other in the three seconds after the kick, not because a line was drawn badly; the review found a failure of words, which no [[computer|calendar|towel|candle]] can fix. That is the honest limit of all of this. Machines can measure, and then a human being has to say the result out loud correctly. Fans know it, which is why the first thing anybody does now after a disputed goal is open a [[cellphone|calendar|chore|candle]] and look for the animation, and the second thing is send a [[message|chore|towel|candle]] to whoever supports the other team. The argument has not gone away. It has just moved from the pitch onto the [[Internet|email|computer|chore]], where it can last all week instead of five minutes, and where no [[computer|calendar|candle|towel]] has ever ended one.
+> 1 which no computer can fix「沒有任何電腦修得好」。calendar、towel、candle 都不是用來修正溝通失誤的東西。
+> 2 open a cellphone and look for the animation「打開手機找那段動畫」。calendar、chore、candle 都不能播放動畫。
+> 3 send a message to whoever supports the other team「傳訊息給支持對手的人」。chore、towel、candle 都不是會被傳出去的東西。
+> 4 moved from the pitch onto the Internet「從球場搬到網路上」。email、computer、chore 都不是爭論「搬上去」的空間。
+> 5 no computer has ever ended one「沒有任何電腦結束過任何一場爭論」。calendar、candle、towel 都接不上這個結論。
++ accuracy = 準確度
++ reform = 改革
++ wound = 傷口
++ disallow = 判決無效
++ dispute = 爭議
+= 足球改掉越位系統的原因不是準確度，是等待。一次困難的檢查可能要四到五分鐘，二十二個球員站著，而觀眾已經慶祝過進球了，球場大螢幕什麼也沒顯示。新系統讓平均檢查時間少了大約三十秒，在尷尬的案例裡減少的更多。三十秒聽起來不像什麼改革，直到你在人群裡站過那一次。還有一道比較舊的傷口。2023 年 10 月，一顆進球在倫敦某座球場被誤判無效，原因是兩位裁判在球被踢出後那三秒內對彼此說了什麼，不是因為線畫得不好；調查的結論是語言上的失誤，而那是沒有任何電腦修得好的。那就是這一切誠實的界線。機器可以測量，然後還是得有一個人把結果正確地說出來。球迷知道這件事，所以現在只要有爭議進球，任何人做的第一件事就是打開手機找那段動畫，第二件事是傳訊息給支持對手的人。爭論並沒有消失，它只是從球場搬到了網路上，在那裡它可以持續一整週，而不是五分鐘，而且從來沒有任何電腦結束過任何一場爭論。
+
+## 第一次打對關鍵字
+I was fourteen when I typed a question into a search box and then deleted it before pressing enter, three nights in a row. On the fourth night I let it go. What came back was not advice. It was an ordinary [[Internet|email|message|chore]] forum where people my age were talking about school lunches and a teacher they disliked, and in between, without any announcement, about being gay. Nobody there was brave. They were bored. That turned out to be the thing I needed: proof that this was not a crisis, just a fact that other people also had. Taiwan made same-sex marriage legal in May 2019, and in the law I was already fine; in my own head I was two years behind the law. A moderator answered my first [[message|chore|towel|candle]] with four words and a link. I have no idea who she was. Later I told one friend, in person, badly, in a car park. She said she had assumed, and then asked whether I wanted to talk about it or watch something on her [[cellphone|calendar|candle|chore]]. We watched something. The internet did not make me who I am; it only got me from the question to the ordinary part faster. I still have that forum account. I log in from my [[computer|calendar|towel|candle]] about twice a year and answer somebody else's first [[message|chore|towel|candle]].
+> 1 an ordinary Internet forum「一個普通的網路論壇」。email、message、chore 都不是論壇所在的地方。
+> 2 answered my first message「回了我第一則訊息」。chore、towel、candle 都不是會被回覆的東西。
+> 3 watch something on her cellphone「用她的手機看點什麼」。calendar、candle、chore 都不能播放影片。
+> 4 I log in from my computer「我用我的電腦登入」。calendar、towel、candle 都不能登入帳號。
+> 5 answer somebody else's first message「回覆別人的第一則訊息」。chore、towel、candle 都不是別人發出來的東西。
++ forum = 論壇
++ moderator = 版主
++ crisis = 危機
++ assume = 本來就那樣以為
++ log in = 登入
+= 我十四歲那年，在搜尋框裡打了一個問題，然後在按下 enter 之前把它刪掉，連續三個晚上。第四個晚上我讓它送出去了。回來的不是建議，而是一個普通的網路論壇，上面跟我同齡的人在聊學校的午餐、聊一個他們不喜歡的老師，然後在這些之間，沒有任何前言，聊到同性戀這件事。那裡沒有人勇敢，他們很無聊。結果那正是我需要的東西：一個證明，證明這不是危機，只是別人也有的一個事實。台灣在 2019 年 5 月讓同性婚姻合法，在法律上我早就沒事了；在我自己腦袋裡，我比法律落後兩年。有位版主用四個字和一個連結回了我第一則訊息。我完全不知道她是誰。後來我跟一個朋友說了，當面說的，說得很糟，在一個停車場。她說她本來就那樣以為，然後問我是想談這件事，還是想用她的手機看點什麼。我們看了點什麼。網路沒有讓我成為我，它只是讓我從那個問題走到「普通」這一段路更快。那個論壇帳號我還留著。我大約一年用我的電腦登入兩次，回覆別人的第一則訊息。
+
+## 已讀
+Somebody decided, at some point, that we should all be able to see when a [[message|chore|towel|candle]] has been opened. It is the smallest feature on a [[cellphone|calendar|candle|chore]] and it has done more damage to friendships than any other. Before it existed, silence meant nothing: the letter might be in a bag, the note might be under a book. Now silence has a timestamp. You can watch somebody read eleven words at 10:42 and say nothing, and it is almost impossible not to build a story out of that. The honest explanations are boring. People read things while walking, decide to answer properly later, and then the later never arrives. Studies of this kind of anxiety keep finding the same pattern: the person waiting imagines a decision, while the person not replying has not made one. I turned the feature off on my own [[computer|calendar|towel|candle]] and in every app on my phone, and the result was interesting. My friends were annoyed. One said it felt like I had taken the lights out of a corridor. Within a month two of them had turned theirs off as well, which means that our group now runs on the oldest rule on the [[Internet|email|message|chore]]: if it matters, say it twice. I still check whether one person has read my [[message|chore|candle|towel]]. I am not pretending to be cured.
+> 1 when a message has been opened「一則訊息什麼時候被打開」。chore、towel、candle 都不會被打開來讀。
+> 2 the smallest feature on a cellphone「手機上最小的一個功能」。calendar、candle、chore 都沒有「功能」可以開關。
+> 3 I turned the feature off on my own computer「我在自己的電腦上把這個功能關掉」。calendar、towel、candle 都沒有設定可以關。
+> 4 the oldest rule on the Internet「網路上最古老的規則」，這裡的 the Internet 指整個網路世界。email、message、chore 都不是規則所在的地方。
+> 5 whether one person has read my message「某一個人有沒有讀我的訊息」。chore、candle、towel 都不是會被讀的東西。
++ feature = 功能
++ timestamp = 時間戳記
++ anxiety = 焦慮
++ corridor = 走廊
++ cured = 治好的
+= 某個時候有人決定，我們所有人都應該能看到一則訊息什麼時候被打開。這是手機上最小的一個功能，而它對友誼造成的傷害比任何其他功能都大。在它存在之前，沉默什麼都不代表：信可能在包包裡，紙條可能壓在書下面。現在沉默有了時間戳記。你可以看著某個人在 10:42 讀了十一個字，然後什麼都沒說，而要不從這件事編出一個故事，幾乎不可能。誠實的解釋都很無聊。人們邊走邊讀，決定晚點好好回，然後那個「晚點」永遠沒有來。研究這類焦慮的人一直發現同一個模式：等待的那個人想像出一個決定，而沒有回的那個人根本沒有做任何決定。我在自己的電腦上、在手機每一個 app 裡把這個功能關掉，結果很有意思。我的朋友們很不爽。有一個說，那感覺像我把走廊的燈拆了。一個月內其中兩個人也把自己的關掉了，這表示我們這群人現在靠網路上最古老的規則運作：如果重要，就說兩次。我還是會查某一個人有沒有讀我的訊息。我沒有在假裝自己被治好了。
+
+## 阿嬤的那通電話
+My grandmother almost lost a lot of money last spring. She got a [[message|chore|towel|candle]] saying a parcel could not be delivered, with a link, and because she really was waiting for a parcel she tapped it. The page asked for her bank card number. She stopped there, not because she spotted anything clever, but because her reading glasses were in the kitchen and by the time she came back she had thought of my mother. That is the whole story of how most people avoid this: an interruption. Scams of this kind do not work by being convincing. They work by arriving at the exact moment when the thing they describe is plausible, and by hurrying you. The advice from the police is one sentence long and never changes: do not use the number or link in the [[message|chore|candle|towel]]; look the company up yourself and ring them. We put a note on my grandmother's [[cellphone|calendar|towel|candle]] case with that written on it. She also started forwarding every suspicious one to me, which means my own [[cellphone|calendar|chore|candle]] now receives several a week, and I have learned something uncomfortable from reading them: they are improving. The spelling is clean, the logos are right, and the sender names look real. The only defence left is the boring one, and it has nothing to do with the [[Internet|email|message|chore]]. Stop. Ask one person.
+> 1 she got a message saying a parcel could not be delivered「她收到一則說包裹無法派送的訊息」。chore、towel、candle 都不會寄到手機上。
+> 2 do not use the number or link in the message「不要用訊息裡的電話或連結」。chore、candle、towel 都不含電話或連結。
+> 3 a note on my grandmother's cellphone case「我阿嬤手機殼上的一張紙條」。calendar、towel、candle 都沒有「殼」。
+> 4 my own cellphone now receives several a week「我自己的手機現在一週收到好幾則」。calendar、chore、candle 都不會收到訊息。
+> 5 it has nothing to do with the Internet「它跟網路無關」。email、message、chore 都太小，接不上「整件事和技術無關」的意思。
++ parcel = 包裹
++ plausible = 聽起來有道理的
++ interruption = 打斷
++ forward = 轉寄
++ defence = 防禦
+= 去年春天，我阿嬤差一點損失一大筆錢。她收到一則說包裹無法派送的訊息，附了一個連結，而因為她真的在等一個包裹，她就點了。那個頁面要她的銀行卡號。她停在那裡，不是因為她看出了什麼高明的破綻，而是因為她的老花眼鏡放在廚房，等她拿回來時，她已經想到我媽了。大部分人避開這種事的全部過程就是這樣：一次打斷。這類詐騙不是靠說服力成功的，它們靠的是剛好在你覺得那件事合理的那個時刻抵達，並且催你。警方的建議只有一句話，而且從來沒變過：不要用訊息裡的電話或連結，自己去查那家公司，然後打給他們。我們在阿嬤的手機殼上貼了一張寫著這句話的紙條。她也開始把每一則可疑的轉給我，這表示我自己的手機現在一週收到好幾則，而從讀這些東西裡，我學到一件不太舒服的事：它們在進步。拼字乾淨，標誌正確，寄件者名稱看起來是真的。剩下唯一的防禦是那個很無聊的方法，而且它跟網路無關：停下來。問一個人。
+
+## 四千五百韓元的訊息
+There is an app in Korea where you pay about four and a half thousand won a month, roughly a hundred and thirty Taiwan dollars, and in return a member of a group you like sends you messages. They arrive looking exactly like a [[message|chore|towel|candle]] from a friend, in the same bubbles, with the same little sounds. You can reply, and your name appears in what they write, which is why so many subscribers describe the same first moment: your own name, on a [[cellphone|calendar|candle|chore]] screen, written by somebody you have only seen on a stage. The company that runs it had around two million paying subscribers by 2024, and hosted several hundred artists. A second platform, run by a different label, added its own private [[message|chore|towel|candle]] service in April 2023, paid for with the app's own currency. Researchers who studied this found that most idols in the industry now use one or the other. What they are selling is not information. Everything in those messages could be posted on the [[Internet|email|computer|chore]] for free; the product is the shape of it, the fact that it looks private. My cousin subscribes to one member on her own [[cellphone|calendar|towel|candle]] and is completely clear-eyed about it. She says she is not confused, she is renting a feeling, and that it is cheaper than a concert ticket and more honest than pretending she does not want it.
+> 1 like a message from a friend「像朋友傳來的訊息」。chore、towel、candle 都不是會傳到手機上的東西。
+> 2 your own name, on a cellphone screen「你自己的名字，出現在手機螢幕上」。calendar、candle、chore 都沒有螢幕。
+> 3 added its own private message service「推出自己的私人訊息服務」。chore、towel、candle 都不是可以訂閱的服務內容。
+> 4 could be posted on the Internet for free「可以免費發布在網路上」。email、computer、chore 都不是「發布在上面」的公開空間。
+> 5 subscribes on her own cellphone「用她自己的手機訂閱」。calendar、towel、candle 都不能訂閱服務。
++ subscriber = 訂閱者
++ bubble = 對話泡泡
++ label = 唱片公司
++ currency = 貨幣
++ clear-eyed = 清醒的
+= 韓國有一個 app，你每個月付大約四千五百韓元，差不多台幣一百三十元，你喜歡的團體成員就會傳訊息給你。那些訊息看起來跟朋友傳來的訊息一模一樣，一樣的對話泡泡，一樣的提示音。你可以回覆，而你的名字會出現在他們寫的內容裡，這也是為什麼那麼多訂閱者描述同一個最初的瞬間：你自己的名字，出現在手機螢幕上，由一個你只在舞台上見過的人寫下。經營它的公司到 2024 年大約有兩百萬名付費訂閱者，收錄了好幾百位藝人。另一個由不同唱片公司經營的平台，在 2023 年 4 月推出自己的私人訊息服務，用該 app 自己的虛擬貨幣付費。研究這件事的學者發現，業界多數偶像現在都在用其中一個。他們賣的並不是資訊。那些訊息裡的每一句話都可以免費發布在網路上；商品是它的形狀，是「它看起來是私下的」這件事。我表姐用她自己的手機訂了一位成員，而她對這件事非常清醒。她說她沒有搞混，她是在租一種感覺，而這比一張演唱會門票便宜，也比假裝自己不想要更誠實。
+
+## 留言區為什麼關掉了
+If you open a Korean news story about a singer today, there is often nowhere to write anything. Both of the country's main portals removed the comment boxes under entertainment and sport articles, after years in which those boxes were where the worst of it collected. Agencies went further. For a long time the industry treated insults as part of the job, something an artist should put up with; several companies have now said in public that this was wrong, and they file criminal complaints in batches, collecting screenshots from fans who report them. One company even named the accounts it was taking to court. A court fined a man about five hundred thousand won for eight years of abuse aimed at one singer. A [[computer|calendar|towel|candle]] can archive a comment forever, which cuts both ways: deleting your post does not remove it from the file an agency has already built, and several statements have pointed out that users who erased the evidence were treated more harshly, not less. Lawyers say the hardest cases are the ones written from outside Korea, where a [[message|chore|towel|candle]] can be posted from anywhere and the law can reach almost nowhere. None of this makes the [[Internet|email|computer|chore]] kind. It only means that the old sentence, that nothing you type on a [[cellphone|calendar|chore|candle]] counts, has quietly stopped being true, and a [[computer|calendar|candle|towel]] is the reason.
+> 1 a computer can archive a comment forever「電腦可以把一則留言永久存檔」。calendar、towel、candle 都不會存檔。
+> 2 a message can be posted from anywhere「訊息可以從任何地方發出」。chore、towel、candle 都不是會被發布的東西。
+> 3 none of this makes the Internet kind「這些都不會讓網路變善良」。email、computer、chore 都太小，接不上整個環境。
+> 4 nothing you type on a cellphone counts「你在手機上打的東西都不算數」。calendar、chore、candle 都不能用來打字。
+> 5 a computer is the reason「原因就是電腦」。calendar、candle、towel 都不是那句話失效的原因。
++ portal = 門戶網站
++ put up with = 忍受
++ criminal complaint = 刑事告訴
++ in batches = 成批地
++ archive = 存檔
+= 今天如果你打開一則關於歌手的韓國新聞，常常會發現沒有地方可以寫任何東西。韓國兩大門戶網站都移除了娛樂與體育新聞下面的留言框，而在那之前，有好幾年，那些框就是最惡劣的東西聚集的地方。經紀公司走得更遠。很長一段時間，業界把辱罵當成工作的一部分，認為藝人應該忍受；現在有好幾家公司公開說那是錯的，並且成批提出刑事告訴，收集粉絲檢舉來的截圖。有一家公司甚至直接點出它要告的那些帳號。法院曾因為一名男子對一位歌手長達八年的辱罵，判他罰金約五十萬韓元。電腦可以把一則留言永久存檔，而這件事是雙面的：刪掉你的貼文，並不會讓它從經紀公司早就建好的檔案裡消失，而且好幾份聲明都指出，刪掉證據的使用者被處理得更嚴厲，不是更輕。律師說最難的案子是從韓國境外寫的，因為訊息可以從任何地方發出，而法律幾乎到不了任何地方。這些都不會讓網路變善良，只是表示那句老話——你在手機上打的東西都不算數——已經悄悄地不再成立了，而原因就是電腦。
+
+## 狗臉與小狗臉
+In January 2025 a member of a girl group was talking to fans on her group's own platform when somebody told her she looked like a dog. She replied with one word: puppy-faced. Earlier in the same conversation a user had said something about smoking, and she had answered that smoking is bad for your health and added a heart. That was all. The clips went everywhere, and for about a week the whole argument about online abuse was conducted through two words on a [[cellphone|calendar|candle|chore]] screen. Fans were split. Some said her replies were perfect and proved that the right answer to a rude [[message|chore|towel|candle]] is a better joke. Others said it is not a performer's job to be witty while being insulted, that the platform should have removed the comment before she ever saw it, and that a company which charges for closeness has some duty to the person at the other end of it. Her own label said separately that it would collect malicious comments and act on them. Both things are true at once, which is the uncomfortable part. A good reply protects nobody else, and a [[computer|calendar|towel|candle]] that deletes the comment protects everybody and teaches nobody. I keep thinking about how fast she typed it. On a [[cellphone|calendar|chore|candle]], in public, with an [[Internet|email|message|chore]] watching.
+> 1 two words on a cellphone screen「手機螢幕上的兩個字」。calendar、candle、chore 都沒有螢幕。
+> 2 the right answer to a rude message「對一則無禮訊息最好的回答」。chore、towel、candle 都不會無禮。
+> 3 a computer that deletes the comment「把留言刪掉的電腦」。calendar、towel、candle 都不會刪留言。
+> 4 on a cellphone, in public「在手機上，在公開場合」。calendar、chore、candle 都不是她打字用的東西。
+> 5 with an Internet watching「有一整個網路在看」。email、message、chore 都不能這樣當成觀眾。
++ platform = 平台
++ abuse = 辱罵
++ witty = 機智的
++ malicious = 惡意的
++ duty = 責任
+= 2025 年 1 月，某女團的一位成員正在自家平台上和粉絲聊天，有人跟她說她看起來像狗。她用一個詞回覆：小狗臉。同一段對話裡，更早有使用者講到抽菸，她回答說抽菸對健康不好，還加了一顆愛心。就這樣。那些片段傳遍各處，而大約一週裡，關於網路辱罵的整場爭論，是透過手機螢幕上的兩個字進行的。粉絲分成兩派。有人說她的回覆完美，證明了對一則無禮訊息最好的回答是一個更好的玩笑。也有人說，被侮辱的時候還要機智，並不是表演者的工作；平台本來就該在她看到之前把那則留言移除；而一家靠「親近感」收費的公司，對另一端的那個人是有責任的。她自己的公司另外表示，會收集惡意留言並採取行動。這兩件事同時都是真的，而那正是令人不舒服的部分。一個好的回覆保護不了別人，而一台把留言刪掉的電腦保護了所有人，卻什麼也沒教。我一直在想她打那兩個字有多快。在手機上，在公開場合，有一整個網路在看。
+
+## 班上那個沒有手機的人
+There is one boy in my class who does not own a [[cellphone|calendar|towel|candle]]. His parents are not strict about much else; they simply decided, and he has stopped minding. Here is what I did not expect: almost everything our class does is now organised in a place he cannot see. The rehearsal was moved by [[message|chore|towel|candle]] at nine at night. The homework photo was shared in a group. The teacher's change of room went out in an [[email|envelope|chore|candle]] that half of us read on the bus. He finds out in the corridor, from whoever remembers, which means he is always eleven hours behind and never complains about it, which somehow makes it worse. Last term two of us started telling him things out loud on purpose, and I noticed that doing it cost me about ten seconds a day and saved him an afternoon of confusion. That is a terrible ratio for me to have waited a year to discover. The school's position is that nobody is required to own a [[computer|calendar|candle|chore]] or a phone. In practice we built a class that assumes both. I do not think the answer is for him to get one. I think the answer is that anything important should also exist somewhere that is not the [[Internet|email|message|chore]], which in our case means saying it, in a corridor, to a person.
+> 1 does not own a cellphone「沒有手機」。calendar、towel、candle 都不是這句在說的那種東西。
+> 2 moved by message at nine at night「晚上九點用訊息改了時間」。chore、towel、candle 都不能用來通知。
+> 3 went out in an email「用電子郵件發出去」。envelope、chore、candle 都不是學校通知的形式。
+> 4 nobody is required to own a computer「沒有人被要求必須有電腦」。calendar、candle、chore 都不是學校會討論的設備。
+> 5 somewhere that is not the Internet「網路以外的某個地方」。email、message、chore 都太小，接不上「不是網路」這個對照。
++ rehearsal = 排練
++ corridor = 走廊
++ ratio = 比例
++ in practice = 實際上
++ assume = 預設
+= 我們班有一個男生沒有手機。他的父母在別的事情上並不嚴格，他們就是這樣決定了，而他也已經不在意了。以下是我沒有預料到的事：我們班做的幾乎每一件事，現在都在一個他看不到的地方安排。排練在晚上九點用訊息改了時間。作業的照片在群組裡分享。老師換教室的消息用電子郵件發出去，我們一半的人在公車上讀。他是在走廊上、從還記得的人那裡知道的，這表示他永遠落後十一個小時，而他從來不抱怨，這不知為何讓事情更糟。上學期我們有兩個人開始刻意用嘴巴告訴他，而我發現這件事每天花我大約十秒，卻替他省下一個下午的困惑。那對我來說是個很糟的比例——我居然等了一年才發現。學校的立場是沒有人被要求必須有電腦或手機。實際上，我們蓋了一個預設兩者都有的班級。我不認為答案是他去買一支。我認為答案是：任何重要的事，都應該同時存在於網路以外的某個地方，而在我們的情況裡，那意思就是把它說出來，在走廊上，對一個人說。
+
+## 一億一千三百萬次下載
+A fan platform run by one of the Korean labels had been downloaded about a hundred and thirteen million times by late 2023. That number is larger than the population of Japan. It is worth stopping on, because it is easy to talk about fandom as if it were a hobby and this is closer to infrastructure. Inside one app a company can sell concert tickets, sell albums, host the videos, run the paid [[message|chore|towel|candle]] service, print merchandise only after it is ordered, and keep every piece of data that all of this produces. Before these platforms, the same activity was spread across a video site, a forum, a shop and a social network, none of which belonged to the label. Researchers at a Canadian university found that roughly seven idols in ten are now active on one platform or the other. For a fan this is mostly convenient. You open one [[cellphone|calendar|towel|candle]] app instead of five, and the translation is already there. The cost is harder to see: the company now owns the room. If it closes your account, there is no other door, and nothing on your own [[computer|calendar|chore|candle]] survives. My cousin keeps screenshots of everything in a folder, which is an oddly old-fashioned habit, like printing an [[email|envelope|chore|candle]], and she says the first time a group's app shut down she understood why her mother keeps paper. A platform is not a shelf; it is somebody else's [[computer|calendar|towel|candle]] with a login screen on it.
+> 1 run the paid message service「經營付費訊息服務」。chore、towel、candle 都不是可以收費訂閱的服務。
+> 2 you open one cellphone app instead of five「你打開一個手機 app，而不是五個」。calendar、towel、candle 都沒有 app。
+> 3 nothing on your own computer survives「你自己電腦上的東西一樣都留不下來」。calendar、chore、candle 都不會存著那些內容。
+> 4 like printing an email「像把電子郵件印出來」。envelope、chore、candle 都不需要列印成紙本。
+> 5 somebody else's computer with a login screen on it「別人的電腦，上面有一個登入畫面」。calendar、towel、candle 都不需要登入。
++ platform = 平台
++ infrastructure = 基礎建設
++ merchandise = 周邊商品
++ convenient = 方便的
++ old-fashioned = 老派的
+= 由韓國某家唱片公司經營的一個粉絲平台，到 2023 年底已經被下載約一億一千三百萬次。那個數字比日本的人口還多。這值得停下來想一下，因為人們很容易把追星講得像一種嗜好，而這件事其實更接近基礎建設。在一個 app 裡面，一家公司可以賣演唱會門票、賣專輯、放影片、經營付費訊息服務、等訂單進來才印周邊，並且保留這一切所產生的每一筆資料。在這些平台出現之前，同樣的活動分散在一個影音網站、一個論壇、一家商店和一個社群網站上，而那些都不屬於唱片公司。一所加拿大大學的研究者發現，現在大約十位偶像裡有七位活躍於其中一個平台。對粉絲來說，這大多是方便的。你打開一個手機 app，而不是五個，而翻譯已經在那裡了。代價比較難看見：這家公司現在擁有這個房間。如果它關掉你的帳號，沒有別的門，而你自己電腦上的東西一樣都留不下來。我表姐把所有東西都截圖放在一個資料夾裡，那是個奇怪而老派的習慣，像把電子郵件印出來，而她說，第一次某個團的 app 關掉時，她才明白為什麼她媽媽留著紙。平台不是一個書架，它是別人的電腦，上面有一個登入畫面。
+
+## 電腦壞了
+My grandfather rang me at seven in the morning to say his [[computer|calendar|towel|candle]] was broken. I asked what it was doing. Nothing, he said, which was the problem. I asked if the screen was black. Completely black, he said, like a wall. I asked whether the little light at the front was on. There is no little light, he said, this machine is seven years old and has never had a little light. I cycled over. The [[computer|calendar|chore|candle]] was fine. The cleaner had moved the desk on Tuesday and the cable had come out of the wall by about two centimetres. I pushed it in. The machine started with the same cheerful sound it has made for seven years, and my grandfather looked at it and said, in the exact tone he uses for referees, that the [[Internet|email|message|chore]] is simply not reliable. I said the internet had nothing to do with it. He said that is what they always say. Then he made tea and told me to write down what I had done, in case it happened again, so I wrote PUSH THE PLUG IN on a piece of paper and he put it on the shelf next to his [[cellphone|calendar|towel|candle]] charger, which was also unplugged, which I decided not to mention. He sent me a thank-you [[email|envelope|chore|candle]] that afternoon, from the same machine.
+> 1 his computer was broken「他的電腦壞了」。calendar、towel、candle 都不會「壞掉」成這個樣子。
+> 2 the computer was fine「那台電腦好得很」。calendar、chore、candle 都不是這句在說的機器。
+> 3 the Internet is simply not reliable「網路就是不可靠」。email、message、chore 都不是阿公在抱怨的那個整體。
+> 4 next to his cellphone charger「放在他手機充電器旁邊」。calendar、towel、candle 都沒有充電器。
+> 5 sent me a thank-you email「寄給我一封感謝的電子郵件」。envelope、chore、candle 都不是用那台機器寄出來的東西。
++ cheerful = 歡快的
++ referee = 裁判
++ reliable = 可靠的
++ plug = 插頭
++ charger = 充電器
+= 我阿公早上七點打電話給我，說他的電腦壞了。我問它在做什麼。什麼都沒做，他說，那就是問題。我問螢幕是不是黑的。完全黑，他說，像一面牆。我問前面那顆小燈有沒有亮。沒有小燈，他說，這台機器七歲了，從來沒有小燈。我騎車過去。那台電腦好得很。清潔人員星期二移動了桌子，電線從牆上鬆脫了大約兩公分。我把它推回去。機器用它七年來一直發出的同一個歡快聲音開機了，而我阿公看著它，用他講裁判時的那個語氣說，網路就是不可靠。我說網路跟這件事完全沒關係。他說他們都是這麼講。然後他泡了茶，叫我把我做的事寫下來，以免再發生，所以我在一張紙上寫了「把插頭推進去」，他把它放在手機充電器旁邊的架子上，而那個充電器也沒插上，這件事我決定不要提。那天下午他寄給我一封感謝的電子郵件，用的是同一台機器。
+
+## 傳錯群組
+Everybody has one of these and most people have two. Mine happened in April. We have a group for the class and a group for four of us, and the four of us had spent twenty minutes deciding that a certain teacher's new haircut looked like a helmet. I typed the summary of our conclusions, pressed send, and watched it land in the group with the teacher in it. There is a feeling in the first second that is purely physical, somewhere between falling and being underwater. I did the three things nobody should do: I deleted the [[message|chore|towel|candle]], which tells everybody that something has been deleted, then I typed an explanation, then I turned the [[cellphone|calendar|candle|chore]] off, as if that would stop the [[Internet|email|computer|chore]]. Two minutes later the teacher wrote a single line under the gap: she agreed about the helmet, and she had chosen it herself at a place near the station that she did not recommend. The class went quiet in the way a class goes quiet when an adult is funnier than you. Then she sent the homework for Friday, as if nothing had happened, which was somehow the most frightening part. I now hold my [[cellphone|calendar|towel|candle]] with two hands when I send anything, and I check the name at the top of the [[computer|calendar|chore|candle]] twice. Everybody says this and nobody does it.
+> 1 I deleted the message「我把那則訊息刪掉」。chore、towel、candle 都不會留在群組裡。
+> 2 I turned the cellphone off「我把手機關掉」。calendar、candle、chore 都不能關機。
+> 3 as if that would stop the Internet「好像那樣就能讓網路停下來」。email、computer、chore 都不是「關掉手機就能停住」的笑點對象。
+> 4 I hold my cellphone with two hands「我用兩隻手拿手機」。calendar、towel、candle 都不是傳訊息用的東西。
+> 5 check the name at the top of the computer「檢查電腦上面那個名字」，指聊天室的名稱。calendar、chore、candle 都不會顯示群組名稱。
++ summary = 總結
++ conclusion = 結論
++ helmet = 安全帽
++ recommend = 推薦
++ frightening = 可怕的
+= 每個人都有一次這種事，大部分人有兩次。我的發生在四月。我們有一個班級群組，和一個我們四個人的群組，而我們四個人花了二十分鐘決定某位老師的新髮型看起來像安全帽。我把我們的結論總結打出來，按下傳送，然後看著它落進有那位老師在的群組裡。第一秒鐘的那種感覺純粹是生理的，介於墜落和在水下之間。我做了三件沒有人應該做的事：我把那則訊息刪掉，而那會告訴所有人有東西被刪了；接著我打了一段解釋；然後我把手機關掉，好像那樣就能讓網路停下來。兩分鐘後，老師在那個空白下面寫了一行：她同意那像安全帽，而且那是她自己在車站附近一家店選的，她不推薦那家店。全班安靜下來，用的是「大人比你好笑」時那種安靜。然後她傳了週五的作業，好像什麼都沒發生，而那不知為何是最可怕的部分。我現在傳任何東西都用兩隻手拿手機，而且會檢查電腦上面那個名字兩次。每個人都這麼說，而沒有人真的做。
+
+## 抽屜裡那支舊手機
+In the third drawer of the cabinet there is a [[cellphone|calendar|towel|candle]] from 2017 with a cracked corner. It has not been charged for four years. Last Sunday my mother wanted a photograph of my grandmother for an album, and we were fairly sure the only copy was on that phone, so we found a charger that fitted, which took a surprisingly long time, and plugged it in. It took forty minutes to show anything. Then the screen lit up with a hundred and six notifications from 2021, all of them useless, and under them eleven hundred photographs. We sat on the floor for two hours. There is a strange thing about an old phone that nobody warns you about: it is not organised like an album, it is organised like a day. You do not find the picture you came for; you find the eight blurred ones taken a second before it, the screenshot of a bus timetable, the photograph of a page of notes that somebody needed at nine o'clock one morning, and a [[message|chore|towel|candle]] thread you have completely forgotten. We did find the photograph. We also found a thirty-second video nobody knew existed, of my grandmother complaining about the price of fish. My mother copied everything onto the [[computer|calendar|chore|candle]] twice and then, not trusting a [[computer|calendar|towel|candle]], sent the best twelve to herself by [[email|envelope|chore|candle]] as well.
+> 1 a cellphone from 2017 with a cracked corner「一支 2017 年的手機，角落裂了」。calendar、towel、candle 都不會被充電使用。
+> 2 a message thread you have completely forgotten「一段你完全忘記的訊息對話」。chore、towel、candle 都不會形成對話。
+> 3 copied everything onto the computer twice「把所有東西複製到電腦上兩次」。calendar、chore、candle 都不能存檔案。
+> 4 not trusting a computer「不信任電腦」。calendar、towel、candle 都不是她不敢完全依賴的那樣東西。
+> 5 sent the best twelve to herself by email「用電子郵件把最好的十二張寄給自己」。envelope、chore、candle 都不是寄數位照片的方式。
++ cabinet = 櫥櫃
++ cracked = 裂開的
++ notification = 通知
++ blurred = 模糊的
++ thread = 對話串
+= 櫥櫃第三個抽屜裡有一支 2017 年的手機，角落裂了。它已經四年沒充過電。上個星期天，我媽想要一張阿嬤的照片放進相簿，而我們相當確定唯一一份就在那支手機裡，所以我們找了一個插得進去的充電器，這件事花的時間出乎意料地久，然後插上。它花了四十分鐘才顯示任何東西。接著螢幕亮起來，跳出 2021 年的一百零六則通知，全都沒有用，而在它們底下是一千一百張照片。我們在地板上坐了兩個小時。舊手機有一件沒有人事先警告你的怪事：它不是按相簿整理的，它是按「一天」整理的。你不會找到你本來要的那張照片；你會找到它前一秒拍的八張模糊的、一張公車時刻表的截圖、某個早上九點有人急著要的筆記頁拍照，還有一段你完全忘記的訊息對話。我們真的找到了那張照片。我們也找到一段沒有人知道存在的三十秒影片，阿嬤在裡面抱怨魚的價錢。我媽把所有東西複製到電腦上兩次，然後因為不信任電腦，又用電子郵件把最好的十二張寄給自己。
+
+## 網路斷掉的那三天
+When the cable broke, our island had three days on a connection built for emergencies. Nobody had planned for how that would feel. Pages did not fail; they arrived, slowly, in the order they were asked for, which is worse, because you keep waiting instead of giving up. A video would not play at all. A [[message|chore|towel|candle]] went through in about a second, which turned out to be the only thing anybody actually needed. By the second morning the whole island had worked out the same set of rules without discussing them: text, not pictures; ask once, not three times; and if it is long, walk. My father, who runs a small shop, took card payments the whole time because banks and hospitals were given the bandwidth first, and he said the quiet was the strangest part, not the slowness. The strangest part for me was my own hand. It kept reaching for the [[cellphone|calendar|towel|candle]] every few minutes to check something that could not be checked. On the third evening the repair ship finished and everything came back at once, and within an hour I had watched four videos I did not choose and could not now describe. I am not going to pretend the three days improved me. But I did learn what my [[computer|calendar|candle|chore]] is for, and that an [[Internet|email|message|chore]] you cannot use is a very good teacher about the one you can, and that a [[cellphone|calendar|chore|towel]] is mostly a habit with a screen.
+> 1 a message went through in about a second「訊息大約一秒就通了」。chore、towel、candle 都不會在網路上傳送。
+> 2 reaching for the cellphone every few minutes「每隔幾分鐘就伸手去拿手機」。calendar、towel、candle 都不是這種反射動作的對象。
+> 3 what my computer is for「我的電腦是用來做什麼的」。calendar、candle、chore 都不是這句在反省的工具。
+> 4 an Internet you cannot use「一個你用不了的網路」。email、message、chore 都太小，接不上整個系統。
+> 5 a cellphone is mostly a habit with a screen「手機大半是一個帶著螢幕的習慣」。calendar、chore、towel 都不是帶螢幕的東西。
++ emergency = 緊急狀況
++ bandwidth = 頻寬
++ reach for = 伸手去拿
++ repair = 修復
++ habit = 習慣
+= 電纜斷掉的時候，我們這座島有三天是靠一條為緊急狀況建的連線在運作。沒有人事先想過那會是什麼感覺。網頁不是打不開；它們會到，慢慢地，按照被要求的順序到，而這更糟，因為你會一直等，而不是放棄。影片根本不會播。一則訊息大約一秒就通了，而那結果是唯一真正有人需要的東西。到第二天早上，全島都在沒有討論的情況下得出同一套規則：傳文字，不傳圖片；問一次，不要問三次；如果很長，就走過去。我爸開一家小店，這段時間一直能收卡，因為銀行和醫院優先分到頻寬，而他說最奇怪的部分是那份安靜，不是慢。對我來說最奇怪的部分是我自己的手。它每隔幾分鐘就伸去拿手機，去查一件查不了的事。第三天傍晚，修復船完工，所有東西一次回來，而一小時內我就看了四段我沒有選、現在也描述不出來的影片。我不打算假裝那三天讓我變好了。但我確實學到我的電腦是用來做什麼的，學到一個你用不了的網路，是關於那個你用得了的網路的好老師，也學到手機大半是一個帶著螢幕的習慣。

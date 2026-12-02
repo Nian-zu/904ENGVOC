@@ -819,3 +819,21 @@ D68-23 韓服的季節問候：https://www.koreajoongangdaily.com/lifestyle/hanb
 D68-24 十二月三十一日的那個節目：https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon；https://www.koreaherald.com/article/10640396
 D68-25 那一年的跨年節目延後播出：https://www.allkpop.com/article/2025/01/2024-mbc-gayo-daejejeon-to-air-during-the-lunar-new-year-holidays；https://www.koreaherald.com/article/10640396
 D68-26 三家電視台的年末：https://www.koreaherald.com/article/10640396；https://koreajoongangdaily.joins.com/2023/12/19/entertainment/kpop/korea-kpop-yearend/20231219182143776.html
+D67-01 兩條海纜同時斷掉的那個早上：https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan；https://www.bnext.com.tw/article/82110/submarine-communication-cables-taiwan
+D67-02 勾斷電纜的那艘漁船：https://udn.com/news/story/7321/9646363；https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan
+D67-03 禁令上路那一天：https://www.npr.org/2025/12/10/nx-s1-5639694/social-media-ban-children-australia；https://www.aljazeera.com/news/2025/12/9/australias-social-media-ban-for-young-people-takes-effect
+D67-04 畫上鬍子的那些孩子：https://www.npr.org/2025/12/10/nx-s1-5639694/social-media-ban-children-australia；https://www.outlookindia.com/international/australias-nationwide-ban-on-social-media-for-under-16s-takes-effect
+D67-05 五十萬個帳號：https://gulfnews.com/world/oceania/australia-social-media-ban-for-under-16-kicks-in-millions-of-kids-locked-out-1.500374715；https://www.bloomberg.com/news/articles/2025-12-09/world-watches-first-teen-social-media-ban-kick-off-in-australia
+D67-06 丹麥也在看：https://abc7news.com/post/australias-social-media-ban-kids-16-goes-effect/18269742/；https://goodmorningamerica.com/family/story/australias-social-media-ban-kids-16-effect-128243002
+D67-07 第一封信寄給自己：https://en.wikipedia.org/wiki/Ray_Tomlinson；https://www.npr.org/2016/03/06/469428062/ray-tomlinson-inventor-of-modern-email-has-died
+D67-08 那個沒人在用的符號：https://www.npr.org/2016/03/06/469428062/ray-tomlinson-inventor-of-modern-email-has-died；https://en.wikipedia.org/wiki/Ray_Tomlinson
+D67-09 打給對手的那通電話：https://www.britannica.com/biography/Martin-Cooper；https://spectrum.ieee.org/first-portable-telephone-call-made-40-years-ago-today
+D67-13 好球帶變成一個長方形：https://www.mlb.com/press-release/press-release-mlb-announces-abs-challenge-system-coming-to-the-major-leagues-beginning-in-the-2026-season；https://www.npr.org/2025/09/23/nx-s1-5551259/mlb-will-allow-players-to-challenge-balls-and-strikes-starting-in-2026
+D67-14 球場邊沒有人站著了：https://www.atptour.com/en/news/electronic-line-calling-release-april-2023；https://www.espn.com/tennis/story/_/id/36312616/atp-dropping-line-judges-use-all-electronic-calls-2025
+D67-15 不用手畫的那條線：https://www.premierleague.com/news/4273447；https://www.espn.com/soccer/story/_/id/44038727/
+D67-18 從五分鐘到三十秒：https://www.espn.com/soccer/story/_/id/44038727/；https://www.premierleague.com/en/news/4256036
+D67-19 第一次打對關鍵字（台灣同婚 2019 合法）：https://www.bbc.com/zhongwen/trad/chinese-news-48303614；https://www.cna.com.tw/news/firstnews/201905170119.aspx
+D67-22 四千五百韓元的訊息：https://www.koreatimes.co.kr/entertainment/k-pop/20240302/rise-of-k-pop-fan-platforms-facilitates-fan-idol-communication-sparks-debate-on-authenticity；https://www.koreajoongangdaily.com/entertainment/private-messaging-service-weverse-dm-unveiled-for-kpop-fans/11535318
+D67-23 留言區為什麼關掉了：https://www.scmp.com/lifestyle/k-pop/artists-celebrities/article/3152843/k-pop-labels-take-legal-action-against-internet；https://www.koreatimes.co.kr/entertainment/k-pop/20230826/celebrities-wrestle-with-online-trolls
+D67-24 狗臉與小狗臉：https://www.koreatimes.co.kr/entertainment/k-pop/20250131/cyberbullying-of-k-pop-idols-prevalent-on-weverse；https://www.koreaherald.com/article/10661023
+D67-26 一億一千三百萬次下載：https://www.scmp.com/lifestyle/k-pop/article/3254116/talking-k-pop-idols-bts-enhypen-and-other-groups-fan-platforms-good-thing-how-dear-u-bubble-and；https://www.koreatimes.co.kr/entertainment/k-pop/20240302/rise-of-k-pop-fan-platforms-facilitates-fan-idol-communication-sparks-debate-on-authenticity
