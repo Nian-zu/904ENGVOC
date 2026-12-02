@@ -847,3 +847,9 @@ D66-07 每週十一個小時：https://www.mohw.gov.tw/cp-16-79374-1.html；http
 D66-14 體操場邊的第二雙眼睛：https://www.technologyreview.com/2024/01/16/1086498/ai-gymnastics-judging-jss-world-championships-antwerp-paris-olympics/；https://developer.nvidia.com/blog/ai-system-used-at-gymnastics-world-championships-helps-judges-with-scoring
 D66-15 完美的十分其實不完美：https://www.technologyreview.com/2024/01/16/1086498/ai-gymnastics-judging-jss-world-championships-antwerp-paris-olympics/；https://www.govtech.com/artificial-intelligence/how-artificial-intelligence-is-changing-gymnastics-judging
 D66-23 不存在的那個團：https://www.koreatimes.co.kr/entertainment/k-pop/20240302/rise-of-k-pop-fan-platforms-facilitates-fan-idol-communication-sparks-debate-on-authenticity；https://www.scmp.com/lifestyle/k-pop/article/3254116/talking-k-pop-idols-bts-enhypen-and-other-groups-fan-platforms-good-thing-how-dear-u-bubble-and
+D65-01 最後一份報紙：https://www.cna.com.tw/news/firstnews/202105145016.aspx；https://www.gvm.com.tw/article/79550
+D65-02 三百二十六個人：https://www.storm.mg/article/3678184；https://www.taiwannews.com.tw/zh/news/4203526
+D65-03 一百萬份：https://www.bnext.com.tw/article/62868/appledaily-cease-issuance；https://news.pts.org.tw/article/597837
+D65-04 停電的時候誰還在說話：https://www.itu.int/hub/2020/05/the-value-of-broadcast-radio-in-an-emergency/；https://xperi.com/blog/when-fires-spread-the-ground-shakes-and-floods-come-rely-on-radio/
+D65-05 七十二小時內上線：https://www.itu.int/hub/2020/05/the-value-of-broadcast-radio-in-an-emergency/；https://www.computerworld.com/article/1539323/communication-key-to-post-disaster-survival.html
+D65-06 連網站也熄燈了：https://news.pts.org.tw/article/597837；https://www.cw.com.tw/article/5115045
