@@ -853,3 +853,12 @@ D65-03 一百萬份：https://www.bnext.com.tw/article/62868/appledaily-cease-is
 D65-04 停電的時候誰還在說話：https://www.itu.int/hub/2020/05/the-value-of-broadcast-radio-in-an-emergency/；https://xperi.com/blog/when-fires-spread-the-ground-shakes-and-floods-come-rely-on-radio/
 D65-05 七十二小時內上線：https://www.itu.int/hub/2020/05/the-value-of-broadcast-radio-in-an-emergency/；https://www.computerworld.com/article/1539323/communication-key-to-post-disaster-survival.html
 D65-06 連網站也熄燈了：https://news.pts.org.tw/article/597837；https://www.cw.com.tw/article/5115045
+D64-01 一百九十個國家怎麼吵：https://news.un.org/en/story/2025/11/1166433；https://www.carbonbrief.org/cop30-key-outcomes-agreed-at-the-un-climate-talks-in-belem/
+D64-02 最後的文件裡沒有那個詞：https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/112425-cop30-delivers-deal-on-adaptation-finance-but-consensus-on-fossil-fuels-fails；https://www.goodmorningamerica.com/news/story/cop30-delegates-agree-minute-deal-falls-short-expectations-127785289
+D64-03 八萬三千件申訴：https://www.ey.gov.tw/Page/F7408A6FCA4B0A8A/e428dd0a-9b96-4422-a4f1-d67b803d83dd；https://www.ey.gov.tw/Page/F7408A6FCA4B0A8A/788b28a3-dbbc-4e7d-be8f-0e213152c4cd
+D64-04 AI 讓抱怨變容易了：https://www.storm.mg/article/11121387；https://today.line.me/tw/v3/article/PG3orMl
+D64-05 貝倫街頭的那一天：https://www.business-standard.com/world-news/cop30-wrap-6-major-takeaways-from-global-climate-negotiations-2025-125112300061_1.html；https://www.c2es.org/?p=24046
+D64-06 健身房關門的那一週：https://www.ey.gov.tw/Page/F7408A6FCA4B0A8A/e428dd0a-9b96-4422-a4f1-d67b803d83dd；https://www.ey.gov.tw/Page/F7408A6FCA4B0A8A/f8dcacef-1301-47b7-85ea-e56e9175478e
+D64-07 道歉的六個元素：https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/；https://www.psychologicalscience.org/news/minds-business/effective-apologies-include-six-elements.html
+D64-08 最沒用的那一句話：https://www.sciencedaily.com/releases/2016/04/160412091111.htm；https://www.pon.harvard.edu/daily/conflict-resolution/the-right-way-to-say-im-sorry-nb/
+D64-09 寫一封信去謝一個人：https://ggia.berkeley.edu/practice/gratitude_letter；https://penntoday.upenn.edu/penn-in-the-news/successful-people-say-thank-you-mental-benefits-giving-thanks
