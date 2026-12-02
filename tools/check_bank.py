@@ -71,6 +71,7 @@ for base, forms in {
 def known(w):
     w = w.lower()
     if w in vocab or IRR.get(w) in vocab: return True
+    if w + 's' in vocab or w + 'es' in vocab: return True  # 單字表收複數（fireworks），答案用單數
     for suf in ('s', 'es', 'ed', 'd', 'ing', 'er', 'est', 'ly'):
         if w.endswith(suf) and (w[:-len(suf)] in vocab or w[:-len(suf)] + 'e' in vocab): return True
     if w.endswith('ied') and w[:-3] + 'y' in vocab: return True

@@ -813,3 +813,9 @@ D69-14 節禮日的足球：https://www.premierleague.com/news；https://www.bbc
 D69-19 二月十四日登記結婚：https://www.amnesty.org/en/latest/news/2019/05/taiwan-same-sex-marriage-law/；https://focustaiwan.tw/society/201905240012
 D69-24 那一年，偶像取消了萬聖節：https://www.koreaherald.com/view.php?ud=20221031000623；https://www.soompi.com/article/1552831wpp/
 D69-25 二月十四日與三月十四日：https://www.koreatimes.co.kr/southkorea/society/20230314/white-day；https://www.koreaherald.com/
+D68-20 紅龍為什麼在球衣上：https://de.uefa.com/uefaeuro/history/news/0268-12219cce4a75-00dfa3b36740-1000--what-are-the-euro-2020-teams-nicknames；https://en.wikipedia.org/wiki/Welsh_Dragon；https://www.goal.com/en-my/news/why-are-wrexham-called-red-dragons/bltbac4c4d69e998759
+D68-21 第二個紅包（台灣同婚 2019 合法）：https://www.bbc.com/zhongwen/trad/chinese-news-48303614；https://www.cna.com.tw/news/firstnews/201905170119.aspx
+D68-23 韓服的季節問候：https://www.koreajoongangdaily.com/lifestyle/hanbok-for-the-holidays-the-changing-trends-of-traditional-dress-in-kpop/12879188；https://www.soompi.com/article/1301644wpp/k-pop-idols-send-fans-their-2019-lunar-new-years-greetings
+D68-24 十二月三十一日的那個節目：https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon；https://www.koreaherald.com/article/10640396
+D68-25 那一年的跨年節目延後播出：https://www.allkpop.com/article/2025/01/2024-mbc-gayo-daejejeon-to-air-during-the-lunar-new-year-holidays；https://www.koreaherald.com/article/10640396
+D68-26 三家電視台的年末：https://www.koreaherald.com/article/10640396；https://koreajoongangdaily.joins.com/2023/12/19/entertainment/kpop/korea-kpop-yearend/20231219182143776.html

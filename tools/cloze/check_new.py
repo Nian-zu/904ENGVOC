@@ -17,6 +17,8 @@ def forms(w):
     s = {w, w + 's', w + 'es', w + 'ed', w + 'ing'}
     if w.endswith('e'): s |= {w + 'd', w[:-1] + 'ing'}
     if w.endswith('y'): s |= {w[:-1] + 'ies', w[:-1] + 'ied'}
+    if w.endswith('es'): s.add(w[:-2])
+    if w.endswith('s'): s.add(w[:-1])
     return s
 
 def parse(path):
@@ -25,7 +27,7 @@ def parse(path):
     for ch in re.split(r'^## ', open(path, encoding='utf-8').read(), flags=re.M)[1:]:
         ls = ch.split('\n')
         body = '\n'.join(l for l in ls[1:] if l and l[0] not in '>+=')
-        out.append(dict(unit=unit, title=ls[0].strip(), body=body,
+        out.append(dict(unit=unit, title=ls[0].strip(), body=body, raw=ls,
                         opts=[o.split('|') for o in re.findall(r'\[\[([^\]]+)\]\]', body)]))
     return out
 
@@ -56,6 +58,11 @@ for unit, ps in newp.items():
         if len(ans) != 5: E.append(f'{tag} 有 {len(ans)} 格（要 5 格）')
         n = sum(1 for a in ans if a.lower() in uw)
         if n < 3: E.append(f'{tag} 只有 {n} 格是這回的單字（要至少 3 格）')
+        ex = [l for l in p['raw'] if l.startswith('> ')]
+        if len(ex) != 5: E.append(f'{tag} 有 {len(ex)} 條說明（要 5 條）')
+        for l in ex:
+            if any(k in l for k in ('見上', '本篇第', '本篇空格', '見上面')):
+                E.append(f'{tag} 有一條說明是填充字句，沒有真的解釋：{l[:30]}')
     ts = Counter(p['title'] for p in ps)
     for t, c in ts.items():
         if c > 1: E.append(f'{unit} 標題重複 {c} 次：{t}')
