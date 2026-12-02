@@ -837,3 +837,13 @@ D67-22 四千五百韓元的訊息：https://www.koreatimes.co.kr/entertainment/
 D67-23 留言區為什麼關掉了：https://www.scmp.com/lifestyle/k-pop/artists-celebrities/article/3152843/k-pop-labels-take-legal-action-against-internet；https://www.koreatimes.co.kr/entertainment/k-pop/20230826/celebrities-wrestle-with-online-trolls
 D67-24 狗臉與小狗臉：https://www.koreatimes.co.kr/entertainment/k-pop/20250131/cyberbullying-of-k-pop-idols-prevalent-on-weverse；https://www.koreaherald.com/article/10661023
 D67-26 一億一千三百萬次下載：https://www.scmp.com/lifestyle/k-pop/article/3254116/talking-k-pop-idols-bts-enhypen-and-other-groups-fan-platforms-good-thing-how-dear-u-bubble-and；https://www.koreatimes.co.kr/entertainment/k-pop/20240302/rise-of-k-pop-fan-platforms-facilitates-fan-idol-communication-sparks-debate-on-authenticity
+D66-01 跑完半程馬拉松的機器人：https://english.beijing.gov.cn/latest/news/202504/t20250421_4070140.html；https://www.chinadaily.com.cn/a/202504/21/WS68057e9fa3104d9fd38207c2.html
+D66-02 二十台裡面只有六台跑完：https://asianews.network/beijings-robot-half-marathon-puts-innovations-to-the-test/；https://news.rthk.hk/rthk/en/component/k2/1801039-20250419.htm
+D66-03 那段看起來完全是真的影片：https://cacm.acm.org/news/is-it-real-or-is-it-ai；https://www.thestar.com.my/tech/tech-news/2025/12/09/ai-videos-have-flooded-social-media-no-one-was-ready
+D66-04 浮水印被拿掉了：https://www.axios.com/2025/10/12/spot-a-sora-fake；https://www.thestar.com.my/tech/tech-news/2025/12/09/ai-videos-have-flooded-social-media-no-one-was-ready
+D66-05 連機器都認不出機器：https://the-decoder.com/chatgpt-fails-to-spot-92-of-fake-videos-made-by-openais-own-sora-tool/；https://www.axios.com/2025/10/12/spot-a-sora-fake
+D66-06 國三的那個數字：https://www.mohw.gov.tw/cp-16-41061-1.html；https://www.mohw.gov.tw/cp-16-79374-1.html
+D66-07 每週十一個小時：https://www.mohw.gov.tw/cp-16-79374-1.html；https://www.mohw.gov.tw/cp-16-41061-1.html
+D66-14 體操場邊的第二雙眼睛：https://www.technologyreview.com/2024/01/16/1086498/ai-gymnastics-judging-jss-world-championships-antwerp-paris-olympics/；https://developer.nvidia.com/blog/ai-system-used-at-gymnastics-world-championships-helps-judges-with-scoring
+D66-15 完美的十分其實不完美：https://www.technologyreview.com/2024/01/16/1086498/ai-gymnastics-judging-jss-world-championships-antwerp-paris-olympics/；https://www.govtech.com/artificial-intelligence/how-artificial-intelligence-is-changing-gymnastics-judging
+D66-23 不存在的那個團：https://www.koreatimes.co.kr/entertainment/k-pop/20240302/rise-of-k-pop-fan-platforms-facilitates-fan-idol-communication-sparks-debate-on-authenticity；https://www.scmp.com/lifestyle/k-pop/article/3254116/talking-k-pop-idols-bts-enhypen-and-other-groups-fan-platforms-good-thing-how-dear-u-bubble-and

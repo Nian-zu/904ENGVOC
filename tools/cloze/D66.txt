@@ -1,0 +1,419 @@
+## 跑完半程馬拉松的機器人
+On April 19, 2025, in the Yizhuang district of Beijing, twenty humanoid machines lined up beside thousands of human runners for a half marathon. The humans and the machines followed the same 21.0975-kilometre course on separate tracks. The winning [[robot|website|screen|video]] was called Tiangong Ultra, 1.8 metres tall and 55 kilograms, built by a Beijing research centre, and it finished in two hours, forty minutes and forty-two seconds. The man who won the human race took one hour and two minutes, so nobody is pretending this was close. Engineers ran alongside their machines the whole way, which is the detail everyone who watched the [[video|website|screen|robot]] remembers. Some robots stumbled. Some needed their batteries changed. One of the organisers said afterwards that his machine crossed the line about thirty minutes earlier than they had expected, and that the hard parts were turns and speed bumps rather than distance. The centre's chief engineer said the winner was helped by long legs and by software that copies the way a human paces a marathon. Within a day the race was on every news [[website|robot|screen|video]] in the world, usually with the same joke about the machines coming for our jobs. The honest version is less dramatic. What was being tested was not speed. It was whether a machine can keep its balance for two hours [[online|outdoors|upstairs|downtown]], in real streets, without falling over. Getting up again afterwards is still not a solved problem for any [[robot|screen|website|video]] in the world.
+> 1 the winning robot was called Tiangong Ultra「贏的那台機器人叫天工 Ultra」。website、screen、video 都不會參加比賽。
+> 2 everyone who watched the video remembers「每個看過那段影片的人都記得」。website、screen、robot 都不是「被觀看」的那段內容。
+> 3 on every news website in the world「出現在全世界每個新聞網站上」。robot、screen、video 都不是新聞刊登的地方。
+> 4 keep its balance for two hours outdoors「在戶外維持兩小時的平衡」。online、upstairs、downtown 都不是這段路線所在的環境。
+> 5 not a solved problem for any robot「對世界上任何機器人來說都還不是已解決的問題」。screen、website、video 都不會跌倒，也不需要站起來。
++ humanoid = 人形的
++ stumble = 絆倒
++ speed bump = 減速丘
++ pace = 配速
++ balance = 平衡
+= 2025 年 4 月 19 日，在北京亦莊，二十台人形機器與數千名人類跑者一起站上半程馬拉松的起點。人和機器走同一條 21.0975 公里的路線，但在不同的跑道上。贏的那台機器人叫天工 Ultra，身高 1.8 公尺、重 55 公斤，由北京一個研究中心製造，完成時間是兩小時四十分四十二秒。人類組冠軍跑了一小時零二分，所以沒有人在假裝這場比賽很接近。工程師全程跟著自己的機器跑，而那是每個看過那段影片的人都記得的細節。有些機器人絆倒了。有些需要換電池。一位主辦者事後說，他的機器比預期早了大約三十分鐘過線，而困難的部分是轉彎和減速丘，不是距離。該中心的總工程師說，冠軍的優勢來自長腿，以及一套模仿人類跑馬拉松配速方式的軟體。一天之內，這場比賽出現在全世界每個新聞網站上，通常還配上同一個「機器要來搶我們工作了」的玩笑。誠實的版本比較不戲劇化。被測試的不是速度，而是一台機器能不能在戶外、在真實的街道上，維持兩小時的平衡而不倒下。至於跌倒之後自己站起來，對世界上任何機器人來說都還不是已經解決的問題。
+
+## 二十台裡面只有六台跑完
+The number worth remembering from that race is not the winning time. Of the twenty machines that started, six finished. The rest stopped: overheating, flat batteries, a fall that could not be recovered from, a part that came loose. Anyone who has watched a school sports day knows that finishing is the real test, and for a walking [[robot|website|screen|video]] the test is brutal, because every single step is a controlled fall that has to be caught. A human child learns this over about two years and then forgets having learned it. A machine has to be told, in numbers, several hundred times a second. Watch the [[video|website|robot|screen]] slowly and you can see it: the ankle moves before the foot lands, because the machine has already calculated where it is about to be. Turns were harder than straight lines. Speed bumps were harder than turns. The teams that failed posted their failures [[online|upstairs|downtown|indoors]] anyway, with the times and the reasons, which is how this field moves: everybody's crash is everybody else's data. A coach I know watched the whole thing on his classroom [[screen|robot|website|video]] and said the part that impressed him was not the winner. It was the engineers jogging beside their own machines for two hours and forty minutes, carrying spare batteries, like parents at a first race. He played that part of the [[video|robot|website|screen]] twice for us.
+> 1 for a walking robot the test is brutal「對一台會走路的機器人來說，這個考驗很殘酷」。website、screen、video 都不會走路。
+> 2 watch the video slowly「把影片放慢看」。website、robot、screen 都不是可以放慢播放的內容。
+> 3 posted their failures online「把自己的失敗貼到網路上」。upstairs、downtown、indoors 都不是貼文發布的地方。
+> 4 on his classroom screen「在他教室的螢幕上」。robot、website、video 都不是用來投影觀看的那樣東西。
+> 5 played that part of the video twice「把影片的那一段播了兩次」。robot、website、screen 都不是「被播放」的內容。
++ overheat = 過熱
++ come loose = 鬆脫
++ brutal = 殘酷的
++ ankle = 腳踝
++ spare = 備用的
+= 那場比賽真正值得記住的數字不是冠軍時間。二十台出發的機器裡，六台完賽。其餘都停了下來：過熱、電池耗盡、一次無法復原的跌倒、一個鬆脫的零件。任何看過學校運動會的人都知道，「跑完」才是真正的考驗，而對一台會走路的機器人來說，這個考驗很殘酷，因為每一步其實都是一次被接住的、受控制的跌倒。人類小孩花大約兩年學會這件事，然後就忘了自己學過。一台機器必須被告知，用數字，每秒好幾百次。把影片放慢看，你就看得出來：腳踝在腳落地之前就動了，因為機器已經算出它接下來會在哪裡。轉彎比直線難。減速丘比轉彎難。失敗的隊伍還是把自己的失敗貼到網路上，附上時間和原因，而這個領域就是這樣前進的：每個人的墜落都是其他所有人的資料。我認識的一位教練在他教室的螢幕上看完了整場，他說讓他佩服的不是冠軍，而是那些在自己的機器旁邊慢跑了兩小時四十分、手上還拿著備用電池的工程師，像第一次陪孩子比賽的家長。他把影片的那一段播了兩次給我們看。
+
+## 那段看起來完全是真的影片
+In October 2025 a clip went round showing a woman being interviewed by a television reporter. The reporter was not real. The woman was not real. The interview never happened; the whole thing came out of an AI [[video|robot|website|screen]] generator in a few seconds. It had a watermark saying so, and the person who made it said openly that it was generated, and it still spread for days among accounts that discussed it as though it were news. Tools like this crossed a line in 2025. One company's model was announced in May; a month later a single director used it to make a television advertisement in three days for about four hundred dollars of credits. An expert who studies manipulated media guessed that about nine people in ten would not spot the best of these clips on a first watch. What is new is not the look; it is the behaviour. Real footage filmed on a phone has rough edges, and the [[robot|screen|website|video]] side of this now copies the rough edges too. The old advice, look for six fingers, has quietly stopped working. The new advice is duller and better: before you believe a clip you found [[online|upstairs|indoors|downtown]], find out who filmed it. Not what it shows. Who filmed it, and whether any news [[website|robot|screen|video]] that you can name says the same thing. That takes about forty seconds on a [[screen|robot|website|video]], and almost nobody does it.
+> 1 came out of an AI video generator「是 AI 影片生成器做出來的」。robot、website、screen 都不是用來生成影片的那個東西。
+> 2 the robot side of this now copies the rough edges「機器那一邊現在也會模仿粗糙的痕跡」。screen、website、video 都接不上「機器也學會了」這個對照。
+> 3 a clip you found online「你在網路上看到的一段影片」。upstairs、indoors、downtown 都不是找到影片的地方。
+> 4 any news website that you can name「你叫得出名字的新聞網站」。robot、screen、video 都不是你會「叫得出名字」的媒體。
+> 5 takes about forty seconds on a screen「在螢幕上大約花四十秒」。robot、website、video 都不是你動手操作的那個介面。
++ clip = 短片
++ watermark = 浮水印
++ generate = 生成
++ footage = 影片素材
++ rough edges = 粗糙的痕跡
+= 2025 年 10 月，一段短片傳開來，裡面是一位女士正在接受電視記者採訪。那位記者不是真的。那位女士不是真的。那場採訪從來沒有發生；整段東西是 AI 影片生成器在幾秒內做出來的。它上面有浮水印寫著這件事，做它的人也公開說那是生成的，而它還是傳了好幾天，在那些把它當成新聞討論的帳號之間。這類工具在 2025 年跨過了一條線。某家公司的模型在五月發表；一個月後，一位導演用它在三天內做出一支電視廣告，花掉大約四百美元的額度。一位研究被操弄媒體的專家估計，大約十個人裡有九個，第一次看不會看出最好的那幾段。新的不是外觀，是行為。用手機拍的真實素材會有粗糙的痕跡，而機器那一邊現在也會模仿那些粗糙的痕跡。「看看有沒有六根手指」這個老建議已經悄悄失效了。新的建議比較無聊，但比較好用：在你相信一段你在網路上看到的影片之前，先查出是誰拍的。不是它拍到什麼，是誰拍的，以及你叫得出名字的新聞網站有沒有說同一件事。這件事在螢幕上大約花四十秒，而幾乎沒有人做。
+
+## 浮水印被拿掉了
+When the best-known AI video app launched, the company promised a guardrail: every clip it produced would carry a moving logo in one corner, plus hidden credentials inside the file saying which machine had made it. It was a reasonable idea and it lasted about a week. Tutorials explaining how to remove the mark appeared on every large [[website|robot|screen|video]] where people share tips, and the phrase about finding a way to strip it became a joke in itself. A professional version released through a developer tool produced clips with no mark at all. So the mark is now a weak signal in one direction only: if you see it, the clip is generated; if you do not see it, that tells you nothing. Researchers suggest a smaller trick instead. Look for a blurred patch near an edge of the [[screen|robot|website|online]], the shape of a logo that used to be there, because removing a moving mark usually leaves a smear. Platforms have started to react; one large [[website|robot|screen|video]] tightened its rules on declaring AI content in December 2025. None of this is settled. A clip that is generated, labelled, stripped, re-uploaded and then discussed as real has passed through four hands, and only the first one had any idea what the [[video|robot|screen|website]] actually was. The honest instruction for a reader is to slow down before sharing anything [[online|upstairs|indoors|downtown]].
+> 1 on every large website where people share tips「在每個大型的、人們分享技巧的網站上」。robot、screen、video 都不是分享教學的平台。
+> 2 a blurred patch near an edge of the screen「螢幕邊緣附近一塊模糊的區域」。robot、website、online 都不是畫面本身。
+> 3 one large website tightened its rules「一個大型網站把規則變嚴」。robot、screen、video 都不會訂規則。
+> 4 only the first one had any idea what the video actually was「只有第一個人知道那段影片到底是什麼」。robot、screen、website 都不是被轉傳的那個東西。
+> 5 slow down before sharing anything online「在網路上分享任何東西之前先慢下來」。upstairs、indoors、downtown 都不是分享的地方。
++ guardrail = 防護措施
++ credentials = 憑證、識別資料
++ strip = 去除
++ smear = 污痕
++ declare = 聲明、標示
+= 最有名的那個 AI 影片 app 推出時，公司承諾了一道防護措施：它產出的每一段短片，角落都會有一個會移動的標誌，檔案裡還有隱藏的憑證，說明是哪一台機器做的。那是個合理的想法，而它撐了大約一週。教你怎麼把標誌去掉的教學，出現在每個大型的、人們分享技巧的網站上，而「我找到辦法把它拿掉了」這句話本身就變成了一個玩笑。透過開發者工具推出的專業版，產出的短片根本沒有標誌。所以這個標誌現在只是一個單向的、很弱的訊號：看到它，表示那段是生成的；沒看到，什麼也說明不了。研究者建議改用一個比較小的技巧：注意螢幕邊緣附近一塊模糊的區域，形狀像本來有個標誌在那裡，因為把一個會移動的標誌去掉，通常會留下污痕。平台開始反應了；2025 年 12 月，一個大型網站把標示 AI 內容的規則變嚴。這一切都還沒有定論。一段被生成、被標示、被去除標示、被重新上傳、然後被當成真的來討論的短片，已經過了四手，而只有第一個人知道那段影片到底是什麼。給讀者的誠實建議是：在網路上分享任何東西之前先慢下來。
+
+## 連機器都認不出機器
+A media analysis company ran a test worth knowing about. They made twenty clips with a well-known AI video tool, each one showing something they already knew to be false, and then they asked three leading chatbots a simple question about each: is this real. The chatbots failed most of the time. One of them missed almost all of them. These are the same systems people now ask to check things for them, which is the uncomfortable part: if you paste a clip into a chat window and ask whether it is genuine, you are asking a [[robot|website|screen|video]] to grade its own family. The clips all carried the maker's visible mark, and the checkers still did not use it. There is a second finding in the same study. Free services appeared within weeks of the tool's launch offering to remove that mark, so by the time a clip reaches your [[screen|robot|website|online]] the evidence has often been cleaned off. What actually works is boring and human. Ask where the clip came from. Look for the same event on a news [[website|robot|screen|video]] you have heard of. Check whether anybody was there. Notice that most fakes are built to make you angry in the first two seconds, and that a real [[video|robot|screen|website]] of a real event is usually duller than you want it to be and takes longer to find [[online|upstairs|downtown|indoors]].
+> 1 asking a robot to grade its own family「請一台機器去評判自己的家人」。website、screen、video 都接不上這個比喻。
+> 2 by the time a clip reaches your screen「等那段短片到你螢幕上的時候」。robot、website、online 都不是影片抵達的地方。
+> 3 the same event on a news website you have heard of「在你聽過的新聞網站上找同一件事」。robot、screen、video 都不是你會「聽過名字」的媒體。
+> 4 a real video of a real event「一段真實事件的真實影片」。robot、screen、website 都不是被拍下來的那個東西。
+> 5 takes longer to find online「在網路上要花更久才找到」。upstairs、downtown、indoors 都不是搜尋的地方。
++ chatbot = 聊天機器人
++ genuine = 真的
++ grade = 評分
++ evidence = 證據
++ duller = 比較無趣的
+= 一家媒體分析公司做了一個值得知道的測試。他們用一個知名的 AI 影片工具做了二十段短片，每一段都呈現他們早就知道是假的事情，然後針對每一段問三個主流聊天機器人一個簡單的問題：這是真的嗎。這些聊天機器人大多數時候都答錯。其中一個幾乎全錯。而這些正是人們現在會請它幫自己查證的系統，這就是令人不舒服的部分：如果你把一段短片貼進聊天視窗，問它是不是真的，你等於是在請一台機器去評判自己的家人。那些短片全都帶著製作者的可見標誌，而這些查核者還是沒有用上它。同一份研究還有第二個發現。工具推出後幾週內就出現免費服務，提供把那個標誌去掉，所以等那段短片到你螢幕上的時候，證據常常已經被清乾淨了。真正有用的方法很無聊，而且很人工。問那段短片是哪裡來的。在你聽過的新聞網站上找同一件事。查有沒有人在現場。注意大多數假影片都是設計來讓你在最初兩秒內生氣的，而一段真實事件的真實影片，通常比你希望的更無趣，而且在網路上要花更久才找到。
+
+## 國三的那個數字
+Taiwan has measured its students' eyes for decades, and the numbers are not comfortable reading. In the national survey carried out in 2017, using drops to relax the eye before testing, nine per cent of children in the final year of kindergarten were already short-sighted. By the first year of primary school it was 19.8 per cent. By the sixth year, 70.6 per cent. By the third year of junior high, 89.3 per cent. Severe short sight, above five hundred degrees, reached 10.3 per cent in the sixth year of primary school and 35.7 per cent by the last year of senior high. Those are not numbers about a [[screen|robot|website|video]], strictly speaking; close work of any kind does it, and children spending four hours a week at close-range lessons such as violin were found to worsen faster. But a [[screen|robot|website|online]] is the closest thing most of us look at for the longest time. Health officials put the advice in one code: thirty minutes of near work, ten minutes of rest, and one hundred and twenty minutes outside each day. It is on every poster and every school [[website|robot|screen|video]]. Our class even made a short [[video|robot|website|online]] about it, which we filmed indoors, during a break, sitting down. The hard part is not knowing it. The hard part is that the thing my eyes want is a [[screen|robot|website|video]] eleven centimetres away, and the thing they need is outside.
+> 1 those are not numbers about a screen「嚴格說，那些數字不是關於螢幕的」。robot、website、video 都不是這裡被討論的近距離用眼對象。
+> 2 a screen is the closest thing most of us look at for the longest time「螢幕是我們多數人看最久、看最近的東西」。robot、website、online 都接不上這個比較。
+> 3 on every school website「在每個學校網站上」。robot、screen、video 都不是公告貼在上面的地方。
+> 4 made a short video about it「做了一支關於這件事的短片」。robot、website、online 都不是被拍出來的作品。
+> 5 a screen eleven centimetres away「十一公分外的一個螢幕」。robot、website、video 都不是放在眼前那麼近的那樣東西。
++ short-sighted = 近視的
++ survey = 調查
++ severe = 嚴重的
++ degree = 度（近視度數）
++ near work = 近距離用眼
+= 台灣已經量了幾十年學生的眼睛，而那些數字讀起來並不舒服。在 2017 年進行的全國調查中，用散瞳方式驗光，幼兒園大班就有百分之九的孩子近視。到小學一年級是 19.8%。到小六是 70.6%。到國三是 89.3%。五百度以上的高度近視，在小六達 10.3%，國三 28%，到高三則是 35.7%。嚴格說，那些數字不是關於螢幕的；任何形式的近距離用眼都會造成這件事，而研究發現，每週花四小時上近距離才藝課（例如畫圖或小提琴）的孩子，度數變差得更快。但螢幕是我們多數人看最久、看最近的東西。衛生單位把建議放進一組口訣：近距離用眼三十分鐘、休息十分鐘、每天戶外一百二十分鐘。它貼在每一張海報和每個學校網站上。我們班甚至做了一支關於這件事的短片，而我們是在室內、下課時間、坐著拍的。難的部分不是知道它。難的部分是我的眼睛想要的是十一公分外的一個螢幕，而它們需要的東西在外面。
+
+## 每週十一個小時
+There is one piece of advice about eyesight that has actual numbers behind it, and it is not about equipment. Taiwanese health researchers followed primary school children and found that those who spent eleven hours a week outdoors had roughly half the chance of becoming short-sighted over a year, and gained about twelve fewer degrees if they already were. More than two hundred minutes a week of sunlight produced a similar effect. Daylight is thought to make the retina release a chemical that slows the eye from growing too long, and looking at distant things lets the muscles inside the eye rest. Eleven hours sounds enormous until you divide it: that is ninety minutes a day, or two breaks and a walk home. Schools that emptied their classrooms at break time, rather than letting everyone stay in with a [[screen|robot|website|video]], reported about thirty per cent better control of existing short sight. The research is not an argument for banning anything [[online|indoors|upstairs|downtown]]; the same children still did their homework. It is on the health authority's own [[website|robot|screen|video]], and my form teacher played us a short [[video|robot|website|screen]] about it last September, in a darkened room, which nobody found funny except me. No app and no [[robot|screen|website|video]] can do this part for anybody. Somebody has to open a door, and then the rest of us have to walk through it.
+> 1 letting everyone stay in with a screen「讓大家留在教室裡看螢幕」。robot、website、video 都不是學生下課留在室內盯著的那樣東西。
+> 2 not an argument for banning anything online「不是在主張禁掉網路上的任何東西」。indoors、upstairs、downtown 都不是被禁的對象所在。
+> 3 on the health authority's own website「在衛生主管機關自己的網站上」。robot、screen、video 都不是公布資料的地方。
+> 4 played us a short video about it「播了一支關於這件事的短片給我們看」。robot、website、screen 都不是被播放的內容。
+> 5 no robot can do this part for anybody「沒有機器人能替任何人完成這一部分」，這裡的 robot 泛指機器。screen、website、video 都接不上「替你出門」這個意思。
++ eyesight = 視力
++ retina = 視網膜
++ chemical = 化學物質
++ authority = 主管機關
++ form teacher = 班導師
+= 關於視力，有一個背後真的有數字的建議，而它跟設備無關。台灣的衛生研究者追蹤小學生，發現每週在戶外待十一小時的孩子，一年內近視的機率大約只有一半，而已經近視的，度數少增加約十二度。每週超過兩百分鐘的日照也產生類似的效果。一般認為日光會讓視網膜釋放一種化學物質，減緩眼軸拉長，而看遠的東西則讓眼睛裡的肌肉休息。十一小時聽起來很驚人，直到你把它除開：那是一天九十分鐘，或者兩次下課加一段走路回家。那些下課時間把教室淨空、而不是讓大家留在教室裡看螢幕的學校，回報既有近視的控制效果好了大約三成。這份研究不是在主張禁掉網路上的任何東西；那些孩子的作業照樣要寫。它就在衛生主管機關自己的網站上，而我的班導師去年九月播了一支關於這件事的短片給我們看，在一間拉上窗簾的教室裡，除了我沒有人覺得好笑。這一部分，沒有任何 app、沒有任何機器人能替任何人完成。得有人去開門，然後剩下的我們得走出去。
+
+## 螢幕上其實只有三種顏色
+Hold a magnifying glass against a bright phone [[screen|robot|website|video]] and the picture falls apart. There is no yellow and no pink in there. What you find is stripes of red, green and blue, in tiny groups, and every colour you have ever seen on a [[screen|robot|website|online]] is made by lighting those three at different strengths. Yellow is red and green together with the blue turned down. White is all three at full. Brown, which feels like a real colour, is simply a dim orange, and there is no such thing as brown light. Your eye is the reason this works: it has three kinds of colour sensor, roughly tuned to the same three regions, so a device only has to fool three channels rather than reproduce the whole rainbow. A printed page does the opposite, taking colours away from white paper, which is why a [[video|robot|website|screen]] can show a bright glowing green that no printer can match. It also explains a small daily annoyance. A photograph that looked perfect on your phone turns out dull on a school [[website|robot|screen|video]], because the two devices light those three colours differently and neither of them is lying. If you want to see this for yourself, find a white square on a [[screen|robot|website|online]], get close, and let the three stripes separate.
+> 1 a bright phone screen「一塊發亮的手機螢幕」。robot、website、video 都不是你拿放大鏡貼上去看的東西。
+> 2 every colour you have ever seen on a screen「你在螢幕上看過的每一種顏色」。robot、website、online 都不是顏色顯示的地方。
+> 3 a video can show a bright glowing green「影片能呈現一種發亮的綠」。robot、website、screen 這裡接不上與印刷品的對照。
+> 4 dull on a school website「在學校網站上看起來很黯淡」。robot、screen、video 都不是照片被放上去的地方。
+> 5 find a white square on a screen「在螢幕上找一塊白色方塊」。robot、website、online 都不是你靠近觀察的那個表面。
++ magnifying glass = 放大鏡
++ stripe = 條紋
++ sensor = 感光細胞、感測器
++ channel = 通道
++ annoyance = 惱人的小事
+= 拿放大鏡貼在一塊發亮的手機螢幕上，畫面就解體了。裡面沒有黃色，也沒有粉紅色。你找到的是紅、綠、藍的條紋，排成很小的一組一組，而你在螢幕上看過的每一種顏色，都是用不同強度點亮這三種做出來的。黃色是紅加綠、把藍調低。白色是三種全開。棕色感覺像一種真實的顏色，其實只是暗掉的橘色，而世界上根本沒有「棕色的光」。你的眼睛是這件事能成立的原因：它有三種顏色感光細胞，大致對應同樣那三個區域，所以一台裝置只需要騙過三個通道，而不必重現整道彩虹。印刷的紙張做的是相反的事，是從白紙上把顏色減掉，這也是為什麼影片能呈現一種發亮的綠，而任何印表機都印不出來。它也解釋了一件日常的惱人小事。一張在你手機上看起來完美的照片，放到學校網站上卻很黯淡，因為那兩台裝置點亮那三種顏色的方式不同，而它們都沒有在說謊。如果你想自己看看，就在螢幕上找一塊白色方塊，靠近，讓那三道條紋分開來。
+
+## 影片是一張一張的圖
+There is no movement in a [[video|robot|website|screen]] at all. There are still pictures, shown quickly, and a brain that refuses to see gaps. Most films run at twenty-four pictures a second, most phone recordings at thirty or sixty, and the illusion holds because each image lingers in the eye for a fraction of a second after it is gone. Raise the rate to two hundred and forty and play it back at thirty, and you have slow motion, which is not a special camera trick so much as arithmetic. Lower the rate and strange things appear: a spinning wheel can look as though it is turning backwards, because the camera catches each spoke slightly before it reaches where it was, and your brain joins the wrong dots. The same effect is why a propeller filmed on a phone can bend. If you watch an old [[video|robot|website|online]] of a computer monitor, the [[screen|robot|website|video]] often has a dark band rolling across it, because the camera and the monitor were counting at different speeds and nobody told them to agree. Knowing this spoils nothing. It just means that when somebody says they saw something with their own eyes on a news [[website|robot|screen|video]], what they really saw was a few hundred separate photographs and a very confident [[robot|screen|website|online]] filling in the spaces between them.
+> 1 there is no movement in a video at all「影片裡根本沒有動作」。robot、website、screen 都不是由靜止畫面組成的那個東西。
+> 2 an old video of a computer monitor「一段拍電腦螢幕的舊影片」。robot、website、online 都不是被拍下來的那個檔案。
+> 3 the screen often has a dark band rolling across it「螢幕上常有一條暗帶在滾動」。robot、website、video 都不是那條暗帶出現的表面。
+> 4 on a news website「在新聞網站上」。robot、screen、video 都不是新聞刊登的地方。
+> 5 a very confident robot filling in the spaces「一台非常有自信的機器把空隙補起來」，這裡用機器比喻大腦。screen、website、online 都接不上這個比喻。
++ illusion = 錯覺
++ linger = 殘留
++ spoke = 輪輻
++ propeller = 螺旋槳
++ band = 帶狀區域
+= 影片裡根本沒有動作。只有靜止的圖片，快速地顯示，加上一個拒絕看見縫隙的大腦。大多數電影一秒二十四張圖，大多數手機錄影是三十或六十張，而這個錯覺之所以成立，是因為每一張影像在消失之後，還會在眼睛裡殘留一瞬間。把張數拉到每秒兩百四十，再用每秒三十張播放，你就得到慢動作，而那與其說是特殊的攝影技巧，不如說是算術。把張數降低，怪事就出現了：一個旋轉的輪子看起來可能在倒轉，因為攝影機在每根輪輻回到原位之前一點點就拍下它，而你的大腦把點連錯了。同樣的效應也是為什麼用手機拍螺旋槳會看到它彎曲。如果你看一段拍電腦螢幕的舊影片，那個螢幕上常有一條暗帶在滾動，因為攝影機和螢幕用不同的速度在數，而沒有人叫它們取得一致。知道這些不會破壞任何事。它只是表示，當有人說他在新聞網站上親眼看到某件事，他真正看到的是幾百張分開的照片，加上一台非常有自信的機器，把它們之間的空隙補起來。
+
+## 走路為什麼那麼難
+Ask a [[robot|website|screen|video]] to pick up a cup and it manages. Ask it to walk down a corridor and it is suddenly a toddler. The reason is that standing is not a stable state. A human body balanced on two feet is like a broom balanced on a palm: it is always falling, and staying up means correcting the fall several times a second. Your inner ear, your eyes and the sensors in your ankles do this without telling you. A machine has to measure, calculate and move motors inside a few milliseconds, and every surface is different: a wet tile, a speed bump, a loose stone. Four legs are much easier, which is why the first machines that worked well in the real world looked like dogs. Wheels are easier still. The reason engineers keep building two-legged ones anyway is that our world is full of stairs and doorways built for people, and a wheel does not climb. If you watch a slowed-down [[video|robot|website|online]] of a modern machine walking, you can see it deciding. A good test is not a flat floor in a laboratory but a crowded street, which is exactly why that half marathon mattered. Any clip you find [[online|upstairs|indoors|downtown]] of a machine dancing has been practised for weeks; what you are seeing on your [[screen|robot|website|video]] is a rehearsal, not a skill, and the company's own [[website|robot|screen|video]] usually says so in very small type.
+> 1 ask a robot to pick up a cup「叫一台機器人拿起一個杯子」。website、screen、video 都不會拿杯子。
+> 2 a slowed-down video of a modern machine walking「一段放慢的、現代機器走路的影片」。robot、website、online 都不是被放慢播放的內容。
+> 3 any clip you find online「任何你在網路上找到的短片」。upstairs、indoors、downtown 都不是找到短片的地方。
+> 4 what you are seeing on your screen「你在螢幕上看到的東西」。robot、website、video 都不是你觀看的那個表面。
+> 5 the company's own website usually says so「公司自己的網站通常會這樣寫」。robot、screen、video 都不會寫說明。
++ toddler = 剛學走路的小孩
++ palm = 手掌
++ millisecond = 毫秒
++ tile = 地磚
++ rehearsal = 排練
+= 叫一台機器人拿起一個杯子，它做得到。叫它走過一條走廊，它突然變成一個剛學走路的小孩。原因是「站著」並不是一個穩定的狀態。一個用兩隻腳平衡的人體，就像手掌上立著的一把掃帚：它一直在倒，而站著就意味著每秒修正好幾次這個倒下。你的內耳、你的眼睛和腳踝裡的感測器在做這件事，而不會告訴你。一台機器必須在幾毫秒內測量、計算並驅動馬達，而每一個表面都不一樣：濕的地磚、減速丘、一顆鬆動的石頭。四隻腳容易得多，這也是為什麼最早在真實世界裡表現良好的機器長得像狗。輪子更容易。工程師還是繼續做兩腳的，原因是我們的世界充滿為人類建造的樓梯和門框，而輪子不會爬。如果你看一段放慢的、現代機器走路的影片，你看得出它在做決定。好的測試不是實驗室裡的平地，而是擁擠的街道，而這正是那場半程馬拉松重要的原因。任何你在網路上找到的、機器在跳舞的短片，都已經練了好幾週；你在螢幕上看到的是一次排練，不是一項能力，而公司自己的網站通常會用非常小的字寫明這件事。
+
+## 掃地機器人怎麼知道家裡的形狀
+The small machine that cleans our floor builds a map, and the way it does it is cleverer than it looks. A spinning sensor on top fires invisible light and times how long each pulse takes to come back, which gives a distance. Thousands of distances a second become an outline of the room. The hard part is not measuring; it is knowing where the machine itself is while the measuring happens, because a wheel that slips means every later measurement is wrong. So it compares what it sees now with what it saw a moment ago, finds the overlap, and corrects its own position, over and over. This is why the first clean of a new house is slow and the fifth is fast. It is also why a [[robot|website|screen|video]] gets confused by a mirror, by a dark sofa that absorbs the light, and by somebody moving a chair halfway through. Our machine keeps the map on the company's servers, which means that the shape of our home, the room sizes and the places we leave bags are all sitting on somebody else's [[website|robot|screen|online]]. My father asked me to check the settings page on the app and I found, three menus down, a [[screen|robot|website|video]] where you can turn off map sharing. We watched a short [[video|robot|website|screen]] about it, turned it off, and the floor is still clean. The machine now keeps the map of our rooms where it belongs, inside the [[robot|website|screen|video]] itself.
+> 1 a robot gets confused by a mirror「機器人會被鏡子搞混」。website、screen、video 都不會迷路。
+> 2 on somebody else's website「在別人的網站上」，指資料存在公司的伺服器。robot、screen、online 都不是存放資料的那個地方。
+> 3 a screen where you can turn off map sharing「一個可以關掉地圖分享的畫面」。robot、website、video 都不是設定選單的那一頁。
+> 4 we watched a short video about it「我們看了一支關於它的短片」。robot、website、screen 都不是被觀看的內容。
+> 5 inside the robot itself「在那台機器人自己裡面」。website、screen、video 都不是地圖改成存放的地方。
++ pulse = 脈衝
++ outline = 輪廓
++ overlap = 重疊的部分
++ absorb = 吸收
++ server = 伺服器
+= 幫我們清地板的那台小機器會建一張地圖，而它的做法比看起來聰明。頂上有一個旋轉的感測器發出看不見的光，計算每一個脈衝回來要多久，這就得到一個距離。每秒好幾千個距離，就變成房間的輪廓。難的部分不是測量，是在測量的同時知道機器自己在哪裡，因為只要輪子打滑，後面每一次測量就都錯了。所以它會把現在看到的和一瞬間前看到的比對，找出重疊的部分，然後修正自己的位置，一次又一次。這就是為什麼在一間新房子的第一次清掃很慢，第五次很快。這也是為什麼機器人會被鏡子搞混、被吸光的深色沙發搞混，也會被中途移動椅子的人搞混。我們這台把地圖存在公司的伺服器上，也就是說，我們家的形狀、房間的大小、我們放包包的位置，全都躺在別人的網站上。我爸叫我去看 app 的設定頁，我在往下三層選單的地方，找到一個可以關掉地圖分享的畫面。我們看了一支關於它的短片，把它關掉，而地板還是很乾淨。現在那台機器把我們家的房間地圖留在它該留的地方：機器人自己裡面。
+
+## 盯著螢幕眼睛為什麼會乾
+A healthy pair of eyes blinks around fifteen to twenty times a minute, and each blink spreads a thin layer of tears that keeps the surface clear. Stare at something interesting and that rate falls, sometimes by more than half. It is not the light that dries your eyes; it is the fact that you stop blinking, and a [[screen|robot|website|video]] is very good at making you forget. Reading a book does it too, which is why this is not a new problem, but a book is usually lower down, so your eyelids cover more of the eye. A high [[screen|robot|website|online]] makes you open your eyes wider and lose more water, which is the whole argument for putting a monitor below eye level. The other half is blink quality. Tired people blink without closing properly, so the layer never reaches the middle. None of this is dangerous and all of it is annoying: gritty eyes at nine in the evening, a headache that is really a squint, the feeling that the [[video|robot|website|screen]] has become blurry when actually you have. The repair is free. Look at something twenty metres away for twenty seconds, close your eyes completely twice, and carry on. I read that on a hospital [[website|robot|screen|video]] and then stayed up until one in the morning anyway, watching a [[video|robot|website|online]] about eye care.
+> 1 a screen is very good at making you forget「螢幕很會讓你忘記這件事」。robot、website、video 都不是這裡在說的那個讓人入迷的表面。
+> 2 a high screen makes you open your eyes wider「位置高的螢幕會讓你眼睛睜得更開」。robot、website、online 都不會放在高度上影響眼睛。
+> 3 the feeling that the video has become blurry「覺得影片變模糊了」。robot、website、screen 這裡接不上「其實是你變模糊」的對照。
+> 4 on a hospital website「在一家醫院的網站上」。robot、screen、video 都不是文章刊登的地方。
+> 5 watching a video about eye care「看一支關於護眼的短片」。robot、website、online 都不是被觀看的那段內容。
++ blink = 眨眼
++ tears = 眼淚
++ eyelid = 眼皮
++ gritty = 有砂礫感的
++ squint = 瞇眼
+= 一雙健康的眼睛大約每分鐘眨十五到二十次，而每一次眨眼都會鋪上一層薄薄的眼淚，讓表面保持清晰。盯著有趣的東西看，這個次數就會掉下來，有時掉超過一半。弄乾你眼睛的不是光，是你停止眨眼這件事，而螢幕很會讓你忘記這件事。讀書也會，所以這不是一個新問題，但書通常擺得比較低，所以你的眼皮蓋住眼睛的面積比較多。位置高的螢幕會讓你眼睛睜得更開、流失更多水分，而這就是「把顯示器放在視線以下」這個建議的全部理由。另一半是眨眼的品質。疲倦的人眨眼時不會完全閉上，所以那層眼淚永遠到不了中間。這些都不危險，而且全部都很惱人：晚上九點眼睛有砂礫感、一個其實是瞇眼造成的頭痛、覺得影片變模糊了，其實是你變模糊了。修復方法免費。看二十公尺外的東西二十秒，完全閉上眼睛兩次，然後繼續。我是在一家醫院的網站上讀到這個的，然後我還是熬到凌晨一點，看一支關於護眼的短片。
+
+## 網址怎麼找到那台機器
+When you type an address and press enter, the first thing that happens is a question. Your device asks a nearby service: what number belongs to this name. Machines on the internet do not find each other by name; they use numbers, and the name exists only because people cannot remember numbers. The answer comes back in a few hundredths of a second and is then kept for a while, which is why the second visit to a [[website|robot|screen|video]] feels faster than the first. Occasionally this is the thing that is broken. A page will not load, you are sure the [[website|robot|screen|online]] is down, and in fact your device has an old number saved for it, like a friend's house written in an address book that was correct two years ago. That is the whole reason a teacher's advice to restart everything sometimes works, which is unsatisfying but true. There is a second step people rarely think about. Your request leaves your building, crosses several companies' cables, and reaches a machine that may be in another country, and all of that happens before a single pixel appears on your [[screen|robot|website|video]]. When somebody says a [[video|robot|website|screen]] is loading slowly, any one of six different places could be at fault, and the only one most of us can fix is the [[robot|screen|website|online]] sitting in the corner of the living room with a flashing light on it.
+> 1 the second visit to a website「第二次造訪同一個網站」。robot、screen、video 都不是你「造訪」的對象。
+> 2 you are sure the website is down「你確定那個網站掛了」。robot、screen、online 都不是會「掛掉」的服務。
+> 3 before a single pixel appears on your screen「在任何一個像素出現在你螢幕上之前」。robot、website、video 都不是像素出現的表面。
+> 4 a video is loading slowly「影片載入很慢」。robot、website、screen 都不是「正在載入」的那個內容。
+> 5 the robot sitting in the corner of the living room「坐在客廳角落的那台機器」，指路由器。screen、website、online 都接不上這個指稱。
++ address = 網址
++ hundredth = 百分之一
++ be down = 故障、無法連線
++ unsatisfying = 讓人不滿意的
++ pixel = 像素
+= 當你輸入一個網址、按下 enter，第一件發生的事是一個問題。你的裝置向附近的一個服務詢問：這個名字對應哪個號碼。網路上的機器不是靠名字找到彼此的，它們用號碼，而名字之所以存在，只是因為人類記不住號碼。答案在幾百分之一秒內回來，然後會被保留一段時間，這就是為什麼第二次造訪同一個網站，感覺比第一次快。偶爾壞掉的就是這件事。一個頁面打不開，你確定那個網站掛了，而事實上是你的裝置存了一個舊號碼，就像地址簿上寫著朋友兩年前正確的住處。這就是老師說「全部重開」有時候真的有效的全部原因，雖然讓人不太滿意，但是真的。還有第二個步驟，人們很少想到。你的請求離開你的大樓，穿過好幾家公司的電纜，抵達一台可能在另一個國家的機器，而這一切都發生在任何一個像素出現在你螢幕上之前。當有人說影片載入很慢，六個不同的地方裡任何一個都可能有問題，而我們多數人唯一能修的，是坐在客廳角落、上面有一個閃燈的那台機器。
+
+## 體操場邊的第二雙眼睛
+Gymnastics is scored by human beings watching a body move faster than the eye can follow, which is why it has always argued about marks. Since 2017 the sport's world federation has worked with a Japanese technology company on a judging support system. Cameras around the apparatus build a three-dimensional model of the gymnast, and software compares the movement with a database of eight thousand recorded routines to decide which elements were actually performed. It was first used at the 2019 world championships, where thirty camera systems tracked 547 gymnasts from 92 countries, and at the 2023 championships in Antwerp it covered every apparatus for the first time. It does not replace the judges. It is available when an athlete queries a mark or when the panel cannot agree, which means it works like a [[video|robot|website|screen]] review in other sports rather than a replacement referee. The federation's own [[website|robot|screen|online]] argues that scoring controversies should become a thing of the past. Coaches I have read are more careful: a system that can tell you the exact angle of a knee still cannot tell you whether a routine was beautiful. What the sport has gained is a way to answer one question. What it has not solved is the larger one, which no [[robot|website|screen|video]] will solve, of how much a difficult thing done slightly badly is worth. You can see the model on a [[screen|robot|website|video]] beside the floor, rotating, while a teenager waits for a [[robot|website|screen|video]] to finish counting her own knees.
+> 1 like a video review in other sports「像其他運動裡的錄影重播」。robot、website、screen 都不是「重播」這件事。
+> 2 the federation's own website argues「協會自己的網站主張」。robot、screen、online 都不會提出主張。
+> 3 which no robot will solve「那是任何機器都解決不了的」。website、screen、video 都接不上「無法解決價值判斷」這件事。
+> 4 you can see the model on a screen beside the floor「你可以在地板旁邊的螢幕上看到那個模型」。robot、website、video 都不是模型顯示的地方。
+> 5 waits for a robot to finish counting her own knees「等一台機器數完自己的膝蓋」。website、screen、video 都接不上「在數動作」這件事。
++ apparatus = 器械
++ routine = 一套動作
++ query = 對…提出疑問
++ panel = 評審團
++ controversy = 爭議
+= 體操是由人類觀看一個移動速度超過眼睛所能跟上的身體來評分的，這也是為什麼它一直在為分數爭吵。從 2017 年起，這項運動的世界協會與一家日本科技公司合作開發一套評分輔助系統。器械周圍的攝影機建出選手的立體模型，軟體則把動作和一個收錄八千套動作的資料庫比對，判斷實際完成了哪些元素。它第一次使用是在 2019 年的世界錦標賽，當時三十組攝影系統追蹤了來自 92 個國家的 547 位選手，而在 2023 年安特衛普的錦標賽，它第一次涵蓋所有器械。它不取代裁判。它是在選手對分數提出疑問、或評審團無法取得一致時才使用，也就是說它的作用像其他運動裡的錄影重播，而不是替代裁判。協會自己的網站主張，評分爭議應該成為過去的事。我讀到的教練則比較謹慎：一套能告訴你膝蓋精確角度的系統，還是沒辦法告訴你一套動作美不美。這項運動得到的是回答某一個問題的方法。它沒有解決的是更大的那個問題——「一個很難的動作做得稍微不好，值多少分」——而那是任何機器都解決不了的。你可以在地板旁邊的螢幕上看到那個模型，旋轉著，而一個十幾歲的孩子在旁邊等一台機器數完自己的膝蓋。
+
+## 完美的十分其實不完美
+In 1976 a fourteen-year-old gymnast was given the first perfect ten in Olympic history, and the scoreboard could not display it, so it showed 1.00 instead. That story is told everywhere. The part usually left out is that the routine was not flawless: on the landing, her feet shuffled. The judges gave her a ten anyway, because they were marking a performance, a moment and a direction the sport was heading in, not only a list of elements. That is exactly what people worry about losing. A system that measures angles would have found the shuffle, and a modern panel with a [[screen|robot|website|video]] beside it might have given 9.95, and the history of the sport would be missing its most famous number. The counter-argument is just as strong and belongs to the athletes. A gymnast at a recent world championships was given 14.500, believed the panel had missed an element, and had to decide within seconds whether to challenge, with an Olympic place depending on it. He did, and the [[video|robot|website|online]] evidence was examined. Being able to ask is not a small thing. I watched both stories back to back on the same [[screen|robot|website|video]], the 1976 clip from a grainy [[website|robot|screen|video]] and the recent one in high definition, and found that I wanted the fairness for him and the shuffle for her, which is not a position a [[robot|screen|website|online]] can hold.
+> 1 a modern panel with a screen beside it「旁邊放著螢幕的現代評審團」。robot、website、video 都不是評審席旁邊的那樣東西。
+> 2 the video evidence was examined「錄影證據被檢視」。robot、website、online 都不是被檢視的那份資料。
+> 3 on the same screen「在同一個螢幕上」。robot、website、video 都不是你觀看兩段影片的那個表面。
+> 4 from a grainy website「來自一個畫質粗糙的網站」。robot、screen、video 都不是影片被存放的地方。
+> 5 not a position a robot can hold「那不是一台機器能持有的立場」。screen、website、online 都接不上「同時想要兩種相反的東西」。
++ flawless = 毫無瑕疵的
++ shuffle = （腳）挪動
++ element = 動作元素
++ counter-argument = 反面論點
++ grainy = 畫質粗糙的
+= 1976 年，一位十四歲的體操選手得到奧運史上第一個滿分十分，而計分板顯示不出來，所以它顯示了 1.00。這個故事到處都在講。通常被省略的部分是，那套動作並不是毫無瑕疵：落地時，她的腳挪動了一下。裁判還是給了她十分，因為他們評的是一場表演、一個時刻，以及這項運動正在走的方向，不只是一張動作清單。而那正是人們擔心會失去的東西。一套測量角度的系統會找出那個挪動，而旁邊放著螢幕的現代評審團可能會給 9.95，於是這項運動的歷史就會缺少它最有名的那個數字。反面的論點一樣有力，而且屬於選手。某位選手在近年的世界錦標賽得到 14.500，認為評審團漏掉一個動作，而他必須在幾秒內決定是否申訴，奧運資格就看這一下。他申訴了，錄影證據被檢視。能夠「問」這件事並不小。我在同一個螢幕上接連看了這兩個故事，1976 那段來自一個畫質粗糙的網站，近年那段是高畫質的，而我發現我同時想要給他公平、也想要留下她那個挪動——而那不是一台機器能持有的立場。
+
+## 直播為什麼比現場慢
+If you watch a match on a stream while somebody nearby watches it on television, you will hear them shout before you see the goal. The delay is not one thing; it is a queue of small ones. A camera's picture is compressed, sent to a control room, mixed with other cameras, compressed again, cut into short chunks of a few seconds each, copied out to servers near you, then collected by your device, which deliberately stores a few seconds before showing anything so that a hiccup in the network does not freeze the picture. Each of those steps is sensible on its own, and together they can add anything from five seconds to a minute. A television signal skips several of them, which is why it usually wins. Satellite is slower again. This is the entire reason a group chat is unbearable during a final: the fastest [[screen|robot|website|video]] in the room sets the pace and the rest of us read about the goal before it reaches us. Some services now offer a low-delay mode, which trades smoothness for speed and will stutter on a weak connection. My cousin solved it by turning off his phone and watching on one [[screen|robot|website|online]] only. I solved it by muting every chat, which lasted until somebody sent a [[video|robot|website|screen]] of the goal, which arrived on my [[screen|robot|website|video]] eleven seconds before the [[website|robot|screen|online]] I was watching got there.
+> 1 the fastest screen in the room sets the pace「房間裡最快的那個螢幕決定了節奏」。robot、website、video 都不是這裡在比較的播放裝置。
+> 2 watching on one screen only「只用一個螢幕看」。robot、website、online 都不是你觀看的裝置。
+> 3 somebody sent a video of the goal「有人傳了那顆進球的影片」。robot、website、screen 都不是被傳送的內容。
+> 4 which arrived on my screen eleven seconds before「它在十一秒前就到了我的螢幕上」。robot、website、video 都不是影片抵達的地方。
+> 5 the website I was watching「我正在看的那個網站」。robot、screen、online 都不是你「在上面看比賽」的服務。
++ stream = 串流
++ compress = 壓縮
++ chunk = 一小段
++ hiccup = 短暫中斷
++ stutter = 卡頓
+= 如果你用串流看一場比賽，而附近有人用電視看同一場，你會先聽到他們大叫，然後才看到那顆進球。這個延遲不是單一原因，而是一整排小原因排成的隊。攝影機的畫面先被壓縮，送到控制室，和其他攝影機混合，再壓縮一次，切成每段幾秒的小塊，複製到離你比較近的伺服器，然後由你的裝置取回，而你的裝置會刻意先存下幾秒才開始顯示，這樣網路短暫中斷時畫面才不會凍住。這些步驟每一個單獨看都很合理，而加在一起可以多出五秒到一分鐘。電視訊號跳過其中好幾個步驟，這就是為什麼它通常會贏。衛星又更慢。這就是為什麼決賽時群組聊天讓人受不了的全部原因：房間裡最快的那個螢幕決定了節奏，而我們其他人是在進球到達之前先讀到它。有些服務現在提供低延遲模式，那是用流暢度換速度，在連線不好的時候會卡頓。我表哥的解法是把手機關掉，只用一個螢幕看。我的解法是把每個聊天都靜音，而那維持到有人傳了那顆進球的影片為止——它比我正在看的那個網站早十一秒到了我的螢幕上。
+
+## 教練手機裡的慢動作
+Our volleyball coach does not shout much any more. He films. After a bad set he holds up a [[screen|robot|website|video]] and plays four seconds back at a quarter speed, and in those four seconds everything he was going to say is already visible: the step taken too late, the arm that drops, the eyes that go to the ball instead of the blocker. It is uncomfortable the first few times. Then it becomes the most useful thing in training, because a correction you have seen is different from a correction you have been told. The best part is that the [[video|robot|website|screen]] does not have a mood. It does not remember that you were late last week. Our captain keeps a folder of her own serves going back two years and can show you the exact month her toss changed. The limit is real, though. A clip shows what happened, not why, and the why is usually about tiredness, nerves or a decision made half a second earlier, none of which appear on any [[screen|robot|website|online]]. Coach says his job is now mostly asking the question after the replay: what were you looking at. He also films the good ones, on purpose, and we have a shared [[website|robot|screen|video]] where the best point of each week lives. Nobody admits to watching it. Everybody has watched it. Our last match is still on that [[website|robot|screen|online]], twice.
+> 1 he holds up a screen「他舉起一個螢幕」。robot、website、video 都不是他舉在手上給大家看的那個東西。
+> 2 the video does not have a mood「影片不會有情緒」。robot、website、screen 這裡接不上與教練情緒的對照。
+> 3 none of which appear on any screen「這些都不會出現在任何螢幕上」。robot、website、online 都不是影像顯示的地方。
+> 4 we have a shared website「我們有一個共用的網站」。robot、screen、video 都不是存放每週精彩片段的地方。
+> 5 our last match is still on that website「我們上一場比賽還在那個網站上」。robot、screen、online 都不是比賽影片被存放的那個地方。
++ set = 舉球
++ blocker = 攔網者
++ toss = 拋球
++ nerves = 緊張
++ replay = 重播
+= 我們排球隊的教練現在不太吼人了。他拍影片。一次糟糕的舉球之後，他舉起一個螢幕，用四分之一速度把四秒鐘倒回來播，而在那四秒裡，他原本要說的每一句話都已經看得見了：踏得太晚的那一步、垂下去的手臂、看球而不看攔網者的眼睛。前幾次會很不舒服。後來它變成訓練裡最有用的東西，因為「你看見的修正」和「別人告訴你的修正」是不一樣的。最好的部分是影片不會有情緒。它不會記得你上週遲到。我們隊長留著自己兩年來的發球資料夾，可以指給你看她的拋球是哪一個月變掉的。不過限制是真實存在的。一段短片顯示發生了什麼，不顯示為什麼，而「為什麼」通常跟疲倦、緊張，或半秒前做的一個決定有關，這些都不會出現在任何螢幕上。教練說他現在的工作大多是重播之後問那個問題：你當時在看哪裡。他也刻意拍好的那些，而我們有一個共用的網站，每一週最精彩的那一分就住在上面。沒有人承認自己會看。每個人都看過。我們上一場比賽還在那個網站上，放了兩次。
+
+## 線上下棋的那個對手
+At half past eleven at night I am usually losing to somebody in another country. Chess [[online|upstairs|indoors|downtown]] is nothing like chess at a table. There is a clock running in the corner, a rating that moves after every game, and no face at all, so you build a person out of their moves: this one is fast and careless, this one takes eleven seconds before every reply and never makes a mistake until move thirty. Half of what I know about the game I learned from a [[video|robot|website|screen]] made by somebody explaining their own defeat, which is a strangely generous kind of teaching. The dark side arrives quickly. Every large [[website|robot|screen|video]] for this now has a fairness system, because a player can hide a chess engine in another window and feed it the position, and a program has been stronger than every human on earth since 1997. The systems look for play that is too good, too consistent, too quick at the wrong moment. Accounts get closed. People argue. I have been accused once, which was almost flattering. What keeps me going back is a thing the [[screen|robot|website|online]] cannot spoil: at the end of a long game there is a message box, and most opponents, whatever language they have, type three letters that mean well played, and then a [[robot|website|screen|video]] offers us both a rematch.
+> 1 chess online is nothing like chess at a table「網路上的西洋棋和在桌子上下完全不同」。upstairs、indoors、downtown 都不是這個對照需要的地方。
+> 2 a video made by somebody explaining their own defeat「某人解說自己敗局的影片」。robot、website、screen 都不是「被製作出來」的那段內容。
+> 3 every large website for this now has a fairness system「這方面每個大網站現在都有公平機制」。robot、screen、video 都不會有會員制度。
+> 4 a thing the screen cannot spoil「螢幕破壞不了的一件事」。robot、website、online 都接不上這裡的對照。
+> 5 a robot offers us both a rematch「一台機器邀我們兩人再來一局」，指系統。website、screen、video 都不會主動提出邀請。
++ rating = 分數等級
++ generous = 大方的
++ engine = 引擎（下棋程式）
++ consistent = 穩定一致的
++ rematch = 再賽一場
+= 晚上十一點半，我通常正在輸給另一個國家的某個人。網路上的西洋棋和在桌子上下完全不同。角落有一個在跑的時鐘，一個每局之後都會變動的分數，而完全沒有臉，所以你用對手的走法把一個人組出來：這個又快又隨便，這個每次回應前都要想十一秒，而且一直到第三十步都不會犯錯。我對這個遊戲所知的一半，是從某人解說自己敗局的影片裡學來的，那是一種奇怪而大方的教學。黑暗面很快就來。這方面每個大網站現在都有公平機制，因為玩家可以在另一個視窗藏一個下棋引擎、把盤面餵給它，而這種程式從 1997 年起就比地球上任何人類都強。那些機制會找出「太好、太穩定、在不該快的時候太快」的下法。帳號會被關。人們會吵。我被指控過一次，那幾乎算是一種誇獎。讓我一直回去的，是一件螢幕破壞不了的事：一場長局結束時，會有一個訊息框，而大多數對手，不管他們講什麼語言，都會打三個字母表示「下得好」，然後一台機器邀我們兩人再來一局。
+
+## 社團網站上的那張貼紙
+Our photography club has a page on the school [[website|robot|screen|video]] that nobody looks at, with a member list and a photograph of us holding cameras badly. In September one of the second-years added a small rainbow sticker to the corner of the page banner. No announcement. No meeting. He mentioned it afterwards the way you mention changing a light bulb. For about three weeks nothing happened, and then a parent wrote to the school asking what it was doing there. The teacher in charge asked the club. We talked for forty minutes. Somebody said it should come down because a camera club should be about cameras. Somebody said that was exactly why it could stay, because a camera club is a room where people hold still and get looked at, and some people need to know in advance that this will be safe. In the end we voted to keep it and to add one line under it saying everybody is welcome here. I do not think a sticker on a [[website|robot|screen|online]] changes very much. But two people have told me since that it was the reason they came to the first meeting, which they found on that same [[screen|robot|website|video]], late at night, scrolling through clubs they would never join, the way you watch a [[video|robot|website|screen]] you are not really watching until something stops you. We did not film any of it. That is the part I like: there is no [[video|robot|website|online]] of the meeting, only a sticker.
+> 1 a page on the school website「學校網站上的一頁」。robot、screen、video 都不是社團頁面所在的地方。
+> 2 a sticker on a website「網站上的一張貼紙」。robot、screen、online 都不是那張貼紙貼著的地方。
+> 3 which they found on that same screen「他們是在同一個螢幕上找到的」。robot、website、video 都不是他們瀏覽時面對的那個表面。
+> 4 a video you are not really watching「一段你其實沒在看的影片」。robot、website、screen 都不是被播放的那段內容。
+> 5 there is no video of the meeting「那場討論沒有留下任何影片」。robot、website、online 都不是會被錄下來的東西。
++ banner = 橫幅
++ light bulb = 燈泡
++ in charge = 負責的
++ vote = 投票
++ scroll = 滑動瀏覽
+= 我們攝影社在學校網站上有一頁，沒有人會看，上面是社員名單和一張我們拿相機拿得很差的照片。九月的時候，一位二年級的社員在頁面橫幅的角落加了一張小小的彩虹貼紙。沒有公告。沒有開會。他事後跟我提起這件事的語氣，像在提自己換了一顆燈泡。大約三週什麼都沒發生，然後有家長寫信問學校那是在做什麼。負責的老師問了社團。我們談了四十分鐘。有人說應該拿掉，因為一個關於相機的社團就該只關於相機。有人說那正是它可以留下的理由，因為攝影社是一個人們靜止下來、被人注視的房間，而有些人需要事先知道這件事會是安全的。最後我們投票決定留下它，並在下面加一行字，寫「這裡歡迎每一個人」。我不認為網站上的一張貼紙能改變多少事。但後來有兩個人告訴我，那是他們來參加第一次聚會的原因，而他們是在同一個螢幕上找到那場聚會的，很晚的時候，滑著他們根本沒打算參加的社團清單，就像你看著一段其實沒在看的影片，直到裡面有什麼讓你停下來。我們沒有把這些錄下來。那是我喜歡的部分：那場討論沒有留下任何影片，只有一張貼紙。
+
+## 有人把那堂課放上去了
+Somebody in our class filmed four minutes of a lesson in October and put it [[online|upstairs|indoors|downtown]] the same evening. In the clip a teacher explains a question twice, a boy answers it wrongly, and the room laughs. Nothing cruel is said. It is still the worst thing that happened to that boy all year, because the laugh is forty seconds long on a [[screen|robot|website|video]] and was about four seconds long in the room. That is the part nobody my age is taught properly. A recording removes the thing that makes an ordinary bad moment survivable, which is that it ends and everybody forgets. The boy did not complain. Somebody else's mother found it. The clip came down in two days, except that it did not, because by then it existed on three phones and one other [[website|robot|screen|video]], and we have no way of knowing where. Our form teacher handled it better than I expected. She did not lecture us about the law. She asked us to work out how long the laugh was, and then asked who would like a [[video|robot|website|online]] of their worst four minutes of the year. The rule we wrote afterwards is one sentence: nothing with another person's face on it leaves this room. I would add a second sentence now. A [[robot|screen|website|video]] can keep a moment for ever, and that is not a reason to make one.
+> 1 put it online the same evening「當天晚上就把它放上網路」。upstairs、indoors、downtown 都不是上傳的地方。
+> 2 the laugh is forty seconds long on a screen「那個笑聲在螢幕上長達四十秒」。robot、website、video 這裡接不上與現場的時間對照。
+> 3 one other website「另外一個網站」。robot、screen、video 都不是影片被另外存放的地方。
+> 4 a video of their worst four minutes「自己最糟四分鐘的影片」。robot、website、online 都不是被錄下來的那段內容。
+> 5 a robot can keep a moment for ever「機器可以永久保存一個瞬間」。screen、website、video 都接不上「保存」這個能力的主體。
++ cruel = 殘忍的
++ survivable = 能撐過去的
++ recording = 錄影
++ lecture = 訓話
++ for ever = 永遠
+= 十月的時候，我們班有人拍了一堂課的四分鐘，當天晚上就把它放上網路。在那段短片裡，一位老師把一個問題解釋了兩次，一個男生答錯了，整間教室笑了。沒有人說什麼殘忍的話。但那還是那個男生那一整年遇到最糟的事，因為那個笑聲在螢幕上長達四十秒，而在教室裡大約只有四秒。那就是我這個年紀的人沒有被好好教過的部分。錄影拿掉了讓一個普通的糟糕時刻可以撐過去的那樣東西——它會結束，而大家會忘記。那個男生沒有抗議。是別人的媽媽發現的。那段短片兩天內被撤掉了，只不過它並沒有，因為到那時它已經存在三支手機和另外一個網站上，而我們沒有辦法知道還有哪裡。我們班導師處理得比我預期的好。她沒有對我們講法律。她要我們算出那個笑聲有多長，然後問：誰想要一段自己最糟四分鐘的影片。我們後來寫下的規則只有一句話：任何有別人的臉在上面的東西，都不離開這間教室。我現在會再加一句：機器可以永久保存一個瞬間，而那不是製造一個的理由。
+
+## 教奶奶視訊
+My grandmother is eighty-one and until last year had never made a video call. The first attempt lasted forty seconds and was mostly her forehead. The second was her ceiling. By the fifth she had worked out that the little picture in the corner is you, which is the most confusing idea in the whole device, and after that she was fine. What took three weeks was not the [[robot|screen|website|video]] part, but the vocabulary. Tap, swipe, back, home, the difference between closing an app and turning off the phone, the fact that a red button means stop and a green one means start with nothing written on either. We made her a list on paper and taped it to the table. I also learned something about my own teaching. I kept taking the phone out of her hands, so she watched me succeed about forty times and never once did it herself. My cousin, who is more patient, sat on her hands and read the steps aloud, and that worked. Now she calls my aunt twice a week and holds the phone at the right distance, which is more than my father manages. Last month she asked how to put a [[video|robot|website|screen]] of a wedding on the television [[screen|robot|website|online]], which took me twenty minutes on a help [[website|robot|screen|video]]. She waited. She never once said she was too old for this, which is a sentence I have used about a [[website|robot|screen|online]] redesigned last spring.
+> 1 it was not the robot part「不是機器那一部分」，指操作機器的技術。screen、website、video 都接不上與「詞彙」的對照。
+> 2 a video of my cousin's wedding「我表姐婚禮的影片」。robot、website、screen 都不是被播放的那段內容。
+> 3 on the television screen「在電視螢幕上」。robot、website、online 都不是畫面放大後顯示的地方。
+> 4 on a help website「在一個說明網站上」。robot、screen、video 都不是查操作方法的地方。
+> 5 a website that was redesigned last spring「去年春天改版的一個網站」。robot、screen、online 都不是會「改版」的東西。
++ forehead = 額頭
++ ceiling = 天花板
++ swipe = 滑動
++ patient = 有耐心的
++ redesign = 重新設計、改版
+= 我奶奶八十一歲，直到去年都沒打過視訊。第一次嘗試持續四十秒，而且畫面大部分是她的額頭。第二次是她家的天花板。到第五次，她搞懂了角落那個小畫面就是你自己——那是整台裝置裡最令人困惑的一個概念——而之後她就沒問題了。花了三週的不是機器那一部分，而是詞彙。點一下、滑動、返回、主畫面、關掉一個 app 和關掉手機的差別，還有「紅色按鈕可以表示停止、綠色可以表示開始，而兩個上面都沒有寫字」這件事。我們用紙幫她做了一張清單，貼在桌子上。我也學到一件關於我怎麼教人的事。我一直把手機從她手上拿過來示範，也就是說她看著我成功了大約四十次，而自己一次都沒做過。我比較有耐心的表姐改成坐著不動、把步驟念出來，那就有效了。現在她一週打兩次給高雄的阿姨，而且會把手機拿在正確的距離，這比我爸做得還好。上個月她問我怎麼把一支婚禮影片放到電視螢幕上，而我花了二十分鐘在一個說明網站上才弄懂。她等著。她一次也沒有說自己太老了學不會——而那句話我自己對一個去年春天改版的網站說過。
+
+## 那一年我們都在螢幕裡
+For part of 2021 my school happened on a [[screen|robot|website|video]]. I remember the specific sound of nineteen microphones switching on at once, and the way our maths teacher said my name followed by a question mark, which meant that my face had frozen again. Some things were better. I could rewind him. If I missed a step I could watch the [[video|robot|website|screen]] twice, which in a classroom is not possible, and a quiet classmate of mine answered more questions in two months than in the previous two years, because typing in a box is easier than putting your hand up. Most things were worse. We learned almost nothing in the lessons that needed a room: music, sport, the chemistry where somebody else holds the other end. I did not understand until later that what I missed was not the teaching. It was the twelve minutes between lessons. Nobody can design a break into a timetable on a [[website|robot|screen|online]]. When we came back, the teachers kept the one piece of it that worked: every lesson now has its notes on the class [[website|robot|screen|video]] afterwards, so being ill is no longer a disaster. The rest went in the bin, which is right. A [[robot|screen|website|video]] can deliver a lesson. It cannot do the corridor.
+> 1 my school happened on a screen「我的學校發生在一個螢幕上」。robot、website、video 都不是課程進行的那個表面。
+> 2 I could watch the video twice「我可以把影片看兩次」。robot、website、screen 都不是被重看的那段內容。
+> 3 a timetable on a website「網站上的課表」。robot、screen、online 都不是課表被放上去的地方。
+> 4 its notes on the class website「課堂筆記放在班級網站上」。robot、screen、video 都不是筆記被存放的地方。
+> 5 a robot can deliver a lesson, it cannot do the corridor「機器可以上課，但做不到走廊那件事」。screen、website、video 都接不上這個對照。
++ microphone = 麥克風
++ rewind = 倒回
++ freeze = 畫面凍住
++ timetable = 課表
++ disaster = 災難
+= 2021 年有一段時間，我的學校發生在一個螢幕上。我記得十九支麥克風同時打開的那個特定聲音，也記得我們數學老師唸我名字後面加一個問號的語氣，那表示我的畫面又凍住了。有些事比較好。我可以把他倒回去。如果我漏掉一個步驟，我可以把影片看兩次，而這在教室裡做不到；而我一個很安靜的同學，在兩個月裡回答的問題比前兩年加起來還多，因為在框裡打字比舉手容易。大部分的事比較糟。那些需要一個房間的課，我們幾乎什麼都沒學到：音樂、體育，以及需要別人幫你扶著另一端的化學。我是後來才懂，我錯過的不是教學，是下課那十二分鐘。沒有人能把一個「下課」設計進網站上的課表裡。等我們回去之後，老師們留下了當中唯一有用的一件事：現在每一堂課的筆記事後都會放在班級網站上，所以生病不再是災難。其餘的都進了垃圾桶，那是對的。機器可以上一堂課，但它做不到走廊那件事。
+
+## 不存在的那個團
+There is a Korean boy band whose members are drawn. They appear as animated figures with names and personalities, release songs, go on music programmes, and sell subscriptions on the same paid messaging service as human idols. Behind each character is a performer whose movement is captured and mapped onto the drawing in real time, which is why the dancing looks human and slightly wrong at once. A student quoted in a Korean newspaper said she chats with two of them and finds it unremarkable. I did not know what to think until I watched a concert clip. The audience were not pretending. They knew exactly what they were looking at: a [[screen|robot|website|video]] with a band on it, lit so that the band seems to stand on the stage. What they were there for was the voice, the lyrics and the three thousand other people. The criticisms write themselves. A group that is partly a [[robot|website|screen|video]] can never be ill, never age, never say the wrong thing, and never leave; the company owns what a human member could walk away from. The fans' defence writes itself too: every idol is already a designed [[video|robot|website|screen]] of a person, and this one is honest about it. I keep going back to the shape of the room. People in the dark, holding a light up, watching a [[robot|website|screen|video]] and feeling less alone because of the strangers either side of them. That part has not changed since before anything was [[online|upstairs|indoors|downtown]].
+> 1 a screen with a band on it「一個上面有樂團的螢幕」。robot、website、video 都不是那個被打光的平面。
+> 2 a group that is partly a robot「一個部分是機器的團體」。website、screen、video 都接不上「不會生病、不會變老」這些性質。
+> 3 a designed video of a person「一個被設計出來的人的影像」。robot、website、screen 都接不上粉絲這個論點。
+> 4 watching a robot and feeling less alone「看著一台機器，卻因此覺得沒那麼孤單」。website、screen、video 都接不上這個對照。
+> 5 since before anything was online「在任何東西上線之前就是這樣」。upstairs、indoors、downtown 都不是這個時間對照需要的字。
++ animated = 動畫的
++ capture = 捕捉
++ map onto = 對應到
++ criticism = 批評
++ defence = 辯護
+= 有一個韓國男團，成員是畫出來的。他們以有名字、有個性的動畫角色出現，發歌、上音樂節目，而粉絲訂閱的是跟真人偶像同一個付費訊息服務。每個角色背後都有一位表演者，他的動作被捕捉下來、實時對應到那個畫上，這也是為什麼那些舞看起來同時既像人、又有點不對。一位被韓國報紙引述的大學生說，她會跟其中兩位聊天，而她不覺得這有什麼奇怪。我原本不知道該怎麼想，直到我看了一段演唱會片段。觀眾不是在假裝。他們非常清楚自己在看什麼：一個上面有樂團的螢幕，打光打得像那個團真的站在舞台上。他們來這裡要的是聲音、歌詞，和另外三千個人。批評很容易寫。一個部分是機器的團體永遠不會生病、不會變老、不會在採訪裡說錯話，也永遠不會離開；而擁有這些角色的公司，擁有的是一個真人成員可以走掉的東西。粉絲的辯護也很容易寫：每個偶像本來就已經是一個被設計出來的人的影像，而至少這一個對這件事很誠實。我一直回想那個房間的形狀。人們在黑暗裡，舉著一盞燈，看著一台機器，卻因為左右兩邊的陌生人而覺得沒那麼孤單。那個部分，在任何東西上線之前就已經是這樣了。
+
+## 練習室的那支影片
+Every Korean group puts out a dance practice clip: one fixed camera, a mirror wall, no costumes, no effects, usually filmed in a day. It is the cheapest thing a company makes and for a lot of fans it is the best. You see which member counts under their breath, who recovers first after a mistake, who is tired. Somebody always wears odd socks. The stage version of the same song is edited across nine camera angles so that you can never watch one person for more than two seconds, which is thrilling and tells you almost nothing. The practice [[video|robot|website|screen]] does the opposite: one angle, three minutes, no rescue. My dance class watched one together at half speed on the studio [[screen|robot|website|online]] and copied eight counts for a month. We got the arms. We did not get the thing that makes it look easy, which turns out to be the legs. Our teacher said the reason these clips are useful is that they show practice as it actually is, and that most people my age have only ever seen the finished version of everything, on a [[screen|robot|website|video]] where somebody has already cut out the forty bad takes. The group's own [[website|robot|screen|video]] keeps every practice clip going back years. Watching the oldest ones is the real lesson: in the first one, they are not good. Nobody tells you that about anybody famous, and no [[robot|screen|website|online]] will tell you either unless you go looking.
+> 1 the practice video does the opposite「練習室的影片做的是相反的事」。robot、website、screen 都不是被拍下來的那段內容。
+> 2 at half speed on the studio screen「用半速在教室的螢幕上」。robot、website、online 都不是播放畫面的地方。
+> 3 on a screen where somebody has already cut out the forty bad takes「在一個別人早就剪掉四十次失敗的螢幕上」。robot、website、video 都不是你觀看的那個表面。
+> 4 the group's own website keeps every practice clip「那個團自己的網站留著每一支練習影片」。robot、screen、video 都不是存放影片的地方。
+> 5 no robot will tell you either「也沒有任何機器會告訴你」。screen、website、online 都接不上「主動告訴你」這件事。
++ fixed camera = 固定機位
++ costume = 表演服
++ odd socks = 不成對的襪子
++ thrilling = 刺激的
++ take = （拍攝的）一次
+= 每個韓國團體都會發一支練習室的舞蹈影片：一個固定機位、一面鏡牆、沒有表演服、沒有特效，通常一天就拍完。這是一家公司做的最便宜的東西，而對很多粉絲來說，它是最好的。你看得出哪個成員會小聲數拍、誰出錯後最快回到隊伍、誰很累。總有人穿著不成對的襪子。同一首歌的舞台版會剪在九個機位之間，讓你永遠不能看同一個人超過兩秒，那很刺激，卻幾乎什麼都沒告訴你。練習室的影片做的是相反的事：一個角度、三分鐘、沒有救援。我的舞蹈班一起用半速在教室的螢幕上看了一支，然後練了一個月的八拍。我們學到了手。我們沒學到那個讓它看起來很輕鬆的東西，而那原來是腿。我們老師說這些影片有用的原因，是它們呈現練習真正的樣子，而我這個年紀的大多數人，只在一個別人早就剪掉四十次失敗的螢幕上看過每件事的完成版。那個團自己的網站留著每一支練習影片，一直回到好幾年前。看最早的那幾支才是真正的功課：第一支裡，他們並不好。關於任何有名的人，沒有人會告訴你這件事，也沒有任何機器會告訴你，除非你自己去找。
+
+## 用別人的聲音唱歌
+Two years ago somebody uploaded a song that had never been recorded: an existing track, sung in a famous singer's voice, made by software trained on that voice. It sounded real enough that the comments argued about whether it was. Thousands of these exist now on every large [[website|robot|screen|video]], and they have produced a problem nobody has solved. A voice is not a song. Copyright law was written to protect what is written and recorded, so it handles the tune and the words, and it is much less clear about the sound of a particular throat. Some singers have said publicly that they do not mind, or have licensed their voices on purpose for a share of the money. Others have said it feels like having their face used. The fan argument is that a cover made with a [[robot|screen|website|video]] is only what fans have always done with a karaoke machine, which is partly true and partly misses the point, because the machine is not imitating the singer. What has actually happened is that one more thing has moved from being a skill to being a setting on a [[screen|robot|website|online]]. There is a small sign of where this goes. A singer I follow put out a [[video|robot|website|screen]] of herself singing badly on purpose, with the caption that no [[robot|screen|website|video]] can do this bit, and the comments were the kindest I have seen under anything.
+> 1 on every large website「在每個大型網站上」。robot、screen、video 都不是這些作品被上傳的地方。
+> 2 a cover made with a robot「用機器做出來的翻唱」。screen、website、video 都接不上「製作者」這個角色。
+> 3 a setting on a screen「螢幕上的一個設定」。robot、website、online 都不是設定出現的地方。
+> 4 put out a video of herself singing badly on purpose「發了一支自己故意唱壞的影片」。robot、website、screen 都不是被發布的那段內容。
+> 5 no robot can do this bit「沒有機器做得到這一段」。screen、website、video 都接不上這個對照。
++ track = 一首錄音作品
++ copyright = 著作權
++ tune = 曲調
++ licence = 授權
++ caption = 說明文字
+= 兩年前，有人上傳了一首從來沒有被錄過的歌：一首既有的曲子，用一位知名歌手的聲音唱出來，由一套用那個聲音訓練出來的軟體做成。它聽起來真到留言區在爭論它是不是真的。現在每個大型網站上都有成千上萬這種作品，而它們產生了一個沒有人解決的問題。聲音不是歌。著作權法是為了保護「被寫下來的」和「被錄下來的」東西而訂的，所以它處理曲調和歌詞，而對於某一個特定喉嚨的聲音，它就不清楚得多。有些歌手公開說他們不介意，或者刻意把自己的聲音授權出去、分一份收入。也有人說那感覺像自己的臉被拿去用。粉絲的論點是，用機器做出來的翻唱，只是粉絲一直在用卡拉 OK 做的事，而這部分是對的、部分沒抓到重點，因為卡拉 OK 不會模仿那位歌手。真正發生的事是：又有一件事從「一項能力」變成了「螢幕上的一個設定」。關於這件事會往哪裡走，有一個小小的跡象。我追蹤的一位歌手發了一支自己故意唱壞的影片，說明文字寫著「沒有機器做得到這一段」，而那底下的留言是我在任何東西下面看過最溫柔的。
+
+## 一分鐘的視訊簽名會
+To get a video call with a member you usually buy albums, enter a draw, and win. Then you are given a slot: one or two minutes, on a date, with a number. My cousin won one in March. She prepared for nine days. She wrote four things she wanted to say on a card, practised them in Korean, chose a shirt, cleaned the wall behind her, and borrowed a ring light. Then the [[screen|robot|website|video]] turned on, a staff member said her name, and she had sixty-eight seconds. She used eleven of them apologising for her pronunciation. He told her it was good. She asked whether he had eaten. He said yes and asked the same back. The timer appeared in the corner of the [[screen|robot|website|online]], the call ended, and she sat on the floor of her bedroom and cried for twenty minutes, which she says were the best twenty minutes of the year. Afterwards she would not let anybody see the recording, which the company sends you, and she has not put a single second of that [[video|robot|website|screen]] anywhere [[online|upstairs|indoors|downtown]]. I asked why not. She said that if she posted it, it would become a thing people have opinions about, and right now it is a thing that happened to her. That is the most sensible sentence anybody in my family has said about a [[robot|website|screen|video]].
+> 1 the screen turned on「螢幕亮了起來」。robot、website、video 都不是視訊開始時亮起來的那樣東西。
+> 2 the timer appeared in the corner of the screen「計時器出現在螢幕角落」。robot、website、online 都沒有角落可以顯示計時。
+> 3 a single second of that video「那段影片的任何一秒」。robot、website、screen 都不是她收到的那個檔案。
+> 4 anywhere online「網路上任何地方」。upstairs、indoors、downtown 都不是她沒有上傳的那個地方。
+> 5 anybody in my family has said about a robot「我家任何人說過關於機器的話」，這裡指整件以螢幕為中心的事。website、screen、video 都接不上這個概括。
++ draw = 抽籤
++ slot = 時段
++ ring light = 環形補光燈
++ pronunciation = 發音
++ timer = 計時器
+= 要拿到和某位成員的視訊通話，通常要買專輯、參加抽籤、然後中籤。接著你會拿到一個時段：一到兩分鐘，一個日期，一個號碼。我表姐三月中了一個。她準備了九天。她把四件想說的事寫在卡片上，用韓文練過，挑了一件襯衫，把身後的牆擦乾淨，還借了一盞環形補光燈。然後螢幕亮了起來，一位工作人員唸了她的名字，而她有六十八秒。她用掉其中十一秒為自己的發音道歉。他跟她說很好。她問他吃飯了嗎。他說吃了，然後問了她同一個問題。計時器出現在螢幕角落，通話結束，她坐在自己房間的地板上哭了二十分鐘，而她說那是這一年最好的二十分鐘。之後她不讓任何人看公司寄來的那份錄影，而她也沒有把那段影片的任何一秒放到網路上任何地方。我問為什麼不放。她說如果她貼出去，它就會變成一件大家有意見的事，而現在它是一件發生在她身上的事。那是我家任何人說過關於這些以機器為中心的事情裡，最有道理的一句話。
+
+## 貓和那台掃地機器人
+Our cat has decided that the cleaning machine is a slow, stupid animal that must be supervised. When it starts, she does not run. She walks to the middle of the floor, sits down in its path, and waits, and when it bumps into her and politely turns away, she follows it. She has done this every second day for two years. Last month my brother filmed it and the [[video|robot|website|screen]] is four minutes of a cat escorting a [[robot|website|screen|video]] around a living room like a small angry manager. The [[robot|website|screen|video]] has learned nothing. The cat has learned everything: she knows which corner it gets stuck in and sits there in advance. Twice she has sat on it and been driven around the room, which she tolerates with the expression of somebody being carried to a meeting she did not agree to. The strange part is what happened when it broke. It stopped for nine days waiting for a wheel, and the cat sat next to it for a while every afternoon, in a way that I am not going to describe as worry because my mother would never recover from being right. When it started again, she resumed her duties immediately. My brother put the clip on a pet [[website|robot|screen|video]] and it got eleven thousand views, which is more attention than anything else in our house, including my results, which are also on a [[website|robot|screen|online]] somewhere.
+> 1 the video is four minutes of a cat escorting「那支影片是四分鐘的貓在押送」。robot、website、screen 都不是被拍下來的那段內容。
+> 2 a cat escorting a robot around a living room「一隻貓押著一台機器人繞客廳」。website、screen、video 都不會在地板上移動。
+> 3 the robot has learned nothing「那台機器人什麼都沒學到」。website、screen、video 都不會學習。
+> 4 put the clip on a pet website「把那段短片放到一個寵物網站上」。robot、screen、video 都不是影片被上傳的地方。
+> 5 my results, which are also on a website somewhere「我的成績，也在某個網站上」。robot、screen、online 都不是成績被公布的那個地方。
++ supervise = 監督
++ escort = 押送、護送
++ tolerate = 容忍
++ resume = 恢復
++ duty = 職責
+= 我家的貓已經認定那台清掃機器是一隻很慢、很笨、必須被監督的動物。它啟動的時候，她不會跑。她會走到地板中央，坐在它的路線上等著，而當它撞到她、很有禮貌地轉開時，她就跟著它。這件事她每隔一天做一次，做了兩年。上個月我弟把它拍下來，那支影片是四分鐘的貓押著一台機器人繞客廳，像一個生氣的小主管。那台機器什麼都沒學到。那隻貓什麼都學到了：她知道它會卡在哪個角落，而且會事先坐在那裡。她有兩次坐在它上面被載著繞房間，她容忍的表情像一個被抬去參加自己沒同意的會議的人。奇怪的部分是它壞掉的時候。它停了九天等一個輪子，而那隻貓每天下午都在它旁邊坐一陣子，而我不打算把那個描述成擔心，因為我媽如果被證明是對的，我就永遠別想翻身。它重新啟動時，她立刻恢復了職責。我弟把那段短片放到一個寵物網站上，得到一萬一千次觀看，比我們家其他任何東西得到的注意都多，包括我的成績，而我的成績也在某個網站上。
+
+## 阿姨以為鏡頭關了
+At my cousin's online wedding reception, which happened because half the family could not travel, my aunt believed she had turned her camera off. She had not. For eleven minutes, in a small square at the top right of everybody's [[screen|robot|website|video]], she ate noodles, read something on her phone, said a short and extremely frank sentence about the groom's shirt, and tried to get her own dog off the sofa by pointing at it. Forty-one people watched. Nobody told her, because telling her would have meant admitting that we were all watching her instead of the speeches. My uncle eventually typed a [[message|robot|screen|website]] into the chat saying her camera was on, which she did not see, because her phone was the thing she was reading. It was my cousin, the bride, who finally said her name out loud from the top table. There was a pause. Then my aunt said, with enormous dignity, that the shirt was still a bad choice, and forty-one people laughed at the same time, which on a [[screen|robot|website|online]] arrives as a wave of small delays and sounds like applause. We have the recording. It is the only part of the [[video|robot|website|screen]] anybody has watched twice. The groom now owns a different shirt, and the little [[robot|screen|website|video]] of my aunt eating noodles is the family's most requested clip.
+> 1 at the top right of everybody's screen「在每個人螢幕的右上角」。robot、website、video 都沒有右上角可以放那個小方格。
+> 2 typed a message into the chat「在聊天室裡打了一則訊息」。robot、screen、website 都不是會被打進聊天室的東西。
+> 3 which on a screen arrives as a wave of small delays「在螢幕上會變成一波小小的延遲」。robot、website、online 都不是笑聲抵達的地方。
+> 4 the only part of the video anybody has watched twice「那段影片裡唯一有人看過兩次的部分」。robot、website、screen 都不是被重看的檔案。
+> 5 the little robot of my aunt eating noodles「阿姨吃麵的那個小小機器」，家人用來開玩笑的說法。screen、website、video 都接不上這個玩笑的指稱。
++ reception = 婚宴
++ frank = 直白的
++ groom = 新郎
++ dignity = 尊嚴
++ applause = 掌聲
+= 在我表姐的線上婚宴上——之所以是線上，是因為一半的家人沒辦法長途旅行——我阿姨以為她已經把鏡頭關掉了。她沒有。有十一分鐘，在每個人螢幕右上角的一個小方格裡，她吃麵、看手機上的東西、說了一句關於新郎襯衫的、簡短而極度直白的話，還用手指著想把自己的狗趕下沙發。四十一個人看著。沒有人告訴她，因為告訴她就等於承認我們全都在看她，而不是在聽致詞。我舅舅後來在聊天室裡打了一則訊息，說她的鏡頭開著，而她沒有看到，因為她正在讀的就是她的手機。最後是新娘、我表姐，從主桌把她的名字唸出來。停頓了一下。然後我阿姨帶著極大的尊嚴說，那件襯衫還是選得很糟，而四十一個人同時笑出來——那在螢幕上會變成一波小小的延遲，聽起來像掌聲。我們有那份錄影。那是那段影片裡唯一有人看過兩次的部分。新郎現在有另一件襯衫了，而「阿姨吃麵的那個小小機器」是我們家最常被點播的片段。
+
+## 轉圈圈的那個圖案
+Nobody designed the loading circle to be a famous image and yet everybody my age could draw it from memory. It appears when a device is waiting for something and does not know how long: a connection, a file, a reply. Older systems showed a bar that filled up, which is honest when the amount is known and a lie when it is not, so somebody chose a shape with no end, which turned out to be the exact right design and the most annoying thing on any [[screen|robot|website|video]]. I have spent real hours of my life watching it. On a slow train, waiting for a [[video|robot|website|screen]] to start, I have watched it go round forty times and refused to give up, which is a feeling with no good name: the sunk cost of waiting. The honest fact is that most of those spins are not the fault of the [[website|robot|screen|online]] I am shouting at. They are the fault of a tunnel. What I have slowly learned is to use the pause. A circle going round is about four seconds of nothing, and four seconds is long enough to look out of a window, which on a train is usually better than whatever the [[video|robot|website|screen]] was going to be. I am not going to pretend I do this every time. But I did it twice last week, and both times the [[robot|screen|website|video]] finished loading while I was not looking, which felt like being let off something.
+> 1 the most annoying thing on any screen「任何螢幕上最惱人的東西」。robot、website、video 都不是這個圖案出現的表面。
+> 2 waiting for a video to start「等一段影片開始」。robot、website、screen 都不是「開始播放」的那個東西。
+> 3 the fault of the website I am shouting at「我正在罵的那個網站的錯」。robot、screen、online 都不是被罵的對象。
+> 4 better than whatever the video was going to be「比那段影片本來會是什麼都好」。robot、website、screen 都不是你本來要看的內容。
+> 5 the robot finished loading while I was not looking「我沒在看的時候，那台機器載完了」。screen、website、video 都接不上這個結尾的指稱。
++ loading = 載入中
++ bar = 進度條
++ spin = 轉一圈
++ sunk cost = 沉沒成本
++ let off = 被放過
+= 沒有人把那個載入圈設計成一個著名的圖案，然而我這個年紀的每個人都能憑記憶把它畫出來。它出現在一台裝置正在等某樣東西、而且不知道要等多久的時候：一個連線、一個檔案、一則回覆。比較舊的系統會顯示一條會填滿的進度條，而那在數量已知時是誠實的，在數量未知時是說謊，所以有人選了一個沒有終點的形狀，結果那是完全正確的設計，也是任何螢幕上最惱人的東西。我這輩子真的花了好幾個小時在看它。在慢車上，等一段影片開始，我看著它轉了四十圈還不肯放棄，而那是一種沒有好名字的感覺：等待的沉沒成本。誠實的事實是，那些轉圈大多不是我正在罵的那個網站的錯。那是一個隧道的錯。我慢慢學到的是「利用那個停頓」。一個轉著的圈大約是四秒鐘的空白，而四秒鐘長到足夠你看一眼窗外，而在火車上，那通常比那段影片本來會是什麼都好。我不會假裝我每次都這麼做。但我上週做了兩次，而兩次那台機器都在我沒看的時候載完了，那感覺像被放過了一樣。
+
+## 那一晚我們把螢幕關掉
+In August the power went off in our building for six hours, at night, in summer, and because the pump is electric there was no shower either. My brother complained for forty minutes and then stopped, because there was nobody to complain to: no [[screen|robot|website|video]] to look at, no fan, nothing to read in a dark room. Then we went downstairs, and so had everybody else. Our building has forty-two apartments and I had met perhaps six of the people in them. That night I learned that the man on the fourth floor repairs pianos and that two sisters downstairs own a telescope, which they carried out to the car park for anybody to use. We saw Saturn. It looked like a sticker. Somebody's grandfather brought a radio that ran on batteries and we listened to a baseball game instead of watching it, which was better, because nine people heard it at once and nobody could check the score on a [[screen|robot|website|online]] first. The power returned at two. Every light came on in the same moment, everybody groaned, and we all went in and back to our own [[screen|robot|website|video]]. I have not spoken to the piano man since. I know his name now, and this is all easier to write on a [[website|robot|screen|video]] than to say in a corridor, which is the honest ending rather than the nice one. I would not choose another blackout. I would choose the car park, and no [[robot|screen|website|online]] can arrange that for us.
+> 1 no screen to look at「沒有螢幕可以看」。robot、website、video 都不是那天晚上停電後看不到的那樣東西。
+> 2 check the result on a screen first「先在螢幕上查結果」。robot、website、online 都不是查比分的那個表面。
+> 3 back to our own screen「回到自己的螢幕前」。robot、website、video 都不是每個人各自面對的那樣東西。
+> 4 easier to say in writing on a website「寫在網站上比較容易說出口」。robot、screen、video 都不是這句話被寫下的地方。
+> 5 no robot can arrange that for us「沒有機器能幫我們安排那件事」。screen、website、online 都接不上「安排一個夜晚」這件事。
++ power = 電力
++ pump = 水泵
++ telescope = 望遠鏡
++ groan = 哀號
++ blackout = 停電
+= 八月的時候，我們大樓停電六個小時，在晚上，在夏天，而因為抽水泵是電動的，也沒辦法洗澡。我弟抱怨了四十分鐘然後停了，因為沒有人可以抱怨：沒有螢幕可以看、沒有電風扇、在一個黑房間裡也沒有東西可以讀。接下來發生的事是我一直在想的。我們下樓，而其他所有人也都下樓了。我們這棟有四十二戶，而我大概只認識其中六個人。那一晚我學到四樓那位先生修鋼琴，而樓下有兩姊妹有一台望遠鏡——她們把它搬到停車場，讓任何人都能用。我們看到了土星。它看起來像一張貼紙。某個人的阿公搬來一台用電池的收音機，我們聽了一場棒球賽，而不是看，那樣更好，因為九個人同時聽到，沒有人能先在螢幕上查比分。電在凌晨兩點回來。每一盞燈都在同一刻亮起來，所有人都哀號了一聲，然後我們全都進屋，回到自己的螢幕前。從那之後我沒有再跟那位修鋼琴的先生說過話。我現在知道他的名字了，而這些全部寫在網站上，比在走廊上說出口容易——那是誠實的結尾，不是好聽的那個。我不會想再來一次停電。我會想要那個停車場，而那是沒有任何機器能幫我們安排的。
