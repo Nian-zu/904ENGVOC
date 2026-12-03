@@ -1,0 +1,419 @@
+## 十萬七千八百一十二
+In January 2026 the Ministry of the Interior published the figure for the previous year: 107,812 babies were born in Taiwan in 2025. That is a drop of 27,044 from 2024, a fall of about twenty per cent in one year, and the tenth consecutive year of decline. Put the decade in a line and the shape is clear. In 2016 there were 208,440 births; by 2021 it was 153,820; by 2024 it was 134,856; and then last year the number fell below one hundred and ten [[thousand|hundred|dozen|million]]. The fertility rate was 0.7, which is lower than Japan, Singapore or South Korea. The National Development Council, which publishes a projection every two years, had its low estimate at 126,000 for 2025, and the real figure came in about eighteen [[thousand|hundred|dozen|million]] below even that; the council's own head said in March that the previous estimate had been too optimistic. This year's projection is between 92,000 and 97,000, which would be the first time Taiwan has had fewer than one [[hundred|dozen|thousand|million]] thousand births. These are not abstract numbers for my class. There are thirty-six of us in a room built for forty-eight, our year has eight classes where my mother's had fourteen, and last term two primary schools near us merged. One of them had closed a building and kept twelve [[dozen|hundred|thousand|centimeter]] desks in it, stacked in rows, with about five [[centimeters|dozens|hundreds|millions]] of dust on the top one.
+> 1 fell below one hundred and ten thousand「跌到十一萬以下」。hundred、dozen、million 都接不上這個數量級。
+> 2 about eighteen thousand below even that「甚至比那個還低大約一萬八千」。hundred、dozen、million 都接不上這個差距。
+> 3 fewer than one hundred thousand births「出生數少於十萬」。dozen、thousand、million 都不能和 thousand 組成「十萬」。
+> 4 kept twelve dozen desks in it「裡面留著十二打課桌」。hundred、thousand、centimeter 都不是這裡用來數課桌的單位。
+> 5 about five centimeters of dust「大約五公分厚的灰塵」。dozens、hundreds、millions 都不是厚度單位。
++ ministry = 部
++ consecutive = 連續的
++ fertility rate = 生育率
++ projection = 推估
++ merge = 合併
+= 2026 年 1 月，內政部公布了前一年的數字：2025 年台灣有 107,812 個嬰兒出生。那比 2024 年少了 27,044 人，一年內下降約百分之二十，而且是連續第十年下降。把這十年排成一列，形狀就很清楚。2016 年有 208,440 個出生；到 2021 年是 153,820；到 2024 年是 134,856；而去年這個數字跌到十一萬以下。生育率是 0.7，低於日本、新加坡和南韓。每兩年發布一次推估的國家發展委員會，原本把 2025 年的低推估放在 126,000，而實際數字甚至比那個還低大約一萬八千；該會主委三月時說，前一次的估計「比較樂觀了一點」。今年的推估是 92,000 到 97,000 之間，那將是台灣第一次出生數少於十萬。這些對我們班來說不是抽象的數字。我們三十六個人在一間為四十八人建的教室裡，我們這一屆有八個班，而我媽那一屆有十四個；上學期我們附近有兩所國小合併。其中一所關掉了一棟樓，裡面留著十二打課桌，一排一排堆著，而最上面那張積了大約五公分厚的灰塵。
+
+## 每四點九分鐘一個
+The December 2025 figure came with a sentence that stayed with me: 9,027 babies were born that month, which works out at one baby about every 4.9 minutes. In the same month 17,450 people died, which is one about every 2.5 minutes. Taiwan has been in what the newspapers call a reversed state since February 2021, meaning that every single month since then has had more deaths than births. The yearly total for 2025 was a natural decrease of 92,456 people, and the population finished the year at 23,299,132, falling for the twenty-fourth month in a row. Numbers of this size are hard to feel, so our geography teacher made us convert them into a classroom. If Taiwan's whole population were a [[thousand|hundred|dozen|million]] people in a hall, two hundred and six of them would be over sixty-five and one hundred and sixteen would be under fifteen. Our class of thirty-six would represent about twenty-three [[million|thousand|hundred|dozen]] people. One pupil asked what the number would be when we are forty, and the teacher said that the projection runs to 2075 and that she was not going to put it on the board. The crude birth rate was 4.56 per [[thousand|hundred|dozen|million]]. The figure I keep is smaller. In November the monthly total fell below eight [[thousand|hundred|dozen|centimeter]] for the first time, to 7,946, which is fewer than the number of people who live within eight hundred [[centimeters|dozens|hundreds|millions]] of my building, twice over.
+> 1 if Taiwan's whole population were a thousand people in a hall「如果台灣全部人口是大廳裡的一千個人」。hundred、dozen、million 都接不上這個比例換算。
+> 2 would represent about twenty-three million people「會代表大約兩千三百萬人」。thousand、hundred、dozen 都接不上這個數量級。
+> 3 4.56 per thousand「千分之四點五六」。hundred、dozen、million 都不是粗出生率使用的分母。
+> 4 fell below eight thousand for the first time「第一次跌破八千」。hundred、dozen、centimeter 都接不上這個數字。
+> 5 within eight hundred centimeters of my building「在我家大樓八百公分範圍內」。dozens、hundreds、millions 都不是距離單位。
++ work out at = 換算成
++ reversed = 逆轉的
++ natural decrease = 自然減少
++ crude birth rate = 粗出生率
++ pupil = 學生
+= 2025 年 12 月的數字附帶一句留在我心裡的話：那個月出生 9,027 個嬰兒，換算起來大約每 4.9 分鐘一個。同一個月有 17,450 人死亡，大約每 2.5 分鐘一個。台灣從 2021 年 2 月起就處在報紙所稱的「生不如死」狀態，也就是從那時起每一個月的死亡人數都多於出生人數。2025 年全年的自然減少是 92,456 人，而人口在年底是 23,299,132 人，連續第二十四個月下降。這種大小的數字很難感覺，所以我們地理老師要我們把它們換算成一間教室。如果台灣全部人口是大廳裡的一千個人，其中會有兩百零六個超過六十五歲，一百一十六個不到十五歲。我們班三十六個人會代表大約兩千三百萬人裡的一小塊。有位同學問，等我們四十歲時那個數字會是多少，而老師說推估做到 2075 年，而她不打算把它寫在黑板上。粗出生率是千分之四點五六。我留下的那個數字比較小。十一月的單月總數第一次跌破八千，只有 7,946，那比住在我家大樓八百公分範圍內的人數的兩倍還少。
+
+## 四百六十七萬
+At the end of 2025 Taiwan crossed a line demographers had marked years in advance. People aged sixty-five and over reached 4,673,155, just over twenty per cent of the population, and by the standard definition that makes this a super-aged society. The thresholds are seven per cent for an ageing society, fourteen for an aged one and twenty for super-aged, and Taiwan passed all three in about thirty years, faster than almost anywhere. Fourteen of the twenty-two cities and counties are past the line; Taipei is highest at 24.18 per cent, Hsinchu County lowest at about fifteen. What the percentage hides is the arithmetic underneath. Four [[million|thousand|hundred|dozen]] six hundred thousand people is more than the entire population of New Zealand. The working-age group now supports a far larger group than when my grandparents were my age. Our teacher put it in a way nobody argued with: in 1993 there were about nine working-age people for every person over sixty-five, and now there are fewer than four. The part that interests me is not the panic, which is everywhere, but the ordinary consequences. The lift in our building was rebuilt last year with handrails, the buttons were lowered by about ten [[centimeters|dozens|hundreds|millions]], and a folding seat was fitted forty [[centimeters|dozens|hundreds|millions]] from the floor. The clinic downstairs now has a queue of several [[dozen|hundred|thousand|centimeter]] people by eight in the morning, mostly over seventy, and the pharmacy has hired two [[hundred|dozen|thousand|million]] hours a month of extra help.
+> 1 four million six hundred thousand people「四百六十萬人」。thousand、hundred、dozen 都接不上這個數量級。
+> 2 lowered by about ten centimeters「降低了大約十公分」。dozens、hundreds、millions 都不是長度單位。
+> 3 forty centimeters from the floor「離地四十公分」。dozens、hundreds、millions 都不是高度單位。
+> 4 a queue of several dozen people「幾十個人的隊伍」。hundred、thousand、centimeter 都不是這裡用來數人的單位。
+> 5 two hundred hours a month of extra help「每月兩百小時的額外人力」。dozen、thousand、million 都接不上這個工時規模。
++ demographer = 人口學家
++ threshold = 門檻
++ ageing = 高齡化的
++ ratio = 比率
++ handrail = 扶手
+= 2025 年底，台灣跨過了一條人口學家好幾年前就標好的線。六十五歲以上的人口達到 4,673,155 人，剛好超過總人口的百分之二十，而按照標準定義，那使這裡成為超高齡社會。門檻是高齡化社會百分之七、高齡社會百分之十四、超高齡社會超過百分之二十，而台灣在大約三十年內走完三個階段，比幾乎任何地方都快。二十二個縣市中已有十四個越過那條線；台北最高，百分之二十四點一八，新竹縣最低，約百分之十五。那個百分比藏起來的是底下的算術。四百六十萬人比整個紐西蘭的人口還多。工作年齡的那一群現在要支撐的群體，比我祖父母在我這個年紀時大得多，而這個比率還在移動。我們老師用一種沒有人反駁的方式說：1993 年每一位六十五歲以上的人，大約有九位工作年齡的人；現在不到四位。讓我感興趣的不是那種到處都有的恐慌，而是那些平常的後果。我們大樓的電梯去年重做，加了扶手和一面鏡子，而按鈕降低了大約十公分，還加了一個離地四十公分的折疊座椅。樓下的診所現在早上八點就有幾十個人的隊伍，大多超過七十歲，而藥局多請了每月兩百小時的額外人力。
+
+## 零點零八公分
+In January 2026 NASA published its figure for how much the sea rose during 2025, and the answer was 0.08 of a [[centimeter|dozen|hundred|million]]. That is less than a millimetre, and it is far below the long-term rate of about 0.44 centimetres a year, and it is much less than the 0.59 recorded in 2024. For a day the number was used online as proof that the subject is exaggerated, which is the wrong conclusion, and the reason is in the same press release. A mild La Niña moved an enormous amount of water out of the ocean onto land, mostly as rain over the Amazon basin, and water in a river system is water that is not in the sea. Meanwhile several [[thousand|hundred|dozen|million]] floats of an international programme measured record ocean warming in the same year, and warm water expands. So two effects pulled in opposite directions and the visible result was a very small rise. The scientist quoted put it bluntly: the extra water in the Amazon will reach the ocean within a year, and rapid rise will soon return. This is the most useful thing a [[million|thousand|hundred|centimeter]] graphs cannot teach you. A single year of any measurement is weather; the trend is the thing. If you looked only at 2025 you would be wrong by several [[centimeters|dozens|hundreds|millions]] by the end of the century, and the thirty-year line shows the rate roughly doubling, from about two tenths of a [[centimeter|dozen|hundred|million]] a year to nearly half.
+> 1 0.08 of a centimeter「零點零八公分」。dozen、hundred、million 都不是長度單位。
+> 2 several thousand floats of an international programme「一個國際計畫的好幾千個浮標」。hundred、dozen、million 都接不上這個數量。
+> 3 a million graphs cannot teach you「一百萬張圖都教不了你」。thousand、hundred、centimeter 都接不上這個誇張的數量。
+> 4 wrong by several centimeters「誤差好幾公分」。dozens、hundreds、millions 都不是長度單位。
+> 5 two tenths of a centimeter a year「每年零點二公分」。dozen、hundred、million 都不是長度單位。
++ millimetre = 毫米
++ exaggerate = 誇大
++ basin = 流域
++ float = 浮標
++ expand = 膨脹
+= 2026 年 1 月，NASA 公布了 2025 年海平面上升多少的數字，而答案是零點零八公分。那不到一毫米，遠低於每年約零點四四公分的長期速率，也比 2024 年記錄到的零點五九少得多。有大約一天的時間，這個數字在網路上被當成「整件事被誇大了」的證據，而那正是完全錯誤的結論，原因就在同一份新聞稿裡。一次溫和的拉尼娜把極大量的水從海洋移到陸地上，主要是落在亞馬遜流域的大雨，而停在河川系統裡的水，就是不在海裡的水。同時，一個國際計畫的好幾千個浮標在同一年測到破紀錄的海洋暖化，而溫暖的水會膨脹。所以兩個效應往相反的方向拉，而看得見的結果是極小的上升。被引述的科學家說得很直接：亞馬遜多出來的水會在一年內抵達海洋，而快速的上升很快就會回來。這是一百萬張圖都教不了你的、最有用的一件事。任何測量的單一年份都是天氣；趨勢才是那樣東西。如果你只看 2025 年，到本世紀末你會誤差好幾公分；而三十年的那條線顯示速率大約加倍了，從每年零點二公分變成接近零點五。
+
+## 三十年間加倍
+A study published in February 2025 took three decades of satellite measurements and reported something that is easy to say and hard to absorb: the rate at which the sea is rising has doubled. In 1993 the oceans were gaining about 2.1 millimetres a year; by 2023 the figure was about 4.5. Both of those are small enough to be invisible from a beach, which is the whole difficulty of the subject. A European service puts the average since 1999 at 3.64 millimetres a year, with a total rise of 9.38 [[centimeters|dozens|hundreds|millions]] over twenty-six years, and reports that the trend itself has increased by about thirty per cent between the first decade of that period and the last. Measuring this at all is a small miracle. Five satellites in succession, each handing over to the next, have tracked the height of the sea surface to within a few [[centimeters|dozens|hundreds|millions]] from more than a [[thousand|hundred|dozen|million]] kilometres up, and the awkward part is that the land moves too, so tide gauges on a sinking coast and satellites measuring the water have to be reconciled. Why it matters is not the average. It is that a rise of ten [[centimeters|dozens|hundreds|millions]] turns a storm that used to flood a street once a decade into one that floods it every two or three years, and a [[hundred|dozen|thousand|million]] of those streets are in Taiwan.
+> 1 a total rise of 9.38 centimeters「總共上升 9.38 公分」。dozens、hundreds、millions 都不是長度單位。
+> 2 to within a few centimeters「精確到幾公分以內」。dozens、hundreds、millions 都不是長度單位。
+> 3 from more than a thousand kilometres up「從一千多公里的高空」。hundred、dozen、million 都接不上這個高度。
+> 4 a rise of ten centimeters「上升十公分」。dozens、hundreds、millions 都不是長度單位。
+> 5 a hundred of those streets are in Taiwan「那樣的街道在台灣有上百條」。dozen、thousand、million 都接不上這個數量。
++ absorb = 理解、吸收
++ in succession = 接連地
++ tide gauge = 潮位計
++ reconcile = 使一致
++ flood = 淹水
+= 2025 年 2 月發表的一項研究，拿了三十年的衛星測量資料，報告了一件容易說、難以理解的事：海平面上升的速率加倍了。1993 年海洋每年大約增加 2.1 毫米；到 2023 年那個數字大約是 4.5。這兩個數字都小到在海灘上看不出來，而那正是這個題目全部的困難。一個歐洲的服務把 1999 年以來的平均放在每年 3.64 毫米，二十六年總共上升 9.38 公分，並回報那個趨勢本身在這段期間的第一個十年和最後一個十年之間增加了約三成。能測量這件事本身就是個小小的奇蹟。五顆接連的衛星，一顆交接給下一顆，從一千多公里的高空把海面高度追蹤到幾公分以內；而尷尬的部分是陸地也在動，所以設在正在下沉的海岸上的潮位計，和測量水面的衛星，必須被調成一致。它之所以重要不是因為那個平均值。而是因為上升十公分，會把一場原本十年淹一次街的風暴，變成兩三年就淹一次的風暴——而那樣的街道在台灣有上百條。
+
+## 雲林七點二七，基隆三點四
+The national birth figure hides enormous local differences. In 2025 the highest crude birth rate in Taiwan was in Yunlin, at 7.27 per [[thousand|hundred|dozen|million]], followed by Taitung at 6.05 and Penghu at 5.96. The lowest were Keelung at 3.40, Chiayi County at 3.41 and Tainan at 3.70. So a baby was more than twice as likely to be born, per head of population, in Yunlin as in Keelung, which is not what anybody would guess, because Yunlin is usually discussed as a place young people leave. The explanation is partly an illusion of arithmetic. A crude rate divides births by everybody, and a county with many older residents and few people in their thirties can still show a high rate if the few who are there have children earlier. Hsinchu City, which has the youngest population in Taiwan at 15.37 per cent under fifteen, is the clearest case of the opposite effect: a [[hundred|dozen|thousand|million]] thousand young engineers, good childcare, and a rate that looks ordinary. Our class mapped all twenty-two figures on a chart a [[hundred|dozen|thousand|million]] centimetres wide, and the shape surprised everybody, because it does not line up with rich and poor, or north and south, or city and country. The teacher said that was the point of the exercise. Two [[dozen|hundred|thousand|million]] numbers, and not one simple story, and about forty [[centimeters|dozens|hundreds|millions]] of chart left over.
+> 1 7.27 per thousand「千分之七點二七」。hundred、dozen、million 都不是粗出生率使用的分母。
+> 2 a hundred thousand young engineers「十萬個年輕工程師」。dozen、thousand、million 都不能和 thousand 組成「十萬」。
+> 3 a chart a hundred centimetres wide「一張一百公分寬的圖表」。dozen、thousand、million 都接不上這個寬度。
+> 4 two dozen numbers「二十幾個數字」。hundred、thousand、million 都接不上二十二個縣市的規模。
+> 5 about forty centimeters of chart left over「圖表多出大約四十公分」。dozens、hundreds、millions 都不是長度單位。
++ crude rate = 粗率
++ per head = 每人、按人口計算
++ illusion = 錯覺
++ childcare = 托育
++ line up with = 與…一致
+= 全國的出生數字藏起了巨大的地方差異。2025 年台灣粗出生率最高的是雲林，千分之七點二七，接著是台東六點零五和澎湖五點九六。最低的是基隆三點四零、嘉義縣三點四一和台南三點七零。所以按人口計算，一個嬰兒出生在雲林的機率是出生在基隆的兩倍以上，而那不是任何人會猜的結果，因為雲林通常被當成年輕人離開的地方來討論。解釋一部分是算術上的錯覺。粗率是用出生數除以全部人口，而一個有很多年長居民、很少三十幾歲人口的縣，如果那少數在當地的人比較早生小孩，還是可以顯示出高的粗率。新竹市是相反效果最清楚的例子——它有台灣最年輕的人口，十五歲以下占百分之十五點三七：十萬個年輕工程師、良好的托育，以及一個看起來很普通的粗率。我們班把全部二十二個數字畫在一張一百公分寬的圖表上，而那個形狀讓所有人意外，因為它和貧富、南北、城鄉都不一致。老師說那就是這個練習的重點。二十幾個數字，而沒有一個簡單的故事，還有大約四十公分的圖表剩下來。
+
+## 一打為什麼是十二
+A [[dozen|hundred|thousand|centimeter]] is twelve, and the reason that number survived into a world that counts in tens is that twelve divides beautifully. You can split it in half, into thirds, into quarters and into sixths without using a fraction, while ten only gives you halves and fifths. Anybody selling eggs, bread or nails in a market cares a great deal about this, because a customer wants a quarter of what is on the table and wants it now. The system goes further than people realise. Twelve dozen is a gross, which is a [[hundred|dozen|thousand|million]] and forty-four, and twelve gross is a great gross, which is one thousand seven hundred and twenty-eight; and old British money used twelve pence to a shilling for the same reason. Twelve also comes from the sky: the moon goes round roughly twelve times a year, which is why so many calendars have twelve months. The metric system beat it everywhere except where human hands are involved. We still buy eggs by the [[dozen|hundred|thousand|million]], screws in boxes of a [[hundred|dozen|thousand|centimeter]], and rulers marked in thirty [[centimeters|dozens|hundreds|millions]], which is not a round number of inches either. Our maths teacher asked which base we would choose if we were starting again, and after an argument the class voted for twelve, by twenty-two votes to fourteen, which is a result you cannot divide neatly by anything.
+> 1 a dozen is twelve「一打是十二」。hundred、thousand、centimeter 都不是十二這個數量的名稱。
+> 2 a hundred and forty-four「一百四十四」。dozen、thousand、million 都接不上這個數字。
+> 3 buy eggs by the dozen「以打為單位買蛋」。hundred、thousand、million 都不是買蛋常用的單位。
+> 4 screws in boxes of a hundred「一百顆一盒的螺絲」。dozen、thousand、centimeter 都接不上這個包裝數量。
+> 5 rulers marked in thirty centimeters「刻到三十公分的尺」。dozens、hundreds、millions 都不是長度單位。
++ fraction = 分數
++ gross = 籮（十二打）
++ pence = 便士
++ shilling = 先令
++ base = 進位基數
+= 一打是十二，而這個數字能存活到一個用十進位計數的世界裡，原因是十二可以漂亮地整除。你可以把它分成一半、三分之一、四分之一和六分之一，都不必用分數，而十只給你一半和五分之一。任何在市場上賣蛋、麵包或釘子的人都非常在意這件事，因為客人想要桌上東西的四分之一，而且現在就要。這套系統比人們以為的走得更遠。十二打是一籮，也就是一百四十四；十二籮是一大籮，也就是一千七百二十八；而舊的英國貨幣用十二便士換一先令，原因相同。十二也來自天空：月亮一年繞大約十二圈，這就是為什麼那麼多曆法有十二個月。公制在幾乎所有地方都打敗了它，除了有人的手參與的地方。我們還是以打為單位買蛋、買一百顆一盒的螺絲，用刻到三十公分的尺——而那也不是一個整數的英寸。我們數學老師問，如果重新開始，我們會選哪一個進位基數；而在一場爭論之後，全班以二十二票對十四票投給了十二——那是一個沒辦法被任何數字整齊地除開的結果。
+
+## 一百萬秒和十億秒
+Here is the cheapest way to feel the difference between the words we use carelessly. A [[million|hundred|dozen|centimeter]] seconds is about eleven and a half days. A billion seconds is about thirty-one and a half years. A trillion seconds is about thirty-one and a half thousand years, which takes you back well before writing. The three words sound like a row of steps and are nothing of the kind. This is worth keeping in your head whenever a number appears in the news, because a headline that says a hundred [[million|dozen|centimeter|thousand]] and a headline that says a billion look similar on a page and differ by a factor of ten. Money works the same way. If you earned one dollar every second, with no sleeping, you would pass a [[million|dozen|hundred|centimeter]] in under a fortnight and reach a billion when you were in your thirties. Our teacher did a version of this on the corridor floor with a tape measure: one millimetre for a thousand, so a million became a [[meter|dozen|hundred|thousand]] and a billion became a kilometre, which does not fit in a school. Then she asked us to mark Taiwan's annual births on it. One hundred and seven thousand came out at just under eleven [[centimeters|dozens|hundreds|millions]], a piece of tape you could hide under your hand.
+> 1 a million seconds is about eleven and a half days「一百萬秒大約十一天半」。hundred、dozen、centimeter 都接不上這個時間換算。
+> 2 a headline that says a hundred million「寫著一億的標題」。dozen、centimeter、thousand 都不能和 hundred 組成這個數量。
+> 3 you would pass a million in under a fortnight「不到兩週就會超過一百萬」。dozen、hundred、centimeter 都接不上這個金額。
+> 4 a million became a meter「一百萬變成一公尺」。dozen、hundred、thousand 都不是長度單位。
+> 5 just under eleven centimeters「略少於十一公分」。dozens、hundreds、millions 都不是長度單位。
++ carelessly = 隨便地
++ factor = 倍數
++ fortnight = 兩週
++ tape measure = 捲尺
++ annual = 年度的
+= 這是感受「我們隨便使用的那些詞」之間差別最便宜的方法。一百萬秒大約十一天半。十億秒大約三十一年半。一兆秒大約三萬一千五百年，那會把你帶回文字出現之前很久。這三個詞聽起來像一排階梯，而它們完全不是。每當一個數字出現在新聞裡，這件事值得放在腦袋裡，因為一個寫著「一億」的標題和一個寫著「十億」的標題，在版面上看起來很像，而相差十倍。錢也是同樣的運作方式。如果你每秒賺一元，而且不睡覺，你不到兩週就會超過一百萬，而要到三十幾歲才會到十億。我們老師用捲尺在走廊地板上做了一個版本：一毫米代表一千，所以一百萬變成一公尺，而十億變成一公里——那在學校裡放不下。然後她要我們在上面標出台灣一年的出生數。十萬七千出來是略少於十一公分，一段你可以用手蓋住的膠帶。
+
+## 一公分裡面有什麼
+Hold your finger and thumb one [[centimeter|dozen|hundred|million]] apart and you are holding a gap you can divide a very long way down. Ten millimetres fit in it, which you can see on a ruler. A thousand of the next unit down, the micrometre, fit in a millimetre, and a human hair is about seventy of those across. A red blood cell is about eight micrometres, so roughly a [[thousand|dozen|hundred|million]] of them would stretch across your centimetre in single file. Below that is the nanometre, a thousandth of a micrometre; a strand of DNA is about two and a half nanometres wide, and a [[million|dozen|hundred|thousand]] nanometres make a millimetre. The jump that breaks people's imagination is the one from things you can see to things you cannot, and it is only about three steps. The same ladder runs upwards. A [[hundred|dozen|thousand|centimeter]] centimetres is a metre, a hundred thousand of them is a kilometre, and about four [[hundred|dozen|thousand|million]] centimetres would take you round the earth. Our science teacher's version of this is a single sheet of paper. It is about a tenth of a millimetre thick, so a hundred sheets make a centimetre, and she holds up a ream and says that everything we will study this year happens somewhere between the thickness of one sheet and the height of the stack.
+> 1 one centimeter apart「相距一公分」。dozen、hundred、million 都不是長度單位。
+> 2 roughly a thousand of them would stretch across your centimetre「大約一千個才排滿你那一公分」。dozen、hundred、million 都接不上這個算出來的數量。
+> 3 a million nanometres make a millimetre「一百萬奈米等於一毫米」。dozen、hundred、thousand 都接不上這個換算。
+> 4 a hundred centimetres is a metre「一百公分是一公尺」。dozen、thousand、centimeter 都接不上這個換算。
+> 5 about four hundred million centimetres would take you round the earth「大約四十億公分可以繞地球一圈」。dozen、thousand、million 這裡接不上與 million 組成的那個數量級。
++ micrometre = 微米
++ nanometre = 奈米
++ single file = 排成一列
++ ladder = 階梯
++ ream = 一包（五百張紙）
+= 把你的食指和拇指張開相距一公分，你握著的是一個可以往下細分很久的間隙。十毫米裝得進去，那你在尺上看得見。一千個下一級的單位——微米——裝得進一毫米，而一根頭髮大約是七十個微米寬。一個紅血球大約八微米，所以大約一千個才排滿你那一公分，排成一列。再往下是奈米，微米的千分之一；一股 DNA 大約兩點五奈米寬，而一百萬奈米等於一毫米。打破人們想像力的那一跳，是從看得見的東西到看不見的東西，而它只有大約三步。同樣的階梯也往上延伸。一百公分是一公尺，十萬公分是一公里，而大約四十億公分可以繞地球一圈。我們自然老師的版本是一張紙。它大約零點一毫米厚，所以一百張是一公分；而她舉起一包紙說，我們今年要學的一切，都發生在一張紙的厚度和這一疊的高度之間的某個地方。
+
+## 把紙對折四十二次
+Everybody has heard that you cannot fold a sheet of paper more than seven or eight times, and everybody has tried it, and the reason it fails is not strength but geometry: each fold doubles the thickness and halves the width, so the paper runs out of width before your hands run out of force. A student in the United States broke the record in 2002 using a single roll of toilet paper about a kilometre long and folded it twelve times. The interesting part is the arithmetic going the other way. Start with a sheet a tenth of a millimetre thick. Ten folds makes it about ten [[centimeters|dozens|hundreds|millions]] thick, roughly a book. Twenty folds is about a [[hundred|dozen|thousand|million]] metres, a tall building. Thirty folds is a hundred kilometres, which is above the atmosphere. Forty-two folds, famously, is about four [[hundred|dozen|thousand|million]] thousand kilometres, which would reach the moon, and fifty-one would reach the sun. None of this is a trick; it is what doubling does, and it is the same reason a [[thousand|dozen|hundred|centimeter]] grains of rice on the first square of a chessboard becomes an impossible number by the last. Our class folded a large sheet seven times, measured it at about one [[centimeter|dozen|hundred|million]], and then spent the rest of the lesson arguing about whether the moon result counts as a fact or a joke. The teacher said both.
+> 1 about ten centimeters thick「大約十公分厚」。dozens、hundreds、millions 都不是厚度單位。
+> 2 about a hundred metres「大約一百公尺」。dozen、thousand、million 都接不上這個高度。
+> 3 about four hundred thousand kilometres「大約四十萬公里」。dozen、thousand、million 都不能和 thousand 組成這個數量。
+> 4 a thousand grains of rice on the first square「第一格上的一千粒米」。dozen、hundred、centimeter 都接不上這個比喻的數量。
+> 5 measured it at about one centimeter「量出來大約一公分」。dozen、hundred、million 都不是厚度單位。
++ fold = 對折
++ halve = 使減半
++ atmosphere = 大氣層
++ grain = 粒
++ chessboard = 棋盤
+= 每個人都聽過一張紙不能對折超過七、八次，而每個人都試過；而它失敗的原因不是力氣，是幾何：每一次對折都讓厚度加倍、寬度減半，所以紙在你的手用完力氣之前就先用完寬度。2002 年美國一位學生用一卷大約一公里長的衛生紙打破紀錄，折了十二次。有意思的部分是往另一個方向的算術。從一張零點一毫米厚的紙開始。十次對折讓它大約十公分厚，差不多一本書。二十次大約是一百公尺，一棟高樓。三十次是一百公里，那在大氣層之上。四十二次——這很有名——大約是四十萬公里，那會抵達月球；而五十一次會抵達太陽。這些都不是把戲；這就是「加倍」所做的事，也是為什麼棋盤第一格上的一千粒米，到最後一格會變成一個不可能的數字。我們班把一張大紙折了七次，量出來大約一公分，然後把剩下的課堂時間花在爭論「月球那個結果算事實還是算笑話」。老師說兩者都是。
+
+## 身體裡有多少個細胞
+A reasonable modern estimate for the number of cells in an adult human body is about thirty-seven trillion, which is thirty-seven [[million|dozen|hundred|centimeter]] million, and the honest version of that sentence is that nobody counted them. The figure comes from adding up organ by organ: estimate the volume of a tissue, estimate the size of its cells, divide, and keep a careful note of how uncertain each step is. Red blood cells alone account for perhaps three quarters of the total, because they are tiny and there are enormous numbers of them; a single drop of blood holds about five [[million|dozen|hundred|centimeter]] of them. Brain cells, which people assume dominate, are a much smaller share. There is a second population that complicates the question. The bacteria living in and on you were once said to outnumber your own cells ten to one, a claim that was repeated for decades and has since been revised: the current estimate is roughly one to one, which is still about thirty-seven trillion organisms that are not you. All of this fits in a space you can measure with a tape. Your gut, unfolded, would cover a large part of a tennis court; the blood vessels, laid end to end, would run for tens of [[thousands|dozens|hundreds|centimeters]] of kilometres, and the whole arrangement is packed into something about one [[hundred|dozen|thousand|million]] and seventy [[centimeters|dozens|hundreds|millions]] tall that has to get on a bus.
+> 1 thirty-seven million million「三十七兆」。dozen、hundred、centimeter 都接不上這個數量級。
+> 2 about five million of them「大約五百萬個」。dozen、hundred、centimeter 都接不上一滴血裡的紅血球數量。
+> 3 tens of thousands of kilometres「好幾萬公里」。dozens、hundreds、centimeters 都接不上這個長度規模。
+> 4 about one hundred and seventy centimetres tall「大約一百七十公分高」。dozen、thousand、million 都接不上這個身高。
+> 5 seventy centimeters tall「七十公分」裡的 centimeters 是身高單位。dozens、hundreds、millions 都不是長度單位。
++ estimate = 估計
++ organ = 器官
++ tissue = 組織
++ outnumber = 數量上超過
++ blood vessel = 血管
+= 一個成年人體內細胞數量的合理現代估計大約是三十七兆，也就是三十七個百萬個百萬，而這句話誠實的版本是：沒有人真的數過。那個數字是一個器官一個器官加起來的：估計一種組織的體積、估計它的細胞大小、相除，並且仔細記下每一步有多不確定。單是紅血球大概就占了總數的四分之三，因為它們很小而且數量巨大；一滴血裡大約有五百萬個。人們以為會占多數的腦細胞，比例小得多。還有第二個族群讓這個問題更複雜。住在你身上和體內的細菌曾被說成以十比一的比例多過你自己的細胞，而那個說法被重複了幾十年，之後被修正了：目前的估計大約是一比一——那仍然是大約三十七兆個「不是你」的生物。這一切都裝在一個你可以用捲尺量出來的空間裡。你的腸子攤開來會覆蓋一座網球場的一大部分；血管首尾相接會延伸好幾萬公里，而整套安排被塞進一個大約一百七十公分高、而且還得趕公車的東西裡。
+
+## 十的次方
+There is a short film from 1977 that starts with a picnic blanket in Chicago and zooms out by a factor of ten every ten seconds, and it is still the best explanation of scale anybody has made. Ten metres up you see the park. A [[hundred|dozen|thousand|million]] metres up you see the city. At ten [[thousand|dozen|hundred|centimeter]] metres you see the lake, at a [[million|dozen|hundred|centimeter]] metres the curve of the earth, and about forty steps later you are outside the galaxies. Then it reverses and goes inwards from a hand to a cell to a molecule to a single carbon nucleus, which takes about as many steps in the other direction. What the film teaches is that the universe is mostly empty at both ends and that interesting things happen in a narrow band in the middle where we happen to live. The idea has a practical use in school, which is estimating. If you cannot calculate something, work out the power of ten it belongs to and you will usually be close enough to catch a mistake. How many hairs on a head: ten [[thousand|dozen|hundred|centimeter]]? A hundred thousand? That is the right level of confidence, and a hundred thousand is about right. How thick is a hair: a tenth of a millimetre, so a hundred of them across one [[centimeter|dozen|hundred|million]]. Our teacher calls this the only maths skill she expects us to still have at forty.
+> 1 a hundred metres up you see the city「上升一百公尺，你看到城市」。dozen、thousand、million 都接不上這個高度。
+> 2 at ten thousand metres you see the lake「到一萬公尺你看到那座湖」。dozen、hundred、centimeter 都接不上這個高度。
+> 3 at a million metres the curve of the earth「到一百萬公尺是地球的弧」。dozen、hundred、centimeter 都接不上這個高度。
+> 4 ten thousand? A hundred thousand?「一萬？十萬？」。dozen、hundred、centimeter 都接不上這個估計的數量級。
+> 5 a hundred of them across one centimeter「一公分裡並排一百根」。dozen、hundred、million 都不是長度單位。
++ zoom out = 鏡頭拉遠
++ factor = 倍數
++ nucleus = 原子核
++ band = 帶、區間
++ estimate = 估算
+= 有一部 1977 年的短片，從芝加哥的一塊野餐布開始，每十秒把鏡頭拉遠十倍，而它至今仍是任何人做過最好的「尺度」解說。上升十公尺，你看到那座公園。上升一百公尺，你看到城市。到一萬公尺你看到那座湖，到一百萬公尺是地球的弧，而大約四十步之後，你在星系之外。然後它反轉，從一隻手往內走到一個細胞、一個分子，再到單一個碳原子核，而那在另一個方向上花掉差不多同樣多的步數。這部片教的是：宇宙在兩端大部分都是空的，而有趣的事情發生在中間一條窄窄的帶子裡，而我們剛好住在那裡。這個想法在學校有一個實用的用途，就是估算。如果你算不出某樣東西，先弄清楚它屬於十的哪一次方，你通常就夠接近，足以抓出一個錯誤。一顆頭上有幾根頭髮：一萬？十萬？那就是正確的信心程度，而十萬大致正確。一根頭髮多粗：零點一毫米，所以一公分裡並排一百根。我們老師說這是她唯一期待我們四十歲時還留著的數學能力。
+
+## 千分之一秒
+Different sports stop the clock at different places, and the reason is honesty about their own equipment. Athletics times to a hundredth of a second, because the start and the finish can each be measured to about that and no better; a thousandth would be a false claim. Swimming does the same. Speed skating and some cycling events go to a thousandth, because the timing gates are more precise than a human body leaving a block. Formula One qualifying goes to a thousandth and has produced ties. What everybody avoids is the next step down. A [[thousand|dozen|hundred|million]]th of a second sounds impressive and would be meaningless, because at ten metres a second a thousandth is already one [[centimeter|dozen|hundred|million]] of travel, which is less than the width of a painted line and less than the error in deciding when a torso crosses it. The rules therefore say what happens when the clock cannot separate two athletes: in athletics a dead heat stands, and both get the medal, which has happened at Olympic level. In swimming the pads are read to a thousandth internally and then rounded to a hundredth, and ties are declared rather than broken, which upsets people who want a winner. My favourite case is from a [[hundred|dozen|thousand|million]]-metre freestyle in which two swimmers finished with the same hundredth and the internal figures differed by four [[thousand|dozen|hundred|million]]ths, and the officials refused to use them, and a [[million|dozen|hundred|centimeter]] people on the internet disagreed about it for a week.
+> 1 a thousandth of a second sounds impressive「千分之一秒聽起來很厲害」。dozen、hundred、million 都接不上這個精度說法。
+> 2 a thousandth is already one centimeter of travel「千分之一秒已經是一公分的位移」。dozen、hundred、million 都不是長度單位。
+> 3 a hundred-metre freestyle「一百公尺自由式」。dozen、thousand、million 都接不上這個項目距離。
+> 4 differed by four thousandths「相差四個千分之一」。dozen、hundred、million 都接不上這個精度。
+> 5 a million people on the internet「網路上一百萬個人」。dozen、hundred、centimeter 都接不上這個人數。
++ gate = 感測門
++ qualifying = 排位賽
++ tie = 同分、並列
++ dead heat = 同時抵達
++ round = 四捨五入
+= 不同的運動在不同的位置停下時鐘，而原因是對自己器材的誠實。田徑計時到百分之一秒，因為起點和終點各自大約只能測到那個程度，不能更好；千分之一會是一個虛假的宣稱。游泳也一樣。競速滑冰和部分自由車項目計到千分之一，因為感測門比一個離開起跑架的人體更精確。一級方程式的排位賽計到千分之一，而且出現過並列。每個人都避開的是再往下那一步。千分之一秒聽起來很厲害，而再往下會沒有意義，因為在每秒十公尺的速度下，千分之一秒已經是一公分的位移——那比一條漆上去的線還窄，也比「判斷軀幹何時越過它」的誤差更小。因此規則規定了當時鐘無法分開兩位選手時會發生什麼：在田徑，同時抵達就維持，兩個人都拿獎牌，而這在奧運層級發生過。在游泳，觸板在內部被讀到千分之一，然後四捨五入到百分之一，而並列會被宣告，不會被打破，那讓想要一個贏家的人很不滿。我最喜歡的案例來自一場一百公尺自由式，兩位選手以同樣的百分之一完成，而內部數字相差四個千分之一，裁判拒絕使用它們，而網路上一百萬個人為這件事爭論了一週。
+
+## 四十二點一九五
+A marathon is 42.195 kilometres and the number looks like an accident because it is one. The first modern marathons were about forty kilometres, roughly the distance of the legend they were named after, and the exact figure was not fixed. At the London Olympics of 1908 the course was laid out from Windsor to the stadium, and the finish had to be moved so that it ended in front of the royal box, which added a few hundred metres. That distance, 26 miles and 385 yards, was used again and eventually adopted as the standard in 1921. So every runner in the world, for a [[hundred|dozen|thousand|million]] years, has run an extra 385 yards because of where somebody wanted to sit. The modern measurement is unforgiving. A course has to be measured by bicycle with a calibrated counter along the shortest possible route a runner could take, and the measured line is kept a [[thousand|dozen|hundred|centimeter]]th of the distance short of nothing, meaning they add a small margin so the course can never be found to be under distance. Thirty [[centimeters|dozens|hundreds|millions]] of error per kilometre is enough to invalidate a record. Our school's fun run is advertised as five kilometres and I measured it on a phone at 4.6, which I mentioned once. There were two [[hundred|dozen|thousand|million]] and eleven runners and I was the only one who cared, and one of the teachers said that if I wanted the extra four [[hundred|dozen|thousand|million]] metres I was welcome to run them afterwards.
+> 1 for a hundred years「一百年來」。dozen、thousand、million 都接不上這段時間。
+> 2 a thousandth of the distance「距離的千分之一」。dozen、hundred、centimeter 都接不上這個比例。
+> 3 thirty centimeters of error per kilometre「每公里三十公分的誤差」。dozens、hundreds、millions 都不是長度單位。
+> 4 two hundred and eleven runners「兩百一十一位跑者」。dozen、thousand、million 都接不上這個人數。
+> 5 the extra four hundred metres「多出來的那四百公尺」。dozen、thousand、million 都接不上這個距離。
++ legend = 傳說
++ royal box = 皇室包廂
++ adopt = 採用
++ calibrate = 校準
++ invalidate = 使無效
+= 馬拉松是 42.195 公里，而這個數字看起來像個意外，因為它就是。最早的現代馬拉松大約四十公里，差不多是它命名所本的那個傳說的距離，而確切的數字並沒有固定。在 1908 年的倫敦奧運，路線從溫莎鋪到體育場，而終點必須移動，好讓它結束在皇室包廂前面，那多加了幾百公尺。那個距離，26 英里 385 碼，後來又被使用，最終在 1921 年被採用為標準。所以一百年來，世界上每一位跑者都因為某個人想坐在哪裡而多跑了 385 碼。現代的測量毫不留情。一條路線必須用裝有校準計數器的自行車，沿著跑者可能採取的最短路徑測量，而測量出來的線會刻意比實際多留一點，意思是他們會加上一個小小的餘裕，讓這條路線永遠不會被發現不足距離。每公里三十公分的誤差就足以讓一項紀錄無效。我們學校的趣味跑標示為五公里，而我用手機量出 4.6，這件事我提過一次。那場有兩百一十一位跑者，而我是唯一在意的人；有位老師說，如果我想要那多出來的四百公尺，歡迎我事後自己去跑。
+
+## 一打球員
+Squad sizes are one of those details that shape a sport without anybody noticing. A football team has eleven on the pitch and names a squad of about two [[dozen|hundred|thousand|centimeter]] for a tournament; baseball carries twenty-six on an active roster; a volleyball team lists twelve, which is exactly a [[dozen|hundred|thousand|million]], and that number decides what a coach can do. With twelve you have six on court and six who are either specialists or insurance, so one injury in the wrong position changes the whole system. Basketball's five-a-side with twelve dressed is the most generous ratio in team sport, which is why substitutions there are tactical rather than desperate. The number also decides who gets to belong. A squad of a [[hundred|dozen|thousand|million]] in an American college programme means a player can spend four years in the building and never appear, and a squad of twelve in our school means everybody plays. I have been on both kinds. In my first year I was the thirteenth name on a list of twelve, which is a particular feeling, and I trained for a season and travelled to seven matches and played eleven [[hundred|dozen|thousand|centimeter]] seconds in total, which is about eighteen minutes. The coach knew exactly what that was. On the last day she gave me a card with the number thirteen on it and about two [[centimeters|dozens|hundreds|millions]] of handwriting on the back, and I was on the list of twelve the following year.
+> 1 a squad of about two dozen「大約二十四人的名單」。hundred、thousand、centimeter 都接不上足球隊的名單規模。
+> 2 twelve, which is exactly a dozen「十二，剛好是一打」。hundred、thousand、million 都不是十二這個數量的名稱。
+> 3 a squad of a hundred in an American college programme「美國大學球隊上百人的名單」。dozen、thousand、million 都接不上這個規模。
+> 4 played eleven hundred seconds in total「總共上場一千一百秒」。dozen、thousand、centimeter 都接不上這個算法。
+> 5 about two centimeters of handwriting on the back「背面大約兩公分的手寫字」。dozens、hundreds、millions 都不是長度單位。
++ squad = 球隊名單
++ roster = 名單
++ specialist = 專職球員
++ insurance = 保險、備援
++ substitution = 換人
+= 球隊名單的大小是那種會塑造一項運動、而沒有人注意到的細節。一支足球隊場上十一人，而一場錦標賽會報大約二十四人的名單；棒球的現役名單帶二十六人；排球隊報十二人，剛好是一打，而那個數字決定了一位教練能做什麼。有十二個人，你有六個在場上、六個是專職球員或備援，所以一個位置不對的受傷就會改變整個系統。籃球五人上場、十二人著裝，是團隊運動裡最寬裕的比例，這就是為什麼那裡的換人是戰術性的，而不是走投無路的。這個數字也決定了誰能夠「屬於」。美國大學球隊上百人的名單，意味著一位球員可以在那棟樓裡待四年而從未出場；而我們學校十二人的名單，意味著每個人都會上場。這兩種我都經歷過。我第一年是一張十二人名單上的第十三個名字，那是一種特定的感覺；我練了一季、跟了七場比賽，總共上場一千一百秒，大約十八分鐘。教練完全知道那是什麼。最後一天她給了我一張寫著十三號的卡片，背面有大約兩公分的手寫字，而隔年我在那張十二人的名單上。
+
+## 一公分的差距
+Sport is full of margins too small to see and large enough to decide everything. In the high jump, a bar raised by one [[centimeter|dozen|hundred|million]] is the difference between a championship and fourth place, and at the top of the event the increments are exactly that. In the long jump the measurement is taken from the nearest mark the athlete makes in the sand, so a hand put down behind you costs you the whole jump. Rowing crews have lost Olympic finals by a distance smaller than the length of a shoe after twenty-two [[hundred|dozen|thousand|million]] metres of racing. A golf ball that stops on the lip of the hole is as far from being in as one left a [[hundred|dozen|thousand|million]] metres short, in the scoring sense, which is why that sport produces so much superstition. What interests me is how athletes talk about it afterwards. The ones who last do not say it was luck and do not say it was fate. They say the margin existed because of something earlier: a session skipped in February, a technical change not finished, a lane drawn badly. That is not self-punishment; it keeps the result inside their own control, because a loss by one [[centimeter|dozen|hundred|million]] that was nobody's fault is unbearable and a loss you can work on is a plan. My coach's version is a sentence she repeats: we do not train to win by a [[centimeter|dozen|hundred|million]]; we train so that a centimetre does not decide it.
+> 1 a bar raised by one centimeter「橫竿升高一公分」。dozen、hundred、million 都不是高度單位。
+> 2 twenty-two hundred metres of racing「兩千兩百公尺的比賽」。dozen、thousand、million 都接不上這個距離的說法。
+> 3 one left a hundred metres short「少了一百公尺的那一球」。dozen、thousand、million 都接不上這個距離。
+> 4 a loss by one centimeter「以一公分之差落敗」。dozen、hundred、million 都不是長度單位。
+> 5 win by a centimeter「以一公分取勝」。dozen、hundred、million 都不是長度單位。
++ margin = 差距
++ increment = 遞增幅度
++ crew = 划船隊
++ lip = 洞口邊緣
++ superstition = 迷信
+= 運動充滿了小到看不見、卻大到足以決定一切的差距。在跳高，橫竿升高一公分，就是冠軍和第四名的差別，而在這個項目的頂端，遞增幅度剛好就是那樣。在跳遠，成績是從選手在沙上留下的最近痕跡量起，所以一隻手撐在身後就會毀掉整次試跳。划船隊在兩千兩百公尺的比賽之後，曾以比一隻鞋還短的距離輸掉奧運決賽。一顆停在洞口邊緣的高爾夫球，就計分的意義來說，和少了一百公尺的那一球一樣沒有進洞，而這就是為什麼那項運動產生那麼多迷信。讓我感興趣的是運動員事後怎麼談它。那些能走得久的人不會說那是運氣，也不會說那是命。他們會說那個差距的存在來自更早的某件事：二月跳過的一次訓練、一個沒有完成的技術調整、一次抽到不好的分道。那不是自我懲罰；那是一種把結果留在自己掌控之內的方式，因為「以一公分之差落敗、而那不是任何人的錯」是無法承受的，而「一個你可以改進的失敗」是一個計畫。我教練的版本是她一再重複的一句話：我們不是為了以一公分取勝而訓練；我們訓練，是為了讓一公分決定不了它。
+
+## 一百萬美元的獎金
+Prize money in sport is one of the clearest ways to see what a society values, and the numbers are stranger than you would guess. A single tennis major now pays the winner several [[million|dozen|hundred|centimeter]] dollars, and the player knocked out in the first round takes home a sum larger than most annual salaries, which is why that sport can support several [[hundred|dozen|thousand|million]] professionals. World Athletics, by contrast, paid Olympic gold medallists for the first time only in 2024, at fifty [[thousand|dozen|hundred|centimeter]] dollars a head, and most track athletes earn far less than people assume, because the sport's money sits with federations and broadcasters rather than with competitors. A marathon champion may earn more from one appearance fee than from a year of racing. Women's prize money has moved fast in some sports and barely at all in others; tennis equalised at the majors decades ago, while several team sports still pay a World Cup winner a fraction of the men's figure. The number I find hardest to think about is at the other end. The athlete who finishes ninth in an Olympic final, who has trained for a [[dozen|hundred|thousand|million]] years, receives no medal, no prize money and a diploma, and goes back to a part-time job about two [[centimeters|dozens|hundreds|millions]] of newsprint later.
+> 1 pays the winner several million dollars「付給冠軍好幾百萬美元」。dozen、hundred、centimeter 都接不上這個金額。
+> 2 support several hundred professionals「養得起好幾百位職業選手」。dozen、thousand、million 都接不上這個人數。
+> 3 fifty thousand dollars a head「每人五萬美元」。dozen、hundred、centimeter 都接不上這個金額。
+> 4 trained for a dozen years「訓練了十幾年」。hundred、thousand、million 都接不上一個人的訓練年數。
+> 5 about two centimeters of newsprint later「大約兩公分的報紙版面之後」。dozens、hundreds、millions 都不是長度單位。
++ major = 大滿貫賽
++ knock out = 淘汰
++ federation = 協會
++ appearance fee = 出場費
++ diploma = 獎狀
+= 運動的獎金是看清一個社會重視什麼最清楚的方式之一，而那些數字比你會猜的更奇怪。現在一場網球大滿貫付給冠軍好幾百萬美元，而第一輪就被淘汰的選手帶回家的金額比多數人的年薪還高，這就是為什麼那項運動養得起好幾百位職業選手。相對地，世界田徑總會到 2024 年才第一次付錢給奧運金牌選手，每人五萬美元；而大多數田徑選手賺的遠比人們以為的少，因為這項運動的錢在協會和轉播單位手上，不在參賽者手上。一位馬拉松冠軍從一次出場費賺到的，可能比一整年比賽還多。女性的獎金在某些運動裡移動得很快，在別的運動裡幾乎沒有動；網球幾十年前就在大滿貫上平等了，而好幾項團隊運動付給世界盃冠軍的，仍然只是男子數字的一小部分。我最難思考的數字在另一端。在奧運決賽拿到第九名的選手，訓練了十幾年，沒有獎牌、沒有獎金、拿到一張獎狀，然後在大約兩公分的報紙版面之後，回到一份兼職工作。
+
+## 一千場比賽
+In most team sports, a [[thousand|dozen|hundred|million]] professional appearances is the number that stops being a statistic and becomes a story. Fewer than a [[hundred|dozen|thousand|centimeter]] players in the world have reached it in any single sport, and the ones who do have usually played a [[dozen|hundred|thousand|million]] seasons or more without a long absence. The arithmetic is brutal when you lay it out. Thirty-eight league games a year is a very full season, so a thousand would mean twenty-five years at that rate, which nobody manages; in practice it means cup matches, lower divisions, two or three countries, and a willingness to keep playing after the money stops being large. One goalkeeper I read about counted his career differently. He counted the time, and said he had spent close to two [[million|dozen|hundred|centimeter]] seconds on a pitch, which is about twenty-three days of standing in a goal. The physical record is just as strange. Players who last that long are often measured as slightly shorter at forty than at twenty, because the discs in the spine lose about a [[centimeter|dozen|hundred|million]] of height under decades of load, and that loss does not come back. He said he did not mind. He said the number he cared about was not a thousand; it was one, because he could still name the first.
+> 1 a thousand professional appearances「一千場職業出賽」。dozen、hundred、million 都接不上這個里程碑數字。
+> 2 fewer than a hundred players「不到一百位球員」。dozen、thousand、centimeter 都接不上這個人數。
+> 3 played a dozen seasons or more「打了十幾季以上」。hundred、thousand、million 都接不上一個人的球季數。
+> 4 close to two million seconds「接近兩百萬秒」。dozen、hundred、centimeter 都接不上這個秒數。
+> 5 lose about a centimeter of height「失去大約一公分的身高」。dozen、hundred、million 都不是長度單位。
++ appearance = 出賽
++ absence = 缺席
++ division = 級別
++ disc = 椎間盤
++ load = 負荷
+= 在大多數團隊運動裡，一千場職業出賽是那個不再只是統計數字、而變成一個故事的數字。全世界在任何單一運動裡達到它的球員不到一百位，而達到的人通常打了十幾季以上，中間沒有長期缺席。把算式攤開來看是很殘酷的。一年三十八場聯賽已經是非常滿的一季，所以一千場照那個速度會是二十五年，而沒有人撐得住；實際上它意味著盃賽、較低的級別、兩三個國家，以及在錢不再多之後還願意繼續踢。我讀到的一位守門員用不同的方式計算他的生涯。他數時間，說他在球場上花了接近兩百萬秒，大約是站在球門裡二十三天。身體上的紀錄一樣奇怪。能撐那麼久的球員，四十歲時量出來往往比二十歲時略矮，因為脊椎的椎間盤在幾十年的負荷下會失去大約一公分的身高，而那個失去不會回來。他說他不在意。他說他在意的數字不是一千；是一，因為他還能說出第一場。
+
+## 一百二十公分那條線
+Almost every place that charges children less draws its line at a height rather than an age, and the number is usually one [[hundred|dozen|thousand|million]] and twenty centimetres, marked on a post by the entrance. The reason is practical: a height can be checked in two seconds by a tired member of staff, and an age needs a document. The cost of that convenience falls on the children who do not match their own age. A tall nine-year-old pays adult prices for rides he is too young to enjoy, and a small thirteen-year-old gets a child ticket and is furious about it. My brother crossed the line in one summer. In June he measured a hundred and nineteen [[centimeters|dozens|hundreds|millions]] and went free, and by September he was a hundred and twenty-two and cost my mother the difference about a [[dozen|hundred|thousand|million]] times in a single holiday. He was proud of it for a week and then noticed the money. Some parks have moved to age bands with a [[thousand|dozen|hundred|centimeter]]-word policy page nobody reads, and the staff still look at the post. I asked a woman at a ticket window whether anybody ever argues, and she said about a [[hundred|dozen|thousand|million]] people a day, and that the ones who argue hardest are never the children.
+> 1 one hundred and twenty centimetres「一百二十公分」。dozen、thousand、million 都接不上這個數字。
+> 2 a hundred and nineteen centimeters「一百一十九公分」。dozens、hundreds、millions 都不是長度單位。
+> 3 the difference about a dozen times「那個差價十幾次」。hundred、thousand、million 都接不上一個假期內的次數。
+> 4 a thousand-word policy page「一千字的規定頁面」。dozen、hundred、centimeter 都接不上這個字數。
+> 5 about a hundred people a day「一天大約一百個人」。dozen、thousand、million 都接不上售票口的人數。
++ practical = 實際的
++ convenience = 方便
++ furious = 很生氣
++ band = 級距
++ argue = 爭論
+= 幾乎每個對兒童收較少費用的地方，都把界線畫在身高而不是年齡，而那個數字通常是一百二十公分，標在入口旁邊的柱子上。原因很實際：身高可以讓一個疲倦的工作人員在兩秒內確認，而年齡需要一份證件。那份方便的代價，落在那些和自己年齡不相符的孩子身上。一個高的九歲小孩，為他年紀還太小、玩不來的設施付大人的票價；而一個矮的十三歲小孩拿到兒童票，為此很生氣。我弟弟在一個夏天跨過了那條線。六月他量出一百一十九公分，免費進場；到了九月他是一百二十二，在一個假期裡讓我媽多付那個差價十幾次。他為此得意了一週，然後注意到那些錢。有些樂園改用年齡級距，配上一份沒有人讀的一千字規定頁面，而工作人員還是看那根柱子。我問售票口的一位女士有沒有人會爭論，她說一天大約一百個人，而爭論得最兇的從來不是小孩。
+
+## 第十二桌
+My aunt married her partner in the spring, and what I remember is the counting. The restaurant held twelve tables, which is exactly a [[dozen|hundred|thousand|million]], and she spent two weeks moving names between them. Two relatives had said they would not come. She set their places anyway, with chopsticks and a folded napkin, and when I asked why, she said it cost her about two [[hundred|dozen|thousand|million]] dollars and she could afford to be wrong. The legal part had taken four minutes at a desk in the household registration office, which is the part people argue about and the part that turns out to be paperwork. The afternoon took five hours. My other aunt, who is not related to any of this, counted the guests out loud as they arrived and announced at the end that we were a [[hundred|dozen|thousand|million]] and six, and that she had been to weddings with a [[thousand|dozen|hundred|centimeter]] guests that felt emptier. One of the missing relatives arrived forty minutes late, stood two [[centimeters|dozens|hundreds|millions]] inside the door without taking off his coat, and then sat down at table twelve.
+> 1 exactly a dozen「剛好一打」。hundred、thousand、million 都不是十二這個數量的名稱。
+> 2 about two hundred dollars「大約兩百元」。dozen、thousand、million 都接不上這個金額。
+> 3 a hundred and six「一百零六個人」。dozen、thousand、million 都接不上這個人數。
+> 4 weddings with a thousand guests「有一千位客人的婚禮」。dozen、hundred、centimeter 都接不上這個規模。
+> 5 two centimeters inside the door「在門內兩公分的地方」。dozens、hundreds、millions 都不是長度單位。
++ napkin = 餐巾
++ household registration office = 戶政事務所
++ paperwork = 文書作業
++ announce = 宣布
++ missing = 缺席的
+= 我阿姨在春天和她的伴侶結婚，而我記得的是那些計數。餐廳放得下十二桌，剛好一打，而她花了兩週在桌與桌之間搬動名字。有兩位親戚說過他們不會來。她還是擺好了他們的位子，放了筷子和折好的餐巾；我問為什麼，她說那大約花她兩百元，而她負擔得起猜錯。法律的那部分在戶政事務所的一張桌子前花了四分鐘——那是人們爭論的部分，也是結果只是文書作業的部分。那個下午花了五個小時。我另一位阿姨跟這一切都沒有關係，她在客人抵達時大聲數人，最後宣布我們是一百零六個人，還說她去過有一千位客人、卻感覺更空的婚禮。那兩位缺席的親戚之一遲到四十分鐘，沒脫外套就站在門內兩公分的地方，然後坐到了第十二桌。
+
+## 兩公分的門檻
+Accessibility is mostly arithmetic, and the numbers are smaller than people expect. A doorway step of two [[centimeters|dozens|hundreds|millions]] is nothing to most of us and is a wall to a wheelchair, because the front castors are small and a step that height stops them dead. Most building codes say that a change in level above about one and a half centimetres needs a ramp, and that a ramp should fall one [[centimeter|dozen|hundred|million]] for every twelve it travels forward, which means a step of fifteen centimetres needs nearly two metres of ramp. That is why a shop with three steps and a narrow pavement cannot simply build one. My school audited its own building last year, because a student in year seven uses a chair. We counted a [[hundred|dozen|thousand|million]] and forty-one doorways and found nineteen problems, most of them under three centimetres. Eleven were fixed with rubber wedges that cost a few [[hundred|dozen|thousand|centimeter]] dollars each. Two needed a [[thousand|dozen|hundred|million]] times that, and are still on a list. The student's own comment was the one the teachers quoted afterwards: she said she did not need the building to be perfect, she needed to know which doors worked before she arrived at them.
+> 1 a doorway step of two centimeters「兩公分的門檻」。dozens、hundreds、millions 都不是長度單位。
+> 2 fall one centimeter for every twelve「每前進十二單位下降一公分」。dozen、hundred、million 都不是長度單位。
+> 3 a hundred and forty-one doorways「一百四十一個門口」。dozen、thousand、million 都接不上這個數量。
+> 4 a few hundred dollars each「每個幾百元」。dozen、thousand、centimeter 都接不上這個金額。
+> 5 needed a thousand times that「需要那個的一千倍」。dozen、hundred、million 都接不上這個倍數。
++ accessibility = 無障礙
++ castor = 腳輪
++ building code = 建築法規
++ ramp = 斜坡道
++ wedge = 楔形墊
+= 無障礙大部分是算術，而那些數字比人們以為的更小。兩公分的門檻對我們大多數人來說什麼都不是，對一台輪椅卻是一道牆，因為前面的腳輪很小，那個高度的一階會讓它當場停住。大多數建築法規規定，高低差超過大約一點五公分就需要斜坡道，而斜坡道每向前十二單位應該下降一公分，意思是十五公分的一階需要將近兩公尺的坡道。這就是為什麼一間有三階、人行道又窄的店沒辦法就這樣蓋一條。我們學校去年查核了自己的校舍，因為七年級有一位學生使用輪椅。我們數了一百四十一個門口，找出十九個問題，大多在三公分以下。十一個用每個幾百元的橡膠楔形墊解決了。兩個需要那個的一千倍，而且還在一張清單上。那位學生自己的話，是老師們事後引用的那一句：她說她不需要這棟建築完美，她需要在走到那些門之前就知道哪些門是通的。
+
+## 一千個便當
+The kitchen near my grandmother's flat makes lunch boxes for people who cannot cook for themselves, and the whole operation runs on counting. They aim for a [[thousand|dozen|hundred|million]] boxes a week, which sounds enormous and is twelve volunteers working four mornings. Rice is measured in kilograms, vegetables in hundreds of grams, and the only thing counted one at a time is eggs, by the [[dozen|hundred|thousand|million]], because that is how they arrive. I helped twice. The first morning I was slow and ruined the line, because an assembly line moves at the speed of its worst station, and the woman beside me had been doing her job for a [[dozen|hundred|thousand|million]] years and could place a piece of fish in a box in about a second. The number that changed how I think about the place was not the thousand. It was eleven: they track how many boxes come back uneaten, and eleven a week is their normal, which is about one in a [[hundred|dozen|thousand|million]]. The manager said the hardest part of the job is not the boxes. It is the one [[centimeter|dozen|hundred|million]] of space on each lid where somebody writes a name by hand, because nobody has found a faster way and nobody is willing to stop.
+> 1 a thousand boxes a week「一週一千個便當」。dozen、hundred、million 都接不上這個產量。
+> 2 counted by the dozen「以一打為單位數」。hundred、thousand、million 都接不上雞蛋的計數單位。
+> 3 doing her job for a dozen years「做這個工作十幾年」。hundred、thousand、million 都接不上一個人的工作年數。
+> 4 about one in a hundred「大約百分之一」。dozen、thousand、million 都接不上這個比例。
+> 5 the one centimeter of space on each lid「每個蓋子上那一公分的空間」。dozen、hundred、million 都不是長度單位。
++ lunch box = 便當
++ volunteer = 志工
++ assembly line = 生產線
++ station = 工作站
++ uneaten = 沒吃完的
+= 我奶奶公寓附近的那間廚房，為沒辦法自己做飯的人做便當，而整個運作靠的是計數。他們的目標是一週一千個便當，那聽起來很龐大，實際上是十二位志工做四個早上。米用公斤量，青菜用幾百公克量，而唯一一個一個數的東西是蛋，以一打為單位，因為它們是那樣送來的。我幫過兩次。第一個早上我很慢，把生產線弄壞了，因為一條生產線的速度等於它最差的那個工作站；而我旁邊那位女士做這個工作十幾年了，可以在大約一秒內把一塊魚放進便當盒。改變我對那個地方看法的數字不是一千。是十一：他們會記錄有多少便當沒吃完被送回來，而一週十一個是他們的正常值，大約是百分之一。負責人說這份工作最難的部分不是那些便當。是每個蓋子上那一公分的空間——有人會在那裡用手寫上一個名字，因為沒有人找到更快的方法，也沒有人願意停下來。
+
+## 一百萬張
+In the album business, a [[million|dozen|hundred|thousand]] copies once marked the line between a hit and a phenomenon, and crossing it took a year or more. Korean groups now cross it in a week, and the reason is only partly the music. A physical album has become a package: a copy arrives with photo cards chosen at random, a poster, and a code that enters you in a draw for a video call. So one fan may buy a [[dozen|hundred|thousand|million]] copies at a time, because the shop sells them twelve to a box, and then buy another box when the next version comes out. The industry counts every copy as a sale, which it is, so a figure of two [[million|dozen|hundred|centimeter]] copies may come from far fewer than two million people, and nobody publishes that second number. Some fans have begun posting photographs of what this looks like at home: a [[hundred|dozen|thousand|million]] identical discs in a cupboard, a stack about forty [[centimeters|dozens|hundreds|millions]] high, still sealed, kept because throwing them away feels worse than having them. A few groups have asked their companies to stop making the draws depend on how many copies you buy. Two companies have agreed. The rest have not.
+> 1 a million copies「一百萬張」。dozen、hundred、thousand 都接不上這個銷量門檻。
+> 2 buy a dozen copies at a time「一次買十二張」。hundred、thousand、million 都接不上「一盒十二張」這個數量。
+> 3 two million copies「兩百萬張」。dozen、hundred、centimeter 都接不上這個銷量。
+> 4 a hundred identical discs in a cupboard「櫃子裡一百張一樣的光碟」。dozen、thousand、million 都接不上這個數量。
+> 5 a stack about forty centimeters high「大約四十公分高的一疊」。dozens、hundreds、millions 都不是長度單位。
++ phenomenon = 現象級的事
++ package = 包裝組合
++ draw = 抽選
++ sealed = 未開封的
++ depend on = 取決於
+= 在唱片這一行，一百萬張曾經標記著一首熱門歌和一個現象級事件之間的界線，而跨過它要花一年以上。韓國的團體現在一週就跨過去，而原因只有一部分是音樂。一張實體專輯已經變成一個包裝組合：一張附上隨機挑選的小卡、一張海報，以及一組讓你進入視訊通話抽選的序號。所以一個粉絲可能一次買十二張，因為店家一盒賣十二張；然後在下一個版本出來時再買一盒。業界把每一張都算成一筆銷量，那確實是銷量，所以兩百萬張的數字可能來自遠少於兩百萬人，而沒有人公布第二個數字。有些粉絲開始貼出這件事在家裡長什麼樣子的照片：櫃子裡一百張一樣的光碟，大約四十公分高的一疊，還沒開封，留著，因為丟掉的感覺比留著更糟。有幾個團體要求他們的公司停止讓抽選取決於你買幾張。兩家公司同意了。其餘的沒有。
+
+## 三分鐘
+A big tour's tickets now sell out in about the time it takes to boil water, and the numbers behind that are worth looking at. A concert hall may hold eleven [[thousand|dozen|hundred|million]] seats. The online waiting room before the sale may hold two [[million|dozen|hundred|centimeter]] people, which means that for each seat there are roughly a [[hundred|dozen|thousand|million]] and eighty hopefuls, and that the sale is less a sale than a lottery with a clock on it. My cousin's method was to open a [[dozen|hundred|thousand|million]] tabs across three devices, which is against the rules and is also what everybody does. She got nothing. A friend of hers got two seats in the last row, where the stage is a bright rectangle about two [[centimeters|dozens|hundreds|millions]] wide if you hold your thumb up beside it, and she said it was the best evening of her year. The part I find hardest to accept is what happened next. Within an hour the resale sites listed the same seats at ten times the price, bought by people who had never heard the songs and were not there for the evening at all.
+> 1 eleven thousand seats「一萬一千個座位」。dozen、hundred、million 都接不上場館的座位數。
+> 2 two million people in the waiting room「等候室裡兩百萬人」。dozen、hundred、centimeter 都接不上這個人數。
+> 3 a hundred and eighty hopefuls「一百八十個想買的人」。dozen、thousand、million 都接不上這個比例。
+> 4 open a dozen tabs「開十幾個分頁」。hundred、thousand、million 都接不上分頁的數量。
+> 5 about two centimeters wide「大約兩公分寬」。dozens、hundreds、millions 都不是長度單位。
++ waiting room = 線上等候室
++ hopeful = 想爭取的人
++ tab = 瀏覽器分頁
++ rectangle = 長方形
++ resale = 轉賣
+= 一場大型巡演的票現在在大約煮開一壺水的時間裡就賣完，而背後的數字值得看一看。一座演唱會場館可能有一萬一千個座位。開賣前的線上等候室可能裝了兩百萬人，意思是每個座位大約有一百八十個想買的人，也意思是這場開賣不太像買賣，更像一場有時鐘的抽獎。我表姐的方法是在三台裝置上開十幾個分頁，那違反規定，而且也是每個人都在做的事。她什麼都沒搶到。她的一個朋友搶到最後一排兩個位子——在那裡，舞台是一個明亮的長方形，如果你把拇指豎在旁邊比，大約兩公分寬——而她說那是她那一年最好的一個晚上。我最難接受的是接下來發生的事。一小時內，轉賣網站就把同樣的位子以十倍的價格掛了出來，買下它們的人從沒聽過那些歌，也完全不是為了那個晚上而來。
+
+## 十二個人的團
+A group with twelve members is closer to a company than a band, and the arithmetic shows why. A [[dozen|hundred|thousand|million]] people on one stage means twelve schedules, twelve contracts and twelve opinions about a chorus, and the singing time each one gets in a three-minute song comes to about fifteen seconds. Fans divide along exactly those lines. A member who sings for fifteen seconds may have two [[million|dozen|hundred|centimeter]] followers while the one who sings the chorus has a tenth of that, and nobody can explain or defend the difference. The choreography is the strangest constraint of all. A formation of twelve looks wrong at once if anybody stands even a few [[centimeters|dozens|hundreds|millions]] out of place, so the floor is marked with tape, and the staff who mark it say a comeback takes a [[thousand|dozen|hundred|million]] hours of rehearsal before the first live stage. One member said in an interview that the figure which stayed with him was from a different count. The first time he looked properly at the people working behind one stage, he reached a [[hundred|dozen|thousand|million]] and nine, and only twelve of them were visible from the front.
+> 1 a dozen people on one stage「一個舞台上十二個人」。hundred、thousand、million 都接不上十二這個數量的名稱。
+> 2 two million followers「兩百萬追蹤者」。dozen、hundred、centimeter 都接不上這個人數。
+> 3 a few centimeters out of place「站偏幾公分」。dozens、hundreds、millions 都不是長度單位。
+> 4 a thousand hours of rehearsal「一千小時的排練」。dozen、hundred、million 都接不上這個時數。
+> 5 a hundred and nine people「一百零九個人」。dozen、thousand、million 都接不上舞台背後的工作人數。
++ contract = 合約
++ chorus = 副歌
++ choreography = 編舞
++ formation = 隊形
++ rehearsal = 排練
+= 一個有十二位成員的團體比較接近一間公司，而不是一個樂團，而算術顯示了為什麼。一個舞台上十二個人，意味著十二份行程、十二份合約，和對一段副歌的十二種意見；而在一首三分鐘的歌裡，每個人拿到的演唱時間大約是十五秒。粉絲就沿著那些界線分開。一位唱十五秒的成員可能有兩百萬追蹤者，而唱副歌的那位只有十分之一，沒有人能解釋或為那個差距辯護。編舞是其中最奇怪的限制。十二人的隊形只要有人站偏幾公分就立刻看起來不對，所以地板會用膠帶做記號；而做記號的工作人員說，一次回歸在第一次打歌之前要花一千小時排練。一位成員在訪問裡說，留在他心裡的數字來自另一次計數。他第一次好好看了一個舞台背後工作的人，數到一百零九個人，而從前面只看得見其中十二個。
+
+## 一千張小卡
+Photo cards are the smallest unit of this hobby and the one that explains it best. A card is about five and a half [[centimeters|dozens|hundreds|millions]] by eight and a half, it comes free inside an album, and the one you get is random, which is the whole trick. A group of twelve with four versions of an album produces nearly fifty different cards, so completing a set means luck, money, or trade. My classmate keeps a [[thousand|dozen|hundred|million]] of them in binders, sorted by member and by year, and makes about a [[dozen|hundred|thousand|million]] trades a month in a chat group full of strangers who use nicknames and have never once cheated her. The rarest card she owns was offered three [[thousand|dozen|hundred|centimeter]] dollars and she refused, which she says is the only sensible decision she has ever made about money. Factories print these by the [[million|dozen|hundred|centimeter]], and almost none will ever be framed or insured; they move between teenagers in post offices on Saturday mornings. I asked her what the collection was worth. She said that was the wrong question, and showed me the first card she ever got, which is bent at one corner.
+> 1 five and a half centimeters by eight and a half「五點五公分乘八點五公分」。dozens、hundreds、millions 都不是長度單位。
+> 2 keeps a thousand of them in binders「用資料夾收一千張」。dozen、hundred、million 都接不上這個收藏量。
+> 3 about a dozen trades a month「一個月大約十幾次交換」。hundred、thousand、million 都接不上這個次數。
+> 4 offered three thousand dollars「有人出價三千元」。dozen、hundred、centimeter 都接不上這個金額。
+> 5 print these by the million「以百萬為單位印製」。dozen、hundred、centimeter 都接不上工廠的印製量。
++ photo card = 小卡
++ binder = 資料夾
++ trade = 交換
++ insure = 投保
++ bent = 折到的
+= 小卡是這個興趣裡最小的單位，也是最能解釋它的那個單位。一張卡大約五點五公分乘八點五公分，附在專輯裡免費給你，而你拿到哪一張是隨機的——那就是全部的訣竅。一個十二人的團加上一張專輯的四個版本，就產生將近五十種不同的卡，所以要收齊一套，意味著運氣、金錢，或交換。我同學用資料夾收了一千張，按成員和年份排好，而且一個月在一個群組裡大約做十幾次交換——群裡全是用暱稱的陌生人，而他們從來沒有一次騙過她。她擁有的最稀有的那張，有人出價三千元，她拒絕了；她說那是她在金錢上做過的唯一一個明智決定。工廠以百萬為單位印製這些東西，而幾乎沒有一張會被裱框或投保；它們在星期六早上的郵局之間，在青少年手裡移動。我問她這些收藏值多少。她說那是錯的問題，然後給我看她拿到的第一張卡，那張的一個角折到了。
+
+## 我數到三
+My father counts. When he wants us out of the house he announces that he will count to three, and he has never once reached three, because at two and a half he starts negotiating. My little sister worked this out at the age of five and now treats the whole system as a timetable. Last Sunday he said he would count to three, and she said she needed a [[dozen|hundred|thousand|million]] more minutes, and he said he would give her two. She asked for a [[hundred|dozen|thousand|million]] instead, and he laughed, which was the mistake, because she then asked for a [[thousand|dozen|hundred|million]], and then for a [[million|dozen|hundred|centimeter]]. By that point we were twenty minutes late and he was standing in the doorway explaining how long a million minutes is, which is nearly two years. My mother, who had been in the car since the first count, moved it forward about ten [[centimeters|dozens|hundreds|millions]] and pressed the horn exactly once. Everybody got in. My sister says she has worked out that the real number in this family is my mother.
+> 1 a dozen more minutes「再十幾分鐘」。hundred、thousand、million 都接不上妹妹一開始要的時間。
+> 2 asked for a hundred instead「改要一百（分鐘）」。dozen、thousand、million 都接不上這個往上加的順序。
+> 3 then asked for a thousand「接著要一千」。dozen、hundred、million 都接不上這個往上加的順序。
+> 4 then for a million「接著要一百萬」。dozen、hundred、centimeter 都接不上這個順序，下一句也說了 a million minutes。
+> 5 moved it forward about ten centimeters「把車往前移了大約十公分」。dozens、hundreds、millions 都不是長度單位。
++ announce = 宣布
++ negotiate = 談條件
++ timetable = 時間表
++ doorway = 門口
++ horn = 喇叭
+= 我爸會數數。當他要我們離開家，他會宣布他要數到三，而他一次也沒有數到三，因為到兩點五的時候他就開始談條件。我妹五歲時就想通了這件事，現在把整套系統當成一張時間表。上個星期天他說他要數到三，她說她還需要十幾分鐘，他說他可以給她兩分鐘。她改要一百分鐘，而他笑了——那就是錯誤，因為她接著要一千，然後要一百萬。到那個時候我們已經遲到二十分鐘，而他站在門口解釋一百萬分鐘有多久，將近兩年。我媽從他第一次數數就已經坐在車上，她把車往前移了大約十公分，然後按了喇叭，剛好一次。每個人都上車了。我妹說她已經算出來，這個家裡真正的那個數字是我媽。
+
+## 差一公分
+My uncle built a bookshelf for our living room, and he measured the wall twice, a fact he mentions often. The shelf is one [[centimeter|dozen|hundred|million]] too wide. He has three explanations. The first is that the wall is not straight, which is true of every wall in this building. The second is that the tape measure is old. The third, offered last and loudest, is that a [[centimeter|dozen|hundred|million]] is nothing and that nobody would notice if the rest of us stopped pointing at it. The shelf then stood in the hallway for a [[dozen|hundred|thousand|million]] weeks, holding about a [[hundred|dozen|thousand|million]] books and a bicycle helmet, and my aunt began calling it the hallway shelf, as though that had been the plan from the start. Last Saturday he borrowed a plane from a neighbour, shaved both ends, and slid it into place with room to spare. He says he knew all along it was about a centimetre. He also says it is the only thing he has ever built that cost him a [[thousand|dozen|hundred|centimeter]] dollars in wood and two months of being right.
+> 1 one centimeter too wide「寬了一公分」。dozen、hundred、million 都不是長度單位。
+> 2 a centimeter is nothing「一公分什麼都不算」。dozen、hundred、million 都不是長度單位。
+> 3 stood in the hallway for a dozen weeks「在走廊上放了十幾週」。hundred、thousand、million 都接不上這段時間。
+> 4 about a hundred books「大約一百本書」。dozen、thousand、million 都接不上書架上的書量。
+> 5 a thousand dollars in wood「一千元的木料」。dozen、hundred、centimeter 都接不上這個金額。
++ tape measure = 捲尺
++ loudly = 大聲地
++ hallway = 走廊
++ plane = 刨刀
++ shave = 刨掉
+= 我舅舅為我們的客廳做了一個書架，而他量了牆兩次——這件事他經常提起。那個書架寬了一公分。他有三種解釋。第一個是牆不直，而這棟樓裡每一面牆都是這樣。第二個是捲尺舊了。第三個最後才說、而且說得最大聲：一公分什麼都不算，而且如果我們其他人不要再指著它，沒有人會注意到。那個書架接著在走廊上放了十幾週，上面放著大約一百本書和一頂自行車安全帽；而我舅媽開始叫它「走廊書架」，好像那從一開始就是計畫。上個星期六他向鄰居借了一把刨刀，把兩端刨掉，然後把它滑進去，還有空間。他說他一直都知道那大概就是一公分。他也說，那是他做過的所有東西裡，唯一一個花了他一千元木料和兩個月「我沒錯」的東西。
+
+## 如果我有一百萬
+Our teacher set an essay called "If I had a [[million|dozen|hundred|centimeter]] dollars", and thirty of us produced more or less the same shopping list: a house, a car, a trip. She read them out without names, and then asked a question none of us had thought of. She asked how long a million dollars lasts. We worked it out on the board. A family in this city spends roughly thirty [[thousand|dozen|hundred|centimeter]] a month on rent, food and transport, so a million is about two and a half years of ordinary life and not one year of the lives we had just described. Then she asked how long it takes to earn. At a starting salary, saving everything, it is something like three [[dozen|hundred|thousand|million]] years, which nobody does. The room went quiet in a way it usually does not. A boy at the back said that his father had once had close to a [[million|dozen|hundred|centimeter]] and had put it into a shop that closed after fourteen months, and that he himself had filled about a [[centimeter|dozen|hundred|million]] of a notebook page trying to start this essay before giving up. Our teacher said that was the essay, and told him he did not have to write it down.
+> 1 If I had a million dollars「如果我有一百萬」。dozen、hundred、centimeter 都接不上這個作文題目的金額。
+> 2 thirty thousand a month「一個月三萬」。dozen、hundred、centimeter 都接不上這個生活費。
+> 3 three dozen years「三十幾年」。hundred、thousand、million 都接不上一個人存錢的年數。
+> 4 close to a million「接近一百萬」。dozen、hundred、centimeter 都接不上這個金額。
+> 5 about a centimeter of a notebook page「筆記本頁面上大約一公分」。dozen、hundred、million 都不是長度單位。
++ set = 出（題）
++ shopping list = 購物清單
++ transport = 交通
++ starting salary = 起薪
++ give up = 放棄
+= 我們老師出了一篇作文，叫做〈如果我有一百萬〉，而我們三十個人交出的大致上是同一份購物清單：一間房子、一台車、一趟旅行。她不唸名字地把它們讀出來，然後問了一個我們都沒想過的問題。她問一百萬可以撐多久。我們在黑板上算。這個城市裡一個家庭在房租、食物和交通上一個月大約花三萬，所以一百萬大約是兩年半的平常生活，而不是我們剛剛描述的那種生活的一年。接著她問要花多久才賺得到。以起薪、而且把全部存下來算，那大約是三十幾年，而沒有人會那樣做。教室安靜下來，用的是它平常不會有的那種方式。後排一個男生說，他爸爸曾經有接近一百萬，把它投進一間十四個月後就關掉的店；而他自己在筆記本頁面上寫滿了大約一公分，想開始這篇作文，然後放棄了。我們老師說那就是那篇作文，而且告訴他他不必把它寫下來。
+
+## 門框上的那些線
+There is a door frame in my grandmother's house with pencil marks on it, and the oldest is dated 1974. Each line has a name and a date beside it, and the heights climb in jumps of three or four [[centimeters|dozens|hundreds|millions]] a year until, one by one, they stop. My father's marks stop at a hundred and seventy-two. My aunt's stop lower and earlier, because she moved away at fifteen, and after hers there is a gap of a [[dozen|hundred|thousand|million]] years before a single mark carrying her daughter's name. My own line from last summer is one [[centimeter|dozen|hundred|million]] above my father's highest, which he has never mentioned, which is how I know he saw it. My grandmother has repainted that hallway twice and both times she painted around the frame, so a rectangle of older, yellower paint sits in an otherwise clean wall. A builder once offered to replace the frame and she said no before he finished the sentence. She says a house on this street now sells for several [[million|dozen|hundred|centimeter]] dollars, and that the only part of it she would carry out in a fire is a piece of wood with about a [[hundred|dozen|thousand|million]] pencil marks on it.
+> 1 three or four centimeters a year「一年三、四公分」。dozens、hundreds、millions 都不是長度單位。
+> 2 a gap of a dozen years「中間空了十幾年」。hundred、thousand、million 都接不上這段年數。
+> 3 one centimeter above my father's highest「比我爸最高那條高一公分」。dozen、hundred、million 都不是長度單位。
+> 4 several million dollars「好幾百萬元」。dozen、hundred、centimeter 都接不上這條街房子的價格。
+> 5 about a hundred pencil marks「大約一百道鉛筆痕」。dozen、thousand、million 都接不上門框上的痕跡數量。
++ door frame = 門框
++ pencil mark = 鉛筆痕
++ gap = 空白、間隔
++ repaint = 重新油漆
++ builder = 工人、營造的人
+= 我奶奶家有一道門框，上面有鉛筆痕，最舊的那一道標著 1974 年。每一條線旁邊都有一個名字和一個日期，而那些高度以一年三、四公分的幅度往上跳，直到它們一個一個停下來。我爸的痕跡停在一百七十二。我阿姨的停得更低也更早，因為她十五歲就搬走了；而在她之後，中間空了十幾年，才出現一道寫著她女兒名字的痕跡。我自己去年夏天那條線比我爸最高那條高一公分，他從來沒提過，而那就是我知道他看到了的方式。我奶奶把那條走廊重新油漆過兩次，兩次她都繞著門框漆，所以在一面其他地方都很乾淨的牆上，坐著一塊比較舊、比較黃的長方形。曾經有個工人提議把門框換掉，而她在他把那句話說完之前就說不要。她說這條街上的房子現在賣好幾百萬元，而如果失火，她唯一會帶出去的部分，是一塊上面有大約一百道鉛筆痕的木頭。

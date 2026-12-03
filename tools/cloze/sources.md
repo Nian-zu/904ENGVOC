@@ -876,3 +876,9 @@ D62-04 同一座體育館裡的十秒六一：https://worldathletics.org/competi
 D62-05 公斤被重新定義的那一天：https://www.nist.gov/si-redefinition/kilogram-introduction；https://cern-courier.web.cern.ch/a/kilogram-joins-the-ranks-of-reproducible-units/
 D62-06 三個鐘罩和三把鑰匙：https://www.nationalgeographic.com/science/article/kilogram-forever-changed-why-mass-matters；https://www.sciencenews.org/article/official-redefining-kilogram-units-measurement
 D62-07 用電來量一公斤：https://www.nist.gov/si-redefinition/kilogram-kibble-balance；https://www.keysight.com/at/de/assets/7120-1121/flyers/The-Kilogram-Redefined.pdf
+D61-01 十萬七千八百一十二：https://udn.com/news/story/7266/9255179；https://www.taiwannews.com.tw/zh/news/6279745
+D61-02 每四點九分鐘一個：https://udn.com/news/story/7266/9254576；https://tw.news.yahoo.com/%E5%B9%B4%E6%B8%9B20-%E5%85%A8%E5%8F%B0%E5%87%BA%E7%94%9F%E4%BA%BA%E6%95%B8%E9%80%A310%E9%99%8D-2025%E5%B9%B4%E6%96%B0%E7%94%9F%E5%85%92%E4%B8%8D%E5%88%B011%E8%90%AC%E4%BA%BA%E7%BA%8C%E5%89%B5%E6%96%B0%E4%BD%8E-071051712.html
+D61-03 四百六十七萬：https://udn.com/news/story/7266/9254576；https://www.taiwannews.com.tw/zh/news/6279745
+D61-04 零點零八公分：https://www.jpl.nasa.gov/news/nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025/；https://sealevel.jpl.nasa.gov/news/1736/nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025/
+D61-05 三十年間加倍：https://www.jpl.nasa.gov/images/pia26619-nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025/；https://sealevel.nasa.gov/news/282
+D61-06 雲林七點二七，基隆三點四：https://www.worldjournal.com/wj/story/121475/9256358；https://udn.com/news/story/7266/9255179
