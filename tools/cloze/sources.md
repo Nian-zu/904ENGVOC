@@ -869,3 +869,10 @@ D63-04 機器編出了一條不存在的規定：https://www.cxtoday.com/contact
 D63-05 三分之二的人寧願跟人說話：https://gizmodo.com/klarna-hiring-back-human-help-after-going-all-in-on-ai-2000600767；https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI/747586/
 D63-06 其他公司也把人請回來：https://ia.acs.org.au/article/2025/companies-backtrack-after-going-all-in-on-ai.html；https://www.ibtimes.co.uk/ai-boomerang-companies-rehire-workers-after-automation-1829393
 D63-11 寫下來的承諾為什麼比較算數：https://ggia.berkeley.edu/practice/gratitude_letter；https://pmc.ncbi.nlm.nih.gov/articles/PMC9551243
+D62-01 一公斤的金條，一盎司的報價：https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025；https://www.scmp.com/business/banking-finance/article/3337563/golden-era-prices-surge-rally-heads-towards-us5000-2026-analysts-forecast
+D62-02 五千公噸：https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025；https://www.ctvnews.ca/business/article/gold-and-silver-soar-in-year-end-rally/
+D62-03 九秒七七：https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/report/world-championships-tokyo-25-report-mens-100m；https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-100-M-f----.RS6.pdf
+D62-04 同一座體育館裡的十秒六一：https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/report/world-championships-tokyo-25-report-womens-100m；https://www.dawn.com/news/1941960
+D62-05 公斤被重新定義的那一天：https://www.nist.gov/si-redefinition/kilogram-introduction；https://cern-courier.web.cern.ch/a/kilogram-joins-the-ranks-of-reproducible-units/
+D62-06 三個鐘罩和三把鑰匙：https://www.nationalgeographic.com/science/article/kilogram-forever-changed-why-mass-matters；https://www.sciencenews.org/article/official-redefining-kilogram-units-measurement
+D62-07 用電來量一公斤：https://www.nist.gov/si-redefinition/kilogram-kibble-balance；https://www.keysight.com/at/de/assets/7120-1121/flyers/The-Kilogram-Redefined.pdf
