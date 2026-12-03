@@ -882,3 +882,11 @@ D61-03 四百六十七萬：https://udn.com/news/story/7266/9254576；https://ww
 D61-04 零點零八公分：https://www.jpl.nasa.gov/news/nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025/；https://sealevel.jpl.nasa.gov/news/1736/nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025/
 D61-05 三十年間加倍：https://www.jpl.nasa.gov/images/pia26619-nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025/；https://sealevel.nasa.gov/news/282
 D61-06 雲林七點二七，基隆三點四：https://www.worldjournal.com/wj/story/121475/9256358；https://udn.com/news/story/7266/9255179
+D60-01 第四名和二十八張優勝獎：https://taipeitimes.com/News/taiwan/archives/2024/09/20/2003824070；https://worldskills.org/TW
+D60-02 家具木工和冷凍空調：https://udn.com/news/story/7266/8233479；https://www.taiwannews.com.tw/en/news/5936683
+D60-03 九成三：https://explore-education-statistics.service.gov.uk/find-statistics/pupil-attendance-in-schools/2025-week-51；https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england/2025-26-autumn-and-spring-term
+D60-04 十分之一的日子：https://www.chalkbeat.org/2026/06/30/chronic-absenteeism-crisis-not-just-due-to-pandemic-study-finds/；https://www.rand.org/pubs/research_reports/RRA956-34.html
+D60-05 一百一十四個國家：https://www.businesstoday.in/world/story/not-just-distraction-114-countries-now-restrict-phones-in-schools-unesco-report-521749-2026-03-22；https://www.freepressjournal.in/education/classrooms-unplugged-over-half-the-world-bans-mobile-phones-in-schools-unesco-report
+D60-06 鎖進盒子裡：https://www.businesstoday.in/latest/trends/story/sweden-joins-114-education-systems-banning-phones-in-schools-full-list-of-nations-who-have-banned-them-already-535800-2026-06-10；https://www.swissinfo.ch/eng/education/phone-bans-in-schools-why-swiss-teachers-are-sceptical/91358723
+D60-07 一萬小時是怎麼算出來的：https://www.salon.com/2016/04/10/malcolm_gladwell_got_us_wrong_our_research_was_key_to_the_10000_hour_rule_but_heres_what_got_oversimplified/；https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745
+D60-08 看不見的大猩猩：https://www.apa.org/monitor/apr01/blindness；https://www.smithsonianmag.com/science-nature/but-did-you-see-the-gorilla-the-problem-with-inattentional-blindness-17339778/
