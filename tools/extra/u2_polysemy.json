@@ -2163,5 +2163,805 @@
 "Turn left at the fork in the road.",
 "We stopped at the fork and looked at the map."
 ]
+},
+{
+"w": "about",
+"zh": "關於",
+"ex": [
+"Our science teacher told us a funny story about old stars.",
+"I read a short book about how little birds build nests."
+]
+},
+{
+"w": "about",
+"zh": "即將的",
+"ex": [
+"Hurry up because the last school bus is about to leave.",
+"Put away your comics now because class is about to begin."
+]
+},
+{
+"w": "find",
+"zh": "找到；發現",
+"ex": [
+"Can you help me find my missing glasses under the sofa?",
+"The little dog managed to find a shiny coin in the grass."
+]
+},
+{
+"w": "find",
+"zh": "覺得",
+"ex": [
+"Many younger students find this new math lesson quite difficult.",
+"My older sister always finds it relaxing to walk after dinner."
+]
+},
+{
+"w": "just",
+"zh": "剛剛；只是",
+"ex": [
+"My brother just finished washing all the dirty plates in the kitchen.",
+"Do not worry too much because it is just a scratch."
+]
+},
+{
+"w": "just",
+"zh": "公正的；正義的",
+"ex": [
+"Everyone in the village respected the judge for his just ruling.",
+"The coach tried to make a just choice for both teams."
+]
+},
+{
+"w": "away",
+"zh": "離開；收好",
+"ex": [
+"The shy rabbit quickly ran away when the wooden gate opened.",
+"Please put your winter coat away before the room gets messy."
+]
+},
+{
+"w": "away",
+"zh": "距離…遠",
+"ex": [
+"The nearest subway station is only three blocks away from here.",
+"Our grandparents live in a quiet town ten miles away."
+]
+},
+{
+"w": "show",
+"zh": "給…看；展示",
+"ex": [
+"Please show your library card to the desk clerk before borrowing.",
+"The proud boy wanted to show his mother the new drawing."
+]
+},
+{
+"w": "show",
+"zh": "顯示；表明",
+"ex": [
+"The dark gray clouds clearly show that a storm is coming.",
+"Recent test results show that getting enough sleep helps students learn."
+]
+},
+{
+"w": "try",
+"zh": "嘗試；努力",
+"ex": [
+"We should try our best to finish the report before noon.",
+"Please try to open this tight glass jar with dry hands."
+]
+},
+{
+"w": "try",
+"zh": "試穿；試吃",
+"ex": [
+"May I try on this warm green jacket in another size?",
+"The friendly baker asked us to try some warm sweet bread."
+]
+},
+{
+"w": "even",
+"zh": "甚至；連…都",
+"ex": [
+"The puzzle was so hard that even our teacher needed time.",
+"It was freezing outside and even the small pond turned icy."
+]
+},
+{
+"w": "even",
+"zh": "平坦的；雙數的",
+"ex": [
+"The workers made the rough dirt road smooth and even today.",
+"In math class, we learned that four and six are even."
+]
+},
+{
+"w": "feel",
+"zh": "覺得；感到",
+"ex": [
+"I always feel very sleepy after eating a huge warm lunch.",
+"The nervous singer began to feel much calmer on the stage."
+]
+},
+{
+"w": "feel",
+"zh": "摸起來",
+"ex": [
+"This thick winter blanket feels very warm and smooth in my hands.",
+"The wet stone steps feel slippery right after a heavy rain."
+]
+},
+{
+"w": "report",
+"zh": "報告；通報",
+"ex": [
+"Students must report any broken desks to the teacher right away.",
+"The witness called the police to report a small road accident."
+]
+},
+{
+"w": "report",
+"zh": "報導；成績單",
+"ex": [
+"My father watched a short news report about the coming storm.",
+"The nervous student hid his math report card inside his bag."
+]
+},
+{
+"w": "enough",
+"zh": "足夠的",
+"ex": [
+"We do not have enough chairs for all the guests today.",
+"Make sure you bring enough warm water for the mountain hike."
+]
+},
+{
+"w": "enough",
+"zh": "足夠的量",
+"ex": [
+"No more soup for me because I have already had enough.",
+"Five dollars will be enough to buy two small notebooks here."
+]
+},
+{
+"w": "still",
+"zh": "仍然；還",
+"ex": [
+"It is almost midnight, yet my older brother is still studying.",
+"Even after five years, she still remembers her first music teacher."
+]
+},
+{
+"w": "still",
+"zh": "靜止的",
+"ex": [
+"Please keep your head still while the nurse checks your ear.",
+"The mountain lake was completely still like a giant glass mirror."
+]
+},
+{
+"w": "care",
+"zh": "在乎；關心",
+"ex": [
+"My little brother does not care what color his umbrella is.",
+"True friends always care about how you feel on hard days."
+]
+},
+{
+"w": "care",
+"zh": "照顧；喜歡",
+"ex": [
+"The kind nurse stayed late to care for the sick child.",
+"Would you care for a warm cup of milk before bed?"
+]
+},
+{
+"w": "few",
+"zh": "很少的；幾乎沒有",
+"ex": [
+"Few students knew the right answer to that tricky science question.",
+"Very few cars pass through this quiet mountain road at night."
+]
+},
+{
+"w": "few",
+"zh": "少數人／物",
+"ex": [
+"I baked twenty cookies and shared a few with my neighbors.",
+"Many runners joined the race, but only a few finished early."
+]
+},
+{
+"w": "stay",
+"zh": "待在；停留",
+"ex": [
+"We plan to stay at a quiet hotel near the beach tonight.",
+"Please stay inside the classroom until the loud thunder stops completely."
+]
+},
+{
+"w": "stay",
+"zh": "保持；停留期間",
+"ex": [
+"Drinking plenty of clean water helps you stay cool in summer.",
+"We really enjoyed our short three-day stay at the mountain farm."
+]
+},
+{
+"w": "fight",
+"zh": "打架；吵架",
+"ex": [
+"The two angry puppies began to fight over one rubber bone.",
+"My younger twin brothers often fight about who gets the window."
+]
+},
+{
+"w": "fight",
+"zh": "對抗；奮鬥",
+"ex": [
+"Doctors work hard every winter to fight against the seasonal flu.",
+"The brave workers continued to fight for safer rules at work."
+]
+},
+{
+"w": "hear",
+"zh": "聽見；聽到",
+"ex": [
+"Can you hear the soft sound of rain tapping the window?",
+"Speak a little louder because I cannot hear your voice clearly."
+]
+},
+{
+"w": "hear",
+"zh": "聽說；得到消息",
+"ex": [
+"Did you hear about the sudden fire near the night market?",
+"I was so happy to hear from my old classmate yesterday."
+]
+},
+{
+"w": "wrong",
+"zh": "錯誤的；不對的",
+"ex": [
+"I took the wrong bus this morning and arrived very late.",
+"Check your math steps again because your final answer is wrong."
+]
+},
+{
+"w": "wrong",
+"zh": "有毛病的",
+"ex": [
+"Something is wrong with my bike chain because it sticks badly.",
+"You look very pale today, so tell me what is wrong."
+]
+},
+{
+"w": "great",
+"zh": "很棒的；極好的",
+"ex": [
+"Thank you for your great idea about decorating the classroom walls.",
+"We had a great time playing board games together after dinner."
+]
+},
+{
+"w": "great",
+"zh": "大的；大量的",
+"ex": [
+"Building that long stone bridge took a great deal of work.",
+"The old baker spent a great amount of time making bread."
+]
+},
+{
+"w": "rise",
+"zh": "起身；站起來",
+"ex": [
+"Please do not rise from your chair before the bell rings.",
+"Students always rise from their desks when the old principal enters."
+]
+},
+{
+"w": "rise",
+"zh": "升起；上漲",
+"ex": [
+"We climbed the hill early to watch the morning sun rise.",
+"Families felt stressed by the sharp rise in daily food prices."
+]
+},
+{
+"w": "sure",
+"zh": "確定的；有把握的",
+"ex": [
+"Are you sure that you locked the front door before leaving?",
+"I am not sure which bus stops near the public library."
+]
+},
+{
+"w": "sure",
+"zh": "當然",
+"ex": [
+"Sure, I will gladly help you carry those heavy books upstairs.",
+"Sure, you can borrow my umbrella since it is raining outside."
+]
+},
+{
+"w": "below",
+"zh": "在…下方；低於",
+"ex": [
+"The temperature dropped below zero last night and froze the puddles.",
+"Please write your full name clearly below the dark black line."
+]
+},
+{
+"w": "below",
+"zh": "在下面；以下",
+"ex": [
+"From the tall tower, the tiny cars moved slowly far below.",
+"Please read the three simple safety rules listed below before swimming."
+]
+},
+{
+"w": "grow",
+"zh": "種植；生長",
+"ex": [
+"My grandmother loves to grow sweet tomatoes behind our small house.",
+"Young bamboo plants can grow very tall in just one month."
+]
+},
+{
+"w": "grow",
+"zh": "變得",
+"ex": [
+"The sky began to grow dark right before the summer storm.",
+"My uncle started to grow tired after driving for four hours."
+]
+},
+{
+"w": "notice",
+"zh": "注意到；察覺",
+"ex": [
+"Did you notice the tiny crack on the corner of your screen?",
+"I did not notice that my shoe was untied until lunch."
+]
+},
+{
+"w": "notice",
+"zh": "注意",
+"ex": [
+"Nobody took any notice of the quiet cat sleeping on the shelf.",
+"The busy driver failed to take notice of the warning sign."
+]
+},
+{
+"w": "follow",
+"zh": "跟隨；遵守",
+"ex": [
+"The little ducklings always follow their mother closely across the grass.",
+"Every rider must follow the traffic lights to stay safe outside."
+]
+},
+{
+"w": "follow",
+"zh": "聽懂",
+"ex": [
+"Please speak a bit more slowly because I cannot follow you.",
+"The math steps were so fast that few students could follow."
+]
+},
+{
+"w": "interest",
+"zh": "興趣；愛好",
+"ex": [
+"My younger sister has a strong interest in drawing wild birds.",
+"He lost all interest in video games after joining the team."
+]
+},
+{
+"w": "interest",
+"zh": "使感興趣；利息",
+"ex": [
+"This exciting comic book about ancient animals will surely interest kids.",
+"Keeping your savings in a bank earns small interest each year."
+]
+},
+{
+"w": "since",
+"zh": "因為；既然",
+"ex": [
+"Since it is raining heavily outside, we should play games indoors.",
+"Since everyone has arrived early, let us begin our class meeting."
+]
+},
+{
+"w": "since",
+"zh": "從那時起",
+"ex": [
+"She moved away last spring, and I have not called since.",
+"He hurt his knee last year and has walked carefully since."
+]
+},
+{
+"w": "crazy",
+"zh": "瘋狂的；荒唐的",
+"ex": [
+"Driving so fast on a wet mountain road is truly crazy.",
+"It sounds crazy to swim in an icy river during winter."
+]
+},
+{
+"w": "crazy",
+"zh": "熱衷的",
+"ex": [
+"My younger brother is completely crazy about collecting old toy trains.",
+"Almost everyone in our class is crazy about that puzzle game."
+]
+},
+{
+"w": "safe",
+"zh": "安全的",
+"ex": [
+"Wearing a strong helmet keeps your head safe while riding bikes.",
+"Is this clean mountain water safe for tired hikers to drink?"
+]
+},
+{
+"w": "safe",
+"zh": "保險箱",
+"ex": [
+"The store owner locked all the cash inside a heavy safe.",
+"Only the shop manager knows the code to open that safe."
+]
+},
+{
+"w": "cry",
+"zh": "哭泣；流淚",
+"ex": [
+"The little baby started to cry loudly when its bottle dropped.",
+"That sad movie about a loyal dog made almost everyone cry."
+]
+},
+{
+"w": "cry",
+"zh": "哭聲；叫聲",
+"ex": [
+"We heard the sharp cry of a wild bird above the trees.",
+"The mother ran upstairs right away after hearing her baby's cry."
+]
+},
+{
+"w": "paint",
+"zh": "顏料；油漆",
+"ex": [
+"Please wash the red paint off your fingers before eating lunch.",
+"Be careful because the fresh white paint on this bench is wet."
+]
+},
+{
+"w": "paint",
+"zh": "粉刷",
+"ex": [
+"My father plans to paint our old kitchen walls light yellow.",
+"Two workers spent the morning painting the rusty iron school gate."
+]
+},
+{
+"w": "welcome",
+"zh": "歡迎",
+"ex": [
+"The principal stood at the front gate to welcome new students.",
+"Our whole family walked outside to welcome the tired guests home."
+]
+},
+{
+"w": "welcome",
+"zh": "歡迎；不客氣",
+"ex": [
+"The friendly villagers gave the hungry hikers a very warm welcome.",
+"Just smile and say you are welcome when someone thanks you."
+]
+},
+{
+"w": "group",
+"zh": "群；組；團體",
+"ex": [
+"A large group of noisy ducks swam slowly across the pond.",
+"Our class split into four small groups for the science project."
+]
+},
+{
+"w": "group",
+"zh": "把…分組",
+"ex": [
+"The music teacher decided to group the singers by voice level.",
+"Please group these colorful cards by shape before we start playing."
+]
+},
+{
+"w": "piece",
+"zh": "一塊；一片；碎片",
+"ex": [
+"Be careful not to step on that sharp piece of glass.",
+"My grandmother cut a thick piece of warm apple pie today."
+]
+},
+{
+"w": "piece",
+"zh": "一件；一張",
+"ex": [
+"Please take out a clean piece of paper for a quiz.",
+"My older sister gave me a helpful piece of advice yesterday."
+]
+},
+{
+"w": "else",
+"zh": "否則",
+"ex": [
+"Put on your thick raincoat now, or else you will get wet.",
+"Hurry up and finish breakfast, or else we will miss the bus."
+]
+},
+{
+"w": "else",
+"zh": "其他的",
+"ex": [
+"Would you like to order anything else besides this noodle bowl?",
+"Nobody else in our class knew how to fix that clock."
+]
+},
+{
+"w": "pick",
+"zh": "挑選；選擇",
+"ex": [
+"You may pick any storybook you like from this wooden shelf.",
+"It took me ten minutes to pick a nice birthday gift."
+]
+},
+{
+"w": "pick",
+"zh": "摘（花、水果）；接（人）",
+"ex": [
+"We visited the sunny farm to pick sweet red strawberries today.",
+"My mother will drive to the school gate to pick me up."
+]
+},
+{
+"w": "end",
+"zh": "結尾；末端",
+"ex": [
+"There is a small bakery at the end of this street.",
+"Everyone clapped loudly at the end of the exciting school concert."
+]
+},
+{
+"w": "end",
+"zh": "目的",
+"ex": [
+"He practiced piano every night as a means to an end.",
+"Both teams worked together hard to achieve the same peaceful end."
+]
+},
+{
+"w": "late",
+"zh": "遲到的；晚的",
+"ex": [
+"The heavy morning traffic made our school bus ten minutes late.",
+"Do not stay up too late before an important science test."
+]
+},
+{
+"w": "late",
+"zh": "已故的",
+"ex": [
+"The small town built a stone bridge honoring its late mayor.",
+"She still wears the silver watch from her late grandmother daily."
+]
+},
+{
+"w": "power",
+"zh": "電力；動力",
+"ex": [
+"The strong storm knocked out the power across our whole neighborhood.",
+"A healthy engine gives this truck enough power to climb hills."
+]
+},
+{
+"w": "power",
+"zh": "權力",
+"ex": [
+"The school principal has the power to change the exam schedule.",
+"Good leaders should never use their power to treat people unfairly."
+]
+},
+{
+"w": "send",
+"zh": "寄送；發送",
+"ex": [
+"I need stamps before I send this postcard to my aunt.",
+"Please send me the class notes after you arrive home tonight."
+]
+},
+{
+"w": "send",
+"zh": "派遣",
+"ex": [
+"The store manager decided to send two workers to the new branch.",
+"Our coach will send a younger player to join the match."
+]
+},
+{
+"w": "fire",
+"zh": "火；火災",
+"ex": [
+"The cold campers sat around the bright fire to stay warm.",
+"Brave firefighters arrived quickly and put out the kitchen fire safely."
+]
+},
+{
+"w": "fire",
+"zh": "開除；開火",
+"ex": [
+"The shop boss had to fire the clerk for arriving late.",
+"The careful hunter lifted the rifle but chose not to fire."
+]
+},
+{
+"w": "letter",
+"zh": "信件",
+"ex": [
+"My grandmother wrote a long warm letter and mailed it yesterday.",
+"I found an old letter from my cousin inside this box."
+]
+},
+{
+"w": "letter",
+"zh": "字母",
+"ex": [
+"The word apple starts with the very first letter of the alphabet.",
+"Please write every capital letter clearly on top of your paper."
+]
+},
+{
+"w": "pass",
+"zh": "經過；路過",
+"ex": [
+"Our morning bus passes the big green park on its route.",
+"We watched a yellow train pass slowly under the stone bridge."
+]
+},
+{
+"w": "pass",
+"zh": "傳遞；（時間）過去；及格",
+"ex": [
+"Could you please pass me the pepper bottle across the table?",
+"She studied hard all week and finally passed the math test."
+]
+},
+{
+"w": "cost",
+"zh": "花費（金錢）",
+"ex": [
+"These running shoes cost almost two thousand dollars at that store.",
+"How much does a round-trip train ticket cost for a student?"
+]
+},
+{
+"w": "cost",
+"zh": "代價",
+"ex": [
+"Cutting down too many trees comes at a heavy environmental cost.",
+"He won the tough game at the cost of his ankle."
+]
+},
+{
+"w": "deal",
+"zh": "處理；應付",
+"ex": [
+"A calm leader knows how to deal with sudden trip problems.",
+"Our class has to deal with heavy homework before final exams."
+]
+},
+{
+"w": "deal",
+"zh": "大量；划算的東西",
+"ex": [
+"Learning to play the violin well takes a great deal of patience.",
+"Buying two warm winter jackets for half price was a great deal."
+]
+},
+{
+"w": "enter",
+"zh": "進入（空間）",
+"ex": [
+"Please knock gently on the wooden door before you enter the office.",
+"Take off your muddy boots before entering the clean living room."
+]
+},
+{
+"w": "enter",
+"zh": "參加（比賽）；輸入（資料）",
+"ex": [
+"Over forty young swimmers plan to enter the city swimming race.",
+"You must enter your secret password before opening this school tablet."
+]
+},
+{
+"w": "fast",
+"zh": "快的；快速地",
+"ex": [
+"That tall young runner is fast enough to win the race.",
+"The small gray rabbit hopped very fast across the wet lawn."
+]
+},
+{
+"w": "fast",
+"zh": "禁食；（鐘錶）走得快的",
+"ex": [
+"The doctor told my grandfather to fast before his morning test.",
+"My old bedroom wall clock is five minutes fast every morning."
+]
+},
+{
+"w": "near",
+"zh": "在…附近；靠近",
+"ex": [
+"There is a quiet little bakery right near our school gate.",
+"Do not sit too near the bright screen while reading notes."
+]
+},
+{
+"w": "near",
+"zh": "在附近；接近",
+"ex": [
+"The frightened deer ran away as soon as hikers drew near.",
+"Everyone grew excited as the long summer vacation began to near."
+]
+},
+{
+"w": "center",
+"zh": "正中央；中心點",
+"ex": [
+"Put the round flower bowl right in the center of the table.",
+"The small red dot sits exactly in the center of the circle."
+]
+},
+{
+"w": "center",
+"zh": "中心機構",
+"ex": [
+"Our family spent a rainy afternoon walking inside the shopping center.",
+"Local kids often play badminton at the community sports center after school."
+]
+},
+{
+"w": "couple",
+"zh": "一對情侶；夫妻",
+"ex": [
+"The happy old couple walks hand in hand through the park.",
+"A young couple just moved into the bright apartment across the hall."
+]
+},
+{
+"w": "couple",
+"zh": "幾個",
+"ex": [
+"Please wait a couple of minutes while I pack my bag.",
+"My cousin stayed at our house for a couple of days."
+]
+},
+{
+"w": "dry",
+"zh": "乾燥的；乾的",
+"ex": [
+"Keep these paper matches in a cool and dry wooden box.",
+"After weeks without rain, the garden soil felt hard and dry."
+]
+},
+{
+"w": "dry",
+"zh": "擦乾；曬乾",
+"ex": [
+"Use this clean cotton towel to dry your wet hair now.",
+"My mother hung the washed bed sheets outside to dry in the sun."
+]
 }
 ]

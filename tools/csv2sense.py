@@ -29,6 +29,21 @@ def norm(s):
     return re.sub(r'[^a-z ]', ' ', s.lower()).split()
 
 
+def clean_meaning(m):
+    """把待補清單抄來的意思整理成「可以直接當選項」的樣子。
+
+    選項是學生看到的四個中文，裡面不能有英文：
+      (adj.) 即將的（be about to＝正要） → 即將的
+    留著 (adj.) 會讓選項變長，留著括號裡的英文會直接洩漏答案
+    （例句裡就有 be about to，學生對英文就選得出來）。
+    純中文的括號要留，例如「（時間）過去」。
+    """
+    m = re.sub(r'\((?:adj|adv|v|n|prep|pron|conj|int|aux)\.\)\s*', '', m)
+    m = re.sub(r'（[^（）]*[A-Za-z][^（）]*）', '', m)
+    m = re.sub(r'\([^()]*[A-Za-z][^()]*\)', '', m)
+    return re.sub(r'\s+', '', m).strip('；; ')
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('-')]
     dry = '--dry-run' in sys.argv
@@ -53,7 +68,7 @@ def main():
     seen = set()
     for i, r in enumerate(rows, 2):                          # 第 2 列起是資料
         w = r['word'].strip().lower()
-        mz = r['meaning_zh'].strip()
+        mz = clean_meaning(r['meaning_zh'].strip())
         ex = r['example'].strip()
         ez = r['example_zh'].strip()
         tag = f'第 {i} 列（{w}）'
@@ -72,6 +87,8 @@ def main():
             errs.append(f'{tag} 例句結尾沒有標點：{ex}')
         if not re.search(r'[一-鿿]', ez):
             errs.append(f'{tag} example_zh 不是中文：{ez}')
+        if re.search(r'[A-Za-z]', mz):
+            errs.append(f'{tag} 選項「{mz}」裡還有英文，會直接洩漏答案')
         key = ' '.join(norm(ex))
         if key in seen: errs.append(f'{tag} 例句在這個檔案裡重複：{ex}')
         if key in have_ex: errs.append(f'{tag} 例句和現有題庫重複：{ex}')
@@ -79,6 +96,12 @@ def main():
         groups[w][mz].append((ex, ez))
 
     for w, means in groups.items():
+        raw = Counter()
+        for r in rows:
+            if r['word'].strip().lower() == w:
+                raw[clean_meaning(r['meaning_zh'].strip())] += 1
+        if len(means) < len({r['meaning_zh'].strip() for r in rows if r['word'].strip().lower() == w}):
+            errs.append(f'「{w}」有兩個意思整理後變成同一個選項：{sorted(means)}')
         if len(means) < 2:
             errs.append(f'「{w}」只給了 1 個意思，至少要 2 個（誘答要用同一個字的別的意思）')
         for mz, exs in means.items():
