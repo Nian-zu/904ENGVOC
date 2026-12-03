@@ -890,3 +890,21 @@ D60-05 一百一十四個國家：https://www.businesstoday.in/world/story/not-j
 D60-06 鎖進盒子裡：https://www.businesstoday.in/latest/trends/story/sweden-joins-114-education-systems-banning-phones-in-schools-full-list-of-nations-who-have-banned-them-already-535800-2026-06-10；https://www.swissinfo.ch/eng/education/phone-bans-in-schools-why-swiss-teachers-are-sceptical/91358723
 D60-07 一萬小時是怎麼算出來的：https://www.salon.com/2016/04/10/malcolm_gladwell_got_us_wrong_our_research_was_key_to_the_10000_hour_rule_but_heres_what_got_oversimplified/；https://pmc.ncbi.nlm.nih.gov/articles/PMC6731745
 D60-08 看不見的大猩猩：https://www.apa.org/monitor/apr01/blindness；https://www.smithsonianmag.com/science-nature/but-did-you-see-the-gorilla-the-problem-with-inattentional-blindness-17339778/
+D59-01 十六歲以下禁止開社群帳號：https://www.esafety.gov.au/newsroom/media-releases/platforms-restrict-access-to-4.7-million-under-16-accounts-across-australia；https://www.theguardian.com/australia-news/2025/dec/09/australia-under-16-social-media-ban-begins-apps-listed
+D59-02 從隨手問 AI 到學會懷疑它：https://dayofai.org/central-east-asia；https://udn.com/news/story/7240/8903961
+D59-03 繞過月球背面的十天：https://www.nasa.gov/mission/artemis-ii/；https://www.asc-csa.gc.ca/eng/missions/artemis-ii/
+D59-04 五年後重新敲響的聖母院鐘聲：https://www.notredamedeparis.fr/en/reopening-ceremonies/；https://www.theguardian.com/world/2024/nov/29/notre-dame-reopening-offers-shock-of-hope-says-emmanuel-macron
+D59-05 夢洲上的巨大木環：https://www.archdaily.com/1034995/expo-osaka-2025-concludes-after-six-months-of-discussions-on-saving-empowering-and-connecting-lives；https://www.japantimes.co.jp/news/2025/10/13/japan/society/osaka-expo-closing-ceremony
+D59-06 等了十五年的阿里山全線通車：https://www.taipeitimes.com/News/front/archives/2024/07/02/2003820227；https://www.gvm.com.tw/article/114050
+D58-01 跨過一點五度的那一年：https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-on-record-about-155degc-above-pre-industrial-level；https://climate.copernicus.eu/global-climate-highlights-2024
+D58-02 東京巨蛋裡的四比零：https://www.wbsc.org/en/news/chinese-taipei-shut-out-japan-win-wbsc-premier12-2024；https://focustaiwan.tw/sports/202411240005
+D58-03 宇宙最早的那道光：https://science.nasa.gov/missions/webb/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/；https://esawebb.org/news/weic2419/
+D58-04 解開五十年蛋白質謎題的 AI：https://www.nobelprize.org/prizes/chemistry/2024/press-release/；https://www.nature.com/articles/d41586-024-03214-7
+D58-05 首爾書店外排起長隊的那天：https://www.nobelprize.org/prizes/literature/2024/han/facts/；https://www.theguardian.com/books/2024/oct/10/south-korean-author-han-kang-win-2024-nobel-prize-in-literature
+D58-06 月票怎麼改變台灣人的通勤：https://www.taipeitimes.com/News/front/archives/2025/11/30/2003847672；https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/4833d078-65bb-4ed5-914a-ed524818817a
+D57-01 焦焦登場：腦筋急轉彎 2 寫下票房紀錄：https://www.theguardian.com/film/article/2024/jul/25/inside-out-2-becomes-highest-grossing-animation-of-all-time；https://variety.com/2024/film/box-office/inside-out-2-highest-grossing-animated-movie-all-time-frozen-2-1236083818/
+D57-02 歐盟為人工智慧訂下第一套法規：https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai；https://www.apnews.com/article/european-union-artificial-intelligence-act-taking-effect-c22ae27eb5c9429cfbb2bc60c4125b21
+D57-03 進威尼斯先買票：一日遊收費引熱議：https://www.euronews.com/2025/09/08/venices-daytripper-fee-raised-5-million-in-2025-but-did-it-curb-overtourism；https://www.theguardian.com/world/2025/apr/17/venice-entrance-fee-returns-double-last-minute-day-trippers
+D57-04 震後的太魯閣：慢慢修復的山谷：https://www.taipeitimes.com/News/front/archives/2024/07/25/2003821288；https://www.nps.gov.tw/en/policy/policies/37
+D57-05 上課收起手機：南韓校園的新規定：https://www.koreaherald.com/article/10188989；https://www.thestar.com.my/aseanplus/aseanplus-news/2025/08/27/south-korea-to-ban-phones-in-class-in-elementary-middle-and-high-schools-from-march-2026
+D57-06 把榮譽棕櫚獎頒給一整間動畫工作室：https://www.festival-cannes.com/en/2024/studio-ghibli-awarded-the-honorary-palme-d-or/；https://apnews.com/article/cannes-film-festival-studio-ghibli-honorary-palme-dor-e51cbb5848bb650f96bb42013149c95d

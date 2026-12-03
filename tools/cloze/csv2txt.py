@@ -117,11 +117,29 @@ def main():
         for s in (r['src1'].strip(), r['src2'].strip()):
             if s and not s.startswith('http'):
                 errs.append(f'{tag} 來源「{s}」不是網址')
+            elif s:
+                path = re.sub(r'^https?://[^/]+', '', s).strip('/')
+                if len(path) < 12 and '-' not in path:
+                    errs.append(f'{tag} 來源「{s}」只有首頁網址，必須給到文章那一頁')
         lines = [f"## {r['title'].strip()}", body]
         lines += [f'> {k} {e}' for k, e in enumerate(exps, 1)]
         lines += [f'+ {g}' for g in gls]
         lines += [f"= {r['zh'].strip()}"]
         chunks.append('\n'.join(lines))
+
+    # 位置集中度：避免「第 1 格永遠是某個字、第 5 格永遠是某個字」的模板
+    pos = {}
+    for i, r in enumerate(rows, 1):
+        for k, b in enumerate(re.findall(r'\[\[([^\]]+)\]\]', r['body']), 1):
+            a = re.sub(r'(ed|ing|es|s|d)$', '', b.split('|')[0].strip().lower())
+            pos.setdefault(k, Counter())[a] += 1
+    for k, c in sorted(pos.items()):
+        if c:
+            w, n = c.most_common(1)[0]
+            if n > 21:
+                errs.append(f'第 {k} 格有 {n}/30 篇的答案都是「{w}」，太容易被猜到，需要把空格位置打散（上限 21）')
+            elif n > 18:
+                warns.append(f'第 {k} 格有 {n}/30 篇的答案是「{w}」，偏集中')
 
     srcs = Counter()
     for r in rows:
