@@ -908,3 +908,15 @@ D57-03 進威尼斯先買票：一日遊收費引熱議：https://www.euronews.c
 D57-04 震後的太魯閣：慢慢修復的山谷：https://www.taipeitimes.com/News/front/archives/2024/07/25/2003821288；https://www.nps.gov.tw/en/policy/policies/37
 D57-05 上課收起手機：南韓校園的新規定：https://www.koreaherald.com/article/10188989；https://www.thestar.com.my/aseanplus/aseanplus-news/2025/08/27/south-korea-to-ban-phones-in-class-in-elementary-middle-and-high-schools-from-march-2026
 D57-06 把榮譽棕櫚獎頒給一整間動畫工作室：https://www.festival-cannes.com/en/2024/studio-ghibli-awarded-the-honorary-palme-d-or/；https://apnews.com/article/cannes-film-festival-studio-ghibli-honorary-palme-dor-e51cbb5848bb650f96bb42013149c95d
+D56-01 反詐騙專法與網路廣告的防線：https://www.cna.com.tw/news/afe/202409230083.aspx；https://ec.ltn.com.tw/article/breakingnews/4808323
+D56-02 富士山全線收費背後的登山課：https://www.scmp.com/lifestyle/travel-leisure/article/3302678/us27-fee-climb-japans-mount-fuji-be-levied-may-2025-tackle-overcrowding；https://www.japantimes.co.jp/news/2025/09/30/japan/society/yamanashi-doubles-mount-fuji-revenue/
+D56-03 挪威的十八金與六面金牌的男人：https://apnews.com/article/winter-olympics-2026-klaebo-norway-medals-record-6bd729af6c534781b3f33edc0a60bec4；https://www.nbcnews.com/sports/olympics/klaebo-6-golds-winter-games-rcna260032
+D56-04 台灣黑熊下山了，村子怎麼辦？：https://focustaiwan.tw/society/202505160018；https://www.taipeitimes.com/News/front/archives/2025/05/17/2003837424
+D56-05 來自月球背面的第一把土：https://www.planetary.org/space-missions/change-6；https://www.pbs.org/newshour/science/chinese-lunar-probe-returns-to-earth-with-worlds-first-samples-from-the-far-side-of-the-moon
+D56-06 丹麥決定向牛跟豬收碳稅：https://www.theguardian.com/environment/article/2024/jun/26/belching-livestock-to-incur-green-levy-in-denmark-from-2030；https://apnews.com/article/denmark-carbon-tax-livestock-cows-pigs-methane-b295b9227f7db3ff2fdc5bf7e82436d9
+D55-01 第 106 分鐘的那一球：https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026；https://www.espn.com/soccer/story/_/id/49404955
+D55-02 從紙牌工廠到巨型手把：https://fortune.com/asia/2024/10/02/nintendo-opens-museum-to-showcase-135-year-history-of-video-game-giant-from-playing-cards-to-super-mario/；https://www.theguardian.com/games/2024/oct/02/former-nintendo-factory-in-kyoto-opens-as-nostalgia-fuelled-gaming-museum
+D55-03 從太空繼續看見台灣：https://focustaiwan.tw/sci-tech/202511290003；https://www.tasa.org.tw/en/news/press/20251125
+D55-04 瑞典教室把紙本課本請回來：https://www.regeringen.se/en/articles/2024/02/government-investing-in-more-reading-time-and-less-screen-time/；https://www.theguardian.com/world/2023/sep/10/switching-off-sweden-says-back-to-basics-schooling-works-on-paper
+D55-05 東海道新幹線六十歲了：https://www.japantimes.co.jp/news/2024/10/21/japan/science-health/tokaido-shinkansen-timetable-planners-60-years/；https://www.nippon.com/zt/japan-topics/g02533/
+D55-06 東南亞第一張同婚證書：https://www.ohchr.org/en/press-releases/2025/01/thailand-un-human-rights-office-welcomes-enactment-historic-marriage-equality-law；https://www.theguardian.com/world/2025/jan/23/i-am-so-proud-joy-as-thailands-same-sex-couples-can-marry-at-last
