@@ -1579,7 +1579,7 @@ async function loadTodayTask(tries){
 }
 $('tbGo').onclick = async () => {
   if (book !== 'main') setBook('main');
-  if (!DATA) return;
+  if (!DATA) { $('tbStat').className = 'try'; $('tbStat').textContent = '題庫還在載入中，載好就可以按了（再等幾秒）。'; return; }
   const t = TODAY_TASK;
   if (!t) { $('tbStat').className = ''; $('tbStat').textContent = '正在重新抓今日任務…'; loadTodayTask(0); return; }
   let pw = '';
@@ -1631,8 +1631,9 @@ function drawOwe(list){
     + (OWE.length > 3 ? `<div class="hint">還有 ${OWE.length - 3} 個，先補完上面的就會出現。</div>` : '');
   $('oweList').querySelectorAll('[data-owe]').forEach(b => b.onclick = () => {
     const t = OWE[+b.dataset.owe];
+    if (!DATA) { $('oweRule').textContent = '題庫還在載入中，載好就可以補做了（再等幾秒）。'; return; }
     if (book !== 'main') setBook('main');
-    if (!DATA || !applyTask(t)) return;
+    if (!applyTask(t)) return;
     if ($('startBtn').disabled) { $('seat').focus(); $('countLbl').textContent = '請先填好座號和姓名，再按一次「補做」。'; return; }
     pendingQuiz = null; pendingMakeup = t.date;
     $('startBtn').click();
@@ -2731,13 +2732,18 @@ document.querySelectorAll('[data-bt]').forEach(b => b.onclick = () => {
 loadBoard();
 setTimeout(loadNewsPublic, 800);
 
+// 今日任務、每日挑戰、姓名都只跟伺服器有關，不必等 6 MB 的題庫下載完才開始抓。
+// 以前這三個寫在 bank.json 的 then 裡面，手機或校園網路慢的時候，
+// 學生要等題庫整個載完才看得到今日任務，才會以為「要一直重刷才有」。
+if ($('seat').value) fillName();
+setTimeout(loadTodayTask, 0);
+setTimeout(loadChallenge, 0);
+$('countLbl').textContent = '題庫載入中…（載好就可以開始，不用重新整理）';
+
 fetch('bank.json').then(r => r.json()).then(d => {
   DATA = d; GL = d.gl || {};
-  setTimeout(loadTodayTask, 0);
-  setTimeout(loadChallenge, 0);
   // 這台裝置之前驗證過的密碼：直接可以開始，背景再確認一次
   if ($('spin').value) { PIN_OK = true; pinMsg('✓', 'ok'); update(); checkPin(true); }
-  if ($('seat').value) fillName();
   window.byDay = DATA.days;
   N = DATA.labels.length;
   const t = todayIdx();
