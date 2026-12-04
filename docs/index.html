@@ -1470,11 +1470,11 @@ async function renderBadges(){
 
 // 今日挑戰：每天 3 項（全班同一組）＋連續交卷獎勵＋全班週目標＋生存挑戰
 let CH = null;
-async function loadChallenge(){
+async function loadChallenge(pre){
   const seat = $('seat').value;
   if (!SHEET_URL || !seat) { $('chCard').classList.add('hidden'); return; }
   try {
-    const j = await fetch(SHEET_URL + '?action=daily&seat=' + seat + '&_=' + Date.now()).then(r => r.json());
+    const j = pre || await fetch(SHEET_URL + '?action=daily&seat=' + seat + '&_=' + Date.now()).then(r => r.json());
     if (!j.ok || !j.quests || seat !== $('seat').value) return;
     const before = CH && CH.seat === seat ? CH : null;
     CH = Object.assign(j, {seat});
@@ -1520,7 +1520,7 @@ function drawChallenge(before){
 let TODAY_TASK = null, pendingQuiz = null;
 const pwKey = d => 'quizpw-' + d;
 let taskSeq = 0;
-async function loadTodayTask(tries){
+async function loadTodayTask(tries, pre){
   tries = tries || 0;
   const seat = $('seat').value;
   const my = tries ? taskSeq : ++taskSeq;          // 換座號之後，舊的重試就停掉
@@ -1528,7 +1528,7 @@ async function loadTodayTask(tries){
   try {
     const ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
     const to = ac ? setTimeout(() => ac.abort(), 12000) : 0;   // 伺服器忙的時候會一直不回應
-    const j = await fetch(SHEET_URL + '?action=tasks&seat=' + seat, ac ? { signal: ac.signal } : {}).then(r => r.json());
+    const j = pre || await fetch(SHEET_URL + '?action=tasks&seat=' + seat, ac ? { signal: ac.signal } : {}).then(r => r.json());
     clearTimeout(to);
     if (my !== taskSeq || seat !== $('seat').value) return;
     drawOwe(j.ok ? j.owe : null);
@@ -1844,6 +1844,26 @@ const seatSel = $('seat');
   list.forEach(i => g.appendChild(new Option(TEACHERS[i] || (i === 30 ? '30 號（測試用）' : (i > 90000 ? Math.floor(i / 100) + ' 班 ' + (i % 100) : '904 班 ' + i) + ' 號'), i)));
   seatSel.appendChild(g);
 });
+// 伺服器（名單分頁）才是座號的真正來源：boot 回來之後把漏掉的補進下拉。
+// 上面那份寫死的清單只是 boot 還沒回來前的後備。
+function mergeSeats(list){
+  if (!Array.isArray(list) || !list.length) return;
+  const has = new Set([...seatSel.options].map(o => +o.value).filter(Boolean));
+  const want = list.filter(x => x.seat && x.seat !== 30 && !has.has(x.seat));
+  if (!want.length) return;
+  const keep = seatSel.value;
+  want.forEach(x => {
+    const cls = x.seat > 90000 ? Math.floor(x.seat / 100) + ' 班' : x.seat < 30 ? '904 班' : '老師／測試';
+    let g = [...seatSel.querySelectorAll('optgroup')].find(o => o.label === cls);
+    if (!g) { g = document.createElement('optgroup'); g.label = cls; seatSel.appendChild(g); }
+    const txt = x.seat > 90000 ? Math.floor(x.seat / 100) + ' 班 ' + (x.seat % 100) + ' 號'
+      : x.seat < 30 ? '904 班 ' + x.seat + ' 號' : (TEACHERS[x.seat] || x.given || x.seat);
+    const opt = new Option(txt, x.seat);
+    const after = [...g.children].find(o => +o.value > x.seat);
+    g.insertBefore(opt, after || null);
+  });
+  if (keep) seatSel.value = keep;
+}
 const clsOf = n => (n = +n) > 90000 ? String(Math.floor(n / 100)) : n > 0 && n < 30 ? '904' : '';
 const seatNo = n => (n = +n) > 90000 ? n % 100 : n;
 const seatLabel = n => TEACHERS[n] ? '老師' : clsOf(n) + '-' + seatNo(n);
@@ -1852,12 +1872,12 @@ function saveStudent(){ try { localStorage.setItem('student', JSON.stringify({se
 // ---------------- 等級與人物造型 ----------------
 let ME = null, AVSEL = null, AVCAT = 'hair';
 AV.load().then(() => { if (boardData) drawBoard(); if (ME) drawMe(); }).catch(() => {});
-async function loadProfile(after){
+async function loadProfile(after, pre){
   const seat = $('seat').value;
   if (!seat || !SHEET_URL) { $('meCard').classList.add('hidden'); return; }
   try {
     await AV.load();
-    const j = await fetch(SHEET_URL + '?action=profile&seat=' + seat + (after ? '&fresh=1' : '') + '&_=' + Date.now()).then(r => r.json());
+    const j = pre || await fetch(SHEET_URL + '?action=profile&seat=' + seat + (after ? '&fresh=1' : '') + '&_=' + Date.now()).then(r => r.json());
     if (!j.ok || j.lv == null || seat !== $('seat').value) return;   // 伺服器還沒更新時不顯示
     const old = ME && ME.seat === j.seat ? ME.lv : null;
     ME = j;
@@ -2163,10 +2183,10 @@ $('meBoss').onclick = openBoss;
 let NEWS = [], NEWS_ALL = false;
 const NEWS_ICON = {drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', lv: '⬆️'};
 // 沒登入也看得到（唯讀、不能拍手）；登入後改用 POST，才會檢查自己的新成就、知道自己拍過哪些
-async function loadNewsPublic(){
+async function loadNewsPublic(pre){
   if (PIN_OK) return;
   try {
-    const j = await fetch(SHEET_URL + '?action=news&_=' + Date.now()).then(r => r.json());
+    const j = pre || await fetch(SHEET_URL + '?action=news&_=' + Date.now()).then(r => r.json());
     if (j.ok && !PIN_OK) { NEWS = j.news || []; drawNews(); }
   } catch (e) {}
 }
@@ -2771,14 +2791,41 @@ document.querySelectorAll('[data-bt]').forEach(b => b.onclick = () => {
   loadBoard();
 });
 loadBoard();
-setTimeout(loadNewsPublic, 800);
 
 // 今日任務、每日挑戰、姓名都只跟伺服器有關，不必等 6 MB 的題庫下載完才開始抓。
 // 以前這三個寫在 bank.json 的 then 裡面，手機或校園網路慢的時候，
 // 學生要等題庫整個載完才看得到今日任務，才會以為「要一直重刷才有」。
-if ($('seat').value) fillName();
-setTimeout(loadTodayTask, 0);
-setTimeout(loadChallenge, 0);
+// 開頁只打伺服器一次：?action=boot 一口氣把今日任務、每日挑戰、等級、徽章、
+// 光榮榜、座號名單全部帶回來。以前是 5–7 次各自獨立的呼叫，三十個人同時開頁
+// 就會把 Apps Script 塞爆（看得到的症狀就是「今日任務要一直重刷才有」）。
+// 伺服器還是舊版（還沒部署新的 Code.gs）或 boot 壞掉時，就退回原本各自抓。
+async function bootAll(){
+  const seat = $('seat').value;
+  if (!SHEET_URL) return;
+  let j = null;
+  try {
+    const ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const to = ac ? setTimeout(() => ac.abort(), 15000) : 0;
+    j = await fetch(SHEET_URL + '?action=boot' + (seat ? '&seat=' + seat : ''), ac ? { signal: ac.signal } : {}).then(r => r.json());
+    clearTimeout(to);
+  } catch (e) {}
+  if (j && j.ok && j.boot) {
+    mergeSeats(j.seats);
+    if (j.news) loadNewsPublic(j.news);
+    if (j.badges && j.badges.defs) { badgeData = j.badges; badgeAt = Date.now(); }
+    if (seat) {
+      if (j.tasks) loadTodayTask(0, j.tasks); else loadTodayTask(0);
+      if (j.daily) loadChallenge(j.daily); else loadChallenge();
+      // 等級卡照舊只給「這台裝置記得密碼」的人看，維持原本的行為
+      if (j.profile && j.profile.ok && $('spin').value) loadProfile(false, j.profile);
+      if (!j.tasks || !j.tasks.given) fillName();
+    }
+    return;
+  }
+  if (seat) { fillName(); loadTodayTask(0); loadChallenge(); }
+  setTimeout(loadNewsPublic, 800);
+}
+bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 $('countLbl').textContent = '題庫載入中…（載好就可以開始，不用重新整理）';
 

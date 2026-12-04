@@ -165,12 +165,13 @@ function doGet(e) {
   if (p.action === 'wrongq') return out_(teacherOk_(p.key) ? wrongQ_(p.seat, p.from, p.to) : { ok: false, error: '請輸入老師密碼' });
   if (p.action === 'anomaly') return out_(teacherOk_(p.key) ? anomalies_(p.from, p.to) : { ok: false, error: '請輸入老師密碼' });
   if (p.action === 'anomalyAct') return out_(teacherOk_(p.key) ? anomalyAct_(p.k, p.act) : { ok: false, error: '請輸入老師密碼' });
+  if (p.action === 'boot') return out_(boot_(p.seat));
   if (p.action === 'badges') return out_(badgesC_());
   if (p.action === 'tasks') return out_(tasks_(p.key, p.seat));
   if (p.action === 'profile') return out_(profile_(p.seat, p.fresh === '1'));
   if (p.action === 'daily') return out_(dailyFor_(p.seat));
   if (p.action === 'names') return out_(names_());
-  if (p.action === 'news') return out_(cachedSoft_('news0', 21600, 60, function () { return news_(0, false); }));   // 光榮榜：不用登入也能看
+  if (p.action === 'news') return out_(newsC_());   // 光榮榜：不用登入也能看
   if (p.action === 'parent') return out_(parent_(p.key, p.seat));
   if (p.action === 'who') { const ws = parseInt(p.seat, 10), wn = roster_()[ws]; return out_({ ok: true, given: wn ? givenName(wn) : '' }); }
   if (p.action === 'login') {
@@ -321,7 +322,7 @@ function daily_() {
     week: CLASSES.reduce(function (o, c) { const cw = c + '|' + thisW; o[c] = { from: thisW, total: wk[cw] || 0, goal: goalOf(cw), mine: wkSeat[cw] || {} }; return o; }, {}),
     survTop: survTop, battle: battle, per: per };
 }
-function dailyC_() { return cachedSoft_('daily2|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 60, daily_); }
+function dailyC_() { return cachedSoft_('daily2|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 120, daily_); }
 function dailyFor_(seat) {
   const D = dailyC_(), s = parseInt(seat, 10), p = D.per[s] || { today: [0, 0, 0], streak: 0, survBest: 0, survWeek: 0 };
   return { ok: true, today: D.today, quests: D.quests.map(function (q, i) { return Object.assign({ val: (p.today || [])[i] || 0 }, q); }), clear: D.clear,
@@ -331,7 +332,33 @@ function dailyFor_(seat) {
     battle: D.battle || null, wins: p.wins || 0, mvp: p.mvp || 0,
     coins: { quest: p.qcoin || 0, streak: p.scoin || 0, goal: p.gcoin || 0, battle: p.bcoin || 0 }, clearDays: p.clear || 0 };
 }
-function badgesC_() { return cachedSoft_('badges2|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 90, badges_); }
+// ===== 開頁一次抓完 =====
+// 學生開一次網頁本來要打 5–7 次（tasks／daily／profile／news／badges／who），
+// 每一次都是一支獨立的 Apps Script 執行，各自開一次試算表。三十個人同時開頁
+// 就是兩百次並行，很容易逾時、或回一頁沒有 CORS 標頭的錯誤頁，學生就看到
+// 「今日任務不見了」「成績上傳失敗」。這支把它們併成一次執行。
+// 任何一塊壞掉只讓那一塊是 null，不會整個 boot 失敗；網頁那邊缺哪塊就自己補抓。
+function boot_(seat) {
+  const s = parseInt(seat, 10) || 0;
+  const out = { ok: true, boot: 1 };
+  const safe = function (name, fn) { try { out[name] = fn(); } catch (e) { out[name] = null; } };
+  // 座號清單直接從「名單」給，網頁就不用再自己寫死一份（以前加學生要改兩個地方）
+  safe('seats', function () {
+    const ro = roster_(), a = [];
+    Object.keys(ro).forEach(function (k) { a.push({ seat: +k, given: givenName(ro[k]) }); });
+    return a.sort(function (x, y) { return x.seat - y.seat; });
+  });
+  safe('news', newsC_);
+  safe('badges', badgesC_);
+  if (s) {
+    safe('tasks', function () { return taskFor_(s); });
+    safe('daily', function () { return dailyFor_(s); });
+    safe('profile', function () { return profile_(s, false); });
+  }
+  return out;
+}
+function newsC_() { return cachedSoft_('news0', 21600, 180, function () { return news_(0, false); }); }
+function badgesC_() { return cachedSoft_('badges2|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 240, badges_); }
 function ver_() { return CacheService.getScriptCache().get('ver') || '0'; }
 function bump_() { CacheService.getScriptCache().put('ver', Date.now() + '.' + Math.floor(Math.random() * 1e6), 21600); }
 // 排行榜這類「大家都在看、晚一分鐘也沒關係」的資料：有人交卷後，舊結果最多再用 stale 秒才重算，
@@ -368,7 +395,7 @@ function boardCached_(p) {
   const period = boardPeriod_(p.period);
   const type = /^[a-z]{2,6}$/.test(String(p.type || '')) ? p.type : 'all';
   const cls = CLASSES.indexOf(p.cls) >= 0 ? p.cls : '';
-  const r = cachedSoft_('bd2|' + period + '|' + type + '|' + cls + '|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 60, function () { return boardCore_({ period: period, type: type, cls: cls }); });
+  const r = cachedSoft_('bd2|' + period + '|' + type + '|' + cls + '|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 120, function () { return boardCore_({ period: period, type: type, cls: cls }); });
   const all = r.mineAll || {};
   delete r.mineAll;
   r.me = null;
@@ -1182,7 +1209,7 @@ function taskFor_(seat) {
 function oweFor_(seat, today) {
   if (seat === 30 || isStaff_(seat)) return [];
   try {
-    const A = cachedSoft_('tall3|' + today, 600, 60, function () {
+    const A = cachedSoft_('tall3|' + today, 600, 240, function () {
       const r = tasks_(null, null, false, true), first = {};
       readRows_().forEach(function (x) { if (!first[x.seat] || x.d < first[x.seat]) first[x.seat] = x.d; });
       (r.tasks || []).forEach(function (t) { delete t.pw; delete t.dist; });
