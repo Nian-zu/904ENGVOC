@@ -2559,9 +2559,39 @@ $('sname').oninput = () => { saveStudent(); update(); };
 // Google Apps Script 網頁應用程式網址（部署後貼在這裡）
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-MCnfhSmSvT_dsNoOeQFE-9og2788WmtwD9MBYwVMQJoD9fNaQ/exec';
 
+// ---- 成績補送佇列：送不出去的成績先存在這台裝置，之後自動補送 ----
+// 伺服器本來就會用 tok 去重（重送只會回「這份成績已經交過了」），所以重送是安全的。
+const UPQ = 'upq1';
+const qLoad = () => { try { return JSON.parse(localStorage.getItem(UPQ) || '[]'); } catch (e) { return []; } };
+const qSave = a => { try { localStorage.setItem(UPQ, JSON.stringify(a.slice(-10))); } catch (e) {} };
+function qAdd(body){ const a = qLoad(); if (!a.some(x => x.body === body)) { a.push({ t: Date.now(), body }); qSave(a); } }
+function tip(html){
+  if (!$('toastBox')) return;
+  const el = document.createElement('div'); el.className = 'toast';
+  el.innerHTML = `<span class="ti">📤</span><span>${html}</span>`;
+  el.onclick = () => el.remove();
+  $('toastBox').appendChild(el);
+  setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 450); }, 8000);
+}
+async function qFlush(){
+  const a = qLoad(); if (!a.length || !SHEET_URL) return;
+  const keep = [];
+  for (const it of a) {
+    if (Date.now() - it.t > 7 * 24 * 3600 * 1000) continue;        // 超過一週就不補了
+    try {
+      const j = await fetch(SHEET_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: it.body }).then(r => r.json());
+      if (!(j.ok || /交過/.test(j.error || ''))) keep.push(it);     // 已經交過＝伺服器早就收了
+    } catch (e) { keep.push(it); }
+  }
+  qSave(keep);
+  const done = a.length - keep.length;
+  if (done > 0) { tip(`已經補送 ${done} 筆之前沒上傳成功的成績`); loadProfile(true); loadBoard(); }
+}
+window.addEventListener('online', () => setTimeout(qFlush, 1500));
+
 // no-cors 送出的成績沒辦法從回應判斷伺服器有沒有收到（不透明回應連拒收都會「成功」），
 // 所以送完要回頭用 profile 的累計數字確認，確認不到就老實說，不要顯示「已上傳」。
-async function confirmUp(box, okMsg, before){
+async function confirmUp(box, okMsg, before, body){
   box.className = 'upload'; box.textContent = '成績已送出，正在確認伺服器有沒有收到…';
   const sig = j => [j.right || 0, j.xp || 0, j.days || 0].join('/');
   for (let i = 0; i < 4; i++) {
@@ -2575,8 +2605,9 @@ async function confirmUp(box, okMsg, before){
       }
     } catch (e) {}
   }
+  qAdd(body);
   box.className = 'upload bad';
-  box.innerHTML = '⚠️ 成績已送出，但<b>沒有確認伺服器收到</b>，可能沒有算到。請按「重新上傳」；如果一直這樣，把這個畫面拍給老師看。　<button class="ghost" id="retryUp">重新上傳</button>';
+  box.innerHTML = '⚠️ 成績已送出，但<b>沒有確認伺服器收到</b>。已經先存在這台裝置，下次打開這個網頁會自動補送，你也可以現在按「重新上傳」。　<button class="ghost" id="retryUp">重新上傳</button>';
   $('retryUp').onclick = upload;
   return false;
 }
@@ -2609,12 +2640,13 @@ async function upload(){
       // 讀不到回應（瀏覽器限制）時，改用不讀回應的方式送出
       try {
         await fetch(SHEET_URL, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body});
-        await confirmUp(box, okMsg, before);
+        await confirmUp(box, okMsg, before, body);
         return;
       } catch (e2) {}
     }
+    qAdd(body);
     box.className = 'upload bad';
-    box.innerHTML = `上傳失敗：${esc(e.message)}　<button class="ghost" id="retryUp">重新上傳</button>`;
+    box.innerHTML = `上傳失敗：${esc(e.message)}。已經先存在這台裝置，下次打開這個網頁會自動補送。　<button class="ghost" id="retryUp">重新上傳</button>`;
     $('retryUp').onclick = upload;
   }
 }
@@ -2747,6 +2779,7 @@ setTimeout(loadNewsPublic, 800);
 if ($('seat').value) fillName();
 setTimeout(loadTodayTask, 0);
 setTimeout(loadChallenge, 0);
+setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 $('countLbl').textContent = '題庫載入中…（載好就可以開始，不用重新整理）';
 
 // 開頁：先載 meta.json（約 0.6 MB）把範圍、天數格子畫出來，學生馬上看得到東西；
