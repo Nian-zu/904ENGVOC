@@ -1186,7 +1186,7 @@ function readTasks_() {
 // 學生端（每次開網頁都會問）：只算今天的任務，全班共用一份快取，交卷後才重算
 function taskFor_(seat) {
   const tz = 'Asia/Taipei', today = Utilities.formatDate(new Date(), tz, 'yyyy-MM-dd');
-  const C = cachedSoft_('tday3|' + today, 120, 45, function () { const r = tasks_(null, null, true); return { tasks: r.tasks || [], results: r.results || {} }; });
+  const C = cachedSoft_('tday3|' + today, 21600, 45, function () { const r = tasks_(null, null, true); return { tasks: r.tasks || [], results: r.results || {} }; });
   const ro = roster_();
   let t = null, pw = '';
   C.tasks.forEach(function (x) { if (x.date === today) { t = JSON.parse(JSON.stringify(x)); pw = x.pw || ''; } });
@@ -1205,16 +1205,52 @@ function taskFor_(seat) {
     given: ro[seat] ? givenName(ro[seat]) : '', owe: oweFor_(seat, today) };
 }
 
+// 補做任務要用的大表：所有任務 × 所有同學的結果。整包 JSON 會超過 CacheService
+// 單一 key 的上限（cachedSoft_ 超過 95000 字元就直接不快取），結果是每一次
+// action=tasks 都要重讀整張成績表兩次，實測固定要 19 秒，而且學生越多越慢。
+// 改成拆開存：索引一個 key（任務定義＋每個人第一次交卷日），每個日期的結果各一個 key。
+function oweAll_(today) {
+  const cache = CacheService.getScriptCache(), ver = ver_(), now = Date.now();
+  const idxKey = 'owei|' + today, STALE = 600000;
+  const hit = cache.get(idxKey);
+  if (hit) {
+    try {
+      const h = JSON.parse(hit);
+      if (h.ver === ver || now - h.t < STALE) {
+        const parts = cache.getAll(h.keys || []);
+        if ((h.keys || []).every(function (k) { return parts[k]; })) {
+          const results = {};
+          h.keys.forEach(function (k) {
+            const o = JSON.parse(parts[k]);
+            Object.keys(o).forEach(function (d) { results[d] = o[d]; });
+          });
+          return { tasks: h.tasks || [], first: h.first || {}, results: results };
+        }
+      }
+    } catch (e) {}
+  }
+  const r = tasks_(null, null, false, true), first = {};
+  readRows_().forEach(function (x) { if (!first[x.seat] || x.d < first[x.seat]) first[x.seat] = x.d; });
+  (r.tasks || []).forEach(function (t) { delete t.pw; delete t.dist; });
+  const results = r.results || {}, keys = [], put = {};
+  Object.keys(results).forEach(function (d) {
+    const k = 'ower|' + today + '|' + d, one = {};
+    one[d] = results[d];
+    const s = JSON.stringify(one);
+    if (s.length < 95000) { keys.push(k); put[k] = s; }
+  });
+  const idx = JSON.stringify({ ver: ver, t: now, keys: keys, tasks: r.tasks || [], first: first });
+  if (idx.length < 95000) {
+    try { cache.putAll(put, 1800); cache.put(idxKey, idx, 1800); } catch (e) {}
+  }
+  return { tasks: r.tasks || [], first: first, results: results };
+}
+
 // 補做任務：以前的任務還沒過關的（從這位同學第一次交卷那天之後的任務才算），最近的在前面
 function oweFor_(seat, today) {
   if (seat === 30 || isStaff_(seat)) return [];
   try {
-    const A = cachedSoft_('tall3|' + today, 600, 240, function () {
-      const r = tasks_(null, null, false, true), first = {};
-      readRows_().forEach(function (x) { if (!first[x.seat] || x.d < first[x.seat]) first[x.seat] = x.d; });
-      (r.tasks || []).forEach(function (t) { delete t.pw; delete t.dist; });
-      return { tasks: r.tasks || [], results: r.results || {}, first: first };
-    });
+    const A = oweAll_(today);
     const f = A.first[seat];
     if (!f) return [];
     return A.tasks.filter(function (t) { return t.date < today && t.date >= f && !(((A.results[t.date] || {})[seat] || {}).passAt); })
@@ -1242,7 +1278,16 @@ function tasks_(key, seatOnly, todayOnly, internal) {
   const rows = [], sh = sheet_(), n = sh.getLastRow() - 1;
   if (n > 0 && tasks.length) {
     const w = Math.min(14, sh.getLastColumn());
-    sh.getRange(2, 1, n, w).getValues().forEach(function (r) { // A:N
+    // 只算今天的任務時，不必把整張成績表（幾千列）讀進來：成績是一列一列往下加的，
+    // 今天的紀錄一定在最後面。先讀尾巴 TAIL 列；萬一尾巴第一列就已經是今天的
+    // （那天交卷特別多），再退回去整張讀，結果才不會漏。
+    const TAIL = 1500;
+    let top = 2, cnt = n;
+    if (todayOnly && n > TAIL) {
+      const probe = sh.getRange(n + 1 - TAIL + 1, 2).getValue();
+      if (ymd_(probe) < today) { top = n + 1 - TAIL + 1; cnt = TAIL; }
+    }
+    sh.getRange(top, 1, cnt, w).getValues().forEach(function (r) { // A:N
       const seat = parseInt(r[2], 10);
       if (!seat || seat === 30) return;
       names[seat] = roster_()[seat] || String(r[3]);
@@ -1379,13 +1424,22 @@ function checkPin_(seat, pin) {
 }
 
 // 「設定」分頁：A 欄名稱、B 欄值
-function setting_(name) {
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName('設定');
-  if (!sh || sh.getLastRow() < 1) return '';
-  const v = sh.getRange(1, 1, sh.getLastRow(), 2).getValues();
-  for (let i = 0; i < v.length; i++) if (String(v[i][0]).trim() === name) return v[i][1];
-  return '';
+// 「設定」分頁一次讀完、同一支執行裡共用。本來每呼叫一次 setting_() 就重開一次試算表，
+// 光 taskFor_ 一個請求就開兩次。這裡只放在記憶體（同一次請求內有效），不寫進 CacheService，
+// 因為設定裡有家長和小考密碼，不適合留在快取裡；改設定後下一個請求就生效。
+let SETTINGS_ = null;
+function settings_() {
+  if (SETTINGS_) return SETTINGS_;
+  const o = {}, sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName('設定');
+  if (sh && sh.getLastRow() >= 1) {
+    sh.getRange(1, 1, sh.getLastRow(), 2).getValues().forEach(function (r) {
+      const k = String(r[0]).trim();
+      if (k) o[k] = typeof r[1] === 'string' ? r[1] : (r[1] == null ? '' : String(r[1]));
+    });
+  }
+  return (SETTINGS_ = o);
 }
+function setting_(name) { const v = settings_()[name]; return v == null ? '' : v; }
 // 7:50、07:50、時間格式的儲存格 → "07:50"；看不懂就回空字串
 function hhmm_(v) {
   if (v instanceof Date) return Utilities.formatDate(v, 'Asia/Taipei', 'HH:mm');
