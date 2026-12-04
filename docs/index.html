@@ -782,6 +782,7 @@ function selectedDays(){
   const out = []; for (let i = a; i <= b; i++) out.push(i); return out;
 }
 function pool(){
+  if (!DATA.bank || !DATA.bank.length) { session_days = new Set(); return {days: [], all: [], sentences: 0, passages: []}; }
   if (book === 'kb') {
     session_days = new Set();
     if (!KB) return {days: [], all: [], sentences: 0, passages: []};
@@ -838,6 +839,11 @@ let session_days = new Set();
 function update(){
   if (!DATA) return;
   syncQuick();
+  if (!DATA.bank || !DATA.bank.length) {
+    $('countLbl').textContent = '題庫載入中…（載好就可以開始，不用重新整理）';
+    $('startBtn').disabled = true; $('startBtn').textContent = '題庫載入中…';
+    return;
+  }
   const {days, sentences, passages} = pool();
   const n = sentences + passages.length * 5;
   let msg = '';
@@ -1668,9 +1674,12 @@ function loadJt(){
   return jtP;
 }
 function jtSet(a, b){ $('jtFrom').value = a; $('jtTo').value = b; try { localStorage.setItem('jtRange', JSON.stringify([a, b])); } catch (e) {} update(); }
-$('bkMain').onclick = () => setBook('main');
-$('bkJt').onclick = () => setBook('jt');
-$('bkKb').onclick = () => setBook('kb');
+// 題庫還在背景載的時候不要讓人切教材：loadJt／loadKb 會把題目接在 DATA.bank 後面，
+// 這時候接進去，等 items.json 一到就會被整個蓋掉，索引全錯。
+const pickBook = b => { if (!DATA || !DATA.bank || !DATA.bank.length) { $('countLbl').textContent = '題庫載入中…（載好就可以換教材）'; return; } setBook(b); };
+$('bkMain').onclick = () => pickBook('main');
+$('bkJt').onclick = () => pickBook('jt');
+$('bkKb').onclick = () => pickBook('kb');
 let kbP = null;
 function loadKb(){
   if (kbP) return kbP;
@@ -2740,16 +2749,43 @@ setTimeout(loadTodayTask, 0);
 setTimeout(loadChallenge, 0);
 $('countLbl').textContent = '題庫載入中…（載好就可以開始，不用重新整理）';
 
-fetch('bank.json').then(r => r.json()).then(d => {
-  DATA = d; GL = d.gl || {};
-  // 這台裝置之前驗證過的密碼：直接可以開始，背景再確認一次
-  if ($('spin').value) { PIN_OK = true; pinMsg('✓', 'ok'); update(); checkPin(true); }
+// 開頁：先載 meta.json（約 0.6 MB）把範圍、天數格子畫出來，學生馬上看得到東西；
+// 題目本體 items.json（約 5.8 MB）背景載，載完才開放「開始測驗」。
+// 兩個檔案的 v 對不起來（我剛推新題庫、快取還是舊的）就退回整包 bank.json。
+function bootMeta(){
   window.byDay = DATA.days;
   N = DATA.labels.length;
   const t = todayIdx();
   $('todayLbl').innerHTML = `今天是 <b>${lab(t)}</b>` + (theme(t) ? '｜' + esc(theme(t)) : '');
-  initSelects(); initGrid(); setMode('range'); setBook(book);
-}).catch(() => { $('countLbl').textContent = '題庫載入失敗，請重新整理頁面。'; });
+  initSelects(); initGrid(); setMode('range');
+}
+function bootBank(){
+  setBook(book);               // 寂天／課本要有題庫才能切，所以放在這裡
+  if ($('spin').value) { PIN_OK = true; pinMsg('✓', 'ok'); checkPin(true); }
+  update();
+}
+(async () => {
+  let meta = null;
+  try {
+    const r = await fetch('meta.json');
+    if (r.ok) meta = await r.json();
+  } catch (e) {}
+  if (meta && meta.labels) {
+    DATA = meta; DATA.bank = []; GL = meta.gl || {};
+    bootMeta();
+    try {
+      const it = await fetch('items.json').then(r => r.json());
+      if (it && it.bank && it.v === meta.v) { DATA.bank = it.bank; bootBank(); return; }
+    } catch (e) {}
+  }
+  try {                        // 退路：照舊整包載
+    const d = await fetch('bank.json').then(r => r.json());
+    const first = !(meta && meta.labels);
+    DATA = d; GL = d.gl || {};
+    if (first) bootMeta();
+    bootBank();
+  } catch (e) { $('countLbl').textContent = '題庫載入失敗，請重新整理頁面。'; }
+})();
 </script>
 </body>
 </html>
