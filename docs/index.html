@@ -2802,8 +2802,11 @@ loadBoard();
 async function bootAll(){
   const seat = $('seat').value;
   if (!SHEET_URL) return;
+  // 2026-12-04 暫時停用 boot：實測一次 boot 要 30 秒以上（各塊在同一支執行裡串著跑，
+  // 時間是相加的；分開打反而是並行，最慢的那塊決定）。等 action=tasks 的伺服器端修好再開回來。
+  const USE_BOOT = false;
   let j = null;
-  try {
+  if (USE_BOOT) try {
     const ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
     const to = ac ? setTimeout(() => ac.abort(), 15000) : 0;
     j = await fetch(SHEET_URL + '?action=boot' + (seat ? '&seat=' + seat : ''), ac ? { signal: ac.signal } : {}).then(r => r.json());
