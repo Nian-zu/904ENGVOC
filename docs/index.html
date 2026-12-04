@@ -1513,11 +1513,18 @@ function drawChallenge(before){
 // 今日任務：老師在試算表「每日任務」設定；範圍、題數要完全照任務才算數
 let TODAY_TASK = null, pendingQuiz = null;
 const pwKey = d => 'quizpw-' + d;
-async function loadTodayTask(){
+let taskSeq = 0;
+async function loadTodayTask(tries){
+  tries = tries || 0;
   const seat = $('seat').value;
+  const my = tries ? taskSeq : ++taskSeq;          // 換座號之後，舊的重試就停掉
   if (!SHEET_URL || !seat) { $('taskBan').classList.add('hidden'); return; }
   try {
-    const j = await fetch(SHEET_URL + '?action=tasks&seat=' + seat).then(r => r.json());
+    const ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const to = ac ? setTimeout(() => ac.abort(), 12000) : 0;   // 伺服器忙的時候會一直不回應
+    const j = await fetch(SHEET_URL + '?action=tasks&seat=' + seat, ac ? { signal: ac.signal } : {}).then(r => r.json());
+    clearTimeout(to);
+    if (my !== taskSeq || seat !== $('seat').value) return;
     drawOwe(j.ok ? j.owe : null);
     if (!j.ok || !j.task) { $('taskBan').classList.add('hidden'); TODAY_TASK = null; return; }
     TODAY_TASK = j.task;
@@ -1549,12 +1556,32 @@ async function loadTodayTask(){
     else { st.className = ''; st.textContent = t.quiz ? '還沒考。輸入老師給的密碼，按「開始每日小考」，題數會自動設好。' : '還沒開始，按右邊按鈕就會自動設定好範圍和題數。'; }
     $('taskBan').classList.toggle('done', !!(me && me.passAt));
     $('tbGo').textContent = t.quiz ? (me && me.passAt ? '再考一次小考' : '開始每日小考') : (me && me.passAt ? '再練習一次' : '開始今日任務');
+    $('tbGo').disabled = false;
     $('taskBan').classList.remove('hidden');
-  } catch (e) { $('taskBan').classList.add('hidden'); }
+  } catch (e) {
+    // 抓不到就自動再試（上課時間大家一起連，Apps Script 常常會忙不過來）。
+    // 以前這裡是直接把整塊藏起來，學生只能自己一直重新整理。
+    if (my !== taskSeq || seat !== $('seat').value) return;
+    TODAY_TASK = null;
+    $('tbPw').classList.add('hidden'); $('tbPwShow').className = 'tbpw hidden';
+    $('tbStat').className = ''; $('tbStat').textContent = '';
+    if (tries < 4) {
+      $('tbRule').textContent = '⏳ 正在抓今日任務…（伺服器忙，會自動再試，不用重新整理）';
+      $('tbGo').disabled = true; $('tbGo').textContent = '載入中…';
+      setTimeout(() => loadTodayTask(tries + 1), 1200 * Math.pow(2, tries));
+    } else {
+      $('tbRule').textContent = '⚠️ 一直抓不到今日任務，通常是上課時間大家同時連、伺服器忙。';
+      $('tbStat').className = 'try'; $('tbStat').textContent = '按右邊的「再試一次」，或等十秒再按一次。';
+      $('tbGo').disabled = false; $('tbGo').textContent = '再試一次';
+    }
+    $('taskBan').classList.remove('hidden');
+  }
 }
 $('tbGo').onclick = async () => {
   if (book !== 'main') setBook('main');
-  const t = TODAY_TASK; if (!t || !DATA) return;
+  if (!DATA) return;
+  const t = TODAY_TASK;
+  if (!t) { $('tbStat').className = ''; $('tbStat').textContent = '正在重新抓今日任務…'; loadTodayTask(0); return; }
   let pw = '';
   if (t.quiz) {
     pw = $('tbPw').value.trim();
@@ -2522,8 +2549,31 @@ $('sname').oninput = () => { saveStudent(); update(); };
 // Google Apps Script 網頁應用程式網址（部署後貼在這裡）
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-MCnfhSmSvT_dsNoOeQFE-9og2788WmtwD9MBYwVMQJoD9fNaQ/exec';
 
+// no-cors 送出的成績沒辦法從回應判斷伺服器有沒有收到（不透明回應連拒收都會「成功」），
+// 所以送完要回頭用 profile 的累計數字確認，確認不到就老實說，不要顯示「已上傳」。
+async function confirmUp(box, okMsg, before){
+  box.className = 'upload'; box.textContent = '成績已送出，正在確認伺服器有沒有收到…';
+  const sig = j => [j.right || 0, j.xp || 0, j.days || 0].join('/');
+  for (let i = 0; i < 4; i++) {
+    await new Promise(r => setTimeout(r, 1500 + i * 1200));
+    try {
+      const j = await fetch(SHEET_URL + '?action=profile&seat=' + $('seat').value + '&fresh=1&_=' + Date.now()).then(r => r.json());
+      if (j.ok && before && sig(j) !== before) {
+        box.className = 'upload ok'; box.textContent = okMsg(null) + '（已確認收到）';
+        ME = j; drawMe(); loadBoard();
+        return true;
+      }
+    } catch (e) {}
+  }
+  box.className = 'upload bad';
+  box.innerHTML = '⚠️ 成績已送出，但<b>沒有確認伺服器收到</b>，可能沒有算到。請按「重新上傳」；如果一直這樣，把這個畫面拍給老師看。　<button class="ghost" id="retryUp">重新上傳</button>';
+  $('retryUp').onclick = upload;
+  return false;
+}
+
 async function upload(){
   const s = session, box = $('rUpload');
+  const before = ME && +ME.seat === +$('seat').value ? [ME.right || 0, ME.xp || 0, ME.days || 0].join('/') : null;
   if (!SHEET_URL) { box.className = 'upload bad'; box.textContent = '老師尚未設定成績上傳網址，這次成績沒有上傳。'; return; }
   box.className = 'upload'; box.textContent = '成績上傳中…';
   if (!s.tok) { if (!s.tokP) getTok(s); try { await s.tokP; } catch (e) {} }
@@ -2549,7 +2599,7 @@ async function upload(){
       // 讀不到回應（瀏覽器限制）時，改用不讀回應的方式送出
       try {
         await fetch(SHEET_URL, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body});
-        box.className = 'upload ok'; box.textContent = okMsg(null) + '，請老師在試算表確認';
+        await confirmUp(box, okMsg, before);
         return;
       } catch (e2) {}
     }
