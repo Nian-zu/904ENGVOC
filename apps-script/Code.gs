@@ -1232,18 +1232,27 @@ function oweAll_(today) {
   const r = tasks_(null, null, false, true), first = {};
   readRows_().forEach(function (x) { if (!first[x.seat] || x.d < first[x.seat]) first[x.seat] = x.d; });
   (r.tasks || []).forEach(function (t) { delete t.pw; delete t.dist; });
+  // 只留補做判斷真正用得到的三個欄位（passAt／best／attempts），其他（wrong／short／
+  // first／retry／passDate）丟掉。原本整包存會把腳本快取塞爆，連學生的作答憑證都被擠掉。
   const results = r.results || {}, keys = [], put = {};
   Object.keys(results).forEach(function (d) {
+    const slim = {}, src = results[d] || {};
+    Object.keys(src).forEach(function (s) {
+      const x = src[s] || {};
+      slim[s] = { passAt: x.passAt || '', best: x.best || 0, attempts: x.attempts || 0 };
+    });
     const k = 'ower|' + today + '|' + d, one = {};
-    one[d] = results[d];
+    one[d] = slim;
     const s = JSON.stringify(one);
-    if (s.length < 95000) { keys.push(k); put[k] = s; }
+    if (s.length < 60000) { keys.push(k); put[k] = s; }
   });
   const idx = JSON.stringify({ ver: ver, t: now, keys: keys, tasks: r.tasks || [], first: first });
   if (idx.length < 95000) {
     try { cache.putAll(put, 1800); cache.put(idxKey, idx, 1800); } catch (e) {}
   }
-  return { tasks: r.tasks || [], first: first, results: results };
+  const slimAll = {};
+  keys.forEach(function (k) { const o = JSON.parse(put[k]); Object.keys(o).forEach(function (d) { slimAll[d] = o[d]; }); });
+  return { tasks: r.tasks || [], first: first, results: slimAll };
 }
 
 // 補做任務：以前的任務還沒過關的（從這位同學第一次交卷那天之後的任務才算），最近的在前面
@@ -2354,17 +2363,49 @@ function dashRange_(from, to) {
 //   3. 從開始到交卷的時間要合理（每題至少 1.5 秒）
 // 網站改版前已經開著的舊頁面沒有憑證：到 TOK_GRACE 之前，格式正常的舊頁面成績還收；之後一律要憑證
 const TOK_GRACE = '2026-11-25 06:00';
+// 憑證原本把內容存在 CacheService 裡（tk|<tok>），交卷時再查回來。問題是 CacheService
+// 是「可以被擠掉的」快取，不是儲存空間：腳本快取塞不下時會把舊的丟掉，被丟掉的憑證在
+// 交卷時就查不到，伺服器只能回「作答憑證過期了」。12/07 一天就擋掉 183 筆，其中有
+// 開始作答才 99 秒的（6 小時根本還沒到），證明是被擠掉而不是過期。
+// 改成簽章式：憑證本身帶著座號、開始時間、暗樁題號，再用只有伺服器知道的密鑰簽名。
+// 交卷時用密鑰重算簽名來驗真假，不必查快取，所以快取被擠掉也不會擋到任何人。
+function tokSecret_() {
+  const P = PropertiesService.getScriptProperties();
+  let k = P.getProperty('TOK_SECRET');
+  if (!k) { k = Utilities.getUuid() + Utilities.getUuid(); P.setProperty('TOK_SECRET', k); }
+  return k;
+}
+function tokSign_(payload) {
+  return Utilities.base64EncodeWebSafe(Utilities.computeHmacSha256Signature(payload, tokSecret_())).replace(/=+$/, '');
+}
+function tokMake_(seat, cnId) {
+  const p = Utilities.base64EncodeWebSafe(JSON.stringify({ s: seat, t: Date.now(), c: cnId || null })).replace(/=+$/, '');
+  return p + '.' + tokSign_(p);
+}
+// 回傳 {s, t, c}，假的或被改過的回 null
+function tokRead_(tok) {
+  const i = String(tok || '').indexOf('.');
+  if (i <= 0) return null;
+  const p = tok.slice(0, i), sig = tok.slice(i + 1);
+  if (tokSign_(p) !== sig) return null;
+  try {
+    const o = JSON.parse(Utilities.newBlob(Utilities.base64DecodeWebSafe(p)).getDataAsString());
+    return { s: o.s, t: o.t, cn: o.c == null ? null : o.c };
+  } catch (e) { return null; }
+}
+
 function startTok_(seat, ids, quizPw) {
   ids = (Array.isArray(ids) ? ids : []).slice(0, 300).map(function (x) { return parseInt(x, 10); }).filter(function (x) { return x >= 0; });
   if (!ids.length) return { ok: false, error: '沒有題目' };
-  const tok = Utilities.getUuid().replace(/-/g, '').slice(0, 20);
   // 盲測題：從試算表「暗樁題」分頁抽一題（答案只存在試算表，不在公開的網頁／GitHub 上）
   let cn = null;
   try {
     const pool = ids.length >= 8 ? canaryPool_() : [];
     if (pool.length) { const x = pool[Math.floor(Math.random() * pool.length)]; cn = { id: x.id, a: x.a, b: x.b, o: x.o, kind: x.kind }; }
   } catch (e) {}
-  CacheService.getScriptCache().put('tk|' + tok, JSON.stringify({ s: seat, ids: ids, t: Date.now(), cn: cn ? cn.id : null }), 21600);
+  const tok = tokMake_(seat, cn ? cn.id : null);
+  // 題號清單只是加分的檢查，存不進快取也不影響交卷（見 checkTok_）
+  try { CacheService.getScriptCache().put('tki|' + tok, JSON.stringify(ids), 21600); } catch (e) {}
   // 每日小考：記下開始時間；當天第一次開始的那一份才是正式成績
   let first = null;
   if (quizPw && quizTask_(quizPw)) {
@@ -2438,7 +2479,7 @@ function quizStarts_(from, to) {
   }).filter(function (x) { return x.d >= from && x.d <= to; });
 }
 function checkTok_(seat, body, answers) {
-  const tok = String(body.tok || '').slice(0, 40), C = CacheService.getScriptCache();
+  const tok = String(body.tok || '').slice(0, 200), C = CacheService.getScriptCache();
   if (!tok) {
     const now = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd HH:mm');
     const range = String(body.range || '');
@@ -2447,13 +2488,23 @@ function checkTok_(seat, body, answers) {
     return { ok: false, error: '這份成績沒有作答憑證，請重新整理網頁後再寫一次。' };
   }
   if (C.get('tku|' + tok)) return { ok: false, error: '這份成績已經交過了' };
-  let v = null;
-  try { v = JSON.parse(C.get('tk|' + tok) || 'null'); } catch (e) {}
-  if (!v) return { ok: false, error: '作答憑證過期了（超過 6 小時），請重新整理網頁後再寫一次。' };
+  let v = tokRead_(tok);
+  if (!v) {
+    // 舊版（改版前發出去的）憑證：內容還存在快取裡，查得到就照舊收，查不到才拒收
+    try { v = JSON.parse(C.get('tk|' + tok) || 'null'); } catch (e) {}
+    if (!v) return { ok: false, error: '作答憑證不正確，請重新整理網頁後再寫一次。' };
+  }
   if (v.s !== seat) return { ok: false, error: '作答憑證和座號不符' };
-  const allow = {};
-  v.ids.forEach(function (x) { allow[x] = 1; });
-  if (answers.some(function (a) { return !allow[parseInt(a[0], 10)]; })) return { ok: false, error: '交的題目和開始時的題目不符' };
+  if (Date.now() - v.t > 12 * 3600 * 1000) return { ok: false, error: '作答憑證過期了（超過 12 小時），請重新整理網頁後再寫一次。' };
+  // 題號清單是加分的檢查：快取裡還在就檢查，被擠掉了就跳過，不因此擋掉真的成績
+  let ids = null;
+  try { ids = JSON.parse(C.get('tki|' + tok) || C.get('tk|' + tok) || 'null'); } catch (e) {}
+  if (ids && ids.ids) ids = ids.ids;
+  if (ids && ids.length) {
+    const allow = {};
+    ids.forEach(function (x) { allow[x] = 1; });
+    if (answers.some(function (a) { return !allow[parseInt(a[0], 10)]; })) return { ok: false, error: '交的題目和開始時的題目不符' };
+  }
   // 錯題重做：題目剛看過，答得快很正常（每題 0.6 秒、至少 1 秒）；一般測驗每題 1.5 秒、至少 2 秒
   const isRedo = String(body.range || '').indexOf('錯題重做') >= 0;
   if (Date.now() - v.t < (isRedo ? Math.max(1000, answers.length * 600) : Math.max(2000, answers.length * 1500))) return { ok: false, error: '作答時間太短，這次成績不算。' };

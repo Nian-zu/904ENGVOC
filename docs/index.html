@@ -2596,16 +2596,20 @@ function tip(html){
 async function qFlush(){
   const a = qLoad(); if (!a.length || !SHEET_URL) return;
   const keep = [];
+  let done = 0, refused = 0;
   for (const it of a) {
     if (Date.now() - it.t > 7 * 24 * 3600 * 1000) continue;        // 超過一週就不補了
     try {
       const j = await fetch(SHEET_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: it.body }).then(r => r.json());
-      if (!(j.ok || /交過/.test(j.error || ''))) keep.push(it);     // 已經交過＝伺服器早就收了
+      // 伺服器有回應就從佇列拿掉，不管收或不收。拒收（憑證過期／已經交過）是永久的，
+      // 再送一百次也一樣，留著只會每次開網頁都重送一輪、「擋下紀錄」愈積愈多，
+      // 學生那邊也會一直看到上傳失敗。只有連不上（catch）才值得留下來下次再試。
+      if (j.ok || /交過/.test(j.error || '')) done++; else refused++;
     } catch (e) { keep.push(it); }
   }
   qSave(keep);
-  const done = a.length - keep.length;
   if (done > 0) { tip(`已經補送 ${done} 筆之前沒上傳成功的成績`); loadProfile(true); loadBoard(); }
+  else if (refused > 0) tip(`有 ${refused} 筆舊成績伺服器不收（憑證已失效），已經不再重試`);
 }
 window.addEventListener('online', () => setTimeout(qFlush, 1500));
 
