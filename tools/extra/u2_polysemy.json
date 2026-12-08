@@ -4835,5 +4835,517 @@
 "He offered to carry my heavy bag.",
 "She offered to help with the cleaning."
 ]
+},
+{
+"w": "once",
+"zh": "一次",
+"ex": [
+"I visit my grandmother once a week.",
+"He has been to Japan only once."
+]
+},
+{
+"w": "once",
+"zh": "一旦",
+"ex": [
+"Once you start, you cannot stop halfway.",
+"Once the rain stops, we will leave."
+]
+},
+{
+"w": "organize",
+"zh": "籌辦",
+"ex": [
+"She organized the whole school trip herself.",
+"They are organizing a concert for charity."
+]
+},
+{
+"w": "organize",
+"zh": "整理",
+"ex": [
+"Please organize these books by subject.",
+"He organized his desk before the exam."
+]
+},
+{
+"w": "otherwise",
+"zh": "否則",
+"ex": [
+"Hurry up, otherwise we will miss the bus.",
+"Write it down, otherwise you will forget."
+]
+},
+{
+"w": "otherwise",
+"zh": "不同地",
+"ex": [
+"He thinks otherwise about the whole plan.",
+"I would have acted otherwise in her place."
+]
+},
+{
+"w": "paper",
+"zh": "紙",
+"ex": [
+"Please bring a sheet of paper tomorrow.",
+"She wrapped the gift in brown paper."
+]
+},
+{
+"w": "paper",
+"zh": "報紙",
+"ex": [
+"My father reads the paper every morning.",
+"I saw the news in yesterday's paper."
+]
+},
+{
+"w": "party",
+"zh": "派對",
+"ex": [
+"We had a birthday party at home.",
+"The party lasted until midnight last Saturday."
+]
+},
+{
+"w": "party",
+"zh": "政黨",
+"ex": [
+"Which party won the election last year?",
+"He joined a new political party."
+]
+},
+{
+"w": "patient",
+"zh": "有耐心的",
+"ex": [
+"You must be patient with young children.",
+"The teacher was patient with every student."
+]
+},
+{
+"w": "patient",
+"zh": "病人",
+"ex": [
+"The doctor saw twenty patients today.",
+"The patient in that room is better now."
+]
+},
+{
+"w": "pet",
+"zh": "寵物",
+"ex": [
+"Her pet is a small brown rabbit.",
+"We cannot keep pets in this building."
+]
+},
+{
+"w": "pet",
+"zh": "撫摸",
+"ex": [
+"She petted the dog on its head.",
+"Do not pet the cat while it eats."
+]
+},
+{
+"w": "plane",
+"zh": "飛機",
+"ex": [
+"The plane landed safely in heavy rain.",
+"We took a plane to Hong Kong."
+]
+},
+{
+"w": "plane",
+"zh": "平面",
+"ex": [
+"A table top is a flat plane.",
+"Draw two lines on the same plane."
+]
+},
+{
+"w": "plant",
+"zh": "植物",
+"ex": [
+"She waters the plants every other day.",
+"This plant needs a lot of sunlight."
+]
+},
+{
+"w": "plant",
+"zh": "工廠",
+"ex": [
+"His father works at a car plant.",
+"The power plant is outside the city."
+]
+},
+{
+"w": "poor",
+"zh": "貧窮的",
+"ex": [
+"The family was very poor at that time.",
+"He grew up in a poor village."
+]
+},
+{
+"w": "poor",
+"zh": "差勁的",
+"ex": [
+"His grades were poor this whole term.",
+"The food at that shop is poor."
+]
+},
+{
+"w": "post",
+"zh": "郵寄",
+"ex": [
+"Please post this letter on your way.",
+"She posted the parcel yesterday morning."
+]
+},
+{
+"w": "post",
+"zh": "貼文",
+"ex": [
+"His post got a thousand likes overnight.",
+"She reads every post on that page."
+]
+},
+{
+"w": "practice",
+"zh": "練習",
+"ex": [
+"Basketball practice starts at four every day.",
+"She practices the piano for an hour."
+]
+},
+{
+"w": "practice",
+"zh": "執業",
+"ex": [
+"He has a small practice near the hospital.",
+"She opened her own law practice downtown."
+]
+},
+{
+"w": "present",
+"zh": "禮物",
+"ex": [
+"She gave me a present for my birthday.",
+"He opened all his presents at once."
+]
+},
+{
+"w": "present",
+"zh": "頒發",
+"ex": [
+"The principal presented the prize to her.",
+"They will present the awards on Friday."
+]
+},
+{
+"w": "produce",
+"zh": "生產",
+"ex": [
+"This factory produces shoes for many countries.",
+"The country produces a lot of rice."
+]
+},
+{
+"w": "produce",
+"zh": "農產品",
+"ex": [
+"Fresh produce is cheaper at the market.",
+"The shop sells local produce every day."
+]
+},
+{
+"w": "program",
+"zh": "節目",
+"ex": [
+"This program is about wild animals in Africa.",
+"My favorite program starts at eight."
+]
+},
+{
+"w": "program",
+"zh": "程式",
+"ex": [
+"He wrote a program to sort the names.",
+"The program on this computer runs slowly."
+]
+},
+{
+"w": "put",
+"zh": "放",
+"ex": [
+"Please put the keys on the shelf.",
+"He puts his bag under the desk."
+]
+},
+{
+"w": "put",
+"zh": "穿上",
+"ex": [
+"Put on your jacket before going out.",
+"She put on her shoes and left."
+]
+},
+{
+"w": "question",
+"zh": "問題",
+"ex": [
+"He asked a difficult question in class.",
+"Nobody could answer the last question."
+]
+},
+{
+"w": "question",
+"zh": "質疑",
+"ex": [
+"She questioned his reason for leaving early.",
+"The students questioned the new rule openly."
+]
+},
+{
+"w": "quick",
+"zh": "快的",
+"ex": [
+"She gave a quick answer and left.",
+"We had a quick lunch before class."
+]
+},
+{
+"w": "quick",
+"zh": "聰明的",
+"ex": [
+"He is quick at learning new things.",
+"A quick student notices mistakes right away."
+]
+},
+{
+"w": "race",
+"zh": "賽跑",
+"ex": [
+"She won the race by two seconds.",
+"The race starts at nine in the morning."
+]
+},
+{
+"w": "race",
+"zh": "種族",
+"ex": [
+"People of every race deserve equal respect.",
+"The school welcomes students of all races."
+]
+},
+{
+"w": "raise",
+"zh": "舉起",
+"ex": [
+"Raise your hand if you know the answer.",
+"He raised the box above his head."
+]
+},
+{
+"w": "raise",
+"zh": "養育",
+"ex": [
+"She raised three children on her own.",
+"They raise chickens behind the house."
+]
+},
+{
+"w": "rather",
+"zh": "相當",
+"ex": [
+"The test was rather difficult for us.",
+"It is rather cold outside this morning."
+]
+},
+{
+"w": "rather",
+"zh": "寧可",
+"ex": [
+"I would rather stay home and read.",
+"She would rather walk than take the bus."
+]
+},
+{
+"w": "reach",
+"zh": "到達",
+"ex": [
+"We reached the top of the hill.",
+"The letter reached her two weeks later."
+]
+},
+{
+"w": "reach",
+"zh": "聯絡上",
+"ex": [
+"You can reach me by phone tonight.",
+"I could not reach him all morning."
+]
+},
+{
+"w": "ready",
+"zh": "準備好的",
+"ex": [
+"Are you ready for the test tomorrow?",
+"Dinner is ready, please wash your hands."
+]
+},
+{
+"w": "ready",
+"zh": "樂意的",
+"ex": [
+"She is always ready to help others.",
+"He was ready to lend me money."
+]
+},
+{
+"w": "realize",
+"zh": "意識到",
+"ex": [
+"He realized his mistake only the next day.",
+"She did not realize how late it was."
+]
+},
+{
+"w": "realize",
+"zh": "實現",
+"ex": [
+"She finally realized her dream of teaching.",
+"Hard work helped him realize his goal."
+]
+},
+{
+"w": "record",
+"zh": "紀錄",
+"ex": [
+"He broke the school record last week.",
+"The teacher keeps a record of absences."
+]
+},
+{
+"w": "record",
+"zh": "唱片",
+"ex": [
+"My father still plays his old records.",
+"She bought a record at that shop."
+]
+},
+{
+"w": "reserve",
+"zh": "預訂",
+"ex": [
+"We reserved a table for six people.",
+"Please reserve two seats for tonight."
+]
+},
+{
+"w": "reserve",
+"zh": "保留",
+"ex": [
+"He reserved his opinion until the end.",
+"She reserves her energy for the last lap."
+]
+},
+{
+"w": "rest",
+"zh": "休息",
+"ex": [
+"You should rest for a few minutes.",
+"She rested on a bench near the lake."
+]
+},
+{
+"w": "rest",
+"zh": "剩下的部分",
+"ex": [
+"The rest of the class went home early.",
+"I will finish the rest tomorrow morning."
+]
+},
+{
+"w": "result",
+"zh": "結果",
+"ex": [
+"The result of the test surprised everyone.",
+"We will know the results next Monday."
+]
+},
+{
+"w": "result",
+"zh": "導致",
+"ex": [
+"Careless driving often results in accidents.",
+"The heavy rain resulted in serious flooding."
+]
+},
+{
+"w": "return",
+"zh": "歸還",
+"ex": [
+"Please return the book before Friday.",
+"He returned the money he had borrowed."
+]
+},
+{
+"w": "return",
+"zh": "回來",
+"ex": [
+"Her return from Japan surprised the family.",
+"We waited for his return all evening."
+]
+},
+{
+"w": "review",
+"zh": "複習",
+"ex": [
+"She reviews her notes every evening.",
+"We should review the whole chapter tonight."
+]
+},
+{
+"w": "review",
+"zh": "評論",
+"ex": [
+"The film got a very good review.",
+"He writes book reviews for a magazine."
+]
+},
+{
+"w": "rich",
+"zh": "富有的",
+"ex": [
+"His family became rich after the war.",
+"A rich man bought the whole building."
+]
+},
+{
+"w": "rich",
+"zh": "富含",
+"ex": [
+"Oranges are rich in vitamin C.",
+"This soil is rich in minerals."
+]
+},
+{
+"w": "ride",
+"zh": "騎",
+"ex": [
+"He rides his bike to school daily.",
+"She learned to ride a horse last summer."
+]
+},
+{
+"w": "ride",
+"zh": "搭乘",
+"ex": [
+"Can you give me a ride home?",
+"The ride to the airport took an hour."
+]
 }
 ]
