@@ -128,11 +128,18 @@ def main():
         if key in seen: errs.append(f'{tag} 題幹在這個檔案裡重複')
         if key in have: errs.append(f'{tag} 題幹和現有題庫重複：{stem}')
         ks = set(key.split()) - AUX
-        for old_key in have:                              # 近似重複：換一兩個字不算新題
-            os_ = set(old_key.split()) - AUX
-            if ks and os_ and len(ks & os_) >= 0.8 * min(len(ks), len(os_)) and len(ks) >= 4:
-                warns.append(f'{tag} 題幹和現有題庫很像，建議換一個情境：{stem}')
-                break
+        # 近似重複：換一兩個字不算新題。
+        # 原本用 min(len) 當分母，但題庫裡有大量超短題幹（Stop ＿＿! / Does he ＿＿?），
+        # 只要共用一個 he 就算 80% 相似，結果每批跳 20 幾則誤報，真的重複反而被埋掉。
+        # 改成 Jaccard（交集／聯集），而且兩邊都要有 4 個以上實詞才比。
+        if len(ks) >= 4:
+            for old_key in have:
+                os_ = set(old_key.split()) - AUX
+                if len(os_) < 4:
+                    continue
+                if len(ks & os_) >= 0.6 * len(ks | os_):
+                    warns.append(f'{tag} 題幹和現有題庫很像，建議換一個情境：{stem}')
+                    break
         seen.add(key)
         sh = shape(ans, w, stem.split('＿＿')[0])
         shapes[sh] += 1

@@ -1,61 +1,1668 @@
 [
-{"v":"clean","stem":"This classroom is ＿＿ by the students every afternoon.","o":["cleaning","cleaned","clean","to clean"],"c":1,"zh":"這間教室每天下午由學生打掃。","why":"教室不會自己打掃，是「被」學生打掃（by the students），所以用被動 is＋p.p.：is cleaned。","trap":"看到 is 不一定選 V-ing！先問：主詞是「做」動作，還是「被」做？"},
-{"v":"clean","stem":"Look! The students are ＿＿ the classroom now.","o":["cleaning","cleaned","clean","cleans"],"c":0,"zh":"你看！學生們現在正在打掃教室。","why":"學生自己在打掃（主動），而且是現在正在做（Look!、now），所以用進行式 are＋V-ing：are cleaning。","trap":"跟上一型比較：主詞自己做 → be＋V-ing；主詞被做 → be＋p.p.。"},
-{"v":"speak","stem":"English is ＿＿ in many countries around the world.","o":["speaking","spoken","speak","speaks"],"c":1,"zh":"世界上很多國家都說英語。","why":"英語是「被」人說的，不是英語自己在說話，所以用被動 is＋p.p.：is spoken。","trap":"is 後面接 V-ing 還是 p.p.，要看主詞能不能自己做這個動作。"},
-{"v":"teach","stem":"Look! Mr. Lin is ＿＿ the new students how to play chess.","o":["teaching","taught","teach","teaches"],"c":0,"zh":"你看！林老師正在教新同學下西洋棋。","why":"林老師自己在教（主動），Look! 表示正在發生，用 is＋V-ing：is teaching。","trap":"同樣是 is，主詞會做這件事、又正在做，才用 V-ing。"},
-{"v":"bake","stem":"My sister is going to ＿＿ a cake for Mom's birthday.","o":["bake","baking","baked","bakes"],"c":0,"zh":"我姊姊打算為媽媽的生日烤一個蛋糕。","why":"is going to 是「打算、將要」，後面接原形動詞：is going to bake。","trap":"is going to 的 is 後面雖然有 going，但真正要填的動詞跟在 to 後面，用原形。"},
-{"v":"interest","stem":"I am very ＿＿ in science. I read science books every day.","o":["interested","interesting","interest","to interest"],"c":0,"zh":"我對科學很有興趣，我每天都讀科學的書。","why":"說「人」感到有興趣用 -ed：I am interested in…（我覺得有興趣）。","trap":"am 後面不一定接 V-ing。-ed 是「人覺得…」，-ing 是「事物讓人覺得…」。"},
-{"v":"excite","stem":"The basketball game was really ＿＿. Everyone stood up and shouted.","o":["exciting","excited","excite","excites"],"c":0,"zh":"那場籃球賽真的很刺激，大家都站起來大叫。","why":"說「比賽」讓人覺得興奮，用 -ing：The game was exciting.","trap":"比較：The game was exciting.（比賽很刺激）／We were excited.（我們很興奮）。"},
-{"v":"break","stem":"My phone is ＿＿, so I can't call you tonight.","o":["broken","breaking","break","broke"],"c":0,"zh":"我的手機壞了，所以今晚不能打給你。","why":"手機是「被弄壞」的狀態，用 is＋p.p.：is broken（壞掉了）。","trap":"is 後面接 p.p. 可以表示「被…／處在…狀態」，不是只有 V-ing。"},
-{"v":"make","stem":"These cookies are ＿＿ by my grandma every Sunday.","o":["made","making","make","makes"],"c":0,"zh":"這些餅乾是奶奶每週日做的。","why":"餅乾是「被」奶奶做的（by my grandma），用被動 are＋p.p.：are made。","trap":"有 by＋人 通常是被動：be＋p.p.。"},
-{"v":"make","stem":"Shh! Grandma is ＿＿ cookies in the kitchen right now.","o":["making","made","make","makes"],"c":0,"zh":"噓！奶奶現在正在廚房做餅乾。","why":"奶奶自己在做（主動），right now 表示正在做，用 is＋V-ing：is making。","trap":"跟上一型比較：同一個動詞，主詞不同、答案就不同。"},
-{"v":"build","stem":"A new library will ＿＿ next to our school next year.","o":["be built","build","built","building"],"c":0,"zh":"明年我們學校旁邊將會蓋一座新的圖書館。","why":"圖書館是「被」蓋的，未來的被動是 will be＋p.p.：will be built。","trap":"看到 will 不一定只填一個原形動詞！被動要寫成 will be＋p.p.。"},
-{"v":"build","stem":"The workers will ＿＿ a new library next to our school next year.","o":["build","be built","built","building"],"c":0,"zh":"工人明年將在我們學校旁邊蓋一座新的圖書館。","why":"工人自己蓋（主動），will 後面接原形：will build。","trap":"跟上一型比較：主詞是工人（做的人）→ will build；主詞是圖書館（被做的）→ will be built。"},
-{"v":"finish","stem":"All the homework must ＿＿ before Friday.","o":["be finished","finish","finished","finishing"],"c":0,"zh":"所有作業都必須在星期五前完成。","why":"作業是「被」完成的，助動詞的被動是 must be＋p.p.：must be finished。","trap":"must／can／should 後面也可能接 be＋p.p.（被動）。"},
-{"v":"finish","stem":"You must ＿＿ all your homework before Friday.","o":["finish","be finished","finished","finishing"],"c":0,"zh":"你必須在星期五前完成所有作業。","why":"你自己完成（主動），must 後面接原形：must finish。","trap":"先找主詞：你（做的人）→ 主動；作業（被做的）→ 被動。"},
-{"v":"fly","stem":"This time tomorrow, I will ＿＿ to Japan with my family.","o":["be flying","fly","flying","flown"],"c":0,"zh":"明天這個時候，我會正在和家人飛往日本的途中。","why":"「明天這個時候正在做」是未來進行式：will be＋V-ing：will be flying。","trap":"will 後面也可能是 be＋V-ing（未來某個時間點正在做）。"},
-{"v":"carry","stem":"Can this big table ＿＿ by just two people?","o":["be carried","carry","carried","carrying"],"c":0,"zh":"這張大桌子兩個人就搬得動嗎？","why":"桌子是「被」搬的（by two people），can 的被動是 can be＋p.p.：can be carried。","trap":"Can 開頭的問句，後面不一定只接原形動詞，被動要 be＋p.p.。"},
-{"v":"clean","stem":"She has to ＿＿ her room before dinner.","o":["clean","cleaned","cleaning","cleans"],"c":0,"zh":"她晚餐前必須打掃房間。","why":"has to 是「必須」，後面接原形動詞：has to clean。","trap":"看到 has 不一定選 p.p.！has to＝必須，後面接原形。"},
-{"v":"clean","stem":"She has already ＿＿ her room, so she can watch TV now.","o":["cleaned","clean","cleaning","to clean"],"c":0,"zh":"她已經把房間打掃好了，所以現在可以看電視。","why":"has already＋p.p. 是現在完成式，表示已經做完：has cleaned。","trap":"跟上一型比較：has to＋原形（必須）／has＋p.p.（已經做了）。"},
-{"v":"go","stem":"Tom doesn't have to ＿＿ to school today because it's Sunday.","o":["go","goes","went","going"],"c":0,"zh":"湯姆今天不用上學，因為今天是星期日。","why":"doesn't have to 是「不必」，to 後面接原形：have to go。","trap":"have to 的 have 不是完成式，不用接 p.p.。"},
-{"v":"steal","stem":"Oh no! My bike has ＿＿ stolen!","o":["been","be","being","was"],"c":0,"zh":"糟了！我的腳踏車被偷了！","why":"腳踏車是「被」偷的，而且是剛發生、現在還找不到，用現在完成式的被動：has been＋p.p.。","trap":"has 後面接 been 再接 p.p.＝「已經被…」。"},
-{"v":"do","stem":"Kevin ＿＿ his homework after dinner every day.","o":["does","do","doing","done"],"c":0,"zh":"凱文每天晚餐後寫功課。","why":"這裡的 do 是一般動詞「做」；主詞 Kevin 是第三人稱單數、說的是每天的習慣，用 does。","trap":"do／does／did 不一定是助動詞，也可以是動詞「做」（do homework、do the dishes）。"},
-{"v":"do","stem":"Yesterday my brother ＿＿ the dishes after dinner.","o":["did","does","do","done"],"c":0,"zh":"昨天我哥哥晚餐後洗了碗。","why":"do the dishes 是「洗碗」，do 是一般動詞；Yesterday 是過去，用過去式 did。","trap":"這句的 did 本身就是動詞，後面接的是名詞 the dishes，不是原形動詞。"},
-{"v":"see","stem":"I'm looking forward to ＿＿ you again next summer.","o":["seeing","see","saw","seen"],"c":0,"zh":"我很期待明年夏天再見到你。","why":"look forward to 的 to 是介系詞，介系詞後面接 V-ing：to seeing。","trap":"看到 to 不一定選原形！look forward to、be used to 的 to 是介系詞，要接 V-ing。"},
-{"v":"get","stem":"My dad is used to ＿＿ up at five every morning.","o":["getting","get","got","gets"],"c":0,"zh":"我爸爸習慣每天早上五點起床。","why":"be used to＝習慣於，這裡的 to 是介系詞，後面接 V-ing：is used to getting up。","trap":"比較：used to＋原形（以前常…）／be used to＋V-ing（習慣於…）。"},
-{"v":"live","stem":"My grandpa used to ＿＿ in Tainan when he was young.","o":["live","living","lived","lives"],"c":0,"zh":"我爺爺年輕時曾經住在台南。","why":"used to＝以前常常／以前是，後面接原形：used to live。","trap":"跟上一型比較：前面沒有 be 動詞的 used to，後面接原形。"},
-{"v":"sing","stem":"When it comes to ＿＿, Amy is the best in our class.","o":["singing","sing","sang","sung"],"c":0,"zh":"說到唱歌，艾咪是我們班最厲害的。","why":"when it comes to（說到…）的 to 是介系詞，後面接 V-ing：to singing。","trap":"不是所有 to 後面都接原形，固定片語要記。"},
-{"v":"buy","stem":"I want to ＿＿ a new bike for my birthday.","o":["buy","buying","bought","buys"],"c":0,"zh":"我生日想買一台新腳踏車。","why":"want to＋原形（不定詞）：want to buy。","trap":"一般動詞（want、hope、decide）後面的 to 才是不定詞，接原形。"},
-{"v":"watch","stem":"Instead of ＿＿ TV all day, let's go jogging.","o":["watching","watch","to watch","watched"],"c":0,"zh":"與其整天看電視，我們去慢跑吧。","why":"instead of 的 of 是介系詞，後面接 V-ing：instead of watching。","trap":"介系詞（of、in、at、about、without…）後面的動詞一律用 V-ing。"},
-{"v":"talk","stem":"Please stop ＿＿. The baby is sleeping.","o":["talking","talk","to talk","talked"],"c":0,"zh":"請不要再講話了，寶寶在睡覺。","why":"stop＋V-ing＝停止正在做的事：stop talking（不要再講話）。","trap":"stop 後面接 V-ing 和 to V 意思不同，要看句意。"},
-{"v":"buy","stem":"On his way home, Dad stopped ＿＿ some milk at the store.","o":["to buy","buying","buy","bought"],"c":0,"zh":"爸爸回家途中，停下來去店裡買了一些牛奶。","why":"stop＋to V＝停下來「去做」另一件事：stopped to buy（停下來去買）。","trap":"跟上一型比較：stop talking（停止講話）／stop to buy（停下來去買）。"},
-{"v":"lock","stem":"Don't forget ＿＿ the door when you leave.","o":["to lock","locking","lock","locked"],"c":0,"zh":"離開時別忘了鎖門。","why":"forget＋to V＝忘了「要去做」的事（還沒做）：forget to lock。","trap":"forget／remember＋to V：還沒做的事；＋V-ing：以前做過的事。"},
-{"v":"watch","stem":"I still remember ＿＿ this movie with my dad when I was a kid.","o":["watching","to watch","watch","watched"],"c":0,"zh":"我還記得小時候和爸爸一起看過這部電影。","why":"remember＋V-ing＝記得「以前做過」的事：remember watching。","trap":"跟上一型比較：已經做過 → V-ing；還沒做、要記得去做 → to V。"},
-{"v":"listen","stem":"My sister enjoys ＿＿ to music before bed.","o":["listening","listen","to listen","listened"],"c":0,"zh":"我妹妹喜歡睡前聽音樂。","why":"enjoy 後面接 V-ing：enjoys listening。","trap":"enjoy、finish、keep、mind、practice 後面接 V-ing，不接 to V。"},
-{"v":"clean","stem":"Mom made me ＿＿ my room before I could go out.","o":["clean","to clean","cleaning","cleaned"],"c":0,"zh":"媽媽要我先打掃房間才能出去。","why":"make＋人＋原形動詞（使役動詞，叫某人做）：made me clean。","trap":"make／let／have＋人＋原形，中間沒有 to。"},
-{"v":"clean","stem":"Mom asked me ＿＿ my room before I went out.","o":["to clean","clean","cleaning","cleaned"],"c":0,"zh":"媽媽叫我出門前打掃房間。","why":"ask＋人＋to V：asked me to clean。","trap":"跟上一型比較：make me clean（沒有 to）／ask me to clean（有 to）。"},
-{"v":"read","stem":"It took me two hours ＿＿ this book.","o":["to read","reading","read","reads"],"c":0,"zh":"我花了兩個小時讀這本書。","why":"It takes＋人＋時間＋to V：It took me two hours to read…。","trap":"同樣是「花時間」，take 用 to V，spend 用 V-ing。"},
-{"v":"read","stem":"I spent two hours ＿＿ this book last night.","o":["reading","to read","read","reads"],"c":0,"zh":"我昨晚花了兩個小時讀這本書。","why":"人＋spend＋時間＋V-ing：spent two hours reading。","trap":"跟上一型比較：It took me…to read／I spent…reading。"},
-{"v":"like","stem":"The students in my class ＿＿ English songs.","o":["like","likes","liking","to like"],"c":0,"zh":"我們班的學生喜歡英文歌。","why":"真正的主詞是 The students（複數），in my class 只是補充說明，動詞用原形 like。","trap":"不要只看空格前面的字（class）！先找真正的主詞。"},
-{"v":"live","stem":"One of my friends ＿＿ in Japan.","o":["lives","live","living","to live"],"c":0,"zh":"我的朋友之中有一位住在日本。","why":"主詞是 One（其中一個），是單數，動詞加 s：lives。","trap":"friends 是複數，但真正的主詞是 one，所以要加 s。"},
-{"v":"walk","stem":"My brother and I ＿＿ to school together every day.","o":["walk","walks","walking","to walk"],"c":0,"zh":"我哥哥和我每天一起走路上學。","why":"主詞是 My brother and I（兩個人＝複數），動詞用原形：walk。","trap":"空格前面是 I，但主詞是「哥哥和我」兩個人。"},
-{"v":"know","stem":"Everyone in our class ＿＿ the answer to this question.","o":["knows","know","knowing","to know"],"c":0,"zh":"我們班每個人都知道這題的答案。","why":"everyone 雖然指很多人，但文法上當單數，動詞加 s：knows。","trap":"everyone、everybody、each 都當單數。"},
-{"v":"play","stem":"Playing video games too much ＿＿ bad for your eyes.","o":["is","are","be","being"],"c":0,"zh":"打太多電動對眼睛不好。","why":"主詞是 Playing video games（一件事，動名詞），當單數，用 is。","trap":"games 是複數，但主詞是「打電動」這件事，所以用 is。"},
-{"v":"rain","stem":"If it ＿＿ tomorrow, we will stay at home.","o":["rains","will rain","rained","raining"],"c":0,"zh":"如果明天下雨，我們就待在家。","why":"if 子句說未來的條件時，用現在式代替未來式：If it rains。","trap":"看到 tomorrow 不一定選 will！if／when 子句要用現在式。"},
-{"v":"get","stem":"When I ＿＿ home tonight, I'll call you.","o":["get","will get","got","getting"],"c":0,"zh":"我今晚到家時會打電話給你。","why":"when 子句說未來的時間，用現在式代替未來式：When I get home。","trap":"主要子句用 will（I'll call），when 子句用現在式。"},
-{"v":"live","stem":"Mr. Brown ＿＿ in Taipei since 2020.","o":["has lived","lived","lives","is living"],"c":0,"zh":"布朗先生從 2020 年起就住在台北。","why":"since＋過去時間點，表示從過去一直到現在，用現在完成式：has lived。","trap":"看到 2020 不一定選過去式！有 since 就要用完成式。"},
-{"v":"finish","stem":"I ＿＿ my science report yet. Can you wait a little?","o":["haven't finished","didn't finish","don't finish","am not finishing"],"c":0,"zh":"我還沒寫完自然報告，你可以等一下嗎？","why":"yet 常和現在完成式的否定一起用，表示「到現在還沒」：haven't finished。","trap":"yet、already、ever、never、since、for 常提示完成式。"},
-{"v":"have","stem":"We ＿＿ dinner when the phone rang.","o":["were having","had","have","are having"],"c":0,"zh":"電話響的時候，我們正在吃晚餐。","why":"電話響（過去的一個時間點）的時候「正在做」，用過去進行式：were having。","trap":"rang 是過去式，但「正在吃」這段動作要用過去進行式。"},
-{"v":"watch","stem":"While I ＿＿ TV last night, my mom came home.","o":["was watching","watched","am watching","watch"],"c":0,"zh":"昨晚我在看電視的時候，媽媽回到家。","why":"while 帶出「當時正在做」的事，用過去進行式：was watching。","trap":"last night 是過去，但 while 的那段動作要用進行式。"},
-{"v":"surprise","stem":"The news made everyone ＿＿.","o":["surprised","surprising","surprise","to surprise"],"c":0,"zh":"這個消息讓大家很驚訝。","why":"make＋人＋形容詞；說「人」感到驚訝用 -ed：made everyone surprised。","trap":"make 後面不一定接原形動詞，也可以接形容詞（感覺用 -ed）。"},
-{"v":"drink","stem":"My dad ＿＿ a cup of coffee every morning.","o":["drinks","is drinking","drink","drinking"],"c":0,"zh":"我爸爸每天早上喝一杯咖啡。","why":"every morning 是每天的習慣，用現在簡單式；主詞是第三人稱單數，加 s：drinks。","trap":"習慣不用進行式；「現在正在做」才用 be＋V-ing。"},
-{"v":"sleep","stem":"Be quiet! The baby ＿＿.","o":["is sleeping","sleeps","sleep","slept"],"c":0,"zh":"安靜！寶寶正在睡覺。","why":"Be quiet! 表示說話的這一刻寶寶正在睡，用現在進行式：is sleeping。","trap":"跟上一型比較：每天的習慣 → 現在式；這一刻正在做 → 進行式。"},
-{"v":"boil","stem":"Water ＿＿ at 100°C.","o":["boils","is boiling","boil","boiled"],"c":0,"zh":"水在攝氏一百度沸騰。","why":"這是不會改變的科學事實，用現在簡單式；water 不可數、當單數，加 s：boils。","trap":"事實和真理用現在簡單式，不用進行式。"},
-{"v":"be","stem":"There ＿＿ some milk in the fridge.","o":["is","are","be","being"],"c":0,"zh":"冰箱裡有一些牛奶。","why":"milk 是不可數名詞，當單數，用 There is。","trap":"看到 some 不一定用 are！要看後面的名詞可不可數。"},
-{"v":"be","stem":"There ＿＿ two cats sleeping under the table.","o":["are","is","be","being"],"c":0,"zh":"桌子底下有兩隻貓在睡覺。","why":"two cats 是複數，用 There are。","trap":"There is／are 要看後面的名詞，不是看 There。"},
-{"v":"buy","stem":"Which book ＿＿ you buy at the bookstore yesterday?","o":["did","do","does","have"],"c":0,"zh":"你昨天在書店買了哪一本書？","why":"yesterday 是過去，問句的助動詞用 did，後面的 buy 保持原形。","trap":"過去式的問句：時態由 did 表示，後面的動詞用原形。"},
-{"v":"write","stem":"This letter was ＿＿ by my grandpa fifty years ago.","o":["written","writing","wrote","write"],"c":0,"zh":"這封信是我爺爺五十年前寫的。","why":"信是「被」寫的（by my grandpa），過去的被動是 was＋p.p.：was written。","trap":"was 後面也一樣：被做 → p.p.；正在做 → V-ing。"},
-{"v":"write","stem":"When I came in, Grandpa was ＿＿ a letter at his desk.","o":["writing","written","wrote","write"],"c":0,"zh":"我進來的時候，爺爺正在書桌前寫信。","why":"爺爺自己在寫（主動），而且是「我進來的那時候正在寫」，用過去進行式 was＋V-ing。","trap":"跟上一型比較：was written（被寫）／was writing（正在寫）。"},
-{"v":"call","stem":"The dog is ＿＿ Lucky. It is two years old.","o":["called","calling","call","calls"],"c":0,"zh":"這隻狗叫做 Lucky，牠兩歲了。","why":"狗的名字是「被」叫做 Lucky，用被動 is＋p.p.：is called（叫做…）。","trap":"is called＝名叫…，是很常見的被動。"},
-{"v":"feel","stem":"I was so ＿＿ after the long hike that I fell asleep right away.","o":["tired","tiring","tire","to tire"],"c":0,"zh":"長途健行後我累到馬上就睡著了。","why":"說「人」覺得累用 -ed：I was tired。","trap":"比較：The hike was tiring.（健行很累人）／I was tired.（我很累）。"}
+{
+"v": "clean",
+"stem": "This classroom is ＿＿ by the students every afternoon.",
+"o": [
+"cleaning",
+"cleaned",
+"clean",
+"to clean"
+],
+"c": 1,
+"zh": "這間教室每天下午由學生打掃。",
+"why": "教室不會自己打掃，是「被」學生打掃（by the students），所以用被動 is＋p.p.：is cleaned。",
+"trap": "看到 is 不一定選 V-ing！先問：主詞是「做」動作，還是「被」做？"
+},
+{
+"v": "clean",
+"stem": "Look! The students are ＿＿ the classroom now.",
+"o": [
+"cleaning",
+"cleaned",
+"clean",
+"cleans"
+],
+"c": 0,
+"zh": "你看！學生們現在正在打掃教室。",
+"why": "學生自己在打掃（主動），而且是現在正在做（Look!、now），所以用進行式 are＋V-ing：are cleaning。",
+"trap": "跟上一型比較：主詞自己做 → be＋V-ing；主詞被做 → be＋p.p.。"
+},
+{
+"v": "speak",
+"stem": "English is ＿＿ in many countries around the world.",
+"o": [
+"speaking",
+"spoken",
+"speak",
+"speaks"
+],
+"c": 1,
+"zh": "世界上很多國家都說英語。",
+"why": "英語是「被」人說的，不是英語自己在說話，所以用被動 is＋p.p.：is spoken。",
+"trap": "is 後面接 V-ing 還是 p.p.，要看主詞能不能自己做這個動作。"
+},
+{
+"v": "teach",
+"stem": "Look! Mr. Lin is ＿＿ the new students how to play chess.",
+"o": [
+"teaching",
+"taught",
+"teach",
+"teaches"
+],
+"c": 0,
+"zh": "你看！林老師正在教新同學下西洋棋。",
+"why": "林老師自己在教（主動），Look! 表示正在發生，用 is＋V-ing：is teaching。",
+"trap": "同樣是 is，主詞會做這件事、又正在做，才用 V-ing。"
+},
+{
+"v": "bake",
+"stem": "My sister is going to ＿＿ a cake for Mom's birthday.",
+"o": [
+"bake",
+"baking",
+"baked",
+"bakes"
+],
+"c": 0,
+"zh": "我姊姊打算為媽媽的生日烤一個蛋糕。",
+"why": "is going to 是「打算、將要」，後面接原形動詞：is going to bake。",
+"trap": "is going to 的 is 後面雖然有 going，但真正要填的動詞跟在 to 後面，用原形。"
+},
+{
+"v": "interest",
+"stem": "I am very ＿＿ in science. I read science books every day.",
+"o": [
+"interested",
+"interesting",
+"interest",
+"to interest"
+],
+"c": 0,
+"zh": "我對科學很有興趣，我每天都讀科學的書。",
+"why": "說「人」感到有興趣用 -ed：I am interested in…（我覺得有興趣）。",
+"trap": "am 後面不一定接 V-ing。-ed 是「人覺得…」，-ing 是「事物讓人覺得…」。"
+},
+{
+"v": "excite",
+"stem": "The basketball game was really ＿＿. Everyone stood up and shouted.",
+"o": [
+"exciting",
+"excited",
+"excite",
+"excites"
+],
+"c": 0,
+"zh": "那場籃球賽真的很刺激，大家都站起來大叫。",
+"why": "說「比賽」讓人覺得興奮，用 -ing：The game was exciting.",
+"trap": "比較：The game was exciting.（比賽很刺激）／We were excited.（我們很興奮）。"
+},
+{
+"v": "break",
+"stem": "My phone is ＿＿, so I can't call you tonight.",
+"o": [
+"broken",
+"breaking",
+"break",
+"broke"
+],
+"c": 0,
+"zh": "我的手機壞了，所以今晚不能打給你。",
+"why": "手機是「被弄壞」的狀態，用 is＋p.p.：is broken（壞掉了）。",
+"trap": "is 後面接 p.p. 可以表示「被…／處在…狀態」，不是只有 V-ing。"
+},
+{
+"v": "make",
+"stem": "These cookies are ＿＿ by my grandma every Sunday.",
+"o": [
+"made",
+"making",
+"make",
+"makes"
+],
+"c": 0,
+"zh": "這些餅乾是奶奶每週日做的。",
+"why": "餅乾是「被」奶奶做的（by my grandma），用被動 are＋p.p.：are made。",
+"trap": "有 by＋人 通常是被動：be＋p.p.。"
+},
+{
+"v": "make",
+"stem": "Shh! Grandma is ＿＿ cookies in the kitchen right now.",
+"o": [
+"making",
+"made",
+"make",
+"makes"
+],
+"c": 0,
+"zh": "噓！奶奶現在正在廚房做餅乾。",
+"why": "奶奶自己在做（主動），right now 表示正在做，用 is＋V-ing：is making。",
+"trap": "跟上一型比較：同一個動詞，主詞不同、答案就不同。"
+},
+{
+"v": "build",
+"stem": "A new library will ＿＿ next to our school next year.",
+"o": [
+"be built",
+"build",
+"built",
+"building"
+],
+"c": 0,
+"zh": "明年我們學校旁邊將會蓋一座新的圖書館。",
+"why": "圖書館是「被」蓋的，未來的被動是 will be＋p.p.：will be built。",
+"trap": "看到 will 不一定只填一個原形動詞！被動要寫成 will be＋p.p.。"
+},
+{
+"v": "build",
+"stem": "The workers will ＿＿ a new library next to our school next year.",
+"o": [
+"build",
+"be built",
+"built",
+"building"
+],
+"c": 0,
+"zh": "工人明年將在我們學校旁邊蓋一座新的圖書館。",
+"why": "工人自己蓋（主動），will 後面接原形：will build。",
+"trap": "跟上一型比較：主詞是工人（做的人）→ will build；主詞是圖書館（被做的）→ will be built。"
+},
+{
+"v": "finish",
+"stem": "All the homework must ＿＿ before Friday.",
+"o": [
+"be finished",
+"finish",
+"finished",
+"finishing"
+],
+"c": 0,
+"zh": "所有作業都必須在星期五前完成。",
+"why": "作業是「被」完成的，助動詞的被動是 must be＋p.p.：must be finished。",
+"trap": "must／can／should 後面也可能接 be＋p.p.（被動）。"
+},
+{
+"v": "finish",
+"stem": "You must ＿＿ all your homework before Friday.",
+"o": [
+"finish",
+"be finished",
+"finished",
+"finishing"
+],
+"c": 0,
+"zh": "你必須在星期五前完成所有作業。",
+"why": "你自己完成（主動），must 後面接原形：must finish。",
+"trap": "先找主詞：你（做的人）→ 主動；作業（被做的）→ 被動。"
+},
+{
+"v": "fly",
+"stem": "This time tomorrow, I will ＿＿ to Japan with my family.",
+"o": [
+"be flying",
+"fly",
+"flying",
+"flown"
+],
+"c": 0,
+"zh": "明天這個時候，我會正在和家人飛往日本的途中。",
+"why": "「明天這個時候正在做」是未來進行式：will be＋V-ing：will be flying。",
+"trap": "will 後面也可能是 be＋V-ing（未來某個時間點正在做）。"
+},
+{
+"v": "carry",
+"stem": "Can this big table ＿＿ by just two people?",
+"o": [
+"be carried",
+"carry",
+"carried",
+"carrying"
+],
+"c": 0,
+"zh": "這張大桌子兩個人就搬得動嗎？",
+"why": "桌子是「被」搬的（by two people），can 的被動是 can be＋p.p.：can be carried。",
+"trap": "Can 開頭的問句，後面不一定只接原形動詞，被動要 be＋p.p.。"
+},
+{
+"v": "clean",
+"stem": "She has to ＿＿ her room before dinner.",
+"o": [
+"clean",
+"cleaned",
+"cleaning",
+"cleans"
+],
+"c": 0,
+"zh": "她晚餐前必須打掃房間。",
+"why": "has to 是「必須」，後面接原形動詞：has to clean。",
+"trap": "看到 has 不一定選 p.p.！has to＝必須，後面接原形。"
+},
+{
+"v": "clean",
+"stem": "She has already ＿＿ her room, so she can watch TV now.",
+"o": [
+"cleaned",
+"clean",
+"cleaning",
+"to clean"
+],
+"c": 0,
+"zh": "她已經把房間打掃好了，所以現在可以看電視。",
+"why": "has already＋p.p. 是現在完成式，表示已經做完：has cleaned。",
+"trap": "跟上一型比較：has to＋原形（必須）／has＋p.p.（已經做了）。"
+},
+{
+"v": "go",
+"stem": "Tom doesn't have to ＿＿ to school today because it's Sunday.",
+"o": [
+"go",
+"goes",
+"went",
+"going"
+],
+"c": 0,
+"zh": "湯姆今天不用上學，因為今天是星期日。",
+"why": "doesn't have to 是「不必」，to 後面接原形：have to go。",
+"trap": "have to 的 have 不是完成式，不用接 p.p.。"
+},
+{
+"v": "steal",
+"stem": "Oh no! My bike has ＿＿ stolen!",
+"o": [
+"been",
+"be",
+"being",
+"was"
+],
+"c": 0,
+"zh": "糟了！我的腳踏車被偷了！",
+"why": "腳踏車是「被」偷的，而且是剛發生、現在還找不到，用現在完成式的被動：has been＋p.p.。",
+"trap": "has 後面接 been 再接 p.p.＝「已經被…」。"
+},
+{
+"v": "do",
+"stem": "Kevin ＿＿ his homework after dinner every day.",
+"o": [
+"does",
+"do",
+"doing",
+"done"
+],
+"c": 0,
+"zh": "凱文每天晚餐後寫功課。",
+"why": "這裡的 do 是一般動詞「做」；主詞 Kevin 是第三人稱單數、說的是每天的習慣，用 does。",
+"trap": "do／does／did 不一定是助動詞，也可以是動詞「做」（do homework、do the dishes）。"
+},
+{
+"v": "do",
+"stem": "Yesterday my brother ＿＿ the dishes after dinner.",
+"o": [
+"did",
+"does",
+"do",
+"done"
+],
+"c": 0,
+"zh": "昨天我哥哥晚餐後洗了碗。",
+"why": "do the dishes 是「洗碗」，do 是一般動詞；Yesterday 是過去，用過去式 did。",
+"trap": "這句的 did 本身就是動詞，後面接的是名詞 the dishes，不是原形動詞。"
+},
+{
+"v": "see",
+"stem": "I'm looking forward to ＿＿ you again next summer.",
+"o": [
+"seeing",
+"see",
+"saw",
+"seen"
+],
+"c": 0,
+"zh": "我很期待明年夏天再見到你。",
+"why": "look forward to 的 to 是介系詞，介系詞後面接 V-ing：to seeing。",
+"trap": "看到 to 不一定選原形！look forward to、be used to 的 to 是介系詞，要接 V-ing。"
+},
+{
+"v": "get",
+"stem": "My dad is used to ＿＿ up at five every morning.",
+"o": [
+"getting",
+"get",
+"got",
+"gets"
+],
+"c": 0,
+"zh": "我爸爸習慣每天早上五點起床。",
+"why": "be used to＝習慣於，這裡的 to 是介系詞，後面接 V-ing：is used to getting up。",
+"trap": "比較：used to＋原形（以前常…）／be used to＋V-ing（習慣於…）。"
+},
+{
+"v": "live",
+"stem": "My grandpa used to ＿＿ in Tainan when he was young.",
+"o": [
+"live",
+"living",
+"lived",
+"lives"
+],
+"c": 0,
+"zh": "我爺爺年輕時曾經住在台南。",
+"why": "used to＝以前常常／以前是，後面接原形：used to live。",
+"trap": "跟上一型比較：前面沒有 be 動詞的 used to，後面接原形。"
+},
+{
+"v": "sing",
+"stem": "When it comes to ＿＿, Amy is the best in our class.",
+"o": [
+"singing",
+"sing",
+"sang",
+"sung"
+],
+"c": 0,
+"zh": "說到唱歌，艾咪是我們班最厲害的。",
+"why": "when it comes to（說到…）的 to 是介系詞，後面接 V-ing：to singing。",
+"trap": "不是所有 to 後面都接原形，固定片語要記。"
+},
+{
+"v": "buy",
+"stem": "I want to ＿＿ a new bike for my birthday.",
+"o": [
+"buy",
+"buying",
+"bought",
+"buys"
+],
+"c": 0,
+"zh": "我生日想買一台新腳踏車。",
+"why": "want to＋原形（不定詞）：want to buy。",
+"trap": "一般動詞（want、hope、decide）後面的 to 才是不定詞，接原形。"
+},
+{
+"v": "watch",
+"stem": "Instead of ＿＿ TV all day, let's go jogging.",
+"o": [
+"watching",
+"watch",
+"to watch",
+"watched"
+],
+"c": 0,
+"zh": "與其整天看電視，我們去慢跑吧。",
+"why": "instead of 的 of 是介系詞，後面接 V-ing：instead of watching。",
+"trap": "介系詞（of、in、at、about、without…）後面的動詞一律用 V-ing。"
+},
+{
+"v": "talk",
+"stem": "Please stop ＿＿. The baby is sleeping.",
+"o": [
+"talking",
+"talk",
+"to talk",
+"talked"
+],
+"c": 0,
+"zh": "請不要再講話了，寶寶在睡覺。",
+"why": "stop＋V-ing＝停止正在做的事：stop talking（不要再講話）。",
+"trap": "stop 後面接 V-ing 和 to V 意思不同，要看句意。"
+},
+{
+"v": "buy",
+"stem": "On his way home, Dad stopped ＿＿ some milk at the store.",
+"o": [
+"to buy",
+"buying",
+"buy",
+"bought"
+],
+"c": 0,
+"zh": "爸爸回家途中，停下來去店裡買了一些牛奶。",
+"why": "stop＋to V＝停下來「去做」另一件事：stopped to buy（停下來去買）。",
+"trap": "跟上一型比較：stop talking（停止講話）／stop to buy（停下來去買）。"
+},
+{
+"v": "lock",
+"stem": "Don't forget ＿＿ the door when you leave.",
+"o": [
+"to lock",
+"locking",
+"lock",
+"locked"
+],
+"c": 0,
+"zh": "離開時別忘了鎖門。",
+"why": "forget＋to V＝忘了「要去做」的事（還沒做）：forget to lock。",
+"trap": "forget／remember＋to V：還沒做的事；＋V-ing：以前做過的事。"
+},
+{
+"v": "watch",
+"stem": "I still remember ＿＿ this movie with my dad when I was a kid.",
+"o": [
+"watching",
+"to watch",
+"watch",
+"watched"
+],
+"c": 0,
+"zh": "我還記得小時候和爸爸一起看過這部電影。",
+"why": "remember＋V-ing＝記得「以前做過」的事：remember watching。",
+"trap": "跟上一型比較：已經做過 → V-ing；還沒做、要記得去做 → to V。"
+},
+{
+"v": "listen",
+"stem": "My sister enjoys ＿＿ to music before bed.",
+"o": [
+"listening",
+"listen",
+"to listen",
+"listened"
+],
+"c": 0,
+"zh": "我妹妹喜歡睡前聽音樂。",
+"why": "enjoy 後面接 V-ing：enjoys listening。",
+"trap": "enjoy、finish、keep、mind、practice 後面接 V-ing，不接 to V。"
+},
+{
+"v": "clean",
+"stem": "Mom made me ＿＿ my room before I could go out.",
+"o": [
+"clean",
+"to clean",
+"cleaning",
+"cleaned"
+],
+"c": 0,
+"zh": "媽媽要我先打掃房間才能出去。",
+"why": "make＋人＋原形動詞（使役動詞，叫某人做）：made me clean。",
+"trap": "make／let／have＋人＋原形，中間沒有 to。"
+},
+{
+"v": "clean",
+"stem": "Mom asked me ＿＿ my room before I went out.",
+"o": [
+"to clean",
+"clean",
+"cleaning",
+"cleaned"
+],
+"c": 0,
+"zh": "媽媽叫我出門前打掃房間。",
+"why": "ask＋人＋to V：asked me to clean。",
+"trap": "跟上一型比較：make me clean（沒有 to）／ask me to clean（有 to）。"
+},
+{
+"v": "read",
+"stem": "It took me two hours ＿＿ this book.",
+"o": [
+"to read",
+"reading",
+"read",
+"reads"
+],
+"c": 0,
+"zh": "我花了兩個小時讀這本書。",
+"why": "It takes＋人＋時間＋to V：It took me two hours to read…。",
+"trap": "同樣是「花時間」，take 用 to V，spend 用 V-ing。"
+},
+{
+"v": "read",
+"stem": "I spent two hours ＿＿ this book last night.",
+"o": [
+"reading",
+"to read",
+"read",
+"reads"
+],
+"c": 0,
+"zh": "我昨晚花了兩個小時讀這本書。",
+"why": "人＋spend＋時間＋V-ing：spent two hours reading。",
+"trap": "跟上一型比較：It took me…to read／I spent…reading。"
+},
+{
+"v": "like",
+"stem": "The students in my class ＿＿ English songs.",
+"o": [
+"like",
+"likes",
+"liking",
+"to like"
+],
+"c": 0,
+"zh": "我們班的學生喜歡英文歌。",
+"why": "真正的主詞是 The students（複數），in my class 只是補充說明，動詞用原形 like。",
+"trap": "不要只看空格前面的字（class）！先找真正的主詞。"
+},
+{
+"v": "live",
+"stem": "One of my friends ＿＿ in Japan.",
+"o": [
+"lives",
+"live",
+"living",
+"to live"
+],
+"c": 0,
+"zh": "我的朋友之中有一位住在日本。",
+"why": "主詞是 One（其中一個），是單數，動詞加 s：lives。",
+"trap": "friends 是複數，但真正的主詞是 one，所以要加 s。"
+},
+{
+"v": "walk",
+"stem": "My brother and I ＿＿ to school together every day.",
+"o": [
+"walk",
+"walks",
+"walking",
+"to walk"
+],
+"c": 0,
+"zh": "我哥哥和我每天一起走路上學。",
+"why": "主詞是 My brother and I（兩個人＝複數），動詞用原形：walk。",
+"trap": "空格前面是 I，但主詞是「哥哥和我」兩個人。"
+},
+{
+"v": "know",
+"stem": "Everyone in our class ＿＿ the answer to this question.",
+"o": [
+"knows",
+"know",
+"knowing",
+"to know"
+],
+"c": 0,
+"zh": "我們班每個人都知道這題的答案。",
+"why": "everyone 雖然指很多人，但文法上當單數，動詞加 s：knows。",
+"trap": "everyone、everybody、each 都當單數。"
+},
+{
+"v": "play",
+"stem": "Playing video games too much ＿＿ bad for your eyes.",
+"o": [
+"is",
+"are",
+"be",
+"being"
+],
+"c": 0,
+"zh": "打太多電動對眼睛不好。",
+"why": "主詞是 Playing video games（一件事，動名詞），當單數，用 is。",
+"trap": "games 是複數，但主詞是「打電動」這件事，所以用 is。"
+},
+{
+"v": "rain",
+"stem": "If it ＿＿ tomorrow, we will stay at home.",
+"o": [
+"rains",
+"will rain",
+"rained",
+"raining"
+],
+"c": 0,
+"zh": "如果明天下雨，我們就待在家。",
+"why": "if 子句說未來的條件時，用現在式代替未來式：If it rains。",
+"trap": "看到 tomorrow 不一定選 will！if／when 子句要用現在式。"
+},
+{
+"v": "get",
+"stem": "When I ＿＿ home tonight, I'll call you.",
+"o": [
+"get",
+"will get",
+"got",
+"getting"
+],
+"c": 0,
+"zh": "我今晚到家時會打電話給你。",
+"why": "when 子句說未來的時間，用現在式代替未來式：When I get home。",
+"trap": "主要子句用 will（I'll call），when 子句用現在式。"
+},
+{
+"v": "live",
+"stem": "Mr. Brown ＿＿ in Taipei since 2020.",
+"o": [
+"has lived",
+"lived",
+"lives",
+"is living"
+],
+"c": 0,
+"zh": "布朗先生從 2020 年起就住在台北。",
+"why": "since＋過去時間點，表示從過去一直到現在，用現在完成式：has lived。",
+"trap": "看到 2020 不一定選過去式！有 since 就要用完成式。"
+},
+{
+"v": "finish",
+"stem": "I ＿＿ my science report yet. Can you wait a little?",
+"o": [
+"haven't finished",
+"didn't finish",
+"don't finish",
+"am not finishing"
+],
+"c": 0,
+"zh": "我還沒寫完自然報告，你可以等一下嗎？",
+"why": "yet 常和現在完成式的否定一起用，表示「到現在還沒」：haven't finished。",
+"trap": "yet、already、ever、never、since、for 常提示完成式。"
+},
+{
+"v": "have",
+"stem": "We ＿＿ dinner when the phone rang.",
+"o": [
+"were having",
+"had",
+"have",
+"are having"
+],
+"c": 0,
+"zh": "電話響的時候，我們正在吃晚餐。",
+"why": "電話響（過去的一個時間點）的時候「正在做」，用過去進行式：were having。",
+"trap": "rang 是過去式，但「正在吃」這段動作要用過去進行式。"
+},
+{
+"v": "watch",
+"stem": "While I ＿＿ TV last night, my mom came home.",
+"o": [
+"was watching",
+"watched",
+"am watching",
+"watch"
+],
+"c": 0,
+"zh": "昨晚我在看電視的時候，媽媽回到家。",
+"why": "while 帶出「當時正在做」的事，用過去進行式：was watching。",
+"trap": "last night 是過去，但 while 的那段動作要用進行式。"
+},
+{
+"v": "surprise",
+"stem": "The news made everyone ＿＿.",
+"o": [
+"surprised",
+"surprising",
+"surprise",
+"to surprise"
+],
+"c": 0,
+"zh": "這個消息讓大家很驚訝。",
+"why": "make＋人＋形容詞；說「人」感到驚訝用 -ed：made everyone surprised。",
+"trap": "make 後面不一定接原形動詞，也可以接形容詞（感覺用 -ed）。"
+},
+{
+"v": "drink",
+"stem": "My dad ＿＿ a cup of coffee every morning.",
+"o": [
+"drinks",
+"is drinking",
+"drink",
+"drinking"
+],
+"c": 0,
+"zh": "我爸爸每天早上喝一杯咖啡。",
+"why": "every morning 是每天的習慣，用現在簡單式；主詞是第三人稱單數，加 s：drinks。",
+"trap": "習慣不用進行式；「現在正在做」才用 be＋V-ing。"
+},
+{
+"v": "sleep",
+"stem": "Be quiet! The baby ＿＿.",
+"o": [
+"is sleeping",
+"sleeps",
+"sleep",
+"slept"
+],
+"c": 0,
+"zh": "安靜！寶寶正在睡覺。",
+"why": "Be quiet! 表示說話的這一刻寶寶正在睡，用現在進行式：is sleeping。",
+"trap": "跟上一型比較：每天的習慣 → 現在式；這一刻正在做 → 進行式。"
+},
+{
+"v": "boil",
+"stem": "Water ＿＿ at 100°C.",
+"o": [
+"boils",
+"is boiling",
+"boil",
+"boiled"
+],
+"c": 0,
+"zh": "水在攝氏一百度沸騰。",
+"why": "這是不會改變的科學事實，用現在簡單式；water 不可數、當單數，加 s：boils。",
+"trap": "事實和真理用現在簡單式，不用進行式。"
+},
+{
+"v": "be",
+"stem": "There ＿＿ some milk in the fridge.",
+"o": [
+"is",
+"are",
+"be",
+"being"
+],
+"c": 0,
+"zh": "冰箱裡有一些牛奶。",
+"why": "milk 是不可數名詞，當單數，用 There is。",
+"trap": "看到 some 不一定用 are！要看後面的名詞可不可數。"
+},
+{
+"v": "be",
+"stem": "There ＿＿ two cats sleeping under the table.",
+"o": [
+"are",
+"is",
+"be",
+"being"
+],
+"c": 0,
+"zh": "桌子底下有兩隻貓在睡覺。",
+"why": "two cats 是複數，用 There are。",
+"trap": "There is／are 要看後面的名詞，不是看 There。"
+},
+{
+"v": "buy",
+"stem": "Which book ＿＿ you buy at the bookstore yesterday?",
+"o": [
+"did",
+"do",
+"does",
+"have"
+],
+"c": 0,
+"zh": "你昨天在書店買了哪一本書？",
+"why": "yesterday 是過去，問句的助動詞用 did，後面的 buy 保持原形。",
+"trap": "過去式的問句：時態由 did 表示，後面的動詞用原形。"
+},
+{
+"v": "write",
+"stem": "This letter was ＿＿ by my grandpa fifty years ago.",
+"o": [
+"written",
+"writing",
+"wrote",
+"write"
+],
+"c": 0,
+"zh": "這封信是我爺爺五十年前寫的。",
+"why": "信是「被」寫的（by my grandpa），過去的被動是 was＋p.p.：was written。",
+"trap": "was 後面也一樣：被做 → p.p.；正在做 → V-ing。"
+},
+{
+"v": "write",
+"stem": "When I came in, Grandpa was ＿＿ a letter at his desk.",
+"o": [
+"writing",
+"written",
+"wrote",
+"write"
+],
+"c": 0,
+"zh": "我進來的時候，爺爺正在書桌前寫信。",
+"why": "爺爺自己在寫（主動），而且是「我進來的那時候正在寫」，用過去進行式 was＋V-ing。",
+"trap": "跟上一型比較：was written（被寫）／was writing（正在寫）。"
+},
+{
+"v": "call",
+"stem": "The dog is ＿＿ Lucky. It is two years old.",
+"o": [
+"called",
+"calling",
+"call",
+"calls"
+],
+"c": 0,
+"zh": "這隻狗叫做 Lucky，牠兩歲了。",
+"why": "狗的名字是「被」叫做 Lucky，用被動 is＋p.p.：is called（叫做…）。",
+"trap": "is called＝名叫…，是很常見的被動。"
+},
+{
+"v": "feel",
+"stem": "I was so ＿＿ after the long hike that I fell asleep right away.",
+"o": [
+"tired",
+"tiring",
+"tire",
+"to tire"
+],
+"c": 0,
+"zh": "長途健行後我累到馬上就睡著了。",
+"why": "說「人」覺得累用 -ed：I was tired。",
+"trap": "比較：The hike was tiring.（健行很累人）／I was tired.（我很累）。"
+},
+{
+"v": "cook",
+"stem": "These noodles are ＿＿ in hot water for three minutes.",
+"o": [
+"cooked",
+"cooking",
+"cook",
+"to cook"
+],
+"c": 0,
+"zh": "這些麵在熱水裡煮三分鐘。",
+"why": "麵不會自己煮，是「被」煮的，所以用被動 are＋p.p.：are cooked。",
+"trap": "看到 are 不一定選 V-ing！先問主詞會不會自己做這個動作。"
+},
+{
+"v": "cook",
+"stem": "Listen! Mom is ＿＿ something in the kitchen right now.",
+"o": [
+"cooking",
+"cooked",
+"cook",
+"cooks"
+],
+"c": 0,
+"zh": "聽！媽媽現在正在廚房煮東西。",
+"why": "媽媽自己在煮（主動），而且 Listen!、right now 表示正在進行，所以用 is＋V-ing。",
+"trap": "和上一題比：主詞自己做 → be＋V-ing；主詞被做 → be＋p.p.。"
+},
+{
+"v": "cook",
+"stem": "My sister has ＿＿ dinner for us already.",
+"o": [
+"cooked",
+"cooking",
+"cook",
+"cooks"
+],
+"c": 0,
+"zh": "我姐姐已經幫我們煮好晚餐了。",
+"why": "already 配 has，是現在完成式 has＋p.p.：has cooked。",
+"trap": "has 後面要接過去分詞，不是原形也不是 V-ing。"
+},
+{
+"v": "cook",
+"stem": "We have to ＿＿ our own meals this whole week.",
+"o": [
+"cook",
+"cooked",
+"cooking",
+"cooks"
+],
+"c": 0,
+"zh": "這一整個星期我們必須自己煮飯。",
+"why": "have to 是「必須」，後面一定接原形：have to cook。",
+"trap": "同一個 have：have to 接原形，have 單獨用才接過去分詞。"
+},
+{
+"v": "wash",
+"stem": "All the dishes were ＿＿ before the guests arrived.",
+"o": [
+"washed",
+"washing",
+"wash",
+"to wash"
+],
+"c": 0,
+"zh": "所有碗盤在客人到之前都洗好了。",
+"why": "碗盤是「被」洗的，而且 arrived 是過去，所以用過去被動 were＋p.p.。",
+"trap": "were 後面接 V-ing 還是 p.p.，看主詞是做還是被做。"
+},
+{
+"v": "wash",
+"stem": "You must ＿＿ your hands before every meal.",
+"o": [
+"wash",
+"washed",
+"washing",
+"washes"
+],
+"c": 0,
+"zh": "每餐飯前你都必須洗手。",
+"why": "must 是助動詞，後面永遠接原形：must wash。",
+"trap": "助動詞（must／will／can）後面一律原形，不隨時間變化。"
+},
+{
+"v": "wash",
+"stem": "He finished ＿＿ the car an hour ago.",
+"o": [
+"washing",
+"washed",
+"wash",
+"washes"
+],
+"c": 0,
+"zh": "他一小時前洗完車了。",
+"why": "finish 後面接動名詞，不能接 to，所以是 finished washing。",
+"trap": "ago 是過去沒錯，但要變的是 finish，不是空格這個字。"
+},
+{
+"v": "wash",
+"stem": "My father ＿＿ his car every Sunday morning.",
+"o": [
+"washes",
+"washed",
+"washing",
+"wash"
+],
+"c": 0,
+"zh": "我爸爸每個星期天早上洗車。",
+"why": "every Sunday 是習慣，用現在簡單式；主詞 My father 是第三人稱單數，所以加 es。",
+"trap": "沒有助動詞的時候，動詞要自己配合主詞變化。"
+},
+{
+"v": "invite",
+"stem": "Only club members are ＿＿ to this Friday meeting.",
+"o": [
+"invited",
+"inviting",
+"invite",
+"to invite"
+],
+"c": 0,
+"zh": "只有社團成員被邀請參加這個星期五的會議。",
+"why": "成員是「被」邀請的，所以用被動 are＋p.p.：are invited。",
+"trap": "主詞是接受動作的人時，一定是被動。"
+},
+{
+"v": "invite",
+"stem": "They have ＿＿ thirty people to the wedding.",
+"o": [
+"invited",
+"inviting",
+"invite",
+"invites"
+],
+"c": 0,
+"zh": "他們已經邀請三十個人參加婚禮。",
+"why": "have 後面接過去分詞，形成現在完成式：have invited。",
+"trap": "這題的 have 不是 have to，後面不能放原形。"
+},
+{
+"v": "invite",
+"stem": "She forgot to ＿＿ her cousin to the party.",
+"o": [
+"invite",
+"invited",
+"inviting",
+"invites"
+],
+"c": 0,
+"zh": "她忘了邀請她的表妹來派對。",
+"why": "forget to 後面接原形，to 是不定詞的 to：to invite。",
+"trap": "forgot 是過去式，但 to 後面的動詞不跟著變過去。"
+},
+{
+"v": "invite",
+"stem": "We were ＿＿ friends over when the rain started.",
+"o": [
+"inviting",
+"invited",
+"invite",
+"invites"
+],
+"c": 0,
+"zh": "雨開始下的時候我們正在邀朋友過來。",
+"why": "我們自己在邀（主動），而且是過去某個時間點正在做，所以用 were＋V-ing。",
+"trap": "were＋V-ing 是過去進行，不要和 were＋p.p. 的被動搞混。"
+},
+{
+"v": "decide",
+"stem": "They have ＿＿ to move to another city next year.",
+"o": [
+"decided",
+"deciding",
+"decide",
+"decides"
+],
+"c": 0,
+"zh": "他們已經決定明年搬到另一個城市。",
+"why": "have 後面接過去分詞：have decided。後面的 to move 是另一件事。",
+"trap": "句子裡有 to 不代表空格要填原形，先看空格前面是誰。"
+},
+{
+"v": "decide",
+"stem": "You must ＿＿ before the shop closes this evening.",
+"o": [
+"decide",
+"decided",
+"deciding",
+"decides"
+],
+"c": 0,
+"zh": "你必須在今天傍晚店關門前決定。",
+"why": "must 後面接原形：must decide。",
+"trap": "closes 是第三人稱單數沒錯，但那是另一個子句的動詞。"
+},
+{
+"v": "decide",
+"stem": "He kept ＿＿ and changing his mind all day.",
+"o": [
+"deciding",
+"decided",
+"decide",
+"decides"
+],
+"c": 0,
+"zh": "他一整天一直在決定又改變心意。",
+"why": "keep 後面接動名詞：kept deciding，和後面的 changing 對稱。",
+"trap": "看到並列的 changing，就知道空格要同一種形式。"
+},
+{
+"v": "decide",
+"stem": "She ＿＿ to join the school team last spring.",
+"o": [
+"decided",
+"deciding",
+"decide",
+"decides"
+],
+"c": 0,
+"zh": "她去年春天決定加入校隊。",
+"why": "last spring 是過去，句子裡沒有助動詞，所以動詞自己變過去式：decided。",
+"trap": "沒有 have、沒有 be 的時候，時間詞就是唯一的線索。"
+},
+{
+"v": "give",
+"stem": "Free drinks are ＿＿ to every runner at the finish.",
+"o": [
+"given",
+"giving",
+"give",
+"to give"
+],
+"c": 0,
+"zh": "終點會發免費飲料給每位跑者。",
+"why": "飲料是「被」發的，所以用被動 are＋p.p.：are given。",
+"trap": "give 的過去分詞是 given，不是 gave。"
+},
+{
+"v": "give",
+"stem": "I have ＿＿ him three chances already.",
+"o": [
+"given",
+"giving",
+"give",
+"gives"
+],
+"c": 0,
+"zh": "我已經給他三次機會了。",
+"why": "already 配 have，是現在完成式 have＋p.p.：have given。",
+"trap": "have 後面放 gave 是最常見的錯，要用 given。"
+},
+{
+"v": "give",
+"stem": "She ＿＿ me her old bike last summer.",
+"o": [
+"gave",
+"given",
+"give",
+"gives"
+],
+"c": 0,
+"zh": "她去年夏天把她的舊腳踏車給我。",
+"why": "last summer 是過去，沒有助動詞，所以用過去式 gave。",
+"trap": "過去式用 gave，過去分詞 given 只跟 have 或 be 一起出現。"
+},
+{
+"v": "give",
+"stem": "The shop will ＿＿ you a free bag today.",
+"o": [
+"give",
+"gave",
+"given",
+"gives"
+],
+"c": 0,
+"zh": "這家店今天會送你一個免費袋子。",
+"why": "will 是助動詞，後面接原形：will give。",
+"trap": "tomorrow 是未來，但變的是 will，空格仍然是原形。"
+},
+{
+"v": "wear",
+"stem": "Look at her! She is ＿＿ the same hat again today.",
+"o": [
+"wearing",
+"worn",
+"wear",
+"wears"
+],
+"c": 0,
+"zh": "你看她！她今天又戴同一頂帽子。",
+"why": "她自己戴（主動），Look! 和 today 表示正在進行，所以用 is＋V-ing。",
+"trap": "is 後面是 V-ing 還是 p.p.，看主詞是穿的人還是被穿的東西。"
+},
+{
+"v": "wear",
+"stem": "He has ＿＿ those shoes for three whole years.",
+"o": [
+"worn",
+"wearing",
+"wear",
+"wore"
+],
+"c": 0,
+"zh": "那雙鞋他已經穿了整整三年。",
+"why": "for three years 配 has，是現在完成式 has＋p.p.：has worn。",
+"trap": "wear 的三態是 wear／wore／worn，has 後面要用 worn。"
+},
+{
+"v": "wear",
+"stem": "She ＿＿ a blue dress to the concert last night.",
+"o": [
+"wore",
+"worn",
+"wear",
+"wears"
+],
+"c": 0,
+"zh": "她昨晚穿藍色洋裝去演唱會。",
+"why": "last night 是過去、沒有助動詞，所以用過去式 wore。",
+"trap": "和上一題只差一個 has，答案就從 worn 變成 wore。"
+},
+{
+"v": "wear",
+"stem": "Students have to ＿＿ a helmet when riding a bike.",
+"o": [
+"wear",
+"wore",
+"worn",
+"wears"
+],
+"c": 0,
+"zh": "學生騎腳踏車時必須戴安全帽。",
+"why": "have to 後面接原形：have to wear。",
+"trap": "同一個 have：加了 to 就接原形，沒加 to 才接 worn。"
+},
+{
+"v": "keep",
+"stem": "She has ＿＿ every letter from her grandmother.",
+"o": [
+"kept",
+"keeping",
+"keep",
+"keeps"
+],
+"c": 0,
+"zh": "她留著奶奶寄來的每一封信。",
+"why": "have／has 後面接過去分詞：has kept。",
+"trap": "keep 的過去分詞是 kept，不是 keeped。"
+},
+{
+"v": "keep",
+"stem": "He went on ＿＿ the secret from everyone.",
+"o": [
+"keeping",
+"kept",
+"keep",
+"keeps"
+],
+"c": 0,
+"zh": "他繼續對所有人保守這個秘密。",
+"why": "go on 後面接動名詞：went on keeping。",
+"trap": "went 是過去式沒錯，但變的是 go，空格要用 V-ing。"
+},
+{
+"v": "keep",
+"stem": "Can you ＿＿ this news to yourself for now?",
+"o": [
+"keep",
+"kept",
+"keeping",
+"keeps"
+],
+"c": 0,
+"zh": "這個消息你可以先不要說出去嗎？",
+"why": "Can 是助動詞，後面接原形：can keep。",
+"trap": "疑問句的助動詞也一樣，後面永遠原形。"
+},
+{
+"v": "keep",
+"stem": "They ＿＿ the shop open until midnight yesterday.",
+"o": [
+"kept",
+"keeping",
+"keep",
+"keeps"
+],
+"c": 0,
+"zh": "他們昨天把店開到半夜。",
+"why": "yesterday 是過去、沒有助動詞，所以用過去式 kept。",
+"trap": "kept 既是過去式也是過去分詞，要看前面有沒有 have。"
+},
+{
+"v": "lose",
+"stem": "Our team is ＿＿ by two points right now.",
+"o": [
+"losing",
+"lost",
+"lose",
+"loses"
+],
+"c": 0,
+"zh": "我們隊現在落後兩分。",
+"why": "right now 表示正在進行，而且是我方在輸（主動），所以用 is＋V-ing。",
+"trap": "這裡的 by two points 不是被動的 by，不要被騙。"
+},
+{
+"v": "lose",
+"stem": "I have ＿＿ my umbrella three times this month.",
+"o": [
+"lost",
+"losing",
+"lose",
+"loses"
+],
+"c": 0,
+"zh": "這個月我已經弄丟雨傘三次了。",
+"why": "this month 還沒過完，配 have 是現在完成式：have lost。",
+"trap": "have 後面用 lost，不要寫成 have lose。"
+},
+{
+"v": "lose",
+"stem": "You will ＿＿ your place in the line.",
+"o": [
+"lose",
+"lost",
+"losing",
+"loses"
+],
+"c": 0,
+"zh": "你會失去排隊的位置。",
+"why": "will 後面接原形：will lose。",
+"trap": "助動詞吸收了時間變化，空格保持原形。"
+},
+{
+"v": "lose",
+"stem": "He ＿＿ his phone on the bus yesterday afternoon.",
+"o": [
+"lost",
+"losing",
+"lose",
+"loses"
+],
+"c": 0,
+"zh": "他昨天下午在公車上弄丟手機。",
+"why": "yesterday 是過去、沒有助動詞，所以用過去式 lost。",
+"trap": "同一個 lost，有 have 是完成式，沒有就是過去式。"
+},
+{
+"v": "pay",
+"stem": "Visitors have to ＿＿ at the front gate first.",
+"o": [
+"pay",
+"paid",
+"paying",
+"pays"
+],
+"c": 0,
+"zh": "參觀的人必須先在前門付錢。",
+"why": "have to 後面接原形：have to pay。",
+"trap": "看到 have 先找有沒有 to，再決定接原形還是 paid。"
+},
+{
+"v": "pay",
+"stem": "She has ＿＿ for both tickets already.",
+"o": [
+"paid",
+"paying",
+"pay",
+"pays"
+],
+"c": 0,
+"zh": "兩張票她都已經付錢了。",
+"why": "already 配 has，是現在完成式 has＋p.p.：has paid。",
+"trap": "pay 的過去分詞是 paid，不是 payed。"
+},
+{
+"v": "pay",
+"stem": "My brother ＿＿ the rent on the first day of every month.",
+"o": [
+"pays",
+"paid",
+"paying",
+"pay"
+],
+"c": 0,
+"zh": "我哥哥每個月第一天付房租。",
+"why": "every month 是習慣用現在簡單式，主詞是第三人稱單數，所以加 s。",
+"trap": "沒有助動詞時，動詞要配合主詞，不要只看時間詞。"
+},
+{
+"v": "pay",
+"stem": "I ＿＿ ninety dollars for this notebook last week.",
+"o": [
+"paid",
+"paying",
+"pay",
+"pays"
+],
+"c": 0,
+"zh": "我上星期花九十元買這本筆記本。",
+"why": "last week 是過去、沒有助動詞，所以用過去式 paid。",
+"trap": "同樣是 paid，這題前面沒有 has，是過去式不是完成式。"
+},
+{
+"v": "hear",
+"stem": "I cannot ＿＿ you from the back row.",
+"o": [
+"hear",
+"heard",
+"hearing",
+"hears"
+],
+"c": 0,
+"zh": "我在後排聽不到你說話。",
+"why": "cannot 是助動詞，後面接原形：cannot hear。",
+"trap": "否定的助動詞也一樣，後面永遠原形。"
+},
+{
+"v": "hear",
+"stem": "We have ＿＿ that song a hundred times.",
+"o": [
+"heard",
+"hearing",
+"hear",
+"hears"
+],
+"c": 0,
+"zh": "那首歌我們已經聽過一百次了。",
+"why": "have 後面接過去分詞：have heard。",
+"trap": "hear 的過去分詞是 heard，拼法和原形只差一個字母，別漏掉。"
+},
+{
+"v": "hear",
+"stem": "She ＿＿ a strange noise outside her window last night.",
+"o": [
+"heard",
+"hearing",
+"hear",
+"hears"
+],
+"c": 0,
+"zh": "她昨晚聽到窗外有奇怪的聲音。",
+"why": "last night 是過去、沒有助動詞，所以用過去式 heard。",
+"trap": "和上一題只差有沒有 have，中文翻起來也不同。"
+},
+{
+"v": "hear",
+"stem": "He left without ＿＿ the end of the story.",
+"o": [
+"hearing",
+"heard",
+"hear",
+"hears"
+],
+"c": 0,
+"zh": "他沒聽完故事的結尾就走了。",
+"why": "without 是介系詞，後面接動名詞：without hearing。",
+"trap": "介系詞後面一律 V-ing，不能放原形。"
+},
+{
+"v": "find",
+"stem": "The police have ＿＿ the missing dog already.",
+"o": [
+"found",
+"finding",
+"find",
+"finds"
+],
+"c": 0,
+"zh": "警察已經找到那隻失蹤的狗了。",
+"why": "already 配 have，是現在完成式 have＋p.p.：have found。",
+"trap": "find 的過去分詞是 found，不要寫成 finded。"
+},
+{
+"v": "find",
+"stem": "You will ＿＿ the answer on the last page.",
+"o": [
+"find",
+"found",
+"finding",
+"finds"
+],
+"c": 0,
+"zh": "你會在最後一頁找到答案。",
+"why": "will 後面接原形：will find。",
+"trap": "助動詞後面原形，這點不隨時間改變。"
+},
+{
+"v": "find",
+"stem": "She ＿＿ her keys under the sofa yesterday.",
+"o": [
+"found",
+"finding",
+"find",
+"finds"
+],
+"c": 0,
+"zh": "她昨天在沙發下找到她的鑰匙。",
+"why": "yesterday 是過去、沒有助動詞，所以用過去式 found。",
+"trap": "found 同時是過去式和過去分詞，看前面有沒有 have。"
+},
+{
+"v": "find",
+"stem": "He spent the whole morning ＿＿ his lost wallet.",
+"o": [
+"finding",
+"found",
+"find",
+"finds"
+],
+"c": 0,
+"zh": "他整個早上都在找他丟掉的皮夾。",
+"why": "spend 時間＋V-ing 是固定用法：spent the morning finding。",
+"trap": "spent 已經是過去式了，空格不必再變過去。"
+},
+{
+"v": "paint",
+"stem": "The walls are ＿＿ white every two years.",
+"o": [
+"painted",
+"painting",
+"paint",
+"to paint"
+],
+"c": 0,
+"zh": "這些牆每兩年漆成白色。",
+"why": "牆是「被」漆的，所以用被動 are＋p.p.：are painted。",
+"trap": "主詞不會自己做動作時，are 後面要接 p.p.。"
+},
+{
+"v": "paint",
+"stem": "They were ＿＿ the fence when it started raining.",
+"o": [
+"painting",
+"painted",
+"paint",
+"paints"
+],
+"c": 0,
+"zh": "開始下雨的時候他們正在漆圍籬。",
+"why": "他們自己在漆（主動），而且是過去某時刻正在做，所以用 were＋V-ing。",
+"trap": "和上一題比：are painted 是被動，were painting 是過去進行。"
+},
+{
+"v": "paint",
+"stem": "She has ＿＿ three pictures of the same tree.",
+"o": [
+"painted",
+"painting",
+"paint",
+"paints"
+],
+"c": 0,
+"zh": "她已經畫了三幅同一棵樹的畫。",
+"why": "have／has 後面接過去分詞：has painted。",
+"trap": "同一個 painted，配 are 是被動，配 has 是完成式。"
+},
+{
+"v": "paint",
+"stem": "He wants to ＿＿ the door a bright color.",
+"o": [
+"paint",
+"painted",
+"painting",
+"paints"
+],
+"c": 0,
+"zh": "他想把門漆成鮮亮的顏色。",
+"why": "want to 後面接原形：wants to paint。",
+"trap": "wants 已經加了 s，後面的動詞不必再變。"
+},
+{
+"v": "learn",
+"stem": "We have ＿＿ a lot from this one mistake.",
+"o": [
+"learned",
+"learning",
+"learn",
+"learns"
+],
+"c": 0,
+"zh": "我們從這一個錯誤學到很多。",
+"why": "have 後面接過去分詞：have learned。",
+"trap": "have 後面不能放原形 learn。"
+},
+{
+"v": "learn",
+"stem": "She wants to ＿＿ how to swim this summer.",
+"o": [
+"learn",
+"learned",
+"learning",
+"learns"
+],
+"c": 0,
+"zh": "她今年夏天想學游泳。",
+"why": "want to 後面接原形：wants to learn。",
+"trap": "句子裡有兩個 to，第一個 to 後面才是空格要配的。"
+},
+{
+"v": "learn",
+"stem": "He is ＿＿ Japanese from an online teacher.",
+"o": [
+"learning",
+"learned",
+"learn",
+"learns"
+],
+"c": 0,
+"zh": "他正在跟一位線上老師學日文。",
+"why": "他自己在學（主動），現在進行，所以用 is＋V-ing。",
+"trap": "is 後面接 V-ing 還是 p.p.，看主詞是學的人還是被學的東西。"
+},
+{
+"v": "learn",
+"stem": "My cousin ＿＿ new songs very quickly.",
+"o": [
+"learns",
+"learned",
+"learning",
+"learn"
+],
+"c": 0,
+"zh": "我表哥學新歌學得很快。",
+"why": "沒有時間詞也沒有助動詞，是現在簡單式，主詞第三人稱單數要加 s。",
+"trap": "句子裡沒有任何提示字時，就看主詞是誰。"
+},
+{
+"v": "answer",
+"stem": "Every question is ＿＿ at the end of the book.",
+"o": [
+"answered",
+"answering",
+"answer",
+"to answer"
+],
+"c": 0,
+"zh": "每個問題在書末都有解答。",
+"why": "問題是「被」回答的，所以用被動 is＋p.p.：is answered。",
+"trap": "Every question 是單數，而且是被回答，所以 is answered。"
+},
+{
+"v": "answer",
+"stem": "You should ＿＿ the easy questions first.",
+"o": [
+"answer",
+"answered",
+"answering",
+"answers"
+],
+"c": 0,
+"zh": "你應該先回答簡單的題目。",
+"why": "should 是助動詞，後面接原形：should answer。",
+"trap": "questions 是複數，但那是受詞，不影響空格的形式。"
+},
+{
+"v": "answer",
+"stem": "Nobody has ＿＿ my message since Monday.",
+"o": [
+"answered",
+"answering",
+"answer",
+"answers"
+],
+"c": 0,
+"zh": "從星期一到現在沒有人回我的訊息。",
+"why": "since Monday 配 has，是現在完成式 has＋p.p.：has answered。",
+"trap": "Nobody 當單數用，所以是 has 而不是 have。"
+},
+{
+"v": "answer",
+"stem": "She walked away without ＿＿ my question.",
+"o": [
+"answering",
+"answered",
+"answer",
+"answers"
+],
+"c": 0,
+"zh": "她沒回答我的問題就走開了。",
+"why": "without 是介系詞，後面接動名詞：without answering。",
+"trap": "walked 是過去式，但空格前面是介系詞，要用 V-ing。"
+},
+{
+"v": "change",
+"stem": "The bed sheets are ＿＿ twice every week.",
+"o": [
+"changed",
+"changing",
+"change",
+"to change"
+],
+"c": 0,
+"zh": "床單每星期換兩次。",
+"why": "床單是「被」換的，所以用被動 are＋p.p.：are changed。",
+"trap": "主詞是被處理的東西時，are 後面接 p.p.。"
+},
+{
+"v": "change",
+"stem": "We have to ＿＿ buses at the next stop.",
+"o": [
+"change",
+"changed",
+"changing",
+"changes"
+],
+"c": 0,
+"zh": "我們必須在下一站換公車。",
+"why": "have to 後面接原形：have to change。",
+"trap": "看到 have 要先確認有沒有 to。"
+},
+{
+"v": "change",
+"stem": "The rules have ＿＿ a lot since last year.",
+"o": [
+"changed",
+"changing",
+"change",
+"changes"
+],
+"c": 0,
+"zh": "規則從去年到現在改了很多。",
+"why": "since last year 配 have，是現在完成式 have＋p.p.：have changed。",
+"trap": "同一個 have，這題沒有 to，所以接過去分詞。"
+},
+{
+"v": "change",
+"stem": "She was ＿＿ her clothes when the phone rang.",
+"o": [
+"changing",
+"changed",
+"change",
+"changes"
+],
+"c": 0,
+"zh": "電話響的時候她正在換衣服。",
+"why": "她自己在換（主動），過去某時刻正在做，所以用 was＋V-ing。",
+"trap": "was 後面接 V-ing 是過去進行，接 p.p. 才是被動。"
+}
 ]
