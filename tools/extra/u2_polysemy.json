@@ -5715,5 +5715,357 @@
 "They agreed to the terms of the deal.",
 "The terms were not fair to us."
 ]
+},
+{
+"w": "test",
+"zh": "考試",
+"ex": [
+"We have an English test on Monday.",
+"She passed the test without any trouble."
+]
+},
+{
+"w": "test",
+"zh": "化驗",
+"ex": [
+"The doctor tested her blood this morning.",
+"They tested the water for harmful chemicals."
+]
+},
+{
+"w": "thick",
+"zh": "厚的",
+"ex": [
+"She wore a thick coat in the snow.",
+"The book is too thick to carry."
+]
+},
+{
+"w": "thick",
+"zh": "濃的",
+"ex": [
+"The soup was thick and very filling.",
+"Thick fog covered the whole mountain road."
+]
+},
+{
+"w": "thin",
+"zh": "瘦的",
+"ex": [
+"He became very thin after being sick.",
+"The thin boy ran faster than everyone."
+]
+},
+{
+"w": "thin",
+"zh": "稀的",
+"ex": [
+"This soup is too thin for me.",
+"She likes thin rice porridge for breakfast."
+]
+},
+{
+"w": "through",
+"zh": "穿過",
+"ex": [
+"The train went through a long tunnel.",
+"We walked through the park after dinner."
+]
+},
+{
+"w": "through",
+"zh": "從頭到尾",
+"ex": [
+"She read the book through in one night.",
+"He sat through the whole long meeting."
+]
+},
+{
+"w": "tired",
+"zh": "疲倦的",
+"ex": [
+"I was tired after the long walk.",
+"She looked tired at the end of class."
+]
+},
+{
+"w": "tired",
+"zh": "厭倦的",
+"ex": [
+"He is tired of eating the same food.",
+"They grew tired of his endless excuses."
+]
+},
+{
+"w": "touch",
+"zh": "碰",
+"ex": [
+"Do not touch the wet paint please.",
+"She touched the glass with one finger."
+]
+},
+{
+"w": "touch",
+"zh": "感動",
+"ex": [
+"His kind words touched everyone in the room.",
+"The story touched her deeply that night."
+]
+},
+{
+"w": "tour",
+"zh": "導覽",
+"ex": [
+"We joined a tour of the old castle.",
+"The tour lasted about two hours."
+]
+},
+{
+"w": "tour",
+"zh": "巡迴演出",
+"ex": [
+"The band toured Japan last summer.",
+"She tours with her orchestra every year."
+]
+},
+{
+"w": "trick",
+"zh": "把戲",
+"ex": [
+"He showed us a card trick after dinner.",
+"The dog learned a new trick quickly."
+]
+},
+{
+"w": "trick",
+"zh": "欺騙",
+"ex": [
+"They tricked him into paying twice.",
+"Do not let anyone trick you online."
+]
+},
+{
+"w": "trip",
+"zh": "旅行",
+"ex": [
+"We took a trip to Hualien last month.",
+"The school trip was cancelled because of rain."
+]
+},
+{
+"w": "trip",
+"zh": "絆倒",
+"ex": [
+"Be careful not to trip on the step.",
+"He tripped over a stone and fell."
+]
+},
+{
+"w": "type",
+"zh": "類型",
+"ex": [
+"What type of music do you like?",
+"This type of plant grows very fast."
+]
+},
+{
+"w": "type",
+"zh": "打字",
+"ex": [
+"She can type sixty words a minute.",
+"He types his homework on a computer."
+]
+},
+{
+"w": "update",
+"zh": "更新",
+"ex": [
+"Please update the list before the meeting.",
+"He updated his phone last night."
+]
+},
+{
+"w": "update",
+"zh": "最新消息",
+"ex": [
+"Here is an update on the typhoon.",
+"She gave us an update after lunch."
+]
+},
+{
+"w": "upset",
+"zh": "難過的",
+"ex": [
+"She was upset about the bad news.",
+"He looked upset after the phone call."
+]
+},
+{
+"w": "upset",
+"zh": "不舒服的",
+"ex": [
+"An upset stomach kept him home today.",
+"He had an upset stomach after lunch."
+]
+},
+{
+"w": "used",
+"zh": "二手的",
+"ex": [
+"They bought a used car last year.",
+"This shop sells used books cheaply."
+]
+},
+{
+"w": "used",
+"zh": "習慣於",
+"ex": [
+"She is used to getting up early.",
+"He is not used to the cold weather."
+]
+},
+{
+"w": "value",
+"zh": "價值",
+"ex": [
+"The value of the house went up.",
+"Gold has a very high value now."
+]
+},
+{
+"w": "value",
+"zh": "重視",
+"ex": [
+"She values her friends more than money.",
+"He values honesty above everything else."
+]
+},
+{
+"w": "view",
+"zh": "風景",
+"ex": [
+"The view from the top is beautiful.",
+"Our room has a view of the sea."
+]
+},
+{
+"w": "view",
+"zh": "看待",
+"ex": [
+"Many people view him as a hero.",
+"She views the problem in a different way."
+]
+},
+{
+"w": "wake",
+"zh": "醒來",
+"ex": [
+"I wake at six every morning.",
+"She wakes before the alarm rings."
+]
+},
+{
+"w": "wake",
+"zh": "喚醒",
+"ex": [
+"Please wake me up at seven tomorrow.",
+"The loud noise wakes the baby every time."
+]
+},
+{
+"w": "warm",
+"zh": "溫暖的",
+"ex": [
+"The room felt warm after we came in.",
+"She wore a warm sweater yesterday."
+]
+},
+{
+"w": "warm",
+"zh": "熱情的",
+"ex": [
+"They gave us a warm welcome at the door.",
+"His warm smile made everyone comfortable."
+]
+},
+{
+"w": "waste",
+"zh": "浪費",
+"ex": [
+"Do not waste water while brushing your teeth.",
+"He wasted a whole afternoon playing games."
+]
+},
+{
+"w": "waste",
+"zh": "廢棄的",
+"ex": [
+"Please put waste paper in the blue box.",
+"The factory dumped waste water into the river."
+]
+},
+{
+"w": "weak",
+"zh": "虛弱的",
+"ex": [
+"He felt weak after three days of fever.",
+"Her legs were weak from the long climb."
+]
+},
+{
+"w": "weak",
+"zh": "淡的",
+"ex": [
+"This tea is too weak for me.",
+"She likes weak coffee in the afternoon."
+]
+},
+{
+"w": "wild",
+"zh": "野生的",
+"ex": [
+"Wild animals live freely in this forest.",
+"We saw wild monkeys near the temple."
+]
+},
+{
+"w": "wild",
+"zh": "狂熱的",
+"ex": [
+"She is wild about Japanese comics.",
+"The fans went wild when he appeared."
+]
+},
+{
+"w": "worth",
+"zh": "值得",
+"ex": [
+"This book is worth reading twice.",
+"The trip was worth every dollar we paid."
+]
+},
+{
+"w": "worth",
+"zh": "價值",
+"ex": [
+"The worth of the painting is unknown.",
+"He does not know his own worth."
+]
+},
+{
+"w": "young",
+"zh": "年輕的",
+"ex": [
+"Young people often learn languages faster.",
+"She was very young when she moved here."
+]
+},
+{
+"w": "young",
+"zh": "幼小動物",
+"ex": [
+"The bird feeds its young every hour.",
+"The mother cat protects her young carefully."
+]
 }
 ]
