@@ -3427,5 +3427,485 @@
 "He chose a longer club for that difficult shot.",
 "The golfer put his clubs back in the bag."
 ]
+},
+{
+"w": "check",
+"zh": "檢查",
+"ex": [
+"Please check your answers before you hand in the test.",
+"He checked the time and started to run."
+]
+},
+{
+"w": "check",
+"zh": "支票",
+"ex": [
+"She paid for the car with a check.",
+"My uncle sent me a check for my birthday."
+]
+},
+{
+"w": "choice",
+"zh": "選擇",
+"ex": [
+"You have to make a choice before Friday.",
+"There was no other choice at that moment."
+]
+},
+{
+"w": "choice",
+"zh": "精選的",
+"ex": [
+"The shop sells only choice fruit from Japan.",
+"They served choice beef at the dinner."
+]
+},
+{
+"w": "coach",
+"zh": "教練",
+"ex": [
+"Our basketball coach is very strict about practice.",
+"The coach told us to run ten more laps."
+]
+},
+{
+"w": "coach",
+"zh": "長途巴士",
+"ex": [
+"We took a coach from Taipei to Kaohsiung.",
+"The coach leaves the station at seven sharp."
+]
+},
+{
+"w": "comic",
+"zh": "漫畫",
+"ex": [
+"He spends his pocket money on comic books.",
+"My sister reads comics before going to bed."
+]
+},
+{
+"w": "comic",
+"zh": "好笑的",
+"ex": [
+"His comic way of talking made everyone laugh.",
+"The film was comic from start to finish."
+]
+},
+{
+"w": "common",
+"zh": "常見的",
+"ex": [
+"This kind of bird is common in Taiwan.",
+"Colds are very common in the winter."
+]
+},
+{
+"w": "common",
+"zh": "共同的",
+"ex": [
+"They became friends because of a common interest.",
+"The two countries share a common border."
+]
+},
+{
+"w": "company",
+"zh": "公司",
+"ex": [
+"My father works for a computer company.",
+"The company moved its office to Taichung."
+]
+},
+{
+"w": "company",
+"zh": "陪伴",
+"ex": [
+"She kept her grandmother company all afternoon.",
+"I enjoy your company more than anyone else's."
+]
+},
+{
+"w": "convenience",
+"zh": "方便",
+"ex": [
+"We moved here for the convenience of the station.",
+"Please choose a time at your own convenience."
+]
+},
+{
+"w": "convenience",
+"zh": "便利商店",
+"ex": [
+"I bought a drink at the convenience store.",
+"There is a convenience store on every corner."
+]
+},
+{
+"w": "credit",
+"zh": "信用",
+"ex": [
+"He bought the phone with a credit card.",
+"Her credit at the bank is very good."
+]
+},
+{
+"w": "credit",
+"zh": "學分",
+"ex": [
+"She needs three more credits to graduate.",
+"This course is worth two credits only."
+]
+},
+{
+"w": "cross",
+"zh": "穿越",
+"ex": [
+"Look both ways before you cross the street.",
+"They crossed the river on a small boat."
+]
+},
+{
+"w": "cross",
+"zh": "生氣的",
+"ex": [
+"Mother was cross with me for coming home late.",
+"Do not get cross over such a small thing."
+]
+},
+{
+"w": "crowd",
+"zh": "人群",
+"ex": [
+"A large crowd waited outside the stadium.",
+"She lost her friend in the crowd."
+]
+},
+{
+"w": "crowd",
+"zh": "擠滿",
+"ex": [
+"Students crowded into the small classroom.",
+"Fans crowded around the singer after the show."
+]
+},
+{
+"w": "custom",
+"zh": "習俗",
+"ex": [
+"Giving red envelopes is an old custom here.",
+"Every country has its own customs and rules."
+]
+},
+{
+"w": "custom",
+"zh": "海關",
+"ex": [
+"We waited at customs for almost an hour.",
+"He showed his passport to the customs officer."
+]
+},
+{
+"w": "dance",
+"zh": "跳舞",
+"ex": [
+"She learned to dance when she was five.",
+"They danced together until the music stopped."
+]
+},
+{
+"w": "dance",
+"zh": "舞會",
+"ex": [
+"The school dance is next Saturday evening.",
+"He asked her to go to the dance."
+]
+},
+{
+"w": "deep",
+"zh": "深的",
+"ex": [
+"The water here is too deep for children.",
+"He dug a deep hole in the garden."
+]
+},
+{
+"w": "deep",
+"zh": "低沉的",
+"ex": [
+"His deep voice is easy to recognize.",
+"She answered in a deep and quiet voice."
+]
+},
+{
+"w": "deliver",
+"zh": "送達",
+"ex": [
+"The post office delivers letters every morning.",
+"They will deliver the sofa on Tuesday."
+]
+},
+{
+"w": "deliver",
+"zh": "發表",
+"ex": [
+"The mayor delivered a short speech yesterday.",
+"She delivered her report without any notes."
+]
+},
+{
+"w": "department",
+"zh": "部門",
+"ex": [
+"He works in the sales department now.",
+"Each department has its own meeting room."
+]
+},
+{
+"w": "department",
+"zh": "系",
+"ex": [
+"She is studying in the English department.",
+"The history department is on the third floor."
+]
+},
+{
+"w": "design",
+"zh": "設計",
+"ex": [
+"The design of this bridge took three years.",
+"He studies design at an art school."
+]
+},
+{
+"w": "design",
+"zh": "圖案",
+"ex": [
+"Her dress has a flower design on it.",
+"The plate has a simple blue design."
+]
+},
+{
+"w": "develop",
+"zh": "發展",
+"ex": [
+"The town developed quickly after the road opened.",
+"Children develop at different speeds."
+]
+},
+{
+"w": "develop",
+"zh": "沖洗",
+"ex": [
+"He developed the photos in a dark room.",
+"This shop can develop your film in a day."
+]
+},
+{
+"w": "direct",
+"zh": "直接的",
+"ex": [
+"There is a direct train to the airport.",
+"Her direct answer surprised everyone in the room."
+]
+},
+{
+"w": "direct",
+"zh": "導演",
+"ex": [
+"He directed three films before he was thirty.",
+"She wants to direct a play next year."
+]
+},
+{
+"w": "direction",
+"zh": "方向",
+"ex": [
+"We walked in the wrong direction for an hour.",
+"The wind changed direction during the night."
+]
+},
+{
+"w": "direction",
+"zh": "用法說明",
+"ex": [
+"Read the directions before you take the medicine.",
+"The directions on the box were not clear."
+]
+},
+{
+"w": "draw",
+"zh": "畫",
+"ex": [
+"She likes to draw animals in her notebook.",
+"Can you draw a map for me?"
+]
+},
+{
+"w": "draw",
+"zh": "平手",
+"ex": [
+"The game ended in a draw last night.",
+"A draw was a fair result for both teams."
+]
+},
+{
+"w": "drive",
+"zh": "開車",
+"ex": [
+"My mother drives me to school every day.",
+"He is learning to drive this summer."
+]
+},
+{
+"w": "drive",
+"zh": "車程",
+"ex": [
+"It is only a short drive from here.",
+"The hotel is a two-hour drive away."
+]
+},
+{
+"w": "earth",
+"zh": "地球",
+"ex": [
+"The earth goes around the sun once a year.",
+"We should protect the earth for the future."
+]
+},
+{
+"w": "earth",
+"zh": "泥土",
+"ex": [
+"She covered the seeds with soft earth.",
+"His hands were black with earth after gardening."
+]
+},
+{
+"w": "elder",
+"zh": "年長的",
+"ex": [
+"My elder brother is a doctor in Hualien.",
+"Her elder sister takes care of the shop."
+]
+},
+{
+"w": "elder",
+"zh": "長者",
+"ex": [
+"We should listen to the elders in our family.",
+"The village elders made the final decision."
+]
+},
+{
+"w": "empty",
+"zh": "空的",
+"ex": [
+"The classroom was empty after the bell rang.",
+"She found an empty seat near the window."
+]
+},
+{
+"w": "empty",
+"zh": "倒空",
+"ex": [
+"Please empty the trash before you leave.",
+"He emptied his bag onto the table."
+]
+},
+{
+"w": "exactly",
+"zh": "確切地",
+"ex": [
+"Tell me exactly what happened this morning.",
+"The train arrived exactly on time today."
+]
+},
+{
+"w": "exactly",
+"zh": "一點也沒錯",
+"ex": [
+"Exactly! That is what I wanted to say.",
+"Yes, exactly, you understand my point now."
+]
+},
+{
+"w": "expect",
+"zh": "預期",
+"ex": [
+"We expect about thirty guests at the party.",
+"I did not expect to see you here."
+]
+},
+{
+"w": "expect",
+"zh": "懷孕",
+"ex": [
+"She is expecting a baby in April.",
+"They are expecting their second child this year."
+]
+},
+{
+"w": "express",
+"zh": "表達",
+"ex": [
+"He could not express his feelings in words.",
+"She expressed her thanks with a short letter."
+]
+},
+{
+"w": "express",
+"zh": "快速的",
+"ex": [
+"We took the express train to Tainan.",
+"There is an express bus every twenty minutes."
+]
+},
+{
+"w": "extra",
+"zh": "額外的",
+"ex": [
+"She asked for an extra blanket last night.",
+"I need extra time to finish this report."
+]
+},
+{
+"w": "extra",
+"zh": "臨時演員",
+"ex": [
+"He worked as an extra in two movies.",
+"The film used many extras from the town."
+]
+},
+{
+"w": "fair",
+"zh": "公平的",
+"ex": [
+"It is not fair to blame only him.",
+"The teacher is always fair to every student."
+]
+},
+{
+"w": "fair",
+"zh": "博覽會",
+"ex": [
+"We bought honey at the village fair.",
+"The book fair opens next Friday morning."
+]
+},
+{
+"w": "far",
+"zh": "遠的",
+"ex": [
+"The station is not far from my house.",
+"How far is it to the night market?"
+]
+},
+{
+"w": "far",
+"zh": "…得多",
+"ex": [
+"This book is far better than the last one.",
+"Her Chinese is far worse than her English."
+]
 }
 ]
