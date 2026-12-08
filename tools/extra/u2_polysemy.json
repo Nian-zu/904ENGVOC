@@ -3907,5 +3907,469 @@
 "This book is far better than the last one.",
 "Her Chinese is far worse than her English."
 ]
+},
+{
+"w": "either",
+"zh": "兩者之一",
+"ex": [
+"You can take either road to the station.",
+"Either answer is correct in this case."
+]
+},
+{
+"w": "either",
+"zh": "也不",
+"ex": [
+"I do not like coffee, and she does not either.",
+"He did not come, and I did not either."
+]
+},
+{
+"w": "fail",
+"zh": "不及格",
+"ex": [
+"He failed the math test again this term.",
+"If you fail, you can take the test again."
+]
+},
+{
+"w": "fail",
+"zh": "沒能做到",
+"ex": [
+"She failed to arrive on time for the meeting.",
+"They failed to tell us about the change."
+]
+},
+{
+"w": "fault",
+"zh": "過錯",
+"ex": [
+"The accident was not my fault at all.",
+"It is your own fault for being careless."
+]
+},
+{
+"w": "fault",
+"zh": "缺點",
+"ex": [
+"His only fault is that he talks too much.",
+"Every person has faults of some kind."
+]
+},
+{
+"w": "favor",
+"zh": "幫忙",
+"ex": [
+"Could you do me a favor this afternoon?",
+"She asked her brother for a small favor."
+]
+},
+{
+"w": "favor",
+"zh": "支持",
+"ex": [
+"Most of the class was in favor of the trip.",
+"Are you in favor of the new rule?"
+]
+},
+{
+"w": "feed",
+"zh": "餵",
+"ex": [
+"She feeds her cat twice a day.",
+"Do not feed the animals at the zoo."
+]
+},
+{
+"w": "feed",
+"zh": "以…為食",
+"ex": [
+"These birds feed on small fish and insects.",
+"Pandas feed mainly on bamboo in the wild."
+]
+},
+{
+"w": "feeling",
+"zh": "感覺",
+"ex": [
+"I had a feeling that something was wrong.",
+"The feeling in my hand came back slowly."
+]
+},
+{
+"w": "feeling",
+"zh": "看法",
+"ex": [
+"What are your feelings about the new plan?",
+"She shared her feelings on the subject openly."
+]
+},
+{
+"w": "fine",
+"zh": "很好的",
+"ex": [
+"The weather was fine all week long.",
+"She is doing fine at her new school."
+]
+},
+{
+"w": "fine",
+"zh": "罰款",
+"ex": [
+"He had to pay a fine for parking there.",
+"The fine for littering is quite high."
+]
+},
+{
+"w": "fit",
+"zh": "健康的",
+"ex": [
+"He runs every day to keep fit.",
+"She looks very fit for her age."
+]
+},
+{
+"w": "fit",
+"zh": "合身",
+"ex": [
+"This jacket is a good fit for you.",
+"The shoes were a perfect fit."
+]
+},
+{
+"w": "flight",
+"zh": "班機",
+"ex": [
+"Our flight to Tokyo was delayed two hours.",
+"She booked a flight for next Monday."
+]
+},
+{
+"w": "flight",
+"zh": "飛行",
+"ex": [
+"The flight of birds in autumn is amazing.",
+"Scientists study the flight of insects closely."
+]
+},
+{
+"w": "flood",
+"zh": "洪水",
+"ex": [
+"The flood destroyed many houses in the village.",
+"Heavy rain caused a flood last August."
+]
+},
+{
+"w": "flood",
+"zh": "湧入",
+"ex": [
+"Letters flooded into the office after the show.",
+"Tourists flood the old street every weekend."
+]
+},
+{
+"w": "floor",
+"zh": "地板",
+"ex": [
+"He dropped the plate on the floor.",
+"She swept the floor before dinner."
+]
+},
+{
+"w": "floor",
+"zh": "樓層",
+"ex": [
+"Our classroom is on the third floor.",
+"The library is on the second floor."
+]
+},
+{
+"w": "fresh",
+"zh": "新鮮的",
+"ex": [
+"We bought fresh fish at the market.",
+"These vegetables are not fresh anymore."
+]
+},
+{
+"w": "fresh",
+"zh": "淡水的",
+"ex": [
+"Fresh water fish cannot live in the sea.",
+"The lake holds clean fresh water."
+]
+},
+{
+"w": "fruit",
+"zh": "水果",
+"ex": [
+"She eats fruit every morning with breakfast.",
+"This shop sells fruit from many countries."
+]
+},
+{
+"w": "fruit",
+"zh": "成果",
+"ex": [
+"The prize was the fruit of years of work.",
+"We finally saw the fruits of our effort."
+]
+},
+{
+"w": "full",
+"zh": "滿的",
+"ex": [
+"The bus was full, so we waited.",
+"My glass is already full, thank you."
+]
+},
+{
+"w": "full",
+"zh": "完整的",
+"ex": [
+"Please write your full name on the form.",
+"He gave us the full story of the trip."
+]
+},
+{
+"w": "gate",
+"zh": "大門",
+"ex": [
+"The school gate closes at six every day.",
+"He waited for her at the front gate."
+]
+},
+{
+"w": "gate",
+"zh": "登機門",
+"ex": [
+"Our plane leaves from gate twelve tonight.",
+"Please go to the gate thirty minutes early."
+]
+},
+{
+"w": "glasses",
+"zh": "眼鏡",
+"ex": [
+"He cannot read without his glasses.",
+"She broke her glasses during the game."
+]
+},
+{
+"w": "glasses",
+"zh": "玻璃杯",
+"ex": [
+"Please put four glasses on the table.",
+"The glasses in that box are very old."
+]
+},
+{
+"w": "graduate",
+"zh": "畢業",
+"ex": [
+"She will graduate from junior high next June.",
+"He graduated with very good grades."
+]
+},
+{
+"w": "graduate",
+"zh": "畢業生",
+"ex": [
+"The company hires graduates every spring.",
+"Many graduates cannot find work easily."
+]
+},
+{
+"w": "handle",
+"zh": "處理",
+"ex": [
+"She can handle the problem by herself.",
+"He handled the difficult question very well."
+]
+},
+{
+"w": "handle",
+"zh": "把手",
+"ex": [
+"The handle of the door came off.",
+"Hold the pot by the handle, not the side."
+]
+},
+{
+"w": "hang",
+"zh": "掛",
+"ex": [
+"Please hang your coat behind the door.",
+"She hangs the clothes outside every morning."
+]
+},
+{
+"w": "hang",
+"zh": "閒晃",
+"ex": [
+"They like to hang out at the park.",
+"He often hangs out with his cousins."
+]
+},
+{
+"w": "heat",
+"zh": "熱",
+"ex": [
+"The heat in July is hard to bear.",
+"We stayed inside because of the heat."
+]
+},
+{
+"w": "heat",
+"zh": "加熱",
+"ex": [
+"Please heat the soup before you eat it.",
+"She heated some milk for the baby."
+]
+},
+{
+"w": "hike",
+"zh": "健行",
+"ex": [
+"We went for a long hike last Sunday.",
+"The hike up the mountain took four hours."
+]
+},
+{
+"w": "hike",
+"zh": "上漲",
+"ex": [
+"The price hike surprised everyone in town.",
+"There was a sudden hike in bus fares."
+]
+},
+{
+"w": "hire",
+"zh": "僱用",
+"ex": [
+"The restaurant hired two more cooks.",
+"They will hire a new teacher soon."
+]
+},
+{
+"w": "hire",
+"zh": "租用",
+"ex": [
+"We hired a car for the weekend.",
+"You can hire a bike near the station."
+]
+},
+{
+"w": "hold",
+"zh": "握住",
+"ex": [
+"Hold my hand while we cross the road.",
+"He holds the cup with both hands."
+]
+},
+{
+"w": "hold",
+"zh": "容納",
+"ex": [
+"This hall can hold three hundred people.",
+"The bottle holds two liters of water."
+]
+},
+{
+"w": "honor",
+"zh": "榮譽",
+"ex": [
+"Winning the prize was a great honor.",
+"He fought for the honor of his school."
+]
+},
+{
+"w": "honor",
+"zh": "使榮幸",
+"ex": [
+"We are honored to have you here today.",
+"She felt honored by their kind words."
+]
+},
+{
+"w": "host",
+"zh": "主人",
+"ex": [
+"The host welcomed every guest at the door.",
+"Our host cooked a wonderful dinner."
+]
+},
+{
+"w": "host",
+"zh": "主持",
+"ex": [
+"She hosts a music program every Friday.",
+"He will host the show next season."
+]
+},
+{
+"w": "hunt",
+"zh": "打獵",
+"ex": [
+"Lions hunt in groups at night.",
+"People used to hunt with simple tools."
+]
+},
+{
+"w": "hunt",
+"zh": "尋找",
+"ex": [
+"She is hunting for a new apartment.",
+"We hunted for the lost key everywhere."
+]
+},
+{
+"w": "interview",
+"zh": "面試",
+"ex": [
+"He has a job interview on Thursday.",
+"The interview lasted about thirty minutes."
+]
+},
+{
+"w": "interview",
+"zh": "採訪",
+"ex": [
+"A reporter interviewed the singer after the show.",
+"She interviewed ten students for her report."
+]
+},
+{
+"w": "invent",
+"zh": "發明",
+"ex": [
+"Who invented the telephone and when?",
+"He invented a machine to clean windows."
+]
+},
+{
+"w": "invent",
+"zh": "捏造",
+"ex": [
+"She invented an excuse for being late.",
+"Do not invent stories about your friends."
+]
+},
+{
+"w": "iron",
+"zh": "熨斗",
+"ex": [
+"Be careful, the iron is still hot.",
+"She used an iron on her school shirt."
+]
+},
+{
+"w": "iron",
+"zh": "鐵",
+"ex": [
+"This gate is made of iron and wood.",
+"Iron is much heavier than wood."
+]
 }
 ]
