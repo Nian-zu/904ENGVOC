@@ -109,7 +109,9 @@ def main():
                 errs.append(f'「{w}／{mz}」有 {len(exs)} 個例句，應為 2–3 個')
             if mz in have_mean[w]:
                 warns.append(f'「{w}／{mz}」這個意思現有題庫已經有了')
-        if w in MORE and not any(any(ch in mz for ch in re.findall(r'[一-鿿]{2,}', MORE[w])[:1])
+        # 待補清單上那一欄可能列了好幾個意思（例：「(n.) 板子；黑板；董事會」），
+        # 只比對第一個會一直誤報。改成任一個中文詞段對到就算有對上。
+        if w in MORE and not any(any(ch in mz or mz in ch for ch in re.findall(r'[一-鿿]{2,}', MORE[w]))
                                  for mz in means):
             warns.append(f'「{w}」給的意思裡，看不出有對到待補清單上的第二義：{MORE[w]}')
 

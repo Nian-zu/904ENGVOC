@@ -2963,5 +2963,469 @@
 "Use this clean cotton towel to dry your wet hair now.",
 "My mother hung the washed bed sheets outside to dry in the sun."
 ]
+},
+{
+"w": "accept",
+"zh": "接受",
+"ex": [
+"She decided to accept the job in Taipei.",
+"He would not accept any help from us at first."
+]
+},
+{
+"w": "accept",
+"zh": "承認",
+"ex": [
+"You have to accept that you made a mistake.",
+"They finally accepted that the plan had failed."
+]
+},
+{
+"w": "across",
+"zh": "橫越",
+"ex": [
+"We walked across the bridge to the park.",
+"A cat ran across the road in front of us."
+]
+},
+{
+"w": "across",
+"zh": "寬",
+"ex": [
+"The river is about ten meters across at this point.",
+"The hole in the wall was only two centimeters across."
+]
+},
+{
+"w": "admire",
+"zh": "欽佩",
+"ex": [
+"I really admire my mother for her patience.",
+"Everyone admires him for being so honest."
+]
+},
+{
+"w": "admire",
+"zh": "欣賞地看",
+"ex": [
+"We stood on the hill admiring the view.",
+"She admired herself in the new mirror for a while."
+]
+},
+{
+"w": "afraid",
+"zh": "害怕的",
+"ex": [
+"My little sister is afraid of the dark.",
+"Do not be afraid to ask questions in class."
+]
+},
+{
+"w": "afraid",
+"zh": "恐怕",
+"ex": [
+"I am afraid we have no tickets left today.",
+"I am afraid I cannot come to your party."
+]
+},
+{
+"w": "against",
+"zh": "對抗",
+"ex": [
+"Our class will play against theirs on Friday.",
+"They fought against the new rule together."
+]
+},
+{
+"w": "against",
+"zh": "倚靠",
+"ex": [
+"He leaned against the wall and closed his eyes.",
+"Do not put your bike against the window."
+]
+},
+{
+"w": "ahead",
+"zh": "在前方",
+"ex": [
+"The bus stop is just ahead of the bank.",
+"There is a long line ahead of us now."
+]
+},
+{
+"w": "ahead",
+"zh": "提早",
+"ex": [
+"We finished the whole project two days ahead of time.",
+"Please plan ahead for the school trip next month."
+]
+},
+{
+"w": "alone",
+"zh": "獨自",
+"ex": [
+"She lives alone in a small apartment downtown.",
+"He walked home alone after the game."
+]
+},
+{
+"w": "alone",
+"zh": "孤單的",
+"ex": [
+"I felt alone even in that crowded room.",
+"Nobody talked to her, and she felt very alone."
+]
+},
+{
+"w": "apply",
+"zh": "申請",
+"ex": [
+"He applied for a part-time job last week.",
+"You should apply to that school as early as possible."
+]
+},
+{
+"w": "apply",
+"zh": "塗抹",
+"ex": [
+"Apply the medicine to the cut twice a day.",
+"She applied some cream to her dry hands."
+]
+},
+{
+"w": "appreciate",
+"zh": "感謝",
+"ex": [
+"I really appreciate all your help this week.",
+"We appreciate what you did for our class."
+]
+},
+{
+"w": "appreciate",
+"zh": "了解",
+"ex": [
+"You do not appreciate how hard this really is.",
+"He did not appreciate the danger of the plan."
+]
+},
+{
+"w": "area",
+"zh": "地區",
+"ex": [
+"This area of the city is very quiet at night.",
+"Many young families moved into the new area."
+]
+},
+{
+"w": "area",
+"zh": "面積",
+"ex": [
+"The area of this room is about twenty square meters.",
+"We measured the area of the playground yesterday."
+]
+},
+{
+"w": "art",
+"zh": "藝術",
+"ex": [
+"She studies art at a university in Tainan.",
+"The museum has a lot of modern art."
+]
+},
+{
+"w": "art",
+"zh": "技術",
+"ex": [
+"Cooking well is really an art, not just a job.",
+"He has learned the art of making people laugh."
+]
+},
+{
+"w": "average",
+"zh": "平均的",
+"ex": [
+"The average score of our class was eighty.",
+"What is the average rainfall here in June?"
+]
+},
+{
+"w": "average",
+"zh": "普通的",
+"ex": [
+"He is just an average student, but he works hard.",
+"The movie was average, nothing special at all."
+]
+},
+{
+"w": "bill",
+"zh": "帳單",
+"ex": [
+"My father paid the electric bill yesterday.",
+"Could we have the bill, please?"
+]
+},
+{
+"w": "bill",
+"zh": "法案",
+"ex": [
+"The new bill will be discussed next month.",
+"Many people were against that bill from the start."
+]
+},
+{
+"w": "bitter",
+"zh": "苦的",
+"ex": [
+"This medicine tastes very bitter, but it works.",
+"Black coffee is too bitter for me."
+]
+},
+{
+"w": "bitter",
+"zh": "怨恨的",
+"ex": [
+"She felt bitter about losing the game that way.",
+"He is still bitter about what happened last year."
+]
+},
+{
+"w": "blind",
+"zh": "失明的",
+"ex": [
+"The old man has been blind since birth.",
+"A blind person often uses a white stick."
+]
+},
+{
+"w": "blind",
+"zh": "百葉窗",
+"ex": [
+"Please pull down the blinds, the sun is too strong.",
+"She opened the blinds to let the light in."
+]
+},
+{
+"w": "blow",
+"zh": "吹",
+"ex": [
+"The strong wind blows dust into our eyes.",
+"Blow out the candles and make a wish."
+]
+},
+{
+"w": "blow",
+"zh": "打擊",
+"ex": [
+"Losing his job was a terrible blow to him.",
+"The news came as a great blow to the whole team."
+]
+},
+{
+"w": "board",
+"zh": "木板",
+"ex": [
+"He nailed a board across the broken window.",
+"The old boards on the floor made a lot of noise."
+]
+},
+{
+"w": "board",
+"zh": "董事會",
+"ex": [
+"The board will decide who the new leader is.",
+"She was asked to join the board last year."
+]
+},
+{
+"w": "brush",
+"zh": "刷子",
+"ex": [
+"I need a new brush to paint the wall.",
+"She cleaned the pan with a hard brush."
+]
+},
+{
+"w": "brush",
+"zh": "梳",
+"ex": [
+"She brushed her long hair before going out.",
+"He brushes his hair in front of the mirror every morning."
+]
+},
+{
+"w": "burn",
+"zh": "燃燒",
+"ex": [
+"The dry wood burned quickly in the fire.",
+"They burned the old leaves in the garden."
+]
+},
+{
+"w": "burn",
+"zh": "燒傷",
+"ex": [
+"He got a bad burn on his hand from the hot pan.",
+"The burn on her arm took weeks to heal."
+]
+},
+{
+"w": "busy",
+"zh": "忙碌的",
+"ex": [
+"My mother is always busy on Monday mornings.",
+"I was too busy to answer the phone then."
+]
+},
+{
+"w": "busy",
+"zh": "熱鬧的",
+"ex": [
+"This street is always busy in the evening.",
+"The night market gets very busy at weekends."
+]
+},
+{
+"w": "cap",
+"zh": "帽子",
+"ex": [
+"He wore a baseball cap to keep off the sun.",
+"My brother never goes out without his cap."
+]
+},
+{
+"w": "cap",
+"zh": "蓋子",
+"ex": [
+"Please put the cap back on the bottle.",
+"I cannot take the cap off this jar."
+]
+},
+{
+"w": "carry",
+"zh": "攜帶",
+"ex": [
+"She carried the heavy bag up the stairs.",
+"Always carry an umbrella in this season."
+]
+},
+{
+"w": "carry",
+"zh": "販售",
+"ex": [
+"Does this store carry children's shoes?",
+"That shop does not carry the brand I want."
+]
+},
+{
+"w": "challenge",
+"zh": "挑戰",
+"ex": [
+"Learning a new language is a real challenge.",
+"He saw the exam as a challenge, not a problem."
+]
+},
+{
+"w": "challenge",
+"zh": "質疑",
+"ex": [
+"No one dared to challenge the teacher's decision.",
+"She challenged his reason for being late again."
+]
+},
+{
+"w": "channel",
+"zh": "頻道",
+"ex": [
+"Could you change the channel to the news?",
+"This channel shows cartoons every afternoon."
+]
+},
+{
+"w": "channel",
+"zh": "海峽",
+"ex": [
+"They swam across the channel in ten hours.",
+"Large ships pass through the channel every day."
+]
+},
+{
+"w": "character",
+"zh": "角色",
+"ex": [
+"My favorite character in the book is the little boy.",
+"She played the main character in the school play."
+]
+},
+{
+"w": "character",
+"zh": "字",
+"ex": [
+"Chinese characters are not easy for beginners to write.",
+"How many characters can you write from memory?"
+]
+},
+{
+"w": "cheap",
+"zh": "便宜的",
+"ex": [
+"These shoes were cheap but they are very comfortable.",
+"Vegetables are cheaper at the morning market."
+]
+},
+{
+"w": "cheap",
+"zh": "小氣的",
+"ex": [
+"He is too cheap to buy his friends a drink.",
+"Do not be so cheap with your own family."
+]
+},
+{
+"w": "cheer",
+"zh": "歡呼",
+"ex": [
+"The crowd cheered loudly when our team scored.",
+"Everyone cheered as she crossed the finish line."
+]
+},
+{
+"w": "cheer",
+"zh": "使振作",
+"ex": [
+"Her letter really cheered me up that day.",
+"I bought him a cake to cheer him up."
+]
+},
+{
+"w": "clear",
+"zh": "清楚的",
+"ex": [
+"Her explanation was clear and easy to follow.",
+"Is everything clear, or do you have questions?"
+]
+},
+{
+"w": "clear",
+"zh": "清理",
+"ex": [
+"Please help me clear the table after dinner.",
+"He cleared the snow from the front steps."
+]
+},
+{
+"w": "club",
+"zh": "社團",
+"ex": [
+"She joined the English club at her school.",
+"Our club meets every Thursday after class."
+]
+},
+{
+"w": "club",
+"zh": "球桿",
+"ex": [
+"He chose a longer club for that difficult shot.",
+"The golfer put his clubs back in the bag."
+]
 }
 ]
