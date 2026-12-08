@@ -4371,5 +4371,469 @@
 "This gate is made of iron and wood.",
 "Iron is much heavier than wood."
 ]
+},
+{
+"w": "judge",
+"zh": "法官",
+"ex": [
+"The judge listened to both sides carefully.",
+"She wants to become a judge one day."
+]
+},
+{
+"w": "judge",
+"zh": "判斷",
+"ex": [
+"Do not judge a book by its cover.",
+"It is hard to judge his real age."
+]
+},
+{
+"w": "key",
+"zh": "鑰匙",
+"ex": [
+"I left my key inside the house.",
+"She found the key under the mat."
+]
+},
+{
+"w": "key",
+"zh": "關鍵的",
+"ex": [
+"Sleep is a key part of staying healthy.",
+"He played a key role in the win."
+]
+},
+{
+"w": "lay",
+"zh": "放置",
+"ex": [
+"Please lay the book on the table.",
+"He lays his tools on the floor every evening."
+]
+},
+{
+"w": "lay",
+"zh": "產卵",
+"ex": [
+"Hens lay eggs almost every day.",
+"Sea turtles lay their eggs on the beach."
+]
+},
+{
+"w": "lead",
+"zh": "帶領",
+"ex": [
+"She will lead the team this season.",
+"He leads the group every morning."
+]
+},
+{
+"w": "lead",
+"zh": "通往",
+"ex": [
+"This road leads to the night market.",
+"The small door leads into the garden."
+]
+},
+{
+"w": "left",
+"zh": "左邊的",
+"ex": [
+"Turn left at the second traffic light.",
+"His left hand is stronger than his right."
+]
+},
+{
+"w": "left",
+"zh": "剩下的",
+"ex": [
+"There is only one apple left in the bag.",
+"We have ten minutes left before class."
+]
+},
+{
+"w": "level",
+"zh": "程度",
+"ex": [
+"His English is at a very high level.",
+"The water level rose after the heavy rain."
+]
+},
+{
+"w": "level",
+"zh": "平坦的",
+"ex": [
+"We need level ground for the tent.",
+"The floor is not level in this old room."
+]
+},
+{
+"w": "lie",
+"zh": "說謊",
+"ex": [
+"He would never lie to his parents.",
+"She lies about her age every year."
+]
+},
+{
+"w": "lie",
+"zh": "躺",
+"ex": [
+"I like to lie on the grass and read.",
+"The dog lies near the door all day."
+]
+},
+{
+"w": "living",
+"zh": "活著的",
+"ex": [
+"Every living thing needs water to survive.",
+"He is the greatest living writer in Taiwan."
+]
+},
+{
+"w": "living",
+"zh": "生計",
+"ex": [
+"She makes a living by selling flowers.",
+"What does your brother do for a living?"
+]
+},
+{
+"w": "look",
+"zh": "看",
+"ex": [
+"Look at that beautiful bird in the tree.",
+"She looked out of the window quietly."
+]
+},
+{
+"w": "look",
+"zh": "外表",
+"ex": [
+"Do not trust his friendly look.",
+"The house had an old and tired look."
+]
+},
+{
+"w": "loud",
+"zh": "大聲的",
+"ex": [
+"The music was too loud for me.",
+"A loud noise woke everyone up."
+]
+},
+{
+"w": "loud",
+"zh": "花俏的",
+"ex": [
+"He wore a loud shirt to the party.",
+"Those loud colors hurt my eyes."
+]
+},
+{
+"w": "low",
+"zh": "低的",
+"ex": [
+"The price of rice is very low now.",
+"He jumped over the low wall easily."
+]
+},
+{
+"w": "low",
+"zh": "小聲的",
+"ex": [
+"She spoke in a low voice so nobody heard.",
+"They talked in low voices during the movie."
+]
+},
+{
+"w": "mad",
+"zh": "生氣的",
+"ex": [
+"My father was mad at me last night.",
+"Do not get mad over a small mistake."
+]
+},
+{
+"w": "mad",
+"zh": "熱愛的",
+"ex": [
+"She is mad about Korean pop music.",
+"He is mad about basketball and plays daily."
+]
+},
+{
+"w": "magic",
+"zh": "魔術",
+"ex": [
+"The children loved the magic at the party.",
+"He learned a few magic tricks online."
+]
+},
+{
+"w": "magic",
+"zh": "有魔力的",
+"ex": [
+"She believed in a magic word that fixed everything.",
+"There is no magic answer to this problem."
+]
+},
+{
+"w": "mail",
+"zh": "郵件",
+"ex": [
+"I got a lot of mail this morning.",
+"The mail arrives before nine every day."
+]
+},
+{
+"w": "mail",
+"zh": "郵寄",
+"ex": [
+"Please mail this letter for me today.",
+"She mailed the gift to her cousin."
+]
+},
+{
+"w": "major",
+"zh": "主要的",
+"ex": [
+"Traffic is a major problem in this city.",
+"He played a major part in the project."
+]
+},
+{
+"w": "major",
+"zh": "主修",
+"ex": [
+"Her major is history at a university in Taipei.",
+"He wants to major in music next year."
+]
+},
+{
+"w": "manage",
+"zh": "設法做到",
+"ex": [
+"She managed to finish the work on time.",
+"He managed to open the heavy door alone."
+]
+},
+{
+"w": "manage",
+"zh": "經營",
+"ex": [
+"They manage a small restaurant downtown.",
+"My aunt manages a bookstore near here."
+]
+},
+{
+"w": "mask",
+"zh": "口罩",
+"ex": [
+"Please wear a mask inside the hospital.",
+"He forgot his mask at home today."
+]
+},
+{
+"w": "mask",
+"zh": "面具",
+"ex": [
+"The actor wore a mask on stage.",
+"She made a paper mask for the party."
+]
+},
+{
+"w": "match",
+"zh": "比賽",
+"ex": [
+"The tennis match lasted three long hours.",
+"Our class won the match last Friday."
+]
+},
+{
+"w": "match",
+"zh": "火柴",
+"ex": [
+"He lit the candle with a match.",
+"There are no matches left in the box."
+]
+},
+{
+"w": "matter",
+"zh": "事情",
+"ex": [
+"This is a serious matter for our class.",
+"He wanted to discuss a private matter."
+]
+},
+{
+"w": "matter",
+"zh": "物質",
+"ex": [
+"Water is matter in liquid form.",
+"All matter is made of tiny particles."
+]
+},
+{
+"w": "measure",
+"zh": "測量",
+"ex": [
+"Please measure the window before buying curtains.",
+"He measured the room with a long tape."
+]
+},
+{
+"w": "measure",
+"zh": "措施",
+"ex": [
+"The government took measures to stop the flood.",
+"Strong measures are needed to solve this."
+]
+},
+{
+"w": "memory",
+"zh": "記憶",
+"ex": [
+"My memory of that day is still clear.",
+"She has a very good memory for names."
+]
+},
+{
+"w": "memory",
+"zh": "記憶體",
+"ex": [
+"This computer does not have enough memory.",
+"The new phone has more memory than mine."
+]
+},
+{
+"w": "mix",
+"zh": "混合",
+"ex": [
+"Mix the sugar and butter together first.",
+"She mixed the two colors to make green."
+]
+},
+{
+"w": "mix",
+"zh": "混合物",
+"ex": [
+"The cake mix comes in a paper bag.",
+"Add water to the mix and stir well."
+]
+},
+{
+"w": "moon",
+"zh": "月亮",
+"ex": [
+"The moon was very bright last night.",
+"We watched the moon rise over the sea."
+]
+},
+{
+"w": "moon",
+"zh": "衛星",
+"ex": [
+"Jupiter has many moons around it.",
+"Scientists found a new moon near Saturn."
+]
+},
+{
+"w": "mouse",
+"zh": "老鼠",
+"ex": [
+"A mouse ran across the kitchen floor.",
+"The cat caught a mouse last night."
+]
+},
+{
+"w": "mouse",
+"zh": "滑鼠",
+"ex": [
+"Click the left button on the mouse.",
+"My mouse stopped working this morning."
+]
+},
+{
+"w": "note",
+"zh": "筆記",
+"ex": [
+"She took notes during the whole class.",
+"He left a note on my desk."
+]
+},
+{
+"w": "note",
+"zh": "紙鈔",
+"ex": [
+"He paid with a thousand dollar note.",
+"The notes in her purse were all new."
+]
+},
+{
+"w": "notebook",
+"zh": "筆記本",
+"ex": [
+"She writes new words in her notebook.",
+"My notebook is full of old homework."
+]
+},
+{
+"w": "notebook",
+"zh": "筆記型電腦",
+"ex": [
+"He fixed my notebook when the screen went black.",
+"She charges her notebook before every class."
+]
+},
+{
+"w": "novel",
+"zh": "小說",
+"ex": [
+"She finished the novel in two nights.",
+"This novel is about a small fishing village."
+]
+},
+{
+"w": "novel",
+"zh": "新奇的",
+"ex": [
+"His novel idea surprised the whole class.",
+"They tried a novel way to save water."
+]
+},
+{
+"w": "observe",
+"zh": "觀察",
+"ex": [
+"Scientists observe these birds every spring.",
+"She observed the children playing in the yard."
+]
+},
+{
+"w": "observe",
+"zh": "遵守",
+"ex": [
+"Everyone must observe the school rules.",
+"Drivers should observe the speed limit."
+]
+},
+{
+"w": "offer",
+"zh": "提供",
+"ex": [
+"The hotel offers free breakfast every morning.",
+"They offered us a ride to the station."
+]
+},
+{
+"w": "offer",
+"zh": "願意",
+"ex": [
+"He offered to carry my heavy bag.",
+"She offered to help with the cleaning."
+]
 }
 ]
