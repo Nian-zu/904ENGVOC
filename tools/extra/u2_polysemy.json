@@ -6067,5 +6067,165 @@
 "The bird feeds its young every hour.",
 "The mother cat protects her young carefully."
 ]
+},
+{
+"w": "anyway",
+"zh": "總之",
+"ex": [
+"Anyway, let us talk about it tomorrow.",
+"Anyway, that is not the main point."
+]
+},
+{
+"w": "anyway",
+"zh": "還是",
+"ex": [
+"It was raining hard, but we went anyway.",
+"She told me not to, but I tried anyway."
+]
+},
+{
+"w": "calm",
+"zh": "冷靜的",
+"ex": [
+"She stayed calm during the whole test.",
+"Try to keep calm and think clearly."
+]
+},
+{
+"w": "calm",
+"zh": "風平浪靜的",
+"ex": [
+"The sea was calm early that morning.",
+"We sailed out on a calm lake."
+]
+},
+{
+"w": "comment",
+"zh": "意見",
+"ex": [
+"The teacher made no comment on my essay.",
+"He refused to give any comment yesterday."
+]
+},
+{
+"w": "comment",
+"zh": "留言",
+"ex": [
+"She left a comment under the video.",
+"His comment got many replies that night."
+]
+},
+{
+"w": "fear",
+"zh": "恐懼",
+"ex": [
+"His fear of dogs started in childhood.",
+"She could not hide her fear at all."
+]
+},
+{
+"w": "fear",
+"zh": "擔心",
+"ex": [
+"I fear we will be late again.",
+"They feared the worst after the storm."
+]
+},
+{
+"w": "neither",
+"zh": "兩者都不",
+"ex": [
+"Neither answer is correct in this case.",
+"Neither of the two shops was open."
+]
+},
+{
+"w": "neither",
+"zh": "也不",
+"ex": [
+"She does not like it, and neither do I.",
+"He cannot swim, and neither can his brother."
+]
+},
+{
+"w": "pleasure",
+"zh": "樂趣",
+"ex": [
+"Reading gives her great pleasure every evening.",
+"He takes pleasure in helping his neighbors."
+]
+},
+{
+"w": "pleasure",
+"zh": "榮幸",
+"ex": [
+"It is a pleasure to meet you today.",
+"It was my pleasure to help you."
+]
+},
+{
+"w": "score",
+"zh": "分數",
+"ex": [
+"His score on the test was ninety.",
+"The final score was three to two."
+]
+},
+{
+"w": "score",
+"zh": "樂譜",
+"ex": [
+"She read the score before the concert.",
+"The violinist left her score at home."
+]
+},
+{
+"w": "secret",
+"zh": "秘密",
+"ex": [
+"She told me a secret about him.",
+"Can you keep a secret for me?"
+]
+},
+{
+"w": "secret",
+"zh": "訣竅",
+"ex": [
+"Hard work is the secret of his success.",
+"What is the secret of good bread?"
+]
+},
+{
+"w": "trust",
+"zh": "信任",
+"ex": [
+"She lost her trust in him completely.",
+"Trust between friends takes years to build."
+]
+},
+{
+"w": "trust",
+"zh": "託付",
+"ex": [
+"He trusted his keys to a neighbor.",
+"She trusted the child to her sister."
+]
+},
+{
+"w": "whole",
+"zh": "整個的",
+"ex": [
+"She ate the whole cake by herself.",
+"The whole class went on the trip."
+]
+},
+{
+"w": "whole",
+"zh": "全脂的",
+"ex": [
+"He always buys whole milk at the store.",
+"Whole milk has more fat than skim milk."
+]
 }
 ]
