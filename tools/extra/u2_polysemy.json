@@ -5347,5 +5347,373 @@
 "Can you give me a ride home?",
 "The ride to the airport took an hour."
 ]
+},
+{
+"w": "rule",
+"zh": "規則",
+"ex": [
+"Every player must follow the rules carefully.",
+"The rules of this game are simple."
+]
+},
+{
+"w": "rule",
+"zh": "統治",
+"ex": [
+"That family ruled the country for years.",
+"A king once ruled this small island."
+]
+},
+{
+"w": "ruler",
+"zh": "尺",
+"ex": [
+"She measured the line with a ruler.",
+"Can I borrow your ruler for a minute?"
+]
+},
+{
+"w": "ruler",
+"zh": "統治者",
+"ex": [
+"The ruler of that land was very kind.",
+"Ancient rulers built walls around their cities."
+]
+},
+{
+"w": "run",
+"zh": "跑",
+"ex": [
+"He runs five kilometers every morning.",
+"The children are running around the yard."
+]
+},
+{
+"w": "run",
+"zh": "經營",
+"ex": [
+"They run a small bookstore downtown.",
+"My uncle runs a noodle shop near here."
+]
+},
+{
+"w": "sale",
+"zh": "銷售",
+"ex": [
+"The sale of the house took three months.",
+"Sales of ice cream rise in summer."
+]
+},
+{
+"w": "sale",
+"zh": "特價",
+"ex": [
+"These shoes are on sale this week.",
+"She bought the coat at a big sale."
+]
+},
+{
+"w": "screen",
+"zh": "螢幕",
+"ex": [
+"The screen on my phone is cracked.",
+"He stared at the screen for hours."
+]
+},
+{
+"w": "screen",
+"zh": "放映",
+"ex": [
+"They will screen the film next Friday.",
+"The theater screens old movies on Sundays."
+]
+},
+{
+"w": "seat",
+"zh": "座位",
+"ex": [
+"Please find a seat near the front.",
+"Every seat in the hall was taken."
+]
+},
+{
+"w": "seat",
+"zh": "使就座",
+"ex": [
+"Please be seated before the show starts.",
+"The waiter seated us by the window."
+]
+},
+{
+"w": "service",
+"zh": "服務",
+"ex": [
+"The service at that hotel was excellent.",
+"She works in customer service now."
+]
+},
+{
+"w": "service",
+"zh": "班次",
+"ex": [
+"The bus service stops after ten at night.",
+"There is no train service on holidays."
+]
+},
+{
+"w": "ship",
+"zh": "船",
+"ex": [
+"The ship arrived at the harbor late.",
+"They crossed the ocean by ship."
+]
+},
+{
+"w": "ship",
+"zh": "運送",
+"ex": [
+"The company ships goods to many countries.",
+"They will ship the books next week."
+]
+},
+{
+"w": "sight",
+"zh": "視力",
+"ex": [
+"His sight became worse after the accident.",
+"Good sight is important for a driver."
+]
+},
+{
+"w": "sight",
+"zh": "名勝",
+"ex": [
+"We saw all the sights in two days.",
+"The sights of Kyoto attract many visitors."
+]
+},
+{
+"w": "skin",
+"zh": "皮膚",
+"ex": [
+"Her skin is very sensitive to sunlight.",
+"Dry skin needs more water in winter."
+]
+},
+{
+"w": "skin",
+"zh": "果皮",
+"ex": [
+"Please remove the skin before eating the apple.",
+"The skin of a banana is slippery."
+]
+},
+{
+"w": "smell",
+"zh": "聞",
+"ex": [
+"I can smell something burning in the kitchen.",
+"She smelled the flowers in the garden."
+]
+},
+{
+"w": "smell",
+"zh": "發出臭味",
+"ex": [
+"These socks smell after a long game.",
+"The old fish smelled terrible this morning."
+]
+},
+{
+"w": "sound",
+"zh": "聲音",
+"ex": [
+"The sound of rain helps me sleep.",
+"A strange sound came from the attic."
+]
+},
+{
+"w": "sound",
+"zh": "健全的",
+"ex": [
+"Her advice was always sound and useful.",
+"They need a sound plan before starting."
+]
+},
+{
+"w": "spell",
+"zh": "拼字",
+"ex": [
+"Can you spell your last name please?",
+"She spelled the word wrong twice."
+]
+},
+{
+"w": "spell",
+"zh": "咒語",
+"ex": [
+"The witch said a spell over the pot.",
+"He believed the spell would protect him."
+]
+},
+{
+"w": "spirit",
+"zh": "精神",
+"ex": [
+"The team showed great spirit in the game.",
+"School spirit was high before the contest."
+]
+},
+{
+"w": "spirit",
+"zh": "靈魂",
+"ex": [
+"Some people believe the spirit never dies.",
+"The old house is full of spirits."
+]
+},
+{
+"w": "square",
+"zh": "正方形",
+"ex": [
+"Draw a square inside the large circle.",
+"The table is a perfect square."
+]
+},
+{
+"w": "square",
+"zh": "平方",
+"ex": [
+"The room is thirty square meters in size.",
+"Four squared equals sixteen in math."
+]
+},
+{
+"w": "station",
+"zh": "車站",
+"ex": [
+"I will meet you at the station.",
+"The station is ten minutes from here."
+]
+},
+{
+"w": "station",
+"zh": "局",
+"ex": [
+"He reported the theft at the police station.",
+"The fire station is next to the park."
+]
+},
+{
+"w": "stomach",
+"zh": "胃",
+"ex": [
+"My stomach hurts after eating too much.",
+"An empty stomach makes it hard to study."
+]
+},
+{
+"w": "stomach",
+"zh": "忍受",
+"ex": [
+"She cannot stomach rude behavior at all.",
+"He could not stomach the smell inside."
+]
+},
+{
+"w": "straight",
+"zh": "直的",
+"ex": [
+"Draw a straight line across the page.",
+"Her hair is long and straight."
+]
+},
+{
+"w": "straight",
+"zh": "直接地",
+"ex": [
+"Go straight home after school today.",
+"He went straight to bed without eating."
+]
+},
+{
+"w": "subject",
+"zh": "科目",
+"ex": [
+"Math is my favorite subject at school.",
+"Which subject do you find most difficult?"
+]
+},
+{
+"w": "subject",
+"zh": "主題",
+"ex": [
+"The subject of his talk was recycling.",
+"Let us change the subject for now."
+]
+},
+{
+"w": "support",
+"zh": "支持",
+"ex": [
+"Her parents support her decision to study abroad.",
+"Many students support the new library plan."
+]
+},
+{
+"w": "support",
+"zh": "扶養",
+"ex": [
+"He supports a family of five people.",
+"She works two jobs to support her children."
+]
+},
+{
+"w": "take",
+"zh": "拿",
+"ex": [
+"Please take this box to the office.",
+"She takes her umbrella every rainy day."
+]
+},
+{
+"w": "take",
+"zh": "吃",
+"ex": [
+"Take this medicine twice a day after meals.",
+"He takes pills for his headache."
+]
+},
+{
+"w": "taste",
+"zh": "味道",
+"ex": [
+"This soup has a strange taste today.",
+"I do not like the taste of coffee."
+]
+},
+{
+"w": "taste",
+"zh": "品味",
+"ex": [
+"She has very good taste in clothes.",
+"His taste in music is quite unusual."
+]
+},
+{
+"w": "term",
+"zh": "學期",
+"ex": [
+"The new term starts in September.",
+"We have three terms in a school year."
+]
+},
+{
+"w": "term",
+"zh": "條件",
+"ex": [
+"They agreed to the terms of the deal.",
+"The terms were not fair to us."
+]
 }
 ]
