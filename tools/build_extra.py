@@ -39,7 +39,19 @@ IRR = {
     'write': ['wrote', 'written'], 'feed': ['fed'], 'lead': ['led'], 'deal': ['dealt'], 'dream': ['dreamt'],
     'swing': ['swung'], 'have': ['has', 'had'], 'do': ['did', 'done', 'does'], 'put': [], 'set': [], 'cut': [],
     'hit': [], 'hurt': [], 'half': ['halves'], 'cost': [], 'wear': ['wore', 'worn'], 'sit': ['sat'], 'come': ['came'],
+    # 以下是每日 5 字清單裡本來漏掉的不規則動詞。沒有這些，forms() 只會生出 sended、
+    # winned、forgetted 這種不存在的字，陷阱題的選項檢查就過不了，等於整批動詞沒辦法出題。
+    'become': ['became'], 'begin': ['began', 'begun'], 'blow': ['blew', 'blown'], 'bring': ['brought'],
+    'build': ['built'], 'choose': ['chose', 'chosen'], 'draw': ['drew', 'drawn'], 'drive': ['drove', 'driven'],
+    'feel': ['felt'], 'fight': ['fought'], 'forget': ['forgot', 'forgotten'], 'forgive': ['forgave', 'forgiven'],
+    'grow': ['grew', 'grown'], 'hang': ['hung'], 'hide': ['hid', 'hidden'], 'lay': ['laid'], 'lend': ['lent'],
+    'lie': ['lain'], 'light': ['lit'], 'mistake': ['mistook', 'mistaken'], 'ride': ['rode', 'ridden'],
+    'rise': ['rose', 'risen'], 'sell': ['sold'], 'send': ['sent'], 'sing': ['sang', 'sung'], 'sleep': ['slept'],
+    'smell': ['smelt'], 'spell': ['spelt'], 'spend': ['spent'], 'steal': ['stole', 'stolen'], 'sweep': ['swept'],
+    'swim': ['swam', 'swum'], 'teach': ['taught'], 'understand': ['understood'], 'win': ['won'],
 }
+# lie 的過去式 lay 故意不收：lay 本身是另一個動詞（放置／產卵），兩邊混在一起會讓
+# word_re('lie') 去匹配 lay 的句子。lain 夠用了。
 
 
 def forms(w):
