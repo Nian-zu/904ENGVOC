@@ -2504,5 +2504,845 @@
 "zh": "我媽媽三種語言都懂得很好。",
 "why": "講常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
 "trap": "languages 是複數，但那是受詞，不影響動詞。"
+},
+{
+"v": "borrow",
+"stem": "These tools are ＿＿ by students all the time.",
+"o": [
+"borrowed",
+"borrowing",
+"borrow",
+"to borrow"
+],
+"c": 0,
+"zh": "這些工具學生常常借用。",
+"why": "工具是「被」借的，所以用被動 are＋p.p.：are borrowed。",
+"trap": "看到 are 先問：主詞會自己做這個動作嗎？"
+},
+{
+"v": "borrow",
+"stem": "I have ＿＿ this book from the library twice.",
+"o": [
+"borrowed",
+"borrowing",
+"borrow",
+"borrows"
+],
+"c": 0,
+"zh": "這本書我從圖書館借過兩次。",
+"why": "twice 配 have，是現在完成式 have＋p.p.。",
+"trap": "同一個 borrowed，配 are 是被動，配 have 是完成式。"
+},
+{
+"v": "borrow",
+"stem": "She came to ＿＿ my bike this afternoon.",
+"o": [
+"borrow",
+"borrowed",
+"borrowing",
+"borrows"
+],
+"c": 0,
+"zh": "她今天下午來借我的腳踏車。",
+"why": "to 是不定詞的 to，後面接原形：to borrow。",
+"trap": "came 是過去式，但 to 後面的動詞不跟著變。"
+},
+{
+"v": "borrow",
+"stem": "My brother always ＿＿ money from me.",
+"o": [
+"borrows",
+"borrowed",
+"borrowing",
+"borrow"
+],
+"c": 0,
+"zh": "我哥哥總是向我借錢。",
+"why": "always 是常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "catch",
+"stem": "The police have ＿＿ the thief already.",
+"o": [
+"caught",
+"catching",
+"catch",
+"catches"
+],
+"c": 0,
+"zh": "警方已經抓到那個小偷。",
+"why": "already 配 have，是現在完成式 have＋p.p.：have caught。",
+"trap": "catch 的過去分詞是 caught，不是 catched。"
+},
+{
+"v": "catch",
+"stem": "He ＿＿ a big fish in the river yesterday.",
+"o": [
+"caught",
+"catching",
+"catch",
+"catches"
+],
+"c": 0,
+"zh": "他昨天在河裡釣到一條大魚。",
+"why": "yesterday 是過去、沒有助動詞，所以用過去式 caught。",
+"trap": "caught 同時是過去式和過去分詞，看前面有沒有 have。"
+},
+{
+"v": "catch",
+"stem": "We ran very fast to ＿＿ the last train.",
+"o": [
+"catch",
+"caught",
+"catching",
+"catches"
+],
+"c": 0,
+"zh": "我們跑得很快才趕上最後一班火車。",
+"why": "to 後面接原形：to catch。",
+"trap": "ran 是過去式，但 to 後面仍然原形。"
+},
+{
+"v": "catch",
+"stem": "The goalkeeper is ＿＿ every ball today.",
+"o": [
+"catching",
+"caught",
+"catch",
+"catches"
+],
+"c": 0,
+"zh": "守門員今天每一球都接得到。",
+"why": "today 加上 is，表示正在進行，守門員自己接（主動）。",
+"trap": "is 後面主動用 V-ing，被動才用 caught。"
+},
+{
+"v": "collect",
+"stem": "The trash is ＿＿ every Tuesday morning.",
+"o": [
+"collected",
+"collecting",
+"collect",
+"to collect"
+],
+"c": 0,
+"zh": "垃圾每星期二早上收。",
+"why": "垃圾是「被」收的，所以用被動 is＋p.p.：is collected。",
+"trap": "主詞不會自己做動作時，is 後面接 p.p.。"
+},
+{
+"v": "collect",
+"stem": "She has ＿＿ over two hundred stamps.",
+"o": [
+"collected",
+"collecting",
+"collect",
+"collects"
+],
+"c": 0,
+"zh": "她已經收集超過兩百張郵票。",
+"why": "have／has 後面接過去分詞：has collected。",
+"trap": "has 後面不能放原形。"
+},
+{
+"v": "collect",
+"stem": "He started ＿＿ old coins last year.",
+"o": [
+"collecting",
+"collected",
+"collect",
+"collects"
+],
+"c": 0,
+"zh": "他去年開始收集舊硬幣。",
+"why": "start 後面可以接動名詞：started collecting。",
+"trap": "started 已經是過去式，要變的不是空格這個字。"
+},
+{
+"v": "collect",
+"stem": "You must ＿＿ your things before you leave.",
+"o": [
+"collect",
+"collected",
+"collecting",
+"collects"
+],
+"c": 0,
+"zh": "你離開前必須把東西收走。",
+"why": "must 是助動詞，後面接原形：must collect。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "cover",
+"stem": "The whole field was ＿＿ with snow that night.",
+"o": [
+"covered",
+"covering",
+"cover",
+"to cover"
+],
+"c": 0,
+"zh": "那天晚上整片田被雪覆蓋。",
+"why": "田是「被」覆蓋的，而且是過去，所以用 was＋p.p.。",
+"trap": "was 後面接 V-ing 還是 p.p.，看主詞是做還是被做。"
+},
+{
+"v": "cover",
+"stem": "Let me ＿＿ the pot before it boils over.",
+"o": [
+"cover",
+"covered",
+"covering",
+"covers"
+],
+"c": 0,
+"zh": "在湯溢出來之前讓我把鍋蓋上。",
+"why": "let＋人＋原形是固定用法：let me cover。",
+"trap": "let 後面不加 to，直接接原形。"
+},
+{
+"v": "cover",
+"stem": "She is ＿＿ the table with a clean cloth.",
+"o": [
+"covering",
+"covered",
+"cover",
+"covers"
+],
+"c": 0,
+"zh": "她正在用乾淨的桌布鋪桌子。",
+"why": "她自己在鋪（主動），正在進行，所以用 is＋V-ing。",
+"trap": "和第一題比：被覆蓋用 p.p.，自己去覆蓋用 V-ing。"
+},
+{
+"v": "cover",
+"stem": "The snow has ＿＿ the whole road since morning.",
+"o": [
+"covered",
+"covering",
+"cover",
+"covers"
+],
+"c": 0,
+"zh": "雪從早上就蓋滿整條路。",
+"why": "since morning 配 has，是現在完成式 has＋p.p.。",
+"trap": "同一個 covered，配 was 是被動，配 has 是完成式。"
+},
+{
+"v": "deliver",
+"stem": "Newspapers are ＿＿ before six every morning.",
+"o": [
+"delivered",
+"delivering",
+"deliver",
+"to deliver"
+],
+"c": 0,
+"zh": "報紙每天早上六點前送到。",
+"why": "報紙是「被」送的，所以用被動 are＋p.p.。",
+"trap": "every morning 是常態，被動語態也可以講常態。"
+},
+{
+"v": "deliver",
+"stem": "They have ＿＿ the wrong sofa to us.",
+"o": [
+"delivered",
+"delivering",
+"deliver",
+"delivers"
+],
+"c": 0,
+"zh": "他們把錯的沙發送來給我們了。",
+"why": "have 後面接過去分詞：have delivered。",
+"trap": "have 後面不能放原形 deliver。"
+},
+{
+"v": "deliver",
+"stem": "He came to ＿＿ a package for you.",
+"o": [
+"deliver",
+"delivered",
+"delivering",
+"delivers"
+],
+"c": 0,
+"zh": "他來送一個包裹給你。",
+"why": "to 後面接原形：to deliver。",
+"trap": "came 是過去式，to 後面不跟著變。"
+},
+{
+"v": "deliver",
+"stem": "She was ＿＿ flowers when the storm hit.",
+"o": [
+"delivering",
+"delivered",
+"deliver",
+"delivers"
+],
+"c": 0,
+"zh": "暴風雨來的時候她正在送花。",
+"why": "過去某個時間點正在做，她自己在送（主動），用 was＋V-ing。",
+"trap": "was＋V-ing 是過去進行，不要和 was＋p.p. 的被動搞混。"
+},
+{
+"v": "describe",
+"stem": "The animal is ＿＿ on the very next page.",
+"o": [
+"described",
+"describing",
+"describe",
+"to describe"
+],
+"c": 0,
+"zh": "那隻動物在下一頁有描述。",
+"why": "動物是「被」描述的，所以用被動 is＋p.p.。",
+"trap": "主詞是被講的對象時，就是被動。"
+},
+{
+"v": "describe",
+"stem": "He has ＿＿ the same dream three times.",
+"o": [
+"described",
+"describing",
+"describe",
+"describes"
+],
+"c": 0,
+"zh": "同一個夢他已經講過三次。",
+"why": "three times 配 has，是現在完成式 has＋p.p.。",
+"trap": "has 後面要用過去分詞。"
+},
+{
+"v": "describe",
+"stem": "Can you ＿＿ what the man looked like?",
+"o": [
+"describe",
+"described",
+"describing",
+"describes"
+],
+"c": 0,
+"zh": "你可以描述那個男人長什麼樣子嗎？",
+"why": "Can 是助動詞，後面接原形：can describe。",
+"trap": "looked 是過去式，但那是另一個子句的動詞。"
+},
+{
+"v": "describe",
+"stem": "The witness spent an hour ＿＿ the accident.",
+"o": [
+"describing",
+"described",
+"describe",
+"describes"
+],
+"c": 0,
+"zh": "那位證人花了一小時描述那場意外。",
+"why": "spend 時間＋V-ing 是固定用法：spent an hour describing。",
+"trap": "spent 已經是過去式，空格不必再變過去。"
+},
+{
+"v": "discover",
+"stem": "The cave was ＿＿ by two local farmers.",
+"o": [
+"discovered",
+"discovering",
+"discover",
+"to discover"
+],
+"c": 0,
+"zh": "這個洞穴是兩位當地農夫發現的。",
+"why": "洞穴是「被」發現的，而且是過去，所以用 was＋p.p.。",
+"trap": "by 後面接動作者，是被動句最明顯的線索。"
+},
+{
+"v": "discover",
+"stem": "Workers have ＿＿ an old coin under the floor.",
+"o": [
+"discovered",
+"discovering",
+"discover",
+"discovers"
+],
+"c": 0,
+"zh": "工人在地板下發現了一枚舊硬幣。",
+"why": "have 後面接過去分詞：have discovered。",
+"trap": "主詞是複數，所以是 have 不是 has。"
+},
+{
+"v": "discover",
+"stem": "She ＿＿ the mistake while checking her work.",
+"o": [
+"discovered",
+"discovering",
+"discover",
+"discovers"
+],
+"c": 0,
+"zh": "她在檢查作業時發現了那個錯誤。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式。",
+"trap": "句子裡的 checking 是另一個結構，不影響空格。"
+},
+{
+"v": "discover",
+"stem": "He was surprised to ＿＿ the door unlocked.",
+"o": [
+"discover",
+"discovered",
+"discovering",
+"discovers"
+],
+"c": 0,
+"zh": "他很驚訝發現門沒鎖。",
+"why": "to 後面接原形：to discover。",
+"trap": "was 是過去式，但 to 後面仍然原形。"
+},
+{
+"v": "draw",
+"stem": "She has ＿＿ the same tree many times.",
+"o": [
+"drawn",
+"drawing",
+"draw",
+"drew"
+],
+"c": 0,
+"zh": "同一棵樹她已經畫過很多次。",
+"why": "many times 配 has，是現在完成式 has＋p.p.：has drawn。",
+"trap": "draw 的三態是 draw／drew／drawn。"
+},
+{
+"v": "draw",
+"stem": "He ＿＿ a map for us on a napkin.",
+"o": [
+"drew",
+"drawn",
+"draw",
+"draws"
+],
+"c": 0,
+"zh": "他在餐巾紙上幫我們畫了一張地圖。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 drew。",
+"trap": "過去式 drew，過去分詞 drawn，只跟 have 或 be 一起用。"
+},
+{
+"v": "draw",
+"stem": "The little girl is ＿＿ on the wall again.",
+"o": [
+"drawing",
+"drawn",
+"draw",
+"draws"
+],
+"c": 0,
+"zh": "那個小女孩又在牆上畫畫。",
+"why": "again 加上 is，表示正在進行，她自己在畫（主動）。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "draw",
+"stem": "Can you ＿＿ a circle without a compass?",
+"o": [
+"draw",
+"drew",
+"drawn",
+"draws"
+],
+"c": 0,
+"zh": "你可以不用圓規畫一個圓嗎？",
+"why": "Can 是助動詞，後面接原形：can draw。",
+"trap": "疑問句的助動詞後面也是原形。"
+},
+{
+"v": "drop",
+"stem": "Letters are ＿＿ into this box every day.",
+"o": [
+"dropped",
+"dropping",
+"drop",
+"to drop"
+],
+"c": 0,
+"zh": "信每天都投進這個箱子。",
+"why": "信是「被」投的，所以用被動 are＋p.p.：are dropped。",
+"trap": "主詞不會自己做動作時用被動。"
+},
+{
+"v": "drop",
+"stem": "He ＿＿ his glasses and broke them.",
+"o": [
+"dropped",
+"dropping",
+"drop",
+"drops"
+],
+"c": 0,
+"zh": "他把眼鏡掉了，摔破了。",
+"why": "和 broke 並列，都是過去式，所以用 dropped。",
+"trap": "看到並列的 broke 就知道空格也要過去式。"
+},
+{
+"v": "drop",
+"stem": "Do not let the baby ＿＿ the cup.",
+"o": [
+"drop",
+"dropped",
+"dropping",
+"drops"
+],
+"c": 0,
+"zh": "不要讓寶寶把杯子掉下去。",
+"why": "let＋人＋原形：let the baby drop。",
+"trap": "let 後面不加 to，直接原形。"
+},
+{
+"v": "drop",
+"stem": "Leaves are ＿＿ from the trees these days.",
+"o": [
+"dropping",
+"dropped",
+"drop",
+"drops"
+],
+"c": 0,
+"zh": "這幾天葉子一直從樹上掉下來。",
+"why": "these days 加上 are，表示現在這段時間在發生，葉子自己掉。",
+"trap": "are 後面接 V-ing 還是 p.p.，看主詞是不是自己在做。"
+},
+{
+"v": "explain",
+"stem": "The teacher has ＿＿ this rule three times.",
+"o": [
+"explained",
+"explaining",
+"explain",
+"explains"
+],
+"c": 0,
+"zh": "老師已經解釋這個規則三次。",
+"why": "three times 配 has，是現在完成式 has＋p.p.。",
+"trap": "has 後面要用過去分詞。"
+},
+{
+"v": "explain",
+"stem": "Everything is ＿＿ at the back of the book.",
+"o": [
+"explained",
+"explaining",
+"explain",
+"to explain"
+],
+"c": 0,
+"zh": "所有內容在書後面都有解釋。",
+"why": "內容是「被」解釋的，所以用被動 is＋p.p.。",
+"trap": "Everything 當單數用，所以是 is。"
+},
+{
+"v": "explain",
+"stem": "He tried to ＿＿ but nobody listened to him.",
+"o": [
+"explain",
+"explained",
+"explaining",
+"explains"
+],
+"c": 0,
+"zh": "他試著解釋，但沒有人聽他。",
+"why": "try to 後面接原形：to explain。",
+"trap": "tried 是過去式，to 後面不跟著變。"
+},
+{
+"v": "explain",
+"stem": "She spent ten minutes ＿＿ the same point.",
+"o": [
+"explaining",
+"explained",
+"explain",
+"explains"
+],
+"c": 0,
+"zh": "她花了十分鐘解釋同一個點。",
+"why": "spend 時間＋V-ing 是固定用法。",
+"trap": "spent 已經是過去式，空格用 V-ing。"
+},
+{
+"v": "fill",
+"stem": "The bottles are ＿＿ by machine at the factory.",
+"o": [
+"filled",
+"filling",
+"fill",
+"to fill"
+],
+"c": 0,
+"zh": "瓶子在工廠是用機器裝的。",
+"why": "瓶子是「被」裝滿的，所以用被動 are＋p.p.。",
+"trap": "by machine 是動作者，被動句的線索。"
+},
+{
+"v": "fill",
+"stem": "I have ＿＿ in every blank on the form.",
+"o": [
+"filled",
+"filling",
+"fill",
+"fills"
+],
+"c": 0,
+"zh": "表格上每個空格我都填了。",
+"why": "have 後面接過去分詞：have filled。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "fill",
+"stem": "Please ＿＿ the glass with cold water.",
+"o": [
+"fill",
+"filled",
+"filling",
+"fills"
+],
+"c": 0,
+"zh": "請把杯子裝冷水。",
+"why": "祈使句（請某人做某事）用原形開頭：Please fill。",
+"trap": "祈使句沒有主詞，動詞直接用原形。"
+},
+{
+"v": "fill",
+"stem": "He was ＿＿ the tank when the phone rang.",
+"o": [
+"filling",
+"filled",
+"fill",
+"fills"
+],
+"c": 0,
+"zh": "電話響的時候他正在加油。",
+"why": "過去某個時間點正在做，他自己在加（主動），用 was＋V-ing。",
+"trap": "was＋V-ing 是過去進行，不是被動。"
+},
+{
+"v": "fix",
+"stem": "Broken chairs are ＿＿ in the back room.",
+"o": [
+"fixed",
+"fixing",
+"fix",
+"to fix"
+],
+"c": 0,
+"zh": "壞掉的椅子在後面房間修。",
+"why": "椅子是「被」修的，所以用被動 are＋p.p.。",
+"trap": "主詞是被處理的東西時用被動。"
+},
+{
+"v": "fix",
+"stem": "They have ＿＿ the roof twice this year.",
+"o": [
+"fixed",
+"fixing",
+"fix",
+"fixes"
+],
+"c": 0,
+"zh": "今年屋頂他們已經修過兩次。",
+"why": "twice this year 配 have，是現在完成式。",
+"trap": "同一個 fixed，配 are 是被動，配 have 是完成式。"
+},
+{
+"v": "fix",
+"stem": "He promised to ＿＿ my bike this weekend.",
+"o": [
+"fix",
+"fixed",
+"fixing",
+"fixes"
+],
+"c": 0,
+"zh": "他答應這個週末修我的腳踏車。",
+"why": "promise to 後面接原形：to fix。",
+"trap": "promised 是過去式，to 後面不跟著變。"
+},
+{
+"v": "fix",
+"stem": "My father is ＿＿ the kitchen light right now.",
+"o": [
+"fixing",
+"fixed",
+"fix",
+"fixes"
+],
+"c": 0,
+"zh": "我爸爸現在正在修廚房的燈。",
+"why": "right now 表示正在進行，他自己在修（主動）。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "follow",
+"stem": "These rules are ＿＿ by every member here.",
+"o": [
+"followed",
+"following",
+"follow",
+"to follow"
+],
+"c": 0,
+"zh": "這裡每位成員都遵守這些規則。",
+"why": "規則是「被」遵守的，所以用被動 are＋p.p.。",
+"trap": "by every member 是動作者，被動句的線索。"
+},
+{
+"v": "follow",
+"stem": "You should ＿＿ the map a lot more carefully.",
+"o": [
+"follow",
+"followed",
+"following",
+"follows"
+],
+"c": 0,
+"zh": "你應該更仔細照地圖走。",
+"why": "should 是助動詞，後面接原形：should follow。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "follow",
+"stem": "A small dog was ＿＿ us all the way home.",
+"o": [
+"following",
+"followed",
+"follow",
+"follows"
+],
+"c": 0,
+"zh": "一隻小狗一路跟著我們回家。",
+"why": "過去某段時間正在做，狗自己在跟（主動），用 was＋V-ing。",
+"trap": "was 後面主動用 V-ing，被動才用 followed。"
+},
+{
+"v": "follow",
+"stem": "My little sister ＿＿ me everywhere I go.",
+"o": [
+"follows",
+"followed",
+"following",
+"follow"
+],
+"c": 0,
+"zh": "我妹妹不管我去哪都跟著我。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
+"trap": "沒有助動詞時就看主詞。"
+},
+{
+"v": "improve",
+"stem": "Her Chinese has ＿＿ a lot this whole term.",
+"o": [
+"improved",
+"improving",
+"improve",
+"improves"
+],
+"c": 0,
+"zh": "她的中文這學期進步很多。",
+"why": "this term 還沒過完，配 has 是現在完成式。",
+"trap": "has 後面要用過去分詞。"
+},
+{
+"v": "improve",
+"stem": "His grades ＿＿ after he changed his habits.",
+"o": [
+"improved",
+"improving",
+"improve",
+"improves"
+],
+"c": 0,
+"zh": "他改掉習慣之後成績就進步了。",
+"why": "和 changed 一樣是過去的事、沒有助動詞，用過去式。",
+"trap": "grades 是複數，但沒有助動詞時過去式不分單複數。"
+},
+{
+"v": "improve",
+"stem": "She reads every night to ＿＿ her writing.",
+"o": [
+"improve",
+"improved",
+"improving",
+"improves"
+],
+"c": 0,
+"zh": "她每天晚上閱讀，為了讓寫作進步。",
+"why": "to 後面接原形：to improve。",
+"trap": "reads 已經加了 s，to 後面的動詞不跟著變。"
+},
+{
+"v": "improve",
+"stem": "The weather is ＿＿ a little each day.",
+"o": [
+"improving",
+"improved",
+"improve",
+"improves"
+],
+"c": 0,
+"zh": "天氣每天都在好一點。",
+"why": "each day 加上 is，表示正在變化中。",
+"trap": "is 後面接 V-ing 表示進行。"
+},
+{
+"v": "introduce",
+"stem": "The new rule was ＿＿ at the start of term.",
+"o": [
+"introduced",
+"introducing",
+"introduce",
+"to introduce"
+],
+"c": 0,
+"zh": "這項新規定是學期初開始實施的。",
+"why": "規則是「被」introduce 的，而且是過去，所以用 was＋p.p.。",
+"trap": "主詞是被推行的東西，所以是被動。"
+},
+{
+"v": "introduce",
+"stem": "She has ＿＿ me to all of her friends.",
+"o": [
+"introduced",
+"introducing",
+"introduce",
+"introduces"
+],
+"c": 0,
+"zh": "她已經把我介紹給她所有朋友。",
+"why": "has 後面接過去分詞：has introduced。",
+"trap": "同一個 introduced，配 was 是被動，配 has 是完成式。"
+},
+{
+"v": "introduce",
+"stem": "Let me ＿＿ you to my new neighbor.",
+"o": [
+"introduce",
+"introduced",
+"introducing",
+"introduces"
+],
+"c": 0,
+"zh": "讓我把你介紹給我的新鄰居。",
+"why": "let＋人＋原形：let me introduce。",
+"trap": "let 後面不加 to，直接原形。"
+},
+{
+"v": "introduce",
+"stem": "He left without ＿＿ himself to anyone.",
+"o": [
+"introducing",
+"introduced",
+"introduce",
+"introduces"
+],
+"c": 0,
+"zh": "他沒有向任何人自我介紹就走了。",
+"why": "without 是介系詞，後面接動名詞：without introducing。",
+"trap": "介系詞後面一律 V-ing，不能放原形。"
 }
 ]
