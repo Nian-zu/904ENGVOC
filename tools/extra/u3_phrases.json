@@ -8,6 +8,14 @@
   ]
  },
  {
+  "w": "a great deal of",
+  "zh": "大量",
+  "ex": [
+   "The project needed a great deal of time.",
+   "She has a great deal of patience with children."
+  ]
+ },
+ {
   "w": "a number of",
   "zh": "許多",
   "ex": [
@@ -78,6 +86,14 @@
   ]
  },
  {
+  "w": "all along",
+  "zh": "一直",
+  "ex": [
+   "He knew the answer all along.",
+   "The key was in my pocket all along."
+  ]
+ },
+ {
   "w": "all at once",
   "zh": "同時",
   "ex": [
@@ -102,6 +118,14 @@
   ]
  },
  {
+  "w": "apart from",
+  "zh": "除了",
+  "ex": [
+   "Apart from the rain, the trip was perfect.",
+   "Nobody came apart from her two cousins."
+  ]
+ },
+ {
   "w": "around the corner",
   "zh": "在轉角",
   "ex": [
@@ -123,6 +147,14 @@
   "ex": [
    "He practiced daily and as a result he won.",
    "The road was closed and as a result we were late."
+  ]
+ },
+ {
+  "w": "as for",
+  "zh": "至於",
+  "ex": [
+   "As for me, I would rather stay home.",
+   "As for the money, we can talk later."
   ]
  },
  {
@@ -267,6 +299,14 @@
   ]
  },
  {
+  "w": "be concerned about",
+  "zh": "關心",
+  "ex": [
+   "Her teacher is concerned about her grades.",
+   "Many parents are concerned about this change."
+  ]
+ },
+ {
   "w": "be covered with",
   "zh": "覆蓋著",
   "ex": [
@@ -291,10 +331,34 @@
   ]
  },
  {
+  "w": "be eager to",
+  "zh": "渴望",
+  "ex": [
+   "The children were eager to open the box.",
+   "He is eager to try the new game."
+  ]
+ },
+ {
+  "w": "be fed up with",
+  "zh": "受夠了",
+  "ex": [
+   "She is fed up with the noise upstairs.",
+   "They were fed up with waiting in line."
+  ]
+ },
+ {
   "w": "be filled with",
   "zh": "充滿",
   "ex": [
    "The sky was filled with stars."
+  ]
+ },
+ {
+  "w": "be fond of",
+  "zh": "喜愛",
+  "ex": [
+   "My grandmother is fond of old songs.",
+   "He has always been fond of animals."
   ]
  },
  {
@@ -318,6 +382,14 @@
   "ex": [
    "Walking every day is good for your health.",
    "Too much sugar is not good for children."
+  ]
+ },
+ {
+  "w": "be grateful for",
+  "zh": "感激",
+  "ex": [
+   "I am grateful for everything you did.",
+   "She was grateful for the warm welcome."
   ]
  },
  {
@@ -350,6 +422,14 @@
   "ex": [
    "Hurry up or you will be late for class.",
    "He was late for the meeting again this morning."
+  ]
+ },
+ {
+  "w": "be likely to",
+  "zh": "很可能",
+  "ex": [
+   "It is likely to rain this afternoon.",
+   "He is likely to arrive before noon."
   ]
  },
  {
@@ -416,6 +496,22 @@
   ]
  },
  {
+  "w": "be stuck in",
+  "zh": "卡在",
+  "ex": [
+   "We were stuck in traffic for an hour.",
+   "The key is stuck in the old lock."
+  ]
+ },
+ {
+  "w": "be supposed to",
+  "zh": "應該",
+  "ex": [
+   "You are supposed to wear a helmet.",
+   "The bus was supposed to come at eight."
+  ]
+ },
+ {
   "w": "be surprised at",
   "zh": "對……驚訝",
   "ex": [
@@ -437,6 +533,14 @@
   "ex": [
    "This small knife is used for cutting fruit.",
    "The old room was used for storing books."
+  ]
+ },
+ {
+  "w": "be willing to",
+  "zh": "願意",
+  "ex": [
+   "She is willing to help on Saturday.",
+   "Nobody was willing to go in first."
   ]
  },
  {
@@ -468,6 +572,14 @@
   "ex": [
    "She blew out all the candles in one breath.",
    "The wind blew out the small fire."
+  ]
+ },
+ {
+  "w": "break a promise",
+  "zh": "違背承諾",
+  "ex": [
+   "He never breaks a promise to his friends.",
+   "She broke a promise and felt terrible."
   ]
  },
  {
@@ -537,6 +649,22 @@
   "ex": [
    "I found the old photo by accident.",
    "He deleted the whole file by accident."
+  ]
+ },
+ {
+  "w": "by all means",
+  "zh": "當然可以",
+  "ex": [
+   "By all means, take the last piece.",
+   "You may borrow it by all means."
+  ]
+ },
+ {
+  "w": "by far",
+  "zh": "遠遠",
+  "ex": [
+   "This is by far the best cake here.",
+   "He is by far the tallest in class."
   ]
  },
  {
@@ -610,6 +738,14 @@
   ]
  },
  {
+  "w": "catch fire",
+  "zh": "著火",
+  "ex": [
+   "The dry grass caught fire very quickly.",
+   "Be careful or the paper will catch fire."
+  ]
+ },
+ {
   "w": "catch up with",
   "zh": "追上",
   "ex": [
@@ -678,6 +814,14 @@
   ]
  },
  {
+  "w": "come to an end",
+  "zh": "結束",
+  "ex": [
+   "The long meeting finally came to an end.",
+   "All good things come to an end."
+  ]
+ },
+ {
   "w": "come true",
   "zh": "實現",
   "ex": [
@@ -733,6 +877,14 @@
   ]
  },
  {
+  "w": "day after day",
+  "zh": "日復一日",
+  "ex": [
+   "He practiced the same song day after day.",
+   "Day after day she waited for the letter."
+  ]
+ },
+ {
   "w": "deal with",
   "zh": "處理",
   "ex": [
@@ -756,6 +908,14 @@
   ]
  },
  {
+  "w": "do harm to",
+  "zh": "傷害",
+  "ex": [
+   "Too much sun can do harm to your skin.",
+   "Those words did harm to their friendship."
+  ]
+ },
+ {
   "w": "do well in",
   "zh": "表現好",
   "ex": [
@@ -769,6 +929,14 @@
   "ex": [
    "We can do without a car in this city.",
    "He had to do without lunch that day."
+  ]
+ },
+ {
+  "w": "draw attention",
+  "zh": "吸引注意",
+  "ex": [
+   "Her bright red coat drew attention.",
+   "The loud music drew attention from everyone."
   ]
  },
  {
@@ -799,6 +967,14 @@
   "zh": "讓某人下車",
   "ex": [
    "Please drop me off at the bank."
+  ]
+ },
+ {
+  "w": "drop out",
+  "zh": "退出",
+  "ex": [
+   "He dropped out of the race at kilometer five.",
+   "Two members dropped out of the club."
   ]
  },
  {
@@ -900,6 +1076,14 @@
   ]
  },
  {
+  "w": "feel free to",
+  "zh": "隨意",
+  "ex": [
+   "Feel free to ask me any question.",
+   "Please feel free to use the kitchen."
+  ]
+ },
+ {
   "w": "feel like",
   "zh": "想要",
   "ex": [
@@ -963,6 +1147,22 @@
   ]
  },
  {
+  "w": "for good",
+  "zh": "永久",
+  "ex": [
+   "He left the town for good last year.",
+   "The old shop closed for good in May."
+  ]
+ },
+ {
+  "w": "for the first time",
+  "zh": "第一次",
+  "ex": [
+   "She saw snow for the first time.",
+   "He cooked dinner alone for the first time."
+  ]
+ },
+ {
   "w": "from now on",
   "zh": "從現在起",
   "ex": [
@@ -984,6 +1184,14 @@
   "ex": [
    "Did you get back the book you lent him?",
    "She finally got back her lost phone."
+  ]
+ },
+ {
+  "w": "get in touch with",
+  "zh": "聯絡",
+  "ex": [
+   "Please get in touch with me tomorrow.",
+   "She got in touch with her old teacher."
   ]
  },
  {
@@ -1095,6 +1303,14 @@
   ]
  },
  {
+  "w": "go through",
+  "zh": "經歷",
+  "ex": [
+   "They went through a very hard year.",
+   "Nobody should go through that alone."
+  ]
+ },
+ {
   "w": "go wrong",
   "zh": "出錯",
   "ex": [
@@ -1126,6 +1342,14 @@
   ]
  },
  {
+  "w": "hand in hand",
+  "zh": "手牽手",
+  "ex": [
+   "The old couple walked hand in hand.",
+   "The children crossed the street hand in hand."
+  ]
+ },
+ {
   "w": "hand out",
   "zh": "分發",
   "ex": [
@@ -1147,6 +1371,14 @@
   "ex": [
    "She hung up without saying goodbye.",
    "Please do not hang up, I am still talking."
+  ]
+ },
+ {
+  "w": "have an effect on",
+  "zh": "影響",
+  "ex": [
+   "Sleep has an effect on your mood every day.",
+   "The new rule had an effect on everyone."
   ]
  },
  {
@@ -1223,11 +1455,27 @@
   ]
  },
  {
+  "w": "in a row",
+  "zh": "連續",
+  "ex": [
+   "She won three games in a row.",
+   "It rained five days in a row."
+  ]
+ },
+ {
   "w": "in addition",
   "zh": "此外",
   "ex": [
    "In addition, every student needs a name tag.",
    "The room is small, and in addition it is dark."
+  ]
+ },
+ {
+  "w": "in advance",
+  "zh": "事先",
+  "ex": [
+   "Please pay for the ticket in advance.",
+   "He booked the room two weeks in advance."
   ]
  },
  {
@@ -1271,10 +1519,26 @@
   ]
  },
  {
+  "w": "in exchange for",
+  "zh": "交換",
+  "ex": [
+   "He gave her a pen in exchange for help.",
+   "They got food in exchange for work."
+  ]
+ },
+ {
   "w": "in fact",
   "zh": "事實上",
   "ex": [
    "Ian is sad. In fact, he lost his pet."
+  ]
+ },
+ {
+  "w": "in favor of",
+  "zh": "支持",
+  "ex": [
+   "Most of the class was in favor of the plan.",
+   "She spoke in favor of the new rule."
   ]
  },
  {
@@ -1302,6 +1566,14 @@
   ]
  },
  {
+  "w": "in person",
+  "zh": "親自",
+  "ex": [
+   "He came to thank her in person.",
+   "You must sign the form in person."
+  ]
+ },
+ {
   "w": "in public",
   "zh": "公開地",
   "ex": [
@@ -1315,6 +1587,14 @@
   "ex": [
    "In short, the plan will not work.",
    "In short, we need more time and money."
+  ]
+ },
+ {
+  "w": "in spite of",
+  "zh": "儘管",
+  "ex": [
+   "In spite of the rain, they kept walking.",
+   "She smiled in spite of the bad news."
   ]
  },
  {
@@ -1354,6 +1634,14 @@
   "ex": [
    "Could you keep an eye on my bag?",
    "He kept an eye on the pot while it boiled."
+  ]
+ },
+ {
+  "w": "keep in touch",
+  "zh": "保持聯絡",
+  "ex": [
+   "Let us keep in touch after graduation.",
+   "They kept in touch for twenty years."
   ]
  },
  {
@@ -1483,11 +1771,27 @@
   ]
  },
  {
+  "w": "lose heart",
+  "zh": "失去信心",
+  "ex": [
+   "Do not lose heart after one small failure.",
+   "He lost heart when nobody answered."
+  ]
+ },
+ {
   "w": "make a decision",
   "zh": "做決定",
   "ex": [
    "You have to make a decision before Friday.",
    "She made a decision to study harder."
+  ]
+ },
+ {
+  "w": "make a living",
+  "zh": "謀生",
+  "ex": [
+   "He makes a living by repairing bicycles.",
+   "It is hard to make a living here."
   ]
  },
  {
@@ -1546,11 +1850,27 @@
   ]
  },
  {
+  "w": "more or less",
+  "zh": "差不多",
+  "ex": [
+   "The work is more or less finished.",
+   "They are more or less the same height."
+  ]
+ },
+ {
   "w": "most of",
   "zh": "大部分",
   "ex": [
    "Most of the class passed the first test.",
    "He spent most of his money on books."
+  ]
+ },
+ {
+  "w": "no doubt",
+  "zh": "毫無疑問",
+  "ex": [
+   "No doubt she will win the contest.",
+   "He is no doubt the best player here."
   ]
  },
  {
