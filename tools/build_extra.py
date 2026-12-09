@@ -49,6 +49,11 @@ IRR = {
     'rise': ['rose', 'risen'], 'sell': ['sold'], 'send': ['sent'], 'sing': ['sang', 'sung'], 'sleep': ['slept'],
     'smell': ['smelt'], 'spell': ['spelt'], 'spend': ['spent'], 'steal': ['stole', 'stolen'], 'sweep': ['swept'],
     'swim': ['swam', 'swum'], 'teach': ['taught'], 'understand': ['understood'], 'win': ['won'],
+    # 這幾個不一定在每日 5 字清單裡，但常出現在例句和片語的第一個字（think of、see off…），
+    # 漏掉會讓 phrase_span 在 She thought of… 這種句子裡找不到片語。
+    'think': ['thought'], 'say': ['said'], 'see': ['saw', 'seen'], 'know': ['knew', 'known'],
+    'drink': ['drank', 'drunk'], 'speak': ['spoke', 'spoken'], 'meet': ['met'], 'buy': ['bought'],
+    'seek': ['sought'], 'shoot': ['shot'], 'stick': ['stuck'], 'strike': ['struck'],
 }
 # lie 的過去式 lay 故意不收：lay 本身是另一個動詞（放置／產卵），兩邊混在一起會讓
 # word_re('lie') 去匹配 lay 的句子。lain 夠用了。

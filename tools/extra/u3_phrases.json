@@ -14,11 +14,51 @@
   ]
  },
  {
+  "w": "agree with",
+  "zh": "同意",
+  "ex": [
+   "I agree with you about the new plan.",
+   "My parents do not agree with each other often."
+  ]
+ },
+ {
+  "w": "all of a sudden",
+  "zh": "突然",
+  "ex": [
+   "All of a sudden the lights went out.",
+   "The dog started barking all of a sudden."
+  ]
+ },
+ {
   "w": "arrive at / in",
   "zh": "抵達",
   "ex": [
    "We arrived at the party on time.",
    "What time will the plane arrive in Taiwan?"
+  ]
+ },
+ {
+  "w": "as soon as",
+  "zh": "一……就",
+  "ex": [
+   "Call me as soon as you get home.",
+   "As soon as the bell rang, everyone stood up."
+  ]
+ },
+ {
+  "w": "ask for",
+  "zh": "要求",
+  "ex": [
+   "She asked for more time to finish the report.",
+   "Do not be shy to ask for help."
+  ]
+ },
+ {
+  "w": "at first",
+  "zh": "起初",
+  "ex": [
+   "At first I did not like this song.",
+   "The work was hard at first but got easier."
   ]
  },
  {
@@ -43,6 +83,14 @@
   ]
  },
  {
+  "w": "be about to",
+  "zh": "正要",
+  "ex": [
+   "We were about to leave when it started raining.",
+   "She is about to give her speech now."
+  ]
+ },
+ {
   "w": "be filled with",
   "zh": "充滿",
   "ex": [
@@ -57,10 +105,58 @@
   ]
  },
  {
+  "w": "be good at",
+  "zh": "擅長",
+  "ex": [
+   "My brother is good at fixing old bicycles.",
+   "She was good at math even in elementary school."
+  ]
+ },
+ {
+  "w": "be interested in",
+  "zh": "對……有興趣",
+  "ex": [
+   "He is interested in learning Japanese this year.",
+   "Not many students are interested in this topic."
+  ]
+ },
+ {
+  "w": "be late for",
+  "zh": "遲到",
+  "ex": [
+   "Hurry up or you will be late for class.",
+   "He was late for the meeting again this morning."
+  ]
+ },
+ {
+  "w": "be made of",
+  "zh": "由……製成",
+  "ex": [
+   "This old table is made of dark wood.",
+   "The bags were made of paper, not plastic."
+  ]
+ },
+ {
   "w": "be proud of",
   "zh": "以……為榮",
   "ex": [
    "Peter was proud of himself for not giving up."
+  ]
+ },
+ {
+  "w": "be similar to",
+  "zh": "跟……相似",
+  "ex": [
+   "Your idea is similar to mine in many ways.",
+   "Spanish is similar to Italian in some ways."
+  ]
+ },
+ {
+  "w": "be tired of",
+  "zh": "厭倦",
+  "ex": [
+   "I am tired of eating the same lunch.",
+   "They were tired of waiting and went home."
   ]
  },
  {
@@ -85,6 +181,14 @@
   ]
  },
  {
+  "w": "bring up",
+  "zh": "養育",
+  "ex": [
+   "Her grandmother brought up five children alone.",
+   "He was brought up in a small fishing village."
+  ]
+ },
+ {
   "w": "burn down",
   "zh": "燒掉",
   "ex": [
@@ -99,10 +203,42 @@
   ]
  },
  {
+  "w": "call off",
+  "zh": "取消",
+  "ex": [
+   "The school called off the sports day because of rain.",
+   "They had to call off the trip at the last minute."
+  ]
+ },
+ {
+  "w": "care about",
+  "zh": "在乎",
+  "ex": [
+   "She really cares about her students feelings.",
+   "He does not care about money at all."
+  ]
+ },
+ {
+  "w": "carry on",
+  "zh": "繼續",
+  "ex": [
+   "Please carry on with your work and ignore me.",
+   "They carried on talking long after midnight."
+  ]
+ },
+ {
   "w": "catch a cold",
   "zh": "感冒",
   "ex": [
    "I caught a cold, so I didn't go to school today."
+  ]
+ },
+ {
+  "w": "check in",
+  "zh": "（飯店）登記住宿；（機場）報到",
+  "ex": [
+   "The Lin family checked in at the hotel this afternoon.",
+   "Check in two hours before the flight."
   ]
  },
  {
@@ -120,14 +256,6 @@
   ]
  },
  {
-  "w": "check in",
-  "zh": "（飯店）登記住宿；（機場）報到",
-  "ex": [
-   "The Lin family checked in at the hotel this afternoon.",
-   "Check in two hours before the flight."
-  ]
- },
- {
   "w": "cheer for",
   "zh": "為……加油",
   "ex": [
@@ -142,10 +270,34 @@
   ]
  },
  {
+  "w": "come true",
+  "zh": "實現",
+  "ex": [
+   "Her dream of becoming a nurse came true.",
+   "Not every wish will come true in one year."
+  ]
+ },
+ {
   "w": "cool down",
   "zh": "冷靜；冷卻",
   "ex": [
    "The air has cooled down a little now."
+  ]
+ },
+ {
+  "w": "count on",
+  "zh": "依賴",
+  "ex": [
+   "You can always count on your best friend.",
+   "We cannot count on good weather this weekend."
+  ]
+ },
+ {
+  "w": "cut down",
+  "zh": "砍倒",
+  "ex": [
+   "They cut down the old tree last week.",
+   "Please do not cut down these young trees."
   ]
  },
  {
@@ -185,16 +337,16 @@
  },
  {
   "w": "fall down",
-  "zh": "（建築物）倒塌",
+  "zh": "倒下；倒地",
   "ex": [
-   "Many buildings in the old part of the city are falling down."
+   "The kid fell down and hurt his knee."
   ]
  },
  {
   "w": "fall down",
-  "zh": "倒下；倒地",
+  "zh": "（建築物）倒塌",
   "ex": [
-   "The kid fell down and hurt his knee."
+   "Many buildings in the old part of the city are falling down."
   ]
  },
  {
@@ -212,6 +364,22 @@
   ]
  },
  {
+  "w": "figure out",
+  "zh": "想出",
+  "ex": [
+   "I cannot figure out how this machine works.",
+   "She figured out the answer in two minutes."
+  ]
+ },
+ {
+  "w": "fill in",
+  "zh": "填寫",
+  "ex": [
+   "Please fill in this form before you leave.",
+   "He filled in his name and address carefully."
+  ]
+ },
+ {
   "w": "find out",
   "zh": "找出",
   "ex": [
@@ -219,10 +387,42 @@
   ]
  },
  {
+  "w": "get along with",
+  "zh": "和睦相處",
+  "ex": [
+   "She gets along with everyone in her class.",
+   "The two brothers do not get along with each other."
+  ]
+ },
+ {
   "w": "get on / off",
   "zh": "上車",
   "ex": [
    "We got on the wrong bus."
+  ]
+ },
+ {
+  "w": "get over",
+  "zh": "克服",
+  "ex": [
+   "It took him a year to get over the loss.",
+   "She finally got over her fear of water."
+  ]
+ },
+ {
+  "w": "get rid of",
+  "zh": "擺脫",
+  "ex": [
+   "We need to get rid of all this old furniture.",
+   "He wants to get rid of his bad habits."
+  ]
+ },
+ {
+  "w": "give back",
+  "zh": "歸還",
+  "ex": [
+   "Please give back the dictionary when you finish.",
+   "She gave back the money she had borrowed."
   ]
  },
  {
@@ -247,10 +447,34 @@
   ]
  },
  {
+  "w": "go over",
+  "zh": "複習",
+  "ex": [
+   "Let us go over the first chapter once more.",
+   "He goes over his notes every evening."
+  ]
+ },
+ {
+  "w": "grow up",
+  "zh": "長大",
+  "ex": [
+   "I grew up in a town near the sea.",
+   "What do you want to be when you grow up?"
+  ]
+ },
+ {
   "w": "hand in",
   "zh": "繳交",
   "ex": [
    "Ed didn't hand in his math workbook because he forgot to bring it to school."
+  ]
+ },
+ {
+  "w": "hang out",
+  "zh": "閒晃",
+  "ex": [
+   "They hang out at the basketball court after school.",
+   "We hung out together the whole afternoon."
   ]
  },
  {
@@ -283,16 +507,16 @@
  },
  {
   "w": "hold on",
-  "zh": "等一下",
+  "zh": "堅持；繼續",
   "ex": [
-   "Hold on a minute! Isn't your bike over there?"
+   "We just had to hold on until help arrived."
   ]
  },
  {
   "w": "hold on",
-  "zh": "堅持；繼續",
+  "zh": "等一下",
   "ex": [
-   "We just had to hold on until help arrived."
+   "Hold on a minute! Isn't your bike over there?"
   ]
  },
  {
@@ -303,6 +527,22 @@
   ]
  },
  {
+  "w": "in a hurry",
+  "zh": "匆忙",
+  "ex": [
+   "She left the house in a hurry this morning.",
+   "Do not eat in a hurry, it is bad for you."
+  ]
+ },
+ {
+  "w": "in charge of",
+  "zh": "負責",
+  "ex": [
+   "Who is in charge of the school library?",
+   "She was in charge of the whole project."
+  ]
+ },
+ {
   "w": "in fact",
   "zh": "事實上",
   "ex": [
@@ -310,10 +550,26 @@
   ]
  },
  {
+  "w": "in order to",
+  "zh": "為了",
+  "ex": [
+   "He woke up early in order to catch the train.",
+   "We saved money in order to buy a bigger house."
+  ]
+ },
+ {
   "w": "in the end",
   "zh": "最後",
   "ex": [
    "I hope everything will go well in the end."
+  ]
+ },
+ {
+  "w": "keep up with",
+  "zh": "趕上",
+  "ex": [
+   "He runs fast to keep up with his older brother.",
+   "She cannot keep up with the class this term."
   ]
  },
  {
@@ -373,6 +629,14 @@
   ]
  },
  {
+  "w": "look forward to",
+  "zh": "期待",
+  "ex": [
+   "I look forward to seeing you again soon.",
+   "They are looking forward to the summer holiday."
+  ]
+ },
+ {
   "w": "look out",
   "zh": "小心；留意",
   "ex": [
@@ -387,6 +651,14 @@
   ]
  },
  {
+  "w": "make sure",
+  "zh": "確定",
+  "ex": [
+   "Make sure the door is locked before you sleep.",
+   "She made sure everyone had a seat."
+  ]
+ },
+ {
   "w": "make up one’s mind",
   "zh": "下定決心",
   "ex": [
@@ -394,10 +666,26 @@
   ]
  },
  {
+  "w": "no longer",
+  "zh": "不再",
+  "ex": [
+   "He no longer lives in this neighborhood.",
+   "The old shop is no longer open on Sundays."
+  ]
+ },
+ {
   "w": "on foot",
   "zh": "走路；步行",
   "ex": [
    "Steve goes to school on foot every day."
+  ]
+ },
+ {
+  "w": "on purpose",
+  "zh": "故意",
+  "ex": [
+   "I did not break it on purpose.",
+   "He stepped on my foot on purpose."
   ]
  },
  {
@@ -444,13 +732,6 @@
  },
  {
   "w": "pick up",
-  "zh": "撿起",
-  "ex": [
-   "Please pick up the trash before you leave the classroom."
-  ]
- },
- {
-  "w": "pick up",
   "zh": "接送（某人）",
   "ex": [
    "My mother picks my brother up after school every day."
@@ -461,6 +742,13 @@
   "zh": "接電話",
   "ex": [
    "I tried his home number, but he didn't pick up."
+  ]
+ },
+ {
+  "w": "pick up",
+  "zh": "撿起",
+  "ex": [
+   "Please pick up the trash before you leave the classroom."
   ]
  },
  {
@@ -479,16 +767,16 @@
  },
  {
   "w": "put on",
-  "zh": "穿上",
+  "zh": "增加（體重）",
   "ex": [
-   "Put on your coat. It's cold outside."
+   "I put on a lot of weight during the summer vacation."
   ]
  },
  {
   "w": "put on",
-  "zh": "增加（體重）",
+  "zh": "穿上",
   "ex": [
-   "I put on a lot of weight during the summer vacation."
+   "Put on your coat. It's cold outside."
   ]
  },
  {
@@ -506,6 +794,14 @@
   ]
  },
  {
+  "w": "run into",
+  "zh": "偶然遇到",
+  "ex": [
+   "I ran into my old teacher at the market.",
+   "She runs into him on the bus sometimes."
+  ]
+ },
+ {
   "w": "run out",
   "zh": "用完",
   "ex": [
@@ -514,16 +810,16 @@
  },
  {
   "w": "set up",
-  "zh": "設立",
+  "zh": "搭（帳篷）",
   "ex": [
-   "They set up signs on the road."
+   "The view here is nice. Let's set up camp here."
   ]
  },
  {
   "w": "set up",
-  "zh": "搭（帳篷）",
+  "zh": "設立",
   "ex": [
-   "The view here is nice. Let's set up camp here."
+   "They set up signs on the road."
   ]
  },
  {
@@ -569,6 +865,13 @@
   ]
  },
  {
+  "w": "take a picture / photo",
+  "zh": "拍照",
+  "ex": [
+   "We took a picture of the children on their new bicycles."
+  ]
+ },
+ {
   "w": "take action",
   "zh": "採取行動",
   "ex": [
@@ -604,10 +907,11 @@
   ]
  },
  {
-  "w": "take a picture / photo",
-  "zh": "拍照",
+  "w": "take part in",
+  "zh": "參加",
   "ex": [
-   "We took a picture of the children on their new bicycles."
+   "Every student must take part in the contest.",
+   "He took part in three races that day."
   ]
  },
  {
@@ -615,6 +919,14 @@
   "zh": "舉行；發生",
   "ex": [
    "When will the basketball game take place?"
+  ]
+ },
+ {
+  "w": "think of",
+  "zh": "想到",
+  "ex": [
+   "I cannot think of a better answer right now.",
+   "She thought of her mother when she saw the flowers."
   ]
  },
  {
@@ -699,6 +1011,14 @@
   "zh": "喚醒；醒來",
   "ex": [
    "I woke up late this morning."
+  ]
+ },
+ {
+  "w": "wash up",
+  "zh": "洗碗",
+  "ex": [
+   "He washes up after dinner every single night.",
+   "Please wash up before you watch television."
   ]
  },
  {
