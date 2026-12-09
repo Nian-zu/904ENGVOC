@@ -1,0 +1,1042 @@
+[
+ {
+  "w": "wait",
+  "stem": "She waited ＿＿ the bus for twenty minutes.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她等公車等了二十分鐘。",
+  "why": "wait for＝等待。wait 後面一定要加 for 才能接等的對象。"
+ },
+ {
+  "w": "look",
+  "stem": "He is looking ＿＿ his missing keys.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "他正在找他不見的鑰匙。",
+  "why": "look for＝尋找。look at 是「看」，look after 是「照顧」，意思完全不同。"
+ },
+ {
+  "w": "ask",
+  "stem": "She asked ＿＿ a glass of cold water.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她要了一杯冷水。",
+  "why": "ask for＝要求、索取。少了 for 就變成「問一杯水」。"
+ },
+ {
+  "w": "thank",
+  "stem": "Thank you ＿＿ helping me yesterday.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "謝謝你昨天幫我。",
+  "why": "thank somebody for something＝為某件事謝謝某人。"
+ },
+ {
+  "w": "pay",
+  "stem": "I paid thirty dollars ＿＿ this notebook.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "我花三十元買這本筆記本。",
+  "why": "pay for＝為某樣東西付錢。pay 後面直接接錢，接「東西」要加 for。"
+ },
+ {
+  "w": "late",
+  "stem": "He was late ＿＿ school again this morning.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "他今天早上上學又遲到了。",
+  "why": "be late for＝遲到。遲到的對象前面要加 for。"
+ },
+ {
+  "w": "ready",
+  "stem": "Are you ready ＿＿ the test tomorrow?",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "你準備好明天的考試了嗎？",
+  "why": "be ready for＝為某事準備好。"
+ },
+ {
+  "w": "known",
+  "stem": "This town is known ＿＿ its night market.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "這個小鎮以夜市聞名。",
+  "why": "be known for＝以……聞名。be known as 是「被稱為」，意思不同。"
+ },
+ {
+  "w": "listen",
+  "stem": "Please listen ＿＿ me very carefully.",
+  "o": [
+   "to",
+   "for",
+   "at",
+   "with"
+  ],
+  "c": 0,
+  "zh": "請很仔細地聽我說。",
+  "why": "listen to＝聽。listen 後面一定要加 to 才能接聽的對象。"
+ },
+ {
+  "w": "belong",
+  "stem": "This umbrella belongs ＿＿ my sister.",
+  "o": [
+   "to",
+   "for",
+   "at",
+   "with"
+  ],
+  "c": 0,
+  "zh": "這把傘是我姊姊的。",
+  "why": "belong to＝屬於。belong 後面固定接 to。"
+ },
+ {
+  "w": "happen",
+  "stem": "What happened ＿＿ your bike yesterday?",
+  "o": [
+   "to",
+   "for",
+   "at",
+   "with"
+  ],
+  "c": 0,
+  "zh": "你的腳踏車昨天怎麼了？",
+  "why": "happen to＝發生在……身上。"
+ },
+ {
+  "w": "invite",
+  "stem": "They invited us ＿＿ their wedding.",
+  "o": [
+   "to",
+   "for",
+   "at",
+   "with"
+  ],
+  "c": 0,
+  "zh": "他們邀請我們參加他們的婚禮。",
+  "why": "invite somebody to＋場合＝邀請某人參加。"
+ },
+ {
+  "w": "similar",
+  "stem": "Your answer is similar ＿＿ mine.",
+  "o": [
+   "to",
+   "for",
+   "at",
+   "with"
+  ],
+  "c": 0,
+  "zh": "你的答案跟我的相似。",
+  "why": "be similar to＝跟……相似。這裡不是 with。"
+ },
+ {
+  "w": "kind",
+  "stem": "She is always kind ＿＿ younger students.",
+  "o": [
+   "to",
+   "for",
+   "at",
+   "with"
+  ],
+  "c": 0,
+  "zh": "她對學弟妹總是很友善。",
+  "why": "be kind to＝對……友善。對象前面用 to。"
+ },
+ {
+  "w": "good",
+  "stem": "My brother is good ＿＿ fixing bicycles.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "c": 0,
+  "zh": "我哥哥擅長修腳踏車。",
+  "why": "be good at＝擅長。be good for 是「對……有益」，意思不同。"
+ },
+ {
+  "w": "laugh",
+  "stem": "Do not laugh ＿＿ other people when they fall.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "c": 0,
+  "zh": "別人跌倒時不要笑他們。",
+  "why": "laugh at＝嘲笑。laugh 後面要加 at 才能接嘲笑的對象。"
+ },
+ {
+  "w": "look",
+  "stem": "Look ＿＿ the board and read it with me.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "c": 0,
+  "zh": "看黑板，跟我一起念。",
+  "why": "look at＝看。look for 是「尋找」，look after 是「照顧」。"
+ },
+ {
+  "w": "surprised",
+  "stem": "We were surprised ＿＿ the sudden news.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "c": 0,
+  "zh": "我們對這個突然的消息感到驚訝。",
+  "why": "be surprised at＝對……感到驚訝。"
+ },
+ {
+  "w": "arrive",
+  "stem": "They arrived ＿＿ the station around six.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "c": 0,
+  "zh": "他們六點左右到達車站。",
+  "why": "arrive at＋小地點（車站、機場）；arrive in＋大地點（城市、國家）。"
+ },
+ {
+  "w": "afraid",
+  "stem": "My little sister is afraid ＿＿ the dark.",
+  "o": [
+   "of",
+   "for",
+   "from",
+   "with"
+  ],
+  "c": 0,
+  "zh": "我妹妹怕黑。",
+  "why": "be afraid of＝害怕。害怕的對象前面用 of。"
+ },
+ {
+  "w": "full",
+  "stem": "The old box was full ＿＿ family photos.",
+  "o": [
+   "of",
+   "for",
+   "from",
+   "with"
+  ],
+  "c": 0,
+  "zh": "那個舊箱子裝滿家庭照片。",
+  "why": "be full of＝充滿。這裡不是 with。"
+ },
+ {
+  "w": "proud",
+  "stem": "Her parents are very proud ＿＿ her.",
+  "o": [
+   "of",
+   "for",
+   "from",
+   "with"
+  ],
+  "c": 0,
+  "zh": "她的父母很為她驕傲。",
+  "why": "be proud of＝以……為榮。"
+ },
+ {
+  "w": "think",
+  "stem": "What do you think ＿＿ this new plan?",
+  "o": [
+   "of",
+   "about",
+   "for",
+   "in"
+  ],
+  "c": 0,
+  "zh": "你覺得這個新計畫怎麼樣？",
+  "why": "What do you think of＝你覺得……怎麼樣。這是固定問法。"
+ },
+ {
+  "w": "kind",
+  "stem": "What kind ＿＿ music do you usually like?",
+  "o": [
+   "of",
+   "for",
+   "from",
+   "with"
+  ],
+  "c": 0,
+  "zh": "你通常喜歡哪種音樂？",
+  "why": "kind of＝種類。what kind of 是固定用法。"
+ },
+ {
+  "w": "because",
+  "stem": "We stayed home because ＿＿ the heavy rain.",
+  "o": [
+   "of",
+   "for",
+   "from",
+   "with"
+  ],
+  "c": 0,
+  "zh": "我們因為大雨留在家裡。",
+  "why": "because of＋名詞；because＋句子。後面是名詞就要加 of。"
+ },
+ {
+  "w": "depend",
+  "stem": "Our trip depends ＿＿ the weather this weekend.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "我們的旅行取決於這週末的天氣。",
+  "why": "depend on＝取決於、依賴。"
+ },
+ {
+  "w": "foot",
+  "stem": "She goes to school ＿＿ foot every day.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "她每天走路上學。",
+  "why": "on foot＝走路。交通工具用 by，走路用 on foot。"
+ },
+ {
+  "w": "time",
+  "stem": "The train left ＿＿ time this morning.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "火車今天早上準時開走。",
+  "why": "on time＝準時。in time 是「及時」，意思不同。"
+ },
+ {
+  "w": "put",
+  "stem": "Please put ＿＿ your jacket before going out.",
+  "o": [
+   "on",
+   "in",
+   "up",
+   "off"
+  ],
+  "c": 0,
+  "zh": "出門前請穿上外套。",
+  "why": "put on＝穿上。put off 是「延後」，意思完全不同。"
+ },
+ {
+  "w": "turn",
+  "stem": "Could you turn ＿＿ the light, please?",
+  "o": [
+   "on",
+   "up",
+   "in",
+   "at"
+  ],
+  "c": 0,
+  "zh": "可以請你開燈嗎？",
+  "why": "turn on＝打開（電器）。turn off 是關掉。"
+ },
+ {
+  "w": "interested",
+  "stem": "He is interested ＿＿ learning Japanese.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "他對學日文有興趣。",
+  "why": "be interested in＝對……有興趣。in 後面接名詞或動名詞。"
+ },
+ {
+  "w": "live",
+  "stem": "My grandparents live ＿＿ a small mountain village.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "我的祖父母住在一個小山村。",
+  "why": "live in＋地方。"
+ },
+ {
+  "w": "hurry",
+  "stem": "She left the house ＿＿ a hurry this morning.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "她今天早上匆忙離開家。",
+  "why": "in a hurry＝匆忙。"
+ },
+ {
+  "w": "believe",
+  "stem": "Many people believe ＿＿ working hard every day.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "很多人相信每天努力這件事。",
+  "why": "believe in＝相信（某個做法或價值）。"
+ },
+ {
+  "w": "part",
+  "stem": "Everyone must take part ＿＿ the class contest.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "每個人都必須參加班際比賽。",
+  "why": "take part in＝參加。這裡不是 at 也不是 on。"
+ },
+ {
+  "w": "agree",
+  "stem": "I agree ＿＿ you about this whole problem.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "關於這整個問題我同意你。",
+  "why": "agree with＋人＝同意某人。"
+ },
+ {
+  "w": "help",
+  "stem": "Could you help me ＿＿ my math homework?",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "可以幫我數學作業嗎？",
+  "why": "help somebody with something＝幫某人做某事。"
+ },
+ {
+  "w": "busy",
+  "stem": "My mother is busy ＿＿ her new job.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "我媽媽忙於她的新工作。",
+  "why": "be busy with＋名詞＝忙於某事。"
+ },
+ {
+  "w": "fill",
+  "stem": "He filled the glass ＿＿ cold water.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "他把杯子裝滿冷水。",
+  "why": "fill something with＝用……裝滿。be full of 用 of，fill 用 with。"
+ },
+ {
+  "w": "cover",
+  "stem": "The floor was covered ＿＿ fallen leaves.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "地板上覆蓋著落葉。",
+  "why": "be covered with＝覆蓋著。"
+ },
+ {
+  "w": "share",
+  "stem": "She shared her umbrella ＿＿ a classmate.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "她和一個同學共用雨傘。",
+  "why": "share something with somebody＝和某人共用。"
+ },
+ {
+  "w": "different",
+  "stem": "My answer is quite different ＿＿ yours.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "for"
+  ],
+  "c": 0,
+  "zh": "我的答案跟你的相當不同。",
+  "why": "be different from＝不同於。這裡不是 with。"
+ },
+ {
+  "w": "borrow",
+  "stem": "He borrowed this thick book ＿＿ the library.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "for"
+  ],
+  "c": 0,
+  "zh": "他從圖書館借了這本厚書。",
+  "why": "borrow something from＝從……借來。lend 才是借給別人。"
+ },
+ {
+  "w": "hear",
+  "stem": "I heard ＿＿ my cousin last week.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "for"
+  ],
+  "c": 0,
+  "zh": "我上星期收到表哥的消息。",
+  "why": "hear from＝收到某人的消息。hear of 是「聽說過」。"
+ },
+ {
+  "w": "stop",
+  "stem": "The heavy rain stopped us ＿＿ going out.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "for"
+  ],
+  "c": 0,
+  "zh": "大雨使我們沒辦法出去。",
+  "why": "stop somebody from＋V-ing＝阻止某人做某事。"
+ },
+ {
+  "w": "worry",
+  "stem": "Do not worry ＿＿ the test too much.",
+  "o": [
+   "about",
+   "for",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "不要太擔心考試。",
+  "why": "worry about＝擔心。"
+ },
+ {
+  "w": "talk",
+  "stem": "They talked ＿＿ the movie all evening.",
+  "o": [
+   "about",
+   "for",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "他們整晚都在談那部電影。",
+  "why": "talk about＝談論某件事。talk to 是「跟某人說話」。"
+ },
+ {
+  "w": "think",
+  "stem": "She thought ＿＿ it for a very long time.",
+  "o": [
+   "about",
+   "for",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她想了很久。",
+  "why": "think about＝思考、考慮。"
+ },
+ {
+  "w": "care",
+  "stem": "He does not care ＿＿ money at all.",
+  "o": [
+   "about",
+   "for",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "他完全不在乎錢。",
+  "why": "care about＝在乎。"
+ },
+ {
+  "w": "bus",
+  "stem": "We went to Tainan ＿＿ bus last Sunday.",
+  "o": [
+   "by",
+   "with",
+   "on",
+   "in"
+  ],
+  "c": 0,
+  "zh": "我們上星期天搭公車去台南。",
+  "why": "by＋交通工具＝搭……。走路才用 on foot。"
+ },
+ {
+  "w": "write",
+  "stem": "This book was written ＿＿ a young writer.",
+  "o": [
+   "by",
+   "with",
+   "on",
+   "in"
+  ],
+  "c": 0,
+  "zh": "這本書是一位年輕作家寫的。",
+  "why": "被動語態用 by 帶出動作者。"
+ },
+ {
+  "w": "hand",
+  "stem": "These paper bags are all made ＿＿ hand.",
+  "o": [
+   "by",
+   "with",
+   "on",
+   "in"
+  ],
+  "c": 0,
+  "zh": "這些紙袋都是手工做的。",
+  "why": "by hand＝用手工。be made of 是「由……材質製成」。"
+ },
+ {
+  "w": "mistake",
+  "stem": "She took my umbrella ＿＿ mistake.",
+  "o": [
+   "by",
+   "with",
+   "on",
+   "in"
+  ],
+  "c": 0,
+  "zh": "她弄錯拿了我的傘。",
+  "why": "by mistake＝弄錯、不小心。"
+ },
+ {
+  "w": "look",
+  "stem": "Could you look ＿＿ my dog this weekend?",
+  "o": [
+   "after",
+   "for",
+   "at",
+   "up"
+  ],
+  "c": 0,
+  "zh": "這個週末可以幫我照顧我的狗嗎？",
+  "why": "look after＝照顧。look for 是尋找，look at 是看。"
+ },
+ {
+  "w": "take",
+  "stem": "He takes ＿＿ his father in many ways.",
+  "o": [
+   "after",
+   "off",
+   "up",
+   "over"
+  ],
+  "c": 0,
+  "zh": "他在很多方面像他爸爸。",
+  "why": "take after＝像（長輩）。take off 是脫下或起飛。"
+ },
+ {
+  "w": "give",
+  "stem": "Do not give ＿＿ so easily.",
+  "o": [
+   "up",
+   "on",
+   "out",
+   "off"
+  ],
+  "c": 0,
+  "zh": "不要這麼容易放棄。",
+  "why": "give up＝放棄。"
+ },
+ {
+  "w": "wake",
+  "stem": "Please wake me ＿＿ at seven tomorrow.",
+  "o": [
+   "up",
+   "on",
+   "out",
+   "off"
+  ],
+  "c": 0,
+  "zh": "明天請七點叫我起來。",
+  "why": "wake up＝叫醒、醒來。"
+ },
+ {
+  "w": "pick",
+  "stem": "The school bus picks us ＿＿ at the corner.",
+  "o": [
+   "up",
+   "on",
+   "out",
+   "off"
+  ],
+  "c": 0,
+  "zh": "校車在轉角接我們。",
+  "why": "pick up＝接送、撿起。"
+ },
+ {
+  "w": "grow",
+  "stem": "She grew ＿＿ on a farm in Yilan.",
+  "o": [
+   "up",
+   "on",
+   "out",
+   "off"
+  ],
+  "c": 0,
+  "zh": "她在宜蘭的一個農場長大。",
+  "why": "grow up＝長大。"
+ },
+ {
+  "w": "take",
+  "stem": "Please take ＿＿ your shoes at the door.",
+  "o": [
+   "off",
+   "out",
+   "down",
+   "away"
+  ],
+  "c": 0,
+  "zh": "請在門口脫鞋。",
+  "why": "take off＝脫下。take on、take out 都不是這個意思。"
+ },
+ {
+  "w": "turn",
+  "stem": "Remember to turn ＿＿ the fan when you leave.",
+  "o": [
+   "off",
+   "out",
+   "down",
+   "away"
+  ],
+  "c": 0,
+  "zh": "離開時記得關電風扇。",
+  "why": "turn off＝關掉（電器）。turn on 是打開。"
+ },
+ {
+  "w": "get",
+  "stem": "We got ＿＿ the bus at the last stop.",
+  "o": [
+   "off",
+   "out",
+   "down",
+   "away"
+  ],
+  "c": 0,
+  "zh": "我們在最後一站下公車。",
+  "why": "get off＝下（公車、火車）。get on 是上車。"
+ },
+ {
+  "w": "find",
+  "stem": "I want to find ＿＿ who sent this letter.",
+  "o": [
+   "out",
+   "off",
+   "up",
+   "away"
+  ],
+  "c": 0,
+  "zh": "我想查出這封信是誰寄的。",
+  "why": "find out＝查出、發現。"
+ },
+ {
+  "w": "go",
+  "stem": "They went ＿＿ for dinner last night.",
+  "o": [
+   "out",
+   "off",
+   "up",
+   "away"
+  ],
+  "c": 0,
+  "zh": "他們昨晚出去吃晚餐。",
+  "why": "go out＝外出。"
+ },
+ {
+  "w": "run",
+  "stem": "We ran ＿＿ of milk this morning.",
+  "o": [
+   "out",
+   "off",
+   "up",
+   "away"
+  ],
+  "c": 0,
+  "zh": "我們今天早上牛奶用完了。",
+  "why": "run out of＝用完。"
+ },
+ {
+  "w": "get",
+  "stem": "She got ＿＿ the car and drove away.",
+  "o": [
+   "into",
+   "in",
+   "to",
+   "onto"
+  ],
+  "c": 0,
+  "zh": "她上車然後開走了。",
+  "why": "get into＋車子（轎車）；get on 用在公車、火車。"
+ },
+ {
+  "w": "run",
+  "stem": "He ran ＿＿ an old friend on the train.",
+  "o": [
+   "into",
+   "in",
+   "to",
+   "onto"
+  ],
+  "c": 0,
+  "zh": "他在火車上偶然遇到一個老朋友。",
+  "why": "run into＝偶然遇到。"
+ },
+ {
+  "w": "get",
+  "stem": "She finally got ＿＿ her fear of dogs.",
+  "o": [
+   "over",
+   "up",
+   "on",
+   "through"
+  ],
+  "c": 0,
+  "zh": "她終於克服了對狗的恐懼。",
+  "why": "get over＝克服。"
+ },
+ {
+  "w": "hand",
+  "stem": "Please hand ＿＿ your phone to the teacher.",
+  "o": [
+   "over",
+   "up",
+   "on",
+   "through"
+  ],
+  "c": 0,
+  "zh": "請把手機交給老師。",
+  "why": "hand over＝交出、移交。hand in 是繳交作業。"
+ },
+ {
+  "w": "leave",
+  "stem": "He left ＿＿ saying goodbye to anyone.",
+  "o": [
+   "without",
+   "after",
+   "before",
+   "from"
+  ],
+  "c": 0,
+  "zh": "他沒跟任何人道別就走了。",
+  "why": "without＋V-ing＝沒有做某事就……。"
+ },
+ {
+  "w": "go",
+  "stem": "Nobody can go ＿＿ water for a whole week.",
+  "o": [
+   "without",
+   "out",
+   "over",
+   "after"
+  ],
+  "c": 0,
+  "zh": "沒有人可以一整個星期不喝水。",
+  "why": "go without＝沒有……也過。"
+ },
+ {
+  "w": "sick",
+  "stem": "He has been sick ＿＿ last Monday.",
+  "o": [
+   "since",
+   "for",
+   "from",
+   "in"
+  ],
+  "c": 0,
+  "zh": "他從上星期一就一直生病。",
+  "why": "since＋時間點；for＋一段時間。last Monday 是時間點，用 since。"
+ },
+ {
+  "w": "quiet",
+  "stem": "Please keep quiet ＿＿ the whole test.",
+  "o": [
+   "during",
+   "in",
+   "at",
+   "between"
+  ],
+  "c": 0,
+  "zh": "整場考試請保持安靜。",
+  "why": "during＋名詞（期間）；while＋句子。後面是名詞就用 during。"
+ },
+ {
+  "w": "bank",
+  "stem": "The bank is ＿＿ the school and the park.",
+  "o": [
+   "between",
+   "among",
+   "in",
+   "by"
+  ],
+  "c": 0,
+  "zh": "銀行在學校和公園之間。",
+  "why": "between＋兩者；among＋三者以上。"
+ },
+ {
+  "w": "tall",
+  "stem": "She was the tallest ＿＿ the three girls.",
+  "o": [
+   "among",
+   "between",
+   "in",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她是三個女生裡最高的。",
+  "why": "among＋三者以上；between 只用在兩者之間。"
+ },
+ {
+  "w": "play",
+  "stem": "The red team will play ＿＿ the blue team today.",
+  "o": [
+   "against",
+   "with",
+   "to",
+   "for"
+  ],
+  "c": 0,
+  "zh": "紅隊今天要跟藍隊比賽。",
+  "why": "play against＝與……對抗比賽。play with 是「一起玩」。"
+ },
+ {
+  "w": "lean",
+  "stem": "Do not lean ＿＿ the glass door.",
+  "o": [
+   "against",
+   "on",
+   "to",
+   "with"
+  ],
+  "c": 0,
+  "zh": "不要靠在玻璃門上。",
+  "why": "lean against＝倚靠。"
+ },
+ {
+  "w": "swim",
+  "stem": "He swims ＿＿ a fish in the pool.",
+  "o": [
+   "like",
+   "as",
+   "with",
+   "by"
+  ],
+  "c": 0,
+  "zh": "他在泳池裡游得像魚一樣。",
+  "why": "like＋名詞＝像……一樣。as 後面要接句子。"
+ },
+ {
+  "w": "wash",
+  "stem": "Please wash your hands ＿＿ every meal.",
+  "o": [
+   "before",
+   "after",
+   "during",
+   "at"
+  ],
+  "c": 0,
+  "zh": "每餐飯前請洗手。",
+  "why": "before＝在……之前。"
+ },
+ {
+  "w": "wait",
+  "stem": "We waited ＿＿ the rain stopped.",
+  "o": [
+   "until",
+   "since",
+   "for",
+   "during"
+  ],
+  "c": 0,
+  "zh": "我們等到雨停。",
+  "why": "wait until＋句子＝等到……為止。wait for 後面接名詞。"
+ }
+]

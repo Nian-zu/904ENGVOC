@@ -7,6 +7,7 @@
   u4_cap.json       Unit 4 文法會考真題（原題、標年份題號）              → k = 'cap'
   u5_traps.json     文法陷阱題：同一個提示字、答案卻不同的對照題        → k = 'verb'、trap = 1
   u6_double.json    雙重判斷題：空格含 be/has，要同時判斷時態和形式     → k = 'verb'、trap = 1
+  u7_prep.json      介系詞與動詞片語搭配：選對的介系詞               → k = 'prep'
                     （例：are flying／were flying／are flown；has had breakfast；has to go；has been closed）
                     （例：is cleaning／is cleaned、has to clean／has cleaned、to see／look forward to seeing），
                     破除「看到 is 就選 V-ing、看到 has 就選 p.p.」這種只看提示字的作答習慣
@@ -26,6 +27,10 @@ BANK = os.path.join(ROOT, 'docs', 'bank.json')
 KEY = os.path.join(ROOT, 'docs', 'answer-key-extra.json')
 IDS = os.path.join(ROOT, 'tools', 'extra_ids.json')
 BASE = 40000
+# build_extra 每次重建時，會從「第一個 kind 在 KINDS 裡、或帶 trap 的題目」開始整段砍掉重算。
+# 所以 **不可以** 把 'prep' 或 'word' 加進來：bank_base.json 本來就有 210 題 prep 和
+# 一萬多題 word 排在前面，加進去會讓 cut 落在 base 區段，把基礎題庫一起砍掉。
+# u7_prep.json 產生的 prep 題排在 new 的最後面，一定在 cut 之後，所以照樣會被正確重建。
 KINDS = ('sense', 'phrase', 'cap')
 
 IRR = {
@@ -270,6 +275,19 @@ def main():
         d = day_for([x['v']], 'u6-' + x['stem']); load[d] += 1
         add({'k': 'verb', 'trap': 1, 'a': a, 'b': b, 'o': o, 'c': o.index(right), 'w': x['v'],
              'z': x['zh'], 'y': x['why'], 'tc': x['trap']}, f'u6|{x["stem"]}', d)
+
+    # ---------- Unit 7 介系詞與動詞片語搭配 ----------
+    u7p = os.path.join(SRC, 'u7_prep.json')
+    if os.path.exists(u7p):
+        u7 = json.load(open(u7p, encoding='utf-8'))
+        for x in u7:
+            a, b = x['stem'].split('＿＿')
+            right = x['o'][x['c']]
+            order = list(range(4)); random.Random('p7|' + x['stem']).shuffle(order)
+            o = [x['o'][j] for j in order]
+            d = day_for([x['w']], 'u7-' + x['stem']); load[d] += 1
+            add({'k': 'prep', 'a': a, 'b': b, 'o': o, 'c': o.index(right), 'w': x['w'],
+                 'z': x['zh'], 'y': x['why']}, f'u7|{x["stem"]}', d)
 
     # 寫回
     start = len(items)
