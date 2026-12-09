@@ -838,5 +838,845 @@
   "zh": "上週六你有被邀請去 Amy 的生日派對嗎？",
   "why": "你是「被」邀請的 → Were＋主詞＋p.p.? → invited。Were you inviting 是你去邀請別人，跟句意不合。",
   "trap": "問句的 Were 後面一樣要判斷：被做 → p.p.，正在做 → V-ing。"
+ },
+ {
+  "v": "carry",
+  "stem": "Look! Two men ＿＿ a heavy box upstairs.",
+  "o": [
+   "are carrying",
+   "were carrying",
+   "are carried",
+   "have carried"
+  ],
+  "c": 0,
+  "zh": "你看！兩個男人正把一個重箱子搬上樓。",
+  "why": "Look! 是現在正在發生，而且人自己搬（主動）→ are＋V-ing。were 是過去；are carried 是被動；have carried 是完成式。",
+  "trap": "要同時判斷兩件事：be 動詞是現在還是過去，以及主詞是搬的人還是被搬的東西。"
+ },
+ {
+  "v": "carry",
+  "stem": "These boxes ＿＿ upstairs by the workers every morning.",
+  "o": [
+   "are carried",
+   "are carrying",
+   "were carried",
+   "have carried"
+  ],
+  "c": 0,
+  "zh": "這些箱子每天早上由工人搬上樓。",
+  "why": "箱子是被搬的（by the workers），而且 every morning 是現在的常態 → are＋p.p.。",
+  "trap": "看到 by 就要想被動，但還要再判斷時態是現在還是過去。"
+ },
+ {
+  "v": "carry",
+  "stem": "She ＿＿ that same old bag since junior high.",
+  "o": [
+   "has carried",
+   "is carrying",
+   "was carrying",
+   "is carried"
+  ],
+  "c": 0,
+  "zh": "她從國中就一直背同一個舊包包。",
+  "why": "since junior high 是從過去持續到現在 → 現在完成式 has＋p.p.。is carrying 只講現在這一刻。",
+  "trap": "since 一出現就是完成式，不是進行式。"
+ },
+ {
+  "v": "choose",
+  "stem": "Right now the judges ＿＿ the three best drawings.",
+  "o": [
+   "are choosing",
+   "were choosing",
+   "are chosen",
+   "have chosen"
+  ],
+  "c": 0,
+  "zh": "評審現在正在挑出最好的三幅畫。",
+  "why": "Right now 是現在正在發生，評審自己挑（主動）→ are＋V-ing。",
+  "trap": "時態和語態要一起判斷，少一個就會選錯。"
+ },
+ {
+  "v": "choose",
+  "stem": "Two class leaders ＿＿ by the students every term.",
+  "o": [
+   "are chosen",
+   "are choosing",
+   "were chosen",
+   "have chosen"
+  ],
+  "c": 0,
+  "zh": "兩位班級幹部每學期由學生選出。",
+  "why": "幹部是被選的（by the students），every term 是現在常態 → are＋p.p.。",
+  "trap": "by the students 指出動作者，主詞是被選的一方。"
+ },
+ {
+  "v": "choose",
+  "stem": "He ＿＿ the very same seat every day this week.",
+  "o": [
+   "has chosen",
+   "is choosing",
+   "was chosen",
+   "was choosing"
+  ],
+  "c": 0,
+  "zh": "他這星期每天都選同一個位子。",
+  "why": "this week 還沒過完、動作累積到現在 → 現在完成式 has＋p.p.。",
+  "trap": "this week 這種還沒結束的時間要用完成式。"
+ },
+ {
+  "v": "drive",
+  "stem": "At that moment my father ＿＿ us to the airport.",
+  "o": [
+   "was driving",
+   "is driving",
+   "was driven",
+   "has driven"
+  ],
+  "c": 0,
+  "zh": "那個時候我爸爸正載我們去機場。",
+  "why": "At that moment 是過去某個時間點正在做 → was＋V-ing。is driving 是現在；was driven 是被動。",
+  "trap": "看到 V-ing 不要直接選 is，時間詞說的是過去。"
+ },
+ {
+  "v": "drive",
+  "stem": "This school bus ＿＿ by a very careful driver.",
+  "o": [
+   "is driven",
+   "is driving",
+   "was driving",
+   "has driven"
+  ],
+  "c": 0,
+  "zh": "這台校車由一位很小心的司機駕駛。",
+  "why": "校車是被駕駛的（by a driver），講現在的狀況 → is＋p.p.。",
+  "trap": "公車不會自己開，主詞是被動的一方。"
+ },
+ {
+  "v": "drive",
+  "stem": "She ＿＿ to work by herself since last year.",
+  "o": [
+   "has driven",
+   "is driven",
+   "was driving",
+   "is driving"
+  ],
+  "c": 0,
+  "zh": "她從去年開始就自己開車上班。",
+  "why": "since last year 是從過去持續到現在 → 現在完成式 has＋p.p.。",
+  "trap": "since 配完成式，不配進行式。"
+ },
+ {
+  "v": "eat",
+  "stem": "Be quiet! The baby ＿＿ her lunch right now.",
+  "o": [
+   "is eating",
+   "was eating",
+   "is eaten",
+   "has eaten"
+  ],
+  "c": 0,
+  "zh": "安靜！寶寶現在正在吃午餐。",
+  "why": "right now 是現在正在發生，寶寶自己吃（主動）→ is＋V-ing。",
+  "trap": "寶寶是吃的人不是被吃的，所以不能用 is eaten。"
+ },
+ {
+  "v": "eat",
+  "stem": "All the cake ＿＿ before the guests arrived.",
+  "o": [
+   "was eaten",
+   "was eating",
+   "is eaten",
+   "has eaten"
+  ],
+  "c": 0,
+  "zh": "客人到之前蛋糕就被吃完了。",
+  "why": "蛋糕是被吃的，而且 arrived 是過去 → was＋p.p.。",
+  "trap": "蛋糕不會自己吃，而且時間要跟 arrived 一致用過去。"
+ },
+ {
+  "v": "eat",
+  "stem": "I ＿＿ nothing at all since early this morning.",
+  "o": [
+   "have eaten",
+   "am eating",
+   "was eating",
+   "am eaten"
+  ],
+  "c": 0,
+  "zh": "我從今天一早到現在什麼都沒吃。",
+  "why": "since this morning 是從過去持續到現在 → 現在完成式 have＋p.p.。",
+  "trap": "since 一出現就是完成式。"
+ },
+ {
+  "v": "finish",
+  "stem": "At nine last night he ＿＿ the last question.",
+  "o": [
+   "was finishing",
+   "is finishing",
+   "was finished",
+   "has finished"
+  ],
+  "c": 0,
+  "zh": "昨晚九點他正在寫最後一題。",
+  "why": "at nine last night 是過去某個時間點正在做 → was＋V-ing。",
+  "trap": "時間詞是 last night，be 動詞要用過去式。"
+ },
+ {
+  "v": "finish",
+  "stem": "The new road ＿＿ about two months ago.",
+  "o": [
+   "was finished",
+   "was finishing",
+   "is finished",
+   "has finished"
+  ],
+  "c": 0,
+  "zh": "那條新路大約兩個月前完工。",
+  "why": "路是被完成的，而且 ago 是過去 → was＋p.p.。",
+  "trap": "ago 一出現就是過去，不能用完成式。"
+ },
+ {
+  "v": "finish",
+  "stem": "They ＿＿ the whole science project already.",
+  "o": [
+   "have finished",
+   "are finishing",
+   "were finishing",
+   "are finished"
+  ],
+  "c": 0,
+  "zh": "他們已經完成整個科學專案。",
+  "why": "already 配完成式 → have＋p.p.。他們自己完成（主動），不是被完成。",
+  "trap": "already 配完成式，但還要判斷主動被動。"
+ },
+ {
+  "v": "forget",
+  "stem": "He ＿＿ his lunch box at school twice this week.",
+  "o": [
+   "has forgotten",
+   "is forgetting",
+   "was forgetting",
+   "is forgotten"
+  ],
+  "c": 0,
+  "zh": "他這星期已經兩次把便當盒忘在學校。",
+  "why": "twice this week 是累積到現在 → 現在完成式 has＋p.p.。",
+  "trap": "twice this week 要用完成式，不是進行式。"
+ },
+ {
+  "v": "forget",
+  "stem": "Old songs like these ＿＿ by younger people today.",
+  "o": [
+   "are forgotten",
+   "are forgetting",
+   "were forgetting",
+   "have forgotten"
+  ],
+  "c": 0,
+  "zh": "像這樣的老歌今天被年輕人忘掉了。",
+  "why": "歌是被忘的（by younger people），today 是現在 → are＋p.p.。",
+  "trap": "歌不會自己忘，主詞是被動的一方。"
+ },
+ {
+  "v": "forget",
+  "stem": "I think I ＿＿ my Chinese characters these days.",
+  "o": [
+   "am forgetting",
+   "was forgetting",
+   "am forgotten",
+   "have forgotten"
+  ],
+  "c": 0,
+  "zh": "我覺得我最近一直在忘掉中文字。",
+  "why": "these days 是現在這段時間持續在發生 → am＋V-ing。",
+  "trap": "主詞是我、我自己在忘，所以是主動不是 am forgotten。"
+ },
+ {
+  "v": "hide",
+  "stem": "The cat ＿＿ behind the sofa right now.",
+  "o": [
+   "is hiding",
+   "was hiding",
+   "is hidden",
+   "has hidden"
+  ],
+  "c": 0,
+  "zh": "那隻貓現在躲在沙發後面。",
+  "why": "right now 是現在，貓自己躲（主動）→ is＋V-ing。",
+  "trap": "貓是躲的人不是被藏的東西，所以不是 is hidden。"
+ },
+ {
+  "v": "hide",
+  "stem": "The spare key ＿＿ under the mat by my mother.",
+  "o": [
+   "was hidden",
+   "was hiding",
+   "is hiding",
+   "has hidden"
+  ],
+  "c": 0,
+  "zh": "備用鑰匙是我媽媽藏在踏墊下的。",
+  "why": "鑰匙是被藏的（by my mother），是已經做完的動作 → was＋p.p.。",
+  "trap": "by my mother 指出動作者，鑰匙是被動的一方。"
+ },
+ {
+  "v": "hide",
+  "stem": "Someone ＿＿ my sports shoes again this morning.",
+  "o": [
+   "has hidden",
+   "is hiding",
+   "was hidden",
+   "is hidden"
+  ],
+  "c": 0,
+  "zh": "今天早上又有人把我的運動鞋藏起來了。",
+  "why": "someone 自己藏（主動），而且影響到現在 → 現在完成式 has＋p.p.。",
+  "trap": "someone 是做動作的人，所以不能用被動。"
+ },
+ {
+  "v": "open",
+  "stem": "Look, the shop ＿＿ its doors right now.",
+  "o": [
+   "is opening",
+   "was opening",
+   "is opened",
+   "has opened"
+  ],
+  "c": 0,
+  "zh": "你看，那家店現在正在開門。",
+  "why": "Look 加 right now 是現在正在發生，店自己開（主動）→ is＋V-ing。",
+  "trap": "時態和語態要一起判斷。"
+ },
+ {
+  "v": "open",
+  "stem": "The library ＿＿ at nine by the staff every day.",
+  "o": [
+   "is opened",
+   "is opening",
+   "was opened",
+   "has opened"
+  ],
+  "c": 0,
+  "zh": "圖書館每天由館員在九點開門。",
+  "why": "圖書館是被打開的（by the staff），every day 是常態 → is＋p.p.。",
+  "trap": "by the staff 指出動作者，所以是被動。"
+ },
+ {
+  "v": "open",
+  "stem": "They ＿＿ three new branches this whole year.",
+  "o": [
+   "have opened",
+   "are opening",
+   "were opening",
+   "are opened"
+  ],
+  "c": 0,
+  "zh": "他們今年已經開了三家新分店。",
+  "why": "this year 還沒過完、動作累積到現在 → 現在完成式 have＋p.p.。",
+  "trap": "this year 是還沒結束的時間，要用完成式。"
+ },
+ {
+  "v": "pick",
+  "stem": "The farmers ＿＿ apples in the field right now.",
+  "o": [
+   "are picking",
+   "were picking",
+   "are picked",
+   "have picked"
+  ],
+  "c": 0,
+  "zh": "農夫現在正在田裡採蘋果。",
+  "why": "right now 是現在，農夫自己採（主動）→ are＋V-ing。",
+  "trap": "農夫是採的人，不是被採的東西。"
+ },
+ {
+  "v": "pick",
+  "stem": "Tea leaves ＿＿ by hand on this hillside.",
+  "o": [
+   "are picked",
+   "are picking",
+   "were picked",
+   "have picked"
+  ],
+  "c": 0,
+  "zh": "這片山坡的茶葉是用手採的。",
+  "why": "茶葉是被採的，講這裡的作法 → are＋p.p.。",
+  "trap": "茶葉不會自己採，主詞是被動的一方。"
+ },
+ {
+  "v": "pick",
+  "stem": "She ＿＿ the same library book three times already.",
+  "o": [
+   "has picked",
+   "is picking",
+   "was picking",
+   "is picked"
+  ],
+  "c": 0,
+  "zh": "同一本圖書館的書她已經借過三次。",
+  "why": "already 配完成式 → has＋p.p.。",
+  "trap": "already 配完成式，不配進行式。"
+ },
+ {
+  "v": "plant",
+  "stem": "At that time the students ＿＿ trees on the hill.",
+  "o": [
+   "were planting",
+   "are planting",
+   "were planted",
+   "have planted"
+  ],
+  "c": 0,
+  "zh": "那時候學生正在山坡上種樹。",
+  "why": "At that time 是過去某個時間點正在做 → were＋V-ing。",
+  "trap": "時間詞說的是過去，be 動詞要用過去式。"
+ },
+ {
+  "v": "plant",
+  "stem": "These tall trees ＿＿ thirty years ago by the village.",
+  "o": [
+   "were planted",
+   "were planting",
+   "are planted",
+   "have planted"
+  ],
+  "c": 0,
+  "zh": "這些高樹是三十年前村子裡的人種的。",
+  "why": "樹是被種的（by the village），ago 是過去 → were＋p.p.。",
+  "trap": "ago 配過去式，不配完成式。"
+ },
+ {
+  "v": "plant",
+  "stem": "He ＿＿ flowers along the fence this whole spring.",
+  "o": [
+   "has planted",
+   "is planted",
+   "was planting",
+   "is planting"
+  ],
+  "c": 0,
+  "zh": "他這整個春天沿著圍籬種花。",
+  "why": "this spring 還沒過完、動作累積到現在 → 現在完成式 has＋p.p.。",
+  "trap": "this spring 是還沒結束的時間，要用完成式。"
+ },
+ {
+  "v": "share",
+  "stem": "She ＿＿ her umbrella with a classmate right now.",
+  "o": [
+   "is sharing",
+   "was sharing",
+   "is shared",
+   "has shared"
+  ],
+  "c": 0,
+  "zh": "她現在正和一個同學共用雨傘。",
+  "why": "right now 是現在，她自己分享（主動）→ is＋V-ing。",
+  "trap": "她是分享的人，不是被分享的東西。"
+ },
+ {
+  "v": "share",
+  "stem": "This computer ＿＿ by the whole class every day.",
+  "o": [
+   "is shared",
+   "is sharing",
+   "was shared",
+   "has shared"
+  ],
+  "c": 0,
+  "zh": "這台電腦每天由全班共用。",
+  "why": "電腦是被共用的，every day 是常態 → is＋p.p.。",
+  "trap": "電腦不會自己共用，主詞是被動的一方。"
+ },
+ {
+  "v": "share",
+  "stem": "He ＿＿ his lunch with me twice this week.",
+  "o": [
+   "has shared",
+   "is sharing",
+   "was sharing",
+   "is shared"
+  ],
+  "c": 0,
+  "zh": "他這星期已經兩次把午餐分我吃。",
+  "why": "twice this week 是累積到現在 → 現在完成式 has＋p.p.。",
+  "trap": "twice this week 要用完成式。"
+ },
+ {
+  "v": "protect",
+  "stem": "Two big dogs ＿＿ the sheep on the hill now.",
+  "o": [
+   "are protecting",
+   "were protecting",
+   "are protected",
+   "have protected"
+  ],
+  "c": 0,
+  "zh": "兩隻大狗現在正在山坡上保護那些羊。",
+  "why": "now 是現在，狗自己保護（主動）→ are＋V-ing。",
+  "trap": "狗是保護的一方，不是被保護的一方。"
+ },
+ {
+  "v": "protect",
+  "stem": "These old trees ＿＿ by a special law here.",
+  "o": [
+   "are protected",
+   "are protecting",
+   "were protected",
+   "have protected"
+  ],
+  "c": 0,
+  "zh": "這些老樹在這裡受一項特別法律保護。",
+  "why": "樹是被保護的，講現在的狀況 → are＋p.p.。",
+  "trap": "樹不會自己保護，主詞是被動的一方。"
+ },
+ {
+  "v": "protect",
+  "stem": "That fence ＿＿ the garden for many years.",
+  "o": [
+   "has protected",
+   "is protected",
+   "was protecting",
+   "is protecting"
+  ],
+  "c": 0,
+  "zh": "那道圍籬保護這個花園很多年了。",
+  "why": "for many years 是從過去持續到現在 → 現在完成式 has＋p.p.。",
+  "trap": "for＋一段時間配完成式，不配進行式。"
+ },
+ {
+  "v": "use",
+  "stem": "Someone ＿＿ my computer when I walked in.",
+  "o": [
+   "was using",
+   "is using",
+   "was used",
+   "has used"
+  ],
+  "c": 0,
+  "zh": "我走進去的時候有人正在用我的電腦。",
+  "why": "walked 是過去，而且是那一刻正在做 → was＋V-ing。",
+  "trap": "時間要跟 walked 一致用過去式。"
+ },
+ {
+  "v": "use",
+  "stem": "This small room ＿＿ only for music lessons.",
+  "o": [
+   "is used",
+   "is using",
+   "was using",
+   "has used"
+  ],
+  "c": 0,
+  "zh": "這間小房間只用來上音樂課。",
+  "why": "房間是被使用的，講現在的狀況 → is＋p.p.。",
+  "trap": "房間不會自己用，主詞是被動的一方。"
+ },
+ {
+  "v": "use",
+  "stem": "We ＿＿ the same textbook since early September.",
+  "o": [
+   "have used",
+   "are using",
+   "were using",
+   "are used"
+  ],
+  "c": 0,
+  "zh": "我們從九月初就一直用同一本教科書。",
+  "why": "since September 是從過去持續到現在 → 現在完成式 have＋p.p.。",
+  "trap": "since 配完成式。"
+ },
+ {
+  "v": "wash",
+  "stem": "My father ＿＿ his car in front of the house now.",
+  "o": [
+   "is washing",
+   "was washing",
+   "is washed",
+   "has washed"
+  ],
+  "c": 0,
+  "zh": "我爸爸現在正在屋前洗車。",
+  "why": "now 是現在，他自己洗（主動）→ is＋V-ing。",
+  "trap": "他是洗的人，不是被洗的東西。"
+ },
+ {
+  "v": "wash",
+  "stem": "All the plates ＿＿ before the guests came in.",
+  "o": [
+   "were washed",
+   "were washing",
+   "are washed",
+   "have washed"
+  ],
+  "c": 0,
+  "zh": "客人進來前所有盤子都洗好了。",
+  "why": "盤子是被洗的，而且 came 是過去 → were＋p.p.。",
+  "trap": "盤子不會自己洗，時間也要跟 came 一致。"
+ },
+ {
+  "v": "wash",
+  "stem": "She ＿＿ that red sweater three times this week.",
+  "o": [
+   "has washed",
+   "is washing",
+   "was washing",
+   "is washed"
+  ],
+  "c": 0,
+  "zh": "那件紅毛衣她這星期洗了三次。",
+  "why": "three times this week 是累積到現在 → 現在完成式 has＋p.p.。",
+  "trap": "this week 還沒結束，要用完成式。"
+ },
+ {
+  "v": "collect",
+  "stem": "The workers ＿＿ the trash bags right now.",
+  "o": [
+   "are collecting",
+   "were collecting",
+   "are collected",
+   "have collected"
+  ],
+  "c": 0,
+  "zh": "工人現在正在收垃圾袋。",
+  "why": "right now 是現在，工人自己收（主動）→ are＋V-ing。",
+  "trap": "工人是收的人，不是被收的東西。"
+ },
+ {
+  "v": "collect",
+  "stem": "Old newspapers ＿＿ at the school gate every Friday.",
+  "o": [
+   "are collected",
+   "are collecting",
+   "were collected",
+   "have collected"
+  ],
+  "c": 0,
+  "zh": "舊報紙每星期五在校門口回收。",
+  "why": "報紙是被收的，every Friday 是常態 → are＋p.p.。",
+  "trap": "報紙不會自己收，主詞是被動的一方。"
+ },
+ {
+  "v": "collect",
+  "stem": "He ＿＿ more than fifty old coins so far.",
+  "o": [
+   "has collected",
+   "is collecting",
+   "was collecting",
+   "is collected"
+  ],
+  "c": 0,
+  "zh": "到目前為止他已經收集了五十多枚舊硬幣。",
+  "why": "so far 配完成式 → has＋p.p.。",
+  "trap": "so far 配完成式，不配進行式。"
+ },
+ {
+  "v": "cover",
+  "stem": "The nurse ＿＿ the wound with a clean bandage.",
+  "o": [
+   "is covering",
+   "was covering",
+   "is covered",
+   "has covered"
+  ],
+  "c": 0,
+  "zh": "護士正在用乾淨的繃帶蓋住傷口。",
+  "why": "護士自己蓋（主動），講正在做的動作 → is＋V-ing。",
+  "trap": "護士是蓋的人，不是被蓋的東西。"
+ },
+ {
+  "v": "cover",
+  "stem": "The whole road ＿＿ with deep snow last night.",
+  "o": [
+   "was covered",
+   "was covering",
+   "is covered",
+   "has covered"
+  ],
+  "c": 0,
+  "zh": "昨晚整條路被厚雪覆蓋。",
+  "why": "路是被覆蓋的，last night 是過去 → was＋p.p.。",
+  "trap": "last night 配過去式，不配完成式。"
+ },
+ {
+  "v": "cover",
+  "stem": "Snow ＿＿ the mountain top since early November.",
+  "o": [
+   "has covered",
+   "is covered",
+   "was covering",
+   "is covering"
+  ],
+  "c": 0,
+  "zh": "從十一月初雪就一直蓋著山頂。",
+  "why": "since November 是從過去持續到現在 → 現在完成式 has＋p.p.。",
+  "trap": "since 配完成式。"
+ },
+ {
+  "v": "fill",
+  "stem": "He ＿＿ the empty bottles with water right now.",
+  "o": [
+   "is filling",
+   "was filling",
+   "is filled",
+   "has filled"
+  ],
+  "c": 0,
+  "zh": "他現在正在把空瓶子裝滿水。",
+  "why": "right now 是現在，他自己裝（主動）→ is＋V-ing。",
+  "trap": "他是裝的人，不是被裝的東西。"
+ },
+ {
+  "v": "fill",
+  "stem": "The glasses ＿＿ with juice before the party started.",
+  "o": [
+   "were filled",
+   "were filling",
+   "are filled",
+   "have filled"
+  ],
+  "c": 0,
+  "zh": "派對開始前杯子都倒好果汁了。",
+  "why": "杯子是被裝的，started 是過去 → were＋p.p.。",
+  "trap": "杯子不會自己裝，時間要跟 started 一致。"
+ },
+ {
+  "v": "fill",
+  "stem": "She ＿＿ three whole pages of the notebook today.",
+  "o": [
+   "has filled",
+   "is filling",
+   "was filling",
+   "is filled"
+  ],
+  "c": 0,
+  "zh": "她今天已經寫滿筆記本三整頁。",
+  "why": "today 還沒過完、動作累積到現在 → 現在完成式 has＋p.p.。",
+  "trap": "today 是還沒結束的時間，要用完成式。"
+ },
+ {
+  "v": "order",
+  "stem": "He ＿＿ noodles for everyone at the table now.",
+  "o": [
+   "is ordering",
+   "was ordering",
+   "is ordered",
+   "has ordered"
+  ],
+  "c": 0,
+  "zh": "他現在正在為桌上每個人點麵。",
+  "why": "now 是現在，他自己點（主動）→ is＋V-ing。",
+  "trap": "他是點的人，不是被點的東西。"
+ },
+ {
+  "v": "order",
+  "stem": "The new uniforms ＿＿ from a factory last month.",
+  "o": [
+   "were ordered",
+   "were ordering",
+   "are ordered",
+   "have ordered"
+  ],
+  "c": 0,
+  "zh": "新制服是上個月向一家工廠訂的。",
+  "why": "制服是被訂的，last month 是過去 → were＋p.p.。",
+  "trap": "last month 配過去式，不配完成式。"
+ },
+ {
+  "v": "order",
+  "stem": "They ＿＿ three large pizzas for tonight.",
+  "o": [
+   "have ordered",
+   "are ordering",
+   "were ordering",
+   "are ordered"
+  ],
+  "c": 0,
+  "zh": "他們已經為今晚訂了三個大披薩。",
+  "why": "動作做完而且影響到今晚 → 現在完成式 have＋p.p.。",
+  "trap": "他們自己訂（主動），不是被訂。"
+ },
+ {
+  "v": "prepare",
+  "stem": "The students ＿＿ lunch in the kitchen right now.",
+  "o": [
+   "are preparing",
+   "were preparing",
+   "are prepared",
+   "have prepared"
+  ],
+  "c": 0,
+  "zh": "學生現在正在廚房準備午餐。",
+  "why": "right now 是現在，學生自己準備（主動）→ are＋V-ing。",
+  "trap": "學生是準備的人，不是被準備的東西。"
+ },
+ {
+  "v": "prepare",
+  "stem": "The hall ＿＿ for the concert yesterday afternoon.",
+  "o": [
+   "was prepared",
+   "was preparing",
+   "is prepared",
+   "has prepared"
+  ],
+  "c": 0,
+  "zh": "大廳昨天下午為音樂會布置好了。",
+  "why": "大廳是被布置的，yesterday 是過去 → was＋p.p.。",
+  "trap": "yesterday 配過去式。"
+ },
+ {
+  "v": "prepare",
+  "stem": "He ＿＿ six different dishes for tonight.",
+  "o": [
+   "has prepared",
+   "is prepared",
+   "was preparing",
+   "is preparing"
+  ],
+  "c": 0,
+  "zh": "他已經為今晚準備了六道不同的菜。",
+  "why": "動作做完而且影響到今晚 → 現在完成式 has＋p.p.。",
+  "trap": "他自己準備（主動），不是被準備。"
+ },
+ {
+  "v": "return",
+  "stem": "At that moment the players ＿＿ to the field.",
+  "o": [
+   "were returning",
+   "are returning",
+   "were returned",
+   "have returned"
+  ],
+  "c": 0,
+  "zh": "那個時候球員正走回球場。",
+  "why": "At that moment 是過去某個時間點正在做 → were＋V-ing。",
+  "trap": "時間詞說的是過去，be 動詞要用過去式。"
+ },
+ {
+  "v": "return",
+  "stem": "Library books ＿＿ to the front desk by students.",
+  "o": [
+   "are returned",
+   "are returning",
+   "were returned",
+   "have returned"
+  ],
+  "c": 0,
+  "zh": "圖書館的書由學生歸還到前台。",
+  "why": "書是被歸還的（by students），講常態 → are＋p.p.。",
+  "trap": "by students 指出動作者，書是被動的一方。"
+ },
+ {
+  "v": "return",
+  "stem": "They ＿＿ from Hualien just this morning.",
+  "o": [
+   "have returned",
+   "are returning",
+   "were returning",
+   "are returned"
+  ],
+  "c": 0,
+  "zh": "他們今天早上才從花蓮回來。",
+  "why": "this morning 還沒過完、動作剛完成 → 現在完成式 have＋p.p.。",
+  "trap": "他們自己回來（主動），不是被送回來。"
  }
 ]
