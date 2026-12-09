@@ -1664,5 +1664,845 @@
 "zh": "電話響的時候她正在換衣服。",
 "why": "她自己在換（主動），過去某時刻正在做，所以用 was＋V-ing。",
 "trap": "was 後面接 V-ing 是過去進行，接 p.p. 才是被動。"
+},
+{
+"v": "forget",
+"stem": "I have ＿＿ his phone number again.",
+"o": [
+"forgotten",
+"forgetting",
+"forget",
+"forgot"
+],
+"c": 0,
+"zh": "我又忘了他的電話號碼。",
+"why": "have 後面接過去分詞：have forgotten。",
+"trap": "forget 的三態是 forget／forgot／forgotten，have 後面要用第三個。"
+},
+{
+"v": "forget",
+"stem": "She ＿＿ her umbrella at the restaurant last night.",
+"o": [
+"forgot",
+"forgotten",
+"forget",
+"forgets"
+],
+"c": 0,
+"zh": "她昨晚把雨傘忘在餐廳。",
+"why": "last night 是過去、沒有助動詞，所以用過去式 forgot。",
+"trap": "和上一題只差一個 have，答案就從 forgotten 變 forgot。"
+},
+{
+"v": "forget",
+"stem": "Do not ＿＿ to lock the back door tonight.",
+"o": [
+"forget",
+"forgot",
+"forgotten",
+"forgets"
+],
+"c": 0,
+"zh": "今晚別忘了鎖後門。",
+"why": "Do not 的 do 是助動詞，後面接原形：do not forget。",
+"trap": "否定句的 do 也是助動詞，後面一律原形。"
+},
+{
+"v": "forget",
+"stem": "Old songs like this one are never ＿＿ by fans.",
+"o": [
+"forgotten",
+"forgetting",
+"forget",
+"forgets"
+],
+"c": 0,
+"zh": "像這樣的老歌粉絲永遠不會忘。",
+"why": "歌是「被」忘記的，所以用被動 are＋p.p.：are forgotten。",
+"trap": "看到 are 先問：主詞會自己做這個動作嗎？"
+},
+{
+"v": "send",
+"stem": "They have ＿＿ me two letters this month.",
+"o": [
+"sent",
+"sending",
+"send",
+"sends"
+],
+"c": 0,
+"zh": "這個月他們已經寄了兩封信給我。",
+"why": "this month 還沒過完，配 have 是現在完成式：have sent。",
+"trap": "send 的過去分詞是 sent，不是 sended。"
+},
+{
+"v": "send",
+"stem": "He ＿＿ the package to the wrong address.",
+"o": [
+"sent",
+"sending",
+"send",
+"sends"
+],
+"c": 0,
+"zh": "他把包裹寄到錯的地址。",
+"why": "沒有助動詞、敘述已發生的事，所以用過去式 sent。",
+"trap": "sent 既是過去式也是過去分詞，看前面有沒有 have。"
+},
+{
+"v": "send",
+"stem": "I will ＿＿ you the photos tonight.",
+"o": [
+"send",
+"sent",
+"sending",
+"sends"
+],
+"c": 0,
+"zh": "我今晚會把照片寄給你。",
+"why": "will 是助動詞，後面接原形：will send。",
+"trap": "tonight 是未來，但變的是 will，空格保持原形。"
+},
+{
+"v": "send",
+"stem": "She is ＿＿ a card to her grandmother right now.",
+"o": [
+"sending",
+"sent",
+"send",
+"sends"
+],
+"c": 0,
+"zh": "她現在正在寄一張卡片給她奶奶。",
+"why": "right now 表示正在進行，她自己在寄（主動），所以用 is＋V-ing。",
+"trap": "is 後面接 V-ing 還是 p.p.，看主詞是寄的人還是被寄的東西。"
+},
+{
+"v": "sell",
+"stem": "They have ＿＿ all the tickets already.",
+"o": [
+"sold",
+"selling",
+"sell",
+"sells"
+],
+"c": 0,
+"zh": "票他們已經全部賣完了。",
+"why": "already 配 have，是現在完成式 have＋p.p.：have sold。",
+"trap": "sell 的過去分詞是 sold，不是 selled。"
+},
+{
+"v": "sell",
+"stem": "That little shop ＿＿ the best bread in town.",
+"o": [
+"sells",
+"sold",
+"selling",
+"sell"
+],
+"c": 0,
+"zh": "那家小店賣全鎮最好的麵包。",
+"why": "講常態、沒有助動詞，主詞是第三人稱單數，所以加 s。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "sell",
+"stem": "He ＿＿ his old guitar to a classmate.",
+"o": [
+"sold",
+"selling",
+"sell",
+"sells"
+],
+"c": 0,
+"zh": "他把舊吉他賣給一個同學。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 sold。",
+"trap": "同一個 sold，前面有 have 是完成式，沒有就是過去式。"
+},
+{
+"v": "sell",
+"stem": "They are ＿＿ drinks outside the stadium today.",
+"o": [
+"selling",
+"sold",
+"sell",
+"sells"
+],
+"c": 0,
+"zh": "他們今天在體育場外賣飲料。",
+"why": "today 加上 are，表示現在正在做，所以用 are＋V-ing。",
+"trap": "主詞是賣的人，所以是主動進行，不是被動。"
+},
+{
+"v": "win",
+"stem": "Our class has ＿＿ the contest three times.",
+"o": [
+"won",
+"winning",
+"win",
+"wins"
+],
+"c": 0,
+"zh": "我們班已經贏過這個比賽三次。",
+"why": "three times 配 has，是現在完成式 has＋p.p.：has won。",
+"trap": "win 的過去分詞是 won，不是 winned。"
+},
+{
+"v": "win",
+"stem": "She ＿＿ first prize at the music contest.",
+"o": [
+"won",
+"winning",
+"win",
+"wins"
+],
+"c": 0,
+"zh": "她在音樂比賽得了第一名。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 won。",
+"trap": "won 同時是過去式和過去分詞，看前面有沒有 has。"
+},
+{
+"v": "win",
+"stem": "He practices every single day to ＿＿ the race.",
+"o": [
+"win",
+"won",
+"winning",
+"wins"
+],
+"c": 0,
+"zh": "他每天都練習，為了贏得比賽。",
+"why": "to 是不定詞的 to，後面接原形：to win。",
+"trap": "practices 已經加了 s，to 後面的動詞不跟著變。"
+},
+{
+"v": "win",
+"stem": "Look at the scoreboard! We are ＿＿ at last.",
+"o": [
+"winning",
+"won",
+"win",
+"wins"
+],
+"c": 0,
+"zh": "看計分板！我們終於領先了。",
+"why": "right now 表示正在進行，我方在贏（主動），所以用 is＋V-ing。",
+"trap": "這裡的 by five points 不是被動的 by，別被騙。"
+},
+{
+"v": "bring",
+"stem": "You have to ＿＿ your own towel tomorrow.",
+"o": [
+"bring",
+"brought",
+"bringing",
+"brings"
+],
+"c": 0,
+"zh": "你明天必須自己帶毛巾。",
+"why": "have to 後面接原形：have to bring。",
+"trap": "看到 have 先找有沒有 to，再決定接原形還是 brought。"
+},
+{
+"v": "bring",
+"stem": "She has ＿＿ lunch from home every day this week.",
+"o": [
+"brought",
+"bringing",
+"bring",
+"brings"
+],
+"c": 0,
+"zh": "這星期她每天都從家裡帶午餐。",
+"why": "this week 還沒過完，配 has 是現在完成式：has brought。",
+"trap": "同一個 has，沒有 to 就接過去分詞。"
+},
+{
+"v": "bring",
+"stem": "He ＿＿ his little brother to the party.",
+"o": [
+"brought",
+"bringing",
+"bring",
+"brings"
+],
+"c": 0,
+"zh": "他把弟弟帶去派對。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 brought。",
+"trap": "bring 的過去式和過去分詞同形，都是 brought。"
+},
+{
+"v": "bring",
+"stem": "Can you ＿＿ me a glass of water?",
+"o": [
+"bring",
+"brought",
+"bringing",
+"brings"
+],
+"c": 0,
+"zh": "可以幫我拿一杯水嗎？",
+"why": "Can 是助動詞，後面接原形：can bring。",
+"trap": "疑問句的助動詞也一樣，後面永遠原形。"
+},
+{
+"v": "teach",
+"stem": "He has ＿＿ at this school for ten years.",
+"o": [
+"taught",
+"teaching",
+"teach",
+"teaches"
+],
+"c": 0,
+"zh": "他在這所學校教了十年。",
+"why": "for ten years 配 has，是現在完成式 has＋p.p.：has taught。",
+"trap": "teach 的過去分詞是 taught，不是 teached。"
+},
+{
+"v": "teach",
+"stem": "My uncle ＿＿ cooking to beginners every Saturday.",
+"o": [
+"teaches",
+"taught",
+"teaching",
+"teach"
+],
+"c": 0,
+"zh": "我叔叔每個星期六教初學者做菜。",
+"why": "講現在的職業、沒有助動詞，主詞第三人稱單數，所以加 es。",
+"trap": "teach 字尾是 ch，第三人稱單數要加 es。"
+},
+{
+"v": "teach",
+"stem": "She ＿＿ us how to make dumplings last weekend.",
+"o": [
+"taught",
+"teaching",
+"teach",
+"teaches"
+],
+"c": 0,
+"zh": "她上週末教我們怎麼包水餃。",
+"why": "last weekend 是過去、沒有助動詞，所以用過去式 taught。",
+"trap": "句子裡的 to make 是另一件事，不影響空格。"
+},
+{
+"v": "teach",
+"stem": "He is ＿＿ a new class this term.",
+"o": [
+"teaching",
+"taught",
+"teach",
+"teaches"
+],
+"c": 0,
+"zh": "他這學期在教一個新班。",
+"why": "this term 加上 is，表示現在這段時間在做，所以用 is＋V-ing。",
+"trap": "is 後面主動用 V-ing，被動才用 taught。"
+},
+{
+"v": "spend",
+"stem": "We have ＿＿ too much money this week.",
+"o": [
+"spent",
+"spending",
+"spend",
+"spends"
+],
+"c": 0,
+"zh": "這個星期我們花太多錢了。",
+"why": "this week 還沒過完，配 have 是現在完成式：have spent。",
+"trap": "spend 的過去分詞是 spent，不是 spended。"
+},
+{
+"v": "spend",
+"stem": "He ＿＿ the whole afternoon in the library.",
+"o": [
+"spent",
+"spending",
+"spend",
+"spends"
+],
+"c": 0,
+"zh": "他整個下午都在圖書館。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 spent。",
+"trap": "spent 同時是過去式和過去分詞，看前面有沒有 have。"
+},
+{
+"v": "spend",
+"stem": "He hates ＿＿ money on expensive clothes.",
+"o": [
+"spending",
+"spent",
+"spend",
+"spends"
+],
+"c": 0,
+"zh": "他討厭把錢花在貴的衣服上。",
+"why": "enjoy 後面接動名詞，不能接 to：enjoys spending。",
+"trap": "enjoys 已經加了 s，要變的不是空格這個字。"
+},
+{
+"v": "spend",
+"stem": "Do not ＿＿ all your pocket money today.",
+"o": [
+"spend",
+"spent",
+"spending",
+"spends"
+],
+"c": 0,
+"zh": "不要今天就把零用錢全花掉。",
+"why": "Do not 的 do 是助動詞，後面接原形：do not spend。",
+"trap": "否定句一樣，助動詞後面原形。"
+},
+{
+"v": "grow",
+"stem": "The trees have ＿＿ much taller since last year.",
+"o": [
+"grown",
+"growing",
+"grow",
+"grows"
+],
+"c": 0,
+"zh": "這些樹從去年到現在長高很多。",
+"why": "since last year 配 have，是現在完成式 have＋p.p.：have grown。",
+"trap": "grow 的三態是 grow／grew／grown。"
+},
+{
+"v": "grow",
+"stem": "He ＿＿ ten centimeters in one single summer.",
+"o": [
+"grew",
+"grown",
+"grow",
+"grows"
+],
+"c": 0,
+"zh": "他在一個暑假長高十公分。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 grew。",
+"trap": "過去式用 grew，grown 只跟 have 或 be 一起出現。"
+},
+{
+"v": "grow",
+"stem": "The line outside is ＿＿ longer every minute.",
+"o": [
+"growing",
+"grown",
+"grow",
+"grows"
+],
+"c": 0,
+"zh": "外面的隊伍每分鐘都在變長。",
+"why": "every minute 加上 is，表示正在變化，所以用 is＋V-ing。",
+"trap": "is 後面接 V-ing 表示進行中。"
+},
+{
+"v": "grow",
+"stem": "This plant ＿＿ well even in a dark corner.",
+"o": [
+"grows",
+"grew",
+"growing",
+"grow"
+],
+"c": 0,
+"zh": "這種植物連在暗角都長得好。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
+"trap": "沒有提示字時就看主詞是誰。"
+},
+{
+"v": "choose",
+"stem": "Two students are ＿＿ by the class every year.",
+"o": [
+"chosen",
+"choosing",
+"choose",
+"chose"
+],
+"c": 0,
+"zh": "每年由全班選出兩位學生。",
+"why": "學生是「被」選的，所以用被動 are＋p.p.：are chosen。",
+"trap": "choose 的過去分詞是 chosen，不是 choosed。"
+},
+{
+"v": "choose",
+"stem": "They have ＿＿ a name for the puppy already.",
+"o": [
+"chosen",
+"choosing",
+"choose",
+"chooses"
+],
+"c": 0,
+"zh": "他們已經為那隻小狗選好名字。",
+"why": "already 配 has，是現在完成式 has＋p.p.：has chosen。",
+"trap": "同一個 chosen，配 are 是被動，配 has 是完成式。"
+},
+{
+"v": "choose",
+"stem": "He ＿＿ the seat next to the window.",
+"o": [
+"chose",
+"chosen",
+"choose",
+"chooses"
+],
+"c": 0,
+"zh": "他選了靠窗的位子。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 chose。",
+"trap": "過去式 chose 只有一個 o，過去分詞 chosen 才加 n。"
+},
+{
+"v": "choose",
+"stem": "You must ＿＿ one of these three topics.",
+"o": [
+"choose",
+"chose",
+"chosen",
+"chooses"
+],
+"c": 0,
+"zh": "你必須從這三個題目選一個。",
+"why": "must 是助動詞，後面接原形：must choose。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "build",
+"stem": "They have ＿＿ three new houses on that street.",
+"o": [
+"built",
+"building",
+"build",
+"builds"
+],
+"c": 0,
+"zh": "他們在那條街上已經蓋了三棟新房子。",
+"why": "have 後面接過去分詞：have built。",
+"trap": "build 的過去分詞是 built，不是 builded。"
+},
+{
+"v": "build",
+"stem": "His grandfather ＿＿ this house all by himself.",
+"o": [
+"built",
+"building",
+"build",
+"builds"
+],
+"c": 0,
+"zh": "他爺爺獨力蓋了這棟房子。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 built。",
+"trap": "built 同時是過去式和過去分詞，看前面有沒有 have。"
+},
+{
+"v": "build",
+"stem": "Two men are ＿＿ a wooden fence right now.",
+"o": [
+"building",
+"built",
+"build",
+"builds"
+],
+"c": 0,
+"zh": "兩個男人現在正在蓋一道木圍籬。",
+"why": "are 加上正在發生，工人自己在蓋（主動），所以用 are＋V-ing。",
+"trap": "主詞是做事的人，就用 V-ing 不用 built。"
+},
+{
+"v": "build",
+"stem": "They plan to ＿＿ a small stage in the park.",
+"o": [
+"build",
+"built",
+"building",
+"builds"
+],
+"c": 0,
+"zh": "他們打算在公園蓋一個小舞台。",
+"why": "plan to 後面接原形：to build。",
+"trap": "to 後面永遠原形，不管前面是什麼時態。"
+},
+{
+"v": "drive",
+"stem": "These school buses are ＿＿ by very careful drivers.",
+"o": [
+"driven",
+"driving",
+"drive",
+"drove"
+],
+"c": 0,
+"zh": "這些校車由非常小心的司機駕駛。",
+"why": "公車是「被」駕駛的，所以用被動 are＋p.p.：are driven。",
+"trap": "drive 的過去分詞是 driven，不是 drived。"
+},
+{
+"v": "drive",
+"stem": "She has ＿＿ that same old car for years.",
+"o": [
+"driven",
+"driving",
+"drive",
+"drives"
+],
+"c": 0,
+"zh": "那台老車她已經開了好幾年。",
+"why": "for years 配 has，是現在完成式 has＋p.p.：has driven。",
+"trap": "同一個 driven，配 are 是被動，配 has 是完成式。"
+},
+{
+"v": "drive",
+"stem": "He ＿＿ us to the station early this morning.",
+"o": [
+"drove",
+"driven",
+"drive",
+"drives"
+],
+"c": 0,
+"zh": "他今天一大早載我們去車站。",
+"why": "this morning 已經過去、沒有助動詞，所以用過去式 drove。",
+"trap": "過去式用 drove，driven 只跟 have 或 be 一起出現。"
+},
+{
+"v": "drive",
+"stem": "He spent two hours ＿＿ through heavy traffic.",
+"o": [
+"driving",
+"driven",
+"drive",
+"drives"
+],
+"c": 0,
+"zh": "他花兩小時在車陣裡開車。",
+"why": "spend 時間＋V-ing 是固定用法：spent two hours driving。",
+"trap": "spent 已經是過去式，空格不必再變過去。"
+},
+{
+"v": "hide",
+"stem": "The spare key is ＿＿ under the flower pot.",
+"o": [
+"hidden",
+"hiding",
+"hide",
+"hid"
+],
+"c": 0,
+"zh": "備用鑰匙藏在花盆底下。",
+"why": "鑰匙是「被」藏的，所以用被動 is＋p.p.：is hidden。",
+"trap": "hide 的過去分詞是 hidden，不是 hided。"
+},
+{
+"v": "hide",
+"stem": "Someone has ＿＿ my shoes again this morning.",
+"o": [
+"hidden",
+"hiding",
+"hide",
+"hides"
+],
+"c": 0,
+"zh": "今天早上又有人把我的鞋藏起來。",
+"why": "have／has 後面接過去分詞：has hidden。",
+"trap": "Someone 當單數用，所以是 has。"
+},
+{
+"v": "hide",
+"stem": "She ＿＿ the letter inside an old book.",
+"o": [
+"hid",
+"hidden",
+"hide",
+"hides"
+],
+"c": 0,
+"zh": "她把那封信藏在一本舊書裡。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 hid。",
+"trap": "過去式是 hid，過去分詞才是 hidden。"
+},
+{
+"v": "hide",
+"stem": "The cat is ＿＿ behind the sofa right now.",
+"o": [
+"hiding",
+"hidden",
+"hide",
+"hides"
+],
+"c": 0,
+"zh": "那隻貓現在躲在沙發後面。",
+"why": "right now 表示正在進行，貓自己躲（主動），所以用 is＋V-ing。",
+"trap": "同樣是 is，主詞自己做就用 V-ing。"
+},
+{
+"v": "steal",
+"stem": "His bike was ＿＿ from the school gate yesterday.",
+"o": [
+"stolen",
+"stealing",
+"steal",
+"stole"
+],
+"c": 0,
+"zh": "他的腳踏車昨天在校門口被偷了。",
+"why": "車是「被」偷的，而且 yesterday 是過去，所以用 was＋p.p.。",
+"trap": "steal 的過去分詞是 stolen，不是 stealed。"
+},
+{
+"v": "steal",
+"stem": "Someone has ＿＿ money from the donation box.",
+"o": [
+"stolen",
+"stealing",
+"steal",
+"steals"
+],
+"c": 0,
+"zh": "有人從捐款箱偷走了錢。",
+"why": "has 後面接過去分詞：has stolen。",
+"trap": "同一個 stolen，配 was 是被動，配 has 是完成式。"
+},
+{
+"v": "steal",
+"stem": "The thief ＿＿ three phones that same night.",
+"o": [
+"stole",
+"stolen",
+"steal",
+"steals"
+],
+"c": 0,
+"zh": "那個小偷同一晚偷了三支手機。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 stole。",
+"trap": "過去式是 stole，過去分詞才是 stolen。"
+},
+{
+"v": "steal",
+"stem": "Nobody should ＿＿ anything from a close friend.",
+"o": [
+"steal",
+"stole",
+"stolen",
+"steals"
+],
+"c": 0,
+"zh": "沒有人應該偷好朋友的東西。",
+"why": "should 是助動詞，後面接原形：should steal。",
+"trap": "Nobody 是單數，但助動詞後面還是原形。"
+},
+{
+"v": "begin",
+"stem": "The movie has already ＿＿ without us.",
+"o": [
+"begun",
+"beginning",
+"begin",
+"begins"
+],
+"c": 0,
+"zh": "電影已經在我們沒到的情況下開始了。",
+"why": "already 配 has，是現在完成式 has＋p.p.：has begun。",
+"trap": "begin 的三態是 begin／began／begun，has 後面用 begun。"
+},
+{
+"v": "begin",
+"stem": "The rain ＿＿ just after we left home.",
+"o": [
+"began",
+"begun",
+"begin",
+"begins"
+],
+"c": 0,
+"zh": "我們剛離開家雨就開始下了。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 began。",
+"trap": "過去式 began 和過去分詞 begun 只差一個母音，別混。"
+},
+{
+"v": "begin",
+"stem": "The first class ＿＿ at eight every morning.",
+"o": [
+"begins",
+"began",
+"beginning",
+"begin"
+],
+"c": 0,
+"zh": "第一節課每天早上八點開始。",
+"why": "every morning 是常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
+"trap": "沒有助動詞時，動詞要配合主詞。"
+},
+{
+"v": "begin",
+"stem": "She was just about to ＿＿ her speech.",
+"o": [
+"begin",
+"began",
+"begun",
+"begins"
+],
+"c": 0,
+"zh": "她正要開始演講。",
+"why": "be about to 後面接原形：to begin。",
+"trap": "was 是過去式沒錯，但 to 後面仍是原形。"
+},
+{
+"v": "understand",
+"stem": "I have never ＿＿ this part of the lesson.",
+"o": [
+"understood",
+"understanding",
+"understand",
+"understands"
+],
+"c": 0,
+"zh": "這一段課文我一直都不懂。",
+"why": "have 後面接過去分詞：have understood。",
+"trap": "understand 的過去分詞是 understood，不是 understanded。"
+},
+{
+"v": "understand",
+"stem": "He ＿＿ the question only after she explained.",
+"o": [
+"understood",
+"understanding",
+"understand",
+"understands"
+],
+"c": 0,
+"zh": "她解釋之後他才懂那個問題。",
+"why": "敘述已發生的事、沒有助動詞，所以用過去式 understood。",
+"trap": "understood 同時是過去式和過去分詞，看前面有沒有 have。"
+},
+{
+"v": "understand",
+"stem": "You will ＿＿ this topic much better next year.",
+"o": [
+"understand",
+"understood",
+"understanding",
+"understands"
+],
+"c": 0,
+"zh": "明年你會更懂這個主題。",
+"why": "will 是助動詞，後面接原形：will understand。",
+"trap": "next year 是未來，但變的是 will。"
+},
+{
+"v": "understand",
+"stem": "My mother ＿＿ three different languages very well.",
+"o": [
+"understands",
+"understood",
+"understanding",
+"understand"
+],
+"c": 0,
+"zh": "我媽媽三種語言都懂得很好。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
+"trap": "languages 是複數，但那是受詞，不影響動詞。"
 }
 ]
