@@ -49,3 +49,19 @@ python3 tools/csv2prep.py preps.csv --dry-run
 ```
 
 **印出「全部通過」才可以交件。**
+
+## 五、用到新的介系詞時要補中文解釋
+
+介系詞題的四個選項每一個都要有中文解釋（`check_bank.py` 會檢查），但很多介系詞
+不在每日 5 字清單裡，`bank['gl']` 原本沒有。用到新的介系詞時，要補進
+`tools/extra/u7_gloss.json`（build_extra 每次重建都會併回 `bank['gl']`）。
+
+跑 `csv2prep.py` 不會發現這件事，要到 `check_bank.py` 才會報「選項缺中文解釋」，
+所以**每次併完一定要跑完整的三步**：
+
+```
+python3 tools/csv2prep.py preps.csv
+python3 tools/build_extra.py
+python3 tools/check_bank.py        # ← 不要接 | tail，會把結束碼吃掉
+python3 tools/split_bank.py
+```
