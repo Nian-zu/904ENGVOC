@@ -2518,5 +2518,845 @@
   "zh": "生日蛋糕到現在還沒有人碰。",
   "why": "yet 配 has → has＋p.p.。",
   "trap": "Nobody 當單數用，所以是 has。"
+ },
+ {
+  "v": "borrow",
+  "stem": "Library books are ＿＿ for two weeks at a time.",
+  "o": [
+   "are borrowed",
+   "are borrowing",
+   "were borrowed",
+   "have borrowed"
+  ],
+  "c": 0,
+  "zh": "圖書館的書一次可以借兩週。",
+  "why": "書是「被」借的，講常態 → are＋p.p.。",
+  "trap": "看到 are 先問：主詞會自己做這個動作嗎？"
+ },
+ {
+  "v": "borrow",
+  "stem": "He is ＿＿ a pen from the girl next to him.",
+  "o": [
+   "is borrowing",
+   "was borrowing",
+   "is borrowed",
+   "has borrowed"
+  ],
+  "c": 0,
+  "zh": "他正在向旁邊的女生借筆。",
+  "why": "他自己借（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是借的人，所以不能用被動。"
+ },
+ {
+  "v": "borrow",
+  "stem": "She has ＿＿ my umbrella and not returned it.",
+  "o": [
+   "has borrowed",
+   "is borrowing",
+   "was borrowing",
+   "is borrowed"
+  ],
+  "c": 0,
+  "zh": "她借了我的傘還沒還。",
+  "why": "動作影響到現在 → has＋p.p.。",
+  "trap": "has 後面要用過去分詞。"
+ },
+ {
+  "v": "count",
+  "stem": "The votes are ＿＿ twice before the result comes out.",
+  "o": [
+   "are counted",
+   "are counting",
+   "were counted",
+   "have counted"
+  ],
+  "c": 0,
+  "zh": "票在結果公布前會數兩次。",
+  "why": "票是「被」數的 → are＋p.p.。",
+  "trap": "票不會自己數，主詞是被動的一方。"
+ },
+ {
+  "v": "count",
+  "stem": "He was ＿＿ his change when the bus left.",
+  "o": [
+   "was counting",
+   "is counting",
+   "was counted",
+   "has counted"
+  ],
+  "c": 0,
+  "zh": "公車開走的時候他正在數零錢。",
+  "why": "left 是過去，而且是那一刻正在做 → was＋V-ing。",
+  "trap": "時間要跟 left 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "count",
+  "stem": "They have ＿＿ the money three separate times.",
+  "o": [
+   "have counted",
+   "are counting",
+   "were counting",
+   "are counted"
+  ],
+  "c": 0,
+  "zh": "那筆錢他們分三次數過。",
+  "why": "動作做完 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have 不是 has。"
+ },
+ {
+  "v": "cross",
+  "stem": "The finish line is ＿＿ by the fastest runner first.",
+  "o": [
+   "is crossed",
+   "is crossing",
+   "was crossed",
+   "has crossed"
+  ],
+  "c": 0,
+  "zh": "終點線由最快的跑者先通過。",
+  "why": "終點線是「被」通過的（by the runner）→ is＋p.p.。",
+  "trap": "by 後面接動作者，是被動句的線索。"
+ },
+ {
+  "v": "cross",
+  "stem": "The old man is ＿＿ the street very slowly.",
+  "o": [
+   "is crossing",
+   "was crossing",
+   "is crossed",
+   "has crossed"
+  ],
+  "c": 0,
+  "zh": "那位老先生正很慢地過馬路。",
+  "why": "他自己過（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是過馬路的人，不是被通過的路。"
+ },
+ {
+  "v": "cross",
+  "stem": "Thousands of birds have ＿＿ the sea this month.",
+  "o": [
+   "have crossed",
+   "are crossing",
+   "were crossing",
+   "are crossed"
+  ],
+  "c": 0,
+  "zh": "這個月有好幾千隻鳥飛越海洋。",
+  "why": "this month 還沒過完 → have＋p.p.。",
+  "trap": "this month 是還沒結束的時間，要用完成式。"
+ },
+ {
+  "v": "deliver",
+  "stem": "Hot meals are ＿＿ to the classrooms at noon.",
+  "o": [
+   "are delivered",
+   "are delivering",
+   "were delivered",
+   "have delivered"
+  ],
+  "c": 0,
+  "zh": "熱餐中午送到各教室。",
+  "why": "餐是「被」送的 → are＋p.p.。",
+  "trap": "餐點不會自己送，主詞是被動的一方。"
+ },
+ {
+  "v": "deliver",
+  "stem": "She was ＿＿ a letter when the dog barked.",
+  "o": [
+   "was delivering",
+   "is delivering",
+   "was delivered",
+   "has delivered"
+  ],
+  "c": 0,
+  "zh": "狗叫的時候她正在送一封信。",
+  "why": "barked 是過去，而且是那一刻正在做 → was＋V-ing。",
+  "trap": "時間要跟 barked 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "deliver",
+  "stem": "The shop has ＿＿ the wrong size again.",
+  "o": [
+   "has delivered",
+   "is delivering",
+   "was delivering",
+   "is delivered"
+  ],
+  "c": 0,
+  "zh": "那家店又送錯尺寸了。",
+  "why": "動作做完而且影響到現在 → has＋p.p.。",
+  "trap": "店自己送（主動），不是被送。"
+ },
+ {
+  "v": "divide",
+  "stem": "The land was ＿＿ among the three brothers.",
+  "o": [
+   "was divided",
+   "was dividing",
+   "is divided",
+   "has divided"
+  ],
+  "c": 0,
+  "zh": "那塊地分給三兄弟。",
+  "why": "地是「被」分的，是已完成的事 → was＋p.p.。",
+  "trap": "地不會自己分，主詞是被動的一方。"
+ },
+ {
+  "v": "divide",
+  "stem": "The teacher is ＿＿ the class into small groups.",
+  "o": [
+   "is dividing",
+   "was dividing",
+   "is divided",
+   "has divided"
+  ],
+  "c": 0,
+  "zh": "老師正在把班上分成小組。",
+  "why": "老師自己分（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是分的人，不是被分的對象。"
+ },
+ {
+  "v": "divide",
+  "stem": "They have ＿＿ the work very fairly.",
+  "o": [
+   "have divided",
+   "are dividing",
+   "were dividing",
+   "are divided"
+  ],
+  "c": 0,
+  "zh": "他們把工作分得很公平。",
+  "why": "動作做完 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have。"
+ },
+ {
+  "v": "enter",
+  "stem": "All the scores are ＿＿ into the computer at night.",
+  "o": [
+   "are entered",
+   "are entering",
+   "were entered",
+   "have entered"
+  ],
+  "c": 0,
+  "zh": "所有分數晚上輸入電腦。",
+  "why": "分數是「被」輸入的 → are＋p.p.。",
+  "trap": "分數不會自己輸入，主詞是被動的一方。"
+ },
+ {
+  "v": "enter",
+  "stem": "A big crowd is ＿＿ the hall right now.",
+  "o": [
+   "is entering",
+   "was entering",
+   "is entered",
+   "has entered"
+  ],
+  "c": 0,
+  "zh": "一大群人現在正進入大廳。",
+  "why": "right now 是現在，人自己進入（主動）→ is＋V-ing。",
+  "trap": "A crowd 當單數用，所以是 is 不是 are。"
+ },
+ {
+  "v": "enter",
+  "stem": "Three new teams have ＿＿ the contest this year.",
+  "o": [
+   "have entered",
+   "are entering",
+   "were entering",
+   "are entered"
+  ],
+  "c": 0,
+  "zh": "今年有三支新隊伍報名參賽。",
+  "why": "this year 還沒過完 → have＋p.p.。",
+  "trap": "this year 要用完成式。"
+ },
+ {
+  "v": "include",
+  "stem": "A free drink is ＿＿ with every lunch box.",
+  "o": [
+   "is included",
+   "is including",
+   "was included",
+   "has included"
+  ],
+  "c": 0,
+  "zh": "每個便當都附一杯免費飲料。",
+  "why": "飲料是「被」包含的 → is＋p.p.。",
+  "trap": "主詞是被包含的東西，所以是被動。"
+ },
+ {
+  "v": "include",
+  "stem": "The writer is ＿＿ more pictures in the new book.",
+  "o": [
+   "is including",
+   "was including",
+   "is included",
+   "has included"
+  ],
+  "c": 0,
+  "zh": "作者正在新書裡放更多圖。",
+  "why": "作者自己放（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是放的人，不是被放的東西。"
+ },
+ {
+  "v": "include",
+  "stem": "They have ＿＿ two extra questions this time.",
+  "o": [
+   "have included",
+   "are including",
+   "were including",
+   "are included"
+  ],
+  "c": 0,
+  "zh": "這次他們多放了兩題。",
+  "why": "動作做完 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have。"
+ },
+ {
+  "v": "lock",
+  "stem": "The side gate is ＿＿ after eight every evening.",
+  "o": [
+   "is locked",
+   "is locking",
+   "was locked",
+   "has locked"
+  ],
+  "c": 0,
+  "zh": "側門每天晚上八點後上鎖。",
+  "why": "門是「被」鎖的 → is＋p.p.。",
+  "trap": "門不會自己鎖，主詞是被動的一方。"
+ },
+ {
+  "v": "lock",
+  "stem": "He was ＿＿ his bike when it began to rain.",
+  "o": [
+   "was locking",
+   "is locking",
+   "was locked",
+   "has locked"
+  ],
+  "c": 0,
+  "zh": "開始下雨的時候他正在鎖腳踏車。",
+  "why": "began 是過去，而且是那一刻正在做 → was＋V-ing。",
+  "trap": "時間要跟 began 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "lock",
+  "stem": "Someone has ＿＿ the classroom from outside.",
+  "o": [
+   "has locked",
+   "is locking",
+   "was locking",
+   "is locked"
+  ],
+  "c": 0,
+  "zh": "有人從外面把教室鎖起來了。",
+  "why": "someone 自己鎖（主動），影響到現在 → has＋p.p.。",
+  "trap": "someone 是做動作的人，所以不能用被動。"
+ },
+ {
+  "v": "name",
+  "stem": "The street was ＿＿ after a famous old teacher.",
+  "o": [
+   "was named",
+   "was naming",
+   "is named",
+   "has named"
+  ],
+  "c": 0,
+  "zh": "那條街以一位有名的老師命名。",
+  "why": "街是「被」命名的 → was＋p.p.。",
+  "trap": "街道不會自己命名，主詞是被動的一方。"
+ },
+ {
+  "v": "name",
+  "stem": "They are ＿＿ the new puppy this afternoon.",
+  "o": [
+   "are naming",
+   "were naming",
+   "are named",
+   "have named"
+  ],
+  "c": 0,
+  "zh": "他們今天下午要給新小狗取名字。",
+  "why": "are＋V-ing 也可以表示已安排好的下午。",
+  "trap": "他們自己取（主動），所以用 V-ing。"
+ },
+ {
+  "v": "name",
+  "stem": "The club has ＿＿ her as the new leader.",
+  "o": [
+   "has named",
+   "is naming",
+   "was naming",
+   "is named"
+  ],
+  "c": 0,
+  "zh": "社團已經指定她當新社長。",
+  "why": "動作做完而且影響到現在 → has＋p.p.。",
+  "trap": "club 當單數用，所以是 has。"
+ },
+ {
+  "v": "plan",
+  "stem": "The whole route was ＿＿ by the bus company.",
+  "o": [
+   "was planned",
+   "was planning",
+   "is planned",
+   "has planned"
+  ],
+  "c": 0,
+  "zh": "整條路線是公車公司規劃的。",
+  "why": "路線是「被」規劃的（by the company）→ was＋p.p.。",
+  "trap": "by the company 是動作者，被動句的線索。"
+ },
+ {
+  "v": "plan",
+  "stem": "She is ＿＿ a long trip for next summer.",
+  "o": [
+   "is planning",
+   "was planning",
+   "is planned",
+   "has planned"
+  ],
+  "c": 0,
+  "zh": "她正在規劃明年夏天的長途旅行。",
+  "why": "她自己規劃（主動），正在進行 → is＋V-ing。",
+  "trap": "plan 的 V-ing 要雙寫 n：planning。"
+ },
+ {
+  "v": "plan",
+  "stem": "They have ＿＿ every detail of the show.",
+  "o": [
+   "have planned",
+   "are planning",
+   "were planning",
+   "are planned"
+  ],
+  "c": 0,
+  "zh": "這場演出每個細節他們都規劃好了。",
+  "why": "動作做完 → have＋p.p.。",
+  "trap": "planned 也要雙寫 n。"
+ },
+ {
+  "v": "point",
+  "stem": "The mistakes are ＿＿ out in bright red ink.",
+  "o": [
+   "are pointed",
+   "are pointing",
+   "were pointed",
+   "have pointed"
+  ],
+  "c": 0,
+  "zh": "錯誤用鮮紅色的筆指出來。",
+  "why": "錯誤是「被」指出的 → are＋p.p.。",
+  "trap": "錯誤不會自己指出，主詞是被動的一方。"
+ },
+ {
+  "v": "point",
+  "stem": "He was ＿＿ at the sky when I looked up.",
+  "o": [
+   "was pointing",
+   "is pointing",
+   "was pointed",
+   "has pointed"
+  ],
+  "c": 0,
+  "zh": "我抬頭的時候他正指著天空。",
+  "why": "looked 是過去，而且是那一刻正在做 → was＋V-ing。",
+  "trap": "時間要跟 looked 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "point",
+  "stem": "The guide has ＿＿ out every famous building.",
+  "o": [
+   "has pointed",
+   "is pointing",
+   "was pointing",
+   "is pointed"
+  ],
+  "c": 0,
+  "zh": "導遊已經把每棟有名的建築都指出來了。",
+  "why": "動作做完 → has＋p.p.。",
+  "trap": "guide 是單數，所以是 has。"
+ },
+ {
+  "v": "print",
+  "stem": "The tickets are ＿＿ on thick white paper.",
+  "o": [
+   "are printed",
+   "are printing",
+   "were printed",
+   "have printed"
+  ],
+  "c": 0,
+  "zh": "票印在厚的白紙上。",
+  "why": "票是「被」印的 → are＋p.p.。",
+  "trap": "票不會自己印，主詞是被動的一方。"
+ },
+ {
+  "v": "print",
+  "stem": "The machine is ＿＿ our class photos now.",
+  "o": [
+   "is printing",
+   "was printing",
+   "is printed",
+   "has printed"
+  ],
+  "c": 0,
+  "zh": "機器現在正在印我們的班級照。",
+  "why": "now 是現在，機器自己印（主動）→ is＋V-ing。",
+  "trap": "機器是做動作的一方，所以用 V-ing。"
+ },
+ {
+  "v": "print",
+  "stem": "They have ＿＿ a thousand copies already.",
+  "o": [
+   "have printed",
+   "are printing",
+   "were printing",
+   "are printed"
+  ],
+  "c": 0,
+  "zh": "他們已經印了一千份。",
+  "why": "already 配 have → have＋p.p.。",
+  "trap": "already 配完成式。"
+ },
+ {
+  "v": "raise",
+  "stem": "The ticket price was ＿＿ at the start of June.",
+  "o": [
+   "was raised",
+   "was raising",
+   "is raised",
+   "has raised"
+  ],
+  "c": 0,
+  "zh": "票價六月初調漲了。",
+  "why": "價格是「被」調漲的 → was＋p.p.。",
+  "trap": "價格不會自己漲，主詞是被動的一方。"
+ },
+ {
+  "v": "raise",
+  "stem": "The crane is ＿＿ the heavy steel beam.",
+  "o": [
+   "is raising",
+   "was raising",
+   "is raised",
+   "has raised"
+  ],
+  "c": 0,
+  "zh": "吊車正在吊起那根重鋼梁。",
+  "why": "吊車自己吊（主動），正在進行 → is＋V-ing。",
+  "trap": "吊車是做動作的一方，不是被吊的東西。"
+ },
+ {
+  "v": "raise",
+  "stem": "They have ＿＿ three puppies since last spring.",
+  "o": [
+   "have raised",
+   "are raising",
+   "were raising",
+   "are raised"
+  ],
+  "c": 0,
+  "zh": "他們從去年春天養了三隻小狗。",
+  "why": "since last spring 配 have → have＋p.p.。",
+  "trap": "since 一出現就是完成式。"
+ },
+ {
+  "v": "reach",
+  "stem": "We have ＿＿ the halfway point of the hike.",
+  "o": [
+   "have reached",
+   "are reaching",
+   "were reaching",
+   "are reached"
+  ],
+  "c": 0,
+  "zh": "我們已經走到健行的一半。",
+  "why": "動作做完而且影響到現在 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have。"
+ },
+ {
+  "v": "reach",
+  "stem": "The water is ＿＿ the top of the bucket.",
+  "o": [
+   "is reaching",
+   "was reaching",
+   "is reached",
+   "has reached"
+  ],
+  "c": 0,
+  "zh": "水正要到桶子的最上面。",
+  "why": "水自己上升（主動），正在進行 → is＋V-ing。",
+  "trap": "水是做動作的一方，所以用 V-ing。"
+ },
+ {
+  "v": "reach",
+  "stem": "An agreement was ＿＿ after three long hours.",
+  "o": [
+   "was reached",
+   "was reaching",
+   "is reached",
+   "has reached"
+  ],
+  "c": 0,
+  "zh": "三個小時後達成了協議。",
+  "why": "協議是「被」達成的 → was＋p.p.。",
+  "trap": "協議不會自己達成，主詞是被動的一方。"
+ },
+ {
+  "v": "record",
+  "stem": "The temperature is ＿＿ three times every day.",
+  "o": [
+   "is recorded",
+   "is recording",
+   "was recorded",
+   "has recorded"
+  ],
+  "c": 0,
+  "zh": "溫度每天記錄三次。",
+  "why": "溫度是「被」記錄的 → is＋p.p.。",
+  "trap": "溫度不會自己記，主詞是被動的一方。"
+ },
+ {
+  "v": "record",
+  "stem": "They were ＿＿ the song when the power went out.",
+  "o": [
+   "were recording",
+   "are recording",
+   "were recorded",
+   "have recorded"
+  ],
+  "c": 0,
+  "zh": "停電的時候他們正在錄那首歌。",
+  "why": "went out 是過去，而且是那一刻正在做 → were＋V-ing。",
+  "trap": "時間要跟 went 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "record",
+  "stem": "She has ＿＿ every match this whole season.",
+  "o": [
+   "has recorded",
+   "is recording",
+   "was recording",
+   "is recorded"
+  ],
+  "c": 0,
+  "zh": "這一季每場比賽她都錄下來了。",
+  "why": "this season 還沒結束 → has＋p.p.。",
+  "trap": "this season 要用完成式。"
+ },
+ {
+  "v": "repeat",
+  "stem": "The safety rules are ＿＿ before every school trip.",
+  "o": [
+   "are repeated",
+   "are repeating",
+   "were repeated",
+   "have repeated"
+  ],
+  "c": 0,
+  "zh": "每次校外教學前都會重複安全規則。",
+  "why": "規則是「被」重複的 → are＋p.p.。",
+  "trap": "規則不會自己重複，主詞是被動的一方。"
+ },
+ {
+  "v": "repeat",
+  "stem": "The parrot is ＿＿ everything we say.",
+  "o": [
+   "is repeating",
+   "was repeating",
+   "is repeated",
+   "has repeated"
+  ],
+  "c": 0,
+  "zh": "那隻鸚鵡正在重複我們說的每句話。",
+  "why": "鸚鵡自己重複（主動），正在進行 → is＋V-ing。",
+  "trap": "鸚鵡是做動作的一方，所以用 V-ing。"
+ },
+ {
+  "v": "repeat",
+  "stem": "The teacher has ＿＿ the question twice for him.",
+  "o": [
+   "has repeated",
+   "is repeating",
+   "was repeating",
+   "is repeated"
+  ],
+  "c": 0,
+  "zh": "老師已經為他把問題重複兩次。",
+  "why": "twice 是累積到現在 → has＋p.p.。",
+  "trap": "teacher 是單數，所以是 has。"
+ },
+ {
+  "v": "replace",
+  "stem": "Worn tires are ＿＿ free of charge at this shop.",
+  "o": [
+   "are replaced",
+   "are replacing",
+   "were replaced",
+   "have replaced"
+  ],
+  "c": 0,
+  "zh": "磨平的輪胎在這家店免費更換。",
+  "why": "輪胎是「被」更換的 → are＋p.p.。",
+  "trap": "輪胎不會自己換，主詞是被動的一方。"
+ },
+ {
+  "v": "replace",
+  "stem": "He was ＿＿ the batteries when it started to beep.",
+  "o": [
+   "was replacing",
+   "is replacing",
+   "was replaced",
+   "has replaced"
+  ],
+  "c": 0,
+  "zh": "它開始叫的時候他正在換電池。",
+  "why": "started 是過去，而且是那一刻正在做 → was＋V-ing。",
+  "trap": "時間要跟 started 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "replace",
+  "stem": "They have ＿＿ the roof of the old barn.",
+  "o": [
+   "have replaced",
+   "are replacing",
+   "were replacing",
+   "are replaced"
+  ],
+  "c": 0,
+  "zh": "他們已經把那座舊穀倉的屋頂換掉。",
+  "why": "動作做完 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have。"
+ },
+ {
+  "v": "report",
+  "stem": "Test results are ＿＿ to parents every term.",
+  "o": [
+   "are reported",
+   "are reporting",
+   "were reported",
+   "have reported"
+  ],
+  "c": 0,
+  "zh": "考試結果每學期回報給家長。",
+  "why": "結果是「被」回報的 → are＋p.p.。",
+  "trap": "結果不會自己回報，主詞是被動的一方。"
+ },
+ {
+  "v": "report",
+  "stem": "A reporter is ＿＿ live from the stadium.",
+  "o": [
+   "is reporting",
+   "was reporting",
+   "is reported",
+   "has reported"
+  ],
+  "c": 0,
+  "zh": "一位記者正在體育場現場報導。",
+  "why": "記者自己報導（主動），正在進行 → is＋V-ing。",
+  "trap": "記者是做動作的人，不是被報導的對象。"
+ },
+ {
+  "v": "report",
+  "stem": "Two students have ＿＿ a missing bicycle.",
+  "o": [
+   "have reported",
+   "are reporting",
+   "were reporting",
+   "are reported"
+  ],
+  "c": 0,
+  "zh": "有兩位學生報失一台腳踏車。",
+  "why": "動作做完而且影響到現在 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have。"
+ },
+ {
+  "v": "save",
+  "stem": "The old painting was ＿＿ from the fire.",
+  "o": [
+   "was saved",
+   "was saving",
+   "is saved",
+   "has saved"
+  ],
+  "c": 0,
+  "zh": "那幅舊畫從火裡被救出來。",
+  "why": "畫是「被」救的 → was＋p.p.。",
+  "trap": "畫不會自己逃，主詞是被動的一方。"
+ },
+ {
+  "v": "save",
+  "stem": "The team is ＿＿ its best player for the final.",
+  "o": [
+   "is saving",
+   "was saving",
+   "is saved",
+   "has saved"
+  ],
+  "c": 0,
+  "zh": "隊伍把最好的球員留到決賽。",
+  "why": "隊伍自己保留（主動），正在進行 → is＋V-ing。",
+  "trap": "team 當單數用，所以是 is。"
+ },
+ {
+  "v": "save",
+  "stem": "They have ＿＿ three cats from that street.",
+  "o": [
+   "have saved",
+   "are saving",
+   "were saving",
+   "are saved"
+  ],
+  "c": 0,
+  "zh": "他們已經從那條街救了三隻貓。",
+  "why": "動作做完 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have。"
+ },
+ {
+  "v": "search",
+  "stem": "All visitors are ＿＿ at the front desk.",
+  "o": [
+   "are searched",
+   "are searching",
+   "were searched",
+   "have searched"
+  ],
+  "c": 0,
+  "zh": "所有訪客都在前台接受檢查。",
+  "why": "訪客是「被」檢查的 → are＋p.p.。",
+  "trap": "主詞是接受動作的人，所以是被動。"
+ },
+ {
+  "v": "search",
+  "stem": "They were ＿＿ the woods when it got dark.",
+  "o": [
+   "were searching",
+   "are searching",
+   "were searched",
+   "have searched"
+  ],
+  "c": 0,
+  "zh": "天黑的時候他們還在搜索那片林子。",
+  "why": "got dark 是過去，而且是那段時間正在做 → were＋V-ing。",
+  "trap": "時間要跟 got 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "search",
+  "stem": "Police have ＿＿ the whole building twice.",
+  "o": [
+   "have searched",
+   "are searching",
+   "were searching",
+   "are searched"
+  ],
+  "c": 0,
+  "zh": "警方已經把整棟建築搜過兩次。",
+  "why": "twice 是累積到現在 → have＋p.p.。",
+  "trap": "police 當複數用，所以是 have 不是 has。"
  }
 ]
