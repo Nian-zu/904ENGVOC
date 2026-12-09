@@ -1,9 +1,33 @@
 [
  {
+  "w": "a couple of",
+  "zh": "幾個",
+  "ex": [
+   "I stayed there for a couple of days.",
+   "She bought a couple of apples on the way."
+  ]
+ },
+ {
+  "w": "according to",
+  "zh": "根據",
+  "ex": [
+   "According to the map, the temple is nearby.",
+   "The plan changed according to the weather report."
+  ]
+ },
+ {
   "w": "across from",
   "zh": "在……對面",
   "ex": [
    "The library is across from the park."
+  ]
+ },
+ {
+  "w": "after all",
+  "zh": "畢竟",
+  "ex": [
+   "Do not be angry with him, he is only six after all.",
+   "We decided to go after all."
   ]
  },
  {
@@ -38,11 +62,27 @@
   ]
  },
  {
+  "w": "as a result",
+  "zh": "因此",
+  "ex": [
+   "He practiced daily and as a result he won.",
+   "The road was closed and as a result we were late."
+  ]
+ },
+ {
   "w": "as soon as",
   "zh": "一……就",
   "ex": [
    "Call me as soon as you get home.",
    "As soon as the bell rang, everyone stood up."
+  ]
+ },
+ {
+  "w": "as usual",
+  "zh": "像平常一樣",
+  "ex": [
+   "He arrived ten minutes early as usual.",
+   "As usual, she finished her homework before dinner."
   ]
  },
  {
@@ -91,6 +131,14 @@
   ]
  },
  {
+  "w": "be born",
+  "zh": "出生",
+  "ex": [
+   "My grandfather was born in a small mountain village.",
+   "Both of my cousins were born in the same year."
+  ]
+ },
+ {
   "w": "be filled with",
   "zh": "充滿",
   "ex": [
@@ -118,6 +166,14 @@
   "ex": [
    "He is interested in learning Japanese this year.",
    "Not many students are interested in this topic."
+  ]
+ },
+ {
+  "w": "be known for",
+  "zh": "以……聞名",
+  "ex": [
+   "This town is known for its hot springs.",
+   "She is known for her kindness to animals."
   ]
  },
  {
@@ -160,6 +216,22 @@
   ]
  },
  {
+  "w": "because of",
+  "zh": "因為",
+  "ex": [
+   "The game was stopped because of the heavy rain.",
+   "He was late because of a traffic accident."
+  ]
+ },
+ {
+  "w": "believe in",
+  "zh": "相信",
+  "ex": [
+   "She still believes in her own dream.",
+   "Many people believe in working hard every day."
+  ]
+ },
+ {
   "w": "belong to",
   "zh": "屬於",
   "ex": [
@@ -193,6 +265,22 @@
   "zh": "燒掉",
   "ex": [
    "The hotel burned down in 1990."
+  ]
+ },
+ {
+  "w": "by accident",
+  "zh": "意外地",
+  "ex": [
+   "I found the old photo by accident.",
+   "He deleted the whole file by accident."
+  ]
+ },
+ {
+  "w": "by mistake",
+  "zh": "弄錯",
+  "ex": [
+   "She took my umbrella by mistake.",
+   "He sent the message to the wrong person by mistake."
   ]
  },
  {
@@ -278,6 +366,14 @@
   ]
  },
  {
+  "w": "come up with",
+  "zh": "提出",
+  "ex": [
+   "She came up with a clever plan quickly.",
+   "Can you come up with a better title?"
+  ]
+ },
+ {
   "w": "cool down",
   "zh": "冷靜；冷卻",
   "ex": [
@@ -308,6 +404,14 @@
   ]
  },
  {
+  "w": "depend on",
+  "zh": "取決於",
+  "ex": [
+   "Our trip depends on the weather this weekend.",
+   "How long it takes depends on the traffic."
+  ]
+ },
+ {
   "w": "dream of",
   "zh": "夢想",
   "ex": [
@@ -322,6 +426,14 @@
   ]
  },
  {
+  "w": "each other",
+  "zh": "彼此",
+  "ex": [
+   "The two sisters help each other every day.",
+   "They looked at each other and said nothing."
+  ]
+ },
+ {
   "w": "eat up",
   "zh": "吃完",
   "ex": [
@@ -333,6 +445,14 @@
   "zh": "最後成為",
   "ex": [
    "If you keep wasting money like that, you may end up having no money."
+  ]
+ },
+ {
+  "w": "fall asleep",
+  "zh": "睡著",
+  "ex": [
+   "He fell asleep on the sofa before dinner.",
+   "The baby falls asleep in the car every time."
   ]
  },
  {
@@ -354,6 +474,14 @@
   "zh": "（從……）掉下",
   "ex": [
    "Linda fell off her scooter and hurt her leg last week."
+  ]
+ },
+ {
+  "w": "far away",
+  "zh": "遙遠",
+  "ex": [
+   "Her new school is quite far away from here.",
+   "The mountains looked blue and far away."
   ]
  },
  {
@@ -384,6 +512,14 @@
   "zh": "找出",
   "ex": [
    "Let's find out the answer."
+  ]
+ },
+ {
+  "w": "for example",
+  "zh": "舉例來說",
+  "ex": [
+   "Many fruits are good for you, oranges for example.",
+   "For example, you could walk instead of driving."
   ]
  },
  {
@@ -418,6 +554,14 @@
   ]
  },
  {
+  "w": "get together",
+  "zh": "聚在一起",
+  "ex": [
+   "Our family gets together every Chinese New Year.",
+   "The old classmates got together after ten years."
+  ]
+ },
+ {
   "w": "give back",
   "zh": "歸還",
   "ex": [
@@ -437,6 +581,14 @@
   "zh": "（用於給別人許可）進行；開始；做",
   "ex": [
    "A: Could I ask you a personal question?\nB: Sure, go ahead."
+  ]
+ },
+ {
+  "w": "go on",
+  "zh": "發生",
+  "ex": [
+   "What is going on in the next room?",
+   "Nobody knew what went on that night."
   ]
  },
  {
@@ -470,11 +622,27 @@
   ]
  },
  {
+  "w": "hand out",
+  "zh": "分發",
+  "ex": [
+   "The teacher handed out the test papers quietly.",
+   "They hand out free water at the finish line."
+  ]
+ },
+ {
   "w": "hang out",
   "zh": "閒晃",
   "ex": [
    "They hang out at the basketball court after school.",
    "We hung out together the whole afternoon."
+  ]
+ },
+ {
+  "w": "have fun",
+  "zh": "玩得開心",
+  "ex": [
+   "The children had fun at the beach all day.",
+   "I hope you have fun on your school trip."
   ]
  },
  {
@@ -535,6 +703,14 @@
   ]
  },
  {
+  "w": "in addition",
+  "zh": "此外",
+  "ex": [
+   "In addition, every student needs a name tag.",
+   "The room is small, and in addition it is dark."
+  ]
+ },
+ {
   "w": "in charge of",
   "zh": "負責",
   "ex": [
@@ -550,6 +726,14 @@
   ]
  },
  {
+  "w": "in front of",
+  "zh": "在……前面",
+  "ex": [
+   "A tall tree stands in front of our house.",
+   "She was sitting in front of me in class."
+  ]
+ },
+ {
   "w": "in order to",
   "zh": "為了",
   "ex": [
@@ -562,6 +746,30 @@
   "zh": "最後",
   "ex": [
    "I hope everything will go well in the end."
+  ]
+ },
+ {
+  "w": "instead of",
+  "zh": "代替",
+  "ex": [
+   "He drank tea instead of coffee this morning.",
+   "We walked instead of taking the bus."
+  ]
+ },
+ {
+  "w": "just in case",
+  "zh": "以防萬一",
+  "ex": [
+   "Take an umbrella just in case.",
+   "She wrote down the number just in case."
+  ]
+ },
+ {
+  "w": "keep an eye on",
+  "zh": "看著",
+  "ex": [
+   "Could you keep an eye on my bag?",
+   "He kept an eye on the pot while it boiled."
   ]
  },
  {
@@ -651,6 +859,14 @@
   ]
  },
  {
+  "w": "make friends",
+  "zh": "交朋友",
+  "ex": [
+   "She makes friends easily at any new school.",
+   "He made friends with the boy next door."
+  ]
+ },
+ {
   "w": "make sure",
   "zh": "確定",
   "ex": [
@@ -663,6 +879,14 @@
   "zh": "下定決心",
   "ex": [
    "I can't make up my mind to buy the car."
+  ]
+ },
+ {
+  "w": "most of",
+  "zh": "大部分",
+  "ex": [
+   "Most of the class passed the first test.",
+   "He spent most of his money on books."
   ]
  },
  {
@@ -700,6 +924,14 @@
   "zh": "另一方面",
   "ex": [
    "I'd like a job that pays more, but on the other hand, I enjoy the work I'm doing at the moment."
+  ]
+ },
+ {
+  "w": "once in a while",
+  "zh": "偶爾",
+  "ex": [
+   "We eat out once in a while.",
+   "She writes to her old teacher once in a while."
   ]
  },
  {
@@ -752,6 +984,22 @@
   ]
  },
  {
+  "w": "plenty of",
+  "zh": "很多",
+  "ex": [
+   "There is plenty of time before the train leaves.",
+   "We have plenty of chairs for everyone."
+  ]
+ },
+ {
+  "w": "point out",
+  "zh": "指出",
+  "ex": [
+   "She pointed out three mistakes in my essay.",
+   "He pointed out that the door was unlocked."
+  ]
+ },
+ {
   "w": "put away",
   "zh": "收拾",
   "ex": [
@@ -787,10 +1035,26 @@
   ]
  },
  {
+  "w": "put together",
+  "zh": "組裝",
+  "ex": [
+   "It took two hours to put together the shelf.",
+   "He put together a model plane last weekend."
+  ]
+ },
+ {
   "w": "put up with",
   "zh": "忍受",
   "ex": [
    "I'm not going to put up with their smoking any longer."
+  ]
+ },
+ {
+  "w": "right away",
+  "zh": "立刻",
+  "ex": [
+   "Please come to the office right away.",
+   "She answered my message right away."
   ]
  },
  {
@@ -865,6 +1129,14 @@
   ]
  },
  {
+  "w": "such as",
+  "zh": "例如",
+  "ex": [
+   "Cold drinks such as juice are on sale today.",
+   "He plays sports such as tennis and swimming."
+  ]
+ },
+ {
   "w": "take a picture / photo",
   "zh": "拍照",
   "ex": [
@@ -890,6 +1162,14 @@
   "zh": "（餐點）外帶",
   "ex": [
    "Do you want that hamburger to eat here or to take away?"
+  ]
+ },
+ {
+  "w": "take care",
+  "zh": "保重",
+  "ex": [
+   "Take care and write to me soon.",
+   "She told her son to take care in the city."
   ]
  },
  {
@@ -919,6 +1199,14 @@
   "zh": "舉行；發生",
   "ex": [
    "When will the basketball game take place?"
+  ]
+ },
+ {
+  "w": "the same as",
+  "zh": "跟……一樣",
+  "ex": [
+   "Her answer was the same as mine.",
+   "This bag is the same as the one you lost."
   ]
  },
  {
@@ -958,6 +1246,14 @@
   ]
  },
  {
+  "w": "turn around",
+  "zh": "轉身",
+  "ex": [
+   "He turned around when he heard his name.",
+   "Please turn around and face the wall."
+  ]
+ },
+ {
   "w": "turn down",
   "zh": "拒絕",
   "ex": [
@@ -990,6 +1286,14 @@
   "zh": "生病；覺得不舒服",
   "ex": [
    "Sorry, I can't go with you. I'm under the weather."
+  ]
+ },
+ {
+  "w": "up to",
+  "zh": "多達",
+  "ex": [
+   "The hall can hold up to five hundred people.",
+   "The trip may take up to four hours."
   ]
  },
  {
@@ -1029,6 +1333,14 @@
   ]
  },
  {
+  "w": "work out",
+  "zh": "健身",
+  "ex": [
+   "He works out at the gym three times a week.",
+   "She started working out after the new year."
+  ]
+ },
+ {
   "w": "worry about",
   "zh": "擔心",
   "ex": [
@@ -1040,6 +1352,14 @@
   "zh": "寫下",
   "ex": [
    "I want all of you to write down your ideas."
+  ]
+ },
+ {
+  "w": "year after year",
+  "zh": "年年",
+  "ex": [
+   "The same birds come back year after year.",
+   "Prices went up year after year in that city."
   ]
  }
 ]
