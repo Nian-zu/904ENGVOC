@@ -1678,5 +1678,845 @@
   "zh": "他們今天早上才從花蓮回來。",
   "why": "this morning 還沒過完、動作剛完成 → 現在完成式 have＋p.p.。",
   "trap": "他們自己回來（主動），不是被送回來。"
+ },
+ {
+  "v": "answer",
+  "stem": "The office phone is ＿＿ by a machine after six.",
+  "o": [
+   "is answered",
+   "is answering",
+   "was answered",
+   "has answered"
+  ],
+  "c": 0,
+  "zh": "六點後辦公室電話由機器接。",
+  "why": "電話是「被」接的，講常態 → is＋p.p.。",
+  "trap": "看到 is 先問：主詞會自己做這個動作嗎？"
+ },
+ {
+  "v": "answer",
+  "stem": "He is ＿＿ the door, please wait a moment.",
+  "o": [
+   "is answering",
+   "was answering",
+   "is answered",
+   "has answered"
+  ],
+  "c": 0,
+  "zh": "他正在去開門，請稍等一下。",
+  "why": "他自己去應門（主動），現在正在做 → is＋V-ing。",
+  "trap": "同樣是 is，主詞自己做就用 V-ing。"
+ },
+ {
+  "v": "answer",
+  "stem": "She has ＿＿ only two of the ten questions.",
+  "o": [
+   "has answered",
+   "is answering",
+   "was answering",
+   "is answered"
+  ],
+  "c": 0,
+  "zh": "十題她只答了兩題。",
+  "why": "動作累積到現在 → 現在完成式 has＋p.p.。",
+  "trap": "has 後面要用過去分詞，不是原形也不是 V-ing。"
+ },
+ {
+  "v": "ask",
+  "stem": "The same question is ＿＿ by every new student.",
+  "o": [
+   "is asked",
+   "is asking",
+   "was asked",
+   "has asked"
+  ],
+  "c": 0,
+  "zh": "每個新生都會問同一個問題。",
+  "why": "問題是「被」問的（by every new student）→ is＋p.p.。",
+  "trap": "by 後面接動作者，是被動句最明顯的線索。"
+ },
+ {
+  "v": "ask",
+  "stem": "He is ＿＿ the teacher about the homework now.",
+  "o": [
+   "is asking",
+   "was asking",
+   "is asked",
+   "has asked"
+  ],
+  "c": 0,
+  "zh": "他現在正在問老師作業的事。",
+  "why": "他自己問（主動），now 是現在 → is＋V-ing。",
+  "trap": "主詞是問的人，所以不能用被動。"
+ },
+ {
+  "v": "ask",
+  "stem": "We have ＿＿ him the same thing three times.",
+  "o": [
+   "have asked",
+   "is asking",
+   "was asking",
+   "is asked"
+  ],
+  "c": 0,
+  "zh": "同一件事我們已經問他三次。",
+  "why": "three times 是累積到現在 → have＋p.p.。",
+  "trap": "three times 要用完成式，不是進行式。"
+ },
+ {
+  "v": "change",
+  "stem": "The tires are ＿＿ every twenty thousand kilometers.",
+  "o": [
+   "are changed",
+   "are changing",
+   "were changed",
+   "have changed"
+  ],
+  "c": 0,
+  "zh": "輪胎每兩萬公里換一次。",
+  "why": "輪胎是「被」換的，講常態 → are＋p.p.。",
+  "trap": "輪胎不會自己換，主詞是被動的一方。"
+ },
+ {
+  "v": "change",
+  "stem": "The weather is ＿＿ very quickly this afternoon.",
+  "o": [
+   "is changing",
+   "was changing",
+   "is changed",
+   "has changed"
+  ],
+  "c": 0,
+  "zh": "今天下午天氣變得很快。",
+  "why": "this afternoon 加上 is，表示正在變化 → is＋V-ing。",
+  "trap": "天氣自己在變，所以是主動進行。"
+ },
+ {
+  "v": "change",
+  "stem": "His voice has ＿＿ a lot since last year.",
+  "o": [
+   "has changed",
+   "is changing",
+   "was changing",
+   "is changed"
+  ],
+  "c": 0,
+  "zh": "他的聲音從去年到現在變了很多。",
+  "why": "since last year 是從過去持續到現在 → has＋p.p.。",
+  "trap": "since 一出現就是完成式。"
+ },
+ {
+  "v": "check",
+  "stem": "Every bag is ＿＿ at the airport gate.",
+  "o": [
+   "is checked",
+   "is checking",
+   "was checked",
+   "has checked"
+  ],
+  "c": 0,
+  "zh": "每個包包在機場登機口都要檢查。",
+  "why": "包包是「被」檢查的 → is＋p.p.。",
+  "trap": "主詞是被處理的東西時用被動。"
+ },
+ {
+  "v": "check",
+  "stem": "The nurse is ＿＿ his temperature right now.",
+  "o": [
+   "is checking",
+   "was checking",
+   "is checked",
+   "has checked"
+  ],
+  "c": 0,
+  "zh": "護士現在正在量他的體溫。",
+  "why": "right now 是現在，護士自己量（主動）→ is＋V-ing。",
+  "trap": "護士是量的人，不是被量的對象。"
+ },
+ {
+  "v": "check",
+  "stem": "I have ＿＿ the whole list three times already.",
+  "o": [
+   "have checked",
+   "is checking",
+   "was checking",
+   "is checked"
+  ],
+  "c": 0,
+  "zh": "整份清單我已經檢查三次了。",
+  "why": "already 配 have → have＋p.p.。",
+  "trap": "already 配完成式。"
+ },
+ {
+  "v": "describe",
+  "stem": "The suspect was ＿＿ as a tall thin man.",
+  "o": [
+   "was described",
+   "was describing",
+   "is described",
+   "has described"
+  ],
+  "c": 0,
+  "zh": "嫌犯被形容成一個高瘦的男子。",
+  "why": "嫌犯是「被」形容的，而且是過去 → was＋p.p.。",
+  "trap": "was 後面接 V-ing 還是 p.p.，看主詞是講的人還是被講的人。"
+ },
+ {
+  "v": "describe",
+  "stem": "She is ＿＿ her village to the new student.",
+  "o": [
+   "is describing",
+   "was describing",
+   "is described",
+   "has described"
+  ],
+  "c": 0,
+  "zh": "她正在向新同學介紹她的村子。",
+  "why": "她自己在描述（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是描述的人，所以不能用被動。"
+ },
+ {
+  "v": "describe",
+  "stem": "Nobody has ＿＿ the smell well enough yet.",
+  "o": [
+   "has described",
+   "is describing",
+   "was describing",
+   "is described"
+  ],
+  "c": 0,
+  "zh": "到現在還沒有人把那個味道形容清楚。",
+  "why": "yet 配 has → has＋p.p.。",
+  "trap": "Nobody 當單數用，所以是 has 不是 have。"
+ },
+ {
+  "v": "discover",
+  "stem": "Gold was ＿＿ in this river a long time ago.",
+  "o": [
+   "was discovered",
+   "was discovering",
+   "is discovered",
+   "has discovered"
+  ],
+  "c": 0,
+  "zh": "很久以前在這條河發現黃金。",
+  "why": "黃金是「被」發現的，ago 是過去 → was＋p.p.。",
+  "trap": "ago 配過去式，不配完成式。"
+ },
+ {
+  "v": "discover",
+  "stem": "They are ＿＿ new kinds of fish every year.",
+  "o": [
+   "are discovering",
+   "were discovering",
+   "are discovered",
+   "have discovered"
+  ],
+  "c": 0,
+  "zh": "他們每年都在發現新魚種。",
+  "why": "every year 加上 are，表示持續在發生 → are＋V-ing。",
+  "trap": "他們自己發現（主動），所以用 V-ing。"
+ },
+ {
+  "v": "discover",
+  "stem": "Doctors have ＿＿ a better way to treat it.",
+  "o": [
+   "have discovered",
+   "are discovering",
+   "were discovering",
+   "are discovered"
+  ],
+  "c": 0,
+  "zh": "醫生已經發現更好的治療方法。",
+  "why": "動作做完而且影響到現在 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have 不是 has。"
+ },
+ {
+  "v": "dry",
+  "stem": "These herbs are ＿＿ and sold in small bags.",
+  "o": [
+   "are dried",
+   "are drying",
+   "were dried",
+   "have dried"
+  ],
+  "c": 0,
+  "zh": "這些草藥曬乾後裝成小袋販售。",
+  "why": "草藥是「被」曬乾的，和 sold 並列，兩邊都是被動。",
+  "trap": "看到並列的 sold 就知道空格也要過去分詞。"
+ },
+ {
+  "v": "dry",
+  "stem": "He was ＿＿ the dishes when the bell rang.",
+  "o": [
+   "was drying",
+   "is drying",
+   "was dried",
+   "has dried"
+  ],
+  "c": 0,
+  "zh": "鐘響的時候他正在擦碗。",
+  "why": "rang 是過去，而且是那一刻正在做 → was＋V-ing。",
+  "trap": "時間要跟 rang 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "dry",
+  "stem": "The ground has ＿＿ since the rain stopped.",
+  "o": [
+   "has dried",
+   "is drying",
+   "was drying",
+   "is dried"
+  ],
+  "c": 0,
+  "zh": "雨停之後地面已經乾了。",
+  "why": "since 配 has → has＋p.p.。",
+  "trap": "since 一出現就是完成式。"
+ },
+ {
+  "v": "explain",
+  "stem": "The new rule was ＿＿ at the morning meeting.",
+  "o": [
+   "was explained",
+   "was explaining",
+   "is explained",
+   "has explained"
+  ],
+  "c": 0,
+  "zh": "新規定在早會上說明過了。",
+  "why": "規定是「被」說明的，而且是過去 → was＋p.p.。",
+  "trap": "規定不會自己說明，主詞是被動的一方。"
+ },
+ {
+  "v": "explain",
+  "stem": "She is ＿＿ the game to the younger children.",
+  "o": [
+   "is explaining",
+   "was explaining",
+   "is explained",
+   "has explained"
+  ],
+  "c": 0,
+  "zh": "她正在向比較小的孩子說明這個遊戲。",
+  "why": "她自己說明（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是說明的人，所以不能用被動。"
+ },
+ {
+  "v": "explain",
+  "stem": "Our coach has ＿＿ this move many times.",
+  "o": [
+   "has explained",
+   "is explaining",
+   "was explaining",
+   "is explained"
+  ],
+  "c": 0,
+  "zh": "這個動作教練已經講過很多次。",
+  "why": "many times 是累積到現在 → has＋p.p.。",
+  "trap": "many times 要用完成式。"
+ },
+ {
+  "v": "fix",
+  "stem": "The old clock is ＿＿ by a man in town.",
+  "o": [
+   "is fixed",
+   "is fixing",
+   "was fixed",
+   "has fixed"
+  ],
+  "c": 0,
+  "zh": "那個老鐘由鎮上一個人修。",
+  "why": "鐘是「被」修的（by a man）→ is＋p.p.。",
+  "trap": "by 後面接動作者，是被動句的線索。"
+ },
+ {
+  "v": "fix",
+  "stem": "They were ＿＿ the front gate when I walked past.",
+  "o": [
+   "were fixing",
+   "are fixing",
+   "were fixed",
+   "have fixed"
+  ],
+  "c": 0,
+  "zh": "我走過的時候他們正在修前門。",
+  "why": "walked 是過去，而且是那一刻正在做 → were＋V-ing。",
+  "trap": "時間要跟 walked 一致用過去式的 be 動詞。"
+ },
+ {
+  "v": "fix",
+  "stem": "Nobody has ＿＿ the broken window yet.",
+  "o": [
+   "has fixed",
+   "is fixing",
+   "was fixing",
+   "is fixed"
+  ],
+  "c": 0,
+  "zh": "破掉的窗戶到現在還沒有人修。",
+  "why": "yet 配 has → has＋p.p.。",
+  "trap": "Nobody 當單數用，所以是 has。"
+ },
+ {
+  "v": "follow",
+  "stem": "This path is ＿＿ by hundreds of hikers each year.",
+  "o": [
+   "is followed",
+   "is following",
+   "was followed",
+   "has followed"
+  ],
+  "c": 0,
+  "zh": "這條步道每年有好幾百人走。",
+  "why": "步道是「被」走的（by hikers）→ is＋p.p.。",
+  "trap": "by hikers 是動作者，步道是被動的一方。"
+ },
+ {
+  "v": "follow",
+  "stem": "A black car was ＿＿ us for several kilometers.",
+  "o": [
+   "was following",
+   "is following",
+   "was followed",
+   "has followed"
+  ],
+  "c": 0,
+  "zh": "有一台黑車跟了我們好幾公里。",
+  "why": "過去某段時間正在做，車自己跟（主動）→ was＋V-ing。",
+  "trap": "was 後面接 V-ing 還是 p.p.，看主詞是跟的人還是被跟的人。"
+ },
+ {
+  "v": "follow",
+  "stem": "The students have ＿＿ the plan very closely.",
+  "o": [
+   "have followed",
+   "are following",
+   "were following",
+   "are followed"
+  ],
+  "c": 0,
+  "zh": "學生一直很嚴格照著計畫做。",
+  "why": "動作持續到現在 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have。"
+ },
+ {
+  "v": "improve",
+  "stem": "The old road was ＿＿ two summers ago.",
+  "o": [
+   "was improved",
+   "was improving",
+   "is improved",
+   "has improved"
+  ],
+  "c": 0,
+  "zh": "那條舊路兩個夏天前整修過。",
+  "why": "路是「被」整修的，ago 是過去 → was＋p.p.。",
+  "trap": "ago 配過去式，不配完成式。"
+ },
+ {
+  "v": "improve",
+  "stem": "His writing is ＿＿ week by week now.",
+  "o": [
+   "is improving",
+   "was improving",
+   "is improved",
+   "has improved"
+  ],
+  "c": 0,
+  "zh": "他的作文一週一週在進步。",
+  "why": "week by week 加上 is，表示持續在變化 → is＋V-ing。",
+  "trap": "作文自己在進步，所以是主動進行。"
+ },
+ {
+  "v": "improve",
+  "stem": "Our team has ＿＿ since the new coach came.",
+  "o": [
+   "has improved",
+   "is improving",
+   "was improving",
+   "is improved"
+  ],
+  "c": 0,
+  "zh": "新教練來了之後我們隊進步了。",
+  "why": "since 配 has → has＋p.p.。",
+  "trap": "since 一出現就是完成式。"
+ },
+ {
+  "v": "introduce",
+  "stem": "Paper money was ＿＿ in China many years ago.",
+  "o": [
+   "was introduced",
+   "was introducing",
+   "is introduced",
+   "has introduced"
+  ],
+  "c": 0,
+  "zh": "紙鈔很多年前在中國開始使用。",
+  "why": "紙鈔是「被」引入的，ago 是過去 → was＋p.p.。",
+  "trap": "紙鈔不會自己引入，主詞是被動的一方。"
+ },
+ {
+  "v": "introduce",
+  "stem": "The host is ＿＿ the next singer right now.",
+  "o": [
+   "is introducing",
+   "was introducing",
+   "is introduced",
+   "has introduced"
+  ],
+  "c": 0,
+  "zh": "主持人現在正在介紹下一位歌手。",
+  "why": "right now 是現在，主持人自己介紹（主動）→ is＋V-ing。",
+  "trap": "主詞是介紹的人，不是被介紹的人。"
+ },
+ {
+  "v": "introduce",
+  "stem": "They have ＿＿ three new dishes this month.",
+  "o": [
+   "have introduced",
+   "are introducing",
+   "were introducing",
+   "are introduced"
+  ],
+  "c": 0,
+  "zh": "他們這個月推出了三道新菜。",
+  "why": "this month 還沒過完 → have＋p.p.。",
+  "trap": "this month 是還沒結束的時間，要用完成式。"
+ },
+ {
+  "v": "join",
+  "stem": "The two rivers are ＿＿ just outside the town.",
+  "o": [
+   "are joined",
+   "are joining",
+   "were joined",
+   "have joined"
+  ],
+  "c": 0,
+  "zh": "那兩條河在鎮外匯合。",
+  "why": "河是「被」接在一起的 → are＋p.p.。",
+  "trap": "河不會自己接起來，主詞是被動的一方。"
+ },
+ {
+  "v": "join",
+  "stem": "Two new members are ＿＿ us this Friday.",
+  "o": [
+   "are joining",
+   "were joining",
+   "are joined",
+   "have joined"
+  ],
+  "c": 0,
+  "zh": "這星期五有兩位新成員要加入我們。",
+  "why": "are＋V-ing 也可以表示已安排好的未來。",
+  "trap": "this Friday 是未來，但這裡用進行式表示已安排好。"
+ },
+ {
+  "v": "join",
+  "stem": "She has ＿＿ the school choir since September.",
+  "o": [
+   "has joined",
+   "is joining",
+   "was joining",
+   "is joined"
+  ],
+  "c": 0,
+  "zh": "她從九月就加入學校合唱團。",
+  "why": "since September 配 has → has＋p.p.。",
+  "trap": "since 一出現就是完成式。"
+ },
+ {
+  "v": "measure",
+  "stem": "The field was ＿＿ before the fence was built.",
+  "o": [
+   "was measured",
+   "was measuring",
+   "is measured",
+   "has measured"
+  ],
+  "c": 0,
+  "zh": "圍籬蓋之前那塊田量過了。",
+  "why": "田是「被」測量的，而且是過去 → was＋p.p.。",
+  "trap": "句子裡有兩個 was，兩邊都是被動。"
+ },
+ {
+  "v": "measure",
+  "stem": "The tailor is ＿＿ my arm right now.",
+  "o": [
+   "is measuring",
+   "was measuring",
+   "is measured",
+   "has measured"
+  ],
+  "c": 0,
+  "zh": "裁縫現在正在量我的手臂。",
+  "why": "right now 是現在，裁縫自己量（主動）→ is＋V-ing。",
+  "trap": "主詞是量的人，不是被量的對象。"
+ },
+ {
+  "v": "measure",
+  "stem": "They have ＿＿ the water level every morning.",
+  "o": [
+   "have measured",
+   "are measuring",
+   "were measuring",
+   "are measured"
+  ],
+  "c": 0,
+  "zh": "他們每天早上都量水位。",
+  "why": "動作持續到現在 → have＋p.p.。",
+  "trap": "主詞是複數，所以是 have。"
+ },
+ {
+  "v": "mix",
+  "stem": "Oil and water are never ＿＿ well together.",
+  "o": [
+   "are mixed",
+   "are mixing",
+   "were mixed",
+   "have mixed"
+  ],
+  "c": 0,
+  "zh": "油和水從來混不勻。",
+  "why": "油和水是「被」混的 → are＋p.p.。never 插在中間不影響。",
+  "trap": "never 插在 are 和動詞之間，後面還是過去分詞。"
+ },
+ {
+  "v": "mix",
+  "stem": "He is ＿＿ cement in a big plastic bucket.",
+  "o": [
+   "is mixing",
+   "was mixing",
+   "is mixed",
+   "has mixed"
+  ],
+  "c": 0,
+  "zh": "他正在一個大塑膠桶裡攪水泥。",
+  "why": "他自己攪（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是攪的人，所以不能用被動。"
+ },
+ {
+  "v": "mix",
+  "stem": "She has ＿＿ the two bags of flour already.",
+  "o": [
+   "has mixed",
+   "is mixing",
+   "was mixing",
+   "is mixed"
+  ],
+  "c": 0,
+  "zh": "她已經把那兩袋麵粉混好了。",
+  "why": "already 配 has → has＋p.p.。",
+  "trap": "already 配完成式。"
+ },
+ {
+  "v": "move",
+  "stem": "The heavy piano was ＿＿ by four strong men.",
+  "o": [
+   "was moved",
+   "was moving",
+   "is moved",
+   "has moved"
+  ],
+  "c": 0,
+  "zh": "那台重鋼琴是四個壯漢搬的。",
+  "why": "鋼琴是「被」搬的（by four men）→ was＋p.p.。",
+  "trap": "by four men 是動作者，鋼琴是被動的一方。"
+ },
+ {
+  "v": "move",
+  "stem": "The line is ＿＿ very slowly this morning.",
+  "o": [
+   "is moving",
+   "was moving",
+   "is moved",
+   "has moved"
+  ],
+  "c": 0,
+  "zh": "今天早上隊伍移動得很慢。",
+  "why": "this morning 加上 is，表示正在進行 → is＋V-ing。",
+  "trap": "隊伍自己在移動，所以是主動進行。"
+ },
+ {
+  "v": "move",
+  "stem": "They have ＿＿ the bus stop to another corner.",
+  "o": [
+   "have moved",
+   "are moving",
+   "were moving",
+   "are moved"
+  ],
+  "c": 0,
+  "zh": "他們把公車站牌移到另一個轉角了。",
+  "why": "動作做完而且影響到現在 → have＋p.p.。",
+  "trap": "他們自己搬（主動），不是被搬。"
+ },
+ {
+  "v": "offer",
+  "stem": "Free lessons are ＿＿ to new members here.",
+  "o": [
+   "are offered",
+   "are offering",
+   "were offered",
+   "have offered"
+  ],
+  "c": 0,
+  "zh": "這裡提供新成員免費課程。",
+  "why": "課程是「被」提供的 → are＋p.p.。",
+  "trap": "課程不會自己提供，主詞是被動的一方。"
+ },
+ {
+  "v": "offer",
+  "stem": "The museum is ＿＿ free tickets this weekend.",
+  "o": [
+   "is offering",
+   "was offering",
+   "is offered",
+   "has offered"
+  ],
+  "c": 0,
+  "zh": "博物館這個週末提供免費門票。",
+  "why": "this weekend 加上 is，表示這段時間在做 → is＋V-ing。",
+  "trap": "博物館自己提供（主動），所以用 V-ing。"
+ },
+ {
+  "v": "offer",
+  "stem": "He has ＿＿ to help us three different times.",
+  "o": [
+   "has offered",
+   "is offering",
+   "was offering",
+   "is offered"
+  ],
+  "c": 0,
+  "zh": "他已經三次表示要幫我們。",
+  "why": "three times 是累積到現在 → has＋p.p.。",
+  "trap": "three times 要用完成式。"
+ },
+ {
+  "v": "pass",
+  "stem": "The ball was ＿＿ to the tallest player.",
+  "o": [
+   "was passed",
+   "was passing",
+   "is passed",
+   "has passed"
+  ],
+  "c": 0,
+  "zh": "球傳給了最高的那位球員。",
+  "why": "球是「被」傳的 → was＋p.p.。",
+  "trap": "球不會自己傳，主詞是被動的一方。"
+ },
+ {
+  "v": "pass",
+  "stem": "A big truck is ＿＿ our car right now.",
+  "o": [
+   "is passing",
+   "was passing",
+   "is passed",
+   "has passed"
+  ],
+  "c": 0,
+  "zh": "一台大貨車現在正在超越我們的車。",
+  "why": "right now 是現在，貨車自己超越（主動）→ is＋V-ing。",
+  "trap": "主詞是超越的一方，不是被超越的一方。"
+ },
+ {
+  "v": "pass",
+  "stem": "Two whole hours have ＿＿ since he left home.",
+  "o": [
+   "have passed",
+   "are passing",
+   "were passing",
+   "are passed"
+  ],
+  "c": 0,
+  "zh": "他離家後已經過了整整兩小時。",
+  "why": "since 配 have → have＋p.p.。",
+  "trap": "since 一出現就是完成式。"
+ },
+ {
+  "v": "pull",
+  "stem": "The old cart was ＿＿ by two large horses.",
+  "o": [
+   "was pulled",
+   "was pulling",
+   "is pulled",
+   "has pulled"
+  ],
+  "c": 0,
+  "zh": "那台舊板車是兩匹大馬拉的。",
+  "why": "板車是「被」拉的（by two horses）→ was＋p.p.。",
+  "trap": "by two horses 是動作者，板車是被動的一方。"
+ },
+ {
+  "v": "pull",
+  "stem": "He is ＿＿ a heavy box across the floor.",
+  "o": [
+   "is pulling",
+   "was pulling",
+   "is pulled",
+   "has pulled"
+  ],
+  "c": 0,
+  "zh": "他正把一個重箱子拖過地板。",
+  "why": "他自己拉（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是拉的人，所以不能用被動。"
+ },
+ {
+  "v": "pull",
+  "stem": "They have ＿＿ down the old wall already.",
+  "o": [
+   "have pulled",
+   "are pulling",
+   "were pulling",
+   "are pulled"
+  ],
+  "c": 0,
+  "zh": "他們已經把那道舊牆拆掉了。",
+  "why": "already 配 have → have＋p.p.。",
+  "trap": "already 配完成式。"
+ },
+ {
+  "v": "touch",
+  "stem": "These old books are never ＿＿ by visitors.",
+  "o": [
+   "are touched",
+   "are touching",
+   "were touched",
+   "have touched"
+  ],
+  "c": 0,
+  "zh": "這些舊書從來不讓參觀的人碰。",
+  "why": "書是「被」碰的（by visitors）→ are＋p.p.。never 插在中間不影響。",
+  "trap": "never 插在 are 和動詞之間，後面還是過去分詞。"
+ },
+ {
+  "v": "touch",
+  "stem": "She is ＿＿ the cloth to feel how soft it is.",
+  "o": [
+   "is touching",
+   "was touching",
+   "is touched",
+   "has touched"
+  ],
+  "c": 0,
+  "zh": "她正在摸那塊布，感覺有多軟。",
+  "why": "她自己摸（主動），正在進行 → is＋V-ing。",
+  "trap": "主詞是摸的人，所以不能用被動。"
+ },
+ {
+  "v": "touch",
+  "stem": "Nobody has ＿＿ the birthday cake yet.",
+  "o": [
+   "has touched",
+   "is touching",
+   "was touching",
+   "is touched"
+  ],
+  "c": 0,
+  "zh": "生日蛋糕到現在還沒有人碰。",
+  "why": "yet 配 has → has＋p.p.。",
+  "trap": "Nobody 當單數用，所以是 has。"
  }
 ]
