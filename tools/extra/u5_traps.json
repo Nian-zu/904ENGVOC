@@ -6704,5 +6704,845 @@
 "zh": "球迷已經喊了整整二十分鐘。",
 "why": "for twenty minutes 配 have → have＋p.p.。",
 "trap": "for＋一段時間配完成式。"
+},
+{
+"v": "stay",
+"stem": "They ＿＿ in a tent for two nights.",
+"o": [
+"stayed",
+"staying",
+"stay",
+"stays"
+],
+"c": 0,
+"zh": "他們在帳篷裡住了兩晚。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有 have、沒有 be 的時候，動詞自己變過去式。"
+},
+{
+"v": "stay",
+"stem": "You should ＿＿ home if you feel sick.",
+"o": [
+"stay",
+"stayed",
+"staying",
+"stays"
+],
+"c": 0,
+"zh": "如果不舒服你應該待在家。",
+"why": "should 是助動詞，後面接原形。",
+"trap": "feel 是另一個子句的動詞，不影響空格。"
+},
+{
+"v": "stay",
+"stem": "She is ＿＿ with her cousins this week.",
+"o": [
+"staying",
+"stayed",
+"stay",
+"stays"
+],
+"c": 0,
+"zh": "她這星期住在表親家。",
+"why": "this week 加上 is，表示這段時間在做 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "stay",
+"stem": "We have ＿＿ here for three whole nights.",
+"o": [
+"stayed",
+"staying",
+"stay",
+"stays"
+],
+"c": 0,
+"zh": "我們已經在這裡住了整整三晚。",
+"why": "for three nights 配 have → have＋p.p.。",
+"trap": "for＋一段時間配完成式。"
+},
+{
+"v": "stop",
+"stem": "The game is ＿＿ when it rains hard.",
+"o": [
+"stopped",
+"stopping",
+"stop",
+"to stop"
+],
+"c": 0,
+"zh": "下大雨的時候比賽會中止。",
+"why": "比賽是「被」中止的 → is＋p.p.。",
+"trap": "比賽不會自己停，主詞是被動的一方。"
+},
+{
+"v": "stop",
+"stem": "The bus ＿＿ twice before our street.",
+"o": [
+"stopped",
+"stopping",
+"stop",
+"stops"
+],
+"c": 0,
+"zh": "公車在我們那條街前停了兩次。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "stop 的過去式要雙寫 p：stopped。"
+},
+{
+"v": "stop",
+"stem": "She kept walking without ＿＿ to rest.",
+"o": [
+"stopping",
+"stopped",
+"stop",
+"stops"
+],
+"c": 0,
+"zh": "她一直走，沒有停下來休息。",
+"why": "without 是介系詞，後面接動名詞。",
+"trap": "walking 是另一個結構，空格要配 without。"
+},
+{
+"v": "stop",
+"stem": "This train ＿＿ at every small station.",
+"o": [
+"stops",
+"stopped",
+"stopping",
+"stop"
+],
+"c": 0,
+"zh": "這班火車每個小站都停。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "suggest",
+"stem": "He ＿＿ a different plan at the meeting.",
+"o": [
+"suggested",
+"suggesting",
+"suggest",
+"suggests"
+],
+"c": 0,
+"zh": "他在會議上提出一個不同的計畫。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "suggest",
+"stem": "She has ＿＿ two ways to save water.",
+"o": [
+"suggested",
+"suggesting",
+"suggest",
+"suggests"
+],
+"c": 0,
+"zh": "她已經提出兩個省水的方法。",
+"why": "have／has 後面接過去分詞。",
+"trap": "has 後面要用過去分詞，不是原形。"
+},
+{
+"v": "suggest",
+"stem": "What are you ＿＿ we do tonight?",
+"o": [
+"suggesting",
+"suggested",
+"suggest",
+"suggests"
+],
+"c": 0,
+"zh": "你建議我們今晚做什麼？",
+"why": "are 加上現在正在進行 → are＋V-ing。",
+"trap": "疑問句的 are 後面一樣接 V-ing。"
+},
+{
+"v": "suggest",
+"stem": "A new route is ＿＿ in the guide book.",
+"o": [
+"suggested",
+"suggesting",
+"suggest",
+"to suggest"
+],
+"c": 0,
+"zh": "導覽書裡建議了一條新路線。",
+"why": "路線是「被」建議的 → is＋p.p.。",
+"trap": "主詞是被建議的東西，所以是被動。"
+},
+{
+"v": "swim",
+"stem": "Can you ＿＿ across this very wide river?",
+"o": [
+"swim",
+"swam",
+"swum",
+"swims"
+],
+"c": 0,
+"zh": "你能游過這條很寬的河嗎？",
+"why": "Can 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "swim",
+"stem": "Look, the dog is ＿＿ to the boat.",
+"o": [
+"swimming",
+"swam",
+"swim",
+"swims"
+],
+"c": 0,
+"zh": "你看，那隻狗正游向船。",
+"why": "Look 加上正在發生 → is＋V-ing。",
+"trap": "swim 的 V-ing 要雙寫 m：swimming。"
+},
+{
+"v": "swim",
+"stem": "He ＿＿ twenty laps before his breakfast.",
+"o": [
+"swam",
+"swum",
+"swim",
+"swims"
+],
+"c": 0,
+"zh": "他早餐前游了二十趟。",
+"why": "敘述已發生的事、沒有助動詞，用過去式 swam。",
+"trap": "swim 的三態是 swim／swam／swum。"
+},
+{
+"v": "swim",
+"stem": "She has ＿＿ in that lake many times.",
+"o": [
+"swum",
+"swimming",
+"swim",
+"swam"
+],
+"c": 0,
+"zh": "她在那座湖游過很多次。",
+"why": "many times 配 has → has＋p.p.：has swum。",
+"trap": "have 後面用 swum，不是 swam。"
+},
+{
+"v": "taste",
+"stem": "This soup ＿＿ much better with salt.",
+"o": [
+"tastes",
+"tasted",
+"tasting",
+"taste"
+],
+"c": 0,
+"zh": "這湯加鹽好喝多了。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "taste",
+"stem": "Would you like to ＿＿ the new cake?",
+"o": [
+"taste",
+"tasted",
+"tasting",
+"tastes"
+],
+"c": 0,
+"zh": "你想嚐嚐那個新蛋糕嗎？",
+"why": "would like to 後面接原形。",
+"trap": "would 是助動詞，但真正決定空格的是後面的 to。"
+},
+{
+"v": "taste",
+"stem": "I have never ＿＿ anything so very sweet.",
+"o": [
+"tasted",
+"tasting",
+"taste",
+"tastes"
+],
+"c": 0,
+"zh": "我從來沒嚐過這麼甜的東西。",
+"why": "have 後面接過去分詞；never 插在中間不影響。",
+"trap": "never 插在 have 和動詞之間，後面還是過去分詞。"
+},
+{
+"v": "taste",
+"stem": "She is ＿＿ the soup to check the salt.",
+"o": [
+"tasting",
+"tasted",
+"taste",
+"tastes"
+],
+"c": 0,
+"zh": "她正在嚐湯看鹽夠不夠。",
+"why": "is 加上正在進行，她自己嚐（主動）→ is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "thank",
+"stem": "Please ＿＿ your aunt for the gift.",
+"o": [
+"thank",
+"thanked",
+"thanking",
+"thanks"
+],
+"c": 0,
+"zh": "請謝謝你阿姨送的禮物。",
+"why": "祈使句動詞用原形：Please thank。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "thank",
+"stem": "He ＿＿ everyone before leaving the room.",
+"o": [
+"thanked",
+"thanking",
+"thank",
+"thanks"
+],
+"c": 0,
+"zh": "他離開房間前謝謝每個人。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "leaving 是介系詞後面的動名詞，不影響空格。"
+},
+{
+"v": "thank",
+"stem": "She is ＿＿ the guests at the front door.",
+"o": [
+"thanking",
+"thanked",
+"thank",
+"thanks"
+],
+"c": 0,
+"zh": "她正在門口謝謝客人。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "thank",
+"stem": "We have ＿＿ him twice already today.",
+"o": [
+"thanked",
+"thanking",
+"thank",
+"thanks"
+],
+"c": 0,
+"zh": "我們今天已經謝過他兩次。",
+"why": "already 配 have → have＋p.p.。",
+"trap": "already 配完成式。"
+},
+{
+"v": "throw",
+"stem": "He ＿＿ the stone into the deep pond.",
+"o": [
+"threw",
+"thrown",
+"throw",
+"throws"
+],
+"c": 0,
+"zh": "他把石頭丟進深池塘。",
+"why": "敘述已發生的事、沒有助動詞，用過去式 threw。",
+"trap": "throw 的三態是 throw／threw／thrown。"
+},
+{
+"v": "throw",
+"stem": "Someone has ＿＿ paper on the floor.",
+"o": [
+"thrown",
+"throwing",
+"throw",
+"threw"
+],
+"c": 0,
+"zh": "有人把紙丟在地上。",
+"why": "has 後面接過去分詞：has thrown。",
+"trap": "have 後面用 thrown，不是 threw。"
+},
+{
+"v": "throw",
+"stem": "Do not ＿＿ anything out of the window.",
+"o": [
+"throw",
+"threw",
+"thrown",
+"throws"
+],
+"c": 0,
+"zh": "不要把任何東西丟出窗外。",
+"why": "Do not 的 do 是助動詞，後面接原形。",
+"trap": "否定句的 do 也是助動詞，後面一律原形。"
+},
+{
+"v": "throw",
+"stem": "The children are ＿＿ snowballs in the yard.",
+"o": [
+"throwing",
+"thrown",
+"throw",
+"throws"
+],
+"c": 0,
+"zh": "孩子們在院子裡丟雪球。",
+"why": "are 加上正在發生 → are＋V-ing。",
+"trap": "are 後面主動用 V-ing。"
+},
+{
+"v": "train",
+"stem": "New workers are ＿＿ for two whole weeks.",
+"o": [
+"trained",
+"training",
+"train",
+"to train"
+],
+"c": 0,
+"zh": "新員工受訓兩整週。",
+"why": "員工是「被」訓練的 → are＋p.p.。",
+"trap": "主詞是接受訓練的人，所以是被動。"
+},
+{
+"v": "train",
+"stem": "The team is ＿＿ hard for the final.",
+"o": [
+"training",
+"trained",
+"train",
+"trains"
+],
+"c": 0,
+"zh": "隊伍正為決賽努力訓練。",
+"why": "is 加上正在進行，隊伍自己練（主動）→ is＋V-ing。",
+"trap": "和上一題比：被訓練用 p.p.，自己練用 V-ing。"
+},
+{
+"v": "train",
+"stem": "He has ＿＿ with that coach since June.",
+"o": [
+"trained",
+"training",
+"train",
+"trains"
+],
+"c": 0,
+"zh": "他從六月就跟那位教練訓練。",
+"why": "since June 配 has → has＋p.p.。",
+"trap": "since 一出現就是完成式。"
+},
+{
+"v": "train",
+"stem": "He hopes to ＿＿ as a baker one day.",
+"o": [
+"train",
+"trained",
+"training",
+"trains"
+],
+"c": 0,
+"zh": "他希望有一天受訓成為麵包師。",
+"why": "hope to 後面接原形。",
+"trap": "hopes 已經加了 s，to 後面不跟著變。"
+},
+{
+"v": "travel",
+"stem": "They have ＿＿ to six different countries.",
+"o": [
+"traveled",
+"traveling",
+"travel",
+"travels"
+],
+"c": 0,
+"zh": "他們已經去過六個不同的國家。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "travel",
+"stem": "We ＿＿ by train all the way there.",
+"o": [
+"traveled",
+"traveling",
+"travel",
+"travels"
+],
+"c": 0,
+"zh": "我們一路搭火車去那裡。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "travel",
+"stem": "She is ＿＿ in Japan right now.",
+"o": [
+"traveling",
+"traveled",
+"travel",
+"travels"
+],
+"c": 0,
+"zh": "她現在正在日本旅行。",
+"why": "right now 是現在 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "travel",
+"stem": "My uncle ＿＿ for work every month.",
+"o": [
+"travels",
+"traveled",
+"traveling",
+"travel"
+],
+"c": 0,
+"zh": "我叔叔每個月都因公出差。",
+"why": "every month 是常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時就看主詞。"
+},
+{
+"v": "treat",
+"stem": "Every student is ＿＿ the same way here.",
+"o": [
+"treated",
+"treating",
+"treat",
+"to treat"
+],
+"c": 0,
+"zh": "這裡每個學生都受到同樣的對待。",
+"why": "學生是「被」對待的 → is＋p.p.。",
+"trap": "Every student 是單數，而且是被對待，所以 is treated。"
+},
+{
+"v": "treat",
+"stem": "The doctor ＿＿ his cut right away.",
+"o": [
+"treated",
+"treating",
+"treat",
+"treats"
+],
+"c": 0,
+"zh": "醫生立刻處理他的傷口。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "treat",
+"stem": "You should ＿＿ others the way you want.",
+"o": [
+"treat",
+"treated",
+"treating",
+"treats"
+],
+"c": 0,
+"zh": "你應該用你希望被對待的方式對待別人。",
+"why": "should 是助動詞，後面接原形。",
+"trap": "want 是另一個子句的動詞，不影響空格。"
+},
+{
+"v": "treat",
+"stem": "They have ＿＿ us very kindly all week.",
+"o": [
+"treated",
+"treating",
+"treat",
+"treats"
+],
+"c": 0,
+"zh": "他們整個星期都對我們很好。",
+"why": "all week 配 have → have＋p.p.。",
+"trap": "all week 還沒結束，要用完成式。"
+},
+{
+"v": "try",
+"stem": "She ＿＿ three times before she got it.",
+"o": [
+"tried",
+"trying",
+"try",
+"tries"
+],
+"c": 0,
+"zh": "她試了三次才做到。",
+"why": "和 got 一樣是過去的事、沒有助動詞，用過去式。",
+"trap": "try 字尾是 y，過去式是 tried 不是 tryed。"
+},
+{
+"v": "try",
+"stem": "He always ＿＿ his best in every game.",
+"o": [
+"tries",
+"tried",
+"trying",
+"try"
+],
+"c": 0,
+"zh": "他每場比賽都盡力。",
+"why": "always 是常態、沒有助動詞，主詞第三人稱單數，字尾 y 改 ies。",
+"trap": "try 字尾是 y，第三人稱單數是 tries。"
+},
+{
+"v": "try",
+"stem": "I am ＿＿ to open this heavy window.",
+"o": [
+"trying",
+"tried",
+"try",
+"tries"
+],
+"c": 0,
+"zh": "我正在試著打開這扇重窗戶。",
+"why": "am 加上正在進行 → am＋V-ing。",
+"trap": "am 後面主動用 V-ing。"
+},
+{
+"v": "try",
+"stem": "We have ＿＿ every key on the ring.",
+"o": [
+"tried",
+"trying",
+"try",
+"tries"
+],
+"c": 0,
+"zh": "鑰匙圈上每把鑰匙我們都試過了。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "turn",
+"stem": "Please ＿＿ left at the second corner.",
+"o": [
+"turn",
+"turned",
+"turning",
+"turns"
+],
+"c": 0,
+"zh": "請在第二個轉角左轉。",
+"why": "祈使句動詞用原形：Please turn。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "turn",
+"stem": "The sky ＿＿ dark very suddenly today.",
+"o": [
+"turned",
+"turning",
+"turn",
+"turns"
+],
+"c": 0,
+"zh": "今天天空突然就暗了。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "today 也可以配過去式，因為事情已經發生了。"
+},
+{
+"v": "turn",
+"stem": "The lights are ＿＿ off at ten every night.",
+"o": [
+"turned",
+"turning",
+"turn",
+"to turn"
+],
+"c": 0,
+"zh": "燈每天晚上十點關掉。",
+"why": "燈是「被」關的 → are＋p.p.。",
+"trap": "燈不會自己關，主詞是被動的一方。"
+},
+{
+"v": "turn",
+"stem": "The leaves have ＿＿ red already this month.",
+"o": [
+"turned",
+"turning",
+"turn",
+"turns"
+],
+"c": 0,
+"zh": "這個月葉子已經變紅了。",
+"why": "already 配 have → have＋p.p.。",
+"trap": "already 配完成式。"
+},
+{
+"v": "type",
+"stem": "She ＿＿ faster than anyone in the class.",
+"o": [
+"types",
+"typed",
+"typing",
+"type"
+],
+"c": 0,
+"zh": "她打字比班上任何人都快。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "type",
+"stem": "He is ＿＿ his report right now.",
+"o": [
+"typing",
+"typed",
+"type",
+"types"
+],
+"c": 0,
+"zh": "他現在正在打他的報告。",
+"why": "right now 是現在 → is＋V-ing。",
+"trap": "type 字尾是 e，V-ing 要去 e：typing。"
+},
+{
+"v": "type",
+"stem": "All the names are ＿＿ in capital letters.",
+"o": [
+"typed",
+"typing",
+"type",
+"to type"
+],
+"c": 0,
+"zh": "所有名字都用大寫打出來。",
+"why": "名字是「被」打的 → are＋p.p.。",
+"trap": "名字不會自己打，主詞是被動的一方。"
+},
+{
+"v": "type",
+"stem": "I have ＿＿ the whole page twice.",
+"o": [
+"typed",
+"typing",
+"type",
+"types"
+],
+"c": 0,
+"zh": "整頁我已經打過兩次。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "waste",
+"stem": "Do not ＿＿ paper when you print.",
+"o": [
+"waste",
+"wasted",
+"wasting",
+"wastes"
+],
+"c": 0,
+"zh": "列印的時候不要浪費紙。",
+"why": "Do not 的 do 是助動詞，後面接原形。",
+"trap": "print 是另一個子句的動詞，不影響空格。"
+},
+{
+"v": "waste",
+"stem": "He ＿＿ the whole morning playing games.",
+"o": [
+"wasted",
+"wasting",
+"waste",
+"wastes"
+],
+"c": 0,
+"zh": "他浪費了整個早上打遊戲。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "playing 是另一個結構，不影響空格。"
+},
+{
+"v": "waste",
+"stem": "A lot of food is ＿＿ every single day.",
+"o": [
+"wasted",
+"wasting",
+"waste",
+"to waste"
+],
+"c": 0,
+"zh": "每天都有很多食物被浪費。",
+"why": "食物是「被」浪費的 → is＋p.p.。",
+"trap": "A lot of food 當單數用，所以是 is。"
+},
+{
+"v": "waste",
+"stem": "We have ＿＿ too much time already.",
+"o": [
+"wasted",
+"wasting",
+"waste",
+"wastes"
+],
+"c": 0,
+"zh": "我們已經浪費太多時間。",
+"why": "already 配 have → have＋p.p.。",
+"trap": "already 配完成式。"
+},
+{
+"v": "worry",
+"stem": "Please do not ＿＿ about me at all.",
+"o": [
+"worry",
+"worried",
+"worrying",
+"worries"
+],
+"c": 0,
+"zh": "請完全不要擔心我。",
+"why": "do not 的 do 是助動詞，後面接原形。",
+"trap": "否定句的 do 也是助動詞，後面一律原形。"
+},
+{
+"v": "worry",
+"stem": "My mother ＿＿ whenever I am late.",
+"o": [
+"worries",
+"worried",
+"worrying",
+"worry"
+],
+"c": 0,
+"zh": "我媽媽每次我遲到都會擔心。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數，字尾 y 改 ies。",
+"trap": "worry 字尾是 y，第三人稱單數是 worries。"
+},
+{
+"v": "worry",
+"stem": "She is ＿＿ about her very sick cat.",
+"o": [
+"worrying",
+"worried",
+"worry",
+"worries"
+],
+"c": 0,
+"zh": "她正在擔心她病得很重的貓。",
+"why": "is 加上現在的狀態 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "worry",
+"stem": "They have ＿＿ about this for weeks.",
+"o": [
+"worried",
+"worrying",
+"worry",
+"worries"
+],
+"c": 0,
+"zh": "他們為這件事擔心好幾個星期了。",
+"why": "for weeks 配 have → have＋p.p.。",
+"trap": "for＋一段時間配完成式。"
 }
 ]
