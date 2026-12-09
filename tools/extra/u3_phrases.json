@@ -8,11 +8,27 @@
   ]
  },
  {
+  "w": "a number of",
+  "zh": "許多",
+  "ex": [
+   "A number of students were absent today.",
+   "He asked a number of difficult questions."
+  ]
+ },
+ {
   "w": "a piece of",
   "zh": "一塊",
   "ex": [
    "She gave me a piece of chocolate.",
    "He wrote the number on a piece of paper."
+  ]
+ },
+ {
+  "w": "above all",
+  "zh": "最重要的是",
+  "ex": [
+   "Above all, remember to stay calm.",
+   "He is kind, patient, and above all honest."
   ]
  },
  {
@@ -28,6 +44,14 @@
   "zh": "在……對面",
   "ex": [
    "The library is across from the park."
+  ]
+ },
+ {
+  "w": "after a while",
+  "zh": "過了一會兒",
+  "ex": [
+   "After a while the rain stopped completely.",
+   "She came back after a while with two drinks."
   ]
  },
  {
@@ -51,6 +75,14 @@
   "ex": [
    "I agree with you about the new plan.",
    "My parents do not agree with each other often."
+  ]
+ },
+ {
+  "w": "all at once",
+  "zh": "同時",
+  "ex": [
+   "Three phones rang all at once.",
+   "Do not try to do everything all at once."
   ]
  },
  {
@@ -134,6 +166,14 @@
   ]
  },
  {
+  "w": "at any rate",
+  "zh": "無論如何",
+  "ex": [
+   "At any rate we should leave before dark.",
+   "It may rain, but at any rate we will go."
+  ]
+ },
+ {
   "w": "at first",
   "zh": "起初",
   "ex": [
@@ -164,6 +204,14 @@
   ]
  },
  {
+  "w": "at the moment",
+  "zh": "此刻",
+  "ex": [
+   "She is not at home at the moment.",
+   "At the moment we have no better plan."
+  ]
+ },
+ {
   "w": "be / get used to",
   "zh": "習慣",
   "ex": [
@@ -176,6 +224,14 @@
   "ex": [
    "We were about to leave when it started raining.",
    "She is about to give her speech now."
+  ]
+ },
+ {
+  "w": "be aware of",
+  "zh": "察覺到",
+  "ex": [
+   "He was not aware of the broken step.",
+   "Are you aware of the new school rule?"
   ]
  },
  {
@@ -203,11 +259,27 @@
   ]
  },
  {
+  "w": "be close to",
+  "zh": "接近",
+  "ex": [
+   "Our house is close to the train station.",
+   "The score was close to a tie."
+  ]
+ },
+ {
   "w": "be covered with",
   "zh": "覆蓋著",
   "ex": [
    "The table was covered with old newspapers.",
    "In winter the roof is covered with snow."
+  ]
+ },
+ {
+  "w": "be crowded with",
+  "zh": "擠滿",
+  "ex": [
+   "The night market was crowded with tourists.",
+   "The small room is crowded with old boxes."
   ]
  },
  {
@@ -289,6 +361,22 @@
   ]
  },
  {
+  "w": "be made up of",
+  "zh": "由……組成",
+  "ex": [
+   "Our team is made up of six girls.",
+   "The book is made up of twenty short stories."
+  ]
+ },
+ {
+  "w": "be popular with",
+  "zh": "受……歡迎",
+  "ex": [
+   "This song is popular with young students.",
+   "The new teacher is popular with every class."
+  ]
+ },
+ {
   "w": "be proud of",
   "zh": "以……為榮",
   "ex": [
@@ -301,6 +389,14 @@
   "ex": [
    "Are you ready for the test tomorrow morning?",
    "The team was ready for the final game."
+  ]
+ },
+ {
+  "w": "be short of",
+  "zh": "缺少",
+  "ex": [
+   "We are short of chairs for the meeting.",
+   "The shop was short of eggs that morning."
   ]
  },
  {
@@ -397,6 +493,22 @@
   ]
  },
  {
+  "w": "break out",
+  "zh": "爆發",
+  "ex": [
+   "A fire broke out in the kitchen last night.",
+   "Laughter broke out in the back row."
+  ]
+ },
+ {
+  "w": "bring about",
+  "zh": "造成",
+  "ex": [
+   "Heavy rain brought about serious flooding.",
+   "One small mistake brought about all this trouble."
+  ]
+ },
+ {
   "w": "bring back",
   "zh": "帶回",
   "ex": [
@@ -451,6 +563,14 @@
   ]
  },
  {
+  "w": "call for",
+  "zh": "需要",
+  "ex": [
+   "This job calls for a lot of patience.",
+   "The recipe calls for three fresh eggs."
+  ]
+ },
+ {
   "w": "call off",
   "zh": "取消",
   "ex": [
@@ -472,6 +592,14 @@
   "ex": [
    "Please carry on with your work and ignore me.",
    "They carried on talking long after midnight."
+  ]
+ },
+ {
+  "w": "carry out",
+  "zh": "執行",
+  "ex": [
+   "They carried out the plan without any problem.",
+   "Please carry out these instructions carefully."
   ]
  },
  {
@@ -542,6 +670,14 @@
   ]
  },
  {
+  "w": "come on",
+  "zh": "加油",
+  "ex": [
+   "Come on, you can finish this last question.",
+   "The crowd shouted come on to the runners."
+  ]
+ },
+ {
   "w": "come true",
   "zh": "實現",
   "ex": [
@@ -589,6 +725,14 @@
   ]
  },
  {
+  "w": "cut off",
+  "zh": "切斷",
+  "ex": [
+   "The storm cut off power to the whole town.",
+   "He cut off a piece of rope for me."
+  ]
+ },
+ {
   "w": "deal with",
   "zh": "處理",
   "ex": [
@@ -604,11 +748,27 @@
   ]
  },
  {
+  "w": "die out",
+  "zh": "絕跡",
+  "ex": [
+   "Many kinds of frogs are dying out.",
+   "That old custom died out many years ago."
+  ]
+ },
+ {
   "w": "do well in",
   "zh": "表現好",
   "ex": [
    "She did well in math this whole term.",
    "He hopes to do well in the final exam."
+  ]
+ },
+ {
+  "w": "do without",
+  "zh": "沒有……也行",
+  "ex": [
+   "We can do without a car in this city.",
+   "He had to do without lunch that day."
   ]
  },
  {
@@ -642,6 +802,14 @@
   ]
  },
  {
+  "w": "dry up",
+  "zh": "乾涸",
+  "ex": [
+   "The small river dried up last summer.",
+   "The well may dry up if it does not rain."
+  ]
+ },
+ {
   "w": "each other",
   "zh": "彼此",
   "ex": [
@@ -661,6 +829,14 @@
   "zh": "最後成為",
   "ex": [
    "If you keep wasting money like that, you may end up having no money."
+  ]
+ },
+ {
+  "w": "fall apart",
+  "zh": "散開",
+  "ex": [
+   "The old book fell apart in my hands.",
+   "The paper box will fall apart in the rain."
   ]
  },
  {
@@ -709,6 +885,14 @@
   ]
  },
  {
+  "w": "far from",
+  "zh": "遠非",
+  "ex": [
+   "His answer was far from correct.",
+   "The work is far from finished."
+  ]
+ },
+ {
   "w": "feed on",
   "zh": "餵食",
   "ex": [
@@ -740,10 +924,34 @@
   ]
  },
  {
+  "w": "fill up",
+  "zh": "加滿",
+  "ex": [
+   "Please fill up the bottle before you leave.",
+   "He filled up the tank at the last station."
+  ]
+ },
+ {
   "w": "find out",
   "zh": "找出",
   "ex": [
    "Let's find out the answer."
+  ]
+ },
+ {
+  "w": "first of all",
+  "zh": "首先",
+  "ex": [
+   "First of all, write your name on the paper.",
+   "First of all we need to find the key."
+  ]
+ },
+ {
+  "w": "for a while",
+  "zh": "一陣子",
+  "ex": [
+   "Let us rest here for a while.",
+   "She lived in Tainan for a while."
   ]
  },
  {
@@ -755,11 +963,27 @@
   ]
  },
  {
+  "w": "from now on",
+  "zh": "從現在起",
+  "ex": [
+   "From now on I will walk to school.",
+   "From now on please lock the back door."
+  ]
+ },
+ {
   "w": "get along with",
   "zh": "和睦相處",
   "ex": [
    "She gets along with everyone in her class.",
    "The two brothers do not get along with each other."
+  ]
+ },
+ {
+  "w": "get back",
+  "zh": "取回",
+  "ex": [
+   "Did you get back the book you lent him?",
+   "She finally got back her lost phone."
   ]
  },
  {
@@ -794,6 +1018,14 @@
   ]
  },
  {
+  "w": "get through",
+  "zh": "通過",
+  "ex": [
+   "He got through the test without much trouble.",
+   "We got through the first round easily."
+  ]
+ },
+ {
   "w": "get together",
   "zh": "聚在一起",
   "ex": [
@@ -807,6 +1039,14 @@
   "ex": [
    "Please give back the dictionary when you finish.",
    "She gave back the money she had borrowed."
+  ]
+ },
+ {
+  "w": "give in",
+  "zh": "讓步",
+  "ex": [
+   "His parents finally gave in and said yes.",
+   "She never gives in during an argument."
   ]
  },
  {
@@ -871,6 +1111,14 @@
   ]
  },
  {
+  "w": "hand down",
+  "zh": "傳下來",
+  "ex": [
+   "This ring was handed down from her grandmother.",
+   "The story has been handed down for years."
+  ]
+ },
+ {
   "w": "hand in",
   "zh": "繳交",
   "ex": [
@@ -891,6 +1139,14 @@
   "ex": [
    "They hang out at the basketball court after school.",
    "We hung out together the whole afternoon."
+  ]
+ },
+ {
+  "w": "hang up",
+  "zh": "掛斷",
+  "ex": [
+   "She hung up without saying goodbye.",
+   "Please do not hang up, I am still talking."
   ]
  },
  {
@@ -927,6 +1183,14 @@
   "zh": "聽說過某人",
   "ex": [
    "A: Have you ever heard of Mr. Smith?\nB: Yes. He was my English teacher."
+  ]
+ },
+ {
+  "w": "hold back",
+  "zh": "忍住",
+  "ex": [
+   "He could not hold back his tears.",
+   "She held back her words and said nothing."
   ]
  },
  {
@@ -967,6 +1231,14 @@
   ]
  },
  {
+  "w": "in case of",
+  "zh": "萬一",
+  "ex": [
+   "In case of fire, use the back stairs.",
+   "Keep this number in case of an emergency."
+  ]
+ },
+ {
   "w": "in charge of",
   "zh": "負責",
   "ex": [
@@ -991,6 +1263,14 @@
   ]
  },
  {
+  "w": "in detail",
+  "zh": "詳細地",
+  "ex": [
+   "Please explain the rules in detail.",
+   "He described the accident in detail."
+  ]
+ },
+ {
   "w": "in fact",
   "zh": "事實上",
   "ex": [
@@ -1003,6 +1283,14 @@
   "ex": [
    "A tall tree stands in front of our house.",
    "She was sitting in front of me in class."
+  ]
+ },
+ {
+  "w": "in general",
+  "zh": "一般來說",
+  "ex": [
+   "In general, winter here is short and mild.",
+   "Young children in general need more sleep."
   ]
  },
  {
@@ -1019,6 +1307,14 @@
   "ex": [
    "He does not like singing in public.",
    "She spoke in public for the first time."
+  ]
+ },
+ {
+  "w": "in short",
+  "zh": "簡言之",
+  "ex": [
+   "In short, the plan will not work.",
+   "In short, we need more time and money."
   ]
  },
  {
@@ -1058,6 +1354,14 @@
   "ex": [
    "Could you keep an eye on my bag?",
    "He kept an eye on the pot while it boiled."
+  ]
+ },
+ {
+  "w": "keep off",
+  "zh": "遠離",
+  "ex": [
+   "Please keep off the wet grass.",
+   "Signs told us to keep off the rocks."
   ]
  },
  {
@@ -1109,6 +1413,22 @@
   "zh": "前往",
   "ex": [
    "Peter will leave for the USA tonight."
+  ]
+ },
+ {
+  "w": "let down",
+  "zh": "讓……失望",
+  "ex": [
+   "I promise I will not let you down.",
+   "He felt he had let his team down."
+  ]
+ },
+ {
+  "w": "live on",
+  "zh": "以……為生",
+  "ex": [
+   "These birds live on small insects.",
+   "The family lived on rice and vegetables."
   ]
  },
  {

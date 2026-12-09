@@ -50,7 +50,7 @@ IRR = {
     'build': ['built'], 'choose': ['chose', 'chosen'], 'draw': ['drew', 'drawn'], 'drive': ['drove', 'driven'],
     'feel': ['felt'], 'fight': ['fought'], 'forget': ['forgot', 'forgotten'], 'forgive': ['forgave', 'forgiven'],
     'grow': ['grew', 'grown'], 'hang': ['hung'], 'hide': ['hid', 'hidden'], 'lay': ['laid'], 'lend': ['lent'],
-    'lie': ['lain'], 'light': ['lit'], 'mistake': ['mistook', 'mistaken'], 'ride': ['rode', 'ridden'],
+    'lie': ['lain', 'lying'], 'light': ['lit'], 'mistake': ['mistook', 'mistaken'], 'ride': ['rode', 'ridden'],
     'rise': ['rose', 'risen'], 'sell': ['sold'], 'send': ['sent'], 'sing': ['sang', 'sung'], 'sleep': ['slept'],
     'smell': ['smelt'], 'spell': ['spelt'], 'spend': ['spent'], 'steal': ['stole', 'stolen'], 'sweep': ['swept'],
     'swim': ['swam', 'swum'], 'teach': ['taught'], 'understand': ['understood'], 'win': ['won'],
@@ -59,6 +59,8 @@ IRR = {
     'think': ['thought'], 'say': ['said'], 'see': ['saw', 'seen'], 'know': ['knew', 'known'],
     'drink': ['drank', 'drunk'], 'speak': ['spoke', 'spoken'], 'meet': ['met'], 'buy': ['bought'],
     'seek': ['sought'], 'shoot': ['shot'], 'stick': ['stuck'], 'strike': ['struck'],
+    # 字尾 ie 的動詞，V-ing 要把 ie 改成 y（die→dying），forms() 的規則會生出 diing。
+    'die': ['dying'], 'tie': ['tying'],
 }
 # lie 的過去式 lay 故意不收：lay 本身是另一個動詞（放置／產卵），兩邊混在一起會讓
 # word_re('lie') 去匹配 lay 的句子。lain 夠用了。
