@@ -4184,5 +4184,845 @@
 "zh": "她在答應她其實做不到的事。",
 "why": "is 加上現在正在發生，她自己在答應（主動）。",
 "trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "protect",
+"stem": "These birds are ＿＿ by law in this country.",
+"o": [
+"protected",
+"protecting",
+"protect",
+"to protect"
+],
+"c": 0,
+"zh": "這些鳥在這個國家受法律保護。",
+"why": "鳥是「被」保護的，所以用被動 are＋p.p.。",
+"trap": "by law 說明依據，主詞還是被動的一方。"
+},
+{
+"v": "protect",
+"stem": "The fence has ＿＿ the garden from animals.",
+"o": [
+"protected",
+"protecting",
+"protect",
+"protects"
+],
+"c": 0,
+"zh": "這道圍籬保護花園不被動物破壞。",
+"why": "has 後面接過去分詞：has protected。",
+"trap": "同一個 protected，配 are 是被動，配 has 是完成式。"
+},
+{
+"v": "protect",
+"stem": "They built a high wall to ＿＿ the village.",
+"o": [
+"protect",
+"protected",
+"protecting",
+"protects"
+],
+"c": 0,
+"zh": "他們蓋了一道高牆來保護村子。",
+"why": "to 後面接原形：to protect。",
+"trap": "built 是過去式，但 to 後面仍然原形。"
+},
+{
+"v": "protect",
+"stem": "A thick shell ＿＿ the turtle from danger.",
+"o": [
+"protects",
+"protected",
+"protecting",
+"protect"
+],
+"c": 0,
+"zh": "厚厚的殼保護烏龜不受危險。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "push",
+"stem": "He ＿＿ the door hard but it did not open.",
+"o": [
+"pushed",
+"pushing",
+"push",
+"pushes"
+],
+"c": 0,
+"zh": "他用力推門但門沒開。",
+"why": "和 did 一樣是過去的事、沒有助動詞，用過去式。",
+"trap": "看到另一個子句的 did 就知道空格要過去式。"
+},
+{
+"v": "push",
+"stem": "She was ＿＿ a baby stroller up the hill.",
+"o": [
+"pushing",
+"pushed",
+"push",
+"pushes"
+],
+"c": 0,
+"zh": "她當時推著嬰兒車上坡。",
+"why": "過去某段時間正在做，她自己在推（主動），用 was＋V-ing。",
+"trap": "was＋V-ing 是過去進行，不要和被動搞混。"
+},
+{
+"v": "push",
+"stem": "Please ＿＿ the red button two more times.",
+"o": [
+"push",
+"pushed",
+"pushing",
+"pushes"
+],
+"c": 0,
+"zh": "請再按紅色按鈕兩次。",
+"why": "祈使句動詞用原形：Please push。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "push",
+"stem": "This gate is ＿＿ open, never pulled.",
+"o": [
+"pushed",
+"pushing",
+"push",
+"to push"
+],
+"c": 0,
+"zh": "這個門是推開的，不是拉開的。",
+"why": "門是「被」推的，所以用被動 is＋p.p.。",
+"trap": "和 pulled 並列，兩邊都是被動的過去分詞。"
+},
+{
+"v": "raise",
+"stem": "The flag is ＿＿ at eight every school morning.",
+"o": [
+"raised",
+"raising",
+"raise",
+"to raise"
+],
+"c": 0,
+"zh": "國旗每個上學日早上八點升起。",
+"why": "旗子是「被」升的，所以用被動 is＋p.p.。",
+"trap": "主詞不會自己做動作時用被動。"
+},
+{
+"v": "raise",
+"stem": "They have ＿＿ enough money for the whole trip.",
+"o": [
+"raised",
+"raising",
+"raise",
+"raises"
+],
+"c": 0,
+"zh": "他們已經籌到整趟旅行的錢。",
+"why": "have 後面接過去分詞：have raised。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "raise",
+"stem": "Please ＿＿ your hand before you speak.",
+"o": [
+"raise",
+"raised",
+"raising",
+"raises"
+],
+"c": 0,
+"zh": "發言前請先舉手。",
+"why": "祈使句動詞用原形：Please raise。",
+"trap": "speak 是另一個子句的動詞，不影響空格。"
+},
+{
+"v": "raise",
+"stem": "The shop is ＿＿ its prices again this month.",
+"o": [
+"raising",
+"raised",
+"raise",
+"raises"
+],
+"c": 0,
+"zh": "這家店這個月又在漲價。",
+"why": "this month 加上 is，表示現在這段時間在做。",
+"trap": "店自己漲（主動），所以用 V-ing。"
+},
+{
+"v": "reach",
+"stem": "We have ＿＿ the end of the first chapter.",
+"o": [
+"reached",
+"reaching",
+"reach",
+"reaches"
+],
+"c": 0,
+"zh": "我們已經讀到第一章的結尾。",
+"why": "have 後面接過去分詞：have reached。",
+"trap": "have 後面要用過去分詞。"
+},
+{
+"v": "reach",
+"stem": "The news ＿＿ our small village only last Friday.",
+"o": [
+"reached",
+"reaching",
+"reach",
+"reaches"
+],
+"c": 0,
+"zh": "這個消息上星期五才傳到我們這個小村子。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有 have、沒有 be 的時候，動詞自己變過去式。"
+},
+{
+"v": "reach",
+"stem": "He stood on a chair to ＿＿ the top shelf.",
+"o": [
+"reach",
+"reached",
+"reaching",
+"reaches"
+],
+"c": 0,
+"zh": "他站在椅子上才拿到最上層的架子。",
+"why": "to 後面接原形：to reach。",
+"trap": "stood 是過去式，to 後面不跟著變。"
+},
+{
+"v": "reach",
+"stem": "This road ＿＿ the beach in just ten minutes.",
+"o": [
+"reaches",
+"reached",
+"reaching",
+"reach"
+],
+"c": 0,
+"zh": "這條路十分鐘就到海邊。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數，字尾 ch 要加 es。",
+"trap": "reach 字尾是 ch，第三人稱單數加 es 不是 s。"
+},
+{
+"v": "receive",
+"stem": "The package was ＿＿ by my neighbor yesterday.",
+"o": [
+"received",
+"receiving",
+"receive",
+"to receive"
+],
+"c": 0,
+"zh": "那個包裹昨天由我鄰居代收。",
+"why": "包裹是「被」收的，而且是過去，用 was＋p.p.。",
+"trap": "by my neighbor 是動作者，被動句的線索。"
+},
+{
+"v": "receive",
+"stem": "I have not ＿＿ any answer from them yet.",
+"o": [
+"received",
+"receiving",
+"receive",
+"receives"
+],
+"c": 0,
+"zh": "我還沒收到他們任何回覆。",
+"why": "yet 配 have，是現在完成式；not 不影響後面用過去分詞。",
+"trap": "有 not 插在中間，後面還是接過去分詞。"
+},
+{
+"v": "receive",
+"stem": "She is ＿＿ a prize at the ceremony tonight.",
+"o": [
+"receiving",
+"received",
+"receive",
+"receives"
+],
+"c": 0,
+"zh": "她今晚要在典禮上領獎。",
+"why": "tonight 加上 is，表示即將進行，她自己去領（主動）。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "receive",
+"stem": "You will ＿＿ the results by email soon.",
+"o": [
+"receive",
+"received",
+"receiving",
+"receives"
+],
+"c": 0,
+"zh": "你很快會收到用電子郵件寄來的結果。",
+"why": "will 是助動詞，後面接原形：will receive。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "refuse",
+"stem": "He ＿＿ to answer any of our questions.",
+"o": [
+"refused",
+"refusing",
+"refuse",
+"refuses"
+],
+"c": 0,
+"zh": "他拒絕回答我們任何問題。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "句子裡的 to answer 是另一件事，不影響空格。"
+},
+{
+"v": "refuse",
+"stem": "She has ＿＿ the same offer three times.",
+"o": [
+"refused",
+"refusing",
+"refuse",
+"refuses"
+],
+"c": 0,
+"zh": "同一個提議她已經拒絕三次。",
+"why": "three times 配 has，是現在完成式。",
+"trap": "has 後面要用過去分詞。"
+},
+{
+"v": "refuse",
+"stem": "They are ＿＿ to leave until he comes back.",
+"o": [
+"refusing",
+"refused",
+"refuse",
+"refuses"
+],
+"c": 0,
+"zh": "他們拒絕離開，要等他回來。",
+"why": "are 加上現在正在發生，他們自己拒絕（主動）。",
+"trap": "comes 是另一個子句的動詞，不影響空格。"
+},
+{
+"v": "refuse",
+"stem": "My cat always ＿＿ this brand of food.",
+"o": [
+"refuses",
+"refused",
+"refusing",
+"refuse"
+],
+"c": 0,
+"zh": "我的貓總是不吃這個牌子的食物。",
+"why": "always 是常態、沒有助動詞，主詞第三人稱單數，加 es。",
+"trap": "refuse 字尾是 e，第三人稱單數加 s 就好（refuses）。"
+},
+{
+"v": "remember",
+"stem": "Did you ＿＿ to bring your gym clothes?",
+"o": [
+"remember",
+"remembered",
+"remembering",
+"remembers"
+],
+"c": 0,
+"zh": "你有記得帶運動服嗎？",
+"why": "Did 是助動詞，後面接原形：did remember。",
+"trap": "Did 已經表示過去，空格不可以再用 remembered。"
+},
+{
+"v": "remember",
+"stem": "I have always ＿＿ that day very clearly.",
+"o": [
+"remembered",
+"remembering",
+"remember",
+"remembers"
+],
+"c": 0,
+"zh": "那一天我一直記得很清楚。",
+"why": "have 後面接過去分詞；always 插在中間不影響。",
+"trap": "always 插在 have 和動詞之間，後面還是過去分詞。"
+},
+{
+"v": "remember",
+"stem": "My grandmother ＿＿ every name in the village.",
+"o": [
+"remembers",
+"remembered",
+"remembering",
+"remember"
+],
+"c": 0,
+"zh": "我奶奶記得村裡每個人的名字。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
+"trap": "沒有提示字時就看主詞是誰。"
+},
+{
+"v": "remember",
+"stem": "She woke up ＿＿ nothing about the party.",
+"o": [
+"remembering",
+"remembered",
+"remember",
+"remembers"
+],
+"c": 0,
+"zh": "她醒來時完全不記得派對的事。",
+"why": "woke up 後面用 V-ing 表示同時發生的狀態。",
+"trap": "woke 已經是過去式，空格不必再變過去。"
+},
+{
+"v": "remind",
+"stem": "Please ＿＿ me to call her tonight.",
+"o": [
+"remind",
+"reminded",
+"reminding",
+"reminds"
+],
+"c": 0,
+"zh": "今晚請提醒我打電話給她。",
+"why": "祈使句動詞用原形：Please remind。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "remind",
+"stem": "I have ＿＿ him about this three times.",
+"o": [
+"reminded",
+"reminding",
+"remind",
+"reminds"
+],
+"c": 0,
+"zh": "這件事我已經提醒他三次。",
+"why": "three times 配 have，是現在完成式。",
+"trap": "have 後面要用過去分詞。"
+},
+{
+"v": "remind",
+"stem": "Students are ＿＿ of the rules every term.",
+"o": [
+"reminded",
+"reminding",
+"remind",
+"to remind"
+],
+"c": 0,
+"zh": "學生每學期都會被提醒這些規定。",
+"why": "學生是「被」提醒的，所以用被動 are＋p.p.。",
+"trap": "主詞是接受動作的人，所以是被動。"
+},
+{
+"v": "remind",
+"stem": "She ＿＿ me of my own little sister.",
+"o": [
+"reminded",
+"reminding",
+"remind",
+"reminds"
+],
+"c": 0,
+"zh": "她讓我想起我自己的妹妹。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "同一個 reminded，配 are 是被動，單獨用是過去式。"
+},
+{
+"v": "repeat",
+"stem": "Could you ＿＿ the last sentence once again?",
+"o": [
+"repeat",
+"repeated",
+"repeating",
+"repeats"
+],
+"c": 0,
+"zh": "可以請你再說一次最後那句嗎？",
+"why": "Could 是助動詞，後面接原形：could repeat。",
+"trap": "Could 是過去式的助動詞，但後面還是原形。"
+},
+{
+"v": "repeat",
+"stem": "The warning is ＿＿ twice on every single page.",
+"o": [
+"repeated",
+"repeating",
+"repeat",
+"to repeat"
+],
+"c": 0,
+"zh": "這個警告在每一頁都重複兩次。",
+"why": "警告是「被」重複的，所以用被動 is＋p.p.。",
+"trap": "主詞不會自己做動作時用被動。"
+},
+{
+"v": "repeat",
+"stem": "He has ＿＿ the same mistake all week.",
+"o": [
+"repeated",
+"repeating",
+"repeat",
+"repeats"
+],
+"c": 0,
+"zh": "他整個星期都在犯同樣的錯。",
+"why": "all week 配 has，是現在完成式。",
+"trap": "同一個 repeated，配 is 是被動，配 has 是完成式。"
+},
+{
+"v": "repeat",
+"stem": "The machine is ＿＿ the same sound again.",
+"o": [
+"repeating",
+"repeated",
+"repeat",
+"repeats"
+],
+"c": 0,
+"zh": "那台機器又在重複同一個聲音。",
+"why": "is 加上現在正在發生，機器自己在發（主動）。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "replace",
+"stem": "The old windows were ＿＿ last summer.",
+"o": [
+"replaced",
+"replacing",
+"replace",
+"to replace"
+],
+"c": 0,
+"zh": "那些舊窗戶去年夏天換掉了。",
+"why": "窗戶是「被」換的，而且是過去，用 were＋p.p.。",
+"trap": "were 後面接 V-ing 還是 p.p.，看主詞是不是自己在做。"
+},
+{
+"v": "replace",
+"stem": "They have ＿＿ every light in the hall.",
+"o": [
+"replaced",
+"replacing",
+"replace",
+"replaces"
+],
+"c": 0,
+"zh": "大廳裡每一盞燈他們都換了。",
+"why": "have 後面接過去分詞：have replaced。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "replace",
+"stem": "We really need to ＿＿ this broken chair soon.",
+"o": [
+"replace",
+"replaced",
+"replacing",
+"replaces"
+],
+"c": 0,
+"zh": "我們真的得趕快換掉這張壞椅子。",
+"why": "need to 後面接原形：to replace。",
+"trap": "to 後面永遠原形。"
+},
+{
+"v": "replace",
+"stem": "The school is ＿＿ all the old desks now.",
+"o": [
+"replacing",
+"replaced",
+"replace",
+"replaces"
+],
+"c": 0,
+"zh": "學校現在正在換掉所有舊課桌。",
+"why": "now 加上 is，表示正在進行，學校自己在換。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "report",
+"stem": "The accident was ＿＿ to the police at once.",
+"o": [
+"reported",
+"reporting",
+"report",
+"to report"
+],
+"c": 0,
+"zh": "那場意外立刻就報警了。",
+"why": "意外是「被」報告的，而且是過去，用 was＋p.p.。",
+"trap": "主詞是被講的事情，所以是被動。"
+},
+{
+"v": "report",
+"stem": "Three different people have ＿＿ the same problem.",
+"o": [
+"reported",
+"reporting",
+"report",
+"reports"
+],
+"c": 0,
+"zh": "有三個人回報了同樣的問題。",
+"why": "have 後面接過去分詞：have reported。",
+"trap": "主詞是複數，所以是 have 不是 has。"
+},
+{
+"v": "report",
+"stem": "She ＿＿ the broken window to her teacher.",
+"o": [
+"reported",
+"reporting",
+"report",
+"reports"
+],
+"c": 0,
+"zh": "她把破掉的窗戶報告給老師。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "report",
+"stem": "He went to the office to ＿＿ the theft.",
+"o": [
+"report",
+"reported",
+"reporting",
+"reports"
+],
+"c": 0,
+"zh": "他去辦公室報告失竊的事。",
+"why": "to 後面接原形：to report。",
+"trap": "went 是過去式，to 後面不跟著變。"
+},
+{
+"v": "return",
+"stem": "He has not ＿＿ my book to me yet.",
+"o": [
+"returned",
+"returning",
+"return",
+"returns"
+],
+"c": 0,
+"zh": "他還沒把我的書還我。",
+"why": "yet 配 has，是現在完成式；not 不影響後面用過去分詞。",
+"trap": "not 插在中間，後面還是接過去分詞。"
+},
+{
+"v": "return",
+"stem": "They ＿＿ from Japan very late last night.",
+"o": [
+"returned",
+"returning",
+"return",
+"returns"
+],
+"c": 0,
+"zh": "他們昨晚很晚才從日本回來。",
+"why": "last night 是過去、沒有助動詞，用過去式。",
+"trap": "時間詞是唯一的線索時就看它。"
+},
+{
+"v": "return",
+"stem": "Please ＿＿ the key to the front desk.",
+"o": [
+"return",
+"returned",
+"returning",
+"returns"
+],
+"c": 0,
+"zh": "請把鑰匙還到前台。",
+"why": "祈使句動詞用原形：Please return。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "return",
+"stem": "More birds are ＿＿ to this lake each spring.",
+"o": [
+"returning",
+"returned",
+"return",
+"returns"
+],
+"c": 0,
+"zh": "每年春天有更多鳥回到這座湖。",
+"why": "each spring 加上 are，表示這段時間持續在發生。",
+"trap": "鳥自己回來（主動），所以用 V-ing。"
+},
+{
+"v": "save",
+"stem": "Your work is ＿＿ every five minutes automatically.",
+"o": [
+"saved",
+"saving",
+"save",
+"to save"
+],
+"c": 0,
+"zh": "你的檔案每五分鐘自動儲存一次。",
+"why": "檔案是「被」存的，所以用被動 is＋p.p.。",
+"trap": "主詞不會自己做動作時用被動。"
+},
+{
+"v": "save",
+"stem": "She has ＿＿ half of her pocket money.",
+"o": [
+"saved",
+"saving",
+"save",
+"saves"
+],
+"c": 0,
+"zh": "她已經存下一半的零用錢。",
+"why": "has 後面接過去分詞：has saved。",
+"trap": "同一個 saved，配 is 是被動，配 has 是完成式。"
+},
+{
+"v": "save",
+"stem": "We walk to school to ＿＿ the bus money.",
+"o": [
+"save",
+"saved",
+"saving",
+"saves"
+],
+"c": 0,
+"zh": "我們走路上學是為了省公車錢。",
+"why": "to 後面接原形：to save。",
+"trap": "to 後面永遠原形。"
+},
+{
+"v": "save",
+"stem": "He is ＿＿ up for a new bicycle.",
+"o": [
+"saving",
+"saved",
+"save",
+"saves"
+],
+"c": 0,
+"zh": "他正在存錢買新腳踏車。",
+"why": "is 加上現在這段時間在做，他自己在存（主動）。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "share",
+"stem": "The small room is ＿＿ by two older students.",
+"o": [
+"shared",
+"sharing",
+"share",
+"to share"
+],
+"c": 0,
+"zh": "那間小房間由兩位高年級學生共用。",
+"why": "房間是「被」共用的，所以用被動 is＋p.p.。",
+"trap": "by two students 是動作者，被動句的線索。"
+},
+{
+"v": "share",
+"stem": "They have ＿＿ one umbrella all the way home.",
+"o": [
+"shared",
+"sharing",
+"share",
+"shares"
+],
+"c": 0,
+"zh": "他們一路上共用一把傘回家。",
+"why": "have 後面接過去分詞：have shared。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "share",
+"stem": "Let them ＿＿ the last piece of cake.",
+"o": [
+"share",
+"shared",
+"sharing",
+"shares"
+],
+"c": 0,
+"zh": "讓他們分最後一塊蛋糕。",
+"why": "let＋人＋原形：let them share。",
+"trap": "let 後面不加 to，直接原形。"
+},
+{
+"v": "share",
+"stem": "My brother never ＿＿ anything with me.",
+"o": [
+"shares",
+"shared",
+"sharing",
+"share"
+],
+"c": 0,
+"zh": "我哥哥從來不跟我分享任何東西。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數，所以加 s。",
+"trap": "never 不是助動詞，動詞還是要配合主詞變化。"
+},
+{
+"v": "solve",
+"stem": "Nobody has ＿＿ this puzzle so far.",
+"o": [
+"solved",
+"solving",
+"solve",
+"solves"
+],
+"c": 0,
+"zh": "到目前為止沒有人解開這個謎題。",
+"why": "so far 配 has，是現在完成式。",
+"trap": "Nobody 當單數用，所以是 has。"
+},
+{
+"v": "solve",
+"stem": "The problem was ＿＿ by a young student.",
+"o": [
+"solved",
+"solving",
+"solve",
+"to solve"
+],
+"c": 0,
+"zh": "這個問題是一個年輕學生解開的。",
+"why": "問題是「被」解開的，而且是過去，用 was＋p.p.。",
+"trap": "by a student 是動作者，被動句的線索。"
+},
+{
+"v": "solve",
+"stem": "They met twice to ＿＿ the money problem.",
+"o": [
+"solve",
+"solved",
+"solving",
+"solves"
+],
+"c": 0,
+"zh": "他們為了解決錢的問題見了兩次面。",
+"why": "to 後面接原形：to solve。",
+"trap": "met 是過去式，to 後面不跟著變。"
+},
+{
+"v": "solve",
+"stem": "She is ＿＿ math questions all afternoon.",
+"o": [
+"solving",
+"solved",
+"solve",
+"solves"
+],
+"c": 0,
+"zh": "她整個下午都在解數學題。",
+"why": "all afternoon 加上 is，表示這段時間持續在做。",
+"trap": "is 後面主動用 V-ing。"
 }
 ]
