@@ -277,6 +277,13 @@ def main():
              'z': x['zh'], 'y': x['why'], 'tc': x['trap']}, f'u6|{x["stem"]}', d)
 
     # ---------- Unit 7 介系詞與動詞片語搭配 ----------
+    # 介系詞題的四個選項都要有中文解釋（check_bank 會檢查），但 as／before／between／
+    # down／like／off／onto／out／over／up 不在每日 5 字清單裡，bank['gl'] 原本沒有。
+    # 補在 u7_gloss.json，每次重建都併回去，不然下次重建又會缺。
+    glp = os.path.join(SRC, 'u7_gloss.json')
+    if os.path.exists(glp):
+        for k, v in json.load(open(glp, encoding='utf-8')).items():
+            bank.setdefault('gl', {}).setdefault(k, v)
     u7p = os.path.join(SRC, 'u7_prep.json')
     if os.path.exists(u7p):
         u7 = json.load(open(u7p, encoding='utf-8'))

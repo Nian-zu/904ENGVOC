@@ -36,7 +36,11 @@ for i, q in enumerate(bank):
     if not 0 <= q['c'] < len(q['o']): E(f'{tag} 答案位置錯誤')
     if not q.get('z'): E(f'{tag} 缺中文翻譯')
     if '____' in q['a'] + q['b']: E(f'{tag} 題目裡多了空格')
-    if 'r' in q and q['c'] != bank[q['r']]['c']: E(f'{tag} 誘答變化題答案位置和原題不同')
+    # r 在 base 區是「原題的索引」（誘答變化題），在 build_extra 產出的題目裡卻是全域 id
+    # （4 萬多），拿去當索引會 IndexError。build_extra 的題目 g 一定長成 x<數字>，用這個分辨。
+    if 'r' in q and not re.fullmatch(r'x\d+', str(q.get('g', ''))) and q['r'] < len(bank) \
+            and q['c'] != bank[q['r']]['c']:
+        E(f'{tag} 誘答變化題答案位置和原題不同')
     for o in q['o']:
         g = gl.get('v|' + q['w'] + '|' + o) if q['k'] == 'verb' else gl.get(o)
         if not g: E(f'{tag} 選項「{o}」缺中文解釋')
