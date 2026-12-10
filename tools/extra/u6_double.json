@@ -5038,5 +5038,845 @@
   "zh": "這項運動幾乎每週都有球員受傷。",
   "why": "every week 配現在式，球員是受傷（被動），用 are＋p.p.。",
   "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "lift",
+  "stem": "The heavy boxes ＿＿ onto the truck by two workers.",
+  "o": [
+   "were lifted",
+   "are lifting",
+   "has lifted",
+   "will lift"
+  ],
+  "c": 0,
+  "zh": "那些重箱子被兩名工人搬上卡車。",
+  "why": "箱子是複數、是被搬，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "lift",
+  "stem": "Careful! That man ＿＿ the glass table alone.",
+  "o": [
+   "is lifting",
+   "was lifting",
+   "is lifted",
+   "has lifted"
+  ],
+  "c": 0,
+  "zh": "小心！那個男人正一個人抬玻璃桌。",
+  "why": "Careful! 表示現在正在發生，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "lift",
+  "stem": "The crane ＿＿ three steel beams since this morning.",
+  "o": [
+   "is lifting",
+   "was lifting",
+   "is lifted",
+   "has lifted"
+  ],
+  "c": 3,
+  "zh": "吊車從今天早上起吊了三根鋼梁。",
+  "why": "since 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "lift",
+  "stem": "Do not worry, I ＿＿ that end of the shelf.",
+  "o": [
+   "were lifted",
+   "are lifting",
+   "has lifted",
+   "will lift"
+  ],
+  "c": 3,
+  "zh": "別擔心，我會抬架子的那一頭。",
+  "why": "表示願意去做的未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "limit",
+  "stem": "Each group ＿＿ to five minutes by the judges.",
+  "o": [
+   "was limited",
+   "is limiting",
+   "have limited",
+   "will limit"
+  ],
+  "c": 0,
+  "zh": "每一組被評審限制在五分鐘內。",
+  "why": "Each group 是單數、是被限制，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "limit",
+  "stem": "The new rules ＿＿ our practice time right now.",
+  "o": [
+   "are limiting",
+   "were limiting",
+   "are limited",
+   "have limited"
+  ],
+  "c": 0,
+  "zh": "新規定現在正限制我們的練習時間。",
+  "why": "right now 配 are，用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "limit",
+  "stem": "Tickets ＿＿ to two per family at this show.",
+  "o": [
+   "are limiting",
+   "were limiting",
+   "are limited",
+   "have limited"
+  ],
+  "c": 2,
+  "zh": "這場表演的票每家限買兩張。",
+  "why": "票是複數、是被限制，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "limit",
+  "stem": "From next week the library ＿＿ loans to three books.",
+  "o": [
+   "were limited",
+   "are limiting",
+   "has limited",
+   "will limit"
+  ],
+  "c": 3,
+  "zh": "下週起圖書館會把借書限制在三本。",
+  "why": "From next week 是未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "load",
+  "stem": "All the suitcases ＿＿ into the bus before dawn.",
+  "o": [
+   "were loaded",
+   "are loading",
+   "has loaded",
+   "will load"
+  ],
+  "c": 0,
+  "zh": "所有行李在天亮前被搬上公車。",
+  "why": "行李是複數、是被搬，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "load",
+  "stem": "Wait a moment, the driver ＿＿ the last boxes.",
+  "o": [
+   "is loading",
+   "was loading",
+   "is loaded",
+   "has loaded"
+  ],
+  "c": 0,
+  "zh": "等一下，司機正在搬最後幾個箱子。",
+  "why": "Wait a moment 表示正在發生，用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "load",
+  "stem": "The workers ＿＿ two whole trucks since noon.",
+  "o": [
+   "are loading",
+   "were loading",
+   "are loaded",
+   "have loaded"
+  ],
+  "c": 3,
+  "zh": "工人從中午起裝了整整兩車。",
+  "why": "工人是複數，since 配 have＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "load",
+  "stem": "This page ＿＿ slowly whenever the signal is weak.",
+  "o": [
+   "is loading",
+   "was loading",
+   "is loaded",
+   "has loaded"
+  ],
+  "c": 0,
+  "zh": "訊號弱的時候這個網頁就載得很慢。",
+  "why": "whenever 描述反覆發生的情況，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "mail",
+  "stem": "The report cards ＿＿ to every family last Friday.",
+  "o": [
+   "were mailed",
+   "are mailing",
+   "has mailed",
+   "will mail"
+  ],
+  "c": 0,
+  "zh": "成績單上週五被寄給每個家庭。",
+  "why": "成績單是複數、是被寄，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "mail",
+  "stem": "Hold on, the office ＿＿ the forms this afternoon.",
+  "o": [
+   "is mailing",
+   "was mailing",
+   "is mailed",
+   "has mailed"
+  ],
+  "c": 0,
+  "zh": "等一下，辦公室今天下午正在寄那些表格。",
+  "why": "this afternoon 配 is，用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "mail",
+  "stem": "She ＿＿ three postcards since she arrived.",
+  "o": [
+   "is mailing",
+   "was mailing",
+   "is mailed",
+   "has mailed"
+  ],
+  "c": 3,
+  "zh": "她到了之後寄了三張明信片。",
+  "why": "since 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "mail",
+  "stem": "Tomorrow morning I ＿＿ the package for you.",
+  "o": [
+   "were mailed",
+   "are mailing",
+   "has mailed",
+   "will mail"
+  ],
+  "c": 3,
+  "zh": "明天早上我會幫你寄那個包裹。",
+  "why": "Tomorrow morning 是未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "manage",
+  "stem": "That corner shop ＿＿ by her grandmother for years.",
+  "o": [
+   "was managed",
+   "is managing",
+   "have managed",
+   "will manage"
+  ],
+  "c": 0,
+  "zh": "那家街角小店多年來由她奶奶經營。",
+  "why": "小店是單數、是被經營，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "manage",
+  "stem": "Look, the two sisters ＿＿ the whole stall today.",
+  "o": [
+   "are managing",
+   "were managing",
+   "are managed",
+   "have managed"
+  ],
+  "c": 0,
+  "zh": "看，那對姊妹今天在管整個攤位。",
+  "why": "Look 表示正在發生，主詞複數用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "manage",
+  "stem": "He ＿＿ this team since the old coach left.",
+  "o": [
+   "is managing",
+   "was managing",
+   "is managed",
+   "has managed"
+  ],
+  "c": 3,
+  "zh": "自從老教練離開後他就帶這支隊伍。",
+  "why": "since 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "manage",
+  "stem": "Next year a younger person ＿＿ the night market stall.",
+  "o": [
+   "were managed",
+   "are managing",
+   "has managed",
+   "will manage"
+  ],
+  "c": 3,
+  "zh": "明年會有年輕人來管那個夜市攤位。",
+  "why": "Next year 是未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "mark",
+  "stem": "Our test papers ＿＿ by the teacher every Friday.",
+  "o": [
+   "are marking",
+   "were marking",
+   "are marked",
+   "have marked"
+  ],
+  "c": 2,
+  "zh": "我們的考卷每週五由老師批改。",
+  "why": "every Friday 配現在式，考卷是被改，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "mark",
+  "stem": "Do not interrupt, she ＿＿ the last few papers.",
+  "o": [
+   "is marking",
+   "was marking",
+   "is marked",
+   "has marked"
+  ],
+  "c": 0,
+  "zh": "不要打擾，她正在改最後幾張考卷。",
+  "why": "is＋V-ing 表示此刻正在做。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "mark",
+  "stem": "Each spelling error ＿＿ with a small circle.",
+  "o": [
+   "was marked",
+   "is marking",
+   "have marked",
+   "will mark"
+  ],
+  "c": 0,
+  "zh": "每個拼字錯誤都被畫上小圈圈。",
+  "why": "Each spelling error 是單數、是被標，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "mark",
+  "stem": "Before you start, I ＿＿ the page for you.",
+  "o": [
+   "were marked",
+   "are marking",
+   "has marked",
+   "will mark"
+  ],
+  "c": 3,
+  "zh": "你開始前我會幫你標好頁數。",
+  "why": "表示願意去做的未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "melt",
+  "stem": "Look! The snow on the roof ＿＿ fast.",
+  "o": [
+   "is melting",
+   "was melting",
+   "is melted",
+   "has melted"
+  ],
+  "c": 0,
+  "zh": "看！屋頂上的雪融得很快。",
+  "why": "Look! 加 is 表示正在發生，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "melt",
+  "stem": "The chocolate ＿＿ by the warm afternoon sun.",
+  "o": [
+   "was melted",
+   "is melting",
+   "have melted",
+   "will melt"
+  ],
+  "c": 0,
+  "zh": "巧克力被溫暖的午後陽光融化。",
+  "why": "巧克力是單數、是被融化，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "melt",
+  "stem": "Both ice cubes ＿＿ before she came back.",
+  "o": [
+   "are melting",
+   "were melting",
+   "are melted",
+   "have melted"
+  ],
+  "c": 3,
+  "zh": "她回來前兩塊冰塊都融了。",
+  "why": "Both 是複數，現在完成式用 have＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "melt",
+  "stem": "If you leave it there, the butter ＿＿ quickly.",
+  "o": [
+   "were melted",
+   "are melting",
+   "has melted",
+   "will melt"
+  ],
+  "c": 3,
+  "zh": "如果你放在那裡，奶油會很快融化。",
+  "why": "If 子句用現在式，主句用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "mention",
+  "stem": "His name ＿＿ twice in her short speech.",
+  "o": [
+   "was mentioned",
+   "is mentioning",
+   "have mentioned",
+   "will mention"
+  ],
+  "c": 0,
+  "zh": "他的名字在她簡短的演講中被提到兩次。",
+  "why": "名字是單數、是被提到，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "mention",
+  "stem": "Listen carefully, the teacher ＿＿ the test dates.",
+  "o": [
+   "is mentioning",
+   "was mentioning",
+   "is mentioned",
+   "has mentioned"
+  ],
+  "c": 0,
+  "zh": "仔細聽，老師正在提考試日期。",
+  "why": "Listen carefully 表示正在發生，用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "mention",
+  "stem": "Not one student ＿＿ the missing key to anyone.",
+  "o": [
+   "is mentioning",
+   "was mentioning",
+   "is mentioned",
+   "has mentioned"
+  ],
+  "c": 3,
+  "zh": "沒有一個學生向任何人提過那把不見的鑰匙。",
+  "why": "Not one student 當單數，現在完成式用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "mention",
+  "stem": "These three rules ＿＿ on the first page.",
+  "o": [
+   "are mentioning",
+   "were mentioning",
+   "are mentioned",
+   "have mentioned"
+  ],
+  "c": 2,
+  "zh": "這三條規則在第一頁被提到。",
+  "why": "規則是複數、是被提到，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "obey",
+  "stem": "The simple safety rules ＿＿ by everyone here.",
+  "o": [
+   "are obeying",
+   "were obeying",
+   "are obeyed",
+   "have obeyed"
+  ],
+  "c": 2,
+  "zh": "這裡的人都遵守那些簡單的安全規定。",
+  "why": "規定是複數、是被遵守，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "obey",
+  "stem": "Watch them, the puppies ＿＿ her quiet voice.",
+  "o": [
+   "are obeying",
+   "were obeying",
+   "are obeyed",
+   "have obeyed"
+  ],
+  "c": 0,
+  "zh": "看牠們，小狗正在聽她輕聲的指令。",
+  "why": "Watch them 表示正在發生，主詞複數用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "obey",
+  "stem": "That old dog ＿＿ every command since last month.",
+  "o": [
+   "is obeying",
+   "was obeying",
+   "is obeyed",
+   "has obeyed"
+  ],
+  "c": 3,
+  "zh": "那隻老狗從上個月起每個口令都聽。",
+  "why": "since 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "obey",
+  "stem": "If you explain it clearly, the children ＿＿ you.",
+  "o": [
+   "were obeyed",
+   "are obeying",
+   "has obeyed",
+   "will obey"
+  ],
+  "c": 3,
+  "zh": "如果你解釋清楚，孩子們會聽你的。",
+  "why": "If 子句用現在式，主句用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "observe",
+  "stem": "The young plants ＿＿ closely by the whole class.",
+  "o": [
+   "were observed",
+   "are observing",
+   "has observed",
+   "will observe"
+  ],
+  "c": 0,
+  "zh": "那些小植物被全班仔細觀察。",
+  "why": "植物是複數、是被觀察，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "observe",
+  "stem": "Be still, the bird watcher ＿＿ a rare visitor.",
+  "o": [
+   "is observing",
+   "was observing",
+   "is observed",
+   "has observed"
+  ],
+  "c": 0,
+  "zh": "別動，賞鳥人正在觀察一隻稀客。",
+  "why": "Be still 表示正在發生，用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "observe",
+  "stem": "The students ＿＿ the moon every night this week.",
+  "o": [
+   "are observing",
+   "were observing",
+   "are observed",
+   "have observed"
+  ],
+  "c": 3,
+  "zh": "學生這週每晚都觀察月亮。",
+  "why": "學生是複數，this week 配 have＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "observe",
+  "stem": "Next term the class ＿＿ the pond for a month.",
+  "o": [
+   "were observed",
+   "are observing",
+   "has observed",
+   "will observe"
+  ],
+  "c": 3,
+  "zh": "下學期班上會觀察那個池塘一個月。",
+  "why": "Next term 是未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "pack",
+  "stem": "Her small suitcase ＿＿ by her mother last night.",
+  "o": [
+   "was packed",
+   "is packing",
+   "have packed",
+   "will pack"
+  ],
+  "c": 0,
+  "zh": "她的小行李箱昨晚由媽媽收拾。",
+  "why": "行李箱是單數、是被收拾，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "pack",
+  "stem": "Hurry up, the children ＿＿ their swimming things.",
+  "o": [
+   "are packing",
+   "were packing",
+   "are packed",
+   "have packed"
+  ],
+  "c": 0,
+  "zh": "快點，孩子們正在收泳具。",
+  "why": "Hurry up 表示正在發生，主詞複數用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "pack",
+  "stem": "He ＿＿ the same old bag for every trip.",
+  "o": [
+   "is packing",
+   "was packing",
+   "is packed",
+   "has packed"
+  ],
+  "c": 3,
+  "zh": "每趟旅行他都帶同一個舊包。",
+  "why": "主詞單數，現在完成式用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "pack",
+  "stem": "Tonight we ＿＿ everything for tomorrow's early train.",
+  "o": [
+   "were packed",
+   "are packing",
+   "has packed",
+   "will pack"
+  ],
+  "c": 3,
+  "zh": "今晚我們會把明天早班火車要的東西收好。",
+  "why": "Tonight 指未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "park",
+  "stem": "Those two cars ＿＿ right in front of the gate.",
+  "o": [
+   "were parked",
+   "are parking",
+   "has parked",
+   "will park"
+  ],
+  "c": 0,
+  "zh": "那兩台車停在大門正前方。",
+  "why": "車子是複數、是被停放，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "park",
+  "stem": "Wait here, my father ＿＿ the car behind the shop.",
+  "o": [
+   "is parking",
+   "was parking",
+   "is parked",
+   "has parked"
+  ],
+  "c": 0,
+  "zh": "在這裡等，我爸正在店後面停車。",
+  "why": "Wait here 表示正在發生，用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "park",
+  "stem": "Bicycles ＿＿ under that roof on rainy days.",
+  "o": [
+   "are parking",
+   "were parking",
+   "are parked",
+   "have parked"
+  ],
+  "c": 2,
+  "zh": "下雨天腳踏車都停在那個屋簷下。",
+  "why": "腳踏車是複數、是被停放，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "park",
+  "stem": "Tomorrow he ＿＿ a little closer to the station.",
+  "o": [
+   "were parked",
+   "are parking",
+   "has parked",
+   "will park"
+  ],
+  "c": 3,
+  "zh": "明天他會停得離車站近一點。",
+  "why": "Tomorrow 是未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "perform",
+  "stem": "That old folk song ＿＿ by the whole choir.",
+  "o": [
+   "was performed",
+   "is performing",
+   "have performed",
+   "will perform"
+  ],
+  "c": 0,
+  "zh": "那首老民謠由整個合唱團演出。",
+  "why": "歌是單數、是被演出，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "perform",
+  "stem": "Look at the stage, the dancers ＿＿ the last piece.",
+  "o": [
+   "are performing",
+   "were performing",
+   "are performed",
+   "have performed"
+  ],
+  "c": 0,
+  "zh": "看舞台，舞者正在演出最後一段。",
+  "why": "Look at the stage 表示正在發生，用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "perform",
+  "stem": "The band ＿＿ in this hall three times already.",
+  "o": [
+   "is performing",
+   "was performing",
+   "is performed",
+   "has performed"
+  ],
+  "c": 3,
+  "zh": "那個樂團已經在這個廳演出三次。",
+  "why": "already 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "perform",
+  "stem": "Next Saturday the students ＿＿ a short play.",
+  "o": [
+   "were performed",
+   "are performing",
+   "has performed",
+   "will perform"
+  ],
+  "c": 3,
+  "zh": "下週六學生會演一齣短劇。",
+  "why": "Next Saturday 是未來，用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "permit",
+  "stem": "Dogs ＿＿ in this small park after six.",
+  "o": [
+   "are permitting",
+   "were permitting",
+   "are permitted",
+   "have permitted"
+  ],
+  "c": 2,
+  "zh": "六點之後這個小公園允許帶狗。",
+  "why": "狗是複數、是被允許，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "permit",
+  "stem": "Only two visitors ＿＿ inside the room yesterday.",
+  "o": [
+   "were permitted",
+   "are permitting",
+   "has permitted",
+   "will permit"
+  ],
+  "c": 0,
+  "zh": "昨天只有兩位訪客被允許進房間。",
+  "why": "訪客是複數、是被允許，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "permit",
+  "stem": "The new manager ＿＿ longer breaks since July.",
+  "o": [
+   "is permitting",
+   "was permitting",
+   "is permitted",
+   "has permitted"
+  ],
+  "c": 3,
+  "zh": "新經理從七月起允許較長的休息時間。",
+  "why": "since July 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "permit",
+  "stem": "If the weather clears, the coach ＿＿ outdoor practice.",
+  "o": [
+   "were permitted",
+   "are permitting",
+   "has permitted",
+   "will permit"
+  ],
+  "c": 3,
+  "zh": "如果天氣轉晴，教練會允許戶外練習。",
+  "why": "If 子句用現在式，主句用 will＋原形動詞。",
+  "trap": "未來的事用 will＋原形，不要跟完成式或進行式混在一起。"
+ },
+ {
+  "v": "praise",
+  "stem": "The quiet boy ＿＿ warmly by his art teacher.",
+  "o": [
+   "was praised",
+   "is praising",
+   "have praised",
+   "will praise"
+  ],
+  "c": 0,
+  "zh": "那個安靜的男孩被美術老師熱情誇獎。",
+  "why": "男孩是單數、是被誇獎，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "praise",
+  "stem": "Listen, the judges ＿＿ her careful brush work.",
+  "o": [
+   "are praising",
+   "were praising",
+   "are praised",
+   "have praised"
+  ],
+  "c": 0,
+  "zh": "聽，評審正在誇她細心的筆法。",
+  "why": "Listen 表示正在發生，主詞複數用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "praise",
+  "stem": "Our coach ＿＿ the whole team twice this month.",
+  "o": [
+   "is praising",
+   "was praising",
+   "is praised",
+   "has praised"
+  ],
+  "c": 3,
+  "zh": "教練這個月誇過全隊兩次。",
+  "why": "this month 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "praise",
+  "stem": "Hard-working students ＿＿ at the end of each term.",
+  "o": [
+   "are praising",
+   "were praising",
+   "are praised",
+   "have praised"
+  ],
+  "c": 2,
+  "zh": "努力的學生在每學期末都會被表揚。",
+  "why": "學生是複數、是被表揚，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
  }
 ]
