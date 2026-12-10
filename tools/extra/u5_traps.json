@@ -10064,5 +10064,845 @@
 "zh": "那台舊引擎今天又在出問題。",
 "why": "today 加上 is，表示正在發生 → is＋V-ing。",
 "trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "feed",
+"stem": "Please do not ＿＿ the birds in here.",
+"o": [
+"feed",
+"fed",
+"feeding",
+"feeds"
+],
+"c": 0,
+"zh": "請不要在這裡餵鳥。",
+"why": "do not 的 do 是助動詞，後面接原形。",
+"trap": "否定句的 do 也是助動詞，後面一律原形。"
+},
+{
+"v": "feed",
+"stem": "She ＿＿ the cat before leaving home.",
+"o": [
+"fed",
+"feeding",
+"feed",
+"feeds"
+],
+"c": 0,
+"zh": "她出門前餵了貓。",
+"why": "敘述已發生的事、沒有助動詞，用過去式 fed。",
+"trap": "feed 的三態是 feed／fed／fed，不是 feeded。"
+},
+{
+"v": "feed",
+"stem": "They have ＿＿ the dog twice already.",
+"o": [
+"fed",
+"feeding",
+"feed",
+"feeds"
+],
+"c": 0,
+"zh": "他們已經餵狗兩次。",
+"why": "already 配 have → have＋p.p.：have fed。",
+"trap": "fed 既是過去式也是過去分詞，看前面有沒有 have。"
+},
+{
+"v": "feed",
+"stem": "He is ＿＿ the fish in the pond.",
+"o": [
+"feeding",
+"fed",
+"feed",
+"feeds"
+],
+"c": 0,
+"zh": "他正在餵池塘裡的魚。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "fight",
+"stem": "The two teams ＿＿ hard for every point.",
+"o": [
+"fought",
+"fighting",
+"fight",
+"fights"
+],
+"c": 0,
+"zh": "兩隊為每一分都拚得很兇。",
+"why": "敘述已發生的事、沒有助動詞，用過去式 fought。",
+"trap": "fight 的三態是 fight／fought／fought。"
+},
+{
+"v": "fight",
+"stem": "They have ＿＿ about this many times.",
+"o": [
+"fought",
+"fighting",
+"fight",
+"fights"
+],
+"c": 0,
+"zh": "這件事他們吵過很多次。",
+"why": "many times 配 have → have＋p.p.。",
+"trap": "have 後面用 fought，不是原形。"
+},
+{
+"v": "fight",
+"stem": "The brothers are ＿＿ over the last slice.",
+"o": [
+"fighting",
+"fought",
+"fight",
+"fights"
+],
+"c": 0,
+"zh": "兄弟倆正為最後一片在吵。",
+"why": "are 加上正在進行 → are＋V-ing。",
+"trap": "are 後面主動用 V-ing。"
+},
+{
+"v": "fight",
+"stem": "We must ＿＿ for what is fair.",
+"o": [
+"fight",
+"fought",
+"fighting",
+"fights"
+],
+"c": 0,
+"zh": "我們必須為公平而戰。",
+"why": "must 是助動詞，後面接原形。",
+"trap": "is 是另一個子句的動詞，不影響空格。"
+},
+{
+"v": "float",
+"stem": "Dry wood ＿＿ but heavy metal sinks.",
+"o": [
+"floats",
+"floated",
+"floating",
+"float"
+],
+"c": 0,
+"zh": "乾木頭會浮，重金屬會沉。",
+"why": "講不變的事實、沒有助動詞，主詞第三人稱單數。",
+"trap": "和並列的 sinks 一樣都要加 s。"
+},
+{
+"v": "float",
+"stem": "A small wooden boat is ＿＿ near the rocks.",
+"o": [
+"floating",
+"floated",
+"float",
+"floats"
+],
+"c": 0,
+"zh": "一艘小木船正漂在岩石附近。",
+"why": "is 加上正在發生 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "float",
+"stem": "The leaf ＿＿ slowly down the stream.",
+"o": [
+"floated",
+"floating",
+"float",
+"floats"
+],
+"c": 0,
+"zh": "那片葉子慢慢順著溪流漂下去。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "float",
+"stem": "Will this heavy box ＿＿ on water?",
+"o": [
+"float",
+"floated",
+"floating",
+"floats"
+],
+"c": 0,
+"zh": "這個重箱子會浮在水上嗎？",
+"why": "Will 是助動詞，後面接原形。",
+"trap": "疑問句的助動詞後面也是原形。"
+},
+{
+"v": "fold",
+"stem": "Please ＿＿ the paper in half first.",
+"o": [
+"fold",
+"folded",
+"folding",
+"folds"
+],
+"c": 0,
+"zh": "請先把紙對折。",
+"why": "祈使句動詞用原形：Please fold。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "fold",
+"stem": "The shirts are ＿＿ before they are packed.",
+"o": [
+"folded",
+"folding",
+"fold",
+"to fold"
+],
+"c": 0,
+"zh": "襯衫在裝箱前會先折好。",
+"why": "襯衫是「被」折的 → are＋p.p.。",
+"trap": "句子裡有兩個 are，兩邊都是被動。"
+},
+{
+"v": "fold",
+"stem": "She has ＿＿ every towel in the pile.",
+"o": [
+"folded",
+"folding",
+"fold",
+"folds"
+],
+"c": 0,
+"zh": "那堆毛巾她每一條都折好了。",
+"why": "have／has 後面接過去分詞。",
+"trap": "has 後面不能放原形。"
+},
+{
+"v": "fold",
+"stem": "He is ＿＿ the map the wrong way.",
+"o": [
+"folding",
+"folded",
+"fold",
+"folds"
+],
+"c": 0,
+"zh": "他正把地圖折錯方向。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "forgive",
+"stem": "I will never ＿＿ him for that.",
+"o": [
+"forgive",
+"forgave",
+"forgiven",
+"forgives"
+],
+"c": 0,
+"zh": "那件事我永遠不會原諒他。",
+"why": "will 是助動詞，後面接原形。",
+"trap": "never 插在中間不影響，助動詞後面還是原形。"
+},
+{
+"v": "forgive",
+"stem": "She has ＿＿ him for the broken window.",
+"o": [
+"forgiven",
+"forgiving",
+"forgive",
+"forgave"
+],
+"c": 0,
+"zh": "她已經原諒他打破窗戶的事。",
+"why": "has 後面接過去分詞：has forgiven。",
+"trap": "forgive 的三態是 forgive／forgave／forgiven。"
+},
+{
+"v": "forgive",
+"stem": "His mother ＿＿ him almost right away.",
+"o": [
+"forgave",
+"forgiven",
+"forgive",
+"forgives"
+],
+"c": 0,
+"zh": "他媽媽幾乎立刻就原諒他。",
+"why": "敘述已發生的事、沒有助動詞，用過去式 forgave。",
+"trap": "過去式是 forgave，過去分詞 forgiven 只跟 have 或 be 一起用。"
+},
+{
+"v": "forgive",
+"stem": "Small mistakes are easily ＿＿ in this class.",
+"o": [
+"forgiven",
+"forgiving",
+"forgive",
+"to forgive"
+],
+"c": 0,
+"zh": "這個班上小錯誤很容易被原諒。",
+"why": "錯誤是「被」原諒的 → are＋p.p.。",
+"trap": "easily 插在中間不影響，are 後面還是過去分詞。"
+},
+{
+"v": "freeze",
+"stem": "Pure water ＿＿ at zero degrees Celsius.",
+"o": [
+"freezes",
+"froze",
+"freezing",
+"freeze"
+],
+"c": 0,
+"zh": "純水在攝氏零度結冰。",
+"why": "講不變的事實、沒有助動詞，主詞第三人稱單數。",
+"trap": "freeze 字尾是 e，第三人稱單數加 s：freezes。"
+},
+{
+"v": "freeze",
+"stem": "The whole lake ＿＿ early last winter.",
+"o": [
+"froze",
+"frozen",
+"freeze",
+"freezes"
+],
+"c": 0,
+"zh": "整座湖去年冬天很早就結冰。",
+"why": "last winter 是過去、沒有助動詞，用過去式 froze。",
+"trap": "freeze 的三態是 freeze／froze／frozen。"
+},
+{
+"v": "freeze",
+"stem": "The water pipes have ＿＿ again this morning.",
+"o": [
+"frozen",
+"freezing",
+"freeze",
+"froze"
+],
+"c": 0,
+"zh": "水管今天早上又結冰了。",
+"why": "have 後面接過去分詞：have frozen。",
+"trap": "have 後面用 frozen，不是 froze。"
+},
+{
+"v": "freeze",
+"stem": "These berries are ＿＿ right after picking.",
+"o": [
+"frozen",
+"freezing",
+"freeze",
+"to freeze"
+],
+"c": 0,
+"zh": "這些莓果採收後立刻冷凍。",
+"why": "莓果是「被」冷凍的 → are＋p.p.。",
+"trap": "同一個 frozen，配 have 是完成式，配 are 是被動。"
+},
+{
+"v": "gather",
+"stem": "A very big crowd ＿＿ outside the stadium.",
+"o": [
+"gathered",
+"gathering",
+"gather",
+"gathers"
+],
+"c": 0,
+"zh": "一大群人聚集在體育場外。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "crowd 是單數，但過去式不分單複數。"
+},
+{
+"v": "gather",
+"stem": "People are ＿＿ in the square right now.",
+"o": [
+"gathering",
+"gathered",
+"gather",
+"gathers"
+],
+"c": 0,
+"zh": "現在有人正聚集在廣場。",
+"why": "right now 是現在 → are＋V-ing。",
+"trap": "people 當複數用，所以是 are 不是 is。"
+},
+{
+"v": "gather",
+"stem": "They have ＿＿ enough wood for the fire.",
+"o": [
+"gathered",
+"gathering",
+"gather",
+"gathers"
+],
+"c": 0,
+"zh": "他們已經撿到足夠的木頭生火。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "gather",
+"stem": "The data is ＿＿ by students every spring.",
+"o": [
+"gathered",
+"gathering",
+"gather",
+"to gather"
+],
+"c": 0,
+"zh": "資料每年春天由學生收集。",
+"why": "資料是「被」收集的（by students）→ is＋p.p.。",
+"trap": "by students 是動作者，被動句的線索。"
+},
+{
+"v": "guide",
+"stem": "New students are ＿＿ around on the first day.",
+"o": [
+"guided",
+"guiding",
+"guide",
+"to guide"
+],
+"c": 0,
+"zh": "新生第一天會有人帶他們參觀。",
+"why": "學生是「被」帶的 → are＋p.p.。",
+"trap": "主詞是接受帶領的人，所以是被動。"
+},
+{
+"v": "guide",
+"stem": "An old man ＿＿ us through the dark forest.",
+"o": [
+"guided",
+"guiding",
+"guide",
+"guides"
+],
+"c": 0,
+"zh": "一位老先生帶我們穿過那片暗森林。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "guide",
+"stem": "She is ＿＿ a group of tourists today.",
+"o": [
+"guiding",
+"guided",
+"guide",
+"guides"
+],
+"c": 0,
+"zh": "她今天正在帶一團觀光客。",
+"why": "today 加上 is，表示正在進行 → is＋V-ing。",
+"trap": "和第一題比：被帶用 p.p.，自己去帶用 V-ing。"
+},
+{
+"v": "guide",
+"stem": "He has ＿＿ climbers for twenty years.",
+"o": [
+"guided",
+"guiding",
+"guide",
+"guides"
+],
+"c": 0,
+"zh": "他當攀登嚮導二十年了。",
+"why": "for twenty years 配 has → has＋p.p.。",
+"trap": "for＋一段時間配完成式。"
+},
+{
+"v": "handle",
+"stem": "Can you ＿＿ all of this by yourself?",
+"o": [
+"handle",
+"handled",
+"handling",
+"handles"
+],
+"c": 0,
+"zh": "這些你一個人處理得來嗎？",
+"why": "Can 是助動詞，後面接原形。",
+"trap": "疑問句的助動詞後面也是原形。"
+},
+{
+"v": "handle",
+"stem": "Complaints are ＿＿ by the front desk.",
+"o": [
+"handled",
+"handling",
+"handle",
+"to handle"
+],
+"c": 0,
+"zh": "投訴由前台處理。",
+"why": "投訴是「被」處理的（by the front desk）→ are＋p.p.。",
+"trap": "by the front desk 是動作者，被動句的線索。"
+},
+{
+"v": "handle",
+"stem": "They have ＿＿ worse problems than this.",
+"o": [
+"handled",
+"handling",
+"handle",
+"handles"
+],
+"c": 0,
+"zh": "比這更糟的問題他們都處理過。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "handle",
+"stem": "She is ＿＿ three projects at the same time.",
+"o": [
+"handling",
+"handled",
+"handle",
+"handles"
+],
+"c": 0,
+"zh": "她同時在處理三個案子。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "handle 字尾是 e，V-ing 要去 e：handling。"
+},
+{
+"v": "happen",
+"stem": "Nothing strange ＿＿ during that whole long evening.",
+"o": [
+"happened",
+"happening",
+"happen",
+"happens"
+],
+"c": 0,
+"zh": "那整個漫長的晚上沒有任何奇怪的事發生。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "Nothing 是單數，但過去式不分單複數。"
+},
+{
+"v": "happen",
+"stem": "This ＿＿ every time it rains very hard.",
+"o": [
+"happens",
+"happened",
+"happening",
+"happen"
+],
+"c": 0,
+"zh": "每次下大雨都會這樣。",
+"why": "every time 是常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "和另一個子句的 rains 一樣都要加 s。"
+},
+{
+"v": "happen",
+"stem": "Three accidents have ＿＿ on this road.",
+"o": [
+"happened",
+"happening",
+"happen",
+"happens"
+],
+"c": 0,
+"zh": "這條路上已經發生三起事故。",
+"why": "have 後面接過去分詞。",
+"trap": "主詞是複數，所以是 have 不是 has。"
+},
+{
+"v": "happen",
+"stem": "Something odd is ＿＿ in the next room.",
+"o": [
+"happening",
+"happened",
+"happen",
+"happens"
+],
+"c": 0,
+"zh": "隔壁房間正發生奇怪的事。",
+"why": "is 加上正在發生 → is＋V-ing。",
+"trap": "Something 是單數，所以是 is。"
+},
+{
+"v": "heat",
+"stem": "Please ＿＿ the leftover rice for two minutes.",
+"o": [
+"heat",
+"heated",
+"heating",
+"heats"
+],
+"c": 0,
+"zh": "請把剩飯加熱兩分鐘。",
+"why": "祈使句動詞用原形：Please heat。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "heat",
+"stem": "The water is ＿＿ by the sun here.",
+"o": [
+"heated",
+"heating",
+"heat",
+"to heat"
+],
+"c": 0,
+"zh": "這裡的水是太陽加熱的。",
+"why": "水是「被」加熱的（by the sun）→ is＋p.p.。",
+"trap": "by the sun 是動作者，被動句的線索。"
+},
+{
+"v": "heat",
+"stem": "She has ＿＿ the soup three times.",
+"o": [
+"heated",
+"heating",
+"heat",
+"heats"
+],
+"c": 0,
+"zh": "那鍋湯她已經加熱三次。",
+"why": "three times 配 has → has＋p.p.。",
+"trap": "three times 要用完成式。"
+},
+{
+"v": "heat",
+"stem": "He is ＿＿ the oven for the bread.",
+"o": [
+"heating",
+"heated",
+"heat",
+"heats"
+],
+"c": 0,
+"zh": "他正在為麵包預熱烤箱。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "help",
+"stem": "Please ＿＿ me carry these heavy boxes.",
+"o": [
+"help",
+"helped",
+"helping",
+"helps"
+],
+"c": 0,
+"zh": "請幫我搬這些重箱子。",
+"why": "祈使句動詞用原形：Please help。",
+"trap": "help 後面可以直接接原形 carry，不必加 to。"
+},
+{
+"v": "help",
+"stem": "She always ＿＿ her younger brother study.",
+"o": [
+"helps",
+"helped",
+"helping",
+"help"
+],
+"c": 0,
+"zh": "她總是幫弟弟讀書。",
+"why": "always 是常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "study 是 help 後面的原形，不影響空格。"
+},
+{
+"v": "help",
+"stem": "Many people have ＿＿ us this whole month.",
+"o": [
+"helped",
+"helping",
+"help",
+"helps"
+],
+"c": 0,
+"zh": "這整個月很多人幫過我們。",
+"why": "this month 還沒過完 → have＋p.p.。",
+"trap": "this month 要用完成式。"
+},
+{
+"v": "help",
+"stem": "He is ＿＿ his father in the shop.",
+"o": [
+"helping",
+"helped",
+"help",
+"helps"
+],
+"c": 0,
+"zh": "他正在店裡幫他爸爸。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "hire",
+"stem": "Two more cooks were ＿＿ last month.",
+"o": [
+"hired",
+"hiring",
+"hire",
+"to hire"
+],
+"c": 0,
+"zh": "上個月又僱了兩位廚師。",
+"why": "廚師是「被」僱用的，last month 是過去 → were＋p.p.。",
+"trap": "last month 配過去式，不配完成式。"
+},
+{
+"v": "hire",
+"stem": "The owner ＿＿ her on the same day.",
+"o": [
+"hired",
+"hiring",
+"hire",
+"hires"
+],
+"c": 0,
+"zh": "老闆當天就僱用她。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "hire",
+"stem": "They have ＿＿ three new teachers already.",
+"o": [
+"hired",
+"hiring",
+"hire",
+"hires"
+],
+"c": 0,
+"zh": "他們已經僱了三位新老師。",
+"why": "already 配 have → have＋p.p.。",
+"trap": "already 配完成式。"
+},
+{
+"v": "hire",
+"stem": "That café is ＿＿ two more servers now.",
+"o": [
+"hiring",
+"hired",
+"hire",
+"hires"
+],
+"c": 0,
+"zh": "那家咖啡店現在正在招兩位服務生。",
+"why": "is 加上這段時間在做 → is＋V-ing。",
+"trap": "hire 字尾是 e，V-ing 要去 e：hiring。"
+},
+{
+"v": "hug",
+"stem": "She ＿＿ her mother at the airport gate.",
+"o": [
+"hugged",
+"hugging",
+"hug",
+"hugs"
+],
+"c": 0,
+"zh": "她在機場閘口抱了她媽媽。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "hug 的過去式要雙寫 g：hugged。"
+},
+{
+"v": "hug",
+"stem": "The little girl is ＿＿ her old bear.",
+"o": [
+"hugging",
+"hugged",
+"hug",
+"hugs"
+],
+"c": 0,
+"zh": "那個小女孩正抱著她的舊熊。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "hugging 也要雙寫 g。"
+},
+{
+"v": "hug",
+"stem": "They have not ＿＿ since the big argument.",
+"o": [
+"hugged",
+"hugging",
+"hug",
+"hugs"
+],
+"c": 0,
+"zh": "大吵之後他們就沒再抱過。",
+"why": "since 配 have → have＋p.p.；not 不影響。",
+"trap": "not 插在 have 和動詞之間，後面還是過去分詞。"
+},
+{
+"v": "hug",
+"stem": "Go and ＿＿ your grandmother goodbye now.",
+"o": [
+"hug",
+"hugged",
+"hugging",
+"hugs"
+],
+"c": 0,
+"zh": "現在去抱抱你奶奶說再見。",
+"why": "和 Go 並列，都是原形。",
+"trap": "看到並列的 Go 就知道空格也要原形。"
+},
+{
+"v": "influence",
+"stem": "Young readers are ＿＿ by what they see.",
+"o": [
+"influenced",
+"influencing",
+"influence",
+"to influence"
+],
+"c": 0,
+"zh": "年輕讀者會被他們看到的東西影響。",
+"why": "讀者是「被」影響的 → are＋p.p.。",
+"trap": "主詞是受影響的人，所以是被動。"
+},
+{
+"v": "influence",
+"stem": "That one book ＿＿ his whole career.",
+"o": [
+"influenced",
+"influencing",
+"influence",
+"influences"
+],
+"c": 0,
+"zh": "那一本書影響了他整個職涯。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "influence",
+"stem": "Her words have ＿＿ me for many years.",
+"o": [
+"influenced",
+"influencing",
+"influence",
+"influences"
+],
+"c": 0,
+"zh": "她的話影響我很多年。",
+"why": "for many years 配 have → have＋p.p.。",
+"trap": "for＋一段時間配完成式。"
+},
+{
+"v": "influence",
+"stem": "Social media is ＿＿ how young people speak.",
+"o": [
+"influencing",
+"influenced",
+"influence",
+"influences"
+],
+"c": 0,
+"zh": "社群媒體正在影響年輕人說話的方式。",
+"why": "is 加上正在發生 → is＋V-ing。",
+"trap": "和第一題比：被影響用 p.p.，去影響別人用 V-ing。"
 }
 ]
