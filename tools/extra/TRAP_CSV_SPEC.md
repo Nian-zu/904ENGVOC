@@ -35,6 +35,12 @@ word,stem,opt1,opt2,opt3,opt4,answer,zh,why,trap
 
 學生只要看到 is／are／have 就反射性選同一種形式，這組題就是要讓他失敗一次。
 
+- **題幹已經有的字，答案不要再帶一次。** 複習頁和朗讀是用「題幹＋正確答案」組句子的，
+  所以題幹是 `He refused to ＿＿ his bike.` 時，答案只能寫 `lend`，不能寫 `to lend`
+  （會變成 refused **to to** lend）。`have to ＿＿`、`need to ＿＿`、`It is hard to ＿＿`
+  全都一樣。`to＋原形` 留著當誘答是對的（選項是獨立列出的，不會組進句子）。
+  `csv2trap.py` 和 `check_bank.py` 都會擋。
+
 ## 三、文法要有變化
 
 整份檔案至少要用到 **5 種**答案形式（建議 7 種以上），不要整份都在考同一件事。

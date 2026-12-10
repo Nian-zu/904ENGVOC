@@ -36,6 +36,14 @@ for i, q in enumerate(bank):
     if not 0 <= q['c'] < len(q['o']): E(f'{tag} 答案位置錯誤')
     if not q.get('z'): E(f'{tag} 缺中文翻譯')
     if '____' in q['a'] + q['b']: E(f'{tag} 題目裡多了空格')
+    # 題幹＋正確答案組起來不能有連續重複的字。兩種真實踩過的錯：
+    #   u5 把答案設成「to＋原形」，但題幹本來就有 to → refused to to lend
+    #   u6 選項本身含助動詞，題幹卻也留著助動詞   → The phone is is answered
+    # 複習頁和朗讀都是用 a＋o[c]＋b 組句子，所以這是會被學生看到的錯。
+    _s = str(q['a']) + str(q['o'][q['c']]) + str(q['b'])
+    _m = re.search(r"\b([A-Za-z']+)\s+\1\b", _s, re.I)
+    if _m and _m.group(1).lower() not in ('lang',):
+        E(f'{tag} 題幹加答案組起來有重複的字「{_m.group(1)}」：{_s.strip()}')
     # r 在 base 區是「原題的索引」（誘答變化題），在 build_extra 產出的題目裡卻是全域 id
     # （4 萬多），拿去當索引會 IndexError。build_extra 的題目 g 一定長成 x<數字>，用這個分辨。
     if 'r' in q and not re.fullmatch(r'x\d+', str(q.get('g', ''))) and q['r'] < len(bank) \

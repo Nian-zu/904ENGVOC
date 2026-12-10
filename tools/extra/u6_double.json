@@ -1681,7 +1681,7 @@
  },
  {
   "v": "answer",
-  "stem": "The office phone is ＿＿ by a machine after six.",
+  "stem": "The office phone ＿＿ by a machine after six.",
   "o": [
    "is answered",
    "is answering",
@@ -1695,7 +1695,7 @@
  },
  {
   "v": "answer",
-  "stem": "He is ＿＿ the door, please wait a moment.",
+  "stem": "He ＿＿ the door, please wait a moment.",
   "o": [
    "is answering",
    "was answering",
@@ -1709,7 +1709,7 @@
  },
  {
   "v": "answer",
-  "stem": "She has ＿＿ only two of the ten questions.",
+  "stem": "She ＿＿ only two of the ten questions.",
   "o": [
    "has answered",
    "is answering",
@@ -1723,7 +1723,7 @@
  },
  {
   "v": "ask",
-  "stem": "The same question is ＿＿ by every new student.",
+  "stem": "The same question ＿＿ by every new student.",
   "o": [
    "is asked",
    "is asking",
@@ -1737,7 +1737,7 @@
  },
  {
   "v": "ask",
-  "stem": "He is ＿＿ the teacher about the homework now.",
+  "stem": "He ＿＿ the teacher about the homework now.",
   "o": [
    "is asking",
    "was asking",
@@ -1751,7 +1751,7 @@
  },
  {
   "v": "ask",
-  "stem": "We have ＿＿ him the same thing three times.",
+  "stem": "We ＿＿ him the same thing three times.",
   "o": [
    "have asked",
    "is asking",
@@ -1765,7 +1765,7 @@
  },
  {
   "v": "change",
-  "stem": "The tires are ＿＿ every twenty thousand kilometers.",
+  "stem": "The tires ＿＿ every twenty thousand kilometers.",
   "o": [
    "are changed",
    "are changing",
@@ -1779,7 +1779,7 @@
  },
  {
   "v": "change",
-  "stem": "The weather is ＿＿ very quickly this afternoon.",
+  "stem": "The weather ＿＿ very quickly this afternoon.",
   "o": [
    "is changing",
    "was changing",
@@ -1793,7 +1793,7 @@
  },
  {
   "v": "change",
-  "stem": "His voice has ＿＿ a lot since last year.",
+  "stem": "His voice ＿＿ a lot since last year.",
   "o": [
    "has changed",
    "is changing",
@@ -1807,7 +1807,7 @@
  },
  {
   "v": "check",
-  "stem": "Every bag is ＿＿ at the airport gate.",
+  "stem": "Every bag ＿＿ at the airport gate.",
   "o": [
    "is checked",
    "is checking",
@@ -1821,7 +1821,7 @@
  },
  {
   "v": "check",
-  "stem": "The nurse is ＿＿ his temperature right now.",
+  "stem": "The nurse ＿＿ his temperature right now.",
   "o": [
    "is checking",
    "was checking",
@@ -1835,7 +1835,7 @@
  },
  {
   "v": "check",
-  "stem": "I have ＿＿ the whole list three times already.",
+  "stem": "I ＿＿ the whole list three times already.",
   "o": [
    "have checked",
    "is checking",
@@ -1849,7 +1849,7 @@
  },
  {
   "v": "describe",
-  "stem": "The suspect was ＿＿ as a tall thin man.",
+  "stem": "The suspect ＿＿ as a tall thin man.",
   "o": [
    "was described",
    "was describing",
@@ -1863,7 +1863,7 @@
  },
  {
   "v": "describe",
-  "stem": "She is ＿＿ her village to the new student.",
+  "stem": "She ＿＿ her village to the new student.",
   "o": [
    "is describing",
    "was describing",
@@ -1877,7 +1877,7 @@
  },
  {
   "v": "describe",
-  "stem": "Nobody has ＿＿ the smell well enough yet.",
+  "stem": "Nobody ＿＿ the smell well enough yet.",
   "o": [
    "has described",
    "is describing",
@@ -1891,7 +1891,7 @@
  },
  {
   "v": "discover",
-  "stem": "Gold was ＿＿ in this river a long time ago.",
+  "stem": "Gold ＿＿ in this river a long time ago.",
   "o": [
    "was discovered",
    "was discovering",
@@ -1905,7 +1905,7 @@
  },
  {
   "v": "discover",
-  "stem": "They are ＿＿ new kinds of fish every year.",
+  "stem": "They ＿＿ new kinds of fish every year.",
   "o": [
    "are discovering",
    "were discovering",
@@ -1919,7 +1919,7 @@
  },
  {
   "v": "discover",
-  "stem": "Doctors have ＿＿ a better way to treat it.",
+  "stem": "Doctors ＿＿ a better way to treat it.",
   "o": [
    "have discovered",
    "are discovering",
@@ -1933,7 +1933,7 @@
  },
  {
   "v": "dry",
-  "stem": "These herbs are ＿＿ and sold in small bags.",
+  "stem": "These herbs ＿＿ and sold in small bags.",
   "o": [
    "are dried",
    "are drying",
@@ -1947,7 +1947,7 @@
  },
  {
   "v": "dry",
-  "stem": "He was ＿＿ the dishes when the bell rang.",
+  "stem": "He ＿＿ the dishes when the bell rang.",
   "o": [
    "was drying",
    "is drying",
@@ -1961,7 +1961,7 @@
  },
  {
   "v": "dry",
-  "stem": "The ground has ＿＿ since the rain stopped.",
+  "stem": "The ground ＿＿ since the rain stopped.",
   "o": [
    "has dried",
    "is drying",
@@ -1975,7 +1975,7 @@
  },
  {
   "v": "explain",
-  "stem": "The new rule was ＿＿ at the morning meeting.",
+  "stem": "The new rule ＿＿ at the morning meeting.",
   "o": [
    "was explained",
    "was explaining",
@@ -1989,7 +1989,7 @@
  },
  {
   "v": "explain",
-  "stem": "She is ＿＿ the game to the younger children.",
+  "stem": "She ＿＿ the game to the younger children.",
   "o": [
    "is explaining",
    "was explaining",
@@ -2003,7 +2003,7 @@
  },
  {
   "v": "explain",
-  "stem": "Our coach has ＿＿ this move many times.",
+  "stem": "Our coach ＿＿ this move many times.",
   "o": [
    "has explained",
    "is explaining",
@@ -2017,7 +2017,7 @@
  },
  {
   "v": "fix",
-  "stem": "The old clock is ＿＿ by a man in town.",
+  "stem": "The old clock ＿＿ by a man in town.",
   "o": [
    "is fixed",
    "is fixing",
@@ -2031,7 +2031,7 @@
  },
  {
   "v": "fix",
-  "stem": "They were ＿＿ the front gate when I walked past.",
+  "stem": "They ＿＿ the front gate when I walked past.",
   "o": [
    "were fixing",
    "are fixing",
@@ -2045,7 +2045,7 @@
  },
  {
   "v": "fix",
-  "stem": "Nobody has ＿＿ the broken window yet.",
+  "stem": "Nobody ＿＿ the broken classroom window yet.",
   "o": [
    "has fixed",
    "is fixing",
@@ -2059,7 +2059,7 @@
  },
  {
   "v": "follow",
-  "stem": "This path is ＿＿ by hundreds of hikers each year.",
+  "stem": "This path ＿＿ by hundreds of hikers each year.",
   "o": [
    "is followed",
    "is following",
@@ -2073,7 +2073,7 @@
  },
  {
   "v": "follow",
-  "stem": "A black car was ＿＿ us for several kilometers.",
+  "stem": "A black car ＿＿ us for several kilometers.",
   "o": [
    "was following",
    "is following",
@@ -2087,7 +2087,7 @@
  },
  {
   "v": "follow",
-  "stem": "The students have ＿＿ the plan very closely.",
+  "stem": "The students ＿＿ the plan very closely.",
   "o": [
    "have followed",
    "are following",
@@ -2101,7 +2101,7 @@
  },
  {
   "v": "improve",
-  "stem": "The old road was ＿＿ two summers ago.",
+  "stem": "The old road ＿＿ two summers ago.",
   "o": [
    "was improved",
    "was improving",
@@ -2115,7 +2115,7 @@
  },
  {
   "v": "improve",
-  "stem": "His writing is ＿＿ week by week now.",
+  "stem": "His writing ＿＿ week by week now.",
   "o": [
    "is improving",
    "was improving",
@@ -2129,7 +2129,7 @@
  },
  {
   "v": "improve",
-  "stem": "Our team has ＿＿ since the new coach came.",
+  "stem": "Our team ＿＿ since the new coach came.",
   "o": [
    "has improved",
    "is improving",
@@ -2143,7 +2143,7 @@
  },
  {
   "v": "introduce",
-  "stem": "Paper money was ＿＿ in China many years ago.",
+  "stem": "Paper money ＿＿ in China many years ago.",
   "o": [
    "was introduced",
    "was introducing",
@@ -2157,7 +2157,7 @@
  },
  {
   "v": "introduce",
-  "stem": "The host is ＿＿ the next singer right now.",
+  "stem": "The host ＿＿ the next singer right now.",
   "o": [
    "is introducing",
    "was introducing",
@@ -2171,7 +2171,7 @@
  },
  {
   "v": "introduce",
-  "stem": "They have ＿＿ three new dishes this month.",
+  "stem": "They ＿＿ three new dishes this month.",
   "o": [
    "have introduced",
    "are introducing",
@@ -2185,7 +2185,7 @@
  },
  {
   "v": "join",
-  "stem": "The two rivers are ＿＿ just outside the town.",
+  "stem": "The two rivers ＿＿ just outside the town.",
   "o": [
    "are joined",
    "are joining",
@@ -2199,7 +2199,7 @@
  },
  {
   "v": "join",
-  "stem": "Two new members are ＿＿ us this Friday.",
+  "stem": "Two new members ＿＿ us this Friday.",
   "o": [
    "are joining",
    "were joining",
@@ -2213,7 +2213,7 @@
  },
  {
   "v": "join",
-  "stem": "She has ＿＿ the school choir since September.",
+  "stem": "She ＿＿ the school choir since September.",
   "o": [
    "has joined",
    "is joining",
@@ -2227,7 +2227,7 @@
  },
  {
   "v": "measure",
-  "stem": "The field was ＿＿ before the fence was built.",
+  "stem": "The field ＿＿ before the fence was built.",
   "o": [
    "was measured",
    "was measuring",
@@ -2241,7 +2241,7 @@
  },
  {
   "v": "measure",
-  "stem": "The tailor is ＿＿ my arm right now.",
+  "stem": "The tailor ＿＿ my arm right now.",
   "o": [
    "is measuring",
    "was measuring",
@@ -2255,7 +2255,7 @@
  },
  {
   "v": "measure",
-  "stem": "They have ＿＿ the water level every morning.",
+  "stem": "They ＿＿ the water level every morning.",
   "o": [
    "have measured",
    "are measuring",
@@ -2283,7 +2283,7 @@
  },
  {
   "v": "mix",
-  "stem": "He is ＿＿ cement in a big plastic bucket.",
+  "stem": "He ＿＿ cement in a big plastic bucket.",
   "o": [
    "is mixing",
    "was mixing",
@@ -2297,7 +2297,7 @@
  },
  {
   "v": "mix",
-  "stem": "She has ＿＿ the two bags of flour already.",
+  "stem": "She ＿＿ the two bags of flour already.",
   "o": [
    "has mixed",
    "is mixing",
@@ -2311,7 +2311,7 @@
  },
  {
   "v": "move",
-  "stem": "The heavy piano was ＿＿ by four strong men.",
+  "stem": "The heavy piano ＿＿ by four strong men.",
   "o": [
    "was moved",
    "was moving",
@@ -2325,7 +2325,7 @@
  },
  {
   "v": "move",
-  "stem": "The line is ＿＿ very slowly this morning.",
+  "stem": "The line ＿＿ very slowly this morning.",
   "o": [
    "is moving",
    "was moving",
@@ -2339,7 +2339,7 @@
  },
  {
   "v": "move",
-  "stem": "They have ＿＿ the bus stop to another corner.",
+  "stem": "They ＿＿ the bus stop to another corner.",
   "o": [
    "have moved",
    "are moving",
@@ -2353,7 +2353,7 @@
  },
  {
   "v": "offer",
-  "stem": "Free lessons are ＿＿ to new members here.",
+  "stem": "Free lessons ＿＿ to new members here.",
   "o": [
    "are offered",
    "are offering",
@@ -2367,7 +2367,7 @@
  },
  {
   "v": "offer",
-  "stem": "The museum is ＿＿ free tickets this weekend.",
+  "stem": "The museum ＿＿ free tickets this weekend.",
   "o": [
    "is offering",
    "was offering",
@@ -2381,7 +2381,7 @@
  },
  {
   "v": "offer",
-  "stem": "He has ＿＿ to help us three different times.",
+  "stem": "He ＿＿ to help us three different times.",
   "o": [
    "has offered",
    "is offering",
@@ -2395,7 +2395,7 @@
  },
  {
   "v": "pass",
-  "stem": "The ball was ＿＿ to the tallest player.",
+  "stem": "The ball ＿＿ to the tallest player.",
   "o": [
    "was passed",
    "was passing",
@@ -2409,7 +2409,7 @@
  },
  {
   "v": "pass",
-  "stem": "A big truck is ＿＿ our car right now.",
+  "stem": "A big truck ＿＿ our car right now.",
   "o": [
    "is passing",
    "was passing",
@@ -2423,7 +2423,7 @@
  },
  {
   "v": "pass",
-  "stem": "Two whole hours have ＿＿ since he left home.",
+  "stem": "Two whole hours ＿＿ since he left home.",
   "o": [
    "have passed",
    "are passing",
@@ -2437,7 +2437,7 @@
  },
  {
   "v": "pull",
-  "stem": "The old cart was ＿＿ by two large horses.",
+  "stem": "The old cart ＿＿ by two large horses.",
   "o": [
    "was pulled",
    "was pulling",
@@ -2451,7 +2451,7 @@
  },
  {
   "v": "pull",
-  "stem": "He is ＿＿ a heavy box across the floor.",
+  "stem": "He ＿＿ a heavy box across the floor.",
   "o": [
    "is pulling",
    "was pulling",
@@ -2465,7 +2465,7 @@
  },
  {
   "v": "pull",
-  "stem": "They have ＿＿ down the old wall already.",
+  "stem": "They ＿＿ down the old wall already.",
   "o": [
    "have pulled",
    "are pulling",
@@ -2493,7 +2493,7 @@
  },
  {
   "v": "touch",
-  "stem": "She is ＿＿ the cloth to feel how soft it is.",
+  "stem": "She ＿＿ the cloth to feel how soft it is.",
   "o": [
    "is touching",
    "was touching",
@@ -2507,7 +2507,7 @@
  },
  {
   "v": "touch",
-  "stem": "Nobody has ＿＿ the birthday cake yet.",
+  "stem": "Nobody ＿＿ the big birthday cake yet.",
   "o": [
    "has touched",
    "is touching",
@@ -2521,7 +2521,7 @@
  },
  {
   "v": "borrow",
-  "stem": "Library books are ＿＿ for two weeks at a time.",
+  "stem": "Library books ＿＿ for two weeks at a time.",
   "o": [
    "are borrowed",
    "are borrowing",
@@ -2535,7 +2535,7 @@
  },
  {
   "v": "borrow",
-  "stem": "He is ＿＿ a pen from the girl next to him.",
+  "stem": "He ＿＿ a pen from the girl next to him.",
   "o": [
    "is borrowing",
    "was borrowing",
@@ -2549,7 +2549,7 @@
  },
  {
   "v": "borrow",
-  "stem": "She has ＿＿ my umbrella and not returned it.",
+  "stem": "She ＿＿ my umbrella and not returned it.",
   "o": [
    "has borrowed",
    "is borrowing",
@@ -2563,7 +2563,7 @@
  },
  {
   "v": "count",
-  "stem": "The votes are ＿＿ twice before the result comes out.",
+  "stem": "The votes ＿＿ twice before the result comes out.",
   "o": [
    "are counted",
    "are counting",
@@ -2577,7 +2577,7 @@
  },
  {
   "v": "count",
-  "stem": "He was ＿＿ his change when the bus left.",
+  "stem": "He ＿＿ his change when the bus left.",
   "o": [
    "was counting",
    "is counting",
@@ -2591,7 +2591,7 @@
  },
  {
   "v": "count",
-  "stem": "They have ＿＿ the money three separate times.",
+  "stem": "They ＿＿ the money three separate times.",
   "o": [
    "have counted",
    "are counting",
@@ -2605,7 +2605,7 @@
  },
  {
   "v": "cross",
-  "stem": "The finish line is ＿＿ by the fastest runner first.",
+  "stem": "The finish line ＿＿ by the fastest runner first.",
   "o": [
    "is crossed",
    "is crossing",
@@ -2619,7 +2619,7 @@
  },
  {
   "v": "cross",
-  "stem": "The old man is ＿＿ the street very slowly.",
+  "stem": "The old man ＿＿ the street very slowly.",
   "o": [
    "is crossing",
    "was crossing",
@@ -2633,7 +2633,7 @@
  },
  {
   "v": "cross",
-  "stem": "Thousands of birds have ＿＿ the sea this month.",
+  "stem": "Thousands of birds ＿＿ the sea this month.",
   "o": [
    "have crossed",
    "are crossing",
@@ -2647,7 +2647,7 @@
  },
  {
   "v": "deliver",
-  "stem": "Hot meals are ＿＿ to the classrooms at noon.",
+  "stem": "Hot meals ＿＿ to the classrooms at noon.",
   "o": [
    "are delivered",
    "are delivering",
@@ -2661,7 +2661,7 @@
  },
  {
   "v": "deliver",
-  "stem": "She was ＿＿ a letter when the dog barked.",
+  "stem": "She ＿＿ a letter when the dog barked.",
   "o": [
    "was delivering",
    "is delivering",
@@ -2675,7 +2675,7 @@
  },
  {
   "v": "deliver",
-  "stem": "The shop has ＿＿ the wrong size again.",
+  "stem": "The shop ＿＿ the wrong size again.",
   "o": [
    "has delivered",
    "is delivering",
@@ -2689,7 +2689,7 @@
  },
  {
   "v": "divide",
-  "stem": "The land was ＿＿ among the three brothers.",
+  "stem": "The land ＿＿ among the three brothers.",
   "o": [
    "was divided",
    "was dividing",
@@ -2703,7 +2703,7 @@
  },
  {
   "v": "divide",
-  "stem": "The teacher is ＿＿ the class into small groups.",
+  "stem": "The teacher ＿＿ the class into small groups.",
   "o": [
    "is dividing",
    "was dividing",
@@ -2717,7 +2717,7 @@
  },
  {
   "v": "divide",
-  "stem": "They have ＿＿ the work very fairly.",
+  "stem": "They ＿＿ the extra work very fairly.",
   "o": [
    "have divided",
    "are dividing",
@@ -2731,7 +2731,7 @@
  },
  {
   "v": "enter",
-  "stem": "All the scores are ＿＿ into the computer at night.",
+  "stem": "All the scores ＿＿ into the computer at night.",
   "o": [
    "are entered",
    "are entering",
@@ -2745,7 +2745,7 @@
  },
  {
   "v": "enter",
-  "stem": "A big crowd is ＿＿ the hall right now.",
+  "stem": "A big crowd ＿＿ the hall right now.",
   "o": [
    "is entering",
    "was entering",
@@ -2759,7 +2759,7 @@
  },
  {
   "v": "enter",
-  "stem": "Three new teams have ＿＿ the contest this year.",
+  "stem": "Three new teams ＿＿ the contest this year.",
   "o": [
    "have entered",
    "are entering",
@@ -2773,7 +2773,7 @@
  },
  {
   "v": "include",
-  "stem": "A free drink is ＿＿ with every lunch box.",
+  "stem": "A free drink ＿＿ with every lunch box.",
   "o": [
    "is included",
    "is including",
@@ -2787,7 +2787,7 @@
  },
  {
   "v": "include",
-  "stem": "The writer is ＿＿ more pictures in the new book.",
+  "stem": "The writer ＿＿ more pictures in the new book.",
   "o": [
    "is including",
    "was including",
@@ -2801,7 +2801,7 @@
  },
  {
   "v": "include",
-  "stem": "They have ＿＿ two extra questions this time.",
+  "stem": "They ＿＿ two extra questions this time.",
   "o": [
    "have included",
    "are including",
@@ -2815,7 +2815,7 @@
  },
  {
   "v": "lock",
-  "stem": "The side gate is ＿＿ after eight every evening.",
+  "stem": "The side gate ＿＿ after eight every evening.",
   "o": [
    "is locked",
    "is locking",
@@ -2829,7 +2829,7 @@
  },
  {
   "v": "lock",
-  "stem": "He was ＿＿ his bike when it began to rain.",
+  "stem": "He ＿＿ his bike when it began to rain.",
   "o": [
    "was locking",
    "is locking",
@@ -2843,7 +2843,7 @@
  },
  {
   "v": "lock",
-  "stem": "Someone has ＿＿ the classroom from outside.",
+  "stem": "Someone ＿＿ the classroom door from outside.",
   "o": [
    "has locked",
    "is locking",
@@ -2857,7 +2857,7 @@
  },
  {
   "v": "name",
-  "stem": "The street was ＿＿ after a famous old teacher.",
+  "stem": "The street ＿＿ after a famous old teacher.",
   "o": [
    "was named",
    "was naming",
@@ -2871,7 +2871,7 @@
  },
  {
   "v": "name",
-  "stem": "They are ＿＿ the new puppy this afternoon.",
+  "stem": "They ＿＿ the new puppy this afternoon.",
   "o": [
    "are naming",
    "were naming",
@@ -2885,7 +2885,7 @@
  },
  {
   "v": "name",
-  "stem": "The club has ＿＿ her as the new leader.",
+  "stem": "The club ＿＿ her as the new leader.",
   "o": [
    "has named",
    "is naming",
@@ -2899,7 +2899,7 @@
  },
  {
   "v": "plan",
-  "stem": "The whole route was ＿＿ by the bus company.",
+  "stem": "The whole route ＿＿ by the bus company.",
   "o": [
    "was planned",
    "was planning",
@@ -2913,7 +2913,7 @@
  },
  {
   "v": "plan",
-  "stem": "She is ＿＿ a long trip for next summer.",
+  "stem": "She ＿＿ a long trip for next summer.",
   "o": [
    "is planning",
    "was planning",
@@ -2927,7 +2927,7 @@
  },
  {
   "v": "plan",
-  "stem": "They have ＿＿ every detail of the show.",
+  "stem": "They ＿＿ every detail of the show.",
   "o": [
    "have planned",
    "are planning",
@@ -2941,7 +2941,7 @@
  },
  {
   "v": "point",
-  "stem": "The mistakes are ＿＿ out in bright red ink.",
+  "stem": "The mistakes ＿＿ out in bright red ink.",
   "o": [
    "are pointed",
    "are pointing",
@@ -2955,7 +2955,7 @@
  },
  {
   "v": "point",
-  "stem": "He was ＿＿ at the sky when I looked up.",
+  "stem": "He ＿＿ at the sky when I looked up.",
   "o": [
    "was pointing",
    "is pointing",
@@ -2969,7 +2969,7 @@
  },
  {
   "v": "point",
-  "stem": "The guide has ＿＿ out every famous building.",
+  "stem": "The guide ＿＿ out every famous building.",
   "o": [
    "has pointed",
    "is pointing",
@@ -2983,7 +2983,7 @@
  },
  {
   "v": "print",
-  "stem": "The tickets are ＿＿ on thick white paper.",
+  "stem": "The tickets ＿＿ on thick white paper.",
   "o": [
    "are printed",
    "are printing",
@@ -2997,7 +2997,7 @@
  },
  {
   "v": "print",
-  "stem": "The machine is ＿＿ our class photos now.",
+  "stem": "The machine ＿＿ our class photos now.",
   "o": [
    "is printing",
    "was printing",
@@ -3011,7 +3011,7 @@
  },
  {
   "v": "print",
-  "stem": "They have ＿＿ a thousand copies already.",
+  "stem": "They ＿＿ a thousand new copies already.",
   "o": [
    "have printed",
    "are printing",
@@ -3025,7 +3025,7 @@
  },
  {
   "v": "raise",
-  "stem": "The ticket price was ＿＿ at the start of June.",
+  "stem": "The ticket price ＿＿ at the start of June.",
   "o": [
    "was raised",
    "was raising",
@@ -3039,7 +3039,7 @@
  },
  {
   "v": "raise",
-  "stem": "The crane is ＿＿ the heavy steel beam.",
+  "stem": "The crane ＿＿ the heavy steel beam.",
   "o": [
    "is raising",
    "was raising",
@@ -3053,7 +3053,7 @@
  },
  {
   "v": "raise",
-  "stem": "They have ＿＿ three puppies since last spring.",
+  "stem": "They ＿＿ three puppies since last spring.",
   "o": [
    "have raised",
    "are raising",
@@ -3067,7 +3067,7 @@
  },
  {
   "v": "reach",
-  "stem": "We have ＿＿ the halfway point of the hike.",
+  "stem": "We ＿＿ the halfway point of the hike.",
   "o": [
    "have reached",
    "are reaching",
@@ -3081,7 +3081,7 @@
  },
  {
   "v": "reach",
-  "stem": "The water is ＿＿ the top of the bucket.",
+  "stem": "The water ＿＿ the top of the bucket.",
   "o": [
    "is reaching",
    "was reaching",
@@ -3095,7 +3095,7 @@
  },
  {
   "v": "reach",
-  "stem": "An agreement was ＿＿ after three long hours.",
+  "stem": "An agreement ＿＿ after three long hours.",
   "o": [
    "was reached",
    "was reaching",
@@ -3109,7 +3109,7 @@
  },
  {
   "v": "record",
-  "stem": "The temperature is ＿＿ three times every day.",
+  "stem": "The temperature ＿＿ three times every day.",
   "o": [
    "is recorded",
    "is recording",
@@ -3123,7 +3123,7 @@
  },
  {
   "v": "record",
-  "stem": "They were ＿＿ the song when the power went out.",
+  "stem": "They ＿＿ the song when the power went out.",
   "o": [
    "were recording",
    "are recording",
@@ -3137,7 +3137,7 @@
  },
  {
   "v": "record",
-  "stem": "She has ＿＿ every match this whole season.",
+  "stem": "She ＿＿ every match this whole season.",
   "o": [
    "has recorded",
    "is recording",
@@ -3151,7 +3151,7 @@
  },
  {
   "v": "repeat",
-  "stem": "The safety rules are ＿＿ before every school trip.",
+  "stem": "The safety rules ＿＿ before every school trip.",
   "o": [
    "are repeated",
    "are repeating",
@@ -3165,7 +3165,7 @@
  },
  {
   "v": "repeat",
-  "stem": "The parrot is ＿＿ everything we say.",
+  "stem": "The grey parrot ＿＿ everything we say.",
   "o": [
    "is repeating",
    "was repeating",
@@ -3179,7 +3179,7 @@
  },
  {
   "v": "repeat",
-  "stem": "The teacher has ＿＿ the question twice for him.",
+  "stem": "The teacher ＿＿ the question twice for him.",
   "o": [
    "has repeated",
    "is repeating",
@@ -3193,7 +3193,7 @@
  },
  {
   "v": "replace",
-  "stem": "Worn tires are ＿＿ free of charge at this shop.",
+  "stem": "Worn tires ＿＿ free of charge at this shop.",
   "o": [
    "are replaced",
    "are replacing",
@@ -3207,7 +3207,7 @@
  },
  {
   "v": "replace",
-  "stem": "He was ＿＿ the batteries when it started to beep.",
+  "stem": "He ＿＿ the batteries when it started to beep.",
   "o": [
    "was replacing",
    "is replacing",
@@ -3221,7 +3221,7 @@
  },
  {
   "v": "replace",
-  "stem": "They have ＿＿ the roof of the old barn.",
+  "stem": "They ＿＿ the roof of the old barn.",
   "o": [
    "have replaced",
    "are replacing",
@@ -3235,7 +3235,7 @@
  },
  {
   "v": "report",
-  "stem": "Test results are ＿＿ to parents every term.",
+  "stem": "Test results ＿＿ to parents every term.",
   "o": [
    "are reported",
    "are reporting",
@@ -3249,7 +3249,7 @@
  },
  {
   "v": "report",
-  "stem": "A reporter is ＿＿ live from the stadium.",
+  "stem": "A reporter ＿＿ live from the stadium.",
   "o": [
    "is reporting",
    "was reporting",
@@ -3263,7 +3263,7 @@
  },
  {
   "v": "report",
-  "stem": "Two students have ＿＿ a missing bicycle.",
+  "stem": "Two students ＿＿ a missing red bicycle.",
   "o": [
    "have reported",
    "are reporting",
@@ -3277,7 +3277,7 @@
  },
  {
   "v": "save",
-  "stem": "The old painting was ＿＿ from the fire.",
+  "stem": "The old painting ＿＿ from the fire.",
   "o": [
    "was saved",
    "was saving",
@@ -3291,7 +3291,7 @@
  },
  {
   "v": "save",
-  "stem": "The team is ＿＿ its best player for the final.",
+  "stem": "The team ＿＿ its best player for the final.",
   "o": [
    "is saving",
    "was saving",
@@ -3305,7 +3305,7 @@
  },
  {
   "v": "save",
-  "stem": "They have ＿＿ three cats from that street.",
+  "stem": "They ＿＿ three cats from that street.",
   "o": [
    "have saved",
    "are saving",
@@ -3319,7 +3319,7 @@
  },
  {
   "v": "search",
-  "stem": "All visitors are ＿＿ at the front desk.",
+  "stem": "All visitors ＿＿ at the front desk.",
   "o": [
    "are searched",
    "are searching",
@@ -3333,7 +3333,7 @@
  },
  {
   "v": "search",
-  "stem": "They were ＿＿ the woods when it got dark.",
+  "stem": "They ＿＿ the woods when it got dark.",
   "o": [
    "were searching",
    "are searching",
@@ -3347,7 +3347,7 @@
  },
  {
   "v": "search",
-  "stem": "Police have ＿＿ the whole building twice.",
+  "stem": "Police ＿＿ the whole empty building twice.",
   "o": [
    "have searched",
    "are searching",
@@ -3361,7 +3361,7 @@
  },
  {
   "v": "compare",
-  "stem": "The two copies are ＿＿ line by line here.",
+  "stem": "The two copies ＿＿ line by line here.",
   "o": [
    "are compared",
    "are comparing",
@@ -3375,7 +3375,7 @@
  },
  {
   "v": "compare",
-  "stem": "She is ＿＿ prices on three different websites.",
+  "stem": "She ＿＿ prices on three different websites.",
   "o": [
    "is comparing",
    "was comparing",
@@ -3389,7 +3389,7 @@
  },
  {
   "v": "compare",
-  "stem": "They have ＿＿ every answer with the key.",
+  "stem": "They ＿＿ every answer with the key.",
   "o": [
    "have compared",
    "are comparing",
@@ -3403,7 +3403,7 @@
  },
  {
   "v": "copy",
-  "stem": "These old maps are ＿＿ and kept in a box.",
+  "stem": "These old maps ＿＿ and kept in a box.",
   "o": [
    "are copied",
    "are copying",
@@ -3417,7 +3417,7 @@
  },
  {
   "v": "copy",
-  "stem": "He was ＿＿ the notes when the bell rang.",
+  "stem": "He ＿＿ the notes when the bell rang.",
   "o": [
    "was copying",
    "is copying",
@@ -3431,7 +3431,7 @@
  },
  {
   "v": "copy",
-  "stem": "She has ＿＿ the whole page by hand.",
+  "stem": "She ＿＿ the whole page by hand.",
   "o": [
    "has copied",
    "is copying",
@@ -3445,7 +3445,7 @@
  },
  {
   "v": "design",
-  "stem": "The school badge was ＿＿ by a student.",
+  "stem": "The school badge ＿＿ by a student.",
   "o": [
    "was designed",
    "was designing",
@@ -3459,7 +3459,7 @@
  },
  {
   "v": "design",
-  "stem": "They are ＿＿ a new cover for the book.",
+  "stem": "They ＿＿ a new cover for the book.",
   "o": [
    "are designing",
    "were designing",
@@ -3473,7 +3473,7 @@
  },
  {
   "v": "design",
-  "stem": "He has ＿＿ two posters since last Friday.",
+  "stem": "He ＿＿ two posters since last Friday.",
   "o": [
    "has designed",
    "is designing",
@@ -3487,7 +3487,7 @@
  },
  {
   "v": "develop",
-  "stem": "These films are ＿＿ in a very dark room.",
+  "stem": "These films ＿＿ in a very dark room.",
   "o": [
    "are developed",
    "are developing",
@@ -3501,7 +3501,7 @@
  },
  {
   "v": "develop",
-  "stem": "The storm is ＿＿ quickly over the sea.",
+  "stem": "The storm ＿＿ quickly over the sea.",
   "o": [
    "is developing",
    "was developing",
@@ -3515,7 +3515,7 @@
  },
  {
   "v": "develop",
-  "stem": "Her reading has ＿＿ a lot this term.",
+  "stem": "Her reading ＿＿ a lot this term.",
   "o": [
    "has developed",
    "is developing",
@@ -3529,7 +3529,7 @@
  },
  {
   "v": "increase",
-  "stem": "The price was ＿＿ by twenty dollars last week.",
+  "stem": "The price ＿＿ by twenty dollars last week.",
   "o": [
    "was increased",
    "was increasing",
@@ -3543,7 +3543,7 @@
  },
  {
   "v": "increase",
-  "stem": "The number of visitors is ＿＿ every month.",
+  "stem": "The number of visitors ＿＿ every month.",
   "o": [
    "is increasing",
    "was increasing",
@@ -3557,7 +3557,7 @@
  },
  {
   "v": "increase",
-  "stem": "Bus fares have ＿＿ three times since January.",
+  "stem": "Bus fares ＿＿ three times since January.",
   "o": [
    "have increased",
    "are increasing",
@@ -3571,7 +3571,7 @@
  },
  {
   "v": "kick",
-  "stem": "The ball was ＿＿ over the high wall.",
+  "stem": "The ball ＿＿ over the high wall.",
   "o": [
    "was kicked",
    "was kicking",
@@ -3585,7 +3585,7 @@
  },
  {
   "v": "kick",
-  "stem": "Someone is ＿＿ the back of my chair.",
+  "stem": "Someone ＿＿ the back of my chair.",
   "o": [
    "is kicking",
    "was kicking",
@@ -3599,7 +3599,7 @@
  },
  {
   "v": "kick",
-  "stem": "He has ＿＿ three goals in this match.",
+  "stem": "He ＿＿ three goals in this match.",
   "o": [
    "has kicked",
    "is kicking",
@@ -3613,7 +3613,7 @@
  },
  {
   "v": "match",
-  "stem": "The cards are ＿＿ in pairs before the game.",
+  "stem": "The cards ＿＿ in pairs before the game.",
   "o": [
    "are matched",
    "are matching",
@@ -3627,7 +3627,7 @@
  },
  {
   "v": "match",
-  "stem": "She is ＿＿ each name with a photo now.",
+  "stem": "She ＿＿ each name with a photo now.",
   "o": [
    "is matching",
    "was matching",
@@ -3641,7 +3641,7 @@
  },
  {
   "v": "match",
-  "stem": "We have ＿＿ all twenty pairs already.",
+  "stem": "We ＿＿ all twenty new pairs already.",
   "o": [
    "have matched",
    "are matching",
@@ -3655,7 +3655,7 @@
  },
  {
   "v": "promise",
-  "stem": "A new library was ＿＿ to the students last year.",
+  "stem": "A new library ＿＿ to the students last year.",
   "o": [
    "was promised",
    "was promising",
@@ -3669,7 +3669,7 @@
  },
  {
   "v": "promise",
-  "stem": "He is ＿＿ things he cannot really do.",
+  "stem": "He ＿＿ things he cannot really do.",
   "o": [
    "is promising",
    "was promising",
@@ -3683,7 +3683,7 @@
  },
  {
   "v": "promise",
-  "stem": "She has ＿＿ to call me every evening.",
+  "stem": "She ＿＿ to call me every evening.",
   "o": [
    "has promised",
    "is promising",
@@ -3697,7 +3697,7 @@
  },
  {
   "v": "receive",
-  "stem": "The prize was ＿＿ by the youngest player.",
+  "stem": "The prize ＿＿ by the youngest player.",
   "o": [
    "was received",
    "was receiving",
@@ -3711,7 +3711,7 @@
  },
  {
   "v": "receive",
-  "stem": "She is ＿＿ a letter from her cousin now.",
+  "stem": "She ＿＿ a letter from her cousin now.",
   "o": [
    "is receiving",
    "was receiving",
@@ -3739,7 +3739,7 @@
  },
  {
   "v": "review",
-  "stem": "Every answer is ＿＿ by two different teachers.",
+  "stem": "Every answer ＿＿ by two different teachers.",
   "o": [
    "is reviewed",
    "is reviewing",
@@ -3753,7 +3753,7 @@
  },
  {
   "v": "review",
-  "stem": "He was ＿＿ his notes when I called him.",
+  "stem": "He ＿＿ his notes when I called him.",
   "o": [
    "was reviewing",
    "is reviewing",
@@ -3767,7 +3767,7 @@
  },
  {
   "v": "review",
-  "stem": "We have ＿＿ the first three chapters already.",
+  "stem": "We ＿＿ the first three chapters already.",
   "o": [
    "have reviewed",
    "are reviewing",
@@ -3781,7 +3781,7 @@
  },
  {
   "v": "serve",
-  "stem": "Hot soup is ＿＿ before the main dish here.",
+  "stem": "Hot soup ＿＿ before the main dish here.",
   "o": [
    "is served",
    "is serving",
@@ -3795,7 +3795,7 @@
  },
  {
   "v": "serve",
-  "stem": "The waiters are ＿＿ the next table now.",
+  "stem": "The waiters ＿＿ the next table now.",
   "o": [
    "are serving",
    "were serving",
@@ -3809,7 +3809,7 @@
  },
  {
   "v": "serve",
-  "stem": "This shop has ＿＿ the same soup for years.",
+  "stem": "This shop ＿＿ the same soup for years.",
   "o": [
    "has served",
    "is serving",
@@ -3823,7 +3823,7 @@
  },
  {
   "v": "solve",
-  "stem": "The puzzle was ＿＿ by a ten year old boy.",
+  "stem": "The puzzle ＿＿ by a ten year old boy.",
   "o": [
    "was solved",
    "was solving",
@@ -3837,7 +3837,7 @@
  },
  {
   "v": "solve",
-  "stem": "They are ＿＿ the water problem step by step.",
+  "stem": "They ＿＿ the water problem step by step.",
   "o": [
    "are solving",
    "were solving",
@@ -3851,7 +3851,7 @@
  },
  {
   "v": "solve",
-  "stem": "Nobody has ＿＿ the riddle on the last page.",
+  "stem": "Nobody ＿＿ the riddle on the last page.",
   "o": [
    "has solved",
    "is solving",
@@ -3865,7 +3865,7 @@
  },
  {
   "v": "suggest",
-  "stem": "Two new routes are ＿＿ in this guide book.",
+  "stem": "Two new routes ＿＿ in this guide book.",
   "o": [
    "are suggested",
    "are suggesting",
@@ -3879,7 +3879,7 @@
  },
  {
   "v": "suggest",
-  "stem": "She is ＿＿ a completely different plan now.",
+  "stem": "She ＿＿ a completely different plan now.",
   "o": [
    "is suggesting",
    "was suggesting",
@@ -3893,7 +3893,7 @@
  },
  {
   "v": "suggest",
-  "stem": "He has ＿＿ two places for the class trip.",
+  "stem": "He ＿＿ two places for the class trip.",
   "o": [
    "has suggested",
    "is suggesting",
@@ -3907,7 +3907,7 @@
  },
  {
   "v": "train",
-  "stem": "New drivers are ＿＿ for a full month here.",
+  "stem": "New drivers ＿＿ for a full month here.",
   "o": [
    "are trained",
    "are training",
@@ -3921,7 +3921,7 @@
  },
  {
   "v": "train",
-  "stem": "The swimmers are ＿＿ hard for next week.",
+  "stem": "The swimmers ＿＿ hard for next week.",
   "o": [
    "are training",
    "were training",
@@ -3935,7 +3935,7 @@
  },
  {
   "v": "train",
-  "stem": "She has ＿＿ with the same coach since June.",
+  "stem": "She ＿＿ with the same coach since June.",
   "o": [
    "has trained",
    "is training",
@@ -3949,7 +3949,7 @@
  },
  {
   "v": "treat",
-  "stem": "All the animals here are ＿＿ with great care.",
+  "stem": "All the animals here ＿＿ with great care.",
   "o": [
    "is treated",
    "is treating",
@@ -3963,7 +3963,7 @@
  },
  {
   "v": "treat",
-  "stem": "The doctor was ＿＿ her arm when I arrived.",
+  "stem": "The doctor ＿＿ her arm when I arrived.",
   "o": [
    "was treating",
    "is treating",
@@ -3977,7 +3977,7 @@
  },
  {
   "v": "treat",
-  "stem": "The nurses have ＿＿ him well since Monday.",
+  "stem": "The nurses ＿＿ him well since Monday.",
   "o": [
    "have treated",
    "are treating",
@@ -3991,7 +3991,7 @@
  },
  {
   "v": "type",
-  "stem": "The addresses are ＿＿ on small white labels.",
+  "stem": "The addresses ＿＿ on small white labels.",
   "o": [
    "are typed",
    "are typing",
@@ -4005,7 +4005,7 @@
  },
  {
   "v": "type",
-  "stem": "He is ＿＿ the last page right now.",
+  "stem": "He ＿＿ the last page right now.",
   "o": [
    "is typing",
    "was typing",
@@ -4019,7 +4019,7 @@
  },
  {
   "v": "type",
-  "stem": "She has ＿＿ every page of the report.",
+  "stem": "She ＿＿ every page of the report.",
   "o": [
    "has typed",
    "is typing",
@@ -4033,7 +4033,7 @@
  },
  {
   "v": "waste",
-  "stem": "A lot of water is ＿＿ in this old building.",
+  "stem": "A lot of water ＿＿ in this old building.",
   "o": [
    "is wasted",
    "is wasting",
@@ -4047,7 +4047,7 @@
  },
  {
   "v": "waste",
-  "stem": "He was ＿＿ his time when we found him.",
+  "stem": "He ＿＿ his time when we found him.",
   "o": [
    "was wasting",
    "is wasting",
@@ -4061,7 +4061,7 @@
  },
  {
   "v": "waste",
-  "stem": "They have ＿＿ a whole week on this.",
+  "stem": "They ＿＿ a whole week on this.",
   "o": [
    "have wasted",
    "are wasting",
@@ -4075,7 +4075,7 @@
  },
  {
   "v": "weigh",
-  "stem": "The fruit is ＿＿ before it is sold.",
+  "stem": "The fruit ＿＿ before it is sold.",
   "o": [
    "is weighed",
    "is weighing",
@@ -4089,7 +4089,7 @@
  },
  {
   "v": "weigh",
-  "stem": "The nurse is ＿＿ the baby right now.",
+  "stem": "The nurse ＿＿ the baby right now.",
   "o": [
    "is weighing",
    "was weighing",
@@ -4103,7 +4103,7 @@
  },
  {
   "v": "weigh",
-  "stem": "They have ＿＿ every box in the room.",
+  "stem": "They ＿＿ every box in the room.",
   "o": [
    "have weighed",
    "are weighing",
@@ -4117,7 +4117,7 @@
  },
  {
   "v": "wipe",
-  "stem": "The tables are ＿＿ after every single meal.",
+  "stem": "The tables ＿＿ after every single meal.",
   "o": [
    "are wiped",
    "are wiping",
@@ -4131,7 +4131,7 @@
  },
  {
   "v": "wipe",
-  "stem": "She was ＿＿ the window when it started raining.",
+  "stem": "She ＿＿ the window when it started raining.",
   "o": [
    "was wiping",
    "is wiping",
@@ -4145,7 +4145,7 @@
  },
  {
   "v": "wipe",
-  "stem": "He has ＿＿ the whiteboard clean already.",
+  "stem": "He ＿＿ the long whiteboard clean already.",
   "o": [
    "has wiped",
    "is wiping",
@@ -4159,7 +4159,7 @@
  },
  {
   "v": "wrap",
-  "stem": "Gifts are ＿＿ free of charge at this counter.",
+  "stem": "Gifts ＿＿ free of charge at this counter.",
   "o": [
    "are wrapped",
    "are wrapping",
@@ -4173,7 +4173,7 @@
  },
  {
   "v": "wrap",
-  "stem": "They are ＿＿ the books in brown paper.",
+  "stem": "They ＿＿ the books in brown paper.",
   "o": [
    "are wrapping",
    "were wrapping",
@@ -4187,7 +4187,7 @@
  },
  {
   "v": "wrap",
-  "stem": "She has ＿＿ all the presents already.",
+  "stem": "She ＿＿ all the birthday presents already.",
   "o": [
    "has wrapped",
    "is wrapping",

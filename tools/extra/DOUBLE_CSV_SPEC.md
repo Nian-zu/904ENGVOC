@@ -31,6 +31,11 @@ word,stem,opt1,opt2,opt3,opt4,answer,zh,why,trap
 - 主詞會不會自己做這個動作，是判斷主動被動的依據。寫題時故意讓兩種都說得通的句子
   （例如 The students ＿＿）會變成雙答案，要避免。
 
+- **選項含助動詞時，題幹不能也留著助動詞。** u6 的選項是完整動詞片語（`is answered`），
+  所以題幹要寫 `The office phone ＿＿ by a machine.`，不是 `The office phone is ＿＿ by a
+  machine.`（會變成 **is is** answered）。拿掉助動詞後題幹可能不到 6 個字，要補字。
+  `csv2double.py` 和 `check_bank.py` 都會擋。
+
 ## 三、`why` 和 `trap` 怎麼寫
 
 - `why`：先指出時間線索 →

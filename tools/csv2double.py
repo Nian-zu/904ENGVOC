@@ -85,6 +85,12 @@ def main():
                         f'至少要 3 種才算雙重判斷題')
         shapes[shape(ans, w, left)] += 1
         n = len(re.findall(r"[A-Za-z']+", stem))
+        # 題幹＋正確答案組起來不能有連續重複的字（複習頁和朗讀是用這個組句子的）。
+        _s = stem.replace('＿＿', ans)
+        _m = re.search(r"\b([A-Za-z']+)\s+\1\b", _s, re.I)
+        if _m:
+            errs.append(f'{tag} 題幹加答案組起來有重複的字「{_m.group(1)}」：{_s}'
+                        '（題幹裡已經有這個字了，答案不要再帶一次）')
         if n < 6: errs.append(f'{tag} 題幹只有 {n} 個字，太短')
         elif n > 22: warns.append(f'{tag} 題幹 {n} 個字，偏長')
         for k in ('zh', 'why', 'trap'):
