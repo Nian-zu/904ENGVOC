@@ -7126,5 +7126,869 @@
   ],
   "c": 0,
   "zh": "高燒讓那孩子整夜睡不著。"
+ },
+ {
+  "w": "finger",
+  "stem": "She cut her ＿＿ on the sharp lid.",
+  "o": [
+   "finger",
+   "souvenir",
+   "speech",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "她的手指被利蓋子割到。"
+ },
+ {
+  "w": "finger",
+  "stem": "He pointed with one ＿＿ at the map.",
+  "o": [
+   "finger",
+   "souvenir",
+   "speech",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "他用一根手指指著地圖。"
+ },
+ {
+  "w": "finger",
+  "stem": "A ring was stuck on her swollen ＿＿.",
+  "o": [
+   "finger",
+   "souvenir",
+   "speech",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "一只戒指卡在她腫起的手指上。"
+ },
+ {
+  "w": "firefighter",
+  "stem": "The ＿＿ carried the cat down the ladder.",
+  "o": [
+   "firefighter",
+   "courage",
+   "scenery",
+   "playground"
+  ],
+  "c": 0,
+  "zh": "消防員把貓從梯子上抱下來。"
+ },
+ {
+  "w": "firefighter",
+  "stem": "Every ＿＿ on the team trains before dawn.",
+  "o": [
+   "firefighter",
+   "courage",
+   "scenery",
+   "playground"
+  ],
+  "c": 0,
+  "zh": "隊上每位消防員都在天亮前訓練。"
+ },
+ {
+  "w": "firefighter",
+  "stem": "One ＿＿ stayed behind to check the wires.",
+  "o": [
+   "firefighter",
+   "courage",
+   "scenery",
+   "playground"
+  ],
+  "c": 0,
+  "zh": "一位消防員留下來檢查電線。"
+ },
+ {
+  "w": "fireworks",
+  "stem": "The ＿＿ lit the whole harbor for ten minutes.",
+  "o": [
+   "fireworks",
+   "magic",
+   "lantern",
+   "blanket"
+  ],
+  "c": 0,
+  "zh": "煙火照亮整個港口十分鐘。"
+ },
+ {
+  "w": "fireworks",
+  "stem": "Loud ＿＿ frightened every dog on the street.",
+  "o": [
+   "fireworks",
+   "magic",
+   "lantern",
+   "blanket"
+  ],
+  "c": 0,
+  "zh": "大聲的煙火嚇到街上每隻狗。"
+ },
+ {
+  "w": "fireworks",
+  "stem": "They watched the ＿＿ from the flat roof.",
+  "o": [
+   "fireworks",
+   "magic",
+   "lantern",
+   "blanket"
+  ],
+  "c": 0,
+  "zh": "他們從平屋頂看煙火。"
+ },
+ {
+  "w": "fishing",
+  "stem": "He goes ＿＿ with his grandfather on Sundays.",
+  "o": [
+   "fishing",
+   "ambulance",
+   "sentence",
+   "delay"
+  ],
+  "c": 0,
+  "zh": "他星期天和爺爺去釣魚。"
+ },
+ {
+  "w": "fishing",
+  "stem": "The small ＿＿ boat returned before dark.",
+  "o": [
+   "fishing",
+   "ambulance",
+   "sentence",
+   "delay"
+  ],
+  "c": 0,
+  "zh": "那艘小漁船天黑前回來了。"
+ },
+ {
+  "w": "fishing",
+  "stem": "＿＿ needs more patience than skill.",
+  "o": [
+   "fishing",
+   "ambulance",
+   "sentence",
+   "delay"
+  ],
+  "c": 0,
+  "zh": "釣魚需要的耐心比技巧多。"
+ },
+ {
+  "w": "flu",
+  "stem": "Half the class caught the ＿＿ that week.",
+  "o": [
+   "flu",
+   "cough",
+   "stomach",
+   "honor"
+  ],
+  "c": 0,
+  "zh": "那週班上一半的人得了流感。"
+ },
+ {
+  "w": "flu",
+  "stem": "She stayed in bed for three days with ＿＿.",
+  "o": [
+   "flu",
+   "cough",
+   "stomach",
+   "honor"
+  ],
+  "c": 0,
+  "zh": "她因為流感在床上躺了三天。"
+ },
+ {
+  "w": "flu",
+  "stem": "The ＿＿ spreads fast in a crowded room.",
+  "o": [
+   "flu",
+   "cough",
+   "stomach",
+   "honor"
+  ],
+  "c": 0,
+  "zh": "流感在擁擠的房間裡傳得很快。"
+ },
+ {
+  "w": "foreign",
+  "stem": "He speaks three ＿＿ languages well.",
+  "o": [
+   "foreign",
+   "independent",
+   "strange",
+   "major"
+  ],
+  "c": 0,
+  "zh": "他三種外語都說得很好。"
+ },
+ {
+  "w": "foreign",
+  "stem": "The shop sells ＿＿ magazines and maps.",
+  "o": [
+   "foreign",
+   "independent",
+   "strange",
+   "major"
+  ],
+  "c": 0,
+  "zh": "那家店賣外國雜誌和地圖。"
+ },
+ {
+  "w": "foreign",
+  "stem": "A ＿＿ coin turned up in the change.",
+  "o": [
+   "foreign",
+   "independent",
+   "strange",
+   "major"
+  ],
+  "c": 0,
+  "zh": "零錢裡出現一枚外國硬幣。"
+ },
+ {
+  "w": "foreigner",
+  "stem": "A friendly ＿＿ helped us read the sign.",
+  "o": [
+   "foreigner",
+   "lantern",
+   "skirt",
+   "rent"
+  ],
+  "c": 0,
+  "zh": "一位友善的外國人幫我們看那個標誌。"
+ },
+ {
+  "w": "foreigner",
+  "stem": "He was the only ＿＿ in the small village.",
+  "o": [
+   "foreigner",
+   "lantern",
+   "skirt",
+   "rent"
+  ],
+  "c": 0,
+  "zh": "他是那個小村子裡唯一的外國人。"
+ },
+ {
+  "w": "foreigner",
+  "stem": "The ＿＿ ordered in careful slow Chinese.",
+  "o": [
+   "foreigner",
+   "lantern",
+   "skirt",
+   "rent"
+  ],
+  "c": 0,
+  "zh": "那位外國人用小心緩慢的中文點餐。"
+ },
+ {
+  "w": "forest",
+  "stem": "A narrow path cuts through the dark ＿＿.",
+  "o": [
+   "forest",
+   "thunder",
+   "purpose",
+   "dumpling"
+  ],
+  "c": 0,
+  "zh": "一條窄路穿過那片暗綠的森林。"
+ },
+ {
+  "w": "forest",
+  "stem": "Birds wake the whole ＿＿ before sunrise.",
+  "o": [
+   "forest",
+   "thunder",
+   "purpose",
+   "dumpling"
+  ],
+  "c": 0,
+  "zh": "日出前鳥叫醒整片森林。"
+ },
+ {
+  "w": "forest",
+  "stem": "They planted trees where the ＿＿ had burned.",
+  "o": [
+   "forest",
+   "thunder",
+   "purpose",
+   "dumpling"
+  ],
+  "c": 0,
+  "zh": "他們在森林燒過的地方種樹。"
+ },
+ {
+  "w": "formal",
+  "stem": "He wore a ＿＿ jacket to the interview.",
+  "o": [
+   "formal",
+   "grateful",
+   "slim",
+   "calm"
+  ],
+  "c": 0,
+  "zh": "他穿正式的外套去面試。"
+ },
+ {
+  "w": "formal",
+  "stem": "This letter needs more ＿＿ language.",
+  "o": [
+   "formal",
+   "grateful",
+   "slim",
+   "calm"
+  ],
+  "c": 0,
+  "zh": "這封信需要更正式的用語。"
+ },
+ {
+  "w": "formal",
+  "stem": "The dinner was ＿＿, so nobody laughed loudly.",
+  "o": [
+   "formal",
+   "grateful",
+   "slim",
+   "calm"
+  ],
+  "c": 0,
+  "zh": "晚餐很正式，所以沒人大聲笑。"
+ },
+ {
+  "w": "freedom",
+  "stem": "Living alone gave her a new ＿＿.",
+  "o": [
+   "freedom",
+   "picnic",
+   "effort",
+   "cause"
+  ],
+  "c": 0,
+  "zh": "獨居給了她新的自由。"
+ },
+ {
+  "w": "freedom",
+  "stem": "The bird had no ＿＿ inside that cage.",
+  "o": [
+   "freedom",
+   "picnic",
+   "effort",
+   "cause"
+  ],
+  "c": 0,
+  "zh": "那隻鳥在籠子裡沒有自由。"
+ },
+ {
+  "w": "freedom",
+  "stem": "They value ＿＿ more than comfort.",
+  "o": [
+   "freedom",
+   "picnic",
+   "effort",
+   "cause"
+  ],
+  "c": 0,
+  "zh": "他們重視自由多於舒適。"
+ },
+ {
+  "w": "fun",
+  "stem": "The whole trip was more ＿＿ than we expected.",
+  "o": [
+   "fun",
+   "bored",
+   "anxious",
+   "wise"
+  ],
+  "c": 0,
+  "zh": "整趟旅行比我們預期的有趣。"
+ },
+ {
+  "w": "fun",
+  "stem": "She has ＿＿ teaching the younger children.",
+  "o": [
+   "fun",
+   "bored",
+   "anxious",
+   "wise"
+  ],
+  "c": 0,
+  "zh": "她教小小孩教得很開心。"
+ },
+ {
+  "w": "fun",
+  "stem": "Learning a song can be ＿＿ and useful.",
+  "o": [
+   "fun",
+   "bored",
+   "anxious",
+   "wise"
+  ],
+  "c": 0,
+  "zh": "學一首歌可以既有趣又有用。"
+ },
+ {
+  "w": "furniture",
+  "stem": "They bought all the ＿＿ second-hand.",
+  "o": [
+   "furniture",
+   "receipt",
+   "taxi",
+   "concert"
+  ],
+  "c": 0,
+  "zh": "他們所有家具都買二手的。"
+ },
+ {
+  "w": "furniture",
+  "stem": "Heavy ＿＿ scratched the wooden floor.",
+  "o": [
+   "furniture",
+   "receipt",
+   "taxi",
+   "concert"
+  ],
+  "c": 0,
+  "zh": "笨重的家具刮傷了木地板。"
+ },
+ {
+  "w": "furniture",
+  "stem": "The room needs less ＿＿, not more.",
+  "o": [
+   "furniture",
+   "receipt",
+   "taxi",
+   "concert"
+  ],
+  "c": 0,
+  "zh": "那個房間需要的家具更少而不是更多。"
+ },
+ {
+  "w": "future",
+  "stem": "Nobody can see the ＿＿ clearly.",
+  "o": [
+   "future",
+   "credit",
+   "pain",
+   "goal"
+  ],
+  "c": 0,
+  "zh": "沒有人能清楚看見未來。"
+ },
+ {
+  "w": "future",
+  "stem": "She saves money for her children's ＿＿.",
+  "o": [
+   "future",
+   "credit",
+   "pain",
+   "goal"
+  ],
+  "c": 0,
+  "zh": "她為孩子的未來存錢。"
+ },
+ {
+  "w": "future",
+  "stem": "In the ＿＿ this road will have two lanes.",
+  "o": [
+   "future",
+   "credit",
+   "pain",
+   "goal"
+  ],
+  "c": 0,
+  "zh": "未來這條路會有兩個車道。"
+ },
+ {
+  "w": "garbage",
+  "stem": "The ＿＿ truck comes before six every morning.",
+  "o": [
+   "garbage",
+   "income",
+   "block",
+   "travel"
+  ],
+  "c": 0,
+  "zh": "垃圾車每天早上六點前來。"
+ },
+ {
+  "w": "garbage",
+  "stem": "Please take the ＿＿ out before you leave.",
+  "o": [
+   "garbage",
+   "income",
+   "block",
+   "travel"
+  ],
+  "c": 0,
+  "zh": "你走之前請把垃圾拿出去。"
+ },
+ {
+  "w": "garbage",
+  "stem": "Volunteers cleared the ＿＿ from the river bank.",
+  "o": [
+   "garbage",
+   "income",
+   "block",
+   "travel"
+  ],
+  "c": 0,
+  "zh": "志工清除了河岸上的垃圾。"
+ },
+ {
+  "w": "garden",
+  "stem": "Their small ＿＿ grows beans and tomatoes.",
+  "o": [
+   "garden",
+   "vacation",
+   "courage",
+   "spoon"
+  ],
+  "c": 0,
+  "zh": "他們的小花園種豆子和番茄。"
+ },
+ {
+  "w": "garden",
+  "stem": "She reads in the ＿＿ on sunny afternoons.",
+  "o": [
+   "garden",
+   "vacation",
+   "courage",
+   "spoon"
+  ],
+  "c": 0,
+  "zh": "晴朗的下午她在花園裡看書。"
+ },
+ {
+  "w": "garden",
+  "stem": "The ＿＿ wall keeps the strong wind out.",
+  "o": [
+   "garden",
+   "vacation",
+   "courage",
+   "spoon"
+  ],
+  "c": 0,
+  "zh": "花園的牆擋住強風。"
+ },
+ {
+  "w": "gas station",
+  "stem": "They stopped at the ＿＿ before the long drive.",
+  "o": [
+   "gas station",
+   "blackboard",
+   "doorbell",
+   "reporter"
+  ],
+  "c": 0,
+  "zh": "長途開車前他們在加油站停下。"
+ },
+ {
+  "w": "gas station",
+  "stem": "The only ＿＿ in town closes at ten.",
+  "o": [
+   "gas station",
+   "blackboard",
+   "doorbell",
+   "reporter"
+  ],
+  "c": 0,
+  "zh": "鎮上唯一的加油站十點關。"
+ },
+ {
+  "w": "gas station",
+  "stem": "He bought a cold drink at the ＿＿.",
+  "o": [
+   "gas station",
+   "blackboard",
+   "doorbell",
+   "reporter"
+  ],
+  "c": 0,
+  "zh": "他在加油站買了冷飲。"
+ },
+ {
+  "w": "generation",
+  "stem": "Each ＿＿ tells the story a little differently.",
+  "o": [
+   "generation",
+   "doorbell",
+   "budget",
+   "voice"
+  ],
+  "c": 0,
+  "zh": "每一代講那個故事都略有不同。"
+ },
+ {
+  "w": "generation",
+  "stem": "This recipe has passed down three ＿＿.",
+  "o": [
+   "generation",
+   "doorbell",
+   "budget",
+   "voice"
+  ],
+  "c": 0,
+  "zh": "這個食譜傳了三代。"
+ },
+ {
+  "w": "generation",
+  "stem": "Her ＿＿ grew up without smartphones.",
+  "o": [
+   "generation",
+   "doorbell",
+   "budget",
+   "voice"
+  ],
+  "c": 0,
+  "zh": "她那一代長大時沒有智慧型手機。"
+ },
+ {
+  "w": "generous",
+  "stem": "He was ＿＿ with his time, not his money.",
+  "o": [
+   "generous",
+   "careless",
+   "spicy",
+   "illegal"
+  ],
+  "c": 0,
+  "zh": "他慷慨的是時間，不是金錢。"
+ },
+ {
+  "w": "generous",
+  "stem": "A ＿＿ neighbor lent us her whole toolbox.",
+  "o": [
+   "generous",
+   "careless",
+   "spicy",
+   "illegal"
+  ],
+  "c": 0,
+  "zh": "一位慷慨的鄰居把整箱工具借我們。"
+ },
+ {
+  "w": "generous",
+  "stem": "The portion was ＿＿ for such a low price.",
+  "o": [
+   "generous",
+   "careless",
+   "spicy",
+   "illegal"
+  ],
+  "c": 0,
+  "zh": "這麼低的價錢份量算慷慨了。"
+ },
+ {
+  "w": "gentle",
+  "stem": "A ＿＿ wind moved the thin curtain.",
+  "o": [
+   "gentle",
+   "narrow",
+   "cloudy",
+   "absent"
+  ],
+  "c": 0,
+  "zh": "微風吹動薄窗簾。"
+ },
+ {
+  "w": "gentle",
+  "stem": "Be ＿＿ with the puppy's sore paw.",
+  "o": [
+   "gentle",
+   "narrow",
+   "cloudy",
+   "absent"
+  ],
+  "c": 0,
+  "zh": "對小狗受傷的腳要溫和一點。"
+ },
+ {
+  "w": "gentle",
+  "stem": "Her ＿＿ voice calmed the frightened child.",
+  "o": [
+   "gentle",
+   "narrow",
+   "cloudy",
+   "absent"
+  ],
+  "c": 0,
+  "zh": "她溫和的聲音讓受驚的孩子安靜下來。"
+ },
+ {
+  "w": "geography",
+  "stem": "He studies the ＿＿ of mountain rivers.",
+  "o": [
+   "geography",
+   "crosswalk",
+   "solution",
+   "doubt"
+  ],
+  "c": 0,
+  "zh": "他研究山區河流的地理。"
+ },
+ {
+  "w": "geography",
+  "stem": "The ＿＿ test covered maps and climate.",
+  "o": [
+   "geography",
+   "crosswalk",
+   "solution",
+   "doubt"
+  ],
+  "c": 0,
+  "zh": "地理考試考地圖和氣候。"
+ },
+ {
+  "w": "geography",
+  "stem": "She knows the ＿＿ of this island by heart.",
+  "o": [
+   "geography",
+   "crosswalk",
+   "solution",
+   "doubt"
+  ],
+  "c": 0,
+  "zh": "她把這座島的地理背得很熟。"
+ },
+ {
+  "w": "global",
+  "stem": "The problem is ＿＿, not only local.",
+  "o": [
+   "global",
+   "scared",
+   "entire",
+   "rapid"
+  ],
+  "c": 0,
+  "zh": "這個問題是全球的，不只是地方的。"
+ },
+ {
+  "w": "global",
+  "stem": "＿＿ trade brought new fruit to the market.",
+  "o": [
+   "global",
+   "scared",
+   "entire",
+   "rapid"
+  ],
+  "c": 0,
+  "zh": "全球貿易把新的水果帶到市場。"
+ },
+ {
+  "w": "global",
+  "stem": "One ＿＿ event changed how they travel.",
+  "o": [
+   "global",
+   "scared",
+   "entire",
+   "rapid"
+  ],
+  "c": 0,
+  "zh": "一個全球事件改變了他們的旅行方式。"
+ },
+ {
+  "w": "glove",
+  "stem": "He lost one ＿＿ on the cold walk home.",
+  "o": [
+   "glove",
+   "shark",
+   "kilogram",
+   "weight"
+  ],
+  "c": 0,
+  "zh": "他在寒冷的回家路上掉了一隻手套。"
+ },
+ {
+  "w": "glove",
+  "stem": "The catcher's ＿＿ was worn through.",
+  "o": [
+   "glove",
+   "shark",
+   "kilogram",
+   "weight"
+  ],
+  "c": 0,
+  "zh": "捕手的手套已經磨破了。"
+ },
+ {
+  "w": "glove",
+  "stem": "She wears a thin ＿＿ when she paints.",
+  "o": [
+   "glove",
+   "shark",
+   "kilogram",
+   "weight"
+  ],
+  "c": 0,
+  "zh": "她畫畫時戴薄手套。"
+ },
+ {
+  "w": "goal",
+  "stem": "Her ＿＿ is to read thirty books this year.",
+  "o": [
+   "goal",
+   "failure",
+   "channel",
+   "limit"
+  ],
+  "c": 0,
+  "zh": "她的目標是今年讀三十本書。"
+ },
+ {
+  "w": "goal",
+  "stem": "They set one small ＿＿ for each week.",
+  "o": [
+   "goal",
+   "failure",
+   "channel",
+   "limit"
+  ],
+  "c": 0,
+  "zh": "他們為每週設一個小目標。"
+ },
+ {
+  "w": "goal",
+  "stem": "He scored the winning ＿＿ in the last minute.",
+  "o": [
+   "goal",
+   "failure",
+   "channel",
+   "limit"
+  ],
+  "c": 0,
+  "zh": "他在最後一分鐘踢進致勝的一球。"
+ },
+ {
+  "w": "government",
+  "stem": "The ＿＿ repaired the bridge after the flood.",
+  "o": [
+   "government",
+   "luggage",
+   "semester",
+   "influence"
+  ],
+  "c": 0,
+  "zh": "政府在洪水後修好那座橋。"
+ },
+ {
+  "w": "government",
+  "stem": "She works for the local ＿＿ office.",
+  "o": [
+   "government",
+   "luggage",
+   "semester",
+   "influence"
+  ],
+  "c": 0,
+  "zh": "她在當地政府辦公室工作。"
+ },
+ {
+  "w": "government",
+  "stem": "The ＿＿ lowered the price of rice.",
+  "o": [
+   "government",
+   "luggage",
+   "semester",
+   "influence"
+  ],
+  "c": 0,
+  "zh": "政府調降了米價。"
  }
 ]
