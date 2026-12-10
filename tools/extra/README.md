@@ -55,6 +55,20 @@
 ## 動詞三態
 
 `tools/build_extra.py` 的 `IRR` 表是所有不規則變化的來源。表裡沒收的字，
-`forms()` 會按規則生出不存在的形式（sended、winned、diing），
+`forms()` 會按規則生出不存在的形式（sended、winned、digged、diing），
 導致「選項不是這個字的形式」或「例句裡找不到片語」而退件。
-遇到退件先確認 IRR 有沒有收那個字。
+
+**出新一批動詞題之前先跑這個：**
+
+```
+python3 tools/check_irr.py
+```
+
+它會比對 123 個常見不規則動詞，缺的直接印出來。沒有這一步的話，
+漏洞要出題出到那個字才會撞到——這一輪就被卡了三次（send／dig／freeze）。
+特別注意 freeze 不在每日 5 字清單裡，所以用「清單缺哪些字」的方式掃完全抓不到，
+`check_irr.py` 的清單是獨立維護的。
+
+`bear`／`bind`／`grind`／`wind` 故意不收：它們的過去式 bore／bound／ground／wound
+同時是很常見的別的字（無聊、界線、地面、傷口），收進來會讓 `word_re('grind')`
+去匹配「on the ground」這種句子，反而製造誤判。這四個字真的要出題時再個案處理。

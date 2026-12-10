@@ -56,6 +56,17 @@ IRR = {
     'swim': ['swam', 'swum'], 'teach': ['taught'], 'understand': ['understood'], 'win': ['won'],
     # 這幾個不一定在每日 5 字清單裡，但常出現在例句和片語的第一個字（think of、see off…），
     # 漏掉會讓 phrase_span 在 She thought of… 這種句子裡找不到片語。
+    # 其餘常見不規則動詞（用 tools/check_irr.py 掃出來的）。
+    # bear／bind／grind／wind 故意不收：它們的過去式 bore／bound／ground／wound 同時是
+    # 很常見的別的字（無聊、界線、地面、傷口），收進來會讓 word_re('grind') 去匹配
+    # 「on the ground」這種句子，反而製造誤判。這四個字真的要出題時再個案處理。
+    'arise': ['arose', 'arisen'], 'awake': ['awoke', 'awoken'], 'beat': ['beaten'],
+    'bend': ['bent'], 'bleed': ['bled'], 'breed': ['bred'], 'cling': ['clung'],
+    'creep': ['crept'], 'flee': ['fled'], 'forbid': ['forbade', 'forbidden'],
+    'kneel': ['knelt'], 'overcome': ['overcame'], 'sew': ['sewn'], 'shine': ['shone'],
+    'shrink': ['shrank', 'shrunk'], 'spit': ['spat'], 'spring': ['sprang', 'sprung'],
+    'sting': ['stung'], 'swear': ['swore', 'sworn'], 'weave': ['wove', 'woven'],
+    'weep': ['wept'], 'withdraw': ['withdrew', 'withdrawn'],
     'think': ['thought'], 'say': ['said'], 'see': ['saw', 'seen'], 'know': ['knew', 'known'],
     'drink': ['drank', 'drunk'], 'speak': ['spoke', 'spoken'], 'meet': ['met'], 'buy': ['bought'],
     'seek': ['sought'], 'shoot': ['shot'], 'stick': ['stuck'], 'strike': ['struck'],
