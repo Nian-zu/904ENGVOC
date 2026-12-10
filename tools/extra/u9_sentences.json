@@ -8854,5 +8854,869 @@
   ],
   "c": 0,
   "zh": "一個簡單的想法解決了整個問題。"
+ },
+ {
+  "w": "importance",
+  "stem": "He explained the ＿＿ of washing your hands.",
+  "o": [
+   "importance",
+   "stranger",
+   "dining",
+   "flight"
+  ],
+  "c": 0,
+  "zh": "他說明洗手的重要性。"
+ },
+ {
+  "w": "importance",
+  "stem": "Nobody saw the ＿＿ of that small detail.",
+  "o": [
+   "importance",
+   "stranger",
+   "dining",
+   "flight"
+  ],
+  "c": 0,
+  "zh": "沒有人看出那個小細節的重要性。"
+ },
+ {
+  "w": "importance",
+  "stem": "The ＿＿ of sleep grows as exams get closer.",
+  "o": [
+   "importance",
+   "stranger",
+   "dining",
+   "flight"
+  ],
+  "c": 0,
+  "zh": "考試越近睡眠的重要性越高。"
+ },
+ {
+  "w": "income",
+  "stem": "Her monthly ＿＿ barely covers the rent.",
+  "o": [
+   "income",
+   "treat",
+   "soldier",
+   "wallet"
+  ],
+  "c": 0,
+  "zh": "她的月收入幾乎只夠付房租。"
+ },
+ {
+  "w": "income",
+  "stem": "The family lives on one small ＿＿.",
+  "o": [
+   "income",
+   "treat",
+   "soldier",
+   "wallet"
+  ],
+  "c": 0,
+  "zh": "那家人靠一份微薄的收入生活。"
+ },
+ {
+  "w": "income",
+  "stem": "Extra ＿＿ from the stall paid for his books.",
+  "o": [
+   "income",
+   "treat",
+   "soldier",
+   "wallet"
+  ],
+  "c": 0,
+  "zh": "攤子的額外收入付了他的書錢。"
+ },
+ {
+  "w": "independent",
+  "stem": "She became more ＿＿ after moving away.",
+  "o": [
+   "independent",
+   "pleased",
+   "illegal",
+   "bitter"
+  ],
+  "c": 0,
+  "zh": "搬走之後她變得更獨立。"
+ },
+ {
+  "w": "independent",
+  "stem": "The cat is ＿＿ and rarely comes when called.",
+  "o": [
+   "independent",
+   "pleased",
+   "illegal",
+   "bitter"
+  ],
+  "c": 0,
+  "zh": "那隻貓很獨立，叫牠很少來。"
+ },
+ {
+  "w": "independent",
+  "stem": "He runs a small ＿＿ bookshop downtown.",
+  "o": [
+   "independent",
+   "pleased",
+   "illegal",
+   "bitter"
+  ],
+  "c": 0,
+  "zh": "他在市區經營一家獨立小書店。"
+ },
+ {
+  "w": "information",
+  "stem": "The sign gives no ＿＿ about opening hours.",
+  "o": [
+   "information",
+   "advantage",
+   "relationship",
+   "typhoon"
+  ],
+  "c": 0,
+  "zh": "那個標誌沒有營業時間的資訊。"
+ },
+ {
+  "w": "information",
+  "stem": "She found the ＿＿ on the library website.",
+  "o": [
+   "information",
+   "advantage",
+   "relationship",
+   "typhoon"
+  ],
+  "c": 0,
+  "zh": "她在圖書館網站上找到那個資訊。"
+ },
+ {
+  "w": "information",
+  "stem": "Too much ＿＿ made the choice harder.",
+  "o": [
+   "information",
+   "advantage",
+   "relationship",
+   "typhoon"
+  ],
+  "c": 0,
+  "zh": "資訊太多反而讓選擇更難。"
+ },
+ {
+  "w": "injury",
+  "stem": "His knee ＿＿ kept him out all season.",
+  "o": [
+   "injury",
+   "method",
+   "christmas",
+   "university"
+  ],
+  "c": 0,
+  "zh": "他的膝傷讓他整季都不能上場。"
+ },
+ {
+  "w": "injury",
+  "stem": "The ＿＿ looked worse than it really was.",
+  "o": [
+   "injury",
+   "method",
+   "christmas",
+   "university"
+  ],
+  "c": 0,
+  "zh": "那個傷看起來比實際嚴重。"
+ },
+ {
+  "w": "injury",
+  "stem": "She returned to the team after a long ＿＿.",
+  "o": [
+   "injury",
+   "method",
+   "christmas",
+   "university"
+  ],
+  "c": 0,
+  "zh": "長期受傷後她回到隊上。"
+ },
+ {
+  "w": "insect",
+  "stem": "One small ＿＿ crawled across the warm page.",
+  "o": [
+   "insect",
+   "victory",
+   "robot",
+   "freedom"
+  ],
+  "c": 0,
+  "zh": "一隻小昆蟲爬過溫暖的書頁。"
+ },
+ {
+  "w": "insect",
+  "stem": "He collects every ＿＿ he finds in the yard.",
+  "o": [
+   "insect",
+   "victory",
+   "robot",
+   "freedom"
+  ],
+  "c": 0,
+  "zh": "他收集在院子裡找到的每隻昆蟲。"
+ },
+ {
+  "w": "insect",
+  "stem": "That plant keeps most ＿＿ away.",
+  "o": [
+   "insect",
+   "victory",
+   "robot",
+   "freedom"
+  ],
+  "c": 0,
+  "zh": "那株植物能驅走大部分昆蟲。"
+ },
+ {
+  "w": "interesting",
+  "stem": "Nothing ＿＿ was written on that dusty board.",
+  "o": [
+   "interesting",
+   "absent",
+   "natural",
+   "thirsty"
+  ],
+  "c": 0,
+  "zh": "那塊滿是灰塵的板子上沒寫什麼有趣的東西。"
+ },
+ {
+  "w": "interesting",
+  "stem": "She asked one ＿＿ question after another.",
+  "o": [
+   "interesting",
+   "absent",
+   "natural",
+   "thirsty"
+  ],
+  "c": 0,
+  "zh": "她接連問了一個又一個有趣的問題。"
+ },
+ {
+  "w": "interesting",
+  "stem": "He found the old maps surprisingly ＿＿.",
+  "o": [
+   "interesting",
+   "absent",
+   "natural",
+   "thirsty"
+  ],
+  "c": 0,
+  "zh": "他覺得那些舊地圖出乎意料地有趣。"
+ },
+ {
+  "w": "internet",
+  "stem": "The village got the ＿＿ only last year.",
+  "o": [
+   "internet",
+   "invention",
+   "subway",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "那個村子去年才有網路。"
+ },
+ {
+  "w": "internet",
+  "stem": "She looked it up on the ＿＿ in a minute.",
+  "o": [
+   "internet",
+   "invention",
+   "subway",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "她一分鐘內就在網路上查到。"
+ },
+ {
+  "w": "internet",
+  "stem": "Heavy rain cut the ＿＿ for a whole day.",
+  "o": [
+   "internet",
+   "invention",
+   "subway",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "大雨讓網路斷了一整天。"
+ },
+ {
+  "w": "invention",
+  "stem": "The paper clip was a very simple ＿＿.",
+  "o": [
+   "invention",
+   "classmate",
+   "taxi",
+   "research"
+  ],
+  "c": 0,
+  "zh": "迴紋針是一個非常簡單的發明。"
+ },
+ {
+  "w": "invention",
+  "stem": "His small ＿＿ saved the class ten minutes.",
+  "o": [
+   "invention",
+   "classmate",
+   "taxi",
+   "research"
+  ],
+  "c": 0,
+  "zh": "他的小發明讓班上省了十分鐘。"
+ },
+ {
+  "w": "invention",
+  "stem": "Which ＿＿ changed daily life the most?",
+  "o": [
+   "invention",
+   "classmate",
+   "taxi",
+   "research"
+  ],
+  "c": 0,
+  "zh": "哪一項發明最改變日常生活？"
+ },
+ {
+  "w": "jacket",
+  "stem": "She zipped her thin ＿＿ against the wind.",
+  "o": [
+   "jacket",
+   "shark",
+   "service",
+   "scooter"
+  ],
+  "c": 0,
+  "zh": "她拉上薄夾克的拉鍊擋風。"
+ },
+ {
+  "w": "jacket",
+  "stem": "He left his ＿＿ hanging on the chair.",
+  "o": [
+   "jacket",
+   "shark",
+   "service",
+   "scooter"
+  ],
+  "c": 0,
+  "zh": "他把夾克掛在椅子上就走了。"
+ },
+ {
+  "w": "jacket",
+  "stem": "One pocket of the ＿＿ had a hole.",
+  "o": [
+   "jacket",
+   "shark",
+   "service",
+   "scooter"
+  ],
+  "c": 0,
+  "zh": "那件夾克有一個口袋破了。"
+ },
+ {
+  "w": "jeans",
+  "stem": "Her old ＿＿ finally wore through at the knee.",
+  "o": [
+   "jeans",
+   "pressure",
+   "argument",
+   "treat"
+  ],
+  "c": 0,
+  "zh": "她的舊牛仔褲終於在膝蓋處磨破。"
+ },
+ {
+  "w": "jeans",
+  "stem": "He wears the same ＿＿ almost every day.",
+  "o": [
+   "jeans",
+   "pressure",
+   "argument",
+   "treat"
+  ],
+  "c": 0,
+  "zh": "他幾乎每天穿同一條牛仔褲。"
+ },
+ {
+  "w": "jeans",
+  "stem": "These ＿＿ shrank a little in hot water.",
+  "o": [
+   "jeans",
+   "pressure",
+   "argument",
+   "treat"
+  ],
+  "c": 0,
+  "zh": "這條牛仔褲用熱水洗縮了一點。"
+ },
+ {
+  "w": "journey",
+  "stem": "The ＿＿ took three buses and one boat.",
+  "o": [
+   "journey",
+   "courage",
+   "thunder",
+   "rumor"
+  ],
+  "c": 0,
+  "zh": "那趟旅程搭了三班公車和一艘船。"
+ },
+ {
+  "w": "journey",
+  "stem": "She wrote about the ＿＿ in a small notebook.",
+  "o": [
+   "journey",
+   "courage",
+   "thunder",
+   "rumor"
+  ],
+  "c": 0,
+  "zh": "她把那趟旅程寫在小筆記本裡。"
+ },
+ {
+  "w": "journey",
+  "stem": "A long ＿＿ feels shorter with company.",
+  "o": [
+   "journey",
+   "courage",
+   "thunder",
+   "rumor"
+  ],
+  "c": 0,
+  "zh": "有人同行長途旅程感覺比較短。"
+ },
+ {
+  "w": "joy",
+  "stem": "Her face showed real ＿＿ at the news.",
+  "o": [
+   "joy",
+   "schedule",
+   "luggage",
+   "office"
+  ],
+  "c": 0,
+  "zh": "聽到消息她臉上有真正的喜悅。"
+ },
+ {
+  "w": "joy",
+  "stem": "Working in the garden brings him quiet ＿＿.",
+  "o": [
+   "joy",
+   "schedule",
+   "luggage",
+   "office"
+  ],
+  "c": 0,
+  "zh": "園藝給他安靜的喜悅。"
+ },
+ {
+  "w": "joy",
+  "stem": "There was ＿＿ in the whole village that night.",
+  "o": [
+   "joy",
+   "schedule",
+   "luggage",
+   "office"
+  ],
+  "c": 0,
+  "zh": "那一夜整個村子都充滿喜悅。"
+ },
+ {
+  "w": "juice",
+  "stem": "She squeezed the ＿＿ from four ripe oranges.",
+  "o": [
+   "juice",
+   "method",
+   "progress",
+   "plastic"
+  ],
+  "c": 0,
+  "zh": "她榨了四顆熟橙子的汁。"
+ },
+ {
+  "w": "juice",
+  "stem": "This ＿＿ has no sugar added at all.",
+  "o": [
+   "juice",
+   "method",
+   "progress",
+   "plastic"
+  ],
+  "c": 0,
+  "zh": "這瓶果汁完全沒加糖。"
+ },
+ {
+  "w": "juice",
+  "stem": "He spilled ＿＿ across the clean table.",
+  "o": [
+   "juice",
+   "method",
+   "progress",
+   "plastic"
+  ],
+  "c": 0,
+  "zh": "他把果汁灑了一桌。"
+ },
+ {
+  "w": "kilogram",
+  "stem": "The puppy gained one ＿＿ in a month.",
+  "o": [
+   "kilogram",
+   "journey",
+   "pilot",
+   "calendar"
+  ],
+  "c": 0,
+  "zh": "那隻小狗一個月重了一公斤。"
+ },
+ {
+  "w": "kilogram",
+  "stem": "She bought half a ＿＿ of green beans.",
+  "o": [
+   "kilogram",
+   "journey",
+   "pilot",
+   "calendar"
+  ],
+  "c": 0,
+  "zh": "她買了半公斤豆子。"
+ },
+ {
+  "w": "kilogram",
+  "stem": "One ＿＿ of rice feeds them for two days.",
+  "o": [
+   "kilogram",
+   "journey",
+   "pilot",
+   "calendar"
+  ],
+  "c": 0,
+  "zh": "一公斤米讓他們吃兩天。"
+ },
+ {
+  "w": "kitchen",
+  "stem": "The ＿＿ window fogs up when she cooks.",
+  "o": [
+   "kitchen",
+   "destination",
+   "pocket",
+   "festival"
+  ],
+  "c": 0,
+  "zh": "她煮飯時廚房窗戶會起霧。"
+ },
+ {
+  "w": "kitchen",
+  "stem": "He fixed the leaking ＿＿ tap himself.",
+  "o": [
+   "kitchen",
+   "destination",
+   "pocket",
+   "festival"
+  ],
+  "c": 0,
+  "zh": "他自己修好漏水的廚房水龍頭。"
+ },
+ {
+  "w": "kitchen",
+  "stem": "Their ＿＿ is small but very well ordered.",
+  "o": [
+   "kitchen",
+   "destination",
+   "pocket",
+   "festival"
+  ],
+  "c": 0,
+  "zh": "他們的廚房小但整理得很好。"
+ },
+ {
+  "w": "kite",
+  "stem": "The paper ＿＿ caught in the tall tree.",
+  "o": [
+   "kite",
+   "sneakers",
+   "benefit",
+   "monkey"
+  ],
+  "c": 0,
+  "zh": "紙風箏卡在高樹上。"
+ },
+ {
+  "w": "kite",
+  "stem": "He made a ＿＿ from sticks and old cloth.",
+  "o": [
+   "kite",
+   "sneakers",
+   "benefit",
+   "monkey"
+  ],
+  "c": 0,
+  "zh": "他用樹枝和舊布做了一個風箏。"
+ },
+ {
+  "w": "kite",
+  "stem": "A strong wind lifted the ＿＿ over the roof.",
+  "o": [
+   "kite",
+   "sneakers",
+   "benefit",
+   "monkey"
+  ],
+  "c": 0,
+  "zh": "強風把風箏吹過屋頂。"
+ },
+ {
+  "w": "knee",
+  "stem": "She rested her book on one ＿＿.",
+  "o": [
+   "knee",
+   "passport",
+   "stair",
+   "turtle"
+  ],
+  "c": 0,
+  "zh": "她把書放在一邊膝蓋上。"
+ },
+ {
+  "w": "knee",
+  "stem": "His left ＿＿ aches in cold weather.",
+  "o": [
+   "knee",
+   "passport",
+   "stair",
+   "turtle"
+  ],
+  "c": 0,
+  "zh": "他的左膝在冷天會痛。"
+ },
+ {
+  "w": "knee",
+  "stem": "He tore a hole in his trousers at the ＿＿.",
+  "o": [
+   "knee",
+   "passport",
+   "stair",
+   "turtle"
+  ],
+  "c": 0,
+  "zh": "他的褲子在膝蓋處破了一個洞。"
+ },
+ {
+  "w": "knife",
+  "stem": "She sharpened the bread ＿＿ before cutting.",
+  "o": [
+   "knife",
+   "honor",
+   "shoulder",
+   "mystery"
+  ],
+  "c": 0,
+  "zh": "她切之前先磨麵包刀。"
+ },
+ {
+  "w": "knife",
+  "stem": "A blunt ＿＿ is more dangerous than a sharp one.",
+  "o": [
+   "knife",
+   "honor",
+   "shoulder",
+   "mystery"
+  ],
+  "c": 0,
+  "zh": "鈍刀比利刀更危險。"
+ },
+ {
+  "w": "knife",
+  "stem": "He opened the box with a small ＿＿.",
+  "o": [
+   "knife",
+   "honor",
+   "shoulder",
+   "mystery"
+  ],
+  "c": 0,
+  "zh": "他用一把小刀打開箱子。"
+ },
+ {
+  "w": "language",
+  "stem": "Sign ＿＿ is taught in that school too.",
+  "o": [
+   "language",
+   "generation",
+   "stomach",
+   "prize"
+  ],
+  "c": 0,
+  "zh": "那所學校也教手語。"
+ },
+ {
+  "w": "language",
+  "stem": "She picked up the ＿＿ from her neighbors.",
+  "o": [
+   "language",
+   "generation",
+   "stomach",
+   "prize"
+  ],
+  "c": 0,
+  "zh": "她從鄰居那裡學會那個語言。"
+ },
+ {
+  "w": "language",
+  "stem": "No single ＿＿ has a word for everything.",
+  "o": [
+   "language",
+   "generation",
+   "stomach",
+   "prize"
+  ],
+  "c": 0,
+  "zh": "沒有單一語言對每件事都有詞。"
+ },
+ {
+  "w": "lantern",
+  "stem": "One paper ＿＿ hung above the gate.",
+  "o": [
+   "lantern",
+   "planet",
+   "shoulder",
+   "memory"
+  ],
+  "c": 0,
+  "zh": "一個紙燈籠掛在門上。"
+ },
+ {
+  "w": "lantern",
+  "stem": "The ＿＿ went out in the sudden wind.",
+  "o": [
+   "lantern",
+   "planet",
+   "shoulder",
+   "memory"
+  ],
+  "c": 0,
+  "zh": "燈籠在突來的風中熄了。"
+ },
+ {
+  "w": "lantern",
+  "stem": "They wrote wishes on every red ＿＿.",
+  "o": [
+   "lantern",
+   "planet",
+   "shoulder",
+   "memory"
+  ],
+  "c": 0,
+  "zh": "他們在每個紅燈籠上寫願望。"
+ },
+ {
+  "w": "large",
+  "stem": "He ordered the ＿＿ bowl, not the small one.",
+  "o": [
+   "large",
+   "sharp",
+   "brave",
+   "mad"
+  ],
+  "c": 0,
+  "zh": "他點大碗的不是小碗的。"
+ },
+ {
+  "w": "large",
+  "stem": "A ＿＿ crowd waited outside the gym.",
+  "o": [
+   "large",
+   "sharp",
+   "brave",
+   "mad"
+  ],
+  "c": 0,
+  "zh": "一大群人在體育館外等。"
+ },
+ {
+  "w": "large",
+  "stem": "Her room is ＿＿ enough for two desks.",
+  "o": [
+   "large",
+   "sharp",
+   "brave",
+   "mad"
+  ],
+  "c": 0,
+  "zh": "她的房間大得放得下兩張書桌。"
+ },
+ {
+  "w": "laundry",
+  "stem": "She hangs the ＿＿ on the sunny balcony.",
+  "o": [
+   "laundry",
+   "seafood",
+   "ability",
+   "fault"
+  ],
+  "c": 0,
+  "zh": "她把待洗衣物晾在向陽的陽台。"
+ },
+ {
+  "w": "laundry",
+  "stem": "The ＿＿ basket was full again by Friday.",
+  "o": [
+   "laundry",
+   "seafood",
+   "ability",
+   "fault"
+  ],
+  "c": 0,
+  "zh": "到星期五洗衣籃又滿了。"
+ },
+ {
+  "w": "laundry",
+  "stem": "He does the ＿＿ every Sunday morning.",
+  "o": [
+   "laundry",
+   "seafood",
+   "ability",
+   "fault"
+  ],
+  "c": 0,
+  "zh": "他每個星期天早上洗衣服。"
+ },
+ {
+  "w": "law",
+  "stem": "The new ＿＿ takes effect next January.",
+  "o": [
+   "law",
+   "noodle",
+   "storm",
+   "theater"
+  ],
+  "c": 0,
+  "zh": "新法律明年一月生效。"
+ },
+ {
+  "w": "law",
+  "stem": "Under this ＿＿ nobody may park there.",
+  "o": [
+   "law",
+   "noodle",
+   "storm",
+   "theater"
+  ],
+  "c": 0,
+  "zh": "根據這條法律沒有人可以停在那裡。"
+ },
+ {
+  "w": "law",
+  "stem": "Breaking that ＿＿ brings a heavy fine.",
+  "o": [
+   "law",
+   "noodle",
+   "storm",
+   "theater"
+  ],
+  "c": 0,
+  "zh": "違反那條法律會被重罰。"
  }
 ]
