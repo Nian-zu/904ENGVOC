@@ -298,6 +298,35 @@ def main():
     if os.path.exists(glp):
         for k, v in json.load(open(glp, encoding='utf-8')).items():
             bank.setdefault('gl', {}).setdefault(k, v)
+    # ---------- Unit 8 課本 L3–L4 單字選擇題（原「二段複習」搬進來的）----------
+    # 原本在 docs/textbook.json，自己一個模式。二段考完就沒人用了，但裡面的單字
+    # 選擇題有價值：同一個字多幾個句子，學生重考同一天時看到的題目才會不一樣。
+    # 只搬「字已經在主題庫、而且有句子中文、四個選項都查得到中文」的題。
+    # 128 題裡 119 題的字在每日 5 字清單裡，掛在那個字原本教的那一天；剩下 9 題
+    # （bark／slide／swing／translate／warn）不在清單裡，照既有規則分散到題數最少的天。
+    # 文法題（158+87 題）沒搬：w 是答案片語不是單字、掛不到每日進度，而且和
+    # u5／u6 的 1,379 題動詞文法高度重疊。課文理解題沒有課文就不能存在。
+    tbg = os.path.join(SRC, 'tb_gloss.json')
+    if os.path.exists(tbg):
+        for k, v in json.load(open(tbg, encoding='utf-8')).items():
+            bank.setdefault('gl', {}).setdefault(k, v)
+    u8p = os.path.join(SRC, 'u8_textbook.json')
+    if os.path.exists(u8p):
+        # slide／swing 這種字在題庫裡是「被考的字」，卻不在每日 5 字清單（bank['words']）裡，
+        # 所以 day_for 會把它們丟到題數最少的那天。這裡先從基礎題庫自己的 w／d 建一張表，
+        # 查得到就用那個字原本的天數，查不到才交給 day_for。
+        w2d = {}
+        for q in items:
+            w = str(q.get('w') or '').lower()
+            if w and q.get('d') is not None: w2d.setdefault(w, q['d'])
+        for x in json.load(open(u8p, encoding='utf-8')):
+            lw = x['w'].lower()
+            d = W[lw] if lw in W else w2d.get(lw)
+            if d is None: d = day_for([x['w']], 'u8-' + x['key'])
+            load[d] += 1
+            add({'k': 'word', 'a': x['a'], 'b': x['b'], 'o': list(x['o']), 'c': x['c'],
+                 'w': x['w'], 'z': x['zh']}, f'u8|{x["key"]}', d)
+
     u7p = os.path.join(SRC, 'u7_prep.json')
     if os.path.exists(u7p):
         u7 = json.load(open(u7p, encoding='utf-8'))

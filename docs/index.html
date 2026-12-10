@@ -454,28 +454,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     <div class="seg" role="group" aria-label="教材">
       <button id="bkMain" aria-pressed="true">📗 單字書</button>
       <button id="bkJt" aria-pressed="false">📘 寂天 RS3</button>
-      <button id="bkKb" aria-pressed="false">📙 二段複習（課本 L3–L4）</button>
     </div>
-  </div>
-  <div id="kbBox" class="field hidden">
-    <div class="label">課本範圍（翰林 iEnglish 三年級・段考範圍）</div>
-    <div class="seg multi" role="group" aria-label="課本單元">
-      <button data-ku="3" aria-pressed="true">L3 The Soldier Was Saved by a Dog</button>
-      <button data-ku="4" aria-pressed="true">L4 Do You Know Where the File Is?</button>
-    </div>
-    <div class="label" style="margin-top:8px">題型（可複選）</div>
-    <div class="seg multi" role="group" aria-label="課本題型">
-      <button data-kj="e" aria-pressed="true">英翻中</button>
-      <button data-kj="c" aria-pressed="true">中翻英</button>
-      <button data-kj="s" aria-pressed="true">例句填空</button>
-      <button data-kj="g" aria-pressed="true">文法句型</button>
-      <button data-kj="q" aria-pressed="true">會考考古題</button>
-      <button data-kj="d" aria-pressed="true">習作對話</button>
-      <button data-kj="r" aria-pressed="true">📖 課文理解</button>
-      <button data-kj="t" aria-pressed="true">📜 背誦句</button>
-    </div>
-    <div class="hint" id="kbHint"></div>
-    <details class="kbpass"><summary>📜 要背的 10 句（點開看中英對照）</summary><ol id="kbPass"></ol></details>
   </div>
   <div id="jtBox" class="field hidden">
     <div class="label">寂天單元</div>
@@ -680,7 +659,6 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     <button data-bt="all" aria-pressed="true">📗 單字書</button>
     <button data-bt="cloze" aria-pressed="false">克漏字</button>
     <button data-bt="jt" aria-pressed="false">📘 寂天</button>
-    <button data-bt="tb" aria-pressed="false">📙 二段複習</button>
   </div>
   <div class="seg sortseg" role="group" aria-label="排名方式">
     <button data-s="right" aria-pressed="true">答對數</button>
@@ -728,7 +706,9 @@ let KB = null, kbUnits = new Set([3, 4]), kbJs = new Set(['e', 'c', 's', 'g', 'q
 try { const x = JSON.parse(localStorage.getItem('kbJs') || 'null'); if (Array.isArray(x) && x.length) { kbJs = new Set(x); if (!localStorage.getItem('kbJsR')) kbJs.add('r'); } localStorage.setItem('kbJsR', '1'); const y = JSON.parse(localStorage.getItem('kbUnits') || 'null'); if (Array.isArray(y) && y.length) kbUnits = new Set(y); } catch (e) {}
 const KB_J = {e: '英翻中', c: '中翻英', s: '例句填空', g: '文法句型', q: '會考考古題', d: '習作對話', t: '背誦句', r: '課文理解'};
 const isBk = q => q.k === 'jt' || q.k === 'tb';
-try { if (localStorage.getItem('book') === 'kb') book = 'kb'; if (localStorage.getItem('book') === 'jt') book = 'jt'; const d = JSON.parse(localStorage.getItem('jtDirs') || 'null'); if (Array.isArray(d) && d.length) jtDirs = new Set(d.filter(x => 'ecs'.includes(x))); if (!localStorage.getItem('jtDirs2')) jtDirs.add('s'); } catch (e) {}
+// 二段複習（課本 L3–L4）已經下架：入口拿掉了，渲染用的分支留著當死碼（和寂天共用），
+// 以後要為別次段考復活比較快。舊的 localStorage 值要退回單字書，不然會卡在沒有 UI 的模式。
+try { if (localStorage.getItem('book') === 'kb') { localStorage.removeItem('book'); } if (localStorage.getItem('book') === 'jt') book = 'jt'; const d = JSON.parse(localStorage.getItem('jtDirs') || 'null'); if (Array.isArray(d) && d.length) jtDirs = new Set(d.filter(x => 'ecs'.includes(x))); if (!localStorage.getItem('jtDirs2')) jtDirs.add('s'); } catch (e) {}
 const jtRange = () => { let a = +$('jtFrom').value, b = +$('jtTo').value; if (a > b) [a, b] = [b, a]; return [a, b]; };
 const jtLab = q => 'U' + q.u;
 // 克漏字：docs/cloze/index.json 列出各回篇數，作答時才載入該回的文章
@@ -874,7 +854,7 @@ function update(){
   const n = sentences + passages.length * 5;
   let msg = '';
   if (book === 'kb') {
-    $('kbHint').innerHTML = KB ? `範圍：<b>${rangeText()}</b>，共 ${sentences} 題可以抽` : '課本題庫載入中…';
+    if ($('kbHint')) $('kbHint').innerHTML = KB ? `範圍：<b>${rangeText()}</b>，共 ${sentences} 題可以抽` : '課本題庫載入中…';
     if (!kbUnits.size) msg = '請至少選一課';
     else if (!kbJs.size) msg = '請至少勾選一種題型';
   }
@@ -1675,8 +1655,8 @@ function drawOwe(list){
 // wiring
 function setBook(b){
   book = b;
-  $('bkMain').setAttribute('aria-pressed', b === 'main'); $('bkJt').setAttribute('aria-pressed', b === 'jt'); $('bkKb').setAttribute('aria-pressed', b === 'kb');
-  $('jtBox').classList.toggle('hidden', b !== 'jt'); $('kbBox').classList.toggle('hidden', b !== 'kb');
+  $('bkMain').setAttribute('aria-pressed', b === 'main'); $('bkJt').setAttribute('aria-pressed', b === 'jt');
+  $('jtBox').classList.toggle('hidden', b !== 'jt');
   ['rangeField', 'kindField'].forEach(id => $(id).classList.toggle('hidden', b !== 'main'));
   $('rangeBox').classList.toggle('hidden', b !== 'main' || mode !== 'range'); $('pickBox').classList.toggle('hidden', b !== 'main' || mode !== 'pick');
   try { localStorage.setItem('book', b); } catch (e) {}
@@ -1705,7 +1685,6 @@ function jtSet(a, b){ $('jtFrom').value = a; $('jtTo').value = b; try { localSto
 const pickBook = b => { if (!DATA || !DATA.bank || !DATA.bank.length) { $('countLbl').textContent = '題庫載入中…（載好就可以換教材）'; return; } setBook(b); };
 $('bkMain').onclick = () => pickBook('main');
 $('bkJt').onclick = () => pickBook('jt');
-$('bkKb').onclick = () => pickBook('kb');
 let kbP = null;
 function loadKb(){
   if (kbP) return kbP;
@@ -1713,9 +1692,9 @@ function loadKb(){
     const start = DATA.bank.length, idx = [];
     j.items.forEach((q, i) => { DATA.bank.push(q); idx.push(start + i); });
     KB = {units: j.units, idx, passages: j.passages};
-    $('kbPass').innerHTML = j.passages.map(p => `<li><div class="en">${esc(p.en)}</div><div class="zh">L${p.u}・${esc(p.zh)}</div></li>`).join('');
+    if ($('kbPass')) $('kbPass').innerHTML = j.passages.map(p => `<li><div class="en">${esc(p.en)}</div><div class="zh">L${p.u}・${esc(p.zh)}</div></li>`).join('');
     update();
-  }).catch(() => { kbP = null; $('kbHint').textContent = '課本題庫載入失敗，請重新整理頁面。'; });
+  }).catch(() => { kbP = null; if ($('kbHint')) $('kbHint').textContent = '課本題庫載入失敗，請重新整理頁面。'; });
   return kbP;
 }
 const kbSync = () => {

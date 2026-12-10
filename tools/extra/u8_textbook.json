@@ -1,0 +1,1922 @@
+[
+ {
+  "w": "pleasure",
+  "a": "It’s a ",
+  "b": " to meet you here.",
+  "o": [
+   "pleasure",
+   "notice",
+   "note",
+   "pocket"
+  ],
+  "c": 0,
+  "zh": "能在這裡遇見你是我的榮幸。",
+  "u": 3,
+  "key": "itsapleasuretomeetyouhere"
+ },
+ {
+  "w": "attack",
+  "a": "The city is under heavy ",
+  "b": ".",
+  "o": [
+   "attack",
+   "seesaw",
+   "wallet",
+   "badminton"
+  ],
+  "c": 0,
+  "zh": "這座城市正遭受猛烈攻擊。",
+  "u": 3,
+  "key": "thecityisunderheavyattack"
+ },
+ {
+  "w": "attack",
+  "a": "Stay away from bears, or they might ",
+  "b": " you.",
+  "o": [
+   "note",
+   "basket",
+   "badminton",
+   "attack"
+  ],
+  "c": 3,
+  "zh": "遠離熊，否則牠們可能會攻擊你。",
+  "u": 3,
+  "key": "stayawayfrombearsortheymightattackyou"
+ },
+ {
+  "w": "toe",
+  "a": "I felt something climbing through my ",
+  "b": ".",
+  "o": [
+   "puppies",
+   "sides",
+   "attacks",
+   "toes"
+  ],
+  "c": 3,
+  "zh": "我感覺有東西爬過我的腳趾。",
+  "u": 3,
+  "key": "ifeltsomethingclimbingthroughmytoes"
+ },
+ {
+  "w": "bridge",
+  "a": "The old ",
+  "b": " is too dangerous to cross.",
+  "o": [
+   "seed",
+   "bridge",
+   "middle",
+   "seesaw"
+  ],
+  "c": 1,
+  "zh": "那座舊橋太危險，不能過。",
+  "u": 3,
+  "key": "theoldbridgeistoodangeroustocross"
+ },
+ {
+  "w": "drop",
+  "a": "She ",
+  "b": " the balls into the box.",
+  "o": [
+   "prayed",
+   "dropped",
+   "baked",
+   "smoked"
+  ],
+  "c": 1,
+  "zh": "她把球丟進箱子裡。",
+  "u": 3,
+  "key": "shedroppedtheballsintothebox"
+ },
+ {
+  "w": "drop",
+  "a": "The number of deaths on the roads ",
+  "b": " this year.",
+  "o": [
+   "dropped",
+   "attacked",
+   "pasted",
+   "smoked"
+  ],
+  "c": 0,
+  "zh": "今年道路死亡人數下降了。",
+  "u": 3,
+  "key": "thenumberofdeathsontheroadsdroppedthisyear"
+ },
+ {
+  "w": "drop",
+  "a": "The company experienced a big ",
+  "b": " in sales.",
+  "o": [
+   "notice",
+   "smoke",
+   "paste",
+   "drop"
+  ],
+  "c": 3,
+  "zh": "該公司銷售額大幅下降。",
+  "u": 3,
+  "key": "thecompanyexperiencedabigdropinsales"
+ },
+ {
+  "w": "smoke",
+  "a": "Excuse me. You can’t ",
+  "b": " here.",
+  "o": [
+   "pleasure",
+   "program",
+   "smoke",
+   "bake"
+  ],
+  "c": 2,
+  "zh": "不好意思。你不能在這裡抽菸。",
+  "u": 3,
+  "key": "excusemeyoucantsmokehere"
+ },
+ {
+  "w": "puppy",
+  "a": "The little boy is giving the ",
+  "b": " some water.",
+  "o": [
+   "yard",
+   "note",
+   "badminton",
+   "puppy"
+  ],
+  "c": 3,
+  "zh": "小男孩正在餵小狗喝水。",
+  "u": 3,
+  "key": "thelittleboyisgivingthepuppysomewater"
+ },
+ {
+  "w": "middle",
+  "a": "There is a puppy sitting in the ",
+  "b": " of the road.",
+  "o": [
+   "seesaw",
+   "middle",
+   "attack",
+   "gas"
+  ],
+  "c": 1,
+  "zh": "有隻小狗坐在馬路中間。",
+  "u": 3,
+  "key": "thereisapuppysittinginthemiddleoftheroad"
+ },
+ {
+  "w": "carry",
+  "a": "People ",
+  "b": " their phones every day.",
+  "o": [
+   "bake",
+   "carry",
+   "drop",
+   "smoke"
+  ],
+  "c": 1,
+  "zh": "人們每天都會帶手機。",
+  "u": 3,
+  "key": "peoplecarrytheirphoneseveryday"
+ },
+ {
+  "w": "carry",
+  "a": "Ann ",
+  "b": " a guitar to school on Wednesdays and Fridays.",
+  "o": [
+   "attacks",
+   "smokes",
+   "carries",
+   "bakes"
+  ],
+  "c": 2,
+  "zh": "安星期三和五都會揹著吉他到學校。",
+  "u": 3,
+  "key": "anncarriesaguitartoschoolonwednesdaysandfridays"
+ },
+ {
+  "w": "carry",
+  "a": "The bus was ",
+  "b": " students to school when the accident happened.",
+  "o": [
+   "baking",
+   "carrying",
+   "pasting",
+   "praying"
+  ],
+  "c": 1,
+  "zh": "意外發生時，那輛公車正載著學生往學校去。",
+  "u": 3,
+  "key": "thebuswascarryingstudentstoschoolwhentheaccidenthappened"
+ },
+ {
+  "w": "note",
+  "a": "Mr. Lee wrote his phone number on the ",
+  "b": " and gave it to me.",
+  "o": [
+   "bench",
+   "pocket",
+   "note",
+   "notice"
+  ],
+  "c": 2,
+  "zh": "李先生把他的電話號碼寫在紙條上，然後遞給了我。",
+  "u": 3,
+  "key": "mrleewrotehisphonenumberonthenoteandgaveittome"
+ },
+ {
+  "w": "wallet",
+  "a": "I have used this ",
+  "b": " for more than fifteen years.",
+  "o": [
+   "wallet",
+   "puppy",
+   "pot",
+   "program"
+  ],
+  "c": 0,
+  "zh": "我已經用這個皮夾超過十五年了。",
+  "u": 3,
+  "key": "ihaveusedthiswalletformorethanfifteenyears"
+ },
+ {
+  "w": "pocket",
+  "a": "The girl took out some candy from her ",
+  "b": ".",
+  "o": [
+   "side",
+   "basket",
+   "pocket",
+   "pipe"
+  ],
+  "c": 2,
+  "zh": "女孩從口袋拿出一些糖果。",
+  "u": 3,
+  "key": "thegirltookoutsomecandyfromherpocket"
+ },
+ {
+  "w": "pray",
+  "a": "People go to the temple to ",
+  "b": ".",
+  "o": [
+   "smoke",
+   "paste",
+   "pray",
+   "carry"
+  ],
+  "c": 2,
+  "zh": "人們去廟裡拜拜。",
+  "u": 3,
+  "key": "peoplegotothetempletopray"
+ },
+ {
+  "w": "lie",
+  "a": "The park ",
+  "b": " in the city center.",
+  "o": [
+   "notices",
+   "drops",
+   "lies",
+   "attacks"
+  ],
+  "c": 2,
+  "zh": "這座公園位於市中心。",
+  "u": 3,
+  "key": "theparkliesinthecitycenter"
+ },
+ {
+  "w": "lie",
+  "a": "Betty was mad at Ian because he ",
+  "b": " to her.",
+  "o": [
+   "baked",
+   "prayed",
+   "pasted",
+   "lied"
+  ],
+  "c": 3,
+  "zh": "貝蒂生伊恩的氣，因為他騙了她。",
+  "u": 3,
+  "key": "bettywasmadatianbecauseheliedtoher"
+ },
+ {
+  "w": "area",
+  "a": "You should be very careful when you walk through this ",
+  "b": " at night.",
+  "o": [
+   "glue",
+   "area",
+   "notice",
+   "side"
+  ],
+  "c": 1,
+  "zh": "晚上行經這區域時，請特別當心。",
+  "u": 3,
+  "key": "youshouldbeverycarefulwhenyouwalkthroughthisareaatnight"
+ },
+ {
+  "w": "yard",
+  "a": "Mom planted some vegetables in the ",
+  "b": ".",
+  "o": [
+   "note",
+   "seed",
+   "tennis",
+   "yard"
+  ],
+  "c": 3,
+  "zh": "媽媽在庭院種了些蔬菜。",
+  "u": 3,
+  "key": "momplantedsomevegetablesintheyard"
+ },
+ {
+  "w": "yard",
+  "a": "The yard is ten ",
+  "b": " wide.",
+  "o": [
+   "wallets",
+   "yards",
+   "packs",
+   "notes"
+  ],
+  "c": 1,
+  "zh": "這座庭院有十碼寬。",
+  "u": 3,
+  "key": "theyardistenyardswide"
+ },
+ {
+  "w": "badminton",
+  "a": "Bob enjoys playing ",
+  "b": " with his friends.",
+  "o": [
+   "pocket",
+   "seed",
+   "badminton",
+   "tool"
+  ],
+  "c": 2,
+  "zh": "鮑伯喜歡和朋友打羽毛球。",
+  "u": 3,
+  "key": "bobenjoysplayingbadmintonwithhisfriends"
+ },
+ {
+  "w": "tennis",
+  "a": "There’s a ",
+  "b": " ball under the sofa.",
+  "o": [
+   "yard",
+   "tool",
+   "attack",
+   "tennis"
+  ],
+  "c": 3,
+  "zh": "沙發下面有一顆網球。",
+  "u": 3,
+  "key": "theresatennisballunderthesofa"
+ },
+ {
+  "w": "slide",
+  "a": "The ",
+  "b": " is too small for Tom to play on.",
+  "o": [
+   "attack",
+   "toe",
+   "slide",
+   "pack"
+  ],
+  "c": 2,
+  "zh": "這座溜滑梯太小了，湯姆玩不了。",
+  "u": 3,
+  "key": "theslideistoosmallfortomtoplayon"
+ },
+ {
+  "w": "swing",
+  "a": "The kids are playing on the ",
+  "b": " happily.",
+  "o": [
+   "fans",
+   "tools",
+   "seesaws",
+   "swings"
+  ],
+  "c": 3,
+  "zh": "小孩開心地在盪鞦韆。",
+  "u": 3,
+  "key": "thekidsareplayingontheswingshappily"
+ },
+ {
+  "w": "swing",
+  "a": "Don’t ",
+  "b": " too high when you play on the swing.",
+  "o": [
+   "program",
+   "swing",
+   "bridge",
+   "puppy"
+  ],
+  "c": 1,
+  "zh": "玩盪鞦韆時，不要盪太高。",
+  "u": 3,
+  "key": "dontswingtoohighwhenyouplayontheswing"
+ },
+ {
+  "w": "bake",
+  "a": "The cookies smell good. Who ",
+  "b": " them?",
+  "o": [
+   "prayed",
+   "baked",
+   "dropped",
+   "carried"
+  ],
+  "c": 1,
+  "zh": "餅乾聞起來好香。是誰烤的？",
+  "u": 3,
+  "key": "thecookiessmellgoodwhobakedthem"
+ },
+ {
+  "w": "pack",
+  "a": "How much is this ",
+  "b": " of cheese slices?",
+  "o": [
+   "pack",
+   "tool",
+   "area",
+   "bench"
+  ],
+  "c": 0,
+  "zh": "這包起司片多少錢？",
+  "u": 3,
+  "key": "howmuchisthispackofcheeseslices"
+ },
+ {
+  "w": "pack",
+  "a": "Eva quickly ",
+  "b": " her clothes and went out.",
+  "o": [
+   "smoked",
+   "packed",
+   "noticed",
+   "attacked"
+  ],
+  "c": 1,
+  "zh": "伊娃快速打包她的衣服出門去。",
+  "u": 3,
+  "key": "evaquicklypackedherclothesandwentout"
+ },
+ {
+  "w": "fan",
+  "a": "The ",
+  "b": " keeps making loud noises. Can you fix it?",
+  "o": [
+   "fan",
+   "pack",
+   "gas",
+   "tennis"
+  ],
+  "c": 0,
+  "zh": "風扇一直發出很大的噪音。你可以修理它嗎？",
+  "u": 3,
+  "key": "thefankeepsmakingloudnoisescanyoufixit"
+ },
+ {
+  "w": "notice",
+  "a": "Mia ",
+  "b": " that a man was looking at her.",
+  "o": [
+   "attacked",
+   "noticed",
+   "baked",
+   "prayed"
+  ],
+  "c": 1,
+  "zh": "米亞注意到有個男子正在看著她。",
+  "u": 3,
+  "key": "mianoticedthatamanwaslookingather"
+ },
+ {
+  "w": "notice",
+  "a": "Did you ",
+  "b": " him leaving the room?",
+  "o": [
+   "paste",
+   "tool",
+   "pleasure",
+   "notice"
+  ],
+  "c": 3,
+  "zh": "你有注意到他離開房間嗎？",
+  "u": 3,
+  "key": "didyounoticehimleavingtheroom"
+ },
+ {
+  "w": "program",
+  "a": "The city has started a ",
+  "b": " to build houses for young people.",
+  "o": [
+   "attack",
+   "basket",
+   "bench",
+   "program"
+  ],
+  "c": 3,
+  "zh": "市政府已啟動一項為年輕人興建住宅的計畫。",
+  "u": 3,
+  "key": "thecityhasstartedaprogramtobuildhousesforyoungpeople"
+ },
+ {
+  "w": "program",
+  "a": "My favorite TV ",
+  "b": " is on Saturday evenings.",
+  "o": [
+   "pot",
+   "bridge",
+   "smoke",
+   "program"
+  ],
+  "c": 3,
+  "zh": "我最喜愛的電視節目在週六晚上播出。",
+  "u": 3,
+  "key": "myfavoritetvprogramisonsaturdayevenings"
+ },
+ {
+  "w": "pleasure",
+  "a": "Mr. Jones is a kind man. It's a ",
+  "b": " to work with him.",
+  "o": [
+   "pleasure",
+   "bridge",
+   "middle",
+   "smoke"
+  ],
+  "c": 0,
+  "zh": "瓊斯先生是個和藹的男人。和他工作很愉快。",
+  "u": 3,
+  "key": "mrjonesisakindmanitsapleasuretoworkwithhim"
+ },
+ {
+  "w": "attack",
+  "a": "Thousands of people were killed during the ",
+  "b": ".",
+  "o": [
+   "puppy",
+   "seed",
+   "paste",
+   "attack"
+  ],
+  "c": 3,
+  "zh": "數千人在那場攻擊中喪生。",
+  "u": 3,
+  "key": "thousandsofpeoplewerekilledduringtheattack"
+ },
+ {
+  "w": "attack",
+  "a": "The young woman died from a heart ",
+  "b": ".",
+  "o": [
+   "attack",
+   "program",
+   "carry",
+   "paste"
+  ],
+  "c": 0,
+  "zh": "那名年輕的女子死於心臟病。",
+  "u": 3,
+  "key": "theyoungwomandiedfromaheartattack"
+ },
+ {
+  "w": "toe",
+  "a": "Victor was bitten on the ",
+  "b": " by a snake this afternoon.",
+  "o": [
+   "toe",
+   "bridge",
+   "program",
+   "yard"
+  ],
+  "c": 0,
+  "zh": "今天下午維克多的腳趾被蛇咬了。",
+  "u": 3,
+  "key": "victorwasbittenonthetoebyasnakethisafternoon"
+ },
+ {
+  "w": "toe",
+  "a": "The boy was wet from head to ",
+  "b": " because of the heavy rain.",
+  "o": [
+   "middle",
+   "yard",
+   "pipe",
+   "toe"
+  ],
+  "c": 3,
+  "zh": "因為大雨，那個男孩全身都濕了。",
+  "u": 3,
+  "key": "theboywaswetfromheadtotoebecauseoftheheavyrain"
+ },
+ {
+  "w": "bridge",
+  "a": "The workers are building a new ",
+  "b": " across the river.",
+  "o": [
+   "seed",
+   "bridge",
+   "note",
+   "side"
+  ],
+  "c": 1,
+  "zh": "工人們正在建一座橫跨這條河的新橋。",
+  "u": 3,
+  "key": "theworkersarebuildinganewbridgeacrosstheriver"
+ },
+ {
+  "w": "drop",
+  "a": "Be careful with the eggs. Don't ",
+  "b": " them.",
+  "o": [
+   "notice",
+   "drop",
+   "paste",
+   "carry"
+  ],
+  "c": 1,
+  "zh": "小心這些蛋。別掉了。",
+  "u": 3,
+  "key": "becarefulwiththeeggsdontdropthem"
+ },
+ {
+  "w": "smoke",
+  "a": "There are clouds of black ",
+  "b": " coming from the forest.",
+  "o": [
+   "area",
+   "bridge",
+   "smoke",
+   "middle"
+  ],
+  "c": 2,
+  "zh": "有一團團黑煙從森林裡冒出來。",
+  "u": 3,
+  "key": "therearecloudsofblacksmokecomingfromtheforest"
+ },
+ {
+  "w": "smoke",
+  "a": "",
+  "b": " quickly filled the building during the fire.",
+  "o": [
+   "Bake",
+   "Smoke",
+   "Yard",
+   "Note"
+  ],
+  "c": 1,
+  "zh": "火災時煙霧迅速瀰漫整棟大樓。",
+  "u": 3,
+  "key": "smokequicklyfilledthebuildingduringthefire"
+ },
+ {
+  "w": "puppy",
+  "a": "I found a box of ",
+  "b": " by the road last night.",
+  "o": [
+   "packs",
+   "puppies",
+   "fans",
+   "attacks"
+  ],
+  "c": 1,
+  "zh": "昨晚我在路邊發現一箱小狗。",
+  "u": 3,
+  "key": "ifoundaboxofpuppiesbytheroadlastnight"
+ },
+ {
+  "w": "middle",
+  "a": "Who is the man in the ",
+  "b": " of the photo?",
+  "o": [
+   "gas",
+   "tool",
+   "smoke",
+   "middle"
+  ],
+  "c": 3,
+  "zh": "在照片中間的男士是誰？",
+  "u": 3,
+  "key": "whoisthemaninthemiddleofthephoto"
+ },
+ {
+  "w": "middle",
+  "a": "I was in the ",
+  "b": " of a meeting when you called.",
+  "o": [
+   "bridge",
+   "tool",
+   "wallet",
+   "middle"
+  ],
+  "c": 3,
+  "zh": "你打電話過來時，我正忙著開會。",
+  "u": 3,
+  "key": "iwasinthemiddleofameetingwhenyoucalled"
+ },
+ {
+  "w": "carry",
+  "a": "I don't like to ",
+  "b": " a lot of money with me.",
+  "o": [
+   "carry",
+   "notice",
+   "pray",
+   "bake"
+  ],
+  "c": 0,
+  "zh": "我不喜歡帶很多錢在身上。",
+  "u": 3,
+  "key": "idontliketocarryalotofmoneywithme"
+ },
+ {
+  "w": "wallet",
+  "a": "Daniel took out his ",
+  "b": " to pay for the meal.",
+  "o": [
+   "seesaw",
+   "wallet",
+   "pipe",
+   "toe"
+  ],
+  "c": 1,
+  "zh": "丹尼爾拿出他的皮夾付餐費。",
+  "u": 3,
+  "key": "danieltookouthiswallettopayforthemeal"
+ },
+ {
+  "w": "pocket",
+  "a": "Please take everything out of your ",
+  "b": ", and put it on the table.",
+  "o": [
+   "sides",
+   "tools",
+   "seesaws",
+   "pockets"
+  ],
+  "c": 3,
+  "zh": "請把口袋裡的每樣東西都拿出來，並放在桌上。",
+  "u": 3,
+  "key": "pleasetakeeverythingoutofyourpocketsandputitonthetable"
+ },
+ {
+  "w": "pocket",
+  "a": "How much ",
+  "b": " money do you get every month?",
+  "o": [
+   "note",
+   "pack",
+   "notice",
+   "pocket"
+  ],
+  "c": 3,
+  "zh": "你每個月會拿到多少零用錢？",
+  "u": 3,
+  "key": "howmuchpocketmoneydoyougeteverymonth"
+ },
+ {
+  "w": "pray",
+  "a": "Let's ",
+  "b": " for good health for our family.",
+  "o": [
+   "pray",
+   "smoke",
+   "paste",
+   "attack"
+  ],
+  "c": 0,
+  "zh": "我們來為家人祈求健康。",
+  "u": 3,
+  "key": "letsprayforgoodhealthforourfamily"
+ },
+ {
+  "w": "area",
+  "a": "This is the only department store in this ",
+  "b": ".",
+  "o": [
+   "area",
+   "wallet",
+   "basket",
+   "seesaw"
+  ],
+  "c": 0,
+  "zh": "這是本區域唯一的百貨公司。",
+  "u": 3,
+  "key": "thisistheonlydepartmentstoreinthisarea"
+ },
+ {
+  "w": "yard",
+  "a": "Gavin is looking for a house with a ",
+  "b": ".",
+  "o": [
+   "area",
+   "notice",
+   "yard",
+   "tool"
+  ],
+  "c": 2,
+  "zh": "蓋文正在找有庭院的房子。",
+  "u": 3,
+  "key": "gavinislookingforahousewithayard"
+ },
+ {
+  "w": "badminton",
+  "a": "My brother is good at ",
+  "b": ".",
+  "o": [
+   "notice",
+   "badminton",
+   "tool",
+   "wallet"
+  ],
+  "c": 1,
+  "zh": "我哥哥很擅長打羽毛球。",
+  "u": 3,
+  "key": "mybrotherisgoodatbadminton"
+ },
+ {
+  "w": "tennis",
+  "a": "Lisa wants to become a ",
+  "b": " player.",
+  "o": [
+   "tennis",
+   "seed",
+   "fan",
+   "notice"
+  ],
+  "c": 0,
+  "zh": "麗莎想要成為一名網球選手。",
+  "u": 3,
+  "key": "lisawantstobecomeatennisplayer"
+ },
+ {
+  "w": "slide",
+  "a": "Some children are playing on the ",
+  "b": ".",
+  "o": [
+   "notice",
+   "tennis",
+   "pipe",
+   "slide"
+  ],
+  "c": 3,
+  "zh": "有些小孩正在溜滑梯。",
+  "u": 3,
+  "key": "somechildrenareplayingontheslide"
+ },
+ {
+  "w": "swing",
+  "a": "Don't stand on the ",
+  "b": "; it's dangerous.",
+  "o": [
+   "bridge",
+   "smoke",
+   "swing",
+   "badminton"
+  ],
+  "c": 2,
+  "zh": "不要站在鞦韆上；這樣很危險。",
+  "u": 3,
+  "key": "dontstandontheswingitsdangerous"
+ },
+ {
+  "w": "bake",
+  "a": "My sister likes to ",
+  "b": " in her free time.",
+  "o": [
+   "drop",
+   "pray",
+   "bake",
+   "notice"
+  ],
+  "c": 2,
+  "zh": "我妹妹喜歡在空閒時烘焙。",
+  "u": 3,
+  "key": "mysisterlikestobakeinherfreetime"
+ },
+ {
+  "w": "pack",
+  "a": "Tim bought a ",
+  "b": " of playing cards at a store.",
+  "o": [
+   "pack",
+   "smoke",
+   "seesaw",
+   "note"
+  ],
+  "c": 0,
+  "zh": "提姆在一家店裡買了一副撲克牌。",
+  "u": 3,
+  "key": "timboughtapackofplayingcardsatastore"
+ },
+ {
+  "w": "fan",
+  "a": "Could you please turn off the ",
+  "b": "? It's a little cold.",
+  "o": [
+   "tool",
+   "wallet",
+   "fan",
+   "seesaw"
+  ],
+  "c": 2,
+  "zh": "可以請你關掉風扇嗎？有點冷。",
+  "u": 3,
+  "key": "couldyoupleaseturnoffthefanitsalittlecold"
+ },
+ {
+  "w": "program",
+  "a": "The school has a new reading ",
+  "b": " for the students—read five books a month and get a baseball game ticket.",
+  "o": [
+   "pot",
+   "attack",
+   "program",
+   "pleasure"
+  ],
+  "c": 2,
+  "zh": "學校為學生推出一項新的閱讀計畫──每個月讀五本書就能獲得一張棒球比賽的票。",
+  "u": 3,
+  "key": "theschoolhasanewreadingprogramforthestudentsreadfivebooksamonthandgetabaseballgameticket"
+ },
+ {
+  "w": "volunteer",
+  "a": "Helen ",
+  "b": " to take care of the kids in her village.",
+  "o": [
+   "volunteered",
+   "baked",
+   "dropped",
+   "attacked"
+  ],
+  "c": 0,
+  "zh": "海倫自願去照顧村子裡的孩子。",
+  "u": 3,
+  "key": "helenvolunteeredtotakecareofthekidsinhervillage"
+ },
+ {
+  "w": "bark",
+  "a": "My dog often ",
+  "b": " at mail carriers.",
+  "o": [
+   "fans",
+   "smokes",
+   "bridges",
+   "barks"
+  ],
+  "c": 3,
+  "zh": "我的狗經常對郵差吠叫。",
+  "u": 3,
+  "key": "mydogoftenbarksatmailcarriers"
+ },
+ {
+  "w": "bark",
+  "a": "The dog's ",
+  "b": " woke me up last night.",
+  "o": [
+   "program",
+   "gas",
+   "bark",
+   "bridge"
+  ],
+  "c": 2,
+  "zh": "昨晚那隻狗的吠叫聲把我吵醒了。",
+  "u": 3,
+  "key": "thedogsbarkwokemeuplastnight"
+ },
+ {
+  "w": "hero",
+  "a": "The ",
+  "b": " in the movie is brave and smart.",
+  "o": [
+   "carry",
+   "pipe",
+   "pleasure",
+   "hero"
+  ],
+  "c": 3,
+  "zh": "這部電影裡的英雄既勇敢又聰明。",
+  "u": 3,
+  "key": "theherointhemovieisbraveandsmart"
+ },
+ {
+  "w": "warn",
+  "a": "My sister ",
+  "b": " me not to touch her things.",
+  "o": [
+   "baked",
+   "carried",
+   "warned",
+   "attacked"
+  ],
+  "c": 2,
+  "zh": "我姊姊警告我不要碰她的東西。",
+  "u": 3,
+  "key": "mysisterwarnedmenottotouchherthings"
+ },
+ {
+  "w": "gate",
+  "a": "Most people go into the school through the front ",
+  "b": ".",
+  "o": [
+   "dozen",
+   "error",
+   "gate",
+   "list"
+  ],
+  "c": 2,
+  "zh": "大部分的人從前門進入學校。",
+  "u": 4,
+  "key": "mostpeoplegointotheschoolthroughthefrontgate"
+ },
+ {
+  "w": "gate",
+  "a": "We’ll get on the plane through ",
+  "b": " A7.",
+  "o": [
+   "Gate",
+   "Dozen",
+   "Couch",
+   "Button"
+  ],
+  "c": 0,
+  "zh": "我們要從A7門上飛機。",
+  "u": 4,
+  "key": "wellgetontheplanethroughgatea"
+ },
+ {
+  "w": "blackboard",
+  "a": "Our ",
+  "b": " fell during an earthquake and broke in half.",
+  "o": [
+   "button",
+   "blackboard",
+   "list",
+   "chalk"
+  ],
+  "c": 1,
+  "zh": "地震時我們的黑板掉落並裂成兩半。",
+  "u": 4,
+  "key": "ourblackboardfellduringanearthquakeandbrokeinhalf"
+ },
+ {
+  "w": "screen",
+  "a": "My phone ",
+  "b": " is 6.5 inches.",
+  "o": [
+   "couch",
+   "screen",
+   "button",
+   "cellphone"
+  ],
+  "c": 1,
+  "zh": "我的手機螢幕是 6.5 吋。",
+  "u": 4,
+  "key": "myphonescreenisinches"
+ },
+ {
+  "w": "screen",
+  "a": "Harry is no stranger to the big ",
+  "b": ". He’s a famous actor.",
+  "o": [
+   "list",
+   "screen",
+   "button",
+   "dozen"
+  ],
+  "c": 1,
+  "zh": "哈利時常參演電影。他是位知名演員。",
+  "u": 4,
+  "key": "harryisnostrangertothebigscreenhesafamousactor"
+ },
+ {
+  "w": "enter",
+  "a": "The teacher ",
+  "b": " the classroom, and everyone became quiet.",
+  "o": [
+   "entered",
+   "pointed",
+   "corrected",
+   "boiled"
+  ],
+  "c": 0,
+  "zh": "老師進入教室，然後所有人都安靜了下來。",
+  "u": 4,
+  "key": "theteacherenteredtheclassroomandeveryonebecamequiet"
+ },
+ {
+  "w": "enter",
+  "a": "You need to ",
+  "b": " the right numbers to open the door.",
+  "o": [
+   "correct",
+   "collect",
+   "enter",
+   "upload"
+  ],
+  "c": 2,
+  "zh": "你需要輸入正確的數字來開門。",
+  "u": 4,
+  "key": "youneedtoentertherightnumberstoopenthedoor"
+ },
+ {
+  "w": "enter",
+  "a": "Amelia ",
+  "b": " the race in the hope of winning.",
+  "o": [
+   "pointed",
+   "saved",
+   "appeared",
+   "entered"
+  ],
+  "c": 3,
+  "zh": "艾美莉亞抱著贏的希望參加比賽。",
+  "u": 4,
+  "key": "ameliaenteredtheraceinthehopeofwinning"
+ },
+ {
+  "w": "enter",
+  "a": "What made you decide to ",
+  "b": " the restaurant business?",
+  "o": [
+   "collect",
+   "save",
+   "appear",
+   "enter"
+  ],
+  "c": 3,
+  "zh": "是什麼讓你決定從事餐飲業？",
+  "u": 4,
+  "key": "whatmadeyoudecidetoentertherestaurantbusiness"
+ },
+ {
+  "w": "list",
+  "a": "The restaurant was full, so the waiter put us on the waiting ",
+  "b": ".",
+  "o": [
+   "collect",
+   "list",
+   "lamp",
+   "button"
+  ],
+  "c": 1,
+  "zh": "餐廳客滿了，所以服務生將我們列入等候名單。",
+  "u": 4,
+  "key": "therestaurantwasfullsothewaiterputusonthewaitinglist"
+ },
+ {
+  "w": "list",
+  "a": "She ",
+  "b": " several things to buy at the supermarket.",
+  "o": [
+   "pointed",
+   "listed",
+   "placed",
+   "entered"
+  ],
+  "c": 1,
+  "zh": "她列出了幾樣要去超市購買的東西。",
+  "u": 4,
+  "key": "shelistedseveralthingstobuyatthesupermarket"
+ },
+ {
+  "w": "save",
+  "a": "Some animals ",
+  "b": " food for winter.",
+  "o": [
+   "appear",
+   "point",
+   "boil",
+   "save"
+  ],
+  "c": 3,
+  "zh": "有些動物會儲存食物過冬。",
+  "u": 4,
+  "key": "someanimalssavefoodforwinter"
+ },
+ {
+  "w": "save",
+  "a": "Don’t forget to ",
+  "b": " before you close the file.",
+  "o": [
+   "appear",
+   "list",
+   "collect",
+   "save"
+  ],
+  "c": 3,
+  "zh": "關掉檔案前，別忘了存檔。",
+  "u": 4,
+  "key": "dontforgettosavebeforeyouclosethefile"
+ },
+ {
+  "w": "save",
+  "a": "The dog ",
+  "b": " the soldiers from a gas attack.",
+  "o": [
+   "uploaded",
+   "saved",
+   "collected",
+   "corrected"
+  ],
+  "c": 1,
+  "zh": "這隻狗從毒氣攻擊中拯救了士兵們。",
+  "u": 4,
+  "key": "thedogsavedthesoldiersfromagasattack"
+ },
+ {
+  "w": "save",
+  "a": "Going this way can ",
+  "b": " us a lot of time.",
+  "o": [
+   "save",
+   "enter",
+   "point",
+   "appear"
+  ],
+  "c": 0,
+  "zh": "走這條路可以節省我們很多時間。",
+  "u": 4,
+  "key": "goingthiswaycansaveusalotoftime"
+ },
+ {
+  "w": "machine",
+  "a": "Could you get me a bottle of black tea from the drink ",
+  "b": "?",
+  "o": [
+   "machine",
+   "lamp",
+   "error",
+   "button"
+  ],
+  "c": 0,
+  "zh": "你可以幫我去飲料販賣機買一瓶紅茶嗎？",
+  "u": 4,
+  "key": "couldyougetmeabottleofblackteafromthedrinkmachine"
+ },
+ {
+  "w": "dozen",
+  "a": "There are two ",
+  "b": " pencils in the box.",
+  "o": [
+   "dozen",
+   "gate",
+   "couch",
+   "cellphone"
+  ],
+  "c": 0,
+  "zh": "盒子裡有兩打鉛筆。",
+  "u": 4,
+  "key": "therearetwodozenpencilsinthebox"
+ },
+ {
+  "w": "boil",
+  "a": "Please ",
+  "b": " the water before drinking it.",
+  "o": [
+   "type",
+   "save",
+   "place",
+   "boil"
+  ],
+  "c": 3,
+  "zh": "請將水煮沸後再飲用。",
+  "u": 4,
+  "key": "pleaseboilthewaterbeforedrinkingit"
+ },
+ {
+  "w": "key",
+  "a": "I’m not sure if this is the ",
+  "b": " to the door.",
+  "o": [
+   "chalk",
+   "honey",
+   "file",
+   "key"
+  ],
+  "c": 3,
+  "zh": "我不確定這是不是那扇門的鑰匙。",
+  "u": 4,
+  "key": "imnotsureifthisisthekeytothedoor"
+ },
+ {
+  "w": "key",
+  "a": "Owen is the ",
+  "b": " person to decide everything in the office.",
+  "o": [
+   "button",
+   "screen",
+   "gate",
+   "key"
+  ],
+  "c": 3,
+  "zh": "在辦公室裡，歐文是決定每件事的關鍵人物。",
+  "u": 4,
+  "key": "owenisthekeypersontodecideeverythingintheoffice"
+ },
+ {
+  "w": "type",
+  "a": "He can only ",
+  "b": " with two fingers.",
+  "o": [
+   "type",
+   "place",
+   "list",
+   "upload"
+  ],
+  "c": 0,
+  "zh": "他只會用兩根手指頭打字。",
+  "u": 4,
+  "key": "hecanonlytypewithtwofingers"
+ },
+ {
+  "w": "rise",
+  "a": "With the ",
+  "b": " of AI, many people are learning how to use it.",
+  "o": [
+   "correct",
+   "cellphone",
+   "button",
+   "rise"
+  ],
+  "c": 3,
+  "zh": "隨著AI的興起，許多人正在學習如何使用它。",
+  "u": 4,
+  "key": "withtheriseofaimanypeoplearelearninghowtouseit"
+ },
+ {
+  "w": "rise",
+  "a": "There’s been a sharp ",
+  "b": " in house prices.",
+  "o": [
+   "screen",
+   "upload",
+   "e-mail",
+   "rise"
+  ],
+  "c": 3,
+  "zh": "房價急劇上漲。",
+  "u": 4,
+  "key": "theresbeenasharpriseinhouseprices"
+ },
+ {
+  "w": "collect",
+  "a": "When did you start ",
+  "b": " stamps?",
+  "o": [
+   "entering",
+   "saving",
+   "collecting",
+   "appearing"
+  ],
+  "c": 2,
+  "zh": "你什麼時候開始收集郵票的？",
+  "u": 4,
+  "key": "whendidyoustartcollectingstamps"
+ },
+ {
+  "w": "lamp",
+  "a": "The street ",
+  "b": " on the corner didn’t work last night.",
+  "o": [
+   "gate",
+   "file",
+   "lamp",
+   "chalk"
+  ],
+  "c": 2,
+  "zh": "轉角的街燈昨晚故障。",
+  "u": 4,
+  "key": "thestreetlamponthecornerdidntworklastnight"
+ },
+ {
+  "w": "heat",
+  "a": "The ",
+  "b": " of the fire warmed up the house.",
+  "o": [
+   "heat",
+   "cellphone",
+   "point",
+   "couch"
+  ],
+  "c": 0,
+  "zh": "火的熱度讓屋子暖了起來。",
+  "u": 4,
+  "key": "theheatofthefirewarmedupthehouse"
+ },
+ {
+  "w": "heat",
+  "a": "He took the pizza out of the fridge and ",
+  "b": " it up for lunch.",
+  "o": [
+   "heated",
+   "appeared",
+   "entered",
+   "corrected"
+  ],
+  "c": 0,
+  "zh": "他把披薩從冰箱拿出來加熱當午餐。",
+  "u": 4,
+  "key": "hetookthepizzaoutofthefridgeandheateditupforlunch"
+ },
+ {
+  "w": "cellphone",
+  "a": "The 15-year-old boy wants a ",
+  "b": " for his birthday.",
+  "o": [
+   "cellphone",
+   "blackboard",
+   "key",
+   "gate"
+  ],
+  "c": 0,
+  "zh": "那個十五歲的男孩生日想要一支手機。",
+  "u": 4,
+  "key": "theyearoldboywantsacellphoneforhisbirthday"
+ },
+ {
+  "w": "correct",
+  "a": "The problem should be easy to ",
+  "b": ".",
+  "o": [
+   "upload",
+   "enter",
+   "correct",
+   "boil"
+  ],
+  "c": 2,
+  "zh": "這個問題應該很容易修正。",
+  "u": 4,
+  "key": "theproblemshouldbeeasytocorrect"
+ },
+ {
+  "w": "correct",
+  "a": "I got eight ",
+  "b": " answers and two wrong ones on the exam.",
+  "o": [
+   "list",
+   "correct",
+   "enter",
+   "point"
+  ],
+  "c": 1,
+  "zh": "這次考試我答對八題、答錯兩題。",
+  "u": 4,
+  "key": "igoteightcorrectanswersandtwowrongonesontheexam"
+ },
+ {
+  "w": "appear",
+  "a": "A cat suddenly ",
+  "b": " at my window.",
+  "o": [
+   "uploaded",
+   "pointed",
+   "appeared",
+   "boiled"
+  ],
+  "c": 2,
+  "zh": "一隻貓突然出現在我的窗邊。",
+  "u": 4,
+  "key": "acatsuddenlyappearedatmywindow"
+ },
+ {
+  "w": "place",
+  "a": "The waiter carefully ",
+  "b": " the plates on the table.",
+  "o": [
+   "entered",
+   "uploaded",
+   "placed",
+   "collected"
+  ],
+  "c": 2,
+  "zh": "服務生小心地把盤子擺放在桌上。",
+  "u": 4,
+  "key": "thewaitercarefullyplacedtheplatesonthetable"
+ },
+ {
+  "w": "fat",
+  "a": "I don’t like the meat. There’s too much ",
+  "b": " on it.",
+  "o": [
+   "cellphone",
+   "couch",
+   "fat",
+   "error"
+  ],
+  "c": 2,
+  "zh": "我不喜歡這肉。上面的肥油太多了。",
+  "u": 4,
+  "key": "idontlikethemeattherestoomuchfatonit"
+ },
+ {
+  "w": "point",
+  "a": "Don’t ",
+  "b": " your finger at me!",
+  "o": [
+   "upload",
+   "boil",
+   "point",
+   "type"
+  ],
+  "c": 2,
+  "zh": "別用你的手指指著我！",
+  "u": 4,
+  "key": "dontpointyourfingeratme"
+ },
+ {
+  "w": "gate",
+  "a": "You can see many students waiting for their parents at the ",
+  "b": " after school.",
+  "o": [
+   "machine",
+   "gate",
+   "lamp",
+   "list"
+  ],
+  "c": 1,
+  "zh": "你可以看到很多學生放學後在大門前等待他們的家長。",
+  "u": 4,
+  "key": "youcanseemanystudentswaitingfortheirparentsatthegateafterschool"
+ },
+ {
+  "w": "quiz",
+  "a": "I did well on today's English ",
+  "b": ".",
+  "o": [
+   "screen",
+   "e-mail",
+   "blackboard",
+   "quiz"
+  ],
+  "c": 3,
+  "zh": "我今天英文小考考得很好。",
+  "u": 4,
+  "key": "ididwellontodaysenglishquiz"
+ },
+ {
+  "w": "blackboard",
+  "a": "Mrs. Miller had Henry write the answer on the ",
+  "b": ".",
+  "o": [
+   "cellphone",
+   "e-mail",
+   "couch",
+   "blackboard"
+  ],
+  "c": 3,
+  "zh": "米勒老師要亨利在黑板上寫出答案。",
+  "u": 4,
+  "key": "mrsmillerhadhenrywritetheanswerontheblackboard"
+ },
+ {
+  "w": "screen",
+  "a": "Don't look at the ",
+  "b": " for too long. It's bad for your eyes.",
+  "o": [
+   "screen",
+   "e-mail",
+   "error",
+   "gate"
+  ],
+  "c": 0,
+  "zh": "不要注視螢幕太久。對你的眼睛不好。",
+  "u": 4,
+  "key": "dontlookatthescreenfortoolongitsbadforyoureyes"
+ },
+ {
+  "w": "enter",
+  "a": "You can't ",
+  "b": " this building if you're not a worker here.",
+  "o": [
+   "appear",
+   "enter",
+   "list",
+   "boil"
+  ],
+  "c": 1,
+  "zh": "如果你不是這裡的員工，就不能進入這棟建築物。",
+  "u": 4,
+  "key": "youcantenterthisbuildingifyourenotaworkerhere"
+ },
+ {
+  "w": "list",
+  "a": "Sorry, sir. Your name is not on the guest ",
+  "b": ".",
+  "o": [
+   "honey",
+   "couch",
+   "upload",
+   "list"
+  ],
+  "c": 3,
+  "zh": "先生，抱歉。你的名字不在來賓名單上。",
+  "u": 4,
+  "key": "sorrysiryournameisnotontheguestlist"
+ },
+ {
+  "w": "save",
+  "a": "Adam ",
+  "b": " five thousand dollars every month.",
+  "o": [
+   "appears",
+   "collects",
+   "points",
+   "saves"
+  ],
+  "c": 3,
+  "zh": "亞當每個月存五千元。",
+  "u": 4,
+  "key": "adamsavesfivethousanddollarseverymonth"
+ },
+ {
+  "w": "machine",
+  "a": "Remember to put your dirty clothes in the washing ",
+  "b": ".",
+  "o": [
+   "honey",
+   "e-mail",
+   "machine",
+   "blackboard"
+  ],
+  "c": 2,
+  "zh": "記得將你的髒衣服放到洗衣機裡。",
+  "u": 4,
+  "key": "remembertoputyourdirtyclothesinthewashingmachine"
+ },
+ {
+  "w": "dozen",
+  "a": "Sue paid a dollar and fifty cents for a ",
+  "b": " eggs.",
+  "o": [
+   "file",
+   "machine",
+   "dozen",
+   "honey"
+  ],
+  "c": 2,
+  "zh": "蘇付了一元五十分買了一打蛋。",
+  "u": 4,
+  "key": "suepaidadollarandfiftycentsforadozeneggs"
+ },
+ {
+  "w": "boil",
+  "a": "Put the noodles in the water, and ",
+  "b": " them for ten minutes.",
+  "o": [
+   "collect",
+   "boil",
+   "correct",
+   "list"
+  ],
+  "c": 1,
+  "zh": "將麵條放入水中，煮十分鐘。",
+  "u": 4,
+  "key": "putthenoodlesinthewaterandboilthemfortenminutes"
+ },
+ {
+  "w": "refrigerator",
+  "a": "Ian put the milk in the ",
+  "b": " after he got home.",
+  "o": [
+   "file",
+   "error",
+   "key",
+   "refrigerator"
+  ],
+  "c": 3,
+  "zh": "伊恩回家後把牛奶放進了冰箱。",
+  "u": 4,
+  "key": "ianputthemilkintherefrigeratorafterhegothome"
+ },
+ {
+  "w": "key",
+  "a": "Dennis is worried because he lost his house ",
+  "b": ".",
+  "o": [
+   "lamps",
+   "keys",
+   "screens",
+   "gates"
+  ],
+  "c": 1,
+  "zh": "丹尼斯很擔心，因為他遺失了他家的鑰匙。",
+  "u": 4,
+  "key": "dennisisworriedbecausehelosthishousekeys"
+ },
+ {
+  "w": "type",
+  "a": "Mandy can ",
+  "b": " seventy words a minute.",
+  "o": [
+   "upload",
+   "appear",
+   "type",
+   "save"
+  ],
+  "c": 2,
+  "zh": "曼蒂一分鐘可以打七十個字。",
+  "u": 4,
+  "key": "mandycantypeseventywordsaminute"
+ },
+ {
+  "w": "type",
+  "a": "My great grandpa ",
+  "b": " letters with a typewriter.",
+  "o": [
+   "typed",
+   "boiled",
+   "listed",
+   "placed"
+  ],
+  "c": 0,
+  "zh": "我曾祖父使用打字機打信。",
+  "u": 4,
+  "key": "mygreatgrandpatypedletterswithatypewriter"
+ },
+ {
+  "w": "rise",
+  "a": "Interest in online learning is ",
+  "b": " quickly.",
+  "o": [
+   "rising",
+   "entering",
+   "placing",
+   "pointing"
+  ],
+  "c": 0,
+  "zh": "人們對線上學習的興趣正在快速增加。",
+  "u": 4,
+  "key": "interestinonlinelearningisrisingquickly"
+ },
+ {
+  "w": "collect",
+  "a": "Luca ",
+  "b": " postcards when he travels.",
+  "o": [
+   "types",
+   "enters",
+   "collects",
+   "corrects"
+  ],
+  "c": 2,
+  "zh": "盧卡在旅行時收集明信片。",
+  "u": 4,
+  "key": "lucacollectspostcardswhenhetravels"
+ },
+ {
+  "w": "lamp",
+  "a": "You should turn on the ",
+  "b": " when you read.",
+  "o": [
+   "lamp",
+   "button",
+   "blackboard",
+   "couch"
+  ],
+  "c": 0,
+  "zh": "你應該在你閱讀時打開檯燈。",
+  "u": 4,
+  "key": "youshouldturnonthelampwhenyouread"
+ },
+ {
+  "w": "heat",
+  "a": "The farmers are working very hard on the farm in the ",
+  "b": " of the summer.",
+  "o": [
+   "dozen",
+   "heat",
+   "blackboard",
+   "e-mail"
+  ],
+  "c": 1,
+  "zh": "農夫們在夏日的高溫下仍舊在農場上辛勤地工作。",
+  "u": 4,
+  "key": "thefarmersareworkingveryhardonthefarmintheheatofthesummer"
+ },
+ {
+  "w": "cellphone",
+  "a": "Chloe didn't know where or when she lost her ",
+  "b": ".",
+  "o": [
+   "cellphone",
+   "screen",
+   "lamp",
+   "gate"
+  ],
+  "c": 0,
+  "zh": "克蘿伊不知她在何處、何時弄丟了她的手機。",
+  "u": 4,
+  "key": "chloedidntknowwhereorwhenshelosthercellphone"
+ },
+ {
+  "w": "correct",
+  "a": "My teacher ",
+  "b": " a few spelling mistakes in my writing.",
+  "o": [
+   "appeared",
+   "placed",
+   "corrected",
+   "pointed"
+  ],
+  "c": 2,
+  "zh": "我的老師更正了我作文中的一些拼字錯誤。",
+  "u": 4,
+  "key": "myteachercorrectedafewspellingmistakesinmywriting"
+ },
+ {
+  "w": "appear",
+  "a": "After the rain, a rainbow may ",
+  "b": " in the sky.",
+  "o": [
+   "correct",
+   "enter",
+   "upload",
+   "appear"
+  ],
+  "c": 3,
+  "zh": "雨後天空中可能會出現彩虹。",
+  "u": 4,
+  "key": "aftertherainarainbowmayappearinthesky"
+ },
+ {
+  "w": "place",
+  "a": "We ",
+  "b": " the chairs around the table for the birthday party.",
+  "o": [
+   "uploaded",
+   "corrected",
+   "collected",
+   "placed"
+  ],
+  "c": 3,
+  "zh": "為了生日派對，我們把椅子圍著桌子擺放。",
+  "u": 4,
+  "key": "weplacedthechairsaroundthetableforthebirthdayparty"
+ },
+ {
+  "w": "fat",
+  "a": "Butter is full of ",
+  "b": ".",
+  "o": [
+   "list",
+   "error",
+   "fat",
+   "couch"
+  ],
+  "c": 2,
+  "zh": "奶油充滿脂肪。",
+  "u": 4,
+  "key": "butterisfulloffat"
+ },
+ {
+  "w": "point",
+  "a": "The police officer ",
+  "b": " a flashlight at the dark corner.",
+  "o": [
+   "pointed",
+   "uploaded",
+   "collected",
+   "appeared"
+  ],
+  "c": 0,
+  "zh": "警察用手電筒照黑暗的角落。",
+  "u": 4,
+  "key": "thepoliceofficerpointedaflashlightatthedarkcorner"
+ },
+ {
+  "w": "ability",
+  "a": "Some animals have the ",
+  "b": " to see in the dark.",
+  "o": [
+   "key",
+   "couch",
+   "ability",
+   "lamp"
+  ],
+  "c": 2,
+  "zh": "有些動物擁有夜視能力。",
+  "u": 4,
+  "key": "someanimalshavetheabilitytoseeinthedark"
+ },
+ {
+  "w": "translate",
+  "a": "Can you ",
+  "b": " the Chinese sentence into English for me?",
+  "o": [
+   "button",
+   "blackboard",
+   "translate",
+   "couch"
+  ],
+  "c": 2,
+  "zh": "你能幫我把這個中文句子翻成英文嗎？",
+  "u": 4,
+  "key": "canyoutranslatethechinesesentenceintoenglishforme"
+ }
+]
