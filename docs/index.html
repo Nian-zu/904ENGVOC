@@ -722,7 +722,7 @@ try { const t = JSON.parse(localStorage.getItem('types') || 'null'); if (Array.i
 const kindCode = () => book === 'jt' ? 'jt' : book === 'kb' ? 'tb' : types.size === KINDS.length ? 'all' : KINDS.filter(k => types.has(k)).join('+');
 // 寂天 Ready for Reading Success 3：另一本教材，用單元（U1–U50）選範圍；題目在 jitian.json，載入後接在 DATA.bank 後面
 let book = 'main', JT = null, jtDirs = new Set(['e', 'c', 's']);
-const JT_EXAM = [11, 20];   // 本次段考範圍
+const JT_EXAM = [21, 30];   // 本次段考範圍
 // 課本（翰林 iEnglish 三年級 L3–L4）：題目在 textbook.json，題型代碼 k = 'tb'
 let KB = null, kbUnits = new Set([3, 4]), kbJs = new Set(['e', 'c', 's', 'g', 'q', 'd', 't', 'r']);
 try { const x = JSON.parse(localStorage.getItem('kbJs') || 'null'); if (Array.isArray(x) && x.length) { kbJs = new Set(x); if (!localStorage.getItem('kbJsR')) kbJs.add('r'); } localStorage.setItem('kbJsR', '1'); const y = JSON.parse(localStorage.getItem('kbUnits') || 'null'); if (Array.isArray(y) && y.length) kbUnits = new Set(y); } catch (e) {}
@@ -812,12 +812,23 @@ function pool(){
 // 文法陷阱題（看到 is 不一定選 V-ing…）：不管選哪幾天，有練動詞變化就混一些進來，避免只看提示字作答
 let TRAPS = null;
 const trapList = () => TRAPS || (TRAPS = DATA.bank.map((q, i) => q.trap ? i : -1).filter(i => i >= 0));
-function mixTraps(items, ratio){
+function mixTraps(items, ratio, words){
   const vi = items.map((qi, k) => typeof qi === 'number' && DATA.bank[qi].k === 'verb' && !DATA.bank[qi].trap ? k : -1).filter(k => k >= 0);
   if (vi.length < 3) return items;
   const want = Math.max(1, Math.round(vi.length * ratio)), have = new Set(items.filter(x => typeof x === 'number'));
+  // 換進來的陷阱題不能撞到考卷上已經有的單字，不然去重白做
+  const seen = words || new Set(items.filter(x => typeof x === 'number').map(qi => DATA.bank[qi].w).filter(Boolean));
   const pool = shuffle(trapList().filter(i => !have.has(i)));
-  shuffle(vi).slice(0, want).forEach((k, j) => { if (pool[j] != null) items[k] = pool[j]; });
+  shuffle(vi).slice(0, want).forEach(k => {
+    const old = DATA.bank[items[k]].w;
+    for (let j = 0; j < pool.length; j++) {
+      const w = DATA.bank[pool[j]].w;
+      if (w && w !== old && seen.has(w)) continue;
+      if (w) { if (old) seen.delete(old); seen.add(w); }
+      items[k] = pool.splice(j, 1)[0];
+      return;
+    }
+  });
   return items;
 }
 // 同一個句子有「雙重判斷」版本（be／will 放進空格，同時考時態和形式）時，六成機會出這個版本
@@ -827,12 +838,27 @@ function verOf(list){
   return qi => { const d = dual.get(DATA.bank[qi].g); return d != null && Math.random() < 0.6 ? d : qi; };
 }
 function pickItems(all, n){
-  const take = (list, m, keys, out) => { const V = verOf(list); for (const qi of shuffle(list.slice())) { if (out.length >= m) break; const g = DATA.bank[qi].g; if (keys.has(g)) continue; keys.add(g); out.push(V(qi)); } };
+  // 同一個單字一份考卷只出一次。只用 g（句子群組）去重是不夠的：一個字有幾十題、
+  // 每題 g 都不一樣，前期一天只有二十幾個不同單字，10 題裡會有 3 題以上考同一個字，
+  // 學生就覺得「怎麼一直考同一個」。所以 g 和 w 都要去重。
+  // 第一輪嚴格擋同字；湊不滿 n 題時第二輪只擋 g，寧可重複也不要少題。
+  const take = (list, m, keys, out, words) => {
+    const V = verOf(list);
+    for (const qi of shuffle(list.slice())) {
+      if (out.length >= m) break;
+      const q = DATA.bank[qi], g = q.g, w = q.w;
+      if (keys.has(g)) continue;
+      if (words && w && words.has(w)) continue;
+      keys.add(g); if (words && w) words.add(w);
+      out.push(V(qi));
+    }
+  };
   const ex = all.filter(qi => EXTRA.has(DATA.bank[qi].k)), base = all.filter(qi => !EXTRA.has(DATA.bank[qi].k));
-  const keys = new Set(), out = [];
-  if (ex.length && base.length) take(ex, Math.max(1, Math.round(n / 4)), keys, out);
-  take(base.length ? base : ex, n, keys, out);
-  if (out.length < n) take(all, n, keys, out);
+  const keys = new Set(), words = new Set(), out = [];
+  if (ex.length && base.length) take(ex, Math.max(1, Math.round(n / 4)), keys, out, words);
+  take(base.length ? base : ex, n, keys, out, words);
+  if (out.length < n) take(all, n, keys, out, words);
+  if (out.length < n) take(all, n, keys, out, null);   // 真的不夠才放寬
   return shuffle(out);
 }
 let session_days = new Set();
@@ -1766,15 +1792,18 @@ async function startQuiz(){
   // 講義題盡量挑不同題型
   const exPick = [], seen = new Set();
   for (const qi of shuffle(ex.slice())) { if (exPick.length >= nE) break; const k = DATA.bank[qi].k; if (seen.has(k) && ex.some(x => !seen.has(DATA.bank[x].k))) continue; seen.add(k); exPick.push(qi); }
-  const take = (list, m, keys) => { const out = [], V = verOf(list); for (const qi of shuffle(list.slice())) { if (out.length >= m) break; const g = DATA.bank[qi].g; if (keys.has(g)) continue; keys.add(g); out.push(V(qi)); } return out; };
+  // 和 pickItems 一樣：g 和 w 都要去重，不然同一個字會在一份考卷裡出現好幾次
+  const take = (list, m, keys, words) => { const out = [], V = verOf(list); for (const qi of shuffle(list.slice())) { if (out.length >= m) break; const q = DATA.bank[qi], g = q.g, w = q.w; if (keys.has(g)) continue; if (words && w && words.has(w)) continue; keys.add(g); if (words && w) words.add(w); out.push(V(qi)); } return out; };
   const keys = new Set(exPick.map(qi => DATA.bank[qi].g));
+  const words = new Set(exPick.map(qi => DATA.bank[qi].w).filter(Boolean));
   // 單字書三種題型平均分（介系詞題比較少，有多少出多少，不足的由其他兩種補）
   const want = Math.min(nB, n - nC - exPick.length), per = Math.floor(want / 3);
   let basePick = [];
-  ['word', 'verb', 'prep'].forEach((k, i) => { basePick = basePick.concat(take(base.filter(qi => DATA.bank[qi].k === k), per + (i < want % 3 ? 1 : 0), keys)); });
-  basePick = mixTraps(basePick, 1 / 3);   // 每日小考的動詞題至少一題是陷阱題
-  if (basePick.length < want) basePick = basePick.concat(take(base, want - basePick.length, keys));
-  if (basePick.length + exPick.length + nC < n) basePick = basePick.concat(take(all, n - nC - exPick.length - basePick.length, keys));
+  ['word', 'verb', 'prep'].forEach((k, i) => { basePick = basePick.concat(take(base.filter(qi => DATA.bank[qi].k === k), per + (i < want % 3 ? 1 : 0), keys, words)); });
+  basePick = mixTraps(basePick, 1 / 3, words);   // 每日小考的動詞題至少一題是陷阱題
+  if (basePick.length < want) basePick = basePick.concat(take(base, want - basePick.length, keys, words));
+  if (basePick.length + exPick.length + nC < n) basePick = basePick.concat(take(all, n - nC - exPick.length - basePick.length, keys, words));
+  if (basePick.length + exPick.length + nC < n) basePick = basePick.concat(take(all, n - nC - exPick.length - basePick.length, keys, null));   // 真的不夠才放寬
   const blocks = basePick.concat(exPick).map(qi => [qi]);
   if (pick) {
     const bs = shuffle(clozeOf(pick).blanks.map((_, b) => b)).slice(0, nC).sort((a, b) => a - b);
