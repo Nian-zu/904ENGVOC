@@ -11446,5 +11446,869 @@
   ],
   "c": 0,
   "zh": "她在家鄉受訓成為護士。"
+ },
+ {
+  "w": "ocean",
+  "stem": "The ＿＿ looked grey under the heavy clouds.",
+  "o": [
+   "ocean",
+   "emergency",
+   "credit",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "厚雲下海洋看起來灰濛濛的。"
+ },
+ {
+  "w": "ocean",
+  "stem": "Plastic reaches even the deepest ＿＿.",
+  "o": [
+   "ocean",
+   "emergency",
+   "credit",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "塑膠連最深的海洋都到得了。"
+ },
+ {
+  "w": "ocean",
+  "stem": "They sailed across the ＿＿ in eleven days.",
+  "o": [
+   "ocean",
+   "emergency",
+   "credit",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "他們十一天橫渡那片海洋。"
+ },
+ {
+  "w": "office",
+  "stem": "The school ＿＿ keeps every student's record.",
+  "o": [
+   "office",
+   "souvenir",
+   "situation",
+   "chocolate"
+  ],
+  "c": 0,
+  "zh": "學校辦公室保存每位學生的紀錄。"
+ },
+ {
+  "w": "office",
+  "stem": "He left the form on the ＿＿ counter.",
+  "o": [
+   "office",
+   "souvenir",
+   "situation",
+   "chocolate"
+  ],
+  "c": 0,
+  "zh": "他把表格留在辦公室櫃台。"
+ },
+ {
+  "w": "office",
+  "stem": "Her ＿＿ window faces a brick wall.",
+  "o": [
+   "office",
+   "souvenir",
+   "situation",
+   "chocolate"
+  ],
+  "c": 0,
+  "zh": "她辦公室的窗戶對著一面磚牆。"
+ },
+ {
+  "w": "online",
+  "stem": "She bought the whole set ＿＿ for less.",
+  "o": [
+   "online",
+   "nowadays",
+   "likely",
+   "indeed"
+  ],
+  "c": 0,
+  "zh": "她在線上買整套比較便宜。"
+ },
+ {
+  "w": "online",
+  "stem": "The class moved ＿＿ during the typhoon.",
+  "o": [
+   "online",
+   "nowadays",
+   "likely",
+   "indeed"
+  ],
+  "c": 0,
+  "zh": "颱風期間課程改到線上。"
+ },
+ {
+  "w": "online",
+  "stem": "He found the answer ＿＿ in two minutes.",
+  "o": [
+   "online",
+   "nowadays",
+   "likely",
+   "indeed"
+  ],
+  "c": 0,
+  "zh": "他兩分鐘就在線上找到答案。"
+ },
+ {
+  "w": "opinion",
+  "stem": "Her ＿＿ changed after she visited the farm.",
+  "o": [
+   "opinion",
+   "custom",
+   "interest",
+   "surprise"
+  ],
+  "c": 0,
+  "zh": "參觀農場後她的意見改變了。"
+ },
+ {
+  "w": "opinion",
+  "stem": "The teacher asked for an honest ＿＿ from each row.",
+  "o": [
+   "opinion",
+   "custom",
+   "interest",
+   "surprise"
+  ],
+  "c": 0,
+  "zh": "老師請每一排給一個誠實的意見。"
+ },
+ {
+  "w": "opinion",
+  "stem": "Every ＿＿ was written on the board.",
+  "o": [
+   "opinion",
+   "custom",
+   "interest",
+   "surprise"
+  ],
+  "c": 0,
+  "zh": "每個意見都寫在黑板上。"
+ },
+ {
+  "w": "opportunity",
+  "stem": "This trip is a rare ＿＿ for her.",
+  "o": [
+   "opportunity",
+   "scientist",
+   "invention",
+   "volunteer"
+  ],
+  "c": 0,
+  "zh": "這趟旅行對她是難得的機會。"
+ },
+ {
+  "w": "opportunity",
+  "stem": "He missed the ＿＿ by one single day.",
+  "o": [
+   "opportunity",
+   "scientist",
+   "invention",
+   "volunteer"
+  ],
+  "c": 0,
+  "zh": "他只差一天就錯過那個機會。"
+ },
+ {
+  "w": "opportunity",
+  "stem": "Free classes give every child an ＿＿.",
+  "o": [
+   "opportunity",
+   "scientist",
+   "invention",
+   "volunteer"
+  ],
+  "c": 0,
+  "zh": "免費課程給每個孩子一個機會。"
+ },
+ {
+  "w": "ordinary",
+  "stem": "It was an ＿＿ Tuesday until the storm came.",
+  "o": [
+   "ordinary",
+   "salty",
+   "creative",
+   "difficult"
+  ],
+  "c": 0,
+  "zh": "暴風來之前那只是個普通的星期二。"
+ },
+ {
+  "w": "ordinary",
+  "stem": "She turned ＿＿ cloth into something lovely.",
+  "o": [
+   "ordinary",
+   "salty",
+   "creative",
+   "difficult"
+  ],
+  "c": 0,
+  "zh": "她把普通的布做成漂亮的東西。"
+ },
+ {
+  "w": "ordinary",
+  "stem": "An ＿＿ pencil works better than a pen here.",
+  "o": [
+   "ordinary",
+   "salty",
+   "creative",
+   "difficult"
+  ],
+  "c": 0,
+  "zh": "這裡普通鉛筆比鋼筆好用。"
+ },
+ {
+  "w": "outside",
+  "stem": "The children waited ＿＿ until the bell rang.",
+  "o": [
+   "outside",
+   "downtown",
+   "especially",
+   "exactly"
+  ],
+  "c": 0,
+  "zh": "孩子們在外面等到鐘響。"
+ },
+ {
+  "w": "outside",
+  "stem": "It is colder ＿＿ than the radio said.",
+  "o": [
+   "outside",
+   "downtown",
+   "especially",
+   "exactly"
+  ],
+  "c": 0,
+  "zh": "外面比收音機說的更冷。"
+ },
+ {
+  "w": "outside",
+  "stem": "He parked just ＿＿ the narrow gate.",
+  "o": [
+   "outside",
+   "downtown",
+   "especially",
+   "exactly"
+  ],
+  "c": 0,
+  "zh": "他就停在窄門外面。"
+ },
+ {
+  "w": "owner",
+  "stem": "The ＿＿ of the lost dog put up signs.",
+  "o": [
+   "owner",
+   "award",
+   "injury",
+   "thousand"
+  ],
+  "c": 0,
+  "zh": "走失狗的主人貼了告示。"
+ },
+ {
+  "w": "owner",
+  "stem": "She became the ＿＿ of the bakery last spring.",
+  "o": [
+   "owner",
+   "award",
+   "injury",
+   "thousand"
+  ],
+  "c": 0,
+  "zh": "她去年春天成為那家麵包店的老闆。"
+ },
+ {
+  "w": "owner",
+  "stem": "Every ＿＿ must clean up after their pet.",
+  "o": [
+   "owner",
+   "award",
+   "injury",
+   "thousand"
+  ],
+  "c": 0,
+  "zh": "每位主人都必須清理寵物的排泄物。"
+ },
+ {
+  "w": "pain",
+  "stem": "The ＿＿ in his shoulder woke him up.",
+  "o": [
+   "pain",
+   "throat",
+   "flood",
+   "effort"
+  ],
+  "c": 0,
+  "zh": "他肩膀的疼痛把他叫醒。"
+ },
+ {
+  "w": "pain",
+  "stem": "She felt no ＿＿ until the next morning.",
+  "o": [
+   "pain",
+   "throat",
+   "flood",
+   "effort"
+  ],
+  "c": 0,
+  "zh": "她直到隔天早上才覺得痛。"
+ },
+ {
+  "w": "pain",
+  "stem": "A warm towel eased the ＿＿ a little.",
+  "o": [
+   "pain",
+   "throat",
+   "flood",
+   "effort"
+  ],
+  "c": 0,
+  "zh": "熱毛巾稍微緩解了疼痛。"
+ },
+ {
+  "w": "parking",
+  "stem": "＿＿ is free after seven in the evening.",
+  "o": [
+   "parking",
+   "ability",
+   "manager",
+   "pumpkin"
+  ],
+  "c": 0,
+  "zh": "晚上七點後停車免費。"
+ },
+ {
+  "w": "parking",
+  "stem": "The ＿＿ lot behind the market is full.",
+  "o": [
+   "parking",
+   "ability",
+   "manager",
+   "pumpkin"
+  ],
+  "c": 0,
+  "zh": "市場後面的停車場滿了。"
+ },
+ {
+  "w": "parking",
+  "stem": "He found ＿＿ two streets away.",
+  "o": [
+   "parking",
+   "ability",
+   "manager",
+   "pumpkin"
+  ],
+  "c": 0,
+  "zh": "他在兩條街外找到停車位。"
+ },
+ {
+  "w": "partner",
+  "stem": "Choose a ＿＿ before you start the task.",
+  "o": [
+   "partner",
+   "quarrel",
+   "scenery",
+   "pair"
+  ],
+  "c": 0,
+  "zh": "開始做之前先選一位夥伴。"
+ },
+ {
+  "w": "partner",
+  "stem": "Her ＿＿ did most of the measuring.",
+  "o": [
+   "partner",
+   "quarrel",
+   "scenery",
+   "pair"
+  ],
+  "c": 0,
+  "zh": "大部分的測量是她的夥伴做的。"
+ },
+ {
+  "w": "partner",
+  "stem": "He works better with a quiet ＿＿.",
+  "o": [
+   "partner",
+   "quarrel",
+   "scenery",
+   "pair"
+  ],
+  "c": 0,
+  "zh": "他和安靜的夥伴合作比較好。"
+ },
+ {
+  "w": "passenger",
+  "stem": "Every ＿＿ must show a ticket.",
+  "o": [
+   "passenger",
+   "crosswalk",
+   "safety",
+   "belief"
+  ],
+  "c": 0,
+  "zh": "每位乘客都必須出示車票。"
+ },
+ {
+  "w": "passenger",
+  "stem": "One ＿＿ left an umbrella on the seat.",
+  "o": [
+   "passenger",
+   "crosswalk",
+   "safety",
+   "belief"
+  ],
+  "c": 0,
+  "zh": "一位乘客把傘留在座位上。"
+ },
+ {
+  "w": "passenger",
+  "stem": "The last ＿＿ got off at the terminal.",
+  "o": [
+   "passenger",
+   "crosswalk",
+   "safety",
+   "belief"
+  ],
+  "c": 0,
+  "zh": "最後一位乘客在終點站下車。"
+ },
+ {
+  "w": "passport",
+  "stem": "His ＿＿ expires in three months.",
+  "o": [
+   "passport",
+   "relationship",
+   "uniform",
+   "mosquito"
+  ],
+  "c": 0,
+  "zh": "他的護照三個月後到期。"
+ },
+ {
+  "w": "passport",
+  "stem": "She keeps her ＿＿ in a small zip bag.",
+  "o": [
+   "passport",
+   "relationship",
+   "uniform",
+   "mosquito"
+  ],
+  "c": 0,
+  "zh": "她把護照放在一個小拉鍊袋裡。"
+ },
+ {
+  "w": "passport",
+  "stem": "The clerk checked every ＿＿ carefully.",
+  "o": [
+   "passport",
+   "relationship",
+   "uniform",
+   "mosquito"
+  ],
+  "c": 0,
+  "zh": "那位人員仔細檢查每本護照。"
+ },
+ {
+  "w": "patience",
+  "stem": "Teaching small children takes real ＿＿.",
+  "o": [
+   "patience",
+   "difference",
+   "century",
+   "environment"
+  ],
+  "c": 0,
+  "zh": "教小小孩需要真正的耐心。"
+ },
+ {
+  "w": "patience",
+  "stem": "His ＿＿ ran out after the third delay.",
+  "o": [
+   "patience",
+   "difference",
+   "century",
+   "environment"
+  ],
+  "c": 0,
+  "zh": "第三次延誤後他的耐心用完了。"
+ },
+ {
+  "w": "patience",
+  "stem": "＿＿ matters more than speed in this work.",
+  "o": [
+   "patience",
+   "difference",
+   "century",
+   "environment"
+  ],
+  "c": 0,
+  "zh": "這份工作耐心比速度重要。"
+ },
+ {
+  "w": "peace",
+  "stem": "The village has known ＿＿ for fifty years.",
+  "o": [
+   "peace",
+   "typhoon",
+   "christmas",
+   "notice"
+  ],
+  "c": 0,
+  "zh": "那個村子享有五十年的和平。"
+ },
+ {
+  "w": "peace",
+  "stem": "She found ＿＿ in the quiet early morning.",
+  "o": [
+   "peace",
+   "typhoon",
+   "christmas",
+   "notice"
+  ],
+  "c": 0,
+  "zh": "她在安靜的清晨找到平靜。"
+ },
+ {
+  "w": "peace",
+  "stem": "Both sides finally agreed on ＿＿.",
+  "o": [
+   "peace",
+   "typhoon",
+   "christmas",
+   "notice"
+  ],
+  "c": 0,
+  "zh": "雙方終於同意和平。"
+ },
+ {
+  "w": "pencil",
+  "stem": "His ＿＿ broke in the middle of the test.",
+  "o": [
+   "pencil",
+   "doorbell",
+   "reward",
+   "trick"
+  ],
+  "c": 0,
+  "zh": "他的鉛筆在考試中斷了。"
+ },
+ {
+  "w": "pencil",
+  "stem": "She sharpened every ＿＿ in the box.",
+  "o": [
+   "pencil",
+   "doorbell",
+   "reward",
+   "trick"
+  ],
+  "c": 0,
+  "zh": "她把盒子裡每支鉛筆都削了。"
+ },
+ {
+  "w": "pencil",
+  "stem": "A short ＿＿ is still better than none.",
+  "o": [
+   "pencil",
+   "doorbell",
+   "reward",
+   "trick"
+  ],
+  "c": 0,
+  "zh": "短鉛筆還是比沒有好。"
+ },
+ {
+  "w": "perfect",
+  "stem": "The weather was ＿＿ for a long walk.",
+  "o": [
+   "perfect",
+   "solar",
+   "rainy",
+   "weak"
+  ],
+  "c": 0,
+  "zh": "那天天氣很適合長途散步。"
+ },
+ {
+  "w": "perfect",
+  "stem": "Nobody expects a ＿＿ first attempt.",
+  "o": [
+   "perfect",
+   "solar",
+   "rainy",
+   "weak"
+  ],
+  "c": 0,
+  "zh": "沒有人期待第一次就完美。"
+ },
+ {
+  "w": "perfect",
+  "stem": "She drew a ＿＿ circle on the board.",
+  "o": [
+   "perfect",
+   "solar",
+   "rainy",
+   "weak"
+  ],
+  "c": 0,
+  "zh": "她在黑板上畫了一個完美的圓。"
+ },
+ {
+  "w": "photo",
+  "stem": "The old ＿＿ had faded to pale brown.",
+  "o": [
+   "photo",
+   "damage",
+   "memory",
+   "pressure"
+  ],
+  "c": 0,
+  "zh": "那張舊照片褪成淡褐色。"
+ },
+ {
+  "w": "photo",
+  "stem": "He took one ＿＿ and put the camera away.",
+  "o": [
+   "photo",
+   "damage",
+   "memory",
+   "pressure"
+  ],
+  "c": 0,
+  "zh": "他拍了一張照片就把相機收起來。"
+ },
+ {
+  "w": "photo",
+  "stem": "Her ＿＿ appeared in the school paper.",
+  "o": [
+   "photo",
+   "damage",
+   "memory",
+   "pressure"
+  ],
+  "c": 0,
+  "zh": "她的照片出現在校刊上。"
+ },
+ {
+  "w": "physical",
+  "stem": "The job needs ＿＿ strength, not speed.",
+  "o": [
+   "physical",
+   "thankful",
+   "snowy",
+   "anxious"
+  ],
+  "c": 0,
+  "zh": "那份工作需要體力，不是速度。"
+ },
+ {
+  "w": "physical",
+  "stem": "He had a full ＿＿ check before the trip.",
+  "o": [
+   "physical",
+   "thankful",
+   "snowy",
+   "anxious"
+  ],
+  "c": 0,
+  "zh": "他出發前做了全身健康檢查。"
+ },
+ {
+  "w": "physical",
+  "stem": "＿＿ work tires him less than sitting still.",
+  "o": [
+   "physical",
+   "thankful",
+   "snowy",
+   "anxious"
+  ],
+  "c": 0,
+  "zh": "體力工作讓他比坐著不動還不累。"
+ },
+ {
+  "w": "piano",
+  "stem": "The old ＿＿ needs tuning again.",
+  "o": [
+   "piano",
+   "assignment",
+   "subway",
+   "vegetable"
+  ],
+  "c": 0,
+  "zh": "那台舊鋼琴又需要調音了。"
+ },
+ {
+  "w": "piano",
+  "stem": "She practiced the ＿＿ for an hour.",
+  "o": [
+   "piano",
+   "assignment",
+   "subway",
+   "vegetable"
+  ],
+  "c": 0,
+  "zh": "她練鋼琴一小時。"
+ },
+ {
+  "w": "piano",
+  "stem": "Two men carried the ＿＿ up the stairs.",
+  "o": [
+   "piano",
+   "assignment",
+   "subway",
+   "vegetable"
+  ],
+  "c": 0,
+  "zh": "兩個人把鋼琴搬上樓。"
+ },
+ {
+  "w": "picnic",
+  "stem": "Rain moved the ＿＿ into the garage.",
+  "o": [
+   "picnic",
+   "technology",
+   "honor",
+   "career"
+  ],
+  "c": 0,
+  "zh": "下雨讓野餐改到車庫。"
+ },
+ {
+  "w": "picnic",
+  "stem": "They packed cold noodles for the ＿＿.",
+  "o": [
+   "picnic",
+   "technology",
+   "honor",
+   "career"
+  ],
+  "c": 0,
+  "zh": "他們為野餐帶了涼麵。"
+ },
+ {
+  "w": "picnic",
+  "stem": "The class ＿＿ happens every June.",
+  "o": [
+   "picnic",
+   "technology",
+   "honor",
+   "career"
+  ],
+  "c": 0,
+  "zh": "班上的野餐每年六月舉行。"
+ },
+ {
+  "w": "pilot",
+  "stem": "The ＿＿ landed smoothly in strong wind.",
+  "o": [
+   "pilot",
+   "chore",
+   "climate",
+   "victory"
+  ],
+  "c": 0,
+  "zh": "飛行員在強風中平穩降落。"
+ },
+ {
+  "w": "pilot",
+  "stem": "She wanted to be a ＿＿ since she was six.",
+  "o": [
+   "pilot",
+   "chore",
+   "climate",
+   "victory"
+  ],
+  "c": 0,
+  "zh": "她六歲就想當飛行員。"
+ },
+ {
+  "w": "pilot",
+  "stem": "One ＿＿ flies this route every Tuesday.",
+  "o": [
+   "pilot",
+   "chore",
+   "climate",
+   "victory"
+  ],
+  "c": 0,
+  "zh": "一位飛行員每星期二飛這條航線。"
+ },
+ {
+  "w": "planet",
+  "stem": "This ＿＿ has two small moons.",
+  "o": [
+   "planet",
+   "opportunity",
+   "strawberry",
+   "fan"
+  ],
+  "c": 0,
+  "zh": "這顆行星有兩個小月亮。"
+ },
+ {
+  "w": "planet",
+  "stem": "He can name every ＿＿ in order.",
+  "o": [
+   "planet",
+   "opportunity",
+   "strawberry",
+   "fan"
+  ],
+  "c": 0,
+  "zh": "他能依序說出每顆行星。"
+ },
+ {
+  "w": "planet",
+  "stem": "Our ＿＿ is warming faster than expected.",
+  "o": [
+   "planet",
+   "opportunity",
+   "strawberry",
+   "fan"
+  ],
+  "c": 0,
+  "zh": "我們的行星暖化得比預期快。"
+ },
+ {
+  "w": "plastic",
+  "stem": "The ＿＿ bottle cracked in the cold.",
+  "o": [
+   "plastic",
+   "noisy",
+   "weekday",
+   "treat"
+  ],
+  "c": 0,
+  "zh": "那個塑膠瓶在低溫下裂了。"
+ },
+ {
+  "w": "plastic",
+  "stem": "She avoids ＿＿ bags at the market.",
+  "o": [
+   "plastic",
+   "noisy",
+   "weekday",
+   "treat"
+  ],
+  "c": 0,
+  "zh": "她在市場避免用塑膠袋。"
+ },
+ {
+  "w": "plastic",
+  "stem": "This chair is ＿＿ but very strong.",
+  "o": [
+   "plastic",
+   "noisy",
+   "weekday",
+   "treat"
+  ],
+  "c": 0,
+  "zh": "這張椅子是塑膠的但很牢。"
  }
 ]
