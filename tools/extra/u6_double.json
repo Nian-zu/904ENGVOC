@@ -4198,5 +4198,845 @@
   "zh": "所有禮物她都包好了。",
   "why": "already 配 has → has＋p.p.。",
   "trap": "wrapped 也要雙寫 p。"
+ },
+ {
+  "v": "attack",
+  "stem": "The hikers ＿＿ by a swarm of bees last summer.",
+  "o": [
+   "were attacked",
+   "are attacking",
+   "has attacked",
+   "will attack"
+  ],
+  "c": 0,
+  "zh": "那些健行者去年夏天被一群蜜蜂攻擊。",
+  "why": "健行者是複數而且是「被」攻擊，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "attack",
+  "stem": "Look out! That large dog ＿＿ the mail carrier.",
+  "o": [
+   "is attacking",
+   "was attacking",
+   "is attacked",
+   "has attacked"
+  ],
+  "c": 0,
+  "zh": "小心！那隻大狗正在攻擊郵差。",
+  "why": "Look out! 表示現在正在發生，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "attack",
+  "stem": "Our tomato plants ＿＿ by insects every single summer.",
+  "o": [
+   "are attacking",
+   "were attacking",
+   "are attacked",
+   "have attacked"
+  ],
+  "c": 2,
+  "zh": "我們的番茄每年夏天都被蟲攻擊。",
+  "why": "every summer 是現在的習慣，植物是被攻擊，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "attack",
+  "stem": "If you go closer, the goose ＿＿ you.",
+  "o": [
+   "were attacked",
+   "are attacking",
+   "has attacked",
+   "will attack"
+  ],
+  "c": 3,
+  "zh": "如果你再靠近，那隻鵝會攻擊你。",
+  "why": "If 子句用現在式，主句用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "elect",
+  "stem": "She ＿＿ class leader by her classmates last week.",
+  "o": [
+   "was elected",
+   "is electing",
+   "have elected",
+   "will elect"
+  ],
+  "c": 0,
+  "zh": "她上週被同學選為班長。",
+  "why": "她是單數而且是「被」選，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "elect",
+  "stem": "The students ＿＿ a new captain right now.",
+  "o": [
+   "are electing",
+   "were electing",
+   "are elected",
+   "have elected"
+  ],
+  "c": 0,
+  "zh": "學生現在正在選新隊長。",
+  "why": "right now 表示正在進行，主詞複數用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "elect",
+  "stem": "Two new members ＿＿ already by the whole club.",
+  "o": [
+   "were elected",
+   "are electing",
+   "has elected",
+   "will elect"
+  ],
+  "c": 0,
+  "zh": "兩位新成員已經被全社選出。",
+  "why": "兩位是複數、是被選，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "elect",
+  "stem": "Next month the school ＿＿ its student council.",
+  "o": [
+   "were elected",
+   "are electing",
+   "has elected",
+   "will elect"
+  ],
+  "c": 3,
+  "zh": "下個月學校會選學生會。",
+  "why": "Next month 是未來，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "employ",
+  "stem": "Her uncle ＿＿ by that bakery for ten years.",
+  "o": [
+   "is employing",
+   "was employing",
+   "is employed",
+   "has employed"
+  ],
+  "c": 3,
+  "zh": "她叔叔在那家麵包店雇人十年了。",
+  "why": "for ten years 配完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "employ",
+  "stem": "That small factory ＿＿ thirty workers at the moment.",
+  "o": [
+   "is employing",
+   "was employing",
+   "is employed",
+   "has employed"
+  ],
+  "c": 0,
+  "zh": "那間小工廠目前雇用三十名工人。",
+  "why": "at the moment 表示現在，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "employ",
+  "stem": "Hundreds of people ＿＿ by the new hotel last year.",
+  "o": [
+   "were employed",
+   "are employing",
+   "has employed",
+   "will employ"
+  ],
+  "c": 0,
+  "zh": "去年有數百人被那間新飯店雇用。",
+  "why": "數百人是複數、是被雇用，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "employ",
+  "stem": "The company ＿＿ more students during the summer.",
+  "o": [
+   "were employed",
+   "are employing",
+   "has employed",
+   "will employ"
+  ],
+  "c": 3,
+  "zh": "那間公司暑假會雇用更多學生。",
+  "why": "描述還沒發生的事，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "erase",
+  "stem": "The whole board ＿＿ by the last student every day.",
+  "o": [
+   "is erasing",
+   "was erasing",
+   "is erased",
+   "has erased"
+  ],
+  "c": 2,
+  "zh": "黑板每天由最後一個學生擦掉。",
+  "why": "every day 配現在式，黑板是被擦，用 is＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "erase",
+  "stem": "Wait! The teacher ＿＿ the important notes.",
+  "o": [
+   "is erasing",
+   "was erasing",
+   "is erased",
+   "has erased"
+  ],
+  "c": 0,
+  "zh": "等一下！老師正在擦掉重要的筆記。",
+  "why": "Wait! 表示正在發生，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "erase",
+  "stem": "All my files ＿＿ when the computer crashed.",
+  "o": [
+   "were erased",
+   "are erasing",
+   "has erased",
+   "will erase"
+  ],
+  "c": 0,
+  "zh": "電腦當機時我所有檔案都被刪掉。",
+  "why": "All my files 是複數、是被刪，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "erase",
+  "stem": "Do not worry, I ＿＿ the mark for you.",
+  "o": [
+   "were erased",
+   "are erasing",
+   "has erased",
+   "will erase"
+  ],
+  "c": 3,
+  "zh": "別擔心，我會幫你把痕跡擦掉。",
+  "why": "表示願意去做的未來，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "exchange",
+  "stem": "The two teams ＿＿ shirts after the friendly match.",
+  "o": [
+   "are exchanging",
+   "were exchanging",
+   "are exchanged",
+   "have exchanged"
+  ],
+  "c": 3,
+  "zh": "兩隊在友誼賽後交換了球衣。",
+  "why": "兩隊是複數，現在完成式用 have＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "exchange",
+  "stem": "Look, the children ＿＿ their lunch boxes again.",
+  "o": [
+   "are exchanging",
+   "were exchanging",
+   "are exchanged",
+   "have exchanged"
+  ],
+  "c": 0,
+  "zh": "看，孩子們又在交換便當了。",
+  "why": "Look 表示正在發生，主詞複數用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "exchange",
+  "stem": "Gifts ＿＿ at that festival every December.",
+  "o": [
+   "are exchanging",
+   "were exchanging",
+   "are exchanged",
+   "have exchanged"
+  ],
+  "c": 2,
+  "zh": "那個節慶每年十二月都會交換禮物。",
+  "why": "every December 配現在式，禮物是被交換，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "exchange",
+  "stem": "Tomorrow we ＿＿ these broken parts at the shop.",
+  "o": [
+   "were exchanged",
+   "are exchanging",
+   "has exchanged",
+   "will exchange"
+  ],
+  "c": 3,
+  "zh": "明天我們會去店裡換掉這些壞零件。",
+  "why": "Tomorrow 是未來，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "explore",
+  "stem": "That deep cave ＿＿ by scientists two years ago.",
+  "o": [
+   "was explored",
+   "is exploring",
+   "have explored",
+   "will explore"
+  ],
+  "c": 0,
+  "zh": "那個深洞兩年前被科學家探查過。",
+  "why": "洞穴是單數、是被探查，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "explore",
+  "stem": "Right now the class ＿＿ the old part of town.",
+  "o": [
+   "is exploring",
+   "was exploring",
+   "is explored",
+   "has explored"
+  ],
+  "c": 0,
+  "zh": "班上現在正在探索舊城區。",
+  "why": "Right now 表示正在進行，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "explore",
+  "stem": "The brothers ＿＿ every trail on this mountain.",
+  "o": [
+   "are exploring",
+   "were exploring",
+   "are explored",
+   "have explored"
+  ],
+  "c": 3,
+  "zh": "那對兄弟探索過這座山上每一條步道。",
+  "why": "兄弟是複數，現在完成式用 have＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "explore",
+  "stem": "Next week the group ＿＿ the river by boat.",
+  "o": [
+   "were explored",
+   "are exploring",
+   "has explored",
+   "will explore"
+  ],
+  "c": 3,
+  "zh": "下週那群人會坐船探索那條河。",
+  "why": "Next week 是未來，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "force",
+  "stem": "The players ＿＿ to stop because of the thunder.",
+  "o": [
+   "were forced",
+   "are forcing",
+   "has forced",
+   "will force"
+  ],
+  "c": 0,
+  "zh": "球員因為雷聲被迫停下來。",
+  "why": "球員是複數、是被迫，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "force",
+  "stem": "The strong wind ＿＿ the door open right now.",
+  "o": [
+   "is forcing",
+   "was forcing",
+   "is forced",
+   "has forced"
+  ],
+  "c": 0,
+  "zh": "強風現在正把門推開。",
+  "why": "right now 表示正在發生，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "force",
+  "stem": "Nobody ＿＿ you to join the singing contest.",
+  "o": [
+   "is forcing",
+   "was forcing",
+   "is forced",
+   "has forced"
+  ],
+  "c": 3,
+  "zh": "沒有人逼你參加歌唱比賽。",
+  "why": "Nobody 當單數，現在完成式用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "force",
+  "stem": "If it rains, the referee ＿＿ us to stop early.",
+  "o": [
+   "were forced",
+   "are forcing",
+   "has forced",
+   "will force"
+  ],
+  "c": 3,
+  "zh": "如果下雨，裁判會迫使我們提早結束。",
+  "why": "If 子句用現在式，主句的未來用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "frighten",
+  "stem": "The little girl ＿＿ by the sudden loud noise.",
+  "o": [
+   "was frightened",
+   "is frightening",
+   "have frightened",
+   "will frighten"
+  ],
+  "c": 0,
+  "zh": "那個小女孩被突然的大聲響嚇到。",
+  "why": "女孩是單數、是被嚇，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "frighten",
+  "stem": "Stop it! You ＿＿ the baby with that mask.",
+  "o": [
+   "are frightening",
+   "were frightening",
+   "are frightened",
+   "have frightened"
+  ],
+  "c": 0,
+  "zh": "別這樣！你用那個面具在嚇寶寶。",
+  "why": "Stop it! 表示正在發生，you 配 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "frighten",
+  "stem": "Those stray dogs ＿＿ many children this month.",
+  "o": [
+   "are frightening",
+   "were frightening",
+   "are frightened",
+   "have frightened"
+  ],
+  "c": 3,
+  "zh": "那些流浪狗這個月嚇到很多小孩。",
+  "why": "狗是複數，this month 配現在完成式 have＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "frighten",
+  "stem": "The old horses ＿＿ by fireworks every New Year.",
+  "o": [
+   "are frightening",
+   "were frightening",
+   "are frightened",
+   "have frightened"
+  ],
+  "c": 2,
+  "zh": "那些老馬每年新年都被煙火嚇到。",
+  "why": "every New Year 配現在式，馬是被嚇，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "gain",
+  "stem": "Our team ＿＿ three points since the game started.",
+  "o": [
+   "is gaining",
+   "was gaining",
+   "is gained",
+   "has gained"
+  ],
+  "c": 3,
+  "zh": "比賽開始後我們隊得了三分。",
+  "why": "since 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "gain",
+  "stem": "Listen, the runner ＿＿ speed on the last lap.",
+  "o": [
+   "is gaining",
+   "was gaining",
+   "is gained",
+   "has gained"
+  ],
+  "c": 0,
+  "zh": "聽，那位跑者在最後一圈正在加速。",
+  "why": "Listen 表示正在發生，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "gain",
+  "stem": "The two sisters ＿＿ a lot of confidence this year.",
+  "o": [
+   "are gaining",
+   "were gaining",
+   "are gained",
+   "have gained"
+  ],
+  "c": 3,
+  "zh": "那兩個姊妹今年獲得很多自信。",
+  "why": "兩個姊妹是複數，用 have＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "gain",
+  "stem": "After the training, you ＿＿ much more strength.",
+  "o": [
+   "were gained",
+   "are gaining",
+   "has gained",
+   "will gain"
+  ],
+  "c": 3,
+  "zh": "訓練之後你會獲得更多力量。",
+  "why": "After the training 指未來，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "greet",
+  "stem": "Every new student ＿＿ warmly by the older ones.",
+  "o": [
+   "is greeting",
+   "was greeting",
+   "is greeted",
+   "has greeted"
+  ],
+  "c": 2,
+  "zh": "每個新生都被學長姐熱情招呼。",
+  "why": "Every 當單數、是被招呼，用 is＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "greet",
+  "stem": "Look over there, the host ＿＿ the guests.",
+  "o": [
+   "is greeting",
+   "was greeting",
+   "is greeted",
+   "has greeted"
+  ],
+  "c": 0,
+  "zh": "看那邊，主人正在招呼客人。",
+  "why": "Look over there 表示正在發生，用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "greet",
+  "stem": "The visitors ＿＿ at the gate by two teachers.",
+  "o": [
+   "were greeted",
+   "are greeting",
+   "has greeted",
+   "will greet"
+  ],
+  "c": 0,
+  "zh": "訪客在門口被兩位老師迎接。",
+  "why": "訪客是複數、是被迎接，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "greet",
+  "stem": "Tomorrow the mayor ＿＿ the runners at the finish.",
+  "o": [
+   "were greeted",
+   "are greeting",
+   "has greeted",
+   "will greet"
+  ],
+  "c": 3,
+  "zh": "明天市長會在終點迎接跑者。",
+  "why": "Tomorrow 是未來，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "harm",
+  "stem": "These tiny plastic bits ＿＿ sea animals every day.",
+  "o": [
+   "are harming",
+   "were harming",
+   "are harmed",
+   "have harmed"
+  ],
+  "c": 0,
+  "zh": "這些小塑膠碎片每天都在傷害海洋生物。",
+  "why": "描述正在持續發生的事，主詞複數用 are＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "harm",
+  "stem": "Three young birds ＿＿ by the oil in the water.",
+  "o": [
+   "were harmed",
+   "are harming",
+   "has harmed",
+   "will harm"
+  ],
+  "c": 0,
+  "zh": "三隻小鳥被水裡的油傷害。",
+  "why": "三隻是複數、是被傷害，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "harm",
+  "stem": "The dry weather ＿＿ our garden since April.",
+  "o": [
+   "is harming",
+   "was harming",
+   "is harmed",
+   "has harmed"
+  ],
+  "c": 3,
+  "zh": "從四月起乾燥的天氣就在傷害我們的花園。",
+  "why": "since April 配現在完成式，主詞單數用 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "harm",
+  "stem": "Too much sugar ＿＿ your teeth over time.",
+  "o": [
+   "were harmed",
+   "are harming",
+   "has harmed",
+   "will harm"
+  ],
+  "c": 3,
+  "zh": "太多糖長久下來會傷害你的牙齒。",
+  "why": "over time 指未來的結果，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "hunt",
+  "stem": "Wild rabbits ＿＿ by foxes in this forest.",
+  "o": [
+   "are hunting",
+   "were hunting",
+   "are hunted",
+   "have hunted"
+  ],
+  "c": 2,
+  "zh": "野兔在這片森林裡被狐狸獵捕。",
+  "why": "兔子是複數、是被獵捕，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "hunt",
+  "stem": "Be quiet, the cat ＿＿ something under the shed.",
+  "o": [
+   "is hunting",
+   "was hunting",
+   "is hunted",
+   "has hunted"
+  ],
+  "c": 0,
+  "zh": "安靜，那隻貓正在小屋下面獵捕什麼。",
+  "why": "Be quiet 表示正在發生，主詞單數用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "hunt",
+  "stem": "These big cats ＿＿ almost to extinction long ago.",
+  "o": [
+   "were hunted",
+   "are hunting",
+   "has hunted",
+   "will hunt"
+  ],
+  "c": 0,
+  "zh": "這些大型貓科動物很久以前被獵捕到幾乎滅絕。",
+  "why": "動物是複數、是被獵捕，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "hunt",
+  "stem": "Next winter the villagers ＿＿ in the far valley.",
+  "o": [
+   "were hunted",
+   "are hunting",
+   "has hunted",
+   "will hunt"
+  ],
+  "c": 3,
+  "zh": "明年冬天村民會去遠處的山谷打獵。",
+  "why": "Next winter 是未來，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "ignore",
+  "stem": "His warning ＿＿ by everyone at the meeting.",
+  "o": [
+   "was ignored",
+   "is ignoring",
+   "have ignored",
+   "will ignore"
+  ],
+  "c": 0,
+  "zh": "他的警告被會議上所有人忽略。",
+  "why": "警告是單數、是被忽略，用 was＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "ignore",
+  "stem": "Do not be rude, you ＿＿ your own cousin.",
+  "o": [
+   "are ignoring",
+   "were ignoring",
+   "are ignored",
+   "have ignored"
+  ],
+  "c": 0,
+  "zh": "不要沒禮貌，你在忽略自己的表哥。",
+  "why": "you 配 are＋V-ing，表示正在做。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "ignore",
+  "stem": "The two boys ＿＿ my messages for three days.",
+  "o": [
+   "are ignoring",
+   "were ignoring",
+   "are ignored",
+   "have ignored"
+  ],
+  "c": 3,
+  "zh": "那兩個男生已經三天不回我訊息。",
+  "why": "兩個男生是複數，for three days 配 have＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "ignore",
+  "stem": "Small problems ＿＿ until they become big ones.",
+  "o": [
+   "are ignoring",
+   "were ignoring",
+   "are ignored",
+   "have ignored"
+  ],
+  "c": 2,
+  "zh": "小問題常被忽略，直到變成大問題。",
+  "why": "描述一般情況，問題是被忽略，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "impress",
+  "stem": "The judges ＿＿ by her clear and calm speech.",
+  "o": [
+   "were impressed",
+   "are impressing",
+   "has impressed",
+   "will impress"
+  ],
+  "c": 0,
+  "zh": "評審被她清楚沉穩的演講打動。",
+  "why": "評審是複數、是被打動，用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "impress",
+  "stem": "Watch him, the young pianist ＿＿ the whole hall.",
+  "o": [
+   "is impressing",
+   "was impressing",
+   "is impressed",
+   "has impressed"
+  ],
+  "c": 0,
+  "zh": "看他，那位年輕鋼琴家正讓全場驚豔。",
+  "why": "Watch him 表示正在發生，用 is＋V-ing。",
+  "trap": "選 be＋V-ing 之前，先看 be 動詞是現在還是過去，也要看主詞是不是被動。"
+ },
+ {
+  "v": "impress",
+  "stem": "Her careful work ＿＿ every teacher this term.",
+  "o": [
+   "is impressing",
+   "was impressing",
+   "is impressed",
+   "has impressed"
+  ],
+  "c": 3,
+  "zh": "她細心的作業這學期讓每位老師印象深刻。",
+  "why": "主詞單數，this term 配 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "impress",
+  "stem": "Visitors ＿＿ by the clean streets of this town.",
+  "o": [
+   "are impressing",
+   "were impressing",
+   "are impressed",
+   "have impressed"
+  ],
+  "c": 2,
+  "zh": "訪客都對這個鎮乾淨的街道印象深刻。",
+  "why": "訪客是複數、是被打動，用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
+ },
+ {
+  "v": "injure",
+  "stem": "Two climbers ＿＿ badly in the storm last night.",
+  "o": [
+   "were injured",
+   "are injuring",
+   "has injured",
+   "will injure"
+  ],
+  "c": 0,
+  "zh": "兩位登山者昨晚在暴風中受重傷。",
+  "why": "兩位是複數、是受傷（被動），用 were＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "injure",
+  "stem": "Careful! That loose shelf ＿＿ someone soon.",
+  "o": [
+   "were injured",
+   "are injuring",
+   "has injured",
+   "will injure"
+  ],
+  "c": 3,
+  "zh": "小心！那個鬆掉的架子很快會傷到人。",
+  "why": "soon 指未來，用 will＋原形動詞。",
+  "trap": "未來式也有四種：will＋原形、will be＋V-ing、will be＋p.p.、will have＋p.p.。"
+ },
+ {
+  "v": "injure",
+  "stem": "The same player ＿＿ three times this season.",
+  "o": [
+   "is injuring",
+   "was injuring",
+   "is injured",
+   "has injured"
+  ],
+  "c": 3,
+  "zh": "同一位球員這一季受傷三次。",
+  "why": "主詞單數，this season 配 has＋p.p.。",
+  "trap": "主詞是單數還是複數，決定用 was／were、has／have，不能只看動詞形式。"
+ },
+ {
+  "v": "injure",
+  "stem": "Players ＿＿ in this sport almost every week.",
+  "o": [
+   "are injuring",
+   "were injuring",
+   "are injured",
+   "have injured"
+  ],
+  "c": 2,
+  "zh": "這項運動幾乎每週都有球員受傷。",
+  "why": "every week 配現在式，球員是受傷（被動），用 are＋p.p.。",
+  "trap": "每天、每年這種頻率詞配現在式；by 帶出動作者時要用被動。"
  }
 ]
