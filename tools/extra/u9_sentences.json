@@ -13174,5 +13174,869 @@
   ],
   "c": 0,
   "zh": "電話結束時她感到真正的放鬆。"
+ },
+ {
+  "w": "receipt",
+  "stem": "Keep the ＿＿ in case the lamp fails.",
+  "o": [
+   "receipt",
+   "luggage",
+   "pumpkin",
+   "delay"
+  ],
+  "c": 0,
+  "zh": "留著收據以防那盞燈壞掉。"
+ },
+ {
+  "w": "receipt",
+  "stem": "She found the ＿＿ folded in her pocket.",
+  "o": [
+   "receipt",
+   "luggage",
+   "pumpkin",
+   "delay"
+  ],
+  "c": 0,
+  "zh": "她發現收據折在口袋裡。"
+ },
+ {
+  "w": "receipt",
+  "stem": "The shop will not refund without a ＿＿.",
+  "o": [
+   "receipt",
+   "luggage",
+   "pumpkin",
+   "delay"
+  ],
+  "c": 0,
+  "zh": "沒有收據那家店不退款。"
+ },
+ {
+  "w": "recent",
+  "stem": "His ＿＿ work is much stronger than before.",
+  "o": [
+   "recent",
+   "rude",
+   "famous",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "他最近的作品比以前有力得多。"
+ },
+ {
+  "w": "recent",
+  "stem": "A ＿＿ storm damaged the old roof.",
+  "o": [
+   "recent",
+   "rude",
+   "famous",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "最近一場暴風損壞了舊屋頂。"
+ },
+ {
+  "w": "recent",
+  "stem": "She read three ＿＿ articles on the topic.",
+  "o": [
+   "recent",
+   "rude",
+   "famous",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "她讀了三篇關於那個主題的近期文章。"
+ },
+ {
+  "w": "regular",
+  "stem": "He keeps a ＿＿ bedtime even at weekends.",
+  "o": [
+   "regular",
+   "cheerful",
+   "sharp",
+   "cloudy"
+  ],
+  "c": 0,
+  "zh": "他連週末都維持規律的睡覺時間。"
+ },
+ {
+  "w": "regular",
+  "stem": "＿＿ practice matters more than long practice.",
+  "o": [
+   "regular",
+   "cheerful",
+   "sharp",
+   "cloudy"
+  ],
+  "c": 0,
+  "zh": "規律練習比長時間練習重要。"
+ },
+ {
+  "w": "regular",
+  "stem": "The bus runs on a ＿＿ twenty-minute gap.",
+  "o": [
+   "regular",
+   "cheerful",
+   "sharp",
+   "cloudy"
+  ],
+  "c": 0,
+  "zh": "公車以規律的二十分鐘間隔行駛。"
+ },
+ {
+  "w": "relationship",
+  "stem": "Their working ＿＿ improved after one talk.",
+  "o": [
+   "relationship",
+   "destination",
+   "headline",
+   "situation"
+  ],
+  "c": 0,
+  "zh": "談過一次之後他們的工作關係改善了。"
+ },
+ {
+  "w": "relationship",
+  "stem": "He studies the ＿＿ between sleep and marks.",
+  "o": [
+   "relationship",
+   "destination",
+   "headline",
+   "situation"
+  ],
+  "c": 0,
+  "zh": "他研究睡眠和成績之間的關係。"
+ },
+ {
+  "w": "relationship",
+  "stem": "A good ＿＿ needs time and honesty.",
+  "o": [
+   "relationship",
+   "destination",
+   "headline",
+   "situation"
+  ],
+  "c": 0,
+  "zh": "好的關係需要時間和誠實。"
+ },
+ {
+  "w": "relative",
+  "stem": "One ＿＿ travelled from the south for it.",
+  "o": [
+   "relative",
+   "stranger",
+   "notebook",
+   "media"
+  ],
+  "c": 0,
+  "zh": "一位親戚為此從南部趕來。"
+ },
+ {
+  "w": "relative",
+  "stem": "She has no ＿＿ living in this city.",
+  "o": [
+   "relative",
+   "stranger",
+   "notebook",
+   "media"
+  ],
+  "c": 0,
+  "zh": "她在這個城市沒有親戚。"
+ },
+ {
+  "w": "relative",
+  "stem": "Every ＿＿ brought one dish to share.",
+  "o": [
+   "relative",
+   "stranger",
+   "notebook",
+   "media"
+  ],
+  "c": 0,
+  "zh": "每位親戚都帶一道菜來分享。"
+ },
+ {
+  "w": "report card",
+  "stem": "His ＿＿ showed progress in every subject.",
+  "o": [
+   "report card",
+   "courage",
+   "tourist",
+   "wallet"
+  ],
+  "c": 0,
+  "zh": "他的成績單每一科都有進步。"
+ },
+ {
+  "w": "report card",
+  "stem": "She hid the ＿＿ under her mattress.",
+  "o": [
+   "report card",
+   "courage",
+   "tourist",
+   "wallet"
+  ],
+  "c": 0,
+  "zh": "她把成績單藏在床墊下。"
+ },
+ {
+  "w": "report card",
+  "stem": "The ＿＿ goes home at the end of term.",
+  "o": [
+   "report card",
+   "courage",
+   "tourist",
+   "wallet"
+  ],
+  "c": 0,
+  "zh": "成績單在學期末發回家。"
+ },
+ {
+  "w": "reporter",
+  "stem": "A young ＿＿ asked him three questions.",
+  "o": [
+   "reporter",
+   "volunteer",
+   "taxi",
+   "brush"
+  ],
+  "c": 0,
+  "zh": "一位年輕記者問了他三個問題。"
+ },
+ {
+  "w": "reporter",
+  "stem": "The ＿＿ wrote the story in one hour.",
+  "o": [
+   "reporter",
+   "volunteer",
+   "taxi",
+   "brush"
+  ],
+  "c": 0,
+  "zh": "那位記者一小時就寫完報導。"
+ },
+ {
+  "w": "reporter",
+  "stem": "She works as a ＿＿ for a small paper.",
+  "o": [
+   "reporter",
+   "volunteer",
+   "taxi",
+   "brush"
+  ],
+  "c": 0,
+  "zh": "她在一家小報社當記者。"
+ },
+ {
+  "w": "restaurant",
+  "stem": "The ＿＿ near the station closed last year.",
+  "o": [
+   "restaurant",
+   "scissors",
+   "society",
+   "interview"
+  ],
+  "c": 0,
+  "zh": "車站附近那家餐廳去年關了。"
+ },
+ {
+  "w": "restaurant",
+  "stem": "Every ＿＿ on that street serves noodles.",
+  "o": [
+   "restaurant",
+   "scissors",
+   "society",
+   "interview"
+  ],
+  "c": 0,
+  "zh": "那條街上每家餐廳都賣麵。"
+ },
+ {
+  "w": "restaurant",
+  "stem": "That small ＿＿ seats only twelve people.",
+  "o": [
+   "restaurant",
+   "scissors",
+   "society",
+   "interview"
+  ],
+  "c": 0,
+  "zh": "那家小餐廳只坐得下十二人。"
+ },
+ {
+  "w": "rice",
+  "stem": "She washed the ＿＿ three times before cooking.",
+  "o": [
+   "rice",
+   "reward",
+   "soup",
+   "feeling"
+  ],
+  "c": 0,
+  "zh": "她煮之前把米洗了三次。"
+ },
+ {
+  "w": "rice",
+  "stem": "A bowl of warm ＿＿ costs very little.",
+  "o": [
+   "rice",
+   "reward",
+   "soup",
+   "feeling"
+  ],
+  "c": 0,
+  "zh": "一碗熱米飯很便宜。"
+ },
+ {
+  "w": "rice",
+  "stem": "The ＿＿ fields turn gold in autumn.",
+  "o": [
+   "rice",
+   "reward",
+   "soup",
+   "feeling"
+  ],
+  "c": 0,
+  "zh": "稻田在秋天變成金色。"
+ },
+ {
+  "w": "risk",
+  "stem": "Climbing in the dark is a real ＿＿.",
+  "o": [
+   "risk",
+   "skill",
+   "belief",
+   "headache"
+  ],
+  "c": 0,
+  "zh": "黑暗中攀爬是真正的風險。"
+ },
+ {
+  "w": "risk",
+  "stem": "She took the ＿＿ and it paid off.",
+  "o": [
+   "risk",
+   "skill",
+   "belief",
+   "headache"
+  ],
+  "c": 0,
+  "zh": "她冒了那個風險，結果有回報。"
+ },
+ {
+  "w": "risk",
+  "stem": "There is little ＿＿ if you wear the belt.",
+  "o": [
+   "risk",
+   "skill",
+   "belief",
+   "headache"
+  ],
+  "c": 0,
+  "zh": "繫上安全帶風險就很小。"
+ },
+ {
+  "w": "road",
+  "stem": "The mountain ＿＿ narrows after the bridge.",
+  "o": [
+   "road",
+   "rumor",
+   "picnic",
+   "soldier"
+  ],
+  "c": 0,
+  "zh": "山路過了橋就變窄。"
+ },
+ {
+  "w": "road",
+  "stem": "They repaired the ＿＿ in only two days.",
+  "o": [
+   "road",
+   "rumor",
+   "picnic",
+   "soldier"
+  ],
+  "c": 0,
+  "zh": "他們只花兩天修好那條路。"
+ },
+ {
+  "w": "road",
+  "stem": "A tree fell across the whole ＿＿.",
+  "o": [
+   "road",
+   "rumor",
+   "picnic",
+   "soldier"
+  ],
+  "c": 0,
+  "zh": "一棵樹橫倒在整條路上。"
+ },
+ {
+  "w": "robot",
+  "stem": "The small ＿＿ cleans the floor at night.",
+  "o": [
+   "robot",
+   "disaster",
+   "generation",
+   "bowl"
+  ],
+  "c": 0,
+  "zh": "那台小機器人晚上掃地。"
+ },
+ {
+  "w": "robot",
+  "stem": "He built a ＿＿ from old parts.",
+  "o": [
+   "robot",
+   "disaster",
+   "generation",
+   "bowl"
+  ],
+  "c": 0,
+  "zh": "他用舊零件做了一個機器人。"
+ },
+ {
+  "w": "robot",
+  "stem": "A ＿＿ cannot taste the soup for you.",
+  "o": [
+   "robot",
+   "disaster",
+   "generation",
+   "bowl"
+  ],
+  "c": 0,
+  "zh": "機器人不能幫你試湯的味道。"
+ },
+ {
+  "w": "roof",
+  "stem": "Rain came through a hole in the ＿＿.",
+  "o": [
+   "roof",
+   "seafood",
+   "honor",
+   "favor"
+  ],
+  "c": 0,
+  "zh": "雨從屋頂的洞漏進來。"
+ },
+ {
+  "w": "roof",
+  "stem": "They grow vegetables on the flat ＿＿.",
+  "o": [
+   "roof",
+   "seafood",
+   "honor",
+   "favor"
+  ],
+  "c": 0,
+  "zh": "他們在平屋頂上種菜。"
+ },
+ {
+  "w": "roof",
+  "stem": "The wind lifted tiles off the ＿＿.",
+  "o": [
+   "roof",
+   "seafood",
+   "honor",
+   "favor"
+  ],
+  "c": 0,
+  "zh": "風把屋頂的瓦片吹掉。"
+ },
+ {
+  "w": "route",
+  "stem": "The driver took a longer ＿＿ to avoid traffic.",
+  "o": [
+   "route",
+   "failure",
+   "centimeter",
+   "vehicle"
+  ],
+  "c": 0,
+  "zh": "司機走較長的路線避開車潮。"
+ },
+ {
+  "w": "route",
+  "stem": "This ＿＿ passes three small villages.",
+  "o": [
+   "route",
+   "failure",
+   "centimeter",
+   "vehicle"
+  ],
+  "c": 0,
+  "zh": "這條路線經過三個小村莊。"
+ },
+ {
+  "w": "route",
+  "stem": "She marked the ＿＿ on the paper map.",
+  "o": [
+   "route",
+   "failure",
+   "centimeter",
+   "vehicle"
+  ],
+  "c": 0,
+  "zh": "她在紙地圖上標出路線。"
+ },
+ {
+  "w": "rumor",
+  "stem": "The ＿＿ about the new rule was false.",
+  "o": [
+   "rumor",
+   "coupon",
+   "assignment",
+   "budget"
+  ],
+  "c": 0,
+  "zh": "關於新規定的謠言是假的。"
+ },
+ {
+  "w": "rumor",
+  "stem": "One ＿＿ spread through the whole school.",
+  "o": [
+   "rumor",
+   "coupon",
+   "assignment",
+   "budget"
+  ],
+  "c": 0,
+  "zh": "一個謠言傳遍整個學校。"
+ },
+ {
+  "w": "rumor",
+  "stem": "She refused to repeat the ＿＿.",
+  "o": [
+   "rumor",
+   "coupon",
+   "assignment",
+   "budget"
+  ],
+  "c": 0,
+  "zh": "她拒絕重複那個謠言。"
+ },
+ {
+  "w": "safety",
+  "stem": "＿＿ comes before speed on this job.",
+  "o": [
+   "safety",
+   "custom",
+   "influence",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "這份工作安全比速度重要。"
+ },
+ {
+  "w": "safety",
+  "stem": "They checked the ＿＿ of the old ladder.",
+  "o": [
+   "safety",
+   "custom",
+   "influence",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "他們檢查了舊梯子的安全性。"
+ },
+ {
+  "w": "safety",
+  "stem": "The sign explains the ＿＿ rules clearly.",
+  "o": [
+   "safety",
+   "custom",
+   "influence",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "那個標誌清楚說明安全規則。"
+ },
+ {
+  "w": "salary",
+  "stem": "Her first ＿＿ went straight into savings.",
+  "o": [
+   "salary",
+   "temperature",
+   "method",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "她的第一份薪水直接存起來。"
+ },
+ {
+  "w": "salary",
+  "stem": "The ＿＿ is low but the hours are short.",
+  "o": [
+   "salary",
+   "temperature",
+   "method",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "薪水低但工時短。"
+ },
+ {
+  "w": "salary",
+  "stem": "He asked for a higher ＿＿ after a year.",
+  "o": [
+   "salary",
+   "temperature",
+   "method",
+   "comic"
+  ],
+  "c": 0,
+  "zh": "一年後他要求加薪。"
+ },
+ {
+  "w": "salty",
+  "stem": "The soup tasted too ＿＿ for the children.",
+  "o": [
+   "salty",
+   "dizzy",
+   "windy",
+   "bright"
+  ],
+  "c": 0,
+  "zh": "那碗湯對孩子來說太鹹。"
+ },
+ {
+  "w": "salty",
+  "stem": "Sea air leaves a ＿＿ taste on your lips.",
+  "o": [
+   "salty",
+   "dizzy",
+   "windy",
+   "bright"
+  ],
+  "c": 0,
+  "zh": "海風在嘴唇上留下鹹味。"
+ },
+ {
+  "w": "salty",
+  "stem": "She rinsed the ＿＿ beans in cold water.",
+  "o": [
+   "salty",
+   "dizzy",
+   "windy",
+   "bright"
+  ],
+  "c": 0,
+  "zh": "她用冷水沖洗鹹豆子。"
+ },
+ {
+  "w": "same",
+  "stem": "They wore the ＿＿ jacket by accident.",
+  "o": [
+   "same",
+   "terrified",
+   "tidy",
+   "major"
+  ],
+  "c": 0,
+  "zh": "他們不小心穿了同一款夾克。"
+ },
+ {
+  "w": "same",
+  "stem": "He asks the ＿＿ question every morning.",
+  "o": [
+   "same",
+   "terrified",
+   "tidy",
+   "major"
+  ],
+  "c": 0,
+  "zh": "他每天早上問同樣的問題。"
+ },
+ {
+  "w": "same",
+  "stem": "Two answers were exactly the ＿＿.",
+  "o": [
+   "same",
+   "terrified",
+   "tidy",
+   "major"
+  ],
+  "c": 0,
+  "zh": "兩個答案完全相同。"
+ },
+ {
+  "w": "sandwich",
+  "stem": "She wrapped the ＿＿ in waxed paper.",
+  "o": [
+   "sandwich",
+   "advantage",
+   "screen",
+   "pollution"
+  ],
+  "c": 0,
+  "zh": "她用蠟紙包三明治。"
+ },
+ {
+  "w": "sandwich",
+  "stem": "He ate half the ＿＿ and saved the rest.",
+  "o": [
+   "sandwich",
+   "advantage",
+   "screen",
+   "pollution"
+  ],
+  "c": 0,
+  "zh": "他吃了半個三明治剩下的留著。"
+ },
+ {
+  "w": "sandwich",
+  "stem": "The ＿＿ went soggy in his bag.",
+  "o": [
+   "sandwich",
+   "advantage",
+   "screen",
+   "pollution"
+  ],
+  "c": 0,
+  "zh": "三明治在他包裡變軟爛了。"
+ },
+ {
+  "w": "scenery",
+  "stem": "The ＿＿ changed completely after the tunnel.",
+  "o": [
+   "scenery",
+   "character",
+   "attack",
+   "lantern"
+  ],
+  "c": 0,
+  "zh": "過了隧道風景完全不同。"
+ },
+ {
+  "w": "scenery",
+  "stem": "She painted the ＿＿ from the train window.",
+  "o": [
+   "scenery",
+   "character",
+   "attack",
+   "lantern"
+  ],
+  "c": 0,
+  "zh": "她從火車窗畫風景。"
+ },
+ {
+  "w": "scenery",
+  "stem": "Low cloud hid the ＿＿ all morning.",
+  "o": [
+   "scenery",
+   "character",
+   "attack",
+   "lantern"
+  ],
+  "c": 0,
+  "zh": "低雲整個早上遮住風景。"
+ },
+ {
+  "w": "schedule",
+  "stem": "The new ＿＿ gives them one free period.",
+  "o": [
+   "schedule",
+   "tradition",
+   "mop",
+   "vacation"
+  ],
+  "c": 0,
+  "zh": "新的行程表讓他們有一節空堂。"
+ },
+ {
+  "w": "schedule",
+  "stem": "She wrote the whole ＿＿ on one card.",
+  "o": [
+   "schedule",
+   "tradition",
+   "mop",
+   "vacation"
+  ],
+  "c": 0,
+  "zh": "她把整個行程表寫在一張卡片上。"
+ },
+ {
+  "w": "schedule",
+  "stem": "Rain changed the ＿＿ for the whole week.",
+  "o": [
+   "schedule",
+   "tradition",
+   "mop",
+   "vacation"
+  ],
+  "c": 0,
+  "zh": "雨改變了整週的行程。"
+ },
+ {
+  "w": "science",
+  "stem": "He reads popular ＿＿ books for fun.",
+  "o": [
+   "science",
+   "garbage",
+   "solution",
+   "candle"
+  ],
+  "c": 0,
+  "zh": "他讀科普書當消遣。"
+ },
+ {
+  "w": "science",
+  "stem": "The ＿＿ room smells of vinegar.",
+  "o": [
+   "science",
+   "garbage",
+   "solution",
+   "candle"
+  ],
+  "c": 0,
+  "zh": "科學教室有醋的味道。"
+ },
+ {
+  "w": "science",
+  "stem": "＿＿ explains why the ice floats.",
+  "o": [
+   "science",
+   "garbage",
+   "solution",
+   "candle"
+  ],
+  "c": 0,
+  "zh": "科學解釋為什麼冰會浮。"
+ },
+ {
+  "w": "scientist",
+  "stem": "One ＿＿ studied the same pond for years.",
+  "o": [
+   "scientist",
+   "crosswalk",
+   "emotion",
+   "victory"
+  ],
+  "c": 0,
+  "zh": "一位科學家研究同一個池塘多年。"
+ },
+ {
+  "w": "scientist",
+  "stem": "A ＿＿ from the university answered our letter.",
+  "o": [
+   "scientist",
+   "crosswalk",
+   "emotion",
+   "victory"
+  ],
+  "c": 0,
+  "zh": "一位大學的科學家回了我們的信。"
+ },
+ {
+  "w": "scientist",
+  "stem": "She wants to be a ＿＿ like her aunt.",
+  "o": [
+   "scientist",
+   "crosswalk",
+   "emotion",
+   "victory"
+  ],
+  "c": 0,
+  "zh": "她想像姑姑一樣當科學家。"
  }
 ]
