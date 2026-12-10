@@ -9718,5 +9718,869 @@
   ],
   "c": 0,
   "zh": "違反那條法律會被重罰。"
+ },
+ {
+  "w": "lawyer",
+  "stem": "Her ＿＿ read the contract line by line.",
+  "o": [
+   "lawyer",
+   "citizen",
+   "soldier",
+   "artist"
+  ],
+  "c": 0,
+  "zh": "她的律師一行一行讀合約。"
+ },
+ {
+  "w": "lawyer",
+  "stem": "He trained as a ＿＿ before becoming a teacher.",
+  "o": [
+   "lawyer",
+   "citizen",
+   "soldier",
+   "artist"
+  ],
+  "c": 0,
+  "zh": "他當老師前受過律師訓練。"
+ },
+ {
+  "w": "lawyer",
+  "stem": "A free ＿＿ helped the family keep their home.",
+  "o": [
+   "lawyer",
+   "citizen",
+   "soldier",
+   "artist"
+  ],
+  "c": 0,
+  "zh": "一位免費律師幫那家人保住房子。"
+ },
+ {
+  "w": "least",
+  "stem": "This is the ＿＿ expensive bag in the shop.",
+  "o": [
+   "least",
+   "jealous",
+   "surprised",
+   "somewhere"
+  ],
+  "c": 0,
+  "zh": "這是店裡最便宜的包。"
+ },
+ {
+  "w": "least",
+  "stem": "He spent the ＿＿ time on the first question.",
+  "o": [
+   "least",
+   "jealous",
+   "surprised",
+   "somewhere"
+  ],
+  "c": 0,
+  "zh": "他在第一題花的時間最少。"
+ },
+ {
+  "w": "least",
+  "stem": "At ＿＿ three people saw the whole thing.",
+  "o": [
+   "least",
+   "jealous",
+   "surprised",
+   "somewhere"
+  ],
+  "c": 0,
+  "zh": "至少有三個人看到整件事。"
+ },
+ {
+  "w": "lecture",
+  "stem": "The ＿＿ lasted two hours without a break.",
+  "o": [
+   "lecture",
+   "scientist",
+   "vacation",
+   "snack"
+  ],
+  "c": 0,
+  "zh": "那場演講連續兩小時沒休息。"
+ },
+ {
+  "w": "lecture",
+  "stem": "She took careful notes during the ＿＿.",
+  "o": [
+   "lecture",
+   "scientist",
+   "vacation",
+   "snack"
+  ],
+  "c": 0,
+  "zh": "她在演講中仔細做筆記。"
+ },
+ {
+  "w": "lecture",
+  "stem": "One short ＿＿ changed how he studies.",
+  "o": [
+   "lecture",
+   "scientist",
+   "vacation",
+   "snack"
+  ],
+  "c": 0,
+  "zh": "一場短演講改變了他的讀書方式。"
+ },
+ {
+  "w": "lemon",
+  "stem": "She squeezed half a ＿＿ into the hot water.",
+  "o": [
+   "lemon",
+   "cough",
+   "throat",
+   "influence"
+  ],
+  "c": 0,
+  "zh": "她把半顆檸檬擠進熱水裡。"
+ },
+ {
+  "w": "lemon",
+  "stem": "The tea tasted better with a slice of ＿＿.",
+  "o": [
+   "lemon",
+   "cough",
+   "throat",
+   "influence"
+  ],
+  "c": 0,
+  "zh": "加一片檸檬茶更好喝。"
+ },
+ {
+  "w": "lemon",
+  "stem": "A ＿＿ tree grows beside their front door.",
+  "o": [
+   "lemon",
+   "cough",
+   "throat",
+   "influence"
+  ],
+  "c": 0,
+  "zh": "一棵檸檬樹長在他們家前門邊。"
+ },
+ {
+  "w": "lip",
+  "stem": "The cold wind cracked her lower ＿＿.",
+  "o": [
+   "lip",
+   "textbook",
+   "resource",
+   "ocean"
+  ],
+  "c": 0,
+  "zh": "冷風讓她的下唇乾裂。"
+ },
+ {
+  "w": "lip",
+  "stem": "He bit his ＿＿ and said nothing.",
+  "o": [
+   "lip",
+   "textbook",
+   "resource",
+   "ocean"
+  ],
+  "c": 0,
+  "zh": "他咬著嘴唇什麼也沒說。"
+ },
+ {
+  "w": "lip",
+  "stem": "She read the words without moving her ＿＿.",
+  "o": [
+   "lip",
+   "textbook",
+   "resource",
+   "ocean"
+  ],
+  "c": 0,
+  "zh": "她讀那些字時嘴唇沒有動。"
+ },
+ {
+  "w": "local",
+  "stem": "The ＿＿ market opens before sunrise.",
+  "o": [
+   "local",
+   "straight",
+   "living",
+   "wonderful"
+  ],
+  "c": 0,
+  "zh": "當地市場日出前就開。"
+ },
+ {
+  "w": "local",
+  "stem": "Every ＿＿ shop joined the clean-up day.",
+  "o": [
+   "local",
+   "straight",
+   "living",
+   "wonderful"
+  ],
+  "c": 0,
+  "zh": "每家當地商店都加入了清掃日。"
+ },
+ {
+  "w": "local",
+  "stem": "A ＿＿ guide showed us the hidden path.",
+  "o": [
+   "local",
+   "straight",
+   "living",
+   "wonderful"
+  ],
+  "c": 0,
+  "zh": "一位當地導遊帶我們走那條隱密小路。"
+ },
+ {
+  "w": "lonely",
+  "stem": "He felt ＿＿ during his first week abroad.",
+  "o": [
+   "lonely",
+   "basic",
+   "scared",
+   "thick"
+  ],
+  "c": 0,
+  "zh": "他在國外的第一週覺得寂寞。"
+ },
+ {
+  "w": "lonely",
+  "stem": "One ＿＿ house stood at the end of the road.",
+  "o": [
+   "lonely",
+   "basic",
+   "scared",
+   "thick"
+  ],
+  "c": 0,
+  "zh": "路的盡頭有一棟孤零零的房子。"
+ },
+ {
+  "w": "lonely",
+  "stem": "She calls her grandmother so she is less ＿＿.",
+  "o": [
+   "lonely",
+   "basic",
+   "scared",
+   "thick"
+  ],
+  "c": 0,
+  "zh": "她打電話給奶奶，讓她不那麼寂寞。"
+ },
+ {
+  "w": "luggage",
+  "stem": "Their ＿＿ arrived two days after they did.",
+  "o": [
+   "luggage",
+   "shopkeeper",
+   "accident",
+   "video"
+  ],
+  "c": 0,
+  "zh": "他們的行李比他們晚兩天到。"
+ },
+ {
+  "w": "luggage",
+  "stem": "She packed light ＿＿ for the short trip.",
+  "o": [
+   "luggage",
+   "shopkeeper",
+   "accident",
+   "video"
+  ],
+  "c": 0,
+  "zh": "短程旅行她只帶輕便的行李。"
+ },
+ {
+  "w": "luggage",
+  "stem": "He left his ＿＿ beside the ticket machine.",
+  "o": [
+   "luggage",
+   "shopkeeper",
+   "accident",
+   "video"
+  ],
+  "c": 0,
+  "zh": "他把行李放在售票機旁邊。"
+ },
+ {
+  "w": "magazine",
+  "stem": "The ＿＿ comes out on the first Monday.",
+  "o": [
+   "magazine",
+   "doorbell",
+   "honor",
+   "bowl"
+  ],
+  "c": 0,
+  "zh": "那本雜誌每個月第一個星期一出刊。"
+ },
+ {
+  "w": "magazine",
+  "stem": "She cut a picture from the old ＿＿.",
+  "o": [
+   "magazine",
+   "doorbell",
+   "honor",
+   "bowl"
+  ],
+  "c": 0,
+  "zh": "她從舊雜誌剪下一張圖。"
+ },
+ {
+  "w": "magazine",
+  "stem": "He reads one ＿＿ article every night.",
+  "o": [
+   "magazine",
+   "doorbell",
+   "honor",
+   "bowl"
+  ],
+  "c": 0,
+  "zh": "他每晚讀一篇雜誌文章。"
+ },
+ {
+  "w": "main",
+  "stem": "The ＿＿ reason was simply the cost.",
+  "o": [
+   "main",
+   "solar",
+   "likely",
+   "thirsty"
+  ],
+  "c": 0,
+  "zh": "主要原因就是費用。"
+ },
+ {
+  "w": "main",
+  "stem": "Rice is the ＿＿ crop in that valley.",
+  "o": [
+   "main",
+   "solar",
+   "likely",
+   "thirsty"
+  ],
+  "c": 0,
+  "zh": "稻米是那個山谷的主要作物。"
+ },
+ {
+  "w": "main",
+  "stem": "Follow the ＿＿ road until the bridge.",
+  "o": [
+   "main",
+   "solar",
+   "likely",
+   "thirsty"
+  ],
+  "c": 0,
+  "zh": "沿著主要道路走到橋。"
+ },
+ {
+  "w": "manager",
+  "stem": "The ＿＿ apologized and brought a fresh plate.",
+  "o": [
+   "manager",
+   "magic",
+   "difference",
+   "effort"
+  ],
+  "c": 0,
+  "zh": "經理道歉並端來一盤新的。"
+ },
+ {
+  "w": "manager",
+  "stem": "She was promoted to ＿＿ after three years.",
+  "o": [
+   "manager",
+   "magic",
+   "difference",
+   "effort"
+  ],
+  "c": 0,
+  "zh": "三年後她升為經理。"
+ },
+ {
+  "w": "manager",
+  "stem": "He asked the ＿＿ for one more week.",
+  "o": [
+   "manager",
+   "magic",
+   "difference",
+   "effort"
+  ],
+  "c": 0,
+  "zh": "他向經理多要一個星期。"
+ },
+ {
+  "w": "map",
+  "stem": "The old ＿＿ showed a road that no longer exists.",
+  "o": [
+   "map",
+   "talent",
+   "spirit",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "那張舊地圖上有一條已經不存在的路。"
+ },
+ {
+  "w": "map",
+  "stem": "She folded the ＿＿ and put it away.",
+  "o": [
+   "map",
+   "talent",
+   "spirit",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "她把地圖折好收起來。"
+ },
+ {
+  "w": "map",
+  "stem": "He drew a rough ＿＿ on the back of a receipt.",
+  "o": [
+   "map",
+   "talent",
+   "spirit",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "他在收據背面畫了一張粗略地圖。"
+ },
+ {
+  "w": "market",
+  "stem": "The night ＿＿ fills up right after six.",
+  "o": [
+   "market",
+   "attitude",
+   "grandparent",
+   "mark"
+  ],
+  "c": 0,
+  "zh": "夜市六點過後就擠滿人。"
+ },
+ {
+  "w": "market",
+  "stem": "She sells her vegetables at the morning ＿＿.",
+  "o": [
+   "market",
+   "attitude",
+   "grandparent",
+   "mark"
+  ],
+  "c": 0,
+  "zh": "她在早市賣菜。"
+ },
+ {
+  "w": "market",
+  "stem": "That old ＿＿ moved to a new street.",
+  "o": [
+   "market",
+   "attitude",
+   "grandparent",
+   "mark"
+  ],
+  "c": 0,
+  "zh": "那個老市場搬到新的街上。"
+ },
+ {
+  "w": "material",
+  "stem": "This ＿＿ keeps the rain out completely.",
+  "o": [
+   "material",
+   "knowledge",
+   "weekday",
+   "mood"
+  ],
+  "c": 0,
+  "zh": "這種材料完全不透雨。"
+ },
+ {
+  "w": "material",
+  "stem": "They collected ＿＿ for the stage set.",
+  "o": [
+   "material",
+   "knowledge",
+   "weekday",
+   "mood"
+  ],
+  "c": 0,
+  "zh": "他們為舞台布景收集材料。"
+ },
+ {
+  "w": "material",
+  "stem": "The ＿＿ costs less than the labor.",
+  "o": [
+   "material",
+   "knowledge",
+   "weekday",
+   "mood"
+  ],
+  "c": 0,
+  "zh": "材料費比工錢便宜。"
+ },
+ {
+  "w": "math",
+  "stem": "His ＿＿ improved after he practiced daily.",
+  "o": [
+   "math",
+   "chore",
+   "sight",
+   "quiz"
+  ],
+  "c": 0,
+  "zh": "他每天練習後數學進步了。"
+ },
+ {
+  "w": "math",
+  "stem": "The ＿＿ problem had two correct answers.",
+  "o": [
+   "math",
+   "chore",
+   "sight",
+   "quiz"
+  ],
+  "c": 0,
+  "zh": "那題數學有兩個正確答案。"
+ },
+ {
+  "w": "math",
+  "stem": "She teaches ＿＿ to the youngest class.",
+  "o": [
+   "math",
+   "chore",
+   "sight",
+   "quiz"
+  ],
+  "c": 0,
+  "zh": "她教最小的班數學。"
+ },
+ {
+  "w": "meal",
+  "stem": "The first ＿＿ of the day matters most.",
+  "o": [
+   "meal",
+   "suitcase",
+   "passenger",
+   "route"
+  ],
+  "c": 0,
+  "zh": "一天的第一餐最重要。"
+ },
+ {
+  "w": "meal",
+  "stem": "A hot ＿＿ costs almost nothing at that stall.",
+  "o": [
+   "meal",
+   "suitcase",
+   "passenger",
+   "route"
+  ],
+  "c": 0,
+  "zh": "那個攤子的熱食一餐幾乎不用錢。"
+ },
+ {
+  "w": "meal",
+  "stem": "He cooks the evening ＿＿ for the whole family.",
+  "o": [
+   "meal",
+   "suitcase",
+   "passenger",
+   "route"
+  ],
+  "c": 0,
+  "zh": "他為全家煮晚餐。"
+ },
+ {
+  "w": "media",
+  "stem": "The ＿＿ reported the story within an hour.",
+  "o": [
+   "media",
+   "sidewalk",
+   "pilot",
+   "term"
+  ],
+  "c": 0,
+  "zh": "媒體一小時內就報導了那件事。"
+ },
+ {
+  "w": "media",
+  "stem": "She studies how the ＿＿ choose their words.",
+  "o": [
+   "media",
+   "sidewalk",
+   "pilot",
+   "term"
+  ],
+  "c": 0,
+  "zh": "她研究媒體如何選用字詞。"
+ },
+ {
+  "w": "media",
+  "stem": "Local ＿＿ paid little attention to the vote.",
+  "o": [
+   "media",
+   "sidewalk",
+   "pilot",
+   "term"
+  ],
+  "c": 0,
+  "zh": "當地媒體對那次投票不太關注。"
+ },
+ {
+  "w": "medicine",
+  "stem": "He takes the ＿＿ twice a day with food.",
+  "o": [
+   "medicine",
+   "whale",
+   "towel",
+   "subject"
+  ],
+  "c": 0,
+  "zh": "他一天兩次隨餐服藥。"
+ },
+ {
+  "w": "medicine",
+  "stem": "The ＿＿ tasted bitter but worked quickly.",
+  "o": [
+   "medicine",
+   "whale",
+   "towel",
+   "subject"
+  ],
+  "c": 0,
+  "zh": "那個藥很苦但很快有效。"
+ },
+ {
+  "w": "medicine",
+  "stem": "Keep all ＿＿ out of a child's reach.",
+  "o": [
+   "medicine",
+   "whale",
+   "towel",
+   "subject"
+  ],
+  "c": 0,
+  "zh": "所有藥品都要放在小孩拿不到的地方。"
+ },
+ {
+  "w": "message",
+  "stem": "She left a short ＿＿ on his desk.",
+  "o": [
+   "message",
+   "headline",
+   "valentine",
+   "guitar"
+  ],
+  "c": 0,
+  "zh": "她在他桌上留了一張短訊息。"
+ },
+ {
+  "w": "message",
+  "stem": "The ＿＿ never reached the right person.",
+  "o": [
+   "message",
+   "headline",
+   "valentine",
+   "guitar"
+  ],
+  "c": 0,
+  "zh": "那則訊息從未傳到該收的人手上。"
+ },
+ {
+  "w": "message",
+  "stem": "He read the ＿＿ twice before replying.",
+  "o": [
+   "message",
+   "headline",
+   "valentine",
+   "guitar"
+  ],
+  "c": 0,
+  "zh": "他回覆前把訊息讀了兩次。"
+ },
+ {
+  "w": "meter",
+  "stem": "The rope was just one ＿＿ too short.",
+  "o": [
+   "meter",
+   "shopkeeper",
+   "mop",
+   "screen"
+  ],
+  "c": 0,
+  "zh": "那條繩子剛好短一公尺。"
+ },
+ {
+  "w": "meter",
+  "stem": "Stand one ＿＿ behind the yellow line.",
+  "o": [
+   "meter",
+   "shopkeeper",
+   "mop",
+   "screen"
+  ],
+  "c": 0,
+  "zh": "站在黃線後一公尺。"
+ },
+ {
+  "w": "meter",
+  "stem": "The water rose half a ＿＿ overnight.",
+  "o": [
+   "meter",
+   "shopkeeper",
+   "mop",
+   "screen"
+  ],
+  "c": 0,
+  "zh": "水位一夜上升半公尺。"
+ },
+ {
+  "w": "method",
+  "stem": "Her ＿＿ of folding saves a lot of space.",
+  "o": [
+   "method",
+   "quality",
+   "success",
+   "iron"
+  ],
+  "c": 0,
+  "zh": "她的折法省很多空間。"
+ },
+ {
+  "w": "method",
+  "stem": "They tried a new ＿＿ for the third test.",
+  "o": [
+   "method",
+   "quality",
+   "success",
+   "iron"
+  ],
+  "c": 0,
+  "zh": "第三次測試他們用了新方法。"
+ },
+ {
+  "w": "method",
+  "stem": "The old ＿＿ was slower but more reliable.",
+  "o": [
+   "method",
+   "quality",
+   "success",
+   "iron"
+  ],
+  "c": 0,
+  "zh": "舊方法比較慢但比較可靠。"
+ },
+ {
+  "w": "midnight",
+  "stem": "The shop stays open until ＿＿ on Fridays.",
+  "o": [
+   "midnight",
+   "brush",
+   "shark",
+   "voice"
+  ],
+  "c": 0,
+  "zh": "那家店星期五開到半夜。"
+ },
+ {
+  "w": "midnight",
+  "stem": "She finished the whole report by ＿＿.",
+  "o": [
+   "midnight",
+   "brush",
+   "shark",
+   "voice"
+  ],
+  "c": 0,
+  "zh": "她在半夜前完成整份報告。"
+ },
+ {
+  "w": "midnight",
+  "stem": "A loud noise woke him just after ＿＿.",
+  "o": [
+   "midnight",
+   "brush",
+   "shark",
+   "voice"
+  ],
+  "c": 0,
+  "zh": "半夜剛過一聲巨響把他叫醒。"
+ },
+ {
+  "w": "million",
+  "stem": "The city has over two ＿＿ people now.",
+  "o": [
+   "million",
+   "technology",
+   "pressure",
+   "spoon"
+  ],
+  "c": 0,
+  "zh": "那座城市現在有超過兩百萬人。"
+ },
+ {
+  "w": "million",
+  "stem": "One in a ＿＿ chance still means a chance.",
+  "o": [
+   "million",
+   "technology",
+   "pressure",
+   "spoon"
+  ],
+  "c": 0,
+  "zh": "百萬分之一的機會還是機會。"
+ },
+ {
+  "w": "million",
+  "stem": "The bridge cost several ＿＿ to build.",
+  "o": [
+   "million",
+   "technology",
+   "pressure",
+   "spoon"
+  ],
+  "c": 0,
+  "zh": "那座橋花了好幾百萬建造。"
+ },
+ {
+  "w": "minute",
+  "stem": "Give me one more ＿＿ to finish this.",
+  "o": [
+   "minute",
+   "furniture",
+   "sock",
+   "service"
+  ],
+  "c": 0,
+  "zh": "再給我一分鐘把這個做完。"
+ },
+ {
+  "w": "minute",
+  "stem": "The bus leaves every twenty ＿＿.",
+  "o": [
+   "minute",
+   "furniture",
+   "sock",
+   "service"
+  ],
+  "c": 0,
+  "zh": "公車每二十分鐘一班。"
+ },
+ {
+  "w": "minute",
+  "stem": "She was ready in under a ＿＿.",
+  "o": [
+   "minute",
+   "furniture",
+   "sock",
+   "service"
+  ],
+  "c": 0,
+  "zh": "她不到一分鐘就準備好了。"
  }
 ]
