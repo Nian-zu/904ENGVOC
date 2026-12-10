@@ -430,5 +430,653 @@
   ],
   "c": 0,
   "zh": "他無法決定是要留下還是離開。"
+ },
+ {
+  "w": "although",
+  "stem": "＿＿ the soup was cold, he finished every drop.",
+  "o": [
+   "although",
+   "because",
+   "unless",
+   "while"
+  ],
+  "c": 0,
+  "zh": "雖然湯冷了，他還是喝得一滴不剩。"
+ },
+ {
+  "w": "although",
+  "stem": "She kept smiling ＿＿ her knee hurt badly.",
+  "o": [
+   "although",
+   "because",
+   "unless",
+   "while"
+  ],
+  "c": 0,
+  "zh": "雖然膝蓋很痛，她還是一直笑著。"
+ },
+ {
+  "w": "although",
+  "stem": "＿＿ it was only April, the days felt hot.",
+  "o": [
+   "although",
+   "because",
+   "unless",
+   "while"
+  ],
+  "c": 0,
+  "zh": "雖然才四月，白天就覺得熱了。"
+ },
+ {
+  "w": "although",
+  "stem": "He passed the test ＿＿ he studied very little.",
+  "o": [
+   "although",
+   "because",
+   "unless",
+   "while"
+  ],
+  "c": 0,
+  "zh": "雖然他幾乎沒讀書，還是通過考試。"
+ },
+ {
+  "w": "human",
+  "stem": "A dog's nose is far better than a ＿＿ nose.",
+  "o": [
+   "human",
+   "pet",
+   "animal",
+   "foreigner"
+  ],
+  "c": 0,
+  "zh": "狗的鼻子比人的鼻子靈敏太多。"
+ },
+ {
+  "w": "human",
+  "stem": "No ＿＿ had ever walked on that quiet island.",
+  "o": [
+   "human",
+   "pet",
+   "animal",
+   "foreigner"
+  ],
+  "c": 0,
+  "zh": "從來沒有人在那座安靜的島上走過。"
+ },
+ {
+  "w": "human",
+  "stem": "The ＿＿ body needs water more than food.",
+  "o": [
+   "human",
+   "pet",
+   "animal",
+   "foreigner"
+  ],
+  "c": 0,
+  "zh": "人體需要水比需要食物更迫切。"
+ },
+ {
+  "w": "human",
+  "stem": "Machines are fast, but they still need ＿＿ help.",
+  "o": [
+   "human",
+   "pet",
+   "animal",
+   "foreigner"
+  ],
+  "c": 0,
+  "zh": "機器很快，但仍然需要人的幫忙。"
+ },
+ {
+  "w": "mango",
+  "stem": "She cut the ripe ＿＿ into thick yellow slices.",
+  "o": [
+   "mango",
+   "dessert",
+   "dumpling",
+   "noodle"
+  ],
+  "c": 0,
+  "zh": "她把熟芒果切成厚厚的黃色片。"
+ },
+ {
+  "w": "mango",
+  "stem": "This juice is made from one whole ＿＿.",
+  "o": [
+   "mango",
+   "dessert",
+   "dumpling",
+   "noodle"
+  ],
+  "c": 0,
+  "zh": "這杯果汁是用一整顆芒果打的。"
+ },
+ {
+  "w": "mango",
+  "stem": "The ＿＿ tree behind our house is very old.",
+  "o": [
+   "mango",
+   "dessert",
+   "dumpling",
+   "noodle"
+  ],
+  "c": 0,
+  "zh": "我們家後面那棵芒果樹很老了。"
+ },
+ {
+  "w": "mango",
+  "stem": "He bought a ＿＿ that was still a little green.",
+  "o": [
+   "mango",
+   "dessert",
+   "dumpling",
+   "noodle"
+  ],
+  "c": 0,
+  "zh": "他買了一顆還有點青的芒果。"
+ },
+ {
+  "w": "mosquito",
+  "stem": "A single ＿＿ kept me awake the whole night.",
+  "o": [
+   "mosquito",
+   "bee",
+   "lion",
+   "puppy"
+  ],
+  "c": 0,
+  "zh": "一隻蚊子害我整晚睡不著。"
+ },
+ {
+  "w": "mosquito",
+  "stem": "She has three red ＿＿ bites on her arm.",
+  "o": [
+   "mosquito",
+   "bee",
+   "lion",
+   "puppy"
+  ],
+  "c": 0,
+  "zh": "她手臂上有三個紅色蚊子咬的包。"
+ },
+ {
+  "w": "mosquito",
+  "stem": "Standing water lets the ＿＿ lay its eggs.",
+  "o": [
+   "mosquito",
+   "bee",
+   "lion",
+   "puppy"
+  ],
+  "c": 0,
+  "zh": "積水讓蚊子得以產卵。"
+ },
+ {
+  "w": "mosquito",
+  "stem": "Close the window or a ＿＿ will fly in.",
+  "o": [
+   "mosquito",
+   "bee",
+   "lion",
+   "puppy"
+  ],
+  "c": 0,
+  "zh": "關窗，不然蚊子會飛進來。"
+ },
+ {
+  "w": "tomato",
+  "stem": "He grows one ＿＿ plant on the small balcony.",
+  "o": [
+   "tomato",
+   "beef",
+   "butter",
+   "noodle"
+  ],
+  "c": 0,
+  "zh": "他在小陽台上種了一株番茄。"
+ },
+ {
+  "w": "tomato",
+  "stem": "This warm soup smells of fresh ＿＿ and basil.",
+  "o": [
+   "tomato",
+   "beef",
+   "butter",
+   "noodle"
+  ],
+  "c": 0,
+  "zh": "這碗熱湯有新鮮番茄和羅勒的香味。"
+ },
+ {
+  "w": "tomato",
+  "stem": "She sliced the ＿＿ and put it on the bread.",
+  "o": [
+   "tomato",
+   "beef",
+   "butter",
+   "noodle"
+  ],
+  "c": 0,
+  "zh": "她把番茄切片放在麵包上。"
+ },
+ {
+  "w": "tomato",
+  "stem": "A green ＿＿ turns red after a few sunny days.",
+  "o": [
+   "tomato",
+   "beef",
+   "butter",
+   "noodle"
+  ],
+  "c": 0,
+  "zh": "青番茄晒幾天太陽就會變紅。"
+ },
+ {
+  "w": "tooth",
+  "stem": "The dentist pulled out one bad ＿＿ this morning.",
+  "o": [
+   "tooth",
+   "throat",
+   "knife",
+   "sofa"
+  ],
+  "c": 0,
+  "zh": "牙醫今天早上拔掉一顆壞牙。"
+ },
+ {
+  "w": "tooth",
+  "stem": "My little sister lost her first ＿＿ yesterday.",
+  "o": [
+   "tooth",
+   "throat",
+   "knife",
+   "sofa"
+  ],
+  "c": 0,
+  "zh": "我妹妹昨天掉了第一顆牙。"
+ },
+ {
+  "w": "tooth",
+  "stem": "Brush every ＿＿ carefully before you go to bed.",
+  "o": [
+   "tooth",
+   "throat",
+   "knife",
+   "sofa"
+  ],
+  "c": 0,
+  "zh": "睡前仔細刷每一顆牙。"
+ },
+ {
+  "w": "tooth",
+  "stem": "He broke a front ＿＿ playing basketball.",
+  "o": [
+   "tooth",
+   "throat",
+   "knife",
+   "sofa"
+  ],
+  "c": 0,
+  "zh": "他打籃球時斷了一顆前牙。"
+ },
+ {
+  "w": "boring",
+  "stem": "The long film was so ＿＿ that she fell asleep.",
+  "o": [
+   "boring",
+   "amazing",
+   "comfortable",
+   "cheerful"
+  ],
+  "c": 0,
+  "zh": "那部長片無聊到她睡著了。"
+ },
+ {
+  "w": "boring",
+  "stem": "Waiting at the airport is ＿＿ without a book.",
+  "o": [
+   "boring",
+   "amazing",
+   "comfortable",
+   "cheerful"
+  ],
+  "c": 0,
+  "zh": "沒有書的話在機場等很無聊。"
+ },
+ {
+  "w": "boring",
+  "stem": "He called the museum ＿＿, but I liked it.",
+  "o": [
+   "boring",
+   "amazing",
+   "comfortable",
+   "cheerful"
+  ],
+  "c": 0,
+  "zh": "他說那個博物館很無聊，但我喜歡。"
+ },
+ {
+  "w": "emergency",
+  "stem": "Call this number only in a real ＿＿.",
+  "o": [
+   "emergency",
+   "moment",
+   "effort",
+   "meter"
+  ],
+  "c": 0,
+  "zh": "只有真正緊急時才打這個號碼。"
+ },
+ {
+  "w": "emergency",
+  "stem": "Every classroom has an ＿＿ exit at the back.",
+  "o": [
+   "emergency",
+   "moment",
+   "effort",
+   "meter"
+  ],
+  "c": 0,
+  "zh": "每間教室後面都有緊急出口。"
+ },
+ {
+  "w": "emergency",
+  "stem": "The nurse stayed calm during the whole ＿＿.",
+  "o": [
+   "emergency",
+   "moment",
+   "effort",
+   "meter"
+  ],
+  "c": 0,
+  "zh": "整個緊急狀況中那位護士都很冷靜。"
+ },
+ {
+  "w": "mountain",
+  "stem": "Snow covered the top of the tall ＿＿ all winter.",
+  "o": [
+   "mountain",
+   "island",
+   "hospital",
+   "station"
+  ],
+  "c": 0,
+  "zh": "整個冬天雪覆蓋著那座高山的山頂。"
+ },
+ {
+  "w": "mountain",
+  "stem": "They climbed the ＿＿ slowly in the thin air.",
+  "o": [
+   "mountain",
+   "island",
+   "hospital",
+   "station"
+  ],
+  "c": 0,
+  "zh": "他們在稀薄的空氣中慢慢爬山。"
+ },
+ {
+  "w": "mountain",
+  "stem": "A narrow path leads around the small ＿＿.",
+  "o": [
+   "mountain",
+   "island",
+   "hospital",
+   "station"
+  ],
+  "c": 0,
+  "zh": "一條窄路繞著那座小山。"
+ },
+ {
+  "w": "personal",
+  "stem": "Please do not read my ＿＿ letters.",
+  "o": [
+   "personal",
+   "recent",
+   "serious",
+   "quiet"
+  ],
+  "c": 0,
+  "zh": "請不要讀我的私人信件。"
+ },
+ {
+  "w": "personal",
+  "stem": "She keeps her ＿＿ things in this small box.",
+  "o": [
+   "personal",
+   "recent",
+   "serious",
+   "quiet"
+  ],
+  "c": 0,
+  "zh": "她把個人物品放在這個小盒子裡。"
+ },
+ {
+  "w": "personal",
+  "stem": "That is a ＿＿ question, and he may not answer.",
+  "o": [
+   "personal",
+   "recent",
+   "serious",
+   "quiet"
+  ],
+  "c": 0,
+  "zh": "那是個人問題，他可能不會回答。"
+ },
+ {
+  "w": "pumpkin",
+  "stem": "They grew one huge ＿＿ in the school garden.",
+  "o": [
+   "pumpkin",
+   "butter",
+   "elephant",
+   "mask"
+  ],
+  "c": 0,
+  "zh": "他們在學校菜園種出一顆大南瓜。"
+ },
+ {
+  "w": "pumpkin",
+  "stem": "She made warm ＿＿ soup for the cold evening.",
+  "o": [
+   "pumpkin",
+   "butter",
+   "elephant",
+   "mask"
+  ],
+  "c": 0,
+  "zh": "她為寒冷的夜晚煮了熱南瓜湯。"
+ },
+ {
+  "w": "pumpkin",
+  "stem": "He carved a funny face into the ＿＿.",
+  "o": [
+   "pumpkin",
+   "butter",
+   "elephant",
+   "mask"
+  ],
+  "c": 0,
+  "zh": "他在南瓜上刻了一張好笑的臉。"
+ },
+ {
+  "w": "resource",
+  "stem": "Clean water is the most important ＿＿ here.",
+  "o": [
+   "resource",
+   "problem",
+   "freedom",
+   "nature"
+  ],
+  "c": 0,
+  "zh": "乾淨的水是這裡最重要的資源。"
+ },
+ {
+  "w": "resource",
+  "stem": "The small country has very little oil as a ＿＿.",
+  "o": [
+   "resource",
+   "problem",
+   "freedom",
+   "nature"
+  ],
+  "c": 0,
+  "zh": "那個小國幾乎沒有石油這項資源。"
+ },
+ {
+  "w": "resource",
+  "stem": "Our library is a free ＿＿ for every student.",
+  "o": [
+   "resource",
+   "problem",
+   "freedom",
+   "nature"
+  ],
+  "c": 0,
+  "zh": "圖書館是每個學生都能免費使用的資源。"
+ },
+ {
+  "w": "reward",
+  "stem": "The owner offered a ＿＿ for the lost cat.",
+  "o": [
+   "reward",
+   "attack",
+   "feeling",
+   "lesson"
+  ],
+  "c": 0,
+  "zh": "主人為找回走失的貓提供獎金。"
+ },
+ {
+  "w": "reward",
+  "stem": "A quiet evening was her ＿＿ after the long week.",
+  "o": [
+   "reward",
+   "attack",
+   "feeling",
+   "lesson"
+  ],
+  "c": 0,
+  "zh": "安靜的夜晚是她忙了一週的獎賞。"
+ },
+ {
+  "w": "reward",
+  "stem": "He got a small ＿＿ for returning the wallet.",
+  "o": [
+   "reward",
+   "attack",
+   "feeling",
+   "lesson"
+  ],
+  "c": 0,
+  "zh": "他因為歸還皮夾得到一點獎賞。"
+ },
+ {
+  "w": "sidewalk",
+  "stem": "Children drew with chalk on the wide ＿＿.",
+  "o": [
+   "sidewalk",
+   "roof",
+   "station",
+   "drawer"
+  ],
+  "c": 0,
+  "zh": "孩子們用粉筆在寬人行道上畫畫。"
+ },
+ {
+  "w": "sidewalk",
+  "stem": "Please walk on the ＿＿, not in the road.",
+  "o": [
+   "sidewalk",
+   "roof",
+   "station",
+   "drawer"
+  ],
+  "c": 0,
+  "zh": "請走人行道，不要走在馬路上。"
+ },
+ {
+  "w": "sidewalk",
+  "stem": "Snow had covered the whole ＿＿ by morning.",
+  "o": [
+   "sidewalk",
+   "roof",
+   "station",
+   "drawer"
+  ],
+  "c": 0,
+  "zh": "到了早上雪覆蓋了整條人行道。"
+ },
+ {
+  "w": "smooth",
+  "stem": "The stone felt cool and ＿＿ in her hand.",
+  "o": [
+   "smooth",
+   "rude",
+   "familiar",
+   "polite"
+  ],
+  "c": 0,
+  "zh": "那顆石頭在她手中又涼又光滑。"
+ },
+ {
+  "w": "smooth",
+  "stem": "Sand the wood until the surface is ＿＿.",
+  "o": [
+   "smooth",
+   "rude",
+   "familiar",
+   "polite"
+  ],
+  "c": 0,
+  "zh": "把木頭磨到表面平滑。"
+ },
+ {
+  "w": "smooth",
+  "stem": "Her voice stayed ＿＿ even during the hard part.",
+  "o": [
+   "smooth",
+   "rude",
+   "familiar",
+   "polite"
+  ],
+  "c": 0,
+  "zh": "即使在困難的段落她的聲音也很平順。"
+ },
+ {
+  "w": "sunny",
+  "stem": "They chose a ＿＿ corner for the small table.",
+  "o": [
+   "sunny",
+   "lonely",
+   "square",
+   "favorite"
+  ],
+  "c": 0,
+  "zh": "他們為那張小桌子選了個陽光充足的角落。"
+ },
+ {
+  "w": "sunny",
+  "stem": "It stayed ＿＿ all weekend, so we walked a lot.",
+  "o": [
+   "sunny",
+   "lonely",
+   "square",
+   "favorite"
+  ],
+  "c": 0,
+  "zh": "整個週末都是晴天，我們走了很多路。"
+ },
+ {
+  "w": "sunny",
+  "stem": "The cat sleeps on the ＿＿ side of the room.",
+  "o": [
+   "sunny",
+   "lonely",
+   "square",
+   "favorite"
+  ],
+  "c": 0,
+  "zh": "那隻貓睡在房間向陽的那一側。"
  }
 ]
