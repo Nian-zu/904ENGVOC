@@ -61,6 +61,7 @@ IRR = {
     'seek': ['sought'], 'shoot': ['shot'], 'stick': ['stuck'], 'strike': ['struck'],
     # 字尾 ie 的動詞，V-ing 要把 ie 改成 y（die→dying），forms() 的規則會生出 diing。
     'die': ['dying'], 'tie': ['tying'], 'tear': ['tore', 'torn'], 'speed': ['sped'],
+    'dig': ['dug'], 'swing': ['swung'], 'sink': ['sank', 'sunk'], 'spin': ['spun'], 'slide': ['slid'],
 }
 # lie 的過去式 lay 故意不收：lay 本身是另一個動詞（放置／產卵），兩邊混在一起會讓
 # word_re('lie') 去匹配 lay 的句子。lain 夠用了。

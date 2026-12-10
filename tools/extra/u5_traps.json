@@ -9224,5 +9224,845 @@
 "zh": "他用軟陶土做出一隻小鳥。",
 "why": "to 後面接原形：to create。",
 "trap": "used 是過去式，to 後面不跟著變。"
+},
+{
+"v": "cry",
+"stem": "The twins ＿＿ loudly during the whole flight.",
+"o": [
+"cried",
+"crying",
+"cry",
+"cries"
+],
+"c": 0,
+"zh": "那對雙胞胎整趟飛行都大聲哭。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "twins 是複數，但過去式不分單複數；cry 字尾 y 過去式是 cried。"
+},
+{
+"v": "cry",
+"stem": "She ＿＿ every time she watches that film.",
+"o": [
+"cries",
+"cried",
+"crying",
+"cry"
+],
+"c": 0,
+"zh": "她每次看那部片都哭。",
+"why": "every time 是常態、沒有助動詞，主詞第三人稱單數，字尾 y 改 ies。",
+"trap": "cry 字尾是 y，第三人稱單數是 cries。"
+},
+{
+"v": "cry",
+"stem": "Why is that little boy ＿＿ outside?",
+"o": [
+"crying",
+"cried",
+"cry",
+"cries"
+],
+"c": 0,
+"zh": "那個小男孩為什麼在外面哭？",
+"why": "is 加上現在正在發生 → is＋V-ing。",
+"trap": "疑問句的 is 後面一樣接 V-ing。"
+},
+{
+"v": "cry",
+"stem": "He has not ＿＿ since he was six.",
+"o": [
+"cried",
+"crying",
+"cry",
+"cries"
+],
+"c": 0,
+"zh": "他從六歲起就沒哭過。",
+"why": "since 配 has → has＋p.p.；not 插在中間不影響。",
+"trap": "not 插在 has 和動詞之間，後面還是過去分詞。"
+},
+{
+"v": "decorate",
+"stem": "The hall is ＿＿ with flowers every June.",
+"o": [
+"decorated",
+"decorating",
+"decorate",
+"to decorate"
+],
+"c": 0,
+"zh": "大廳每年六月都用花裝飾。",
+"why": "大廳是「被」裝飾的 → is＋p.p.。",
+"trap": "大廳不會自己裝飾，主詞是被動的一方。"
+},
+{
+"v": "decorate",
+"stem": "They are ＿＿ the classroom for the party.",
+"o": [
+"decorating",
+"decorated",
+"decorate",
+"decorates"
+],
+"c": 0,
+"zh": "他們正在為派對裝飾教室。",
+"why": "are 加上正在進行，他們自己裝飾（主動）。",
+"trap": "和上一題比：被裝飾用 p.p.，自己裝飾用 V-ing。"
+},
+{
+"v": "decorate",
+"stem": "We have ＿＿ the whole tree already.",
+"o": [
+"decorated",
+"decorating",
+"decorate",
+"decorates"
+],
+"c": 0,
+"zh": "整棵樹我們已經裝飾好了。",
+"why": "already 配 have → have＋p.p.。",
+"trap": "already 配完成式。"
+},
+{
+"v": "decorate",
+"stem": "She used colored paper to ＿＿ the box.",
+"o": [
+"decorate",
+"decorated",
+"decorating",
+"decorates"
+],
+"c": 0,
+"zh": "她用彩色紙裝飾那個盒子。",
+"why": "to 後面接原形：to decorate。",
+"trap": "used 是過去式，to 後面不跟著變。"
+},
+{
+"v": "destroy",
+"stem": "Many houses were ＿＿ by the big flood.",
+"o": [
+"destroyed",
+"destroying",
+"destroy",
+"to destroy"
+],
+"c": 0,
+"zh": "很多房子被那場大洪水摧毀。",
+"why": "房子是「被」摧毀的（by the flood）→ were＋p.p.。",
+"trap": "by the flood 是動作者，被動句的線索。"
+},
+{
+"v": "destroy",
+"stem": "The fire ＿＿ half of the old market.",
+"o": [
+"destroyed",
+"destroying",
+"destroy",
+"destroys"
+],
+"c": 0,
+"zh": "那場火摧毀了半個舊市場。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "destroy",
+"stem": "Storms have ＿＿ three bridges this year.",
+"o": [
+"destroyed",
+"destroying",
+"destroy",
+"destroys"
+],
+"c": 0,
+"zh": "今年暴風雨摧毀了三座橋。",
+"why": "this year 還沒過完 → have＋p.p.。",
+"trap": "this year 要用完成式。"
+},
+{
+"v": "destroy",
+"stem": "One careless match can ＿＿ a whole forest.",
+"o": [
+"destroy",
+"destroyed",
+"destroying",
+"destroys"
+],
+"c": 0,
+"zh": "一根不小心的火柴就能燒毀整座森林。",
+"why": "can 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "die",
+"stem": "His grandfather ＿＿ in this house years ago.",
+"o": [
+"died",
+"dying",
+"die",
+"dies"
+],
+"c": 0,
+"zh": "他爺爺多年前在這間房子過世。",
+"why": "ago 是過去、沒有助動詞，用過去式。",
+"trap": "ago 一出現就是過去式。"
+},
+{
+"v": "die",
+"stem": "These old trees are ＿＿ from the dry weather.",
+"o": [
+"dying",
+"died",
+"die",
+"dies"
+],
+"c": 0,
+"zh": "這些老樹因為乾燥天氣正在死去。",
+"why": "are 加上正在發生 → are＋V-ing。",
+"trap": "die 的 V-ing 要把 ie 改成 y：dying，不是 dieing。"
+},
+{
+"v": "die",
+"stem": "Many fish have ＿＿ in that dirty river.",
+"o": [
+"died",
+"dying",
+"die",
+"dies"
+],
+"c": 0,
+"zh": "那條污濁的河裡很多魚死了。",
+"why": "have 後面接過去分詞。",
+"trap": "fish 當複數用，所以是 have 不是 has。"
+},
+{
+"v": "die",
+"stem": "Plants will ＿＿ without water and light.",
+"o": [
+"die",
+"died",
+"dying",
+"dies"
+],
+"c": 0,
+"zh": "植物沒有水和光會死。",
+"why": "will 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "dig",
+"stem": "The dog ＿＿ a deep hole in the garden.",
+"o": [
+"dug",
+"digging",
+"dig",
+"digs"
+],
+"c": 0,
+"zh": "那隻狗在花園挖了一個深洞。",
+"why": "敘述已發生的事、沒有助動詞，用過去式 dug。",
+"trap": "dig 的三態是 dig／dug／dug，不是 digged。"
+},
+{
+"v": "dig",
+"stem": "Workers are ＿＿ up the road again.",
+"o": [
+"digging",
+"dug",
+"dig",
+"digs"
+],
+"c": 0,
+"zh": "工人又在挖路了。",
+"why": "are 加上正在進行 → are＋V-ing。",
+"trap": "dig 的 V-ing 要雙寫 g：digging。"
+},
+{
+"v": "dig",
+"stem": "They have ＿＿ three holes for the new trees.",
+"o": [
+"dug",
+"digging",
+"dig",
+"digs"
+],
+"c": 0,
+"zh": "他們已經為新樹挖了三個洞。",
+"why": "have 後面接過去分詞：have dug。",
+"trap": "dug 既是過去式也是過去分詞。"
+},
+{
+"v": "dig",
+"stem": "You must ＿＿ deeper to find water here.",
+"o": [
+"dig",
+"dug",
+"digging",
+"digs"
+],
+"c": 0,
+"zh": "這裡要挖更深才會有水。",
+"why": "must 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "discuss",
+"stem": "The plan is ＿＿ at every Monday meeting.",
+"o": [
+"discussed",
+"discussing",
+"discuss",
+"to discuss"
+],
+"c": 0,
+"zh": "這個計畫每次星期一的會都會討論。",
+"why": "計畫是「被」討論的 → is＋p.p.。",
+"trap": "計畫不會自己討論，主詞是被動的一方。"
+},
+{
+"v": "discuss",
+"stem": "We ＿＿ the problem for two whole hours.",
+"o": [
+"discussed",
+"discussing",
+"discuss",
+"discusses"
+],
+"c": 0,
+"zh": "那個問題我們討論了整整兩小時。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "discuss",
+"stem": "They have ＿＿ this topic twice already.",
+"o": [
+"discussed",
+"discussing",
+"discuss",
+"discusses"
+],
+"c": 0,
+"zh": "這個題目他們已經討論兩次。",
+"why": "already 配 have → have＋p.p.。",
+"trap": "already 配完成式。"
+},
+{
+"v": "discuss",
+"stem": "The class is ＿＿ the ending of the book.",
+"o": [
+"discussing",
+"discussed",
+"discuss",
+"discusses"
+],
+"c": 0,
+"zh": "全班正在討論這本書的結尾。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "class 當單數用，所以是 is 不是 are。"
+},
+{
+"v": "earn",
+"stem": "She ＿＿ enough to support her whole family.",
+"o": [
+"earns",
+"earned",
+"earning",
+"earn"
+],
+"c": 0,
+"zh": "她賺的錢足夠養全家。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "earn",
+"stem": "He ＿＿ a little money by washing cars.",
+"o": [
+"earned",
+"earning",
+"earn",
+"earns"
+],
+"c": 0,
+"zh": "他靠洗車賺了一點錢。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "washing 是介系詞後面的動名詞，不影響空格。"
+},
+{
+"v": "earn",
+"stem": "They have ＿＿ every point in this game.",
+"o": [
+"earned",
+"earning",
+"earn",
+"earns"
+],
+"c": 0,
+"zh": "這場比賽每一分都是他們掙來的。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "earn",
+"stem": "He works two jobs to ＿＿ more money.",
+"o": [
+"earn",
+"earned",
+"earning",
+"earns"
+],
+"c": 0,
+"zh": "他做兩份工作賺更多錢。",
+"why": "to 後面接原形：to earn。",
+"trap": "works 已經加了 s，to 後面不跟著變。"
+},
+{
+"v": "encourage",
+"stem": "Students are ＿＿ to ask more questions.",
+"o": [
+"encouraged",
+"encouraging",
+"encourage",
+"to encourage"
+],
+"c": 0,
+"zh": "學生被鼓勵多問問題。",
+"why": "學生是「被」鼓勵的 → are＋p.p.。",
+"trap": "主詞是接受鼓勵的人，所以是被動。"
+},
+{
+"v": "encourage",
+"stem": "Her kind words ＿＿ me to try again.",
+"o": [
+"encouraged",
+"encouraging",
+"encourage",
+"encourages"
+],
+"c": 0,
+"zh": "她親切的話鼓勵我再試一次。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "words 是複數，但過去式不分單複數。"
+},
+{
+"v": "encourage",
+"stem": "Teachers have ＿＿ him since first grade.",
+"o": [
+"encouraged",
+"encouraging",
+"encourage",
+"encourages"
+],
+"c": 0,
+"zh": "老師從一年級就一直鼓勵他。",
+"why": "since 配 have → have＋p.p.。",
+"trap": "since 一出現就是完成式。"
+},
+{
+"v": "encourage",
+"stem": "She is ＿＿ her brother to join the team.",
+"o": [
+"encouraging",
+"encouraged",
+"encourage",
+"encourages"
+],
+"c": 0,
+"zh": "她正在鼓勵她弟弟加入隊伍。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "和第一題比：被鼓勵用 p.p.，去鼓勵別人用 V-ing。"
+},
+{
+"v": "end",
+"stem": "The long meeting ＿＿ after six last night.",
+"o": [
+"ended",
+"ending",
+"end",
+"ends"
+],
+"c": 0,
+"zh": "那場長會議昨晚六點後結束。",
+"why": "last night 是過去、沒有助動詞，用過去式。",
+"trap": "時間詞是唯一線索時就看它。"
+},
+{
+"v": "end",
+"stem": "The school year ＿＿ in late June.",
+"o": [
+"ends",
+"ended",
+"ending",
+"end"
+],
+"c": 0,
+"zh": "學年在六月底結束。",
+"why": "講固定的事實、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "end",
+"stem": "The talks have ＿＿ without any answer.",
+"o": [
+"ended",
+"ending",
+"end",
+"ends"
+],
+"c": 0,
+"zh": "會談結束了，沒有任何結果。",
+"why": "have 後面接過去分詞。",
+"trap": "talks 是複數，所以是 have 不是 has。"
+},
+{
+"v": "end",
+"stem": "The show is ＿＿ in about ten minutes.",
+"o": [
+"ending",
+"ended",
+"end",
+"ends"
+],
+"c": 0,
+"zh": "表演大約十分鐘後結束。",
+"why": "is 加上即將發生 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "escape",
+"stem": "The thief ＿＿ through a back window.",
+"o": [
+"escaped",
+"escaping",
+"escape",
+"escapes"
+],
+"c": 0,
+"zh": "小偷從後窗逃走。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "escape",
+"stem": "Nobody has ＿＿ from that prison before.",
+"o": [
+"escaped",
+"escaping",
+"escape",
+"escapes"
+],
+"c": 0,
+"zh": "之前沒有人從那座監獄逃出去。",
+"why": "before 配 has → has＋p.p.。",
+"trap": "Nobody 當單數用，所以是 has。"
+},
+{
+"v": "escape",
+"stem": "Air is ＿＿ from the flat bicycle tire.",
+"o": [
+"escaping",
+"escaped",
+"escape",
+"escapes"
+],
+"c": 0,
+"zh": "空氣正從沒氣的腳踏車輪胎漏出。",
+"why": "is 加上正在發生 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "escape",
+"stem": "He climbed the wall to ＿＿ the big dog.",
+"o": [
+"escape",
+"escaped",
+"escaping",
+"escapes"
+],
+"c": 0,
+"zh": "他爬上牆躲開那隻大狗。",
+"why": "to 後面接原形：to escape。",
+"trap": "climbed 是過去式，to 後面不跟著變。"
+},
+{
+"v": "examine",
+"stem": "Every bag is ＿＿ before the plane leaves.",
+"o": [
+"examined",
+"examining",
+"examine",
+"to examine"
+],
+"c": 0,
+"zh": "每個包包在飛機起飛前都要檢查。",
+"why": "包包是「被」檢查的 → is＋p.p.。",
+"trap": "Every bag 是單數，所以是 is 不是 are。"
+},
+{
+"v": "examine",
+"stem": "The doctor is ＿＿ her left arm now.",
+"o": [
+"examining",
+"examined",
+"examine",
+"examines"
+],
+"c": 0,
+"zh": "醫生現在正在檢查她的左手臂。",
+"why": "now 加上 is，表示正在進行 → is＋V-ing。",
+"trap": "主詞是檢查的人，不是被檢查的對象。"
+},
+{
+"v": "examine",
+"stem": "They have ＿＿ all the old photos.",
+"o": [
+"examined",
+"examining",
+"examine",
+"examines"
+],
+"c": 0,
+"zh": "所有舊照片他們都檢視過了。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "examine",
+"stem": "You should ＿＿ the rope before climbing.",
+"o": [
+"examine",
+"examined",
+"examining",
+"examines"
+],
+"c": 0,
+"zh": "攀爬前你應該檢查繩子。",
+"why": "should 是助動詞，後面接原形。",
+"trap": "climbing 是介系詞後面的動名詞，不影響空格。"
+},
+{
+"v": "exercise",
+"stem": "My aunt ＿＿ for an hour before work.",
+"o": [
+"exercises",
+"exercised",
+"exercising",
+"exercise"
+],
+"c": 0,
+"zh": "我阿姨上班前運動一小時。",
+"why": "every morning 是常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時就看主詞。"
+},
+{
+"v": "exercise",
+"stem": "She is ＿＿ on the mat right now.",
+"o": [
+"exercising",
+"exercised",
+"exercise",
+"exercises"
+],
+"c": 0,
+"zh": "她現在正在墊子上運動。",
+"why": "right now 是現在 → is＋V-ing。",
+"trap": "exercise 字尾是 e，V-ing 要去 e：exercising。"
+},
+{
+"v": "exercise",
+"stem": "I have not ＿＿ at all this week.",
+"o": [
+"exercised",
+"exercising",
+"exercise",
+"exercises"
+],
+"c": 0,
+"zh": "我這星期完全沒運動。",
+"why": "this week 還沒過完 → have＋p.p.；not 不影響。",
+"trap": "not 插在 have 和動詞之間，後面還是過去分詞。"
+},
+{
+"v": "exercise",
+"stem": "You should ＿＿ a little every single day.",
+"o": [
+"exercise",
+"exercised",
+"exercising",
+"exercises"
+],
+"c": 0,
+"zh": "你應該每天運動一下。",
+"why": "should 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "expect",
+"stem": "Nobody ＿＿ him to win that race.",
+"o": [
+"expected",
+"expecting",
+"expect",
+"expects"
+],
+"c": 0,
+"zh": "沒有人預期他會贏那場比賽。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "Nobody 是單數，但過去式不分單複數。"
+},
+{
+"v": "expect",
+"stem": "Heavy rain is ＿＿ later this afternoon.",
+"o": [
+"expected",
+"expecting",
+"expect",
+"to expect"
+],
+"c": 0,
+"zh": "預計今天下午會下大雨。",
+"why": "雨是「被」預期的 → is＋p.p.。",
+"trap": "主詞是被預期的事，所以是被動。"
+},
+{
+"v": "expect",
+"stem": "We have ＿＿ this answer for weeks.",
+"o": [
+"expected",
+"expecting",
+"expect",
+"expects"
+],
+"c": 0,
+"zh": "這個答案我們等了好幾週。",
+"why": "for weeks 配 have → have＋p.p.。",
+"trap": "for＋一段時間配完成式。"
+},
+{
+"v": "expect",
+"stem": "They are ＿＿ about thirty guests tonight.",
+"o": [
+"expecting",
+"expected",
+"expect",
+"expects"
+],
+"c": 0,
+"zh": "他們今晚預計會有大約三十位客人。",
+"why": "tonight 加上 are，表示現在的預期 → are＋V-ing。",
+"trap": "are 後面主動用 V-ing。"
+},
+{
+"v": "express",
+"stem": "She ＿＿ her thanks in a short note.",
+"o": [
+"expressed",
+"expressing",
+"express",
+"expresses"
+],
+"c": 0,
+"zh": "她在一張短信裡表達謝意。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "express",
+"stem": "The poet could not ＿＿ that sadness in words.",
+"o": [
+"express",
+"expressed",
+"expressing",
+"expresses"
+],
+"c": 0,
+"zh": "那位詩人沒辦法用言語表達那種悲傷。",
+"why": "could 是助動詞，後面接原形。",
+"trap": "could 是過去式的助動詞，但後面還是原形。"
+},
+{
+"v": "express",
+"stem": "Strong opinions are ＿＿ in this short letter.",
+"o": [
+"expressed",
+"expressing",
+"express",
+"to express"
+],
+"c": 0,
+"zh": "這封短信裡表達了強烈的意見。",
+"why": "意見是「被」表達的 → are＋p.p.。",
+"trap": "主詞是被表達的東西，所以是被動。"
+},
+{
+"v": "express",
+"stem": "Many parents have ＿＿ the same worry.",
+"o": [
+"expressed",
+"expressing",
+"express",
+"expresses"
+],
+"c": 0,
+"zh": "很多家長表達了同樣的擔憂。",
+"why": "have 後面接過去分詞。",
+"trap": "主詞是複數，所以是 have。"
+},
+{
+"v": "fail",
+"stem": "He ＿＿ the test and had to take it again.",
+"o": [
+"failed",
+"failing",
+"fail",
+"fails"
+],
+"c": 0,
+"zh": "他考試沒通過，必須再考一次。",
+"why": "和 had 並列，都是過去式。",
+"trap": "看到並列的 had 就知道空格要過去式。"
+},
+{
+"v": "fail",
+"stem": "This old printer ＿＿ every other week.",
+"o": [
+"fails",
+"failed",
+"failing",
+"fail"
+],
+"c": 0,
+"zh": "這台舊印表機每隔一週就壞一次。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "fail",
+"stem": "She has ＿＿ twice but keeps on trying.",
+"o": [
+"failed",
+"failing",
+"fail",
+"fails"
+],
+"c": 0,
+"zh": "她失敗兩次但繼續嘗試。",
+"why": "twice 配 has → has＋p.p.。",
+"trap": "句子裡的 keeps 是另一個子句的動詞，不影響空格。"
+},
+{
+"v": "fail",
+"stem": "The old engine is ＿＿ again today.",
+"o": [
+"failing",
+"failed",
+"fail",
+"fails"
+],
+"c": 0,
+"zh": "那台舊引擎今天又在出問題。",
+"why": "today 加上 is，表示正在發生 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
 }
 ]
