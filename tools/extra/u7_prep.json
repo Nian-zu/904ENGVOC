@@ -5159,5 +5159,1097 @@
   "c": 0,
   "zh": "這個位子已經有別人坐了。",
   "why": "被動語態用 by 帶出動作者。"
+ },
+ {
+  "w": "agree",
+  "stem": "They finally agreed ＿＿ our new plan.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "他們終於同意我們的新計畫。",
+  "why": "agree to＋提案、計畫；agree with＋人。"
+ },
+ {
+  "w": "apply",
+  "stem": "She applied ＿＿ a summer job at the bakery.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "她應徵麵包店的暑期工作。",
+  "why": "apply for＋工作、職位。"
+ },
+ {
+  "w": "arrive",
+  "stem": "The train arrived ＿＿ the small station on time.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "with"
+  ],
+  "c": 0,
+  "zh": "火車準時抵達那個小站。",
+  "why": "arrive at＋小地點；arrive in＋大城市或國家。"
+ },
+ {
+  "w": "base",
+  "stem": "This long film is based ＿＿ a true story.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "這部長片根據真實故事改編。",
+  "why": "be based on＝以……為根據。"
+ },
+ {
+  "w": "begin",
+  "stem": "Let us begin ＿＿ the very first question.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "我們從第一題開始吧。",
+  "why": "begin with＝從……開始。"
+ },
+ {
+  "w": "choose",
+  "stem": "You must choose ＿＿ the two bright colors.",
+  "o": [
+   "between",
+   "among",
+   "of",
+   "with"
+  ],
+  "c": 0,
+  "zh": "你必須從那兩個亮色中選一個。",
+  "why": "choose between＋兩者。"
+ },
+ {
+  "w": "cry",
+  "stem": "Do not cry ＿＿ a broken plastic toy.",
+  "o": [
+   "over",
+   "about",
+   "at",
+   "in"
+  ],
+  "c": 0,
+  "zh": "不要為一個壞掉的塑膠玩具哭。",
+  "why": "cry over＝為……而哭。"
+ },
+ {
+  "w": "differ",
+  "stem": "This new plan differs ＿＿ the old one.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "out"
+  ],
+  "c": 0,
+  "zh": "這個新計畫和舊的不同。",
+  "why": "differ from＝和……不同。"
+ },
+ {
+  "w": "disappear",
+  "stem": "My keys disappeared ＿＿ the kitchen table.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "out"
+  ],
+  "c": 0,
+  "zh": "我的鑰匙從廚房桌上不見了。",
+  "why": "disappear from＝從……消失。"
+ },
+ {
+  "w": "discuss",
+  "stem": "Discuss the whole problem ＿＿ your partner first.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "先和你的同伴討論整個問題。",
+  "why": "discuss something with somebody＝和某人討論某事。"
+ },
+ {
+  "w": "divide",
+  "stem": "Divide twenty ＿＿ four and you get five.",
+  "o": [
+   "by",
+   "with",
+   "on",
+   "in"
+  ],
+  "c": 0,
+  "zh": "二十除以四等於五。",
+  "why": "divide A by B＝A 除以 B。"
+ },
+ {
+  "w": "donate",
+  "stem": "They donated these new books ＿＿ our library.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "他們把這些新書捐給我們圖書館。",
+  "why": "donate something to＝把某物捐給……。"
+ },
+ {
+  "w": "end",
+  "stem": "The long story ends ＿＿ a happy wedding.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "那個長故事以一場快樂的婚禮結束。",
+  "why": "end with＝以……結束。"
+ },
+ {
+  "w": "exchange",
+  "stem": "She exchanged the small shirt ＿＿ a bigger one.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "她把小襯衫換成大一號的。",
+  "why": "exchange A for B＝把 A 換成 B。"
+ },
+ {
+  "w": "expect",
+  "stem": "Do not expect too much ＿＿ a small child.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "out"
+  ],
+  "c": 0,
+  "zh": "不要對小孩期待太多。",
+  "why": "expect something from＝對……有期待。"
+ },
+ {
+  "w": "fight",
+  "stem": "The angry workers fought ＿＿ the new rule.",
+  "o": [
+   "against",
+   "for",
+   "with",
+   "to"
+  ],
+  "c": 0,
+  "zh": "憤怒的工人反對那條新規定。",
+  "why": "fight against＝反對、對抗；fight for 是「為了爭取」。"
+ },
+ {
+  "w": "fight",
+  "stem": "The nurses fought ＿＿ better working hours.",
+  "o": [
+   "for",
+   "against",
+   "to",
+   "of"
+  ],
+  "c": 0,
+  "zh": "護士們爭取更好的工時。",
+  "why": "fight for＝為了爭取……而奮鬥。"
+ },
+ {
+  "w": "hide",
+  "stem": "The frightened cat hid ＿＿ the noisy children.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "out"
+  ],
+  "c": 0,
+  "zh": "那隻受驚的貓躲開吵鬧的孩子。",
+  "why": "hide from＝躲開……。"
+ },
+ {
+  "w": "hurry",
+  "stem": "She hurried ＿＿ the bus stop in the rain.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "她在雨中趕去公車站。",
+  "why": "hurry to＋地點。"
+ },
+ {
+  "w": "jump",
+  "stem": "He jumped ＿＿ the cold water without thinking.",
+  "o": [
+   "into",
+   "in",
+   "to",
+   "onto"
+  ],
+  "c": 0,
+  "zh": "他沒多想就跳進冷水裡。",
+  "why": "jump into＝跳進……裡面。"
+ },
+ {
+  "w": "lie",
+  "stem": "Never lie ＿＿ your own family members.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "絕不要對自己的家人說謊。",
+  "why": "lie to＋人＝對某人說謊。"
+ },
+ {
+  "w": "look",
+  "stem": "She looked ＿＿ the old photo album slowly.",
+  "o": [
+   "through",
+   "across",
+   "over",
+   "into"
+  ],
+  "c": 0,
+  "zh": "她慢慢翻看那本舊相簿。",
+  "why": "look through＝翻閱、瀏覽。"
+ },
+ {
+  "w": "matter",
+  "stem": "Your honest opinion matters ＿＿ me a lot.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "你誠實的意見對我很重要。",
+  "why": "matter to＋人＝對某人重要。"
+ },
+ {
+  "w": "move",
+  "stem": "They moved ＿＿ a bigger apartment last month.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "他們上個月搬到更大的公寓。",
+  "why": "move to＋新住處。"
+ },
+ {
+  "w": "pass",
+  "stem": "This train passes ＿＿ three very long tunnels.",
+  "o": [
+   "through",
+   "across",
+   "over",
+   "into"
+  ],
+  "c": 0,
+  "zh": "這班火車會穿過三個很長的隧道。",
+  "why": "pass through＝穿過……內部。"
+ },
+ {
+  "w": "pour",
+  "stem": "Pour the warm milk ＿＿ the tall glass.",
+  "o": [
+   "into",
+   "in",
+   "to",
+   "onto"
+  ],
+  "c": 0,
+  "zh": "把溫牛奶倒進高玻璃杯。",
+  "why": "pour into＝倒進……裡面。"
+ },
+ {
+  "w": "prefer",
+  "stem": "Most people here prefer rice ＿＿ fresh bread.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "這裡大部分的人喜歡米飯勝過新鮮麵包。",
+  "why": "prefer A to B＝比較喜歡 A 而不是 B。"
+ },
+ {
+  "w": "protect",
+  "stem": "Thick gloves protect your hands ＿＿ sharp edges.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "out"
+  ],
+  "c": 0,
+  "zh": "厚手套保護你的手不被利邊割到。",
+  "why": "protect somebody from＝保護某人免於……。"
+ },
+ {
+  "w": "provide",
+  "stem": "They provided us ＿＿ three warm blankets.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "他們提供我們三條溫暖的毯子。",
+  "why": "provide somebody with something＝提供某人某物。"
+ },
+ {
+  "w": "remove",
+  "stem": "Please remove these old stickers ＿＿ the window.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "out"
+  ],
+  "c": 0,
+  "zh": "請把這些舊貼紙從窗戶上撕掉。",
+  "why": "remove something from＝從……移除某物。"
+ },
+ {
+  "w": "respond",
+  "stem": "She responded ＿＿ my long letter very quickly.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "她很快回覆了我的長信。",
+  "why": "respond to＝回覆、回應。"
+ },
+ {
+  "w": "return",
+  "stem": "He returned ＿＿ his quiet hometown in May.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "他五月回到安靜的家鄉。",
+  "why": "return to＋地點。"
+ },
+ {
+  "w": "save",
+  "stem": "The doctor saved him ＿＿ a serious illness.",
+  "o": [
+   "from",
+   "of",
+   "by",
+   "out"
+  ],
+  "c": 0,
+  "zh": "醫生救他免於一場重病。",
+  "why": "save somebody from＝救某人免於……。"
+ },
+ {
+  "w": "share",
+  "stem": "Share the small cake ＿＿ your little brother.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "把那塊小蛋糕和你弟弟分享。",
+  "why": "share something with somebody＝和某人分享某物。"
+ },
+ {
+  "w": "sit",
+  "stem": "The tired old dog sat ＿＿ my school bag.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "那隻疲累的老狗坐在我的書包上。",
+  "why": "sit on＝坐在……上面。"
+ },
+ {
+  "w": "stay",
+  "stem": "She stayed ＿＿ her aunt the whole summer.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "她整個夏天住在姑姑那裡。",
+  "why": "stay with＋人＝住在某人家。"
+ },
+ {
+  "w": "step",
+  "stem": "He stepped ＿＿ the dark room very slowly.",
+  "o": [
+   "into",
+   "in",
+   "to",
+   "onto"
+  ],
+  "c": 0,
+  "zh": "他非常慢地走進那間暗房。",
+  "why": "step into＝走進……裡面。"
+ },
+ {
+  "w": "switch",
+  "stem": "They switched ＿＿ a cheaper phone plan.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "他們換成比較便宜的電話方案。",
+  "why": "switch to＝換成……。"
+ },
+ {
+  "w": "taste",
+  "stem": "This warm soup tastes ＿＿ fresh tomatoes.",
+  "o": [
+   "like",
+   "as",
+   "of",
+   "with"
+  ],
+  "c": 0,
+  "zh": "這碗熱湯嘗起來像新鮮番茄。",
+  "why": "taste like＋名詞＝嘗起來像……。"
+ },
+ {
+  "w": "tell",
+  "stem": "Please tell me ＿＿ your new school soon.",
+  "o": [
+   "about",
+   "of",
+   "to",
+   "for"
+  ],
+  "c": 0,
+  "zh": "請快告訴我你新學校的事。",
+  "why": "tell somebody about something＝告訴某人關於某事。"
+ },
+ {
+  "w": "tie",
+  "stem": "Tie the small boat ＿＿ that wooden post.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "把那艘小船綁在木樁上。",
+  "why": "tie something to＝把某物綁到……。"
+ },
+ {
+  "w": "travel",
+  "stem": "They traveled ＿＿ train across the whole country.",
+  "o": [
+   "by",
+   "with",
+   "on",
+   "in"
+  ],
+  "c": 0,
+  "zh": "他們坐火車橫越整個國家。",
+  "why": "by＋交通工具（不加 the）。"
+ },
+ {
+  "w": "vote",
+  "stem": "Most students voted ＿＿ the very first idea.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "大部分學生投票支持第一個想法。",
+  "why": "vote for＝投票支持。"
+ },
+ {
+  "w": "walk",
+  "stem": "They walked ＿＿ the quiet river path together.",
+  "o": [
+   "along",
+   "across",
+   "through",
+   "at"
+  ],
+  "c": 0,
+  "zh": "他們一起沿著安靜的河邊小徑走。",
+  "why": "walk along＝沿著……走。"
+ },
+ {
+  "w": "wave",
+  "stem": "She waved ＿＿ us from the upstairs window.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "她從樓上窗戶向我們揮手。",
+  "why": "wave to＋人＝向某人揮手。"
+ },
+ {
+  "w": "welcome",
+  "stem": "Welcome ＿＿ our bright new school library!",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "歡迎來到我們明亮的新圖書館！",
+  "why": "Welcome to＋地點。"
+ },
+ {
+  "w": "whisper",
+  "stem": "He whispered something funny ＿＿ his best friend.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "他對好朋友低聲說了件好笑的事。",
+  "why": "whisper to＋人＝對某人低聲說。"
+ },
+ {
+  "w": "wipe",
+  "stem": "Wipe the long table ＿＿ a damp cloth.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "用溼布擦那張長桌。",
+  "why": "with＋工具＝用某個東西。"
+ },
+ {
+  "w": "wrap",
+  "stem": "Wrap the small gift ＿＿ bright red paper.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "用鮮紅色的紙包那個小禮物。",
+  "why": "wrap something in＝用……包起來。"
+ },
+ {
+  "w": "bring",
+  "stem": "Please bring this short note ＿＿ your parents.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "請把這張短箋帶給你父母。",
+  "why": "bring something to somebody＝把某物帶給某人。"
+ },
+ {
+  "w": "angry",
+  "stem": "She was angry ＿＿ her own careless mistake.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "with"
+  ],
+  "c": 0,
+  "zh": "她對自己粗心的錯誤生氣。",
+  "why": "be angry at＋事情；be angry with＋人。"
+ },
+ {
+  "w": "bad",
+  "stem": "He is quite bad ＿＿ remembering new names.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "with"
+  ],
+  "c": 0,
+  "zh": "他很不會記新名字。",
+  "why": "be bad at＝不擅長；be good at 是擅長。"
+ },
+ {
+  "w": "certain",
+  "stem": "Are you certain ＿＿ the meeting time?",
+  "o": [
+   "about",
+   "to",
+   "for",
+   "with"
+  ],
+  "c": 0,
+  "zh": "你確定開會時間嗎？",
+  "why": "be certain about＝對……確定。"
+ },
+ {
+  "w": "clear",
+  "stem": "The simple answer was clear ＿＿ everyone.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "那個簡單的答案對每個人都很清楚。",
+  "why": "be clear to＋人＝對某人來說很清楚。"
+ },
+ {
+  "w": "cruel",
+  "stem": "Never be cruel ＿＿ animals or small children.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "絕不要對動物或小孩殘忍。",
+  "why": "be cruel to＝對……殘忍。"
+ },
+ {
+  "w": "dangerous",
+  "stem": "That narrow road is dangerous ＿＿ young cyclists.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "那條窄路對年輕騎士很危險。",
+  "why": "be dangerous for＝對……危險。"
+ },
+ {
+  "w": "eager",
+  "stem": "The children were eager ＿＿ the long holiday.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "孩子們很渴望那個長假。",
+  "why": "be eager for＋名詞＝渴望……。"
+ },
+ {
+  "w": "equal",
+  "stem": "Two plus three is equal ＿＿ five.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "二加三等於五。",
+  "why": "be equal to＝等於。"
+ },
+ {
+  "w": "famous",
+  "stem": "That fishing village is famous ＿＿ its sunsets.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "那個漁村以日落聞名。",
+  "why": "be famous for＝以……聞名。"
+ },
+ {
+  "w": "friendly",
+  "stem": "Our new neighbor is friendly ＿＿ everyone here.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "我們的新鄰居對這裡每個人都友善。",
+  "why": "be friendly to＝對……友善。"
+ },
+ {
+  "w": "helpful",
+  "stem": "These short notes are helpful ＿＿ new students.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "這些簡短的筆記對新生很有幫助。",
+  "why": "be helpful to＋人。"
+ },
+ {
+  "w": "important",
+  "stem": "Your own health is important ＿＿ your family.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "你的健康對你的家人很重要。",
+  "why": "be important to＋人。"
+ },
+ {
+  "w": "kind",
+  "stem": "Please be kind ＿＿ the younger children today.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "今天請對年紀小的孩子友善。",
+  "why": "be kind to＝對……友善。"
+ },
+ {
+  "w": "necessary",
+  "stem": "Clean water is necessary ＿＿ every living thing.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "乾淨的水對每個生物都是必需的。",
+  "why": "be necessary for＝對……是必需的。"
+ },
+ {
+  "w": "new",
+  "stem": "She is still new ＿＿ this busy neighborhood.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "她對這個熱鬧的社區還很陌生。",
+  "why": "be new to＝對……還不熟。"
+ },
+ {
+  "w": "polite",
+  "stem": "Always be polite ＿＿ the restaurant servers.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "永遠要對餐廳服務生有禮貌。",
+  "why": "be polite to＝對……有禮貌。"
+ },
+ {
+  "w": "useful",
+  "stem": "This small tool is useful ＿＿ opening cans.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "這個小工具可以用來開罐頭。",
+  "why": "be useful for＋V-ing＝用來做……。"
+ },
+ {
+  "w": "advice",
+  "stem": "She gave me good advice ＿＿ studying English.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "她給我讀英文的好建議。",
+  "why": "advice on＝關於……的建議。"
+ },
+ {
+  "w": "chance",
+  "stem": "There is little chance ＿＿ rain this afternoon.",
+  "o": [
+   "of",
+   "from",
+   "in",
+   "for"
+  ],
+  "c": 0,
+  "zh": "今天下午幾乎不會下雨。",
+  "why": "the chance of＝……的可能性。"
+ },
+ {
+  "w": "increase",
+  "stem": "There was a big increase ＿＿ the ticket price.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "票價大幅上漲。",
+  "why": "an increase in＝……的增加。"
+ },
+ {
+  "w": "lack",
+  "stem": "All the plants died from a lack ＿＿ water.",
+  "o": [
+   "of",
+   "from",
+   "in",
+   "for"
+  ],
+  "c": 0,
+  "zh": "所有植物都因缺水而死。",
+  "why": "a lack of＝缺乏……。"
+ },
+ {
+  "w": "need",
+  "stem": "There is no need ＿＿ so much loud noise.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "沒必要製造這麼大的噪音。",
+  "why": "no need for＋名詞＝不需要……。"
+ },
+ {
+  "w": "price",
+  "stem": "The price ＿＿ these leather shoes is too high.",
+  "o": [
+   "of",
+   "from",
+   "in",
+   "for"
+  ],
+  "c": 0,
+  "zh": "這雙皮鞋的價錢太高了。",
+  "why": "the price of＝……的價格。"
+ },
+ {
+  "w": "problem",
+  "stem": "What is the problem ＿＿ this old printer?",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "by"
+  ],
+  "c": 0,
+  "zh": "這台舊印表機有什麼問題？",
+  "why": "the problem with＝……的問題。"
+ },
+ {
+  "w": "respect",
+  "stem": "He has great respect ＿＿ all his teachers.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "他非常尊敬所有老師。",
+  "why": "respect for＝對……的尊敬。"
+ },
+ {
+  "w": "solution",
+  "stem": "We found a simple solution ＿＿ the whole problem.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "我們找到解決整個問題的簡單辦法。",
+  "why": "the solution to＝……的解決辦法。"
+ },
+ {
+  "w": "way",
+  "stem": "Is there another way ＿＿ solve this puzzle?",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "還有別的方法解這個謎題嗎？",
+  "why": "a way to＋原形動詞＝做某事的方法。"
+ },
+ {
+  "w": "visit",
+  "stem": "Our short visit ＿＿ the science museum was fun.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "我們短短的科學博物館之行很有趣。",
+  "why": "a visit to＋地點。"
+ },
+ {
+  "w": "reply",
+  "stem": "He wrote a polite reply ＿＿ her long email.",
+  "o": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "他對她的長信寫了禮貌的回覆。",
+  "why": "a reply to＝……的回覆。"
+ },
+ {
+  "w": "congratulate",
+  "stem": "They congratulated her ＿＿ winning the first prize.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "他們祝賀她贏得第一名。",
+  "why": "congratulate somebody on something＝為某事祝賀某人。"
+ },
+ {
+  "w": "apologize",
+  "stem": "He apologized ＿＿ shouting at his little sister.",
+  "o": [
+   "for",
+   "to",
+   "of",
+   "in"
+  ],
+  "c": 0,
+  "zh": "他為對妹妹大吼道歉。",
+  "why": "apologize for＋做了什麼事。"
+ },
+ {
+  "w": "smell",
+  "stem": "The whole kitchen smelled ＿＿ burning toast.",
+  "o": [
+   "of",
+   "like",
+   "with",
+   "from"
+  ],
+  "c": 0,
+  "zh": "整個廚房聞起來有烤焦吐司的味道。",
+  "why": "smell of＝有……的味道。"
+ },
+ {
+  "w": "crash",
+  "stem": "The heavy truck crashed ＿＿ a low stone wall.",
+  "o": [
+   "into",
+   "in",
+   "to",
+   "onto"
+  ],
+  "c": 0,
+  "zh": "那輛重卡車撞上一道矮石牆。",
+  "why": "crash into＝撞上……。"
+ },
+ {
+  "w": "surround",
+  "stem": "The empty old house was surrounded ＿＿ tall trees.",
+  "o": [
+   "by",
+   "with",
+   "on",
+   "in"
+  ],
+  "c": 0,
+  "zh": "那棟空的老房子被高樹圍繞。",
+  "why": "被動語態用 by 帶出動作者。"
  }
 ]
