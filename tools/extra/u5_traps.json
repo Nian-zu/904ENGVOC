@@ -8384,5 +8384,845 @@
 "zh": "沒有繩子攀爬很危險。",
 "why": "to 後面接原形：to climb。",
 "trap": "It is 是另一個結構，決定空格的是 to。"
+},
+{
+"v": "care",
+"stem": "He does not ＿＿ about the result at all.",
+"o": [
+"care",
+"cared",
+"caring",
+"cares"
+],
+"c": 0,
+"zh": "他完全不在乎結果。",
+"why": "does not 的 does 是助動詞，後面接原形。",
+"trap": "does 已經加了 s，空格不可以再加。"
+},
+{
+"v": "care",
+"stem": "She really ＿＿ about all her students.",
+"o": [
+"cares",
+"cared",
+"caring",
+"care"
+],
+"c": 0,
+"zh": "她真的很在乎她所有的學生。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "care",
+"stem": "Who is ＿＿ for the cat this week?",
+"o": [
+"caring",
+"cared",
+"care",
+"cares"
+],
+"c": 0,
+"zh": "這星期誰在照顧那隻貓？",
+"why": "is 加上這段時間在做 → is＋V-ing。",
+"trap": "care 字尾是 e，V-ing 要去 e：caring。"
+},
+{
+"v": "care",
+"stem": "They have ＿＿ for him since last March.",
+"o": [
+"cared",
+"caring",
+"care",
+"cares"
+],
+"c": 0,
+"zh": "從去年三月他們就一直照顧他。",
+"why": "since 配 have → have＋p.p.。",
+"trap": "since 一出現就是完成式。"
+},
+{
+"v": "cause",
+"stem": "The accident was ＿＿ by the heavy rain.",
+"o": [
+"caused",
+"causing",
+"cause",
+"to cause"
+],
+"c": 0,
+"zh": "那場意外是大雨造成的。",
+"why": "意外是「被」造成的（by the rain）→ was＋p.p.。",
+"trap": "by the rain 是動作者，被動句的線索。"
+},
+{
+"v": "cause",
+"stem": "A loose wire ＿＿ the whole blackout.",
+"o": [
+"caused",
+"causing",
+"cause",
+"causes"
+],
+"c": 0,
+"zh": "一條鬆掉的電線造成整場停電。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "cause",
+"stem": "Those words have ＿＿ a lot of pain.",
+"o": [
+"caused",
+"causing",
+"cause",
+"causes"
+],
+"c": 0,
+"zh": "那些話造成很多傷害。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "cause",
+"stem": "The new road is ＿＿ a lot of noise.",
+"o": [
+"causing",
+"caused",
+"cause",
+"causes"
+],
+"c": 0,
+"zh": "新的路正在造成很多噪音。",
+"why": "is 加上正在發生 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "charge",
+"stem": "No fee is ＿＿ for children under six.",
+"o": [
+"charged",
+"charging",
+"charge",
+"to charge"
+],
+"c": 0,
+"zh": "六歲以下兒童不收費。",
+"why": "費用是「被」收取的 → is＋p.p.。",
+"trap": "主詞是被收取的東西，所以是被動。"
+},
+{
+"v": "charge",
+"stem": "She is ＿＿ the battery in the car.",
+"o": [
+"charging",
+"charged",
+"charge",
+"charges"
+],
+"c": 0,
+"zh": "她正在車上充電池。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "charge",
+"stem": "They have ＿＿ us twice for one meal.",
+"o": [
+"charged",
+"charging",
+"charge",
+"charges"
+],
+"c": 0,
+"zh": "他們一餐向我們收了兩次錢。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "charge",
+"stem": "They will ＿＿ you for the extra bag.",
+"o": [
+"charge",
+"charged",
+"charging",
+"charges"
+],
+"c": 0,
+"zh": "他們會為那件多出來的行李收費。",
+"why": "will 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "chase",
+"stem": "The dog ＿＿ the cat up the tree.",
+"o": [
+"chased",
+"chasing",
+"chase",
+"chases"
+],
+"c": 0,
+"zh": "那隻狗把貓追上樹。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "chase",
+"stem": "Two boys were ＿＿ each other in the yard.",
+"o": [
+"chasing",
+"chased",
+"chase",
+"chases"
+],
+"c": 0,
+"zh": "兩個男孩在院子裡互相追。",
+"why": "過去某段時間正在做，他們自己追（主動）→ were＋V-ing。",
+"trap": "were 後面接 V-ing 還是 p.p.，看主詞是追的人還是被追的。"
+},
+{
+"v": "chase",
+"stem": "Police have ＿＿ him for three days.",
+"o": [
+"chased",
+"chasing",
+"chase",
+"chases"
+],
+"c": 0,
+"zh": "警方已經追了他三天。",
+"why": "for three days 配 have → have＋p.p.。",
+"trap": "police 當複數用，所以是 have 不是 has。"
+},
+{
+"v": "chase",
+"stem": "Do not ＿＿ the chickens around the farm.",
+"o": [
+"chase",
+"chased",
+"chasing",
+"chases"
+],
+"c": 0,
+"zh": "不要在農場追那些雞。",
+"why": "Do not 的 do 是助動詞，後面接原形。",
+"trap": "否定句的 do 也是助動詞，後面一律原形。"
+},
+{
+"v": "clear",
+"stem": "Please ＿＿ the snow off the front steps.",
+"o": [
+"clear",
+"cleared",
+"clearing",
+"clears"
+],
+"c": 0,
+"zh": "請把前階梯上的雪清掉。",
+"why": "祈使句動詞用原形：Please clear。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "clear",
+"stem": "The snow is ＿＿ from the road each morning.",
+"o": [
+"cleared",
+"clearing",
+"clear",
+"to clear"
+],
+"c": 0,
+"zh": "雪每天早上從路上清除。",
+"why": "雪是「被」清除的 → is＋p.p.。",
+"trap": "雪不會自己清，主詞是被動的一方。"
+},
+{
+"v": "clear",
+"stem": "They have ＿＿ all the boxes away.",
+"o": [
+"cleared",
+"clearing",
+"clear",
+"clears"
+],
+"c": 0,
+"zh": "他們已經把所有箱子清走。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "clear",
+"stem": "The sky is ＿＿ up after the storm.",
+"o": [
+"clearing",
+"cleared",
+"clear",
+"clears"
+],
+"c": 0,
+"zh": "暴風雨過後天空正轉晴。",
+"why": "is 加上正在變化 → is＋V-ing。",
+"trap": "天空自己轉晴，所以是主動進行。"
+},
+{
+"v": "close",
+"stem": "The side door is ＿＿ at six every day.",
+"o": [
+"closed",
+"closing",
+"close",
+"to close"
+],
+"c": 0,
+"zh": "側門每天六點關。",
+"why": "門是「被」關的 → is＋p.p.。",
+"trap": "門不會自己關，主詞是被動的一方。"
+},
+{
+"v": "close",
+"stem": "This small shop ＿＿ early every Sunday.",
+"o": [
+"closes",
+"closed",
+"closing",
+"close"
+],
+"c": 0,
+"zh": "這家小店每個星期天都早關。",
+"why": "every Sunday 是常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時，動詞要配合主詞變化。"
+},
+{
+"v": "close",
+"stem": "Please ＿＿ the window, it is cold.",
+"o": [
+"close",
+"closed",
+"closing",
+"closes"
+],
+"c": 0,
+"zh": "請關窗，很冷。",
+"why": "祈使句動詞用原形：Please close。",
+"trap": "句子裡的 is 是另一個子句的，不影響空格。"
+},
+{
+"v": "close",
+"stem": "They have ＿＿ the old factory for good.",
+"o": [
+"closed",
+"closing",
+"close",
+"closes"
+],
+"c": 0,
+"zh": "他們已經永久關掉那間老工廠。",
+"why": "have 後面接過去分詞。",
+"trap": "同一個 closed，配 is 是被動，配 have 是完成式。"
+},
+{
+"v": "complain",
+"stem": "Several parents ＿＿ about the new rule.",
+"o": [
+"complained",
+"complaining",
+"complain",
+"complains"
+],
+"c": 0,
+"zh": "有幾位家長抱怨那項新規定。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "parents 是複數，但過去式不分單複數。"
+},
+{
+"v": "complain",
+"stem": "He ＿＿ about the food every single day.",
+"o": [
+"complains",
+"complained",
+"complaining",
+"complain"
+],
+"c": 0,
+"zh": "他每天都抱怨食物。",
+"why": "every day 是常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "沒有助動詞時就看主詞。"
+},
+{
+"v": "complain",
+"stem": "Why are you ＿＿ about the noise again?",
+"o": [
+"complaining",
+"complained",
+"complain",
+"complains"
+],
+"c": 0,
+"zh": "你為什麼又在抱怨噪音？",
+"why": "are 加上現在正在發生 → are＋V-ing。",
+"trap": "疑問句的 are 後面一樣接 V-ing。"
+},
+{
+"v": "complain",
+"stem": "Nobody has ＿＿ about it so far.",
+"o": [
+"complained",
+"complaining",
+"complain",
+"complains"
+],
+"c": 0,
+"zh": "到目前為止沒有人抱怨過。",
+"why": "so far 配 has → has＋p.p.。",
+"trap": "Nobody 當單數用，所以是 has。"
+},
+{
+"v": "complete",
+"stem": "The form is ＿＿ in black ink only.",
+"o": [
+"completed",
+"completing",
+"complete",
+"to complete"
+],
+"c": 0,
+"zh": "這張表只能用黑筆填寫。",
+"why": "表格是「被」填寫的 → is＋p.p.。",
+"trap": "表格不會自己填，主詞是被動的一方。"
+},
+{
+"v": "complete",
+"stem": "She has ＿＿ every task on the list.",
+"o": [
+"completed",
+"completing",
+"complete",
+"completes"
+],
+"c": 0,
+"zh": "清單上每項工作她都完成了。",
+"why": "have／has 後面接過去分詞。",
+"trap": "has 後面不能放原形。"
+},
+{
+"v": "complete",
+"stem": "He needs two more weeks to ＿＿ it.",
+"o": [
+"complete",
+"completed",
+"completing",
+"completes"
+],
+"c": 0,
+"zh": "他還需要兩週才能完成。",
+"why": "to 後面接原形：to complete。",
+"trap": "needs 已經加了 s，to 後面不跟著變。"
+},
+{
+"v": "complete",
+"stem": "They are ＿＿ the last part today.",
+"o": [
+"completing",
+"completed",
+"complete",
+"completes"
+],
+"c": 0,
+"zh": "他們今天正在完成最後一部分。",
+"why": "today 加上 are，表示正在進行 → are＋V-ing。",
+"trap": "are 後面主動用 V-ing。"
+},
+{
+"v": "connect",
+"stem": "These two rooms are ＿＿ by a short hall.",
+"o": [
+"connected",
+"connecting",
+"connect",
+"to connect"
+],
+"c": 0,
+"zh": "這兩間房間由一條短走廊相連。",
+"why": "房間是「被」連接的 → are＋p.p.。",
+"trap": "房間不會自己連，主詞是被動的一方。"
+},
+{
+"v": "connect",
+"stem": "Please ＿＿ the red wire to the black one.",
+"o": [
+"connect",
+"connected",
+"connecting",
+"connects"
+],
+"c": 0,
+"zh": "請把紅線接到黑線上。",
+"why": "祈使句動詞用原形：Please connect。",
+"trap": "祈使句沒有主詞，動詞直接原形。"
+},
+{
+"v": "connect",
+"stem": "They have ＿＿ the new building to the old.",
+"o": [
+"connected",
+"connecting",
+"connect",
+"connects"
+],
+"c": 0,
+"zh": "他們已經把新大樓和舊大樓連起來。",
+"why": "have 後面接過去分詞。",
+"trap": "have 後面不能放原形。"
+},
+{
+"v": "connect",
+"stem": "The workers are ＿＿ the water pipes now.",
+"o": [
+"connecting",
+"connected",
+"connect",
+"connects"
+],
+"c": 0,
+"zh": "工人現在正在接水管。",
+"why": "now 加上 are，表示正在進行 → are＋V-ing。",
+"trap": "工人自己接（主動），所以用 V-ing。"
+},
+{
+"v": "consider",
+"stem": "You should ＿＿ her feelings as well.",
+"o": [
+"consider",
+"considered",
+"considering",
+"considers"
+],
+"c": 0,
+"zh": "你也應該考慮她的感受。",
+"why": "should 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "consider",
+"stem": "She is ＿＿ a different school this year.",
+"o": [
+"considering",
+"considered",
+"consider",
+"considers"
+],
+"c": 0,
+"zh": "她今年正在考慮另一所學校。",
+"why": "this year 加上 is，表示這段時間在做 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "consider",
+"stem": "We have ＿＿ every possible answer already.",
+"o": [
+"considered",
+"considering",
+"consider",
+"considers"
+],
+"c": 0,
+"zh": "每個可能的答案我們都考慮過了。",
+"why": "already 配 have → have＋p.p.。",
+"trap": "already 配完成式。"
+},
+{
+"v": "consider",
+"stem": "He is ＿＿ the best player in the team.",
+"o": [
+"considered",
+"considering",
+"consider",
+"to consider"
+],
+"c": 0,
+"zh": "他被認為是隊上最好的球員。",
+"why": "他是「被」認為的 → is＋p.p.。",
+"trap": "和上一題比：自己考慮用 V-ing，被認為用 p.p.。"
+},
+{
+"v": "contain",
+"stem": "This box ＿＿ all my old letters.",
+"o": [
+"contains",
+"contained",
+"containing",
+"contain"
+],
+"c": 0,
+"zh": "這個箱子裝著我所有的舊信。",
+"why": "講常態、沒有助動詞，主詞第三人稱單數。",
+"trap": "letters 是複數，但那是受詞，不影響動詞。"
+},
+{
+"v": "contain",
+"stem": "The bag ＿＿ nothing but old paper.",
+"o": [
+"contained",
+"containing",
+"contain",
+"contains"
+],
+"c": 0,
+"zh": "那個袋子裡只有舊紙。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "contain",
+"stem": "This drink does not ＿＿ any sugar.",
+"o": [
+"contain",
+"contained",
+"containing",
+"contains"
+],
+"c": 0,
+"zh": "這個飲料不含糖。",
+"why": "does not 的 does 是助動詞，後面接原形。",
+"trap": "does 已經加了 s，空格不可以再加。"
+},
+{
+"v": "contain",
+"stem": "These jars have ＿＿ rice for years.",
+"o": [
+"contained",
+"containing",
+"contain",
+"contains"
+],
+"c": 0,
+"zh": "這些罐子裝米裝了好幾年。",
+"why": "for years 配 have → have＋p.p.。",
+"trap": "for＋一段時間配完成式。"
+},
+{
+"v": "continue",
+"stem": "The rain ＿＿ all through the night.",
+"o": [
+"continued",
+"continuing",
+"continue",
+"continues"
+],
+"c": 0,
+"zh": "雨一整晚沒停。",
+"why": "敘述已發生的事、沒有助動詞，用過去式。",
+"trap": "沒有助動詞時，動詞自己變過去式。"
+},
+{
+"v": "continue",
+"stem": "The talks are ＿＿ until this Friday.",
+"o": [
+"continuing",
+"continued",
+"continue",
+"continues"
+],
+"c": 0,
+"zh": "會談會持續到這個星期五。",
+"why": "are 加上持續在進行 → are＋V-ing。",
+"trap": "talks 是複數，所以是 are 不是 is。"
+},
+{
+"v": "continue",
+"stem": "Prices have ＿＿ to rise this whole year.",
+"o": [
+"continued",
+"continuing",
+"continue",
+"continues"
+],
+"c": 0,
+"zh": "物價今年一直持續上漲。",
+"why": "this year 還沒過完 → have＋p.p.。",
+"trap": "句子裡的 to rise 是另一件事，不影響空格。"
+},
+{
+"v": "continue",
+"stem": "We will ＿＿ after a short break.",
+"o": [
+"continue",
+"continued",
+"continuing",
+"continues"
+],
+"c": 0,
+"zh": "短暫休息後我們會繼續。",
+"why": "will 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "control",
+"stem": "The lights are ＿＿ by this small switch.",
+"o": [
+"controlled",
+"controlling",
+"control",
+"to control"
+],
+"c": 0,
+"zh": "燈由這個小開關控制。",
+"why": "燈是「被」控制的 → are＋p.p.。",
+"trap": "control 的過去分詞要雙寫 l：controlled。"
+},
+{
+"v": "control",
+"stem": "You must ＿＿ your temper in class.",
+"o": [
+"control",
+"controlled",
+"controlling",
+"controls"
+],
+"c": 0,
+"zh": "上課你必須控制脾氣。",
+"why": "must 是助動詞，後面接原形。",
+"trap": "助動詞後面一律原形。"
+},
+{
+"v": "control",
+"stem": "He is ＿＿ the robot with his phone.",
+"o": [
+"controlling",
+"controlled",
+"control",
+"controls"
+],
+"c": 0,
+"zh": "他正用手機操控那個機器人。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "controlling 也要雙寫 l。"
+},
+{
+"v": "control",
+"stem": "They have ＿＿ the fire at last.",
+"o": [
+"controlled",
+"controlling",
+"control",
+"controls"
+],
+"c": 0,
+"zh": "他們終於控制住火勢。",
+"why": "at last 配 have → have＋p.p.。",
+"trap": "have 後面要用過去分詞。"
+},
+{
+"v": "correct",
+"stem": "Every test is ＿＿ by two teachers here.",
+"o": [
+"corrected",
+"correcting",
+"correct",
+"to correct"
+],
+"c": 0,
+"zh": "這裡每份考卷都由兩位老師批改。",
+"why": "考卷是「被」批改的（by two teachers）→ is＋p.p.。",
+"trap": "Every test 是單數，所以是 is 不是 are。"
+},
+{
+"v": "correct",
+"stem": "Please ＿＿ the three mistakes in red.",
+"o": [
+"correct",
+"corrected",
+"correcting",
+"corrects"
+],
+"c": 0,
+"zh": "請用紅筆改那三個錯誤。",
+"why": "祈使句動詞用原形：Please correct。",
+"trap": "mistakes 是複數，但那是受詞，不影響空格。"
+},
+{
+"v": "correct",
+"stem": "She has ＿＿ every spelling error in red.",
+"o": [
+"corrected",
+"correcting",
+"correct",
+"corrects"
+],
+"c": 0,
+"zh": "她用紅筆改掉每個拼字錯誤。",
+"why": "have／has 後面接過去分詞。",
+"trap": "has 後面不能放原形。"
+},
+{
+"v": "correct",
+"stem": "He is ＿＿ his own work right now.",
+"o": [
+"correcting",
+"corrected",
+"correct",
+"corrects"
+],
+"c": 0,
+"zh": "他現在正在改自己的作業。",
+"why": "right now 是現在 → is＋V-ing。",
+"trap": "is 後面主動用 V-ing。"
+},
+{
+"v": "create",
+"stem": "This logo was ＿＿ by a young artist.",
+"o": [
+"created",
+"creating",
+"create",
+"to create"
+],
+"c": 0,
+"zh": "這個標誌是一位年輕藝術家設計的。",
+"why": "標誌是「被」創作的（by an artist）→ was＋p.p.。",
+"trap": "by an artist 是動作者，被動句的線索。"
+},
+{
+"v": "create",
+"stem": "They have ＿＿ a brand new school song.",
+"o": [
+"created",
+"creating",
+"create",
+"creates"
+],
+"c": 0,
+"zh": "他們創作了一首全新的校歌。",
+"why": "動作做完而且影響到現在 → have＋p.p.。",
+"trap": "have 後面要用過去分詞。"
+},
+{
+"v": "create",
+"stem": "She is ＿＿ a map of the whole school.",
+"o": [
+"creating",
+"created",
+"create",
+"creates"
+],
+"c": 0,
+"zh": "她正在畫整個學校的地圖。",
+"why": "is 加上正在進行 → is＋V-ing。",
+"trap": "create 字尾是 e，V-ing 要去 e：creating。"
+},
+{
+"v": "create",
+"stem": "He used soft clay to ＿＿ a small bird.",
+"o": [
+"create",
+"created",
+"creating",
+"creates"
+],
+"c": 0,
+"zh": "他用軟陶土做出一隻小鳥。",
+"why": "to 後面接原形：to create。",
+"trap": "used 是過去式，to 後面不跟著變。"
 }
 ]
