@@ -5398,5 +5398,869 @@
   ],
   "c": 0,
   "zh": "我們學校的餐廳十一點半開。"
+ },
+ {
+  "w": "dirty",
+  "stem": "His shoes were ＿＿ after the muddy walk.",
+  "o": [
+   "dirty",
+   "clean",
+   "positive",
+   "boring"
+  ],
+  "c": 0,
+  "zh": "走過泥地後他的鞋很髒。"
+ },
+ {
+  "w": "dirty",
+  "stem": "Do not drink from that ＿＿ glass.",
+  "o": [
+   "dirty",
+   "clean",
+   "positive",
+   "boring"
+  ],
+  "c": 0,
+  "zh": "不要用那個髒杯子喝水。"
+ },
+ {
+  "w": "dirty",
+  "stem": "The windows look ＿＿ in the morning light.",
+  "o": [
+   "dirty",
+   "clean",
+   "positive",
+   "boring"
+  ],
+  "c": 0,
+  "zh": "窗戶在晨光下看起來很髒。"
+ },
+ {
+  "w": "disaster",
+  "stem": "The flood was the worst ＿＿ in forty years.",
+  "o": [
+   "disaster",
+   "schedule",
+   "brush",
+   "favor"
+  ],
+  "c": 0,
+  "zh": "那場洪水是四十年來最嚴重的災難。"
+ },
+ {
+  "w": "disaster",
+  "stem": "One small mistake turned the party into a ＿＿.",
+  "o": [
+   "disaster",
+   "schedule",
+   "brush",
+   "favor"
+  ],
+  "c": 0,
+  "zh": "一個小錯把派對變成災難。"
+ },
+ {
+  "w": "disaster",
+  "stem": "The town still rebuilds after the ＿＿.",
+  "o": [
+   "disaster",
+   "schedule",
+   "brush",
+   "favor"
+  ],
+  "c": 0,
+  "zh": "那個鎮災難後還在重建。"
+ },
+ {
+  "w": "discipline",
+  "stem": "The team's ＿＿ improved after the new coach came.",
+  "o": [
+   "discipline",
+   "stranger",
+   "career",
+   "magazine"
+  ],
+  "c": 0,
+  "zh": "新教練來後球隊的紀律改善了。"
+ },
+ {
+  "w": "discipline",
+  "stem": "Learning an instrument takes real ＿＿.",
+  "o": [
+   "discipline",
+   "stranger",
+   "career",
+   "magazine"
+  ],
+  "c": 0,
+  "zh": "學樂器需要真正的紀律。"
+ },
+ {
+  "w": "discipline",
+  "stem": "Her ＿＿ in the morning surprised her family.",
+  "o": [
+   "discipline",
+   "stranger",
+   "career",
+   "magazine"
+  ],
+  "c": 0,
+  "zh": "她早上的自律讓家人驚訝。"
+ },
+ {
+  "w": "discount",
+  "stem": "Students get a ten percent ＿＿ on tickets.",
+  "o": [
+   "discount",
+   "elevator",
+   "blackboard",
+   "scenery"
+  ],
+  "c": 0,
+  "zh": "學生買票有一成折扣。"
+ },
+ {
+  "w": "discount",
+  "stem": "The shop offers no ＿＿ during the holiday.",
+  "o": [
+   "discount",
+   "elevator",
+   "blackboard",
+   "scenery"
+  ],
+  "c": 0,
+  "zh": "那家店假日不打折。"
+ },
+ {
+  "w": "discount",
+  "stem": "She asked for a small ＿＿ on the damaged box.",
+  "o": [
+   "discount",
+   "elevator",
+   "blackboard",
+   "scenery"
+  ],
+  "c": 0,
+  "zh": "她要求受損箱子打一點折。"
+ },
+ {
+  "w": "disease",
+  "stem": "Clean water prevents many kinds of ＿＿.",
+  "o": [
+   "disease",
+   "receipt",
+   "soldier",
+   "envelope"
+  ],
+  "c": 0,
+  "zh": "乾淨的水能預防許多疾病。"
+ },
+ {
+  "w": "disease",
+  "stem": "The ＿＿ spread quickly through the orchard.",
+  "o": [
+   "disease",
+   "receipt",
+   "soldier",
+   "envelope"
+  ],
+  "c": 0,
+  "zh": "那個病害在果園裡迅速擴散。"
+ },
+ {
+  "w": "disease",
+  "stem": "Doctors found the ＿＿ early enough to treat it.",
+  "o": [
+   "disease",
+   "receipt",
+   "soldier",
+   "envelope"
+  ],
+  "c": 0,
+  "zh": "醫生發現得早，那個病能治。"
+ },
+ {
+  "w": "distance",
+  "stem": "At that ＿＿ the sign was hard to read.",
+  "o": [
+   "distance",
+   "ability",
+   "principal",
+   "average"
+  ],
+  "c": 0,
+  "zh": "在那個距離下那個標誌很難看清。"
+ },
+ {
+  "w": "distance",
+  "stem": "He can judge ＿＿ well with one eye closed.",
+  "o": [
+   "distance",
+   "ability",
+   "principal",
+   "average"
+  ],
+  "c": 0,
+  "zh": "他閉一隻眼也能判斷距離。"
+ },
+ {
+  "w": "distance",
+  "stem": "She keeps a safe ＿＿ behind the truck.",
+  "o": [
+   "distance",
+   "ability",
+   "principal",
+   "average"
+  ],
+  "c": 0,
+  "zh": "她和卡車保持安全距離。"
+ },
+ {
+  "w": "dizzy",
+  "stem": "Standing up too fast made her ＿＿.",
+  "o": [
+   "dizzy",
+   "complex",
+   "empty",
+   "lazy"
+  ],
+  "c": 0,
+  "zh": "站太快讓她頭暈。"
+ },
+ {
+  "w": "dizzy",
+  "stem": "He felt ＿＿ after spinning on the chair.",
+  "o": [
+   "dizzy",
+   "complex",
+   "empty",
+   "lazy"
+  ],
+  "c": 0,
+  "zh": "他在椅子上轉圈後覺得頭暈。"
+ },
+ {
+  "w": "dizzy",
+  "stem": "The heat left every runner slightly ＿＿.",
+  "o": [
+   "dizzy",
+   "complex",
+   "empty",
+   "lazy"
+  ],
+  "c": 0,
+  "zh": "高溫讓每位跑者都有點頭暈。"
+ },
+ {
+  "w": "dollar",
+  "stem": "The whole bunch cost one ＿＿ at the stall.",
+  "o": [
+   "dollar",
+   "hundred",
+   "plate",
+   "mystery"
+  ],
+  "c": 0,
+  "zh": "整把在攤子上只要一元。"
+ },
+ {
+  "w": "dollar",
+  "stem": "He found a folded ＿＿ inside the old book.",
+  "o": [
+   "dollar",
+   "hundred",
+   "plate",
+   "mystery"
+  ],
+  "c": 0,
+  "zh": "他在舊書裡找到一張折起來的鈔票。"
+ },
+ {
+  "w": "dollar",
+  "stem": "Every ＿＿ she earns goes into the jar.",
+  "o": [
+   "dollar",
+   "hundred",
+   "plate",
+   "mystery"
+  ],
+  "c": 0,
+  "zh": "她賺的每一元都放進罐子。"
+ },
+ {
+  "w": "doorbell",
+  "stem": "The ＿＿ rang twice during dinner.",
+  "o": [
+   "doorbell",
+   "environment",
+   "contest",
+   "flu"
+  ],
+  "c": 0,
+  "zh": "晚餐時門鈴響了兩次。"
+ },
+ {
+  "w": "doorbell",
+  "stem": "Their ＿＿ has not worked since the storm.",
+  "o": [
+   "doorbell",
+   "environment",
+   "contest",
+   "flu"
+  ],
+  "c": 0,
+  "zh": "他們的門鈴從暴風雨後就壞了。"
+ },
+ {
+  "w": "doorbell",
+  "stem": "He pressed the ＿＿ and waited quietly.",
+  "o": [
+   "doorbell",
+   "environment",
+   "contest",
+   "flu"
+  ],
+  "c": 0,
+  "zh": "他按了門鈴安靜地等。"
+ },
+ {
+  "w": "downtown",
+  "stem": "They drove ＿＿ to look for a new lamp.",
+  "o": [
+   "downtown",
+   "uniform",
+   "honor",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "他們開車去市中心找新的燈。"
+ },
+ {
+  "w": "downtown",
+  "stem": "Parking ＿＿ costs twice as much on Sundays.",
+  "o": [
+   "downtown",
+   "uniform",
+   "honor",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "星期天市中心停車貴一倍。"
+ },
+ {
+  "w": "downtown",
+  "stem": "The oldest bookshop ＿＿ closed last month.",
+  "o": [
+   "downtown",
+   "uniform",
+   "honor",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "市中心最老的書店上個月關了。"
+ },
+ {
+  "w": "dragon",
+  "stem": "A paper ＿＿ led the whole street parade.",
+  "o": [
+   "dragon",
+   "mrt",
+   "manager",
+   "solution"
+  ],
+  "c": 0,
+  "zh": "一條紙龍帶領整條街的遊行。"
+ },
+ {
+  "w": "dragon",
+  "stem": "The story tells how the ＿＿ guarded the lake.",
+  "o": [
+   "dragon",
+   "mrt",
+   "manager",
+   "solution"
+  ],
+  "c": 0,
+  "zh": "故事講述那條龍如何守護湖泊。"
+ },
+ {
+  "w": "dragon",
+  "stem": "He painted a green ＿＿ on the wooden box.",
+  "o": [
+   "dragon",
+   "mrt",
+   "manager",
+   "solution"
+  ],
+  "c": 0,
+  "zh": "他在木箱上畫了一條綠龍。"
+ },
+ {
+  "w": "drawer",
+  "stem": "The bottom ＿＿ sticks in wet weather.",
+  "o": [
+   "drawer",
+   "tradition",
+   "lawyer",
+   "scissors"
+  ],
+  "c": 0,
+  "zh": "潮溼天氣時最下層抽屜會卡住。"
+ },
+ {
+  "w": "drawer",
+  "stem": "She keeps the spare keys in that ＿＿.",
+  "o": [
+   "drawer",
+   "tradition",
+   "lawyer",
+   "scissors"
+  ],
+  "c": 0,
+  "zh": "她把備用鑰匙放在那個抽屜。"
+ },
+ {
+  "w": "drawer",
+  "stem": "He emptied every ＿＿ looking for the receipt.",
+  "o": [
+   "drawer",
+   "tradition",
+   "lawyer",
+   "scissors"
+  ],
+  "c": 0,
+  "zh": "他為了找收據把每個抽屜都清空。"
+ },
+ {
+  "w": "dumpling",
+  "stem": "His grandmother folds each ＿＿ by hand.",
+  "o": [
+   "dumpling",
+   "decision",
+   "vehicle",
+   "education"
+  ],
+  "c": 0,
+  "zh": "他奶奶每個水餃都手工包。"
+ },
+ {
+  "w": "dumpling",
+  "stem": "One ＿＿ broke open in the boiling water.",
+  "o": [
+   "dumpling",
+   "decision",
+   "vehicle",
+   "education"
+  ],
+  "c": 0,
+  "zh": "一個水餃在滾水裡破了。"
+ },
+ {
+  "w": "dumpling",
+  "stem": "They ate thirty ＿＿ between the three of them.",
+  "o": [
+   "dumpling",
+   "decision",
+   "vehicle",
+   "education"
+  ],
+  "c": 0,
+  "zh": "他們三個人吃了三十個水餃。"
+ },
+ {
+  "w": "during",
+  "stem": "Nobody spoke ＿＿ the long quiet test.",
+  "o": [
+   "during",
+   "except",
+   "toward",
+   "beside"
+  ],
+  "c": 0,
+  "zh": "漫長安靜的考試中沒有人說話。"
+ },
+ {
+  "w": "during",
+  "stem": "She reads ＿＿ the ride to school.",
+  "o": [
+   "during",
+   "except",
+   "toward",
+   "beside"
+  ],
+  "c": 0,
+  "zh": "她在上學的車程中看書。"
+ },
+ {
+  "w": "during",
+  "stem": "The shop closes ＿＿ the lunch hour.",
+  "o": [
+   "during",
+   "except",
+   "toward",
+   "beside"
+  ],
+  "c": 0,
+  "zh": "那家店午餐時間休息。"
+ },
+ {
+  "w": "early",
+  "stem": "The ＿＿ bus is always less crowded.",
+  "o": [
+   "early",
+   "local",
+   "complete",
+   "physical"
+  ],
+  "c": 0,
+  "zh": "早班公車總是比較不擠。"
+ },
+ {
+  "w": "early",
+  "stem": "He left ＿＿ to avoid the heavy traffic.",
+  "o": [
+   "early",
+   "local",
+   "complete",
+   "physical"
+  ],
+  "c": 0,
+  "zh": "他提早出門避開車潮。"
+ },
+ {
+  "w": "early",
+  "stem": "＿＿ spring is the best time to plant these.",
+  "o": [
+   "early",
+   "local",
+   "complete",
+   "physical"
+  ],
+  "c": 0,
+  "zh": "初春是種這些的最好時機。"
+ },
+ {
+  "w": "earthquake",
+  "stem": "The ＿＿ cracked one wall of the old hall.",
+  "o": [
+   "earthquake",
+   "grandparent",
+   "shopkeeper",
+   "partner"
+  ],
+  "c": 0,
+  "zh": "地震把舊大廳的一道牆震裂。"
+ },
+ {
+  "w": "earthquake",
+  "stem": "Nobody was hurt in last night's small ＿＿.",
+  "o": [
+   "earthquake",
+   "grandparent",
+   "shopkeeper",
+   "partner"
+  ],
+  "c": 0,
+  "zh": "昨晚的小地震沒有人受傷。"
+ },
+ {
+  "w": "earthquake",
+  "stem": "They practice what to do in an ＿＿.",
+  "o": [
+   "earthquake",
+   "grandparent",
+   "shopkeeper",
+   "partner"
+  ],
+  "c": 0,
+  "zh": "他們練習地震時該怎麼做。"
+ },
+ {
+  "w": "easter",
+  "stem": "The children painted eggs for ＿＿.",
+  "o": [
+   "easter",
+   "challenge",
+   "semester",
+   "talent"
+  ],
+  "c": 0,
+  "zh": "孩子們為復活節畫蛋。"
+ },
+ {
+  "w": "easter",
+  "stem": "Her family visits every ＿＿ weekend.",
+  "o": [
+   "easter",
+   "challenge",
+   "semester",
+   "talent"
+  ],
+  "c": 0,
+  "zh": "她家人每年復活節週末都來。"
+ },
+ {
+  "w": "easter",
+  "stem": "The bakery sells special bread at ＿＿.",
+  "o": [
+   "easter",
+   "challenge",
+   "semester",
+   "talent"
+  ],
+  "c": 0,
+  "zh": "麵包店在復活節賣特別的麵包。"
+ },
+ {
+  "w": "easy",
+  "stem": "The first question looked ＿＿ but was not.",
+  "o": [
+   "easy",
+   "jealous",
+   "sore",
+   "tidy"
+  ],
+  "c": 0,
+  "zh": "第一題看起來簡單但不是。"
+ },
+ {
+  "w": "easy",
+  "stem": "He found the new app ＿＿ to use.",
+  "o": [
+   "easy",
+   "jealous",
+   "sore",
+   "tidy"
+  ],
+  "c": 0,
+  "zh": "他覺得新的應用程式很好用。"
+ },
+ {
+  "w": "easy",
+  "stem": "It is not ＿＿ to carry that alone.",
+  "o": [
+   "easy",
+   "jealous",
+   "sore",
+   "tidy"
+  ],
+  "c": 0,
+  "zh": "一個人搬那個不容易。"
+ },
+ {
+  "w": "education",
+  "stem": "Her parents value ＿＿ above everything else.",
+  "o": [
+   "education",
+   "semester",
+   "highway",
+   "theater"
+  ],
+  "c": 0,
+  "zh": "她父母把教育看得高於一切。"
+ },
+ {
+  "w": "education",
+  "stem": "Free ＿＿ changed that whole village.",
+  "o": [
+   "education",
+   "semester",
+   "highway",
+   "theater"
+  ],
+  "c": 0,
+  "zh": "免費教育改變了整個村子。"
+ },
+ {
+  "w": "education",
+  "stem": "He returned to school to finish his ＿＿.",
+  "o": [
+   "education",
+   "semester",
+   "highway",
+   "theater"
+  ],
+  "c": 0,
+  "zh": "他回學校完成學業。"
+ },
+ {
+  "w": "electricity",
+  "stem": "The storm cut the ＿＿ for two whole days.",
+  "o": [
+   "electricity",
+   "advertisement",
+   "language",
+   "village"
+  ],
+  "c": 0,
+  "zh": "暴風雨讓電停了整整兩天。"
+ },
+ {
+  "w": "electricity",
+  "stem": "They use less ＿＿ since changing the bulbs.",
+  "o": [
+   "electricity",
+   "advertisement",
+   "language",
+   "village"
+  ],
+  "c": 0,
+  "zh": "換燈泡後他們用電變少了。"
+ },
+ {
+  "w": "electricity",
+  "stem": "Wind can make ＿＿ without burning anything.",
+  "o": [
+   "electricity",
+   "advertisement",
+   "language",
+   "village"
+  ],
+  "c": 0,
+  "zh": "風能發電而不需燃燒任何東西。"
+ },
+ {
+  "w": "elephant",
+  "stem": "The young ＿＿ stayed close to its mother.",
+  "o": [
+   "elephant",
+   "cellphone",
+   "stranger",
+   "character"
+  ],
+  "c": 0,
+  "zh": "那隻小象緊跟著媽媽。"
+ },
+ {
+  "w": "elephant",
+  "stem": "An ＿＿ can remember a path for years.",
+  "o": [
+   "elephant",
+   "cellphone",
+   "stranger",
+   "character"
+  ],
+  "c": 0,
+  "zh": "大象能記住一條路好幾年。"
+ },
+ {
+  "w": "elephant",
+  "stem": "She drew a grey ＿＿ on the whole page.",
+  "o": [
+   "elephant",
+   "cellphone",
+   "stranger",
+   "character"
+  ],
+  "c": 0,
+  "zh": "她在整頁上畫了一隻灰象。"
+ },
+ {
+  "w": "elevator",
+  "stem": "The ＿＿ stops only on even floors.",
+  "o": [
+   "elevator",
+   "injury",
+   "wedding",
+   "clerk"
+  ],
+  "c": 0,
+  "zh": "電梯只停偶數樓層。"
+ },
+ {
+  "w": "elevator",
+  "stem": "They waited for the ＿＿ for five minutes.",
+  "o": [
+   "elevator",
+   "injury",
+   "wedding",
+   "clerk"
+  ],
+  "c": 0,
+  "zh": "他們等電梯等了五分鐘。"
+ },
+ {
+  "w": "elevator",
+  "stem": "He took the stairs because the ＿＿ was full.",
+  "o": [
+   "elevator",
+   "injury",
+   "wedding",
+   "clerk"
+  ],
+  "c": 0,
+  "zh": "他走樓梯因為電梯滿了。"
+ },
+ {
+  "w": "email",
+  "stem": "She sent the same ＿＿ to all three teachers.",
+  "o": [
+   "email",
+   "volunteer",
+   "kite",
+   "fault"
+  ],
+  "c": 0,
+  "zh": "她把同一封電子郵件寄給三位老師。"
+ },
+ {
+  "w": "email",
+  "stem": "His ＿＿ went to the wrong address.",
+  "o": [
+   "email",
+   "volunteer",
+   "kite",
+   "fault"
+  ],
+  "c": 0,
+  "zh": "他的電子郵件寄到錯的地址。"
+ },
+ {
+  "w": "email",
+  "stem": "One short ＿＿ settled the whole question.",
+  "o": [
+   "email",
+   "volunteer",
+   "kite",
+   "fault"
+  ],
+  "c": 0,
+  "zh": "一封短電子郵件就解決了整個問題。"
+ },
+ {
+  "w": "embarrassed",
+  "stem": "He felt ＿＿ when his phone rang in class.",
+  "o": [
+   "embarrassed",
+   "thirsty",
+   "polite",
+   "living"
+  ],
+  "c": 0,
+  "zh": "上課時手機響，他覺得很尷尬。"
+ },
+ {
+  "w": "embarrassed",
+  "stem": "She was ＿＿ about forgetting his name.",
+  "o": [
+   "embarrassed",
+   "thirsty",
+   "polite",
+   "living"
+  ],
+  "c": 0,
+  "zh": "她為忘了他的名字感到尷尬。"
+ },
+ {
+  "w": "embarrassed",
+  "stem": "Do not be ＿＿ to ask a simple question.",
+  "o": [
+   "embarrassed",
+   "thirsty",
+   "polite",
+   "living"
+  ],
+  "c": 0,
+  "zh": "問簡單的問題不用覺得尷尬。"
  }
 ]
