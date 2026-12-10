@@ -11744,5 +11744,845 @@
 "zh": "不要把作業拖到最後一晚。",
 "why": "Do not 後面接原形動詞。",
 "trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "deny",
+"stem": "The charge was ＿＿ by the shop owner at once.",
+"o": [
+"denying",
+"denied",
+"deny",
+"to deny"
+],
+"c": 1,
+"zh": "店主立刻否認那項指控。",
+"why": "指控是「被」否認，was＋p.p. 是被動。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "deny",
+"stem": "He is still ＿＿ that he took the money.",
+"o": [
+"denying",
+"denied",
+"deny",
+"to deny"
+],
+"c": 0,
+"zh": "他還在否認他拿了錢。",
+"why": "is still＋V-ing 表示現在持續在做。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "deny",
+"stem": "He will ＿＿ everything in front of the whole class.",
+"o": [
+"denying",
+"denied",
+"deny",
+"to deny"
+],
+"c": 2,
+"zh": "他會在全班面前否認一切。",
+"why": "will 後面一定接原形動詞。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "deny",
+"stem": "There is no point in ＿＿ such a clear fact.",
+"o": [
+"denying",
+"denied",
+"deny",
+"to deny"
+],
+"c": 0,
+"zh": "否認這麼清楚的事實沒有意義。",
+"why": "in 是介系詞，後面只能接 V-ing。",
+"trap": "介系詞和 enjoy／finish／stop 後面只能接 V-ing，不是原形。"
+},
+{
+"v": "deserve",
+"stem": "Those hard-working students ＿＿ a long rest.",
+"o": [
+"deserving",
+"deserved",
+"deserve",
+"to deserve"
+],
+"c": 2,
+"zh": "那些努力的學生值得好好休息。",
+"why": "主詞是複數現在式，用原形動詞 deserve。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "deserve",
+"stem": "She has ＿＿ this prize since her first year.",
+"o": [
+"deserving",
+"deserved",
+"deserve",
+"to deserve"
+],
+"c": 1,
+"zh": "她從第一年起就該得這個獎。",
+"why": "since 配 has，用現在完成式接 p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "deserve",
+"stem": "Do they ＿＿ another chance after breaking the rule?",
+"o": [
+"deserving",
+"deserved",
+"deserve",
+"to deserve"
+],
+"c": 2,
+"zh": "他們違規之後還值得再有一次機會嗎？",
+"why": "Do 開頭的問句，主要動詞用原形 deserve。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "deserve",
+"stem": "Nobody wants to ＿＿ that kind of treatment.",
+"o": [
+"deserving",
+"deserved",
+"deserve",
+"to deserve"
+],
+"c": 3,
+"zh": "沒有人想要得到那種對待。",
+"why": "want 後面接 to＋原形動詞。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "disappear",
+"stem": "Look! The thick morning fog is ＿＿ quickly.",
+"o": [
+"disappearing",
+"disappeared",
+"disappear",
+"to disappear"
+],
+"c": 0,
+"zh": "看！濃濃的晨霧正快速消散。",
+"why": "Look! 加 is 表示現在正在發生。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "disappear",
+"stem": "My blue umbrella has ＿＿ from the hallway again.",
+"o": [
+"disappearing",
+"disappeared",
+"disappear",
+"to disappear"
+],
+"c": 1,
+"zh": "我的藍傘又從走廊不見了。",
+"why": "has 後面接 p.p.，構成現在完成式。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "disappear",
+"stem": "These small fish will ＿＿ if the river gets dirty.",
+"o": [
+"disappearing",
+"disappeared",
+"disappear",
+"to disappear"
+],
+"c": 2,
+"zh": "如果河變髒，這些小魚會消失。",
+"why": "will 後面一定接原形動詞。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "disappear",
+"stem": "The village is in danger of ＿＿ under the water.",
+"o": [
+"disappearing",
+"disappeared",
+"disappear",
+"to disappear"
+],
+"c": 0,
+"zh": "那個村子有被水淹沒而消失的危險。",
+"why": "of 是介系詞，後面只能接 V-ing。",
+"trap": "介系詞和 enjoy／finish／stop 後面只能接 V-ing，不是原形。"
+},
+{
+"v": "doubt",
+"stem": "Her honest report was never ＿＿ by the teachers.",
+"o": [
+"doubting",
+"doubted",
+"doubt",
+"to doubt"
+],
+"c": 1,
+"zh": "她誠實的報告從來沒被老師懷疑。",
+"why": "報告是「被」懷疑，was＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "doubt",
+"stem": "I am not ＿＿ your ability, only your plan.",
+"o": [
+"doubting",
+"doubted",
+"doubt",
+"to doubt"
+],
+"c": 0,
+"zh": "我不是在懷疑你的能力，只是你的計畫。",
+"why": "am not＋V-ing 表示現在並沒有在做。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "doubt",
+"stem": "Nobody has ＿＿ his kindness for a single moment.",
+"o": [
+"doubting",
+"doubted",
+"doubt",
+"to doubt"
+],
+"c": 1,
+"zh": "沒有人有一刻懷疑他的善意。",
+"why": "has 後面接 p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "doubt",
+"stem": "You have no reason to ＿＿ her simple story.",
+"o": [
+"doubting",
+"doubted",
+"doubt",
+"to doubt"
+],
+"c": 3,
+"zh": "你沒有理由懷疑她簡單的說法。",
+"why": "reason to＋原形，寫成 to doubt。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "dream",
+"stem": "Be quiet, the baby is ＿＿ about something nice.",
+"o": [
+"dreaming",
+"dreamed",
+"dream",
+"to dream"
+],
+"c": 0,
+"zh": "安靜，寶寶正在做個好夢。",
+"why": "is＋V-ing 表示此刻正在發生。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "dream",
+"stem": "She has ＿＿ of being a pilot since childhood.",
+"o": [
+"dreaming",
+"dreamed",
+"dream",
+"to dream"
+],
+"c": 1,
+"zh": "她從小就夢想當飛行員。",
+"why": "since childhood 配 has，用現在完成式。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "dream",
+"stem": "He used to ＿＿ about living near the sea.",
+"o": [
+"dreaming",
+"dreamed",
+"dream",
+"to dream"
+],
+"c": 2,
+"zh": "他以前夢想住在海邊。",
+"why": "used to＋原形動詞＝以前常做。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "dream",
+"stem": "They never stopped ＿＿ of a bigger stage.",
+"o": [
+"dreaming",
+"dreamed",
+"dream",
+"to dream"
+],
+"c": 0,
+"zh": "他們從未停止夢想更大的舞台。",
+"why": "stop 後面接 V-ing＝停止做某事。",
+"trap": "介系詞和 enjoy／finish／stop 後面只能接 V-ing，不是原形。"
+},
+{
+"v": "entertain",
+"stem": "The small children were ＿＿ by a funny clown.",
+"o": [
+"entertaining",
+"entertained",
+"entertain",
+"to entertain"
+],
+"c": 1,
+"zh": "小朋友被一個好笑的小丑逗樂。",
+"why": "孩子是「被」逗樂，were＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "entertain",
+"stem": "Listen! The old man is ＿＿ the crowd with stories.",
+"o": [
+"entertaining",
+"entertained",
+"entertain",
+"to entertain"
+],
+"c": 0,
+"zh": "聽！那位老先生正用故事娛樂群眾。",
+"why": "Listen! 加 is 表示正在進行。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "entertain",
+"stem": "That band has ＿＿ this town for twenty years.",
+"o": [
+"entertaining",
+"entertained",
+"entertain",
+"to entertain"
+],
+"c": 1,
+"zh": "那個樂團娛樂這個小鎮二十年了。",
+"why": "for twenty years 配 has，用現在完成式。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "entertain",
+"stem": "We hired a magician to ＿＿ the young guests.",
+"o": [
+"entertaining",
+"entertained",
+"entertain",
+"to entertain"
+],
+"c": 3,
+"zh": "我們請了魔術師來娛樂小客人。",
+"why": "hired somebody to＋原形動詞，表示目的。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "fasten",
+"stem": "All the seat belts must be ＿＿ before takeoff.",
+"o": [
+"fastening",
+"fastened",
+"fasten",
+"to fasten"
+],
+"c": 1,
+"zh": "起飛前所有安全帶都必須繫好。",
+"why": "must be＋p.p. 是被動，安全帶是「被」繫。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "fasten",
+"stem": "Wait a second, she is ＿＿ her younger sister's coat.",
+"o": [
+"fastening",
+"fastened",
+"fasten",
+"to fasten"
+],
+"c": 0,
+"zh": "等一下，她正在幫妹妹扣外套。",
+"why": "is＋V-ing 表示此刻正在做。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "fasten",
+"stem": "He has already ＿＿ the box with strong tape.",
+"o": [
+"fastening",
+"fastened",
+"fasten",
+"to fasten"
+],
+"c": 1,
+"zh": "他已經用強力膠帶封好那個箱子。",
+"why": "already 配 has，用 has＋p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "fasten",
+"stem": "You have to ＿＿ the gate or the dog escapes.",
+"o": [
+"fastening",
+"fastened",
+"fasten",
+"to fasten"
+],
+"c": 2,
+"zh": "你得把門閂好，不然狗會跑掉。",
+"why": "have to 後面接原形動詞，不是 p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "fear",
+"stem": "Snakes are ＿＿ by many people without good reason.",
+"o": [
+"fearing",
+"feared",
+"fear",
+"to fear"
+],
+"c": 1,
+"zh": "蛇被很多人毫無理由地害怕。",
+"why": "蛇是「被」害怕，are＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "fear",
+"stem": "She is ＿＿ the worst about tomorrow's results.",
+"o": [
+"fearing",
+"feared",
+"fear",
+"to fear"
+],
+"c": 0,
+"zh": "她正為明天的結果擔心最壞的情況。",
+"why": "is＋V-ing 表示現在的狀態。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "fear",
+"stem": "Our class has never ＿＿ a difficult question.",
+"o": [
+"fearing",
+"feared",
+"fear",
+"to fear"
+],
+"c": 1,
+"zh": "我們班從不怕難題。",
+"why": "has never 是現在完成式，接 p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "fear",
+"stem": "There is nothing to ＿＿ in this quiet forest.",
+"o": [
+"fearing",
+"feared",
+"fear",
+"to fear"
+],
+"c": 3,
+"zh": "在這座安靜的森林裡沒什麼好怕的。",
+"why": "nothing to＋原形，寫成 to fear。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "inform",
+"stem": "Every family was ＿＿ about the change last Friday.",
+"o": [
+"informing",
+"informed",
+"inform",
+"to inform"
+],
+"c": 1,
+"zh": "每個家庭上週五都被告知那項改變。",
+"why": "家庭是「被」告知，was＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "inform",
+"stem": "The office is ＿＿ the parents about the delay now.",
+"o": [
+"informing",
+"informed",
+"inform",
+"to inform"
+],
+"c": 0,
+"zh": "辦公室現在正在通知家長延誤的事。",
+"why": "now 配 is，用 is＋V-ing。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "inform",
+"stem": "They have ＿＿ us twice since Monday morning.",
+"o": [
+"informing",
+"informed",
+"inform",
+"to inform"
+],
+"c": 1,
+"zh": "從星期一早上起他們通知我們兩次。",
+"why": "since 配 have，用現在完成式。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "inform",
+"stem": "Someone should ＿＿ the driver about the closed road.",
+"o": [
+"informing",
+"informed",
+"inform",
+"to inform"
+],
+"c": 2,
+"zh": "應該有人通知司機那條路封了。",
+"why": "should 後面接原形動詞。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "inspire",
+"stem": "Many young readers were ＿＿ by her simple book.",
+"o": [
+"inspiring",
+"inspired",
+"inspire",
+"to inspire"
+],
+"c": 1,
+"zh": "許多年輕讀者被她樸實的書激勵。",
+"why": "讀者是「被」激勵，were＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "inspire",
+"stem": "Watch her! She is ＿＿ the whole team right now.",
+"o": [
+"inspiring",
+"inspired",
+"inspire",
+"to inspire"
+],
+"c": 0,
+"zh": "看她！她現在正在激勵全隊。",
+"why": "right now 配 is，用 is＋V-ing。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "inspire",
+"stem": "That teacher has ＿＿ students for thirty years.",
+"o": [
+"inspiring",
+"inspired",
+"inspire",
+"to inspire"
+],
+"c": 1,
+"zh": "那位老師激勵學生三十年了。",
+"why": "for thirty years 配 has，用現在完成式。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "inspire",
+"stem": "She wrote the song to ＿＿ her tired friends.",
+"o": [
+"inspiring",
+"inspired",
+"inspire",
+"to inspire"
+],
+"c": 3,
+"zh": "她寫那首歌來激勵疲累的朋友。",
+"why": "wrote it to＋原形動詞，表示目的。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "install",
+"stem": "Two new lights were ＿＿ above the back door.",
+"o": [
+"installing",
+"installed",
+"install",
+"to install"
+],
+"c": 1,
+"zh": "後門上方裝了兩盞新燈。",
+"why": "燈是「被」安裝，were＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "install",
+"stem": "Do not touch it, he is ＿＿ the new program.",
+"o": [
+"installing",
+"installed",
+"install",
+"to install"
+],
+"c": 0,
+"zh": "不要動，他正在安裝新程式。",
+"why": "is＋V-ing 表示此刻正在做。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "install",
+"stem": "The school has ＿＿ fans in every classroom.",
+"o": [
+"installing",
+"installed",
+"install",
+"to install"
+],
+"c": 1,
+"zh": "學校在每間教室都裝了電扇。",
+"why": "has 後面接 p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "install",
+"stem": "A worker will come to ＿＿ the water pipe.",
+"o": [
+"installing",
+"installed",
+"install",
+"to install"
+],
+"c": 3,
+"zh": "會有工人來安裝水管。",
+"why": "come to＋原形動詞，表示目的。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "invent",
+"stem": "The paper clip was ＿＿ more than a century ago.",
+"o": [
+"inventing",
+"invented",
+"invent",
+"to invent"
+],
+"c": 1,
+"zh": "迴紋針是一百多年前發明的。",
+"why": "迴紋針是「被」發明，was＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "invent",
+"stem": "Right now the students are ＿＿ a quieter alarm.",
+"o": [
+"inventing",
+"invented",
+"invent",
+"to invent"
+],
+"c": 0,
+"zh": "學生現在正在發明一種比較安靜的鬧鐘。",
+"why": "Right now 配 are，用 are＋V-ing。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "invent",
+"stem": "Nobody has ＿＿ a perfect answer to that yet.",
+"o": [
+"inventing",
+"invented",
+"invent",
+"to invent"
+],
+"c": 1,
+"zh": "還沒有人想出完美的答案。",
+"why": "has 加 yet 是現在完成式，接 p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "invent",
+"stem": "He spent two years trying to ＿＿ a safer lock.",
+"o": [
+"inventing",
+"invented",
+"invent",
+"to invent"
+],
+"c": 3,
+"zh": "他花了兩年試著發明更安全的鎖。",
+"why": "try to＋原形動詞。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "iron",
+"stem": "These school shirts are ＿＿ by my father every Sunday.",
+"o": [
+"ironing",
+"ironed",
+"iron",
+"to iron"
+],
+"c": 1,
+"zh": "這些校服襯衫每週日由我爸燙。",
+"why": "襯衫是「被」燙，are＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "iron",
+"stem": "Please wait, my mother is ＿＿ my uniform now.",
+"o": [
+"ironing",
+"ironed",
+"iron",
+"to iron"
+],
+"c": 0,
+"zh": "請等一下，我媽正在燙我的制服。",
+"why": "now 配 is，用 is＋V-ing。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "iron",
+"stem": "She has ＿＿ every shirt in the basket already.",
+"o": [
+"ironing",
+"ironed",
+"iron",
+"to iron"
+],
+"c": 1,
+"zh": "她已經把籃子裡每件襯衫都燙好。",
+"why": "already 配 has，用 has＋p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "iron",
+"stem": "You do not need to ＿＿ this soft cotton shirt.",
+"o": [
+"ironing",
+"ironed",
+"iron",
+"to iron"
+],
+"c": 3,
+"zh": "這件軟棉襯衫你不用燙。",
+"why": "need to＋原形動詞。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "judge",
+"stem": "The drawings were ＿＿ by three art teachers.",
+"o": [
+"judging",
+"judged",
+"judge",
+"to judge"
+],
+"c": 1,
+"zh": "那些畫由三位美術老師評分。",
+"why": "畫是「被」評分，were＋p.p.。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "judge",
+"stem": "Be fair! You are ＿＿ him before hearing his side.",
+"o": [
+"judging",
+"judged",
+"judge",
+"to judge"
+],
+"c": 0,
+"zh": "公平一點！你在聽他說之前就在評斷他。",
+"why": "are＋V-ing 表示正在做。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "judge",
+"stem": "She has ＿＿ this contest for five years.",
+"o": [
+"judging",
+"judged",
+"judge",
+"to judge"
+],
+"c": 1,
+"zh": "她擔任這個比賽的評審五年了。",
+"why": "for five years 配 has，用現在完成式。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "judge",
+"stem": "It is unfair to ＿＿ people by their clothes.",
+"o": [
+"judging",
+"judged",
+"judge",
+"to judge"
+],
+"c": 3,
+"zh": "用衣服評斷別人不公平。",
+"why": "It is unfair to＋原形動詞。",
+"trap": "看到 to 不一定是不定詞！先看 to 前面是不是 have／used。"
+},
+{
+"v": "jump",
+"stem": "Look at them! The children are ＿＿ into the pool.",
+"o": [
+"jumping",
+"jumped",
+"jump",
+"to jump"
+],
+"c": 0,
+"zh": "看他們！孩子們正跳進泳池。",
+"why": "Look at them! 配 are，用 are＋V-ing。",
+"trap": "看到 is／are 不一定選 V-ing！先問主詞是「做」還是「被」做。"
+},
+{
+"v": "jump",
+"stem": "The cat has ＿＿ onto that high shelf again.",
+"o": [
+"jumping",
+"jumped",
+"jump",
+"to jump"
+],
+"c": 1,
+"zh": "那隻貓又跳到高架子上了。",
+"why": "has 後面接 p.p.。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "jump",
+"stem": "You must not ＿＿ off the low wall here.",
+"o": [
+"jumping",
+"jumped",
+"jump",
+"to jump"
+],
+"c": 2,
+"zh": "你不可以從這道矮牆跳下去。",
+"why": "must not 後面接原形動詞。",
+"trap": "看到 have／has 不一定選 p.p.！後面有 to 就要用原形。"
+},
+{
+"v": "jump",
+"stem": "She is afraid of ＿＿ from such a height.",
+"o": [
+"jumping",
+"jumped",
+"jump",
+"to jump"
+],
+"c": 0,
+"zh": "她怕從那麼高的地方跳下來。",
+"why": "of 是介系詞，後面只能接 V-ing。",
+"trap": "介系詞和 enjoy／finish／stop 後面只能接 V-ing，不是原形。"
 }
 ]
