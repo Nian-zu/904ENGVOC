@@ -327,6 +327,24 @@ def main():
             add({'k': 'word', 'a': x['a'], 'b': x['b'], 'o': list(x['o']), 'c': x['c'],
                  'w': x['w'], 'z': x['zh']}, f'u8|{x["key"]}', d)
 
+    # ---------- Unit 9 單字句子題（補「每個字的句子數」）----------
+    # 抽題依單字去重之後，「重考看到不同句子」靠的是每個字有幾個不同句子。
+    # 量過 1,140 個每日單字：中位數 6 句、551 個字只有 4–5 句，而且有 6 個字
+    # （anything／nothing／than／unless／until／whether）完全沒有題目。這裡補。
+    # 虛詞（if／though／what／many／much…）是最好用的誘答，但原本一個都沒有中文對照，
+    # 選項缺中文 check_bank 會擋。補在 u9_gloss.json，每次重建併回去。
+    u9g = os.path.join(SRC, 'u9_gloss.json')
+    if os.path.exists(u9g):
+        for k, v in json.load(open(u9g, encoding='utf-8')).items():
+            bank.setdefault('gl', {}).setdefault(k, v)
+    u9p = os.path.join(SRC, 'u9_sentences.json')
+    if os.path.exists(u9p):
+        for x in json.load(open(u9p, encoding='utf-8')):
+            a, b = x['stem'].split('＿＿')
+            d = day_for([x['w']], 'u9-' + x['stem']); load[d] += 1
+            add({'k': 'word', 'a': a, 'b': b, 'o': list(x['o']), 'c': x['c'],
+                 'w': x['w'], 'z': x['zh']}, f'u9|{x["stem"]}', d)
+
     u7p = os.path.join(SRC, 'u7_prep.json')
     if os.path.exists(u7p):
         u7 = json.load(open(u7p, encoding='utf-8'))

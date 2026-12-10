@@ -1,0 +1,434 @@
+[
+ {
+  "w": "anything",
+  "stem": "I did not eat ＿＿ before the long race.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 0,
+  "zh": "長跑前我什麼都沒吃。"
+ },
+ {
+  "w": "anything",
+  "stem": "Is there ＿＿ else you want to ask me?",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 0,
+  "zh": "你還有什麼想問我的嗎？"
+ },
+ {
+  "w": "anything",
+  "stem": "She was too tired to say ＿＿ at dinner.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 0,
+  "zh": "她太累了，晚餐時什麼也沒說。"
+ },
+ {
+  "w": "anything",
+  "stem": "You can order ＿＿ on the first page.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 0,
+  "zh": "第一頁上的你什麼都可以點。"
+ },
+ {
+  "w": "anything",
+  "stem": "He did not notice ＿＿ strange about the room.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 0,
+  "zh": "他沒注意到房間有什麼奇怪的地方。"
+ },
+ {
+  "w": "anything",
+  "stem": "Did the doctor say ＿＿ about her knee?",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 0,
+  "zh": "醫生有說她膝蓋的事嗎？"
+ },
+ {
+  "w": "nothing",
+  "stem": "There was ＿＿ left in the fridge this morning.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 3,
+  "zh": "今天早上冰箱裡什麼都不剩了。"
+ },
+ {
+  "w": "nothing",
+  "stem": "The shelter charged us ＿＿ for the stray cat.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 3,
+  "zh": "收容所為那隻流浪貓沒向我們收任何費用。"
+ },
+ {
+  "w": "nothing",
+  "stem": "＿＿ can stop him once he decides.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 3,
+  "zh": "他一旦決定，沒有什麼能阻止他。"
+ },
+ {
+  "w": "nothing",
+  "stem": "He said ＿＿ and walked out of the room.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 3,
+  "zh": "他什麼也沒說就走出房間。"
+ },
+ {
+  "w": "nothing",
+  "stem": "＿＿ in that old box was worth keeping.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 3,
+  "zh": "那個舊箱子裡沒有一樣值得留下。"
+ },
+ {
+  "w": "nothing",
+  "stem": "We waited an hour but ＿＿ happened.",
+  "o": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "c": 3,
+  "zh": "我們等了一小時卻什麼也沒發生。"
+ },
+ {
+  "w": "than",
+  "stem": "My brother is two years older ＿＿ me.",
+  "o": [
+   "than",
+   "as",
+   "then",
+   "that"
+  ],
+  "c": 0,
+  "zh": "我哥哥比我大兩歲。"
+ },
+ {
+  "w": "than",
+  "stem": "This bag is much lighter ＿＿ the old one.",
+  "o": [
+   "than",
+   "as",
+   "then",
+   "that"
+  ],
+  "c": 0,
+  "zh": "這個包比舊的輕很多。"
+ },
+ {
+  "w": "than",
+  "stem": "She finished the test faster ＿＿ anyone else.",
+  "o": [
+   "than",
+   "as",
+   "then",
+   "that"
+  ],
+  "c": 0,
+  "zh": "她比任何人都更快寫完考卷。"
+ },
+ {
+  "w": "than",
+  "stem": "Walking is cheaper ＿＿ taking the bus every day.",
+  "o": [
+   "than",
+   "as",
+   "then",
+   "that"
+  ],
+  "c": 0,
+  "zh": "走路比每天搭公車便宜。"
+ },
+ {
+  "w": "than",
+  "stem": "There were more visitors ＿＿ we expected.",
+  "o": [
+   "than",
+   "as",
+   "then",
+   "that"
+  ],
+  "c": 0,
+  "zh": "來的訪客比我們預期的多。"
+ },
+ {
+  "w": "than",
+  "stem": "He would rather read ＿＿ watch television.",
+  "o": [
+   "than",
+   "as",
+   "then",
+   "that"
+  ],
+  "c": 0,
+  "zh": "他寧願看書也不看電視。"
+ },
+ {
+  "w": "unless",
+  "stem": "We will not go out ＿＿ the rain stops.",
+  "o": [
+   "unless",
+   "although",
+   "because",
+   "whether"
+  ],
+  "c": 0,
+  "zh": "除非雨停，我們不會出門。"
+ },
+ {
+  "w": "unless",
+  "stem": "You cannot enter ＿＿ you have a ticket.",
+  "o": [
+   "unless",
+   "although",
+   "because",
+   "whether"
+  ],
+  "c": 0,
+  "zh": "除非你有票，否則不能進去。"
+ },
+ {
+  "w": "unless",
+  "stem": "The plant will die ＿＿ you water it.",
+  "o": [
+   "unless",
+   "although",
+   "because",
+   "whether"
+  ],
+  "c": 0,
+  "zh": "除非你澆水，這株植物會死。"
+ },
+ {
+  "w": "unless",
+  "stem": "I will wait here ＿＿ she calls me first.",
+  "o": [
+   "unless",
+   "although",
+   "because",
+   "whether"
+  ],
+  "c": 0,
+  "zh": "除非她先打給我，我會在這裡等。"
+ },
+ {
+  "w": "unless",
+  "stem": "Do not touch the pot ＿＿ it is cool.",
+  "o": [
+   "unless",
+   "although",
+   "because",
+   "whether"
+  ],
+  "c": 0,
+  "zh": "除非鍋子涼了，不要去碰。"
+ },
+ {
+  "w": "unless",
+  "stem": "He never speaks ＿＿ someone asks him directly.",
+  "o": [
+   "unless",
+   "although",
+   "because",
+   "whether"
+  ],
+  "c": 0,
+  "zh": "除非有人直接問他，他從不開口。"
+ },
+ {
+  "w": "until",
+  "stem": "The library stays open ＿＿ nine every night.",
+  "o": [
+   "until",
+   "since",
+   "during",
+   "before"
+  ],
+  "c": 0,
+  "zh": "圖書館每晚開到九點。"
+ },
+ {
+  "w": "until",
+  "stem": "Wait here ＿＿ the teacher calls your name.",
+  "o": [
+   "until",
+   "since",
+   "during",
+   "before"
+  ],
+  "c": 0,
+  "zh": "在這裡等到老師叫你的名字。"
+ },
+ {
+  "w": "until",
+  "stem": "She did not sleep ＿＿ the storm passed.",
+  "o": [
+   "until",
+   "since",
+   "during",
+   "before"
+  ],
+  "c": 0,
+  "zh": "她直到暴風雨過去才睡。"
+ },
+ {
+  "w": "until",
+  "stem": "Keep stirring the soup ＿＿ it starts to boil.",
+  "o": [
+   "until",
+   "since",
+   "during",
+   "before"
+  ],
+  "c": 0,
+  "zh": "一直攪湯直到它開始沸騰。"
+ },
+ {
+  "w": "until",
+  "stem": "We cannot start ＿＿ everyone sits down quietly.",
+  "o": [
+   "until",
+   "since",
+   "during",
+   "before"
+  ],
+  "c": 0,
+  "zh": "直到大家安靜坐下我們才能開始。"
+ },
+ {
+  "w": "until",
+  "stem": "The shop will be closed ＿＿ next Monday.",
+  "o": [
+   "until",
+   "since",
+   "during",
+   "before"
+  ],
+  "c": 0,
+  "zh": "那家店要到下週一才開。"
+ },
+ {
+  "w": "whether",
+  "stem": "Please let me know ＿＿ your parents agree.",
+  "o": [
+   "whether",
+   "unless",
+   "although",
+   "because"
+  ],
+  "c": 0,
+  "zh": "請告訴我你父母是否同意。"
+ },
+ {
+  "w": "whether",
+  "stem": "Nobody knows ＿＿ the old bridge is safe.",
+  "o": [
+   "whether",
+   "unless",
+   "although",
+   "because"
+  ],
+  "c": 0,
+  "zh": "沒有人知道那座舊橋安不安全。"
+ },
+ {
+  "w": "whether",
+  "stem": "She asked ＿＿ the museum opens on Monday.",
+  "o": [
+   "whether",
+   "unless",
+   "although",
+   "because"
+  ],
+  "c": 0,
+  "zh": "她問博物館星期一是否開門。"
+ },
+ {
+  "w": "whether",
+  "stem": "＿＿ it rains or not, the game goes on.",
+  "o": [
+   "whether",
+   "unless",
+   "although",
+   "because"
+  ],
+  "c": 0,
+  "zh": "不管下不下雨，比賽都照常。"
+ },
+ {
+  "w": "whether",
+  "stem": "I am not sure ＿＿ this answer is right.",
+  "o": [
+   "whether",
+   "unless",
+   "although",
+   "because"
+  ],
+  "c": 0,
+  "zh": "我不確定這個答案是否正確。"
+ },
+ {
+  "w": "whether",
+  "stem": "He could not decide ＿＿ to stay or leave.",
+  "o": [
+   "whether",
+   "unless",
+   "although",
+   "because"
+  ],
+  "c": 0,
+  "zh": "他無法決定是要留下還是離開。"
+ }
+]
