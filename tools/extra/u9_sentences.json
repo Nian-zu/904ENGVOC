@@ -16630,5 +16630,869 @@
   ],
   "c": 0,
   "zh": "雷聲在山谷間滾動了一小時。"
+ },
+ {
+  "w": "ticket",
+  "stem": "He lost his ＿＿ somewhere on the platform.",
+  "o": [
+   "ticket",
+   "website",
+   "balcony",
+   "lawyer"
+  ],
+  "c": 0,
+  "zh": "他在月台某處掉了票。"
+ },
+ {
+  "w": "ticket",
+  "stem": "One ＿＿ covers both the bus and the boat.",
+  "o": [
+   "ticket",
+   "website",
+   "balcony",
+   "lawyer"
+  ],
+  "c": 0,
+  "zh": "一張票包含公車和船。"
+ },
+ {
+  "w": "ticket",
+  "stem": "She bought the last ＿＿ for that show.",
+  "o": [
+   "ticket",
+   "website",
+   "balcony",
+   "lawyer"
+  ],
+  "c": 0,
+  "zh": "她買到那場表演的最後一張票。"
+ },
+ {
+  "w": "tiger",
+  "stem": "The ＿＿ paced slowly behind thick glass.",
+  "o": [
+   "tiger",
+   "picnic",
+   "invitation",
+   "highway"
+  ],
+  "c": 0,
+  "zh": "那隻老虎在厚玻璃後慢慢踱步。"
+ },
+ {
+  "w": "tiger",
+  "stem": "A young ＿＿ learns to hunt from its mother.",
+  "o": [
+   "tiger",
+   "picnic",
+   "invitation",
+   "highway"
+  ],
+  "c": 0,
+  "zh": "小老虎從媽媽那裡學狩獵。"
+ },
+ {
+  "w": "tiger",
+  "stem": "He drew a ＿＿ with orange stripes.",
+  "o": [
+   "tiger",
+   "picnic",
+   "invitation",
+   "highway"
+  ],
+  "c": 0,
+  "zh": "他畫了一隻有橙色條紋的老虎。"
+ },
+ {
+  "w": "together",
+  "stem": "They carried the heavy box ＿＿.",
+  "o": [
+   "together",
+   "suddenly",
+   "seldom",
+   "luckily"
+  ],
+  "c": 0,
+  "zh": "他們一起搬那個重箱子。"
+ },
+ {
+  "w": "together",
+  "stem": "The two families eat ＿＿ every Sunday.",
+  "o": [
+   "together",
+   "suddenly",
+   "seldom",
+   "luckily"
+  ],
+  "c": 0,
+  "zh": "那兩家人每星期天一起吃飯。"
+ },
+ {
+  "w": "together",
+  "stem": "Working ＿＿ finished the job by noon.",
+  "o": [
+   "together",
+   "suddenly",
+   "seldom",
+   "luckily"
+  ],
+  "c": 0,
+  "zh": "一起做讓工作在中午前完成。"
+ },
+ {
+  "w": "tomorrow",
+  "stem": "The results come out ＿＿ afternoon.",
+  "o": [
+   "tomorrow",
+   "neither",
+   "actually",
+   "abroad"
+  ],
+  "c": 0,
+  "zh": "結果明天下午公布。"
+ },
+ {
+  "w": "tomorrow",
+  "stem": "He promised to return the book ＿＿.",
+  "o": [
+   "tomorrow",
+   "neither",
+   "actually",
+   "abroad"
+  ],
+  "c": 0,
+  "zh": "他承諾明天還書。"
+ },
+ {
+  "w": "tomorrow",
+  "stem": "＿＿ will be colder than today.",
+  "o": [
+   "tomorrow",
+   "neither",
+   "actually",
+   "abroad"
+  ],
+  "c": 0,
+  "zh": "明天會比今天冷。"
+ },
+ {
+  "w": "tonight",
+  "stem": "They are showing the old film ＿＿.",
+  "o": [
+   "tonight",
+   "hardly",
+   "otherwise",
+   "especially"
+  ],
+  "c": 0,
+  "zh": "他們今晚放那部老電影。"
+ },
+ {
+  "w": "tonight",
+  "stem": "She has to finish the report ＿＿.",
+  "o": [
+   "tonight",
+   "hardly",
+   "otherwise",
+   "especially"
+  ],
+  "c": 0,
+  "zh": "她今晚必須完成報告。"
+ },
+ {
+  "w": "tonight",
+  "stem": "＿＿ the moon will be full.",
+  "o": [
+   "tonight",
+   "hardly",
+   "otherwise",
+   "especially"
+  ],
+  "c": 0,
+  "zh": "今晚月亮會是滿月。"
+ },
+ {
+  "w": "topic",
+  "stem": "The ＿＿ was too wide for one page.",
+  "o": [
+   "topic",
+   "souvenir",
+   "factory",
+   "habit"
+  ],
+  "c": 0,
+  "zh": "那個主題一頁寫不完。"
+ },
+ {
+  "w": "topic",
+  "stem": "She changed the ＿＿ when he came in.",
+  "o": [
+   "topic",
+   "souvenir",
+   "factory",
+   "habit"
+  ],
+  "c": 0,
+  "zh": "他進來時她換了話題。"
+ },
+ {
+  "w": "topic",
+  "stem": "Each group picked a different ＿＿.",
+  "o": [
+   "topic",
+   "souvenir",
+   "factory",
+   "habit"
+  ],
+  "c": 0,
+  "zh": "每組選了不同的主題。"
+ },
+ {
+  "w": "total",
+  "stem": "The ＿＿ came to more than she expected.",
+  "o": [
+   "total",
+   "influence",
+   "spicy",
+   "blind"
+  ],
+  "c": 0,
+  "zh": "總數比她預期的多。"
+ },
+ {
+  "w": "total",
+  "stem": "He added the ＿＿ twice to be sure.",
+  "o": [
+   "total",
+   "influence",
+   "spicy",
+   "blind"
+  ],
+  "c": 0,
+  "zh": "他為了確定把總數加了兩次。"
+ },
+ {
+  "w": "total",
+  "stem": "The ＿＿ cost includes delivery and tax.",
+  "o": [
+   "total",
+   "influence",
+   "spicy",
+   "blind"
+  ],
+  "c": 0,
+  "zh": "總費用包含運費和稅。"
+ },
+ {
+  "w": "tourist",
+  "stem": "One ＿＿ asked us for directions.",
+  "o": [
+   "tourist",
+   "geography",
+   "solution",
+   "audience"
+  ],
+  "c": 0,
+  "zh": "一位觀光客向我們問路。"
+ },
+ {
+  "w": "tourist",
+  "stem": "The small town fills with ＿＿ in July.",
+  "o": [
+   "tourist",
+   "geography",
+   "solution",
+   "audience"
+  ],
+  "c": 0,
+  "zh": "那個小鎮七月滿是觀光客。"
+ },
+ {
+  "w": "tourist",
+  "stem": "A ＿＿ map hangs by the station door.",
+  "o": [
+   "tourist",
+   "geography",
+   "solution",
+   "audience"
+  ],
+  "c": 0,
+  "zh": "一張觀光地圖掛在車站門邊。"
+ },
+ {
+  "w": "toward",
+  "stem": "She walked ＿＿ the light at the end.",
+  "o": [
+   "toward",
+   "despite",
+   "within",
+   "beside"
+  ],
+  "c": 0,
+  "zh": "她朝著盡頭的光走去。"
+ },
+ {
+  "w": "toward",
+  "stem": "The boat drifted ＿＿ the rocky shore.",
+  "o": [
+   "toward",
+   "despite",
+   "within",
+   "beside"
+  ],
+  "c": 0,
+  "zh": "船漂向多岩的岸邊。"
+ },
+ {
+  "w": "toward",
+  "stem": "He turned ＿＿ me without saying anything.",
+  "o": [
+   "toward",
+   "despite",
+   "within",
+   "beside"
+  ],
+  "c": 0,
+  "zh": "他沒說話就轉向我。"
+ },
+ {
+  "w": "towel",
+  "stem": "She hung the wet ＿＿ on the balcony.",
+  "o": [
+   "towel",
+   "sidewalk",
+   "decision",
+   "century"
+  ],
+  "c": 0,
+  "zh": "她把溼毛巾晾在陽台。"
+ },
+ {
+  "w": "towel",
+  "stem": "One dry ＿＿ was left in the cupboard.",
+  "o": [
+   "towel",
+   "sidewalk",
+   "decision",
+   "century"
+  ],
+  "c": 0,
+  "zh": "櫃子裡剩一條乾毛巾。"
+ },
+ {
+  "w": "towel",
+  "stem": "He wiped the table with a clean ＿＿.",
+  "o": [
+   "towel",
+   "sidewalk",
+   "decision",
+   "century"
+  ],
+  "c": 0,
+  "zh": "他用乾淨的毛巾擦桌子。"
+ },
+ {
+  "w": "tradition",
+  "stem": "Eating dumplings is a family ＿＿.",
+  "o": [
+   "tradition",
+   "transportation",
+   "glasses",
+   "surprise"
+  ],
+  "c": 0,
+  "zh": "吃水餃是家族傳統。"
+ },
+ {
+  "w": "tradition",
+  "stem": "The village keeps one old ＿＿ alive.",
+  "o": [
+   "tradition",
+   "transportation",
+   "glasses",
+   "surprise"
+  ],
+  "c": 0,
+  "zh": "那個村子保留著一個古老傳統。"
+ },
+ {
+  "w": "tradition",
+  "stem": "A new ＿＿ started with her grandmother.",
+  "o": [
+   "tradition",
+   "transportation",
+   "glasses",
+   "surprise"
+  ],
+  "c": 0,
+  "zh": "一個新傳統從她奶奶開始。"
+ },
+ {
+  "w": "traditional",
+  "stem": "They cooked a ＿＿ dish for the festival.",
+  "o": [
+   "traditional",
+   "confident",
+   "natural",
+   "possible"
+  ],
+  "c": 0,
+  "zh": "他們為節慶煮了一道傳統菜。"
+ },
+ {
+  "w": "traditional",
+  "stem": "The ＿＿ method takes longer but tastes better.",
+  "o": [
+   "traditional",
+   "confident",
+   "natural",
+   "possible"
+  ],
+  "c": 0,
+  "zh": "傳統做法比較久但更好吃。"
+ },
+ {
+  "w": "traditional",
+  "stem": "She wore ＿＿ clothes to the temple.",
+  "o": [
+   "traditional",
+   "confident",
+   "natural",
+   "possible"
+  ],
+  "c": 0,
+  "zh": "她穿傳統服裝去廟裡。"
+ },
+ {
+  "w": "traffic",
+  "stem": "Heavy ＿＿ made him forty minutes late.",
+  "o": [
+   "traffic",
+   "destination",
+   "environment",
+   "flood"
+  ],
+  "c": 0,
+  "zh": "交通壅塞讓他遲到四十分鐘。"
+ },
+ {
+  "w": "traffic",
+  "stem": "The ＿＿ light stayed red for ages.",
+  "o": [
+   "traffic",
+   "destination",
+   "environment",
+   "flood"
+  ],
+  "c": 0,
+  "zh": "那個紅綠燈紅了好久。"
+ },
+ {
+  "w": "traffic",
+  "stem": "She avoids the ＿＿ by leaving at six.",
+  "o": [
+   "traffic",
+   "destination",
+   "environment",
+   "flood"
+  ],
+  "c": 0,
+  "zh": "她六點出門避開交通。"
+ },
+ {
+  "w": "transportation",
+  "stem": "Public ＿＿ here runs until midnight.",
+  "o": [
+   "transportation",
+   "firefighter",
+   "communication",
+   "experiment"
+  ],
+  "c": 0,
+  "zh": "這裡的公共運輸營運到半夜。"
+ },
+ {
+  "w": "transportation",
+  "stem": "Free ＿＿ helped the older residents.",
+  "o": [
+   "transportation",
+   "firefighter",
+   "communication",
+   "experiment"
+  ],
+  "c": 0,
+  "zh": "免費交通幫助了年長居民。"
+ },
+ {
+  "w": "transportation",
+  "stem": "The island has very little ＿＿.",
+  "o": [
+   "transportation",
+   "firefighter",
+   "communication",
+   "experiment"
+  ],
+  "c": 0,
+  "zh": "那座島的交通運輸很少。"
+ },
+ {
+  "w": "trash",
+  "stem": "He emptied the ＿＿ before the guests came.",
+  "o": [
+   "trash",
+   "courage",
+   "chess",
+   "yard"
+  ],
+  "c": 0,
+  "zh": "客人來前他把垃圾倒了。"
+ },
+ {
+  "w": "trash",
+  "stem": "The ＿＿ bin by the gate was overflowing.",
+  "o": [
+   "trash",
+   "courage",
+   "chess",
+   "yard"
+  ],
+  "c": 0,
+  "zh": "門邊的垃圾桶滿出來了。"
+ },
+ {
+  "w": "trash",
+  "stem": "She sorts the ＿＿ into three bags.",
+  "o": [
+   "trash",
+   "courage",
+   "chess",
+   "yard"
+  ],
+  "c": 0,
+  "zh": "她把垃圾分成三袋。"
+ },
+ {
+  "w": "trouble",
+  "stem": "He had ＿＿ opening the stuck window.",
+  "o": [
+   "trouble",
+   "principal",
+   "robot",
+   "chocolate"
+  ],
+  "c": 0,
+  "zh": "他打不開卡住的窗戶，很麻煩。"
+ },
+ {
+  "w": "trouble",
+  "stem": "One mistake caused a lot of ＿＿.",
+  "o": [
+   "trouble",
+   "principal",
+   "robot",
+   "chocolate"
+  ],
+  "c": 0,
+  "zh": "一個錯誤造成很多麻煩。"
+ },
+ {
+  "w": "trouble",
+  "stem": "She took the ＿＿ to call everyone.",
+  "o": [
+   "trouble",
+   "principal",
+   "robot",
+   "chocolate"
+  ],
+  "c": 0,
+  "zh": "她不嫌麻煩打電話給每個人。"
+ },
+ {
+  "w": "truck",
+  "stem": "The ＿＿ blocked the narrow lane.",
+  "o": [
+   "truck",
+   "spirit",
+   "character",
+   "media"
+  ],
+  "c": 0,
+  "zh": "那輛卡車堵住窄巷。"
+ },
+ {
+  "w": "truck",
+  "stem": "A small ＿＿ delivers bread each morning.",
+  "o": [
+   "truck",
+   "spirit",
+   "character",
+   "media"
+  ],
+  "c": 0,
+  "zh": "一輛小卡車每天早上送麵包。"
+ },
+ {
+  "w": "truck",
+  "stem": "He drove the ＿＿ up the steep hill.",
+  "o": [
+   "truck",
+   "spirit",
+   "character",
+   "media"
+  ],
+  "c": 0,
+  "zh": "他把卡車開上陡坡。"
+ },
+ {
+  "w": "truth",
+  "stem": "The ＿＿ came out two weeks later.",
+  "o": [
+   "truth",
+   "patience",
+   "hurry",
+   "wedding"
+  ],
+  "c": 0,
+  "zh": "真相兩週後才揭露。"
+ },
+ {
+  "w": "truth",
+  "stem": "She told the ＿＿ even though it hurt.",
+  "o": [
+   "truth",
+   "patience",
+   "hurry",
+   "wedding"
+  ],
+  "c": 0,
+  "zh": "即使傷人她還是說了真話。"
+ },
+ {
+  "w": "truth",
+  "stem": "Nobody doubted the ＿＿ of his story.",
+  "o": [
+   "truth",
+   "patience",
+   "hurry",
+   "wedding"
+  ],
+  "c": 0,
+  "zh": "沒有人懷疑他故事的真實性。"
+ },
+ {
+  "w": "turtle",
+  "stem": "The ＿＿ crossed the path very slowly.",
+  "o": [
+   "turtle",
+   "blackboard",
+   "souvenir",
+   "bean"
+  ],
+  "c": 0,
+  "zh": "那隻烏龜非常慢地穿過小路。"
+ },
+ {
+  "w": "turtle",
+  "stem": "He fed the ＿＿ a slice of cucumber.",
+  "o": [
+   "turtle",
+   "blackboard",
+   "souvenir",
+   "bean"
+  ],
+  "c": 0,
+  "zh": "他餵那隻烏龜一片小黃瓜。"
+ },
+ {
+  "w": "turtle",
+  "stem": "He kept one small ＿＿ in a tank.",
+  "o": [
+   "turtle",
+   "blackboard",
+   "souvenir",
+   "bean"
+  ],
+  "c": 0,
+  "zh": "他在水槽裡養了一隻小烏龜。"
+ },
+ {
+  "w": "typhoon",
+  "stem": "Shops boarded up early because of the ＿＿.",
+  "o": [
+   "typhoon",
+   "channel",
+   "experiment",
+   "mask"
+  ],
+  "c": 0,
+  "zh": "商店因為颱風提早釘上木板。"
+ },
+ {
+  "w": "typhoon",
+  "stem": "They taped the windows before the ＿＿.",
+  "o": [
+   "typhoon",
+   "channel",
+   "experiment",
+   "mask"
+  ],
+  "c": 0,
+  "zh": "他們在颱風前貼膠帶在窗戶上。"
+ },
+ {
+  "w": "typhoon",
+  "stem": "One ＿＿ brought a whole month of rain.",
+  "o": [
+   "typhoon",
+   "channel",
+   "experiment",
+   "mask"
+  ],
+  "c": 0,
+  "zh": "一場颱風帶來整個月的雨量。"
+ },
+ {
+  "w": "ugly",
+  "stem": "The ＿＿ grey building blocks the view.",
+  "o": [
+   "ugly",
+   "complex",
+   "necessary",
+   "curious"
+  ],
+  "c": 0,
+  "zh": "那棟醜的灰色大樓擋住視野。"
+ },
+ {
+  "w": "ugly",
+  "stem": "He called the shirt ＿＿ but wore it.",
+  "o": [
+   "ugly",
+   "complex",
+   "necessary",
+   "curious"
+  ],
+  "c": 0,
+  "zh": "他說那件襯衫很醜但還是穿了。"
+ },
+ {
+  "w": "ugly",
+  "stem": "An ＿＿ crack ran across the new wall.",
+  "o": [
+   "ugly",
+   "complex",
+   "necessary",
+   "curious"
+  ],
+  "c": 0,
+  "zh": "一道難看的裂縫橫過新牆。"
+ },
+ {
+  "w": "umbrella",
+  "stem": "Her ＿＿ turned inside out in the wind.",
+  "o": [
+   "umbrella",
+   "manager",
+   "garbage",
+   "snake"
+  ],
+  "c": 0,
+  "zh": "她的傘被風吹翻了。"
+ },
+ {
+  "w": "umbrella",
+  "stem": "He left the ＿＿ on the train again.",
+  "o": [
+   "umbrella",
+   "manager",
+   "garbage",
+   "snake"
+  ],
+  "c": 0,
+  "zh": "他又把傘忘在火車上。"
+ },
+ {
+  "w": "umbrella",
+  "stem": "One ＿＿ was not enough for three people.",
+  "o": [
+   "umbrella",
+   "manager",
+   "garbage",
+   "snake"
+  ],
+  "c": 0,
+  "zh": "一把傘對三個人不夠。"
+ },
+ {
+  "w": "unhappy",
+  "stem": "She looked ＿＿ about the new seating plan.",
+  "o": [
+   "unhappy",
+   "elder",
+   "bright",
+   "valuable"
+  ],
+  "c": 0,
+  "zh": "她對新的座位表看起來不開心。"
+ },
+ {
+  "w": "unhappy",
+  "stem": "He was ＿＿ with his own drawing.",
+  "o": [
+   "unhappy",
+   "elder",
+   "bright",
+   "valuable"
+  ],
+  "c": 0,
+  "zh": "他對自己的畫不滿意。"
+ },
+ {
+  "w": "unhappy",
+  "stem": "An ＿＿ silence filled the whole room.",
+  "o": [
+   "unhappy",
+   "elder",
+   "bright",
+   "valuable"
+  ],
+  "c": 0,
+  "zh": "不愉快的沉默充滿整個房間。"
+ },
+ {
+  "w": "uniform",
+  "stem": "Her ＿＿ needed washing twice a week.",
+  "o": [
+   "uniform",
+   "discount",
+   "luggage",
+   "peace"
+  ],
+  "c": 0,
+  "zh": "她的制服一週要洗兩次。"
+ },
+ {
+  "w": "uniform",
+  "stem": "He grew out of last year's ＿＿.",
+  "o": [
+   "uniform",
+   "discount",
+   "luggage",
+   "peace"
+  ],
+  "c": 0,
+  "zh": "他去年的制服穿不下了。"
+ },
+ {
+  "w": "uniform",
+  "stem": "The school changed the ＿＿ colour.",
+  "o": [
+   "uniform",
+   "discount",
+   "luggage",
+   "peace"
+  ],
+  "c": 0,
+  "zh": "學校換了制服顏色。"
  }
 ]
