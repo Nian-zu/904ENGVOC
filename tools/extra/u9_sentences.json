@@ -1078,5 +1078,869 @@
   ],
   "c": 0,
   "zh": "那隻貓睡在房間向陽的那一側。"
+ },
+ {
+  "w": "abroad",
+  "stem": "Her older sister has been studying ＿＿ for two years.",
+  "o": [
+   "abroad",
+   "downtown",
+   "somewhere",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "她姊姊已經在國外讀書兩年了。"
+ },
+ {
+  "w": "abroad",
+  "stem": "He hopes to work ＿＿ after he graduates.",
+  "o": [
+   "abroad",
+   "downtown",
+   "somewhere",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "他希望畢業後到國外工作。"
+ },
+ {
+  "w": "abroad",
+  "stem": "Sending a letter ＿＿ costs more than you think.",
+  "o": [
+   "abroad",
+   "downtown",
+   "somewhere",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "寄信到國外比你想的貴。"
+ },
+ {
+  "w": "accident",
+  "stem": "The bus was late because of an ＿＿ downtown.",
+  "o": [
+   "accident",
+   "truth",
+   "choice",
+   "product"
+  ],
+  "c": 0,
+  "zh": "公車因為市區的一場意外而遲到。"
+ },
+ {
+  "w": "accident",
+  "stem": "He broke the window by ＿＿, not on purpose.",
+  "o": [
+   "accident",
+   "truth",
+   "choice",
+   "product"
+  ],
+  "c": 0,
+  "zh": "他是意外打破窗戶，不是故意的。"
+ },
+ {
+  "w": "accident",
+  "stem": "Two drivers were hurt in the ＿＿ last night.",
+  "o": [
+   "accident",
+   "truth",
+   "choice",
+   "product"
+  ],
+  "c": 0,
+  "zh": "昨晚那場意外有兩位駕駛受傷。"
+ },
+ {
+  "w": "active",
+  "stem": "My grandmother is still very ＿＿ at eighty.",
+  "o": [
+   "active",
+   "lazy",
+   "jealous",
+   "narrow"
+  ],
+  "c": 0,
+  "zh": "我奶奶八十歲還是很活躍。"
+ },
+ {
+  "w": "active",
+  "stem": "He stays ＿＿ by swimming every single morning.",
+  "o": [
+   "active",
+   "lazy",
+   "jealous",
+   "narrow"
+  ],
+  "c": 0,
+  "zh": "他每天早上游泳保持活躍。"
+ },
+ {
+  "w": "active",
+  "stem": "The club is more ＿＿ during the summer months.",
+  "o": [
+   "active",
+   "lazy",
+   "jealous",
+   "narrow"
+  ],
+  "c": 0,
+  "zh": "那個社團在夏天比較活躍。"
+ },
+ {
+  "w": "activity",
+  "stem": "Hiking is her favorite outdoor ＿＿ in autumn.",
+  "o": [
+   "activity",
+   "material",
+   "opinion",
+   "vehicle"
+  ],
+  "c": 0,
+  "zh": "健行是她秋天最愛的戶外活動。"
+ },
+ {
+  "w": "activity",
+  "stem": "The class chose one ＿＿ for the open day.",
+  "o": [
+   "activity",
+   "material",
+   "opinion",
+   "vehicle"
+  ],
+  "c": 0,
+  "zh": "班上為校園開放日選了一個活動。"
+ },
+ {
+  "w": "activity",
+  "stem": "Any ＿＿ near the pool needs an adult nearby.",
+  "o": [
+   "activity",
+   "material",
+   "opinion",
+   "vehicle"
+  ],
+  "c": 0,
+  "zh": "泳池附近的任何活動都需要大人在旁。"
+ },
+ {
+  "w": "actor",
+  "stem": "The young ＿＿ forgot one line on stage.",
+  "o": [
+   "actor",
+   "soldier",
+   "waiter",
+   "farmer"
+  ],
+  "c": 0,
+  "zh": "那位年輕演員在台上忘了一句台詞。"
+ },
+ {
+  "w": "actor",
+  "stem": "She wants to be an ＿＿ rather than a singer.",
+  "o": [
+   "actor",
+   "soldier",
+   "waiter",
+   "farmer"
+  ],
+  "c": 0,
+  "zh": "她想當演員而不是歌手。"
+ },
+ {
+  "w": "actor",
+  "stem": "Every ＿＿ in the play is a student here.",
+  "o": [
+   "actor",
+   "soldier",
+   "waiter",
+   "farmer"
+  ],
+  "c": 0,
+  "zh": "這齣戲裡每位演員都是這裡的學生。"
+ },
+ {
+  "w": "adult",
+  "stem": "One ＿＿ must sit with the children on the bus.",
+  "o": [
+   "adult",
+   "finger",
+   "danger",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "公車上必須有一位大人和孩子同坐。"
+ },
+ {
+  "w": "adult",
+  "stem": "The ticket costs less for a child than an ＿＿.",
+  "o": [
+   "adult",
+   "finger",
+   "danger",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "小孩的票比大人便宜。"
+ },
+ {
+  "w": "adult",
+  "stem": "He is an ＿＿ now and pays his own rent.",
+  "o": [
+   "adult",
+   "finger",
+   "danger",
+   "mirror"
+  ],
+  "c": 0,
+  "zh": "他現在是成人了，自己付房租。"
+ },
+ {
+  "w": "advertisement",
+  "stem": "She saw the ＿＿ for the job on a website.",
+  "o": [
+   "advertisement",
+   "conversation",
+   "invitation",
+   "headline"
+  ],
+  "c": 0,
+  "zh": "她在網站上看到那份工作的廣告。"
+ },
+ {
+  "w": "advertisement",
+  "stem": "That long ＿＿ before the film annoyed everyone.",
+  "o": [
+   "advertisement",
+   "conversation",
+   "invitation",
+   "headline"
+  ],
+  "c": 0,
+  "zh": "電影前那段長廣告讓大家很煩。"
+ },
+ {
+  "w": "advertisement",
+  "stem": "The shop put a small ＿＿ in the newspaper.",
+  "o": [
+   "advertisement",
+   "conversation",
+   "invitation",
+   "headline"
+  ],
+  "c": 0,
+  "zh": "那家店在報紙上登了小廣告。"
+ },
+ {
+  "w": "ago",
+  "stem": "They moved into this apartment three years ＿＿.",
+  "o": [
+   "ago",
+   "later",
+   "soon",
+   "nowadays"
+  ],
+  "c": 0,
+  "zh": "他們三年前搬進這間公寓。"
+ },
+ {
+  "w": "ago",
+  "stem": "A moment ＿＿ the street was completely empty.",
+  "o": [
+   "ago",
+   "later",
+   "soon",
+   "nowadays"
+  ],
+  "c": 0,
+  "zh": "剛剛那條街完全是空的。"
+ },
+ {
+  "w": "ago",
+  "stem": "Long ＿＿ this whole valley was under water.",
+  "o": [
+   "ago",
+   "later",
+   "soon",
+   "nowadays"
+  ],
+  "c": 0,
+  "zh": "很久以前整個山谷都在水下。"
+ },
+ {
+  "w": "air-conditioner",
+  "stem": "The old ＿＿ makes a loud noise all night.",
+  "o": [
+   "air-conditioner",
+   "refrigerator",
+   "dictionary",
+   "playground"
+  ],
+  "c": 0,
+  "zh": "那台舊冷氣機整晚都很吵。"
+ },
+ {
+  "w": "air-conditioner",
+  "stem": "Please turn the ＿＿ down, the room is freezing.",
+  "o": [
+   "air-conditioner",
+   "refrigerator",
+   "dictionary",
+   "playground"
+  ],
+  "c": 0,
+  "zh": "請把冷氣關小一點，房間好冷。"
+ },
+ {
+  "w": "air-conditioner",
+  "stem": "They fixed the ＿＿ just before the hot season.",
+  "o": [
+   "air-conditioner",
+   "refrigerator",
+   "dictionary",
+   "playground"
+  ],
+  "c": 0,
+  "zh": "他們在炎熱季節前修好了冷氣機。"
+ },
+ {
+  "w": "airport",
+  "stem": "We reached the ＿＿ two hours before takeoff.",
+  "o": [
+   "airport",
+   "museum",
+   "blanket",
+   "luggage"
+  ],
+  "c": 0,
+  "zh": "我們在起飛前兩小時到機場。"
+ },
+ {
+  "w": "airport",
+  "stem": "Her uncle works at the small island ＿＿.",
+  "o": [
+   "airport",
+   "museum",
+   "blanket",
+   "luggage"
+  ],
+  "c": 0,
+  "zh": "她叔叔在那座小島的機場工作。"
+ },
+ {
+  "w": "airport",
+  "stem": "The road to the ＿＿ was closed by snow.",
+  "o": [
+   "airport",
+   "museum",
+   "blanket",
+   "luggage"
+  ],
+  "c": 0,
+  "zh": "通往機場的路因雪而封閉。"
+ },
+ {
+  "w": "alive",
+  "stem": "The tiny bird was still ＿＿ when we found it.",
+  "o": [
+   "alive",
+   "proud",
+   "slim",
+   "wise"
+  ],
+  "c": 0,
+  "zh": "我們發現那隻小鳥時牠還活著。"
+ },
+ {
+  "w": "alive",
+  "stem": "These old trees have been ＿＿ for centuries.",
+  "o": [
+   "alive",
+   "proud",
+   "slim",
+   "wise"
+  ],
+  "c": 0,
+  "zh": "這些老樹已經活了好幾世紀。"
+ },
+ {
+  "w": "alive",
+  "stem": "Keeping the fish ＿＿ needs clean cool water.",
+  "o": [
+   "alive",
+   "proud",
+   "slim",
+   "wise"
+  ],
+  "c": 0,
+  "zh": "要讓魚活著需要乾淨的冷水。"
+ },
+ {
+  "w": "almost",
+  "stem": "The jar was ＿＿ empty by Sunday evening.",
+  "o": [
+   "almost",
+   "anyway",
+   "actually",
+   "luckily"
+  ],
+  "c": 0,
+  "zh": "到星期天晚上那個罐子幾乎空了。"
+ },
+ {
+  "w": "almost",
+  "stem": "＿＿ every seat in the hall was taken.",
+  "o": [
+   "almost",
+   "anyway",
+   "actually",
+   "luckily"
+  ],
+  "c": 0,
+  "zh": "大廳裡幾乎每個座位都有人坐。"
+ },
+ {
+  "w": "almost",
+  "stem": "He has ＿＿ finished painting the back fence.",
+  "o": [
+   "almost",
+   "anyway",
+   "actually",
+   "luckily"
+  ],
+  "c": 0,
+  "zh": "他幾乎把後面的圍籬漆完了。"
+ },
+ {
+  "w": "amazing",
+  "stem": "Her progress this term has been ＿＿.",
+  "o": [
+   "amazing",
+   "crowded",
+   "formal",
+   "plastic"
+  ],
+  "c": 0,
+  "zh": "她這學期的進步很驚人。"
+ },
+ {
+  "w": "amazing",
+  "stem": "She told us an ＿＿ story about her grandfather.",
+  "o": [
+   "amazing",
+   "crowded",
+   "formal",
+   "plastic"
+  ],
+  "c": 0,
+  "zh": "她告訴我們一個關於她爺爺的驚人故事。"
+ },
+ {
+  "w": "amazing",
+  "stem": "It is ＿＿ how fast that puppy learned to sit.",
+  "o": [
+   "amazing",
+   "crowded",
+   "formal",
+   "plastic"
+  ],
+  "c": 0,
+  "zh": "那隻小狗學會坐下的速度驚人。"
+ },
+ {
+  "w": "ambulance",
+  "stem": "An ＿＿ arrived at the scene within five minutes.",
+  "o": [
+   "ambulance",
+   "dentist",
+   "furniture",
+   "bookstore"
+  ],
+  "c": 0,
+  "zh": "救護車五分鐘內就到現場。"
+ },
+ {
+  "w": "ambulance",
+  "stem": "Please move aside so the ＿＿ can pass.",
+  "o": [
+   "ambulance",
+   "dentist",
+   "furniture",
+   "bookstore"
+  ],
+  "c": 0,
+  "zh": "請讓開讓救護車通過。"
+ },
+ {
+  "w": "ambulance",
+  "stem": "The ＿＿ took him to the nearest hospital.",
+  "o": [
+   "ambulance",
+   "dentist",
+   "furniture",
+   "bookstore"
+  ],
+  "c": 0,
+  "zh": "救護車把他送到最近的醫院。"
+ },
+ {
+  "w": "among",
+  "stem": "She found one old coin ＿＿ the loose buttons.",
+  "o": [
+   "among",
+   "beside",
+   "beyond",
+   "except"
+  ],
+  "c": 0,
+  "zh": "她在散落的鈕扣中找到一枚舊硬幣。"
+ },
+ {
+  "w": "among",
+  "stem": "The teacher walked ＿＿ the rows of desks.",
+  "o": [
+   "among",
+   "beside",
+   "beyond",
+   "except"
+  ],
+  "c": 0,
+  "zh": "老師在成排的桌子之間走動。"
+ },
+ {
+  "w": "among",
+  "stem": "A small house stood ＿＿ the tall dark trees.",
+  "o": [
+   "among",
+   "beside",
+   "beyond",
+   "except"
+  ],
+  "c": 0,
+  "zh": "一棟小屋坐落在高大暗綠的樹木之中。"
+ },
+ {
+  "w": "ancient",
+  "stem": "They dug up an ＿＿ pot near the river.",
+  "o": [
+   "ancient",
+   "modern",
+   "generous",
+   "online"
+  ],
+  "c": 0,
+  "zh": "他們在河邊挖出一只古老的陶罐。"
+ },
+ {
+  "w": "ancient",
+  "stem": "This ＿＿ wall has stood for two thousand years.",
+  "o": [
+   "ancient",
+   "modern",
+   "generous",
+   "online"
+  ],
+  "c": 0,
+  "zh": "這道古牆已經屹立兩千年。"
+ },
+ {
+  "w": "ancient",
+  "stem": "The book explains how ＿＿ people counted days.",
+  "o": [
+   "ancient",
+   "modern",
+   "generous",
+   "online"
+  ],
+  "c": 0,
+  "zh": "那本書說明古人怎麼算日子。"
+ },
+ {
+  "w": "apartment",
+  "stem": "Their new ＿＿ has a small sunny balcony.",
+  "o": [
+   "apartment",
+   "envelope",
+   "lecture",
+   "bathroom"
+  ],
+  "c": 0,
+  "zh": "他們的新公寓有個陽光充足的小陽台。"
+ },
+ {
+  "w": "apartment",
+  "stem": "He rents a quiet ＿＿ above the bakery.",
+  "o": [
+   "apartment",
+   "envelope",
+   "lecture",
+   "bathroom"
+  ],
+  "c": 0,
+  "zh": "他租了麵包店樓上一間安靜的公寓。"
+ },
+ {
+  "w": "apartment",
+  "stem": "Every ＿＿ in this block has the same layout.",
+  "o": [
+   "apartment",
+   "envelope",
+   "lecture",
+   "bathroom"
+  ],
+  "c": 0,
+  "zh": "這棟樓每間公寓格局都一樣。"
+ },
+ {
+  "w": "app",
+  "stem": "She uses a free ＿＿ to record her reading hours.",
+  "o": [
+   "app",
+   "menu",
+   "favor",
+   "typhoon"
+  ],
+  "c": 0,
+  "zh": "她用一個免費應用程式記錄閱讀時數。"
+ },
+ {
+  "w": "app",
+  "stem": "This ＿＿ works even without an internet signal.",
+  "o": [
+   "app",
+   "menu",
+   "favor",
+   "typhoon"
+  ],
+  "c": 0,
+  "zh": "這個應用程式沒有網路訊號也能用。"
+ },
+ {
+  "w": "app",
+  "stem": "He deleted the ＿＿ because it used too much power.",
+  "o": [
+   "app",
+   "menu",
+   "favor",
+   "typhoon"
+  ],
+  "c": 0,
+  "zh": "他刪掉那個應用程式，因為太耗電。"
+ },
+ {
+  "w": "argument",
+  "stem": "Their ＿＿ about the price lasted an hour.",
+  "o": [
+   "argument",
+   "audience",
+   "desert",
+   "value"
+  ],
+  "c": 0,
+  "zh": "他們為價格爭論了一小時。"
+ },
+ {
+  "w": "argument",
+  "stem": "She ended the ＿＿ by walking quietly away.",
+  "o": [
+   "argument",
+   "audience",
+   "desert",
+   "value"
+  ],
+  "c": 0,
+  "zh": "她安靜地走開，結束了那場爭論。"
+ },
+ {
+  "w": "argument",
+  "stem": "One silly ＿＿ can spoil a whole trip.",
+  "o": [
+   "argument",
+   "audience",
+   "desert",
+   "value"
+  ],
+  "c": 0,
+  "zh": "一場無謂的爭論可以毀掉整趟旅行。"
+ },
+ {
+  "w": "article",
+  "stem": "He wrote a short ＿＿ about the school garden.",
+  "o": [
+   "article",
+   "wallet",
+   "excuse",
+   "traffic"
+  ],
+  "c": 0,
+  "zh": "他寫了一篇關於學校菜園的短文。"
+ },
+ {
+  "w": "article",
+  "stem": "This ＿＿ explains why bees matter so much.",
+  "o": [
+   "article",
+   "wallet",
+   "excuse",
+   "traffic"
+  ],
+  "c": 0,
+  "zh": "這篇文章說明蜜蜂為什麼這麼重要。"
+ },
+ {
+  "w": "article",
+  "stem": "She read the whole ＿＿ twice before class.",
+  "o": [
+   "article",
+   "wallet",
+   "excuse",
+   "traffic"
+  ],
+  "c": 0,
+  "zh": "她上課前把整篇文章讀了兩次。"
+ },
+ {
+  "w": "artist",
+  "stem": "The young ＿＿ painted the wall of the clinic.",
+  "o": [
+   "artist",
+   "talent",
+   "monkey",
+   "benefit"
+  ],
+  "c": 0,
+  "zh": "那位年輕藝術家彩繪了診所的牆。"
+ },
+ {
+  "w": "artist",
+  "stem": "She became a well-known ＿＿ after that show.",
+  "o": [
+   "artist",
+   "talent",
+   "monkey",
+   "benefit"
+  ],
+  "c": 0,
+  "zh": "那場展覽之後她成了知名藝術家。"
+ },
+ {
+  "w": "artist",
+  "stem": "Every ＿＿ in the group works with clay.",
+  "o": [
+   "artist",
+   "talent",
+   "monkey",
+   "benefit"
+  ],
+  "c": 0,
+  "zh": "那個團體裡每位藝術家都用陶土創作。"
+ },
+ {
+  "w": "assignment",
+  "stem": "She handed in the ＿＿ one day early.",
+  "o": [
+   "assignment",
+   "passport",
+   "relative",
+   "insect"
+  ],
+  "c": 0,
+  "zh": "她提早一天交作業。"
+ },
+ {
+  "w": "assignment",
+  "stem": "This ＿＿ needs two full pages of writing.",
+  "o": [
+   "assignment",
+   "passport",
+   "relative",
+   "insect"
+  ],
+  "c": 0,
+  "zh": "這份作業要寫滿兩頁。"
+ },
+ {
+  "w": "assignment",
+  "stem": "He left the ＿＿ at home by mistake.",
+  "o": [
+   "assignment",
+   "passport",
+   "relative",
+   "insect"
+  ],
+  "c": 0,
+  "zh": "他不小心把作業忘在家裡。"
+ },
+ {
+  "w": "attitude",
+  "stem": "Her calm ＿＿ helped the whole team relax.",
+  "o": [
+   "attitude",
+   "height",
+   "scooter",
+   "festival"
+  ],
+  "c": 0,
+  "zh": "她冷靜的態度讓全隊放鬆下來。"
+ },
+ {
+  "w": "attitude",
+  "stem": "The coach cares about ＿＿ more than speed.",
+  "o": [
+   "attitude",
+   "height",
+   "scooter",
+   "festival"
+  ],
+  "c": 0,
+  "zh": "教練在意態度比在意速度更多。"
+ },
+ {
+  "w": "attitude",
+  "stem": "A rude ＿＿ will not help you here.",
+  "o": [
+   "attitude",
+   "height",
+   "scooter",
+   "festival"
+  ],
+  "c": 0,
+  "zh": "無禮的態度在這裡幫不了你。"
+ },
+ {
+  "w": "audience",
+  "stem": "The whole ＿＿ stood up and clapped loudly.",
+  "o": [
+   "audience",
+   "candle",
+   "secret",
+   "picnic"
+  ],
+  "c": 0,
+  "zh": "全場觀眾站起來大聲拍手。"
+ },
+ {
+  "w": "audience",
+  "stem": "She spoke slowly so the ＿＿ could follow.",
+  "o": [
+   "audience",
+   "candle",
+   "secret",
+   "picnic"
+  ],
+  "c": 0,
+  "zh": "她講得很慢讓觀眾聽得懂。"
+ },
+ {
+  "w": "audience",
+  "stem": "A small ＿＿ of parents sat in the back row.",
+  "o": [
+   "audience",
+   "candle",
+   "secret",
+   "picnic"
+  ],
+  "c": 0,
+  "zh": "一小群家長觀眾坐在後排。"
  }
 ]
