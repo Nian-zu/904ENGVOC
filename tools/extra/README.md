@@ -72,3 +72,22 @@ python3 tools/check_irr.py
 `bear`／`bind`／`grind`／`wind` 故意不收：它們的過去式 bore／bound／ground／wound
 同時是很常見的別的字（無聊、界線、地面、傷口），收進來會讓 `word_re('grind')`
 去匹配「on the ground」這種句子，反而製造誤判。這四個字真的要出題時再個案處理。
+
+## ⚠️ 答案檔有 100KB 的硬上限（2026/12/10 的教訓）
+
+`docs/answer-key-extra.json` 會隨著題庫長大。Apps Script 的 `CacheService.put`
+單筆上限 100KB，**超過會丟錯**（不是靜默失敗）。而舊版 `loadKey_` 把那個 put
+包在 fetch 的 `try` 裡面，`catch` 又把答案檔換成 `'{}'` —— 結果是：
+
+  12/10 14:46  答案檔 97,834 bytes　→ 一切正常
+  12/10 14:50  推了片語第 6 批 → 106,015 bytes，跨過 100KB
+               從這一刻起，六千多題講義題整天判不出分，
+               學生螢幕顯示 93 分，寫進成績卻是 67 分
+
+現在 `cachePutBig_` 會分段存（每段 90,000 字元），而且 put 失敗只會
+吞掉不影響判分，所以不會再發生。但出題時還是要記得：
+
+- 答案檔每多一題大約多 24 bytes。6,124 題 = 151KB = 2 段。
+- `check_bank.py` 不會檢查這個（它只看題庫內容）。如果哪天答案檔
+  大到連分段都吃力（例如超過 500KB，6 段），要考慮改用 Apps Script
+  的 Properties 或試算表存答案，而不是一直加段數。

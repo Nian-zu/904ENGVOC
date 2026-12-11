@@ -751,7 +751,7 @@ function loadKeyMain_(fresh) {
     if (cached) return JSON.parse(cached);
   }
   const text = UrlFetchApp.fetch(fresh_(KEY_URL)).getContentText();
-  cachePutBig_(cache, 'key', text);
+  try { cachePutBig_(cache, 'key', text); } catch (e) {}
   return JSON.parse(text);
 }
 
@@ -787,7 +787,11 @@ function fetchKeyOrThrow_(cache, name, url) {
     throw new Error('答案檔 ' + name + ' 抓不到，這次不算分（下次會自動重送）：' + e);
   }
   if (!text || text.charAt(0) !== '{') throw new Error('答案檔 ' + name + ' 內容不對，這次不算分（下次會自動重送）');
-  cachePutBig_(cache, name, text);
+  // 存快取失敗絕對不能影響判分 —— 2026/12/10 就是這樣炸的：答案檔長到超過 100KB，
+  // cache.put 丟錯，而那個 put 被包在 fetch 的 try 裡面，catch 就把抓到的好答案檔
+  // 換成了 '{}'，於是六千多題講義題整天判不出分。資料已經在手上了，存不進快取最多
+  // 只是下次要再抓一次。
+  try { cachePutBig_(cache, name, text); } catch (e) {}
   return text;
 }
 
