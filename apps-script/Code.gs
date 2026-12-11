@@ -69,21 +69,29 @@ function doPost(e) {
     const redo = range.indexOf('錯題重做') >= 0 ? 1 : 0;
     let right = 0;
     const wrong = [], detail = [];
+    let ungraded = 0;
     answers.forEach(function (a) {
       const id = parseInt(a[0], 10), k = key[id];
-      if (!k) return;
+      // 查不到題號的題不能「跳過但還算在分母裡」—— 那樣學生全對也會被算成低分。
+      // 這裡算出來的 answered 是「真的判了分的題數」，所以分母和分子一定對得起來。
+      if (!k) { ungraded++; return; }
       const ok = k[0] === parseInt(a[1], 10);
       if (ok) right++; else wrong.push(k[1]);
       detail.push([id, k, ok, String(a[2] == null ? '' : a[2]).slice(0, 40), kindZh[a[3]] || '']);
     });
-    const answered = answers.length;
+    // 一題都判不出來一定是答案檔的問題，不是學生的問題：丟錯讓前端留在佇列下次重送，
+    // 絕對不要把 0 分寫進成績。
+    if (!detail.length) throw new Error('答案檔對不上任何題號，這次不算分（下次會自動重送）');
+    const answered = detail.length;
     // 同一題同一天只有「第一次答對」算進答對數／代幣／排行榜（答錯後訂正答對也算；已經答對過再刷就不算）
     const todayK = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), okSet = okToday_(seat, todayK);
     let counted = 0;
     detail.forEach(function (x) {
       if (x[2] && !okSet[x[0]]) { okSet[x[0]] = 1; x.push(1); counted++; } else x.push(0);
     });
-    const total = Math.max(answered, Math.min(300, parseInt(body.total, 10) || answered));
+    // body.total 是前端發出的題數；有題目判不出分時要一起扣掉，不然會被誤判成「沒寫完」
+    const planned = Math.min(300, parseInt(body.total, 10) || answered) - ungraded;
+    const total = Math.max(answered, planned);
     const score = Math.round(right / answered * 100);
     const seconds = Math.max(0, Math.min(36000, parseInt(body.seconds, 10) || 0));
     const kinds = { all: '全部', word: '單字', verb: '動詞變化', prep: '介系詞', cloze: '克漏字', sense: '一字多義', phrase: '片語', cap: '會考文法', jt: '寂天', tb: '課本' };
@@ -146,6 +154,7 @@ function doPost(e) {
     let cnRes = null;
     try { cnRes = logBehavior_(seat, body, answered, right, tk.v); } catch (e) {}
     return out_({ ok: true, score: score, right: right, answered: answered, counted: counted, retry: retry || null,
+      ungraded: ungraded || null,
       quiz: quiz ? true : (body.quiz && !retry ? false : null), makeup: makeup || null, cn: cnRes });
   } catch (err) {
     return out_({ ok: false, error: String(err) });
@@ -738,18 +747,48 @@ function loadKeyMain_(fresh) {
   const cache = CacheService.getScriptCache();
   const parts = fresh ? null : cache.get('key_parts');
   if (parts) {
-    const n = parseInt(parts, 10), keys = [];
-    for (let i = 0; i < n; i++) keys.push('key_' + i);
-    const got = cache.getAll(keys);
-    if (Object.keys(got).length === n) return JSON.parse(keys.map(function (k) { return got[k]; }).join(''));
+    const cached = cacheGetBig_(cache, 'key');
+    if (cached) return JSON.parse(cached);
   }
   const text = UrlFetchApp.fetch(fresh_(KEY_URL)).getContentText();
+  cachePutBig_(cache, 'key', text);
+  return JSON.parse(text);
+}
+
+// CacheService 單筆上限 100KB，超過就「靜默」不存 —— 不會丟錯，只是下次 get 拿不到。
+// answer-key-extra.json 已經 151KB，所以它的 cache.put 從來沒成功過，每次交卷都要重抓
+// 151KB，任何一次抓取失敗就會讓那次成績算錯。這裡統一分段存。
+function cachePutBig_(cache, name, text) {
   const size = 90000, obj = {};
   let n = 0;
-  for (let i = 0; i < text.length; i += size) obj['key_' + (n++)] = text.slice(i, i + size);
-  obj['key_parts'] = String(n);
+  for (let i = 0; i < text.length; i += size) obj[name + '_' + (n++)] = text.slice(i, i + size);
+  obj[name + '_parts'] = String(n);
   cache.putAll(obj, 21600);
-  return JSON.parse(text);
+}
+function cacheGetBig_(cache, name) {
+  const parts = cache.get(name + '_parts');
+  if (!parts) return null;
+  const n = parseInt(parts, 10), keys = [];
+  for (let i = 0; i < n; i++) keys.push(name + '_' + i);
+  const got = cache.getAll(keys);
+  if (Object.keys(got).length !== n) return null;
+  return keys.map(function (k) { return got[k]; }).join('');
+}
+
+// 答案檔抓不到時「絕對不能」當成空的繼續算分：講義題（題號 40000 起）現在有六千多題，
+// 是學生看到的大多數，當成空的會讓滿分變成三十幾分。這裡直接丟錯，讓前端的補送佇列
+// 留著這筆下次再送（qFlush 只有在伺服器有回應時才把它拿掉）。
+function fetchKeyOrThrow_(cache, name, url) {
+  let text = cacheGetBig_(cache, name);
+  if (text) return text;
+  try {
+    text = UrlFetchApp.fetch(fresh_(url)).getContentText();
+  } catch (e) {
+    throw new Error('答案檔 ' + name + ' 抓不到，這次不算分（下次會自動重送）：' + e);
+  }
+  if (!text || text.charAt(0) !== '{') throw new Error('答案檔 ' + name + ' 內容不對，這次不算分（下次會自動重送）');
+  cachePutBig_(cache, name, text);
+  return text;
 }
 
 // 講義題（一字多義／片語／會考文法）的答案另放 answer-key-extra.json（題號 40000 起），不跟克漏字的答案檔互相干擾
@@ -760,23 +799,17 @@ const KEY_TB_URL = 'https://nian-zu.github.io/904ENGVOC/answer-key-tb.json';
 function loadKey_(fresh) {
   const key = loadKeyMain_(fresh);
   const cache = CacheService.getScriptCache();
-  let text = fresh ? null : cache.get('key_extra');
-  if (!text) {
-    try { text = UrlFetchApp.fetch(fresh_(KEY_EXTRA_URL)).getContentText(); cache.put('key_extra', text, 21600); } catch (e) { text = '{}'; }
-  }
+  if (fresh) cache.remove('key_extra_parts');
+  const text = fetchKeyOrThrow_(cache, 'key_extra', KEY_EXTRA_URL);
   const ex = JSON.parse(text);
   Object.keys(ex).forEach(function (id) { key[parseInt(id, 10)] = ex[id]; });
   // 寂天 Reading Success 3（題號 50000 起）
-  let jt = fresh ? null : cache.get('key_jt');
-  if (!jt) {
-    try { jt = UrlFetchApp.fetch(fresh_(KEY_JT_URL)).getContentText(); cache.put('key_jt', jt, 21600); } catch (e) { jt = '{}'; }
-  }
+  if (fresh) cache.remove('key_jt_parts');
+  const jt = fetchKeyOrThrow_(cache, 'key_jt', KEY_JT_URL);
   const jx = JSON.parse(jt);
   Object.keys(jx).forEach(function (id) { key[parseInt(id, 10)] = jx[id]; });
-  let tb = fresh ? null : cache.get('key_tb');
-  if (!tb) {
-    try { tb = UrlFetchApp.fetch(fresh_(KEY_TB_URL)).getContentText(); cache.put('key_tb', tb, 21600); } catch (e) { tb = '{}'; }
-  }
+  if (fresh) cache.remove('key_tb_parts');
+  const tb = fetchKeyOrThrow_(cache, 'key_tb', KEY_TB_URL);
   const tx = JSON.parse(tb);
   Object.keys(tx).forEach(function (id) { key[parseInt(id, 10)] = tx[id]; });
   return key;

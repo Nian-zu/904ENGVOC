@@ -2663,6 +2663,7 @@ async function upload(){
     if (j.quiz === false) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但小考密碼不對（或已過了當天），這次沒有算成每日小考。'; }
     else if (j.retry) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但這次沒有寫完全部題目，不算每日小考，只算練習。'; }
     else { box.className = 'upload ok'; box.textContent = okMsg(j.score) + (j.counted != null && j.counted < j.right ? `・其中 ${j.right - j.counted} 題今天已經答對過，不重複計分` : '') + (j.quiz ? '・📝 已記錄為每日小考' : j.makeup ? `・📌 已記錄為補做 ${j.makeup.slice(5).replace('-', '/')} 的任務` : ''); }
+    if (j.ungraded) box.insertAdjacentHTML('beforeend', `<br>⚠️ 有 ${j.ungraded} 題剛剛新增、答案檔還在更新，這次沒有列入計分（分數已經按實際計分的題數算，不會被扣分）。`);
     if (j.cn) box.insertAdjacentHTML('beforeend', `<br>🔒 盲測題：${j.cn.ok ? '答對了！' : '答錯了'}正確答案是「${esc(j.cn.ans)}」`);
     if (j.makeup) { const t = OWE.find(x => x.date === j.makeup); if (t && j.score >= t.pass && s.log.length >= t.n) { MADE_UP.add(j.makeup); drawOwe(OWE); } }
     setTimeout(() => loadProfile(true), 400);
