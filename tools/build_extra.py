@@ -19,7 +19,7 @@
 答案寫在 docs/answer-key-extra.json（{題號: [答案位置, 字, 天]}），不動克漏字共用的 answer-key.json。
 可以重複執行：會先把舊的 sense/phrase/cap 題拿掉再重加。
 """
-import json, os, re, random, hashlib, sys
+import collections, json, os, re, random, hashlib, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -144,15 +144,24 @@ def main():
     for d, ws in enumerate(bank['words']):
         for w in ws: W.setdefault(w.lower(), d)
     ndays = len(bank['days'])
-    load = [0] * ndays
+    # 負載要「各題型各算一份」。共用一個 load 的話，補完介系詞再加一批多義題，
+    # 介系詞那 208 題就會整批換天，剛補滿的 183 天覆蓋又破洞 —— 補不完。
+    load = collections.defaultdict(lambda: [0] * ndays)
 
-    def day_for(words, seed):
+    def day_for(words, seed, kind):
+        """這一題放哪一天。字在 1200 字清單裡就放那個字教的那天。
+
+        不在清單裡的（build_extra 產出的 27%）放「這個題型目前最少題的那天」，
+        同樣少就依 seed 的雜湊挑，所以結果是確定的、不隨處理順序改變。
+        各題型獨立計算，加一批多義題不會把介系詞洗到別的天去。
+        題號記在 extra_ids.json（用 sid 當 key），換天不影響答案檔。
+        """
         for w in words:
             if w in W: return W[w]
-        # 不在 1200 字清單：放到目前新題最少的天（同樣少就依雜湊挑，分散開來）
         h = int(hashlib.md5(seed.encode()).hexdigest(), 16)
-        low = min(load)
-        cands = [d for d in range(ndays) if load[d] == low]
+        lo = load[kind]
+        low = min(lo)
+        cands = [d for d in range(ndays) if lo[d] == low]
         return cands[h % len(cands)]
 
     new, errs = [], []
@@ -177,7 +186,7 @@ def main():
     pool2 = sorted({r['zh'] for r in u2})
     for w, rows in groups.items():
         head = 'course' if w == 'of course' else w.split(' (')[0].split()[0]
-        d = day_for([head], 'u2-' + w); load[d] += 1
+        d = day_for([head], 'u2-' + w, 'sense'); load['sense'][d] += 1
         for r in rows:
             same = [x['zh'] for x in groups[w] if x['zh'] != r['zh']]
             if w == 'course': same += [x['zh'] for x in groups.get('of course', [])]
@@ -209,7 +218,7 @@ def main():
     for r in u3: g3.setdefault(r['w'], []).append(r)
     for w, rows in g3.items():
         toks = [t for t in re.findall(r"[a-z]+", w.lower()) if t not in STOP]
-        d = day_for(toks, 'u3-' + w); load[d] += 1
+        d = day_for(toks, 'u3-' + w, 'phrase'); load['phrase'][d] += 1
         first = w.split()[0]
         part = w.split()[-1]
         for r in rows:
@@ -234,8 +243,8 @@ def main():
         # 放在題目裡出現的 1200 字所在的天之中，目前新題最少的那天
         words = [t.lower() for t in re.findall(r"[A-Za-z]+", x['stem'] + ' ' + right)]
         hits = sorted({W[t] for t in words if t in W})
-        d = min(hits, key=lambda v: (load[v], v)) if hits else day_for([], 'u4-' + x['tag'])
-        load[d] += 1
+        d = min(hits, key=lambda v: (load['cap'][v], v)) if hits else day_for([], 'u4-' + x['tag'], 'cap')
+        load['cap'][d] += 1
         add({'k': 'cap', 'a': a, 'b': b, 'o': x['o'], 'c': x['c'], 'w': right,
              't': x['tag'], 'p': x['topic'], 'z': e['zh'], 'x': [e['why'], e['no'], e['tip']]}, f'u4|{x["tag"]}|{x["stem"][:40]}', d)
 
@@ -246,7 +255,7 @@ def main():
         right = x['o'][x['c']]
         order = list(range(4)); random.Random('t|' + x['stem']).shuffle(order)
         o = [x['o'][j] for j in order]
-        d = day_for([x['v']], 'u5-' + x['stem']); load[d] += 1
+        d = day_for([x['v']], 'u5-' + x['stem'], 'verb'); load['verb'][d] += 1
         trap_gloss(bank, x['v'], o)
         add({'k': 'verb', 'trap': 1, 'a': a, 'b': b, 'o': o, 'c': o.index(right), 'w': x['v'],
              'z': x['zh'], 'y': x['why'], 'tc': x['trap']}, f'u5|{x["stem"]}', d)
@@ -258,7 +267,7 @@ def main():
         right = x['o'][x['c']]
         order = list(range(4)); random.Random('t6|' + x['stem']).shuffle(order)
         o = [x['o'][j] for j in order]
-        d = day_for([x['v']], 'u6-' + x['stem']); load[d] += 1
+        d = day_for([x['v']], 'u6-' + x['stem'], 'verb'); load['verb'][d] += 1
         trap_gloss(bank, x['v'], o)
         add({'k': 'verb', 'trap': 1, 'a': a, 'b': b, 'o': o, 'c': o.index(right), 'w': x['v'],
              'z': x['zh'], 'y': x['why'], 'tc': x['trap']}, f'u6|{x["stem"]}', d)
@@ -291,8 +300,8 @@ def main():
         for x in json.load(open(u8p, encoding='utf-8')):
             lw = x['w'].lower()
             d = W[lw] if lw in W else w2d.get(lw)
-            if d is None: d = day_for([x['w']], 'u8-' + x['key'])
-            load[d] += 1
+            if d is None: d = day_for([x['w']], 'u8-' + x['key'], 'word')
+            load['word'][d] += 1
             add({'k': 'word', 'a': x['a'], 'b': x['b'], 'o': list(x['o']), 'c': x['c'],
                  'w': x['w'], 'z': x['zh']}, f'u8|{x["key"]}', d)
 
@@ -310,7 +319,7 @@ def main():
     if os.path.exists(u9p):
         for x in json.load(open(u9p, encoding='utf-8')):
             a, b = x['stem'].split('＿＿')
-            d = day_for([x['w']], 'u9-' + x['stem']); load[d] += 1
+            d = day_for([x['w']], 'u9-' + x['stem'], 'word'); load['word'][d] += 1
             add({'k': 'word', 'a': a, 'b': b, 'o': list(x['o']), 'c': x['c'],
                  'w': x['w'], 'z': x['zh']}, f'u9|{x["stem"]}', d)
 
@@ -322,7 +331,7 @@ def main():
             right = x['o'][x['c']]
             order = list(range(4)); random.Random('p7|' + x['stem']).shuffle(order)
             o = [x['o'][j] for j in order]
-            d = day_for([x['w']], 'u7-' + x['stem']); load[d] += 1
+            d = day_for([x['w']], 'u7-' + x['stem'], 'prep'); load['prep'][d] += 1
             add({'k': 'prep', 'a': a, 'b': b, 'o': o, 'c': o.index(right), 'w': x['w'],
                  'z': x['zh'], 'y': x['why']}, f'u7|{x["stem"]}', d)
 
@@ -335,7 +344,9 @@ def main():
     json.dump(key, open(KEY, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(ids, open(IDS, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
     from collections import Counter
-    print('新增', Counter(q['k'] for q in new), '；有新題的天數', sum(1 for v in load if v), '/', ndays)
+    # load 現在是 {題型: [每天題數]}，不能直接拿來數天數
+    hit = {q['d'] for q in new}
+    print('新增', Counter(q['k'] for q in new), '；有新題的天數', len(hit), '/', ndays)
     for e in errs: print('⚠️', e)
 
 
