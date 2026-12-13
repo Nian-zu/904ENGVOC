@@ -10,7 +10,10 @@ usage: python3 tools/add_zh.py            (rewrites docs/bank.json)
        python3 tools/add_zh.py --todo N   (print N sentences still lacking Chinese)
 """
 import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # python3 -I 會移掉腳本自己的目錄
 from review_lib import HERE, plural
+import inflect                     # 全專案共用一份變化形與形式標籤（tools/inflect.py）
+IRR_PP, VB, verb_label = inflect.IRR_PP, inflect.VB, inflect.verb_label
 
 OUT = os.path.join(HERE, '..', 'docs', 'bank.json')
 bank = json.load(open(OUT, encoding='utf-8'))
@@ -36,35 +39,7 @@ def gloss_word(o):
     return PREP.get(lo, '')
 
 
-IRR_PP = {'get':'gotten','give':'given','find':'found','keep':'kept','mean':'meant','show':'shown','become':'become','leave':'left','lose':'lost',
- 'sell':'sold','hurt':'hurt','fight':'fought','hit':'hit','choose':'chosen','hear':'heard','spend':'spent','rise':'risen','catch':'caught',
- 'build':'built','understand':'understood','grow':'grown','wear':'worn','forget':'forgotten','hide':'hidden','send':'sent','throw':'thrown',
- 'begin':'begun','break':'broken','deal':'dealt','cost':'cost','drive':'driven','teach':'taught','bite':'bitten','hold':'held','draw':'drawn',
- 'blow':'blown','feed':'fed','lead':'led','lend':'lent','wake':'woken','take':'taken','put':'put','run':'run','bring':'brought','sleep':'slept',
- 'sweep':'swept','hang':'hung','swim':'swum','win':'won','sing':'sung','ride':'ridden','forgive':'forgiven','steal':'stolen','lay':'laid',
- 'fit':'fit','hang out':'hung out','pay':'paid','feel':'felt','say':'said','tell':'told','learn':'learned','dream':'dreamed','burn':'burned',
- 'smell':'smelled','spell':'spelled','lie':'lied','fly':'flown','eat':'eaten'}
 
-VB = {}
-for l in open(os.path.join(HERE, 'verbs.txt'), encoding='utf-8'):
-    p = [x.strip() for x in l.split('|')]
-    if len(p) >= 3: VB[p[0]] = (p[1].lower(), p[2].lower())
-
-
-def verb_label(w, o):
-    lo = o.lower()
-    head = lo.split(' ')[0]
-    s3, past = VB.get(w, ('', ''))
-    labs = []
-    if lo == w.lower(): labs.append('原形')
-    if lo == 'to ' + w.lower(): labs.append('不定詞 to V')
-    if lo == s3: labs.append('第三人稱單數現在式')
-    pp = IRR_PP.get(w, past)
-    if lo == past: labs.append('過去式')
-    if lo == pp.lower(): labs.append('過去分詞 p.p.')
-    if head.endswith('ing') and lo != w.lower(): labs.append('現在分詞 V-ing')
-    if not labs: labs.append('過去分詞 p.p.')
-    return '、'.join(labs)
 
 
 # translations

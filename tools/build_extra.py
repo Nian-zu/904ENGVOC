@@ -41,6 +41,22 @@ import inflect
 IRR, forms, word_re = inflect.IRR, inflect.forms, inflect.word_re
 
 
+def trap_gloss(bank, verb, opts):
+    """陷阱題每個選項都要有中文說明，不然學生畫面上是空白的。
+
+    前端 gloss() 查的是 gl['v|<動詞>|<選項>']（見 docs/index.html），u5／u6
+    的題目以前從來沒寫進去，1,809 個選項是空的。標不出形式就退回查這個字
+    本身的中文（tired 這種「別的詞的形式」當誘答時會用到）；兩者都沒有就
+    留空，由 check_bank.py 擋下來，絕不亂標文法。
+    """
+    gl = bank.setdefault('gl', {})
+    for o in opts:
+        k = 'v|%s|%s' % (verb, o)
+        if gl.get(k): continue
+        lab = inflect.form_label(verb, o) or gl.get(o) or ''
+        if lab: gl[k] = lab
+
+
 def phrase_span(phrase, sent):
     """在句子裡找片語（第一個字可變化、可分片語中間可夾 1–4 個字）；回傳 (start, end) 或 None。"""
     p = phrase.lower().replace('’', "'").rstrip(',').strip()
@@ -179,6 +195,12 @@ def main():
                      'o': [o[j] for j in order], 'c': order.index(0)}, f'u2|{w}|{r["zh"]}|{ex}', d)
 
     # ---------- Unit 3 片語 ----------
+    # tb_gloss 要在 u5／u6 的 trap_gloss 之前併進來，不然陷阱題查不到這些字的中文。
+    tbg = os.path.join(SRC, 'tb_gloss.json')
+    if os.path.exists(tbg):
+        for k, v in json.load(open(tbg, encoding='utf-8')).items():
+            bank.setdefault('gl', {}).setdefault(k, v)
+
     u3 = json.load(open(os.path.join(SRC, 'u3_phrases.json'), encoding='utf-8'))
     pool3 = sorted({r['zh'] for r in u3})
     STOP = {'be', 'get', 'a', 'the', 'one', "one's", 'to', 'of', 'in', 'on', 'at', 'for', 'up', 'down', 'off', 'out',
@@ -225,6 +247,7 @@ def main():
         order = list(range(4)); random.Random('t|' + x['stem']).shuffle(order)
         o = [x['o'][j] for j in order]
         d = day_for([x['v']], 'u5-' + x['stem']); load[d] += 1
+        trap_gloss(bank, x['v'], o)
         add({'k': 'verb', 'trap': 1, 'a': a, 'b': b, 'o': o, 'c': o.index(right), 'w': x['v'],
              'z': x['zh'], 'y': x['why'], 'tc': x['trap']}, f'u5|{x["stem"]}', d)
 
@@ -236,6 +259,7 @@ def main():
         order = list(range(4)); random.Random('t6|' + x['stem']).shuffle(order)
         o = [x['o'][j] for j in order]
         d = day_for([x['v']], 'u6-' + x['stem']); load[d] += 1
+        trap_gloss(bank, x['v'], o)
         add({'k': 'verb', 'trap': 1, 'a': a, 'b': b, 'o': o, 'c': o.index(right), 'w': x['v'],
              'z': x['zh'], 'y': x['why'], 'tc': x['trap']}, f'u6|{x["stem"]}', d)
 
@@ -255,10 +279,6 @@ def main():
     # （bark／slide／swing／translate／warn）不在清單裡，照既有規則分散到題數最少的天。
     # 文法題（158+87 題）沒搬：w 是答案片語不是單字、掛不到每日進度，而且和
     # u5／u6 的 1,379 題動詞文法高度重疊。課文理解題沒有課文就不能存在。
-    tbg = os.path.join(SRC, 'tb_gloss.json')
-    if os.path.exists(tbg):
-        for k, v in json.load(open(tbg, encoding='utf-8')).items():
-            bank.setdefault('gl', {}).setdefault(k, v)
     u8p = os.path.join(SRC, 'u8_textbook.json')
     if os.path.exists(u8p):
         # slide／swing 這種字在題庫裡是「被考的字」，卻不在每日 5 字清單（bank['words']）裡，

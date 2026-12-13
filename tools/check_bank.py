@@ -26,6 +26,11 @@ for i, q in enumerate(bank):
     if not 0 <= q['c'] < len(q['o']): E(f'{tag} 答案位置錯誤')
     if KX.get(str(q.get('r'))) != [q['c'], q['w'], q['d']]: E(f'{tag} 答案檔不一致')
     if q['k'] not in ('cap', 'verb') and not q.get('m'): E(f'{tag} 沒有畫線的字')
+    # 陷阱題本來被這個迴圈跳過去，所以「選項缺中文」從來沒驗到它們 ——
+    # 線上實際有 1,809 個選項是空白的，學生看不到任何說明。
+    if q['k'] == 'verb':
+        for o in q['o']:
+            if not gl.get('v|' + q['w'] + '|' + o): E(f'{tag} 選項「{o}」缺中文解釋')
     if i not in set(B['days'][q['d']]): E(f'{tag} 不在當天題目清單')
 
 # ---- 句子題

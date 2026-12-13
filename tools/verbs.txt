@@ -314,3 +314,24 @@ handle|handles|handled|She {V} problems well.|He {V} the situation calmly.
 include|includes|included|The price {V} breakfast.|The trip {V} a visit to the zoo.
 lay|lays|laid|The hen {V} an egg every day.|She {V} the baby on the bed.
 attract|attracts|attracted|The night market {V} many tourists.|The show {V} a big crowd.
+be|is|was
+buy|buys|bought
+dig|digs|dug
+do|does|did
+drink|drinks|drank
+fly|flies|flew
+freeze|freezes|froze
+go|goes|went
+have|has|had
+know|knows|knew
+make|makes|made
+meet|meets|met
+read|reads|read
+see|sees|saw
+speak|speaks|spoke
+write|writes|wrote
+permit|permits|permitted
+occur|occurs|occurred
+refer|refers|referred
+admit|admits|admitted
+regret|regrets|regretted
