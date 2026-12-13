@@ -816,8 +816,8 @@ D69-25 二月十四日與三月十四日：https://www.koreatimes.co.kr/southkor
 D68-20 紅龍為什麼在球衣上：https://de.uefa.com/uefaeuro/history/news/0268-12219cce4a75-00dfa3b36740-1000--what-are-the-euro-2020-teams-nicknames；https://en.wikipedia.org/wiki/Welsh_Dragon；https://www.goal.com/en-my/news/why-are-wrexham-called-red-dragons/bltbac4c4d69e998759
 D68-21 第二個紅包（台灣同婚 2019 合法）：https://www.bbc.com/zhongwen/trad/chinese-news-48303614；https://www.cna.com.tw/news/firstnews/201905170119.aspx
 D68-23 韓服的季節問候：https://www.koreajoongangdaily.com/lifestyle/hanbok-for-the-holidays-the-changing-trends-of-traditional-dress-in-kpop/12879188；https://www.soompi.com/article/1301644wpp/k-pop-idols-send-fans-their-2019-lunar-new-years-greetings
-D68-24 十二月三十一日的那個節目：https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon
-D68-25 那一年的跨年節目延後播出：https://www.allkpop.com/article/2025/01/2024-mbc-gayo-daejejeon-to-air-during-the-lunar-new-year-holidays；https://www.koreaherald.com/article/10640396
+D68-24 十二月三十一日的那個節目：https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon；https://www.koreaherald.com/article/10640396
+D68-25 那一年的跨年節目延後播出：https://www.allkpop.com/article/2025/01/2024-mbc-gayo-daejejeon-to-air-during-the-lunar-new-year-holidays；https://www.soompi.com/article/1716603wpp/2024-mbc-music-festival-announces-airing-date
 D68-26 三家電視台的年末：https://www.koreaherald.com/article/10640396；https://koreajoongangdaily.joins.com/2023/12/19/entertainment/kpop/korea-kpop-yearend/20231219182143776.html
 D67-01 兩條海纜同時斷掉的那個早上：https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan；https://www.bnext.com.tw/article/82110/submarine-communication-cables-taiwan
 D67-02 勾斷電纜的那艘漁船：https://udn.com/news/story/7321/9646363；https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan

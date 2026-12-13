@@ -96,6 +96,18 @@ if os.path.exists(sp):
                 for u in re.findall(r'https?://[^；\s]+', l): c[u] += 1
         for u, n in c.items():
             if n > 2: E.append(f'{unit} 同一個網址被引用 {n} 次（最多 2 次）：{u[:70]}')
+        # 規格要求每篇時事附兩個來源。本來只驗「同網址用幾次」，所以為了讓次數
+        # 過關而刪掉第二個來源反而沒人擋 —— D68-24 就這樣只剩一個。
+        # 同網域只提醒不報錯：官方統計（衛福部、Nobel、NBA）兩頁官方來源，
+        # 比硬湊一個二手新聞網站可靠。
+        for l in open(sp, encoding='utf-8'):
+            if not l.startswith(unit + '-'): continue
+            urls = set(re.findall(r'https?://[^；\s]+', l))
+            tag = l.split('：')[0]
+            if len(urls) < 2:
+                E.append(f'{tag} 只有 {len(urls)} 個來源（每篇要 2 個）')
+            elif len({re.sub(r'^https?://', '', u).split('/')[0].lower() for u in urls}) < 2:
+                W.append(f'{tag} 兩個來源在同一個網域（官方來源可接受，二手新聞請換一個網域）')
 
 print('\n'.join('錯誤： ' + e for e in E) or '', end='\n' if E else '')
 print('\n'.join('提醒： ' + w for w in W) or '', end='\n' if W else '')
