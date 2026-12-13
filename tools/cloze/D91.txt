@@ -41,7 +41,7 @@ Starship, made by the company SpaceX, is the biggest rocket ever built. It has t
 = 由 SpaceX 公司打造的「星艦」是史上最大的火箭，它分成兩部分：底部巨大的推進器，以及上方的太空船。大部分的火箭只能用一次，但 SpaceX 希望星艦能像飛機一樣一用再用。2024 年 10 月 13 日，推進器在飛行大約七分鐘後飛回德州的發射塔，塔上兩支被稱為「筷子」的巨大金屬手臂在空中把它接住了！同時，上半部則繞了地球大半圈，照計畫降落在印度洋。我們的自然老師給我們看這段影片。她說有一天，人們可能會像現在搭飛機一樣搭火箭。我朋友開玩笑說他寧願搭火車上學，因為筷子只能拿來夾麵。不過，推進器被接住的那一刻，全班還是歡呼了起來。
 
 
-## 沒有司機的計程車
+## Waymo 一週載客二十五萬趟
 In some American cities, people can now take a taxi with no driver in it. These cars belong to a company called Waymo. You open an app, ask for a [[ride|spoon|sock|lemon]], and a car comes to pick you up. Cameras and sensors on the roof help the car see people, bikes, and big [[trucks|pumpkins|blankets|candles]] on the road. In 2025, Waymo cars gave more than 250,000 paid rides every week, and the number kept growing. My cousin lives in San Francisco, and she [[rode|fried|ironed|boiled]] in one last summer. At first, she was nervous because the driver's seat was empty. But the car drove slowly and carefully, and it even stopped for a cat. She said it felt as safe as taking a [[train|towel|cookie|wallet]]. Still, my grandpa says he will never get into a car without a driver. He would rather take a [[plane|fever|cough|drawer]] with a real pilot!
 > 1 ask for a ride「叫車、要求搭載」，ride 當名詞是「搭乘、一趟車程」。spoon、sock、lemon 都不是打開 app 就會「來接你」的服務。
 > 2 big trucks on the road「路上的大卡車」。pumpkins（南瓜）、blankets（毯子）、candles（蠟燭）都不會在馬路上行駛。
