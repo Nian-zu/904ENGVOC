@@ -97,6 +97,10 @@ def main():
         if not re.search(r'[一-鿿]', zh):
             errs.append(f'{tag} zh 不是中文')
         n = len(re.findall(r"[A-Za-z']+", stem))
+        # 反過來也要擋：英文題幹／選項裡混進中文，學生會看到「nobody在 the family」
+        for lab, txt in [('題幹', stem)] + [(f'選項{i+1}', o) for i, o in enumerate(opts)]:
+            if re.search(r'[\u3000-\u303f\u4e00-\u9fff\uff01-\uff5e]', txt.replace('＿＿', '')):
+                errs.append(f'{tag} {lab}裡有中文字：{txt}')
         if n < 5: errs.append(f'{tag} 題幹只有 {n} 個字，太短')
         elif n > 18: warns.append(f'{tag} 題幹 {n} 個字，偏長')
         # 題幹填進答案後不能有連續重複的字（和 check_bank 同一條規則）

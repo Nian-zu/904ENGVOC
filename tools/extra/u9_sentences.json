@@ -18538,5 +18538,2585 @@
   ],
   "c": 0,
   "zh": "我們班每年春天去動物園。"
+ },
+ {
+  "w": "actually",
+  "stem": "The movie was three hours long, but it ＿＿ felt short.",
+  "o": [
+   "actually",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "那部電影長達三小時，但實際上感覺很短。"
+ },
+ {
+  "w": "actually",
+  "stem": "Everyone calls him lazy, but he ＿＿ works very hard.",
+  "o": [
+   "actually",
+   "downtown",
+   "abroad",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "大家都說他懶，但他實際上非常努力。"
+ },
+ {
+  "w": "advice",
+  "stem": "I need your ＿＿ before I choose a high school.",
+  "o": [
+   "advice",
+   "weather",
+   "coupon",
+   "suitcase"
+  ],
+  "c": 0,
+  "zh": "在我選高中之前，我需要你的建議。"
+ },
+ {
+  "w": "advice",
+  "stem": "He never listens to his parents' ＿＿ .",
+  "o": [
+   "advice",
+   "corner",
+   "pocket",
+   "menu"
+  ],
+  "c": 0,
+  "zh": "他從來不聽父母的建議。"
+ },
+ {
+  "w": "afford",
+  "stem": "My family cannot ＿＿ such an expensive trip this summer.",
+  "o": [
+   "afford",
+   "borrow",
+   "spell",
+   "boil"
+  ],
+  "c": 0,
+  "zh": "我家這個夏天負擔不起這麼貴的旅行。"
+ },
+ {
+  "w": "afford",
+  "stem": "If we save money, we can ＿＿ the concert tickets.",
+  "o": [
+   "afford",
+   "measure",
+   "bake",
+   "spell"
+  ],
+  "c": 0,
+  "zh": "如果我們存錢，就負擔得起那場音樂會的票。"
+ },
+ {
+  "w": "already",
+  "stem": "The store is ＿＿ closed, so we have to come back tomorrow.",
+  "o": [
+   "already",
+   "downtown",
+   "abroad",
+   "indeed"
+  ],
+  "c": 0,
+  "zh": "那家店已經關了，所以我們明天得再來。"
+ },
+ {
+  "w": "already",
+  "stem": "Don't call her now. She has ＿＿ gone to bed.",
+  "o": [
+   "already",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "現在不要打給她。她已經去睡了。"
+ },
+ {
+  "w": "benefit",
+  "stem": "Walking to school every day has a real ＿＿ for your legs.",
+  "o": [
+   "benefit",
+   "headline",
+   "suitcase",
+   "candle"
+  ],
+  "c": 0,
+  "zh": "每天走路上學對你的腿有實際的好處。"
+ },
+ {
+  "w": "benefit",
+  "stem": "The new library has one big ＿＿ : it opens on Sundays.",
+  "o": [
+   "benefit",
+   "lemon",
+   "shelf",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "新圖書館有一個很大的好處：星期天也開。"
+ },
+ {
+  "w": "besides",
+  "stem": "I have no money. ＿＿ , the show is already sold out.",
+  "o": [
+   "besides",
+   "downtown",
+   "abroad",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "我沒錢。此外，那場表演也已經賣完了。"
+ },
+ {
+  "w": "besides",
+  "stem": "＿＿ her cousin, nobody in the family speaks Japanese.",
+  "o": [
+   "besides",
+   "inside",
+   "behind",
+   "during"
+  ],
+  "c": 0,
+  "zh": "除了她的表親之外，家裡沒有人會說日文。"
+ },
+ {
+  "w": "cloudy",
+  "stem": "It was so ＿＿ that we could not see the stars at all.",
+  "o": [
+   "cloudy",
+   "sunny",
+   "dizzy",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "天那麼多雲，我們完全看不到星星。"
+ },
+ {
+  "w": "cloudy",
+  "stem": "A ＿＿ morning is perfect for a long walk by the lake.",
+  "o": [
+   "cloudy",
+   "digital",
+   "major",
+   "upset"
+  ],
+  "c": 0,
+  "zh": "多雲的早晨最適合在湖邊長時間散步。"
+ },
+ {
+  "w": "coat",
+  "stem": "He left his ＿＿ on the bus and never got it back.",
+  "o": [
+   "coat",
+   "honor",
+   "fault",
+   "effort"
+  ],
+  "c": 0,
+  "zh": "他把大衣留在公車上，再也沒拿回來。"
+ },
+ {
+  "w": "coat",
+  "stem": "This ＿＿ is too thin for a winter in the mountains.",
+  "o": [
+   "coat",
+   "risk",
+   "score",
+   "noon"
+  ],
+  "c": 0,
+  "zh": "這件大衣在山上的冬天太薄了。"
+ },
+ {
+  "w": "concert",
+  "stem": "We waited outside for two hours before the ＿＿ began.",
+  "o": [
+   "concert",
+   "discount",
+   "average",
+   "education"
+  ],
+  "c": 0,
+  "zh": "我們在外面等了兩小時，音樂會才開始。"
+ },
+ {
+  "w": "concert",
+  "stem": "My cousin plays the piano in a school ＿＿ every spring.",
+  "o": [
+   "concert",
+   "vegetable",
+   "headline",
+   "sandwich"
+  ],
+  "c": 0,
+  "zh": "我的表親每年春天都在學校的音樂會上彈鋼琴。"
+ },
+ {
+  "w": "confident",
+  "stem": "She walked onto the stage with a ＿＿ smile.",
+  "o": [
+   "confident",
+   "dizzy",
+   "unhappy",
+   "upset"
+  ],
+  "c": 0,
+  "zh": "她帶著有自信的笑容走上舞台。"
+ },
+ {
+  "w": "confident",
+  "stem": "After a month of practice he became much more ＿＿ .",
+  "o": [
+   "confident",
+   "thin",
+   "wild",
+   "sunny"
+  ],
+  "c": 0,
+  "zh": "練了一個月之後，他變得有自信多了。"
+ },
+ {
+  "w": "course",
+  "stem": "My sister is taking a cooking ＿＿ after school.",
+  "o": [
+   "course",
+   "village",
+   "ocean",
+   "prize"
+  ],
+  "c": 0,
+  "zh": "我姐姐放學後在上一門烹飪課程。"
+ },
+ {
+  "w": "course",
+  "stem": "This ＿＿ is too hard for students who have never studied it.",
+  "o": [
+   "course",
+   "wall",
+   "hill",
+   "lemon"
+  ],
+  "c": 0,
+  "zh": "這門課程對從沒學過的學生來說太難了。"
+ },
+ {
+  "w": "delicious",
+  "stem": "The dumplings were so ＿＿ that we ordered them twice.",
+  "o": [
+   "delicious",
+   "creative",
+   "digital",
+   "major"
+  ],
+  "c": 0,
+  "zh": "那些水餃太美味了，我們點了兩次。"
+ },
+ {
+  "w": "delicious",
+  "stem": "Nothing is more ＿＿ than fresh fruit on a hot day.",
+  "o": [
+   "delicious",
+   "possible",
+   "thin",
+   "alone"
+  ],
+  "c": 0,
+  "zh": "炎熱的日子裡，沒有比新鮮水果更美味的了。"
+ },
+ {
+  "w": "difference",
+  "stem": "There is a big ＿＿ between hearing and listening.",
+  "o": [
+   "difference",
+   "discount",
+   "machine",
+   "channel"
+  ],
+  "c": 0,
+  "zh": "聽見和聆聽之間有很大的差異。"
+ },
+ {
+  "w": "difference",
+  "stem": "One small ＿＿ in the answer changed my whole score.",
+  "o": [
+   "difference",
+   "candle",
+   "rabbit",
+   "noon"
+  ],
+  "c": 0,
+  "zh": "答案裡一個小小的差異改變了我整個分數。"
+ },
+ {
+  "w": "difficult",
+  "stem": "It is ＿＿ to stay awake during a long lecture.",
+  "o": [
+   "difficult",
+   "dizzy",
+   "sunny",
+   "alone"
+  ],
+  "c": 0,
+  "zh": "在長時間的演講中保持清醒很困難。"
+ },
+ {
+  "w": "difficult",
+  "stem": "The first week was ＿＿ , but it got easier later.",
+  "o": [
+   "difficult",
+   "digital",
+   "thin",
+   "wild"
+  ],
+  "c": 0,
+  "zh": "第一週很困難，但後來變得比較容易了。"
+ },
+ {
+  "w": "example",
+  "stem": "The teacher used a train as a(n) ＿＿ to explain speed.",
+  "o": [
+   "example",
+   "coupon",
+   "suitcase",
+   "candle"
+  ],
+  "c": 0,
+  "zh": "老師用火車當例子來解釋速度。"
+ },
+ {
+  "w": "example",
+  "stem": "Her kindness is a good ＿＿ for the younger students.",
+  "o": [
+   "example",
+   "shelf",
+   "lamp",
+   "lemon"
+  ],
+  "c": 0,
+  "zh": "她的善良對年紀小的學生是個好例子。"
+ },
+ {
+  "w": "farmer",
+  "stem": "The ＿＿ sold all his vegetables before noon.",
+  "o": [
+   "farmer",
+   "clerk",
+   "waiter",
+   "foreigner"
+  ],
+  "c": 0,
+  "zh": "那位農夫在中午前把所有的菜都賣完了。"
+ },
+ {
+  "w": "farmer",
+  "stem": "Being a(n) ＿＿ is hard work, but he loves the land.",
+  "o": [
+   "farmer",
+   "boss",
+   "classmate",
+   "cousin"
+  ],
+  "c": 0,
+  "zh": "當農夫很辛苦，但他熱愛土地。"
+ },
+ {
+  "w": "finally",
+  "stem": "The rain stopped, and the sun ＿＿ came out.",
+  "o": [
+   "finally",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "雨停了，太陽終於出來了。"
+ },
+ {
+  "w": "finally",
+  "stem": "After three tries, she ＿＿ passed the test.",
+  "o": [
+   "finally",
+   "hardly",
+   "seldom",
+   "nowadays"
+  ],
+  "c": 0,
+  "zh": "試了三次之後，她終於通過了考試。"
+ },
+ {
+  "w": "friendly",
+  "stem": "The clerk at that store is always ＿＿ to children.",
+  "o": [
+   "friendly",
+   "dizzy",
+   "thin",
+   "digital"
+  ],
+  "c": 0,
+  "zh": "那家店的店員對小孩總是很友善。"
+ },
+ {
+  "w": "friendly",
+  "stem": "A ＿＿ smile can make a new student feel safe.",
+  "o": [
+   "friendly",
+   "major",
+   "wild",
+   "upset"
+  ],
+  "c": 0,
+  "zh": "友善的笑容能讓新同學覺得安心。"
+ },
+ {
+  "w": "habit",
+  "stem": "Getting up at six became a ＿＿ after a few weeks.",
+  "o": [
+   "habit",
+   "honor",
+   "fault",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "六點起床在幾週後變成一個習慣。"
+ },
+ {
+  "w": "habit",
+  "stem": "Saving a little money every week is a good ＿＿ .",
+  "o": [
+   "habit",
+   "headline",
+   "shelf",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "每週存一點錢是個好習慣。"
+ },
+ {
+  "w": "hardly",
+  "stem": "The room was so dark that I could ＿＿ see the door.",
+  "o": [
+   "hardly",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "房間那麼暗，我幾乎看不見門。"
+ },
+ {
+  "w": "hardly",
+  "stem": "She was so tired that she could ＿＿ stand up.",
+  "o": [
+   "hardly",
+   "finally",
+   "suddenly",
+   "luckily"
+  ],
+  "c": 0,
+  "zh": "她累到幾乎站不起來。"
+ },
+ {
+  "w": "health",
+  "stem": "He changed his diet to take care of his ＿＿ .",
+  "o": [
+   "health",
+   "honor",
+   "fault",
+   "score"
+  ],
+  "c": 0,
+  "zh": "他改變飲食來照顧自己的健康。"
+ },
+ {
+  "w": "health",
+  "stem": "Too little sleep is bad for a student's ＿＿ .",
+  "o": [
+   "health",
+   "coupon",
+   "candle",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "睡太少對學生的健康不好。"
+ },
+ {
+  "w": "helpful",
+  "stem": "Her notes were ＿＿ when I missed two days of class.",
+  "o": [
+   "helpful",
+   "dizzy",
+   "thin",
+   "sunny"
+  ],
+  "c": 0,
+  "zh": "我缺課兩天時，她的筆記很有幫助。"
+ },
+ {
+  "w": "helpful",
+  "stem": "A map on the wall is ＿＿ for finding the right room.",
+  "o": [
+   "helpful",
+   "digital",
+   "wild",
+   "alone"
+  ],
+  "c": 0,
+  "zh": "牆上的地圖對找到正確的房間很有幫助。"
+ },
+ {
+  "w": "hero",
+  "stem": "The whole village treated the young doctor as a ＿＿ .",
+  "o": [
+   "hero",
+   "clerk",
+   "waiter",
+   "foreigner"
+  ],
+  "c": 0,
+  "zh": "整座村子把那位年輕醫生當成英雄。"
+ },
+ {
+  "w": "hero",
+  "stem": "You don't need a cape to be someone's ＿＿ .",
+  "o": [
+   "hero",
+   "shelf",
+   "candle",
+   "lemon"
+  ],
+  "c": 0,
+  "zh": "你不需要披風也能成為某個人的英雄。"
+ },
+ {
+  "w": "hobby",
+  "stem": "He turned his ＿＿ into a small business last year.",
+  "o": [
+   "hobby",
+   "honor",
+   "fault",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "他去年把自己的嗜好變成一門小生意。"
+ },
+ {
+  "w": "hobby",
+  "stem": "Growing vegetables on the roof is her new ＿＿ .",
+  "o": [
+   "hobby",
+   "headline",
+   "discount",
+   "average"
+  ],
+  "c": 0,
+  "zh": "在屋頂種菜是她新的嗜好。"
+ },
+ {
+  "w": "honest",
+  "stem": "An ＿＿ answer is better than a clever excuse.",
+  "o": [
+   "honest",
+   "dizzy",
+   "sunny",
+   "digital"
+  ],
+  "c": 0,
+  "zh": "誠實的回答比聰明的藉口好。"
+ },
+ {
+  "w": "honest",
+  "stem": "The clerk was ＿＿ and returned the extra money.",
+  "o": [
+   "honest",
+   "wild",
+   "thin",
+   "major"
+  ],
+  "c": 0,
+  "zh": "那位店員很誠實，把多出來的錢退回去。"
+ },
+ {
+  "w": "however",
+  "stem": "The test looked easy. ＿＿ , nobody finished it in time.",
+  "o": [
+   "however",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "那場考試看起來很簡單。然而，沒有人及時做完。"
+ },
+ {
+  "w": "however",
+  "stem": "We booked the tickets early. ＿＿ , the show was canceled.",
+  "o": [
+   "however",
+   "tonight",
+   "indeed",
+   "anyway"
+  ],
+  "c": 0,
+  "zh": "我們很早就訂了票。然而，那場表演取消了。"
+ },
+ {
+  "w": "hundred",
+  "stem": "The school spent three ＿＿ dollars on new basketballs.",
+  "o": [
+   "hundred",
+   "thousand",
+   "score",
+   "average"
+  ],
+  "c": 0,
+  "zh": "學校花了三百元買新籃球。"
+ },
+ {
+  "w": "hundred",
+  "stem": "A few ＿＿ people signed the letter to the city office.",
+  "o": [
+   "hundred",
+   "noon",
+   "prize",
+   "effort"
+  ],
+  "c": 0,
+  "zh": "幾百人在那封給市政府的信上簽名。"
+ },
+ {
+  "w": "hungry",
+  "stem": "After swimming for an hour, the children were very ＿＿ .",
+  "o": [
+   "hungry",
+   "dizzy",
+   "upset",
+   "unhappy"
+  ],
+  "c": 0,
+  "zh": "游泳一小時之後，孩子們非常飢餓。"
+ },
+ {
+  "w": "hungry",
+  "stem": "A ＿＿ dog waited quietly outside the restaurant door.",
+  "o": [
+   "hungry",
+   "digital",
+   "major",
+   "creative"
+  ],
+  "c": 0,
+  "zh": "一隻飢餓的狗安靜地等在餐廳門外。"
+ },
+ {
+  "w": "important",
+  "stem": "Choosing good friends is more ＿＿ than choosing good clothes.",
+  "o": [
+   "important",
+   "thin",
+   "sunny",
+   "wild"
+  ],
+  "c": 0,
+  "zh": "選擇好朋友比選擇好衣服更重要。"
+ },
+ {
+  "w": "important",
+  "stem": "The coach said practice was ＿＿ , not talent.",
+  "o": [
+   "important",
+   "dizzy",
+   "alone",
+   "digital"
+  ],
+  "c": 0,
+  "zh": "教練說練習才重要，不是天分。"
+ },
+ {
+  "w": "impossible",
+  "stem": "Reading two hundred pages in one night is almost ＿＿ .",
+  "o": [
+   "impossible",
+   "creative",
+   "unhappy",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "一個晚上讀兩百頁幾乎是不可能的。"
+ },
+ {
+  "w": "impossible",
+  "stem": "The door was locked, so it was ＿＿ to get inside.",
+  "o": [
+   "impossible",
+   "sunny",
+   "major",
+   "wild"
+  ],
+  "c": 0,
+  "zh": "門鎖著，所以要進去是不可能的。"
+ },
+ {
+  "w": "indeed",
+  "stem": "The old bridge was ＿＿ as dangerous as the news said.",
+  "o": [
+   "indeed",
+   "downtown",
+   "abroad",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "那座舊橋確實和新聞說的一樣危險。"
+ },
+ {
+  "w": "indeed",
+  "stem": "His knowledge of insects is remarkable ＿＿ .",
+  "o": [
+   "indeed",
+   "anyway",
+   "together",
+   "downtown"
+  ],
+  "c": 0,
+  "zh": "他對昆蟲的知識確實很驚人。"
+ },
+ {
+  "w": "invitation",
+  "stem": "The ＿＿ said to arrive before six in the evening.",
+  "o": [
+   "invitation",
+   "suitcase",
+   "candle",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "那張邀請上說要在傍晚六點前抵達。"
+ },
+ {
+  "w": "invitation",
+  "stem": "She wrote every ＿＿ by hand for her grandmother.",
+  "o": [
+   "invitation",
+   "coupon",
+   "lemon",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "她為奶奶親手寫了每一張邀請。"
+ },
+ {
+  "w": "island",
+  "stem": "The only way to reach the ＿＿ is by boat.",
+  "o": [
+   "island",
+   "hill",
+   "wall",
+   "village"
+  ],
+  "c": 0,
+  "zh": "到那座島唯一的方法是搭船。"
+ },
+ {
+  "w": "island",
+  "stem": "Nobody has lived on that ＿＿ for fifty years.",
+  "o": [
+   "island",
+   "ocean",
+   "kitchen",
+   "stair"
+  ],
+  "c": 0,
+  "zh": "那座島已經五十年沒有人住了。"
+ },
+ {
+  "w": "knowledge",
+  "stem": "Her ＿＿ of old maps helped the museum a lot.",
+  "o": [
+   "knowledge",
+   "suitcase",
+   "sandwich",
+   "coupon"
+  ],
+  "c": 0,
+  "zh": "她對古地圖的知識幫了博物館很多。"
+ },
+ {
+  "w": "knowledge",
+  "stem": "School gives you ＿＿ , but experience teaches you how to use it.",
+  "o": [
+   "knowledge",
+   "candle",
+   "shelf",
+   "noon"
+  ],
+  "c": 0,
+  "zh": "學校給你知識，但經驗教你怎麼用它。"
+ },
+ {
+  "w": "lake",
+  "stem": "The ＿＿ freezes every winter in that cold country.",
+  "o": [
+   "lake",
+   "hill",
+   "wall",
+   "stair"
+  ],
+  "c": 0,
+  "zh": "在那個寒冷的國家，那座湖每年冬天都結冰。"
+ },
+ {
+  "w": "lake",
+  "stem": "They walked around the ＿＿ before breakfast.",
+  "o": [
+   "lake",
+   "kitchen",
+   "shelf",
+   "corner"
+  ],
+  "c": 0,
+  "zh": "他們在早餐前繞著那座湖走了一圈。"
+ },
+ {
+  "w": "later",
+  "stem": "He promised to explain everything ＿＿ that evening.",
+  "o": [
+   "later",
+   "downtown",
+   "abroad",
+   "anyway"
+  ],
+  "c": 0,
+  "zh": "他答應那天晚上稍後解釋一切。"
+ },
+ {
+  "w": "later",
+  "stem": "Three weeks ＿＿ , the letter finally arrived.",
+  "o": [
+   "later",
+   "indeed",
+   "tonight",
+   "together"
+  ],
+  "c": 0,
+  "zh": "三週後，那封信終於到了。"
+ },
+ {
+  "w": "lazy",
+  "stem": "A ＿＿ afternoon by the window is all she wants.",
+  "o": [
+   "lazy",
+   "digital",
+   "major",
+   "honest"
+  ],
+  "c": 0,
+  "zh": "窗邊一個懶散的午後就是她想要的全部。"
+ },
+ {
+  "w": "lazy",
+  "stem": "Calling someone ＿＿ is easier than understanding them.",
+  "o": [
+   "lazy",
+   "thin",
+   "dizzy",
+   "sunny"
+  ],
+  "c": 0,
+  "zh": "說某人懶惰比理解他容易。"
+ },
+ {
+  "w": "library",
+  "stem": "The old ＿＿ keeps newspapers from a hundred years ago.",
+  "o": [
+   "library",
+   "kitchen",
+   "stair",
+   "village"
+  ],
+  "c": 0,
+  "zh": "那間老圖書館保存著一百年前的報紙。"
+ },
+ {
+  "w": "library",
+  "stem": "Our class meets in the ＿＿ every Friday afternoon.",
+  "o": [
+   "library",
+   "ocean",
+   "hill",
+   "corner"
+  ],
+  "c": 0,
+  "zh": "我們班每週五下午在圖書館集合。"
+ },
+ {
+  "w": "lion",
+  "stem": "The ＿＿ at the zoo slept all afternoon in the shade.",
+  "o": [
+   "lion",
+   "rabbit",
+   "snake",
+   "foreigner"
+  ],
+  "c": 0,
+  "zh": "動物園的獅子整個下午都在陰影裡睡覺。"
+ },
+ {
+  "w": "lion",
+  "stem": "A stone ＿＿ stands at each side of the temple gate.",
+  "o": [
+   "lion",
+   "classmate",
+   "waiter",
+   "clerk"
+  ],
+  "c": 0,
+  "zh": "廟門兩邊各站著一隻石獅子。"
+ },
+ {
+  "w": "lot",
+  "stem": "She spends a ＿＿ of time helping her little brother.",
+  "o": [
+   "lot",
+   "noon",
+   "score",
+   "prize"
+  ],
+  "c": 0,
+  "zh": "她花很多時間幫她弟弟。"
+ },
+ {
+  "w": "lot",
+  "stem": "We learned a ＿＿ about teamwork during the contest.",
+  "o": [
+   "lot",
+   "fault",
+   "honor",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "我們在比賽中學到很多關於團隊合作的事。"
+ },
+ {
+  "w": "luckily",
+  "stem": "＿＿ , someone found my notebook and returned it.",
+  "o": [
+   "luckily",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "幸運地，有人找到我的筆記本並還給我。"
+ },
+ {
+  "w": "luckily",
+  "stem": "The bus was late. ＿＿ , so was my friend.",
+  "o": [
+   "luckily",
+   "tonight",
+   "anyway",
+   "indeed"
+  ],
+  "c": 0,
+  "zh": "公車遲到了。幸運地，我朋友也遲到了。"
+ },
+ {
+  "w": "lucky",
+  "stem": "She felt ＿＿ to sit next to the window on the long flight.",
+  "o": [
+   "lucky",
+   "dizzy",
+   "thin",
+   "digital"
+  ],
+  "c": 0,
+  "zh": "她覺得很幸運，在長程班機上坐到靠窗。"
+ },
+ {
+  "w": "lucky",
+  "stem": "Red is considered a ＿＿ color in many Asian countries.",
+  "o": [
+   "lucky",
+   "wild",
+   "upset",
+   "major"
+  ],
+  "c": 0,
+  "zh": "在許多亞洲國家，紅色被認為是幸運的顏色。"
+ },
+ {
+  "w": "maybe",
+  "stem": "＿＿ we should take the train instead of waiting for the bus.",
+  "o": [
+   "maybe",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "或許我們應該搭火車，而不是等公車。"
+ },
+ {
+  "w": "maybe",
+  "stem": "I can't find my keys. ＿＿ I left them in the car.",
+  "o": [
+   "maybe",
+   "indeed",
+   "tonight",
+   "anyway"
+  ],
+  "c": 0,
+  "zh": "我找不到鑰匙。或許我把它們留在車上了。"
+ },
+ {
+  "w": "menu",
+  "stem": "Everything on the ＿＿ costs less before noon.",
+  "o": [
+   "menu",
+   "shelf",
+   "candle",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "菜單上的每樣東西在中午前都比較便宜。"
+ },
+ {
+  "w": "menu",
+  "stem": "The new ＿＿ has three dishes without meat.",
+  "o": [
+   "menu",
+   "suitcase",
+   "coupon",
+   "headline"
+  ],
+  "c": 0,
+  "zh": "新的菜單上有三道不含肉的菜。"
+ },
+ {
+  "w": "moment",
+  "stem": "For a ＿＿ nobody in the room said anything.",
+  "o": [
+   "moment",
+   "village",
+   "ocean",
+   "hill"
+  ],
+  "c": 0,
+  "zh": "有一瞬間，房間裡沒有人說話。"
+ },
+ {
+  "w": "moment",
+  "stem": "That was the ＿＿ he decided to become a teacher.",
+  "o": [
+   "moment",
+   "kitchen",
+   "stair",
+   "corner"
+  ],
+  "c": 0,
+  "zh": "那就是他決定當老師的那一刻。"
+ },
+ {
+  "w": "museum",
+  "stem": "The science ＿＿ lets children touch every machine.",
+  "o": [
+   "museum",
+   "village",
+   "kitchen",
+   "stair"
+  ],
+  "c": 0,
+  "zh": "那間科學博物館讓小孩觸摸每一台機器。"
+ },
+ {
+  "w": "museum",
+  "stem": "Tickets to the ＿＿ are free for students on Wednesdays.",
+  "o": [
+   "museum",
+   "shelf",
+   "candle",
+   "coupon"
+  ],
+  "c": 0,
+  "zh": "星期三學生進那間博物館免費。"
+ },
+ {
+  "w": "nowadays",
+  "stem": "Few families cook three meals a day ＿＿ .",
+  "o": [
+   "nowadays",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "現今很少有家庭一天煮三餐。"
+ },
+ {
+  "w": "nowadays",
+  "stem": "＿＿ , students carry tablets instead of heavy books.",
+  "o": [
+   "nowadays",
+   "indeed",
+   "anyway",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "現今學生帶平板，而不是帶厚重的書。"
+ },
+ {
+  "w": "often",
+  "stem": "The old clock ＿＿ stops at exactly three in the afternoon.",
+  "o": [
+   "often",
+   "downtown",
+   "abroad",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "那座老鐘常常剛好在下午三點停下來。"
+ },
+ {
+  "w": "often",
+  "stem": "My cousin and I ＿＿ argue about which team is better.",
+  "o": [
+   "often",
+   "indeed",
+   "anyway",
+   "together"
+  ],
+  "c": 0,
+  "zh": "我和我的表親常常為哪一隊比較好而爭論。"
+ },
+ {
+  "w": "perhaps",
+  "stem": "＿＿ the letter was sent to the wrong address.",
+  "o": [
+   "perhaps",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "也許那封信被寄到錯誤的地址。"
+ },
+ {
+  "w": "perhaps",
+  "stem": "The key is not here. ＿＿ your brother took it.",
+  "o": [
+   "perhaps",
+   "indeed",
+   "anyway",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "鑰匙不在這裡。也許你哥哥拿走了。"
+ },
+ {
+  "w": "probably",
+  "stem": "The shop is dark inside, so it is ＿＿ closed.",
+  "o": [
+   "probably",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "店裡面是暗的，所以很可能關門了。"
+ },
+ {
+  "w": "probably",
+  "stem": "She knows this city well and can ＿＿ find the way.",
+  "o": [
+   "probably",
+   "indeed",
+   "anyway",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "她很熟這座城市，很可能找得到路。"
+ },
+ {
+  "w": "quiz",
+  "stem": "The teacher gives a short ＿＿ before every new lesson.",
+  "o": [
+   "quiz",
+   "shelf",
+   "candle",
+   "coupon"
+  ],
+  "c": 0,
+  "zh": "老師在每個新單元前都會出一個小考。"
+ },
+ {
+  "w": "quiz",
+  "stem": "I spent all of lunch studying for the history ＿＿ .",
+  "o": [
+   "quiz",
+   "suitcase",
+   "lemon",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "我整個午餐時間都在準備歷史小考。"
+ },
+ {
+  "w": "refrigerator",
+  "stem": "The ＿＿ was empty except for one bottle of water.",
+  "o": [
+   "refrigerator",
+   "stair",
+   "corner",
+   "village"
+  ],
+  "c": 0,
+  "zh": "冰箱裡空空的，只剩一瓶水。"
+ },
+ {
+  "w": "refrigerator",
+  "stem": "We bought a bigger ＿＿ because our family grew.",
+  "o": [
+   "refrigerator",
+   "hill",
+   "ocean",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "我們買了更大的冰箱，因為家裡人變多了。"
+ },
+ {
+  "w": "river",
+  "stem": "A narrow bridge crosses the ＿＿ near the old temple.",
+  "o": [
+   "river",
+   "kitchen",
+   "stair",
+   "corner"
+  ],
+  "c": 0,
+  "zh": "一座窄橋在老廟附近跨過那條河。"
+ },
+ {
+  "w": "river",
+  "stem": "After the heavy rain, the ＿＿ rose very quickly.",
+  "o": [
+   "river",
+   "shelf",
+   "candle",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "大雨之後，那條河上升得非常快。"
+ },
+ {
+  "w": "sad",
+  "stem": "Saying goodbye at the airport always makes her ＿＿ .",
+  "o": [
+   "sad",
+   "dizzy",
+   "digital",
+   "major"
+  ],
+  "c": 0,
+  "zh": "在機場道別總讓她很悲傷。"
+ },
+ {
+  "w": "sad",
+  "stem": "He looked ＿＿ , so I asked what had happened.",
+  "o": [
+   "sad",
+   "sunny",
+   "thin",
+   "wild"
+  ],
+  "c": 0,
+  "zh": "他看起來很悲傷，所以我問發生了什麼事。"
+ },
+ {
+  "w": "seldom",
+  "stem": "The two brothers ＿＿ agree on anything.",
+  "o": [
+   "seldom",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "那兩兄弟很少對任何事有共識。"
+ },
+ {
+  "w": "seldom",
+  "stem": "I ＿＿ watch television during the school week.",
+  "o": [
+   "seldom",
+   "indeed",
+   "anyway",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "上課的平日我很少看電視。"
+ },
+ {
+  "w": "shy",
+  "stem": "A ＿＿ student may know the answer but never raise a hand.",
+  "o": [
+   "shy",
+   "digital",
+   "major",
+   "honest"
+  ],
+  "c": 0,
+  "zh": "害羞的學生可能知道答案，卻從不舉手。"
+ },
+ {
+  "w": "shy",
+  "stem": "He was ＿＿ at first, but he became our best speaker.",
+  "o": [
+   "shy",
+   "sunny",
+   "wild",
+   "upset"
+  ],
+  "c": 0,
+  "zh": "他起初很害羞，後來成了我們最好的演講者。"
+ },
+ {
+  "w": "sick",
+  "stem": "Three teachers were ＿＿ , so two classes were put together.",
+  "o": [
+   "sick",
+   "digital",
+   "major",
+   "creative"
+  ],
+  "c": 0,
+  "zh": "三位老師生病了，所以兩個班被併在一起。"
+ },
+ {
+  "w": "sick",
+  "stem": "Drinking cold water too fast can make you feel ＿＿ .",
+  "o": [
+   "sick",
+   "thin",
+   "wild",
+   "sunny"
+  ],
+  "c": 0,
+  "zh": "太快喝冷水會讓你覺得不舒服。"
+ },
+ {
+  "w": "size",
+  "stem": "Please check the ＿＿ on the label before you buy it.",
+  "o": [
+   "size",
+   "honor",
+   "fault",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "買之前請先看標籤上的尺寸。"
+ },
+ {
+  "w": "size",
+  "stem": "The room is about the ＿＿ of our classroom.",
+  "o": [
+   "size",
+   "prize",
+   "noon",
+   "score"
+  ],
+  "c": 0,
+  "zh": "那個房間大約是我們教室的尺寸。"
+ },
+ {
+  "w": "solution",
+  "stem": "After two hours the group finally agreed on one ＿＿ .",
+  "o": [
+   "solution",
+   "headline",
+   "discount",
+   "average"
+  ],
+  "c": 0,
+  "zh": "兩小時後，小組終於同意了一個解決方法。"
+ },
+ {
+  "w": "solution",
+  "stem": "Shouting is never a ＿＿ to a family problem.",
+  "o": [
+   "solution",
+   "candle",
+   "shelf",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "吼叫從來不是家庭問題的解決方法。"
+ },
+ {
+  "w": "spring",
+  "stem": "Farmers plant rice in early ＿＿ every year.",
+  "o": [
+   "spring",
+   "noon",
+   "prize",
+   "score"
+  ],
+  "c": 0,
+  "zh": "農夫每年在初春種稻。"
+ },
+ {
+  "w": "spring",
+  "stem": "The weather in ＿＿ changes from warm to cold overnight.",
+  "o": [
+   "spring",
+   "corner",
+   "stair",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "春天的天氣一夜之間從溫暖變冷。"
+ },
+ {
+  "w": "steak",
+  "stem": "The ＿＿ at that small restaurant costs less than you think.",
+  "o": [
+   "steak",
+   "suitcase",
+   "coupon",
+   "candle"
+  ],
+  "c": 0,
+  "zh": "那家小餐廳的牛排比你想的便宜。"
+ },
+ {
+  "w": "steak",
+  "stem": "He cut the ＿＿ into small pieces for his grandmother.",
+  "o": [
+   "steak",
+   "shelf",
+   "lamp",
+   "lemon"
+  ],
+  "c": 0,
+  "zh": "他把牛排切成小塊給他奶奶。"
+ },
+ {
+  "w": "suddenly",
+  "stem": "The music stopped, and ＿＿ everyone looked at the door.",
+  "o": [
+   "suddenly",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "音樂停了，突然每個人都看向門口。"
+ },
+ {
+  "w": "suddenly",
+  "stem": "The quiet dog ＿＿ ran across the road.",
+  "o": [
+   "suddenly",
+   "indeed",
+   "anyway",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "那隻安靜的狗突然跑過馬路。"
+ },
+ {
+  "w": "therefore",
+  "stem": "The road was closed. ＿＿ , we took a longer way home.",
+  "o": [
+   "therefore",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "那條路封閉了。因此，我們走了比較遠的路回家。"
+ },
+ {
+  "w": "therefore",
+  "stem": "She practiced every morning. ＿＿ , she won the contest.",
+  "o": [
+   "therefore",
+   "indeed",
+   "anyway",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "她每天早上練習。因此，她贏了比賽。"
+ },
+ {
+  "w": "usually",
+  "stem": "My grandfather ＿＿ reads the newspaper before breakfast.",
+  "o": [
+   "usually",
+   "downtown",
+   "abroad",
+   "together"
+  ],
+  "c": 0,
+  "zh": "我爺爺通常在早餐前看報紙。"
+ },
+ {
+  "w": "usually",
+  "stem": "The library is ＿＿ quiet, but today it is full of people.",
+  "o": [
+   "usually",
+   "indeed",
+   "anyway",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "圖書館通常很安靜，但今天擠滿了人。"
+ },
+ {
+  "w": "weather",
+  "stem": "Farmers listen to the ＿＿ report every single morning.",
+  "o": [
+   "weather",
+   "headline",
+   "discount",
+   "average"
+  ],
+  "c": 0,
+  "zh": "農夫每天早上都聽天氣報告。"
+ },
+ {
+  "w": "weather",
+  "stem": "Cold ＿＿ makes the old man's knees hurt.",
+  "o": [
+   "weather",
+   "honor",
+   "fault",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "寒冷的天氣讓那位老人的膝蓋疼痛。"
+ },
+ {
+  "w": "yummy",
+  "stem": "The bread from that shop is still warm and ＿＿ .",
+  "o": [
+   "yummy",
+   "dizzy",
+   "digital",
+   "major"
+  ],
+  "c": 0,
+  "zh": "那家店的麵包還溫熱又好吃。"
+ },
+ {
+  "w": "yummy",
+  "stem": "She said the fish was ＿＿ and asked for the recipe.",
+  "o": [
+   "yummy",
+   "thin",
+   "wild",
+   "upset"
+  ],
+  "c": 0,
+  "zh": "她說那條魚很好吃，還要了食譜。"
+ },
+ {
+  "w": "instead",
+  "stem": "The elevator was broken, so we took the stairs ＿＿ .",
+  "o": [
+   "instead",
+   "downtown",
+   "abroad",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "電梯壞了，所以我們改走樓梯代替。"
+ },
+ {
+  "w": "instead",
+  "stem": "She didn't buy the red one. She chose the blue one ＿＿ .",
+  "o": [
+   "instead",
+   "indeed",
+   "anyway",
+   "together"
+  ],
+  "c": 0,
+  "zh": "她沒買紅色的。她選了藍色的代替。"
+ },
+ {
+  "w": "absent",
+  "stem": "The coach noticed that his best player was ＿＿ again.",
+  "o": [
+   "absent",
+   "dizzy",
+   "digital",
+   "major"
+  ],
+  "c": 0,
+  "zh": "教練注意到他最好的球員又缺席了。"
+ },
+ {
+  "w": "advantage",
+  "stem": "Knowing two languages is a real ＿＿ when you travel.",
+  "o": [
+   "advantage",
+   "candle",
+   "shelf",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "會兩種語言在旅行時是真正的優點。"
+ },
+ {
+  "w": "advertise",
+  "stem": "The farmers ＿＿ their fruit at the train station every Friday.",
+  "o": [
+   "advertise",
+   "measure",
+   "spell",
+   "boil"
+  ],
+  "c": 0,
+  "zh": "那些農夫每週五在火車站為他們的水果做廣告。"
+ },
+ {
+  "w": "along",
+  "stem": "A row of old lamps stands ＿＿ the narrow sidewalk.",
+  "o": [
+   "along",
+   "during",
+   "behind",
+   "inside"
+  ],
+  "c": 0,
+  "zh": "一排舊燈沿著狹窄的人行道站立。"
+ },
+ {
+  "w": "although",
+  "stem": "＿＿ the ticket was expensive, nobody asked for a refund.",
+  "o": [
+   "although",
+   "indeed",
+   "anyway",
+   "tonight"
+  ],
+  "c": 0,
+  "zh": "雖然票很貴，沒有人要求退費。"
+ },
+ {
+  "w": "anxious",
+  "stem": "The students grew ＿＿ as the clock reached ten.",
+  "o": [
+   "anxious",
+   "digital",
+   "major",
+   "sunny"
+  ],
+  "c": 0,
+  "zh": "時鐘走到十點時，學生們變得焦慮。"
+ },
+ {
+  "w": "anything",
+  "stem": "He finished the whole book without writing ＿＿ down.",
+  "o": [
+   "anything",
+   "honor",
+   "fault",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "他讀完整本書，沒有寫下任何東西。"
+ },
+ {
+  "w": "attention",
+  "stem": "The loud noise outside took everyone's ＿＿ away from the lesson.",
+  "o": [
+   "attention",
+   "candle",
+   "coupon",
+   "lemon"
+  ],
+  "c": 0,
+  "zh": "外面的巨大聲響把大家的注意從課堂上帶走。"
+ },
+ {
+  "w": "attract",
+  "stem": "Bright colors on a sign ＿＿ children more than words do.",
+  "o": [
+   "attract",
+   "measure",
+   "spell",
+   "bake"
+  ],
+  "c": 0,
+  "zh": "招牌上鮮艷的顏色比文字更吸引小孩。"
+ },
+ {
+  "w": "badminton",
+  "stem": "They moved the ＿＿ game indoors because of the strong wind.",
+  "o": [
+   "badminton",
+   "suitcase",
+   "candle",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "因為強風，他們把那場羽毛球比賽移到室內。"
+ },
+ {
+  "w": "blackboard",
+  "stem": "Someone had drawn a small cat in the corner of the ＿＿ .",
+  "o": [
+   "blackboard",
+   "village",
+   "ocean",
+   "hill"
+  ],
+  "c": 0,
+  "zh": "有人在黑板的角落畫了一隻小貓。"
+ },
+ {
+  "w": "block",
+  "stem": "Their grandmother has lived on this ＿＿ for forty years.",
+  "o": [
+   "block",
+   "prize",
+   "noon",
+   "score"
+  ],
+  "c": 0,
+  "zh": "他們的奶奶在這個街區住了四十年。"
+ },
+ {
+  "w": "boil",
+  "stem": "My father always ＿＿ the soup slowly for two hours.",
+  "o": [
+   "boil",
+   "measure",
+   "spell",
+   "advertise"
+  ],
+  "c": 0,
+  "zh": "我爸爸總是把湯慢慢煮沸兩小時。"
+ },
+ {
+  "w": "boring",
+  "stem": "The first half of the game was ＿＿ , but the second half was exciting.",
+  "o": [
+   "boring",
+   "digital",
+   "major",
+   "honest"
+  ],
+  "c": 0,
+  "zh": "比賽的上半場很無聊，但下半場很精采。"
+ },
+ {
+  "w": "bridge",
+  "stem": "From the ＿＿ you can see the whole city at night.",
+  "o": [
+   "bridge",
+   "kitchen",
+   "stair",
+   "corner"
+  ],
+  "c": 0,
+  "zh": "從那座橋上你可以看見夜晚的整座城市。"
+ },
+ {
+  "w": "bright",
+  "stem": "The ＿＿ light from the screen hurt his tired eyes.",
+  "o": [
+   "bright",
+   "dizzy",
+   "upset",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "螢幕發出的明亮光線刺痛他疲倦的眼睛。"
+ },
+ {
+  "w": "calculate",
+  "stem": "It took her ten minutes to ＿＿ the price of the whole order.",
+  "o": [
+   "calculate",
+   "advertise",
+   "spell",
+   "boil"
+  ],
+  "c": 0,
+  "zh": "她花了十分鐘計算整張訂單的價格。"
+ },
+ {
+  "w": "careful",
+  "stem": "A ＿＿ reader notices the small words that change the meaning.",
+  "o": [
+   "careful",
+   "digital",
+   "major",
+   "sunny"
+  ],
+  "c": 0,
+  "zh": "小心的讀者會注意到那些改變意思的小字。"
+ },
+ {
+  "w": "case",
+  "stem": "In her ＿＿ , the doctor suggested rest instead of medicine.",
+  "o": [
+   "case",
+   "candle",
+   "shelf",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "在她的情況下，醫生建議休息而不是吃藥。"
+ },
+ {
+  "w": "cellphone",
+  "stem": "He left his ＿＿ on the desk and missed six calls.",
+  "o": [
+   "cellphone",
+   "village",
+   "ocean",
+   "hill"
+  ],
+  "c": 0,
+  "zh": "他把手機留在桌上，漏接了六通電話。"
+ },
+ {
+  "w": "convenient",
+  "stem": "A station near the school is ＿＿ for students who live far away.",
+  "o": [
+   "convenient",
+   "dizzy",
+   "upset",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "學校附近有車站，對住很遠的學生很方便。"
+ },
+ {
+  "w": "courage",
+  "stem": "Standing up alone in a crowd takes real ＿＿ .",
+  "o": [
+   "courage",
+   "coupon",
+   "lemon",
+   "noon"
+  ],
+  "c": 0,
+  "zh": "在人群中獨自站起來需要真正的勇氣。"
+ },
+ {
+  "w": "curious",
+  "stem": "A ＿＿ mind asks why, not only what.",
+  "o": [
+   "curious",
+   "digital",
+   "major",
+   "honest"
+  ],
+  "c": 0,
+  "zh": "好奇的心問為什麼，不只問是什麼。"
+ },
+ {
+  "w": "dangerous",
+  "stem": "Crossing that street without looking is ＿＿ even at noon.",
+  "o": [
+   "dangerous",
+   "sunny",
+   "thin",
+   "wild"
+  ],
+  "c": 0,
+  "zh": "不看就穿越那條街，就算在中午也很危險。"
+ },
+ {
+  "w": "dead",
+  "stem": "The battery was ＿＿ , so the clock showed the wrong time.",
+  "o": [
+   "dead",
+   "digital",
+   "upset",
+   "creative"
+  ],
+  "c": 0,
+  "zh": "電池沒電了，所以那個鐘顯示錯誤的時間。"
+ },
+ {
+  "w": "different",
+  "stem": "The two brothers chose ＿＿ paths after high school.",
+  "o": [
+   "different",
+   "dizzy",
+   "sunny",
+   "wild"
+  ],
+  "c": 0,
+  "zh": "那兩兄弟高中畢業後選了不同的路。"
+ },
+ {
+  "w": "dozen",
+  "stem": "The baker sold three ＿＿ rolls before the shop opened.",
+  "o": [
+   "dozen",
+   "prize",
+   "score",
+   "honor"
+  ],
+  "c": 0,
+  "zh": "那位麵包師在店開門前賣了三打麵包。"
+ },
+ {
+  "w": "effort",
+  "stem": "Her ＿＿ showed in every page of the notebook.",
+  "o": [
+   "effort",
+   "candle",
+   "shelf",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "她的努力顯現在筆記本的每一頁上。"
+ },
+ {
+  "w": "emergency",
+  "stem": "The driver used the ＿＿ brake and stopped in time.",
+  "o": [
+   "emergency",
+   "suitcase",
+   "coupon",
+   "headline"
+  ],
+  "c": 0,
+  "zh": "司機使用緊急煞車，及時停了下來。"
+ },
+ {
+  "w": "exist",
+  "stem": "Few of these old shops still ＿＿ in the city center.",
+  "o": [
+   "exist",
+   "advertise",
+   "measure",
+   "boil"
+  ],
+  "c": 0,
+  "zh": "這些老店很少還存在於市中心。"
+ },
+ {
+  "w": "fat",
+  "stem": "The soup had too much ＿＿ floating on the top.",
+  "o": [
+   "fat",
+   "honor",
+   "fault",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "那碗湯上面浮著太多脂肪。"
+ },
+ {
+  "w": "front",
+  "stem": "A long line formed in ＿＿ of the ticket window.",
+  "o": [
+   "front",
+   "corner",
+   "stair",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "售票窗口前面排成一條長長的隊伍。"
+ },
+ {
+  "w": "gift",
+  "stem": "The best ＿＿ he received was a letter from his teacher.",
+  "o": [
+   "gift",
+   "village",
+   "ocean",
+   "hill"
+  ],
+  "c": 0,
+  "zh": "他收到最好的禮物是老師寫的一封信。"
+ },
+ {
+  "w": "glad",
+  "stem": "We were all ＿＿ that the storm passed without damage.",
+  "o": [
+   "glad",
+   "digital",
+   "major",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "我們都很高興暴風雨過去了，沒有造成損害。"
+ },
+ {
+  "w": "grade",
+  "stem": "His ＿＿ in science rose after he joined the study group.",
+  "o": [
+   "grade",
+   "candle",
+   "coupon",
+   "lemon"
+  ],
+  "c": 0,
+  "zh": "他加入讀書會之後，科學成績上升了。"
+ },
+ {
+  "w": "heavy",
+  "stem": "The ＿＿ bag left red marks on her shoulder.",
+  "o": [
+   "heavy",
+   "dizzy",
+   "sunny",
+   "digital"
+  ],
+  "c": 0,
+  "zh": "那個沉重的袋子在她肩膀上留下紅痕。"
+ },
+ {
+  "w": "hit",
+  "stem": "A falling branch can ＿＿ the roof during a storm.",
+  "o": [
+   "hit",
+   "advertise",
+   "measure",
+   "spell"
+  ],
+  "c": 0,
+  "zh": "暴風雨中掉落的樹枝可能撞到屋頂。"
+ },
+ {
+  "w": "human",
+  "stem": "Only a ＿＿ can explain why the rule matters.",
+  "o": [
+   "human",
+   "shelf",
+   "candle",
+   "coupon"
+  ],
+  "c": 0,
+  "zh": "只有人類能解釋為什麼那條規則重要。"
+ },
+ {
+  "w": "hurt",
+  "stem": "Tight shoes can ＿＿ your feet after a long walk.",
+  "o": [
+   "hurt",
+   "advertise",
+   "measure",
+   "boil"
+  ],
+  "c": 0,
+  "zh": "走久了，太緊的鞋會讓你的腳疼。"
+ },
+ {
+  "w": "lamp",
+  "stem": "He carried a small ＿＿ down the dark stairs.",
+  "o": [
+   "lamp",
+   "prize",
+   "noon",
+   "score"
+  ],
+  "c": 0,
+  "zh": "他拿著一盞小燈走下黑暗的樓梯。"
+ },
+ {
+  "w": "lesson",
+  "stem": "The accident taught the whole class an important ＿＿ .",
+  "o": [
+   "lesson",
+   "suitcase",
+   "coupon",
+   "headline"
+  ],
+  "c": 0,
+  "zh": "那場意外教了全班一個重要的教訓。"
+ },
+ {
+  "w": "level",
+  "stem": "The noise ＿＿ in the hall dropped when the teacher walked in.",
+  "o": [
+   "level",
+   "honor",
+   "fault",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "老師走進來時，大廳裡的噪音程度降低了。"
+ },
+ {
+  "w": "likely",
+  "stem": "A quiet student is ＿＿ to be a careful listener.",
+  "o": [
+   "likely",
+   "dizzy",
+   "sunny",
+   "digital"
+  ],
+  "c": 0,
+  "zh": "安靜的學生可能是細心的聽眾。"
+ },
+ {
+  "w": "machine",
+  "stem": "The old ＿＿ at the back of the factory still works.",
+  "o": [
+   "machine",
+   "village",
+   "ocean",
+   "hill"
+  ],
+  "c": 0,
+  "zh": "工廠後面那台老機器還能運轉。"
+ },
+ {
+  "w": "mango",
+  "stem": "They dried the ＿＿ slices in the sun for three days.",
+  "o": [
+   "mango",
+   "candle",
+   "shelf",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "他們把芒果片在太陽下曬了三天。"
+ },
+ {
+  "w": "mistake",
+  "stem": "Admitting a ＿＿ early saves everyone a lot of time.",
+  "o": [
+   "mistake",
+   "coupon",
+   "lemon",
+   "noon"
+  ],
+  "c": 0,
+  "zh": "早點承認錯誤能為大家省下很多時間。"
+ },
+ {
+  "w": "mosquito",
+  "stem": "One ＿＿ in the room was enough to ruin his sleep.",
+  "o": [
+   "mosquito",
+   "corner",
+   "stair",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "房間裡一隻蚊子就足以毀了他的睡眠。"
+ },
+ {
+  "w": "necessary",
+  "stem": "A warm coat is ＿＿ if you plan to climb that mountain.",
+  "o": [
+   "necessary",
+   "dizzy",
+   "upset",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "如果你打算爬那座山，保暖的大衣是必要的。"
+ },
+ {
+  "w": "nod",
+  "stem": "The old man ＿＿ slowly and closed his eyes again.",
+  "o": [
+   "nod",
+   "advertise",
+   "measure",
+   "boil"
+  ],
+  "c": 0,
+  "zh": "那位老人慢慢點頭，又閉上眼睛。"
+ },
+ {
+  "w": "nothing",
+  "stem": "She searched every drawer but found ＿＿ useful.",
+  "o": [
+   "nothing",
+   "honor",
+   "fault",
+   "risk"
+  ],
+  "c": 0,
+  "zh": "她找遍每個抽屜，什麼有用的東西都沒找到。"
+ },
+ {
+  "w": "pair",
+  "stem": "He keeps one ＿＿ of glasses at home and one at work.",
+  "o": [
+   "pair",
+   "village",
+   "ocean",
+   "hill"
+  ],
+  "c": 0,
+  "zh": "他在家放一副眼鏡，在工作的地方放一副。"
+ },
+ {
+  "w": "personal",
+  "stem": "Each student wrote a ＿＿ note to the retiring teacher.",
+  "o": [
+   "personal",
+   "digital",
+   "major",
+   "sunny"
+  ],
+  "c": 0,
+  "zh": "每位學生寫了一張個人的字條給退休的老師。"
+ },
+ {
+  "w": "plate",
+  "stem": "He washed every ＿＿ before his parents came home.",
+  "o": [
+   "plate",
+   "prize",
+   "score",
+   "noon"
+  ],
+  "c": 0,
+  "zh": "他在父母回家前洗了每一個盤子。"
+ },
+ {
+  "w": "polite",
+  "stem": "A ＿＿ answer can end an argument before it starts.",
+  "o": [
+   "polite",
+   "dizzy",
+   "thin",
+   "wild"
+  ],
+  "c": 0,
+  "zh": "有禮貌的回答能在爭論開始前就結束它。"
+ },
+ {
+  "w": "popular",
+  "stem": "Night markets became ＿＿ with visitors from other countries.",
+  "o": [
+   "popular",
+   "digital",
+   "upset",
+   "creative"
+  ],
+  "c": 0,
+  "zh": "夜市變得受來自其他國家的遊客歡迎。"
+ },
+ {
+  "w": "problem",
+  "stem": "The real ＿＿ was not the price but the time.",
+  "o": [
+   "problem",
+   "candle",
+   "coupon",
+   "lemon"
+  ],
+  "c": 0,
+  "zh": "真正的問題不是價格，而是時間。"
+ },
+ {
+  "w": "public",
+  "stem": "The city built a ＿＿ pool next to the old school.",
+  "o": [
+   "public",
+   "dizzy",
+   "sunny",
+   "digital"
+  ],
+  "c": 0,
+  "zh": "市政府在老學校旁邊建了一座公共游泳池。"
+ },
+ {
+  "w": "puppy",
+  "stem": "The ＿＿ chewed one of my shoes while I was out.",
+  "o": [
+   "puppy",
+   "candle",
+   "shelf",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "我出門時，那隻小狗咬壞了我的一隻鞋。"
+ },
+ {
+  "w": "quiet",
+  "stem": "The street becomes ＿＿ after the night market closes.",
+  "o": [
+   "quiet",
+   "digital",
+   "major",
+   "creative"
+  ],
+  "c": 0,
+  "zh": "夜市收攤後，那條街變得安靜。"
+ },
+ {
+  "w": "require",
+  "stem": "Most of these jobs ＿＿ no experience at all.",
+  "o": [
+   "require",
+   "advertise",
+   "measure",
+   "boil"
+  ],
+  "c": 0,
+  "zh": "這些工作大多完全不需要經驗。"
+ },
+ {
+  "w": "research",
+  "stem": "Her ＿＿ on sleep changed how our class studies.",
+  "o": [
+   "research",
+   "coupon",
+   "lemon",
+   "noon"
+  ],
+  "c": 0,
+  "zh": "她關於睡眠的研究改變了我們班讀書的方式。"
+ },
+ {
+  "w": "resource",
+  "stem": "Time is a ＿＿ that nobody can buy back.",
+  "o": [
+   "resource",
+   "corner",
+   "stair",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "時間是一種沒有人買得回來的資源。"
+ },
+ {
+  "w": "reward",
+  "stem": "The team's ＿＿ for winning was a trip to the beach.",
+  "o": [
+   "reward",
+   "village",
+   "ocean",
+   "hill"
+  ],
+  "c": 0,
+  "zh": "那支隊伍獲勝的獎賞是一趟海邊旅行。"
+ },
+ {
+  "w": "rude",
+  "stem": "Reading messages while someone speaks to you looks ＿＿ .",
+  "o": [
+   "rude",
+   "digital",
+   "sunny",
+   "thin"
+  ],
+  "c": 0,
+  "zh": "別人跟你說話時看訊息，看起來很無禮。"
+ },
+ {
+  "w": "sidewalk",
+  "stem": "Workers repaired the broken ＿＿ in front of the bank.",
+  "o": [
+   "sidewalk",
+   "prize",
+   "score",
+   "honor"
+  ],
+  "c": 0,
+  "zh": "工人修好了銀行前面壞掉的人行道。"
+ },
+ {
+  "w": "smooth",
+  "stem": "The old table became ＿＿ after years of use.",
+  "o": [
+   "smooth",
+   "dizzy",
+   "upset",
+   "digital"
+  ],
+  "c": 0,
+  "zh": "那張舊桌子在多年使用後變得平滑。"
+ },
+ {
+  "w": "special",
+  "stem": "Nothing ＿＿ happened, but it was a good afternoon.",
+  "o": [
+   "special",
+   "wild",
+   "thin",
+   "major"
+  ],
+  "c": 0,
+  "zh": "沒發生什麼特別的事，但那是個美好的下午。"
+ },
+ {
+  "w": "strong",
+  "stem": "A ＿＿ smell of coffee filled the whole shop.",
+  "o": [
+   "strong",
+   "dizzy",
+   "digital",
+   "upset"
+  ],
+  "c": 0,
+  "zh": "濃烈的咖啡香味充滿了整間店。"
+ },
+ {
+  "w": "sunny",
+  "stem": "A ＿＿ window is the best place for these small plants.",
+  "o": [
+   "sunny",
+   "honest",
+   "major",
+   "creative"
+  ],
+  "c": 0,
+  "zh": "陽光充足的窗邊是這些小植物最好的位置。"
+ },
+ {
+  "w": "surprised",
+  "stem": "Nobody looked ＿＿ when she won the contest again.",
+  "o": [
+   "surprised",
+   "digital",
+   "thin",
+   "wild"
+  ],
+  "c": 0,
+  "zh": "她再次贏得比賽時，沒有人看起來驚訝。"
+ },
+ {
+  "w": "survive",
+  "stem": "These trees ＿＿ on very little water each year.",
+  "o": [
+   "survive",
+   "advertise",
+   "measure",
+   "spell"
+  ],
+  "c": 0,
+  "zh": "這些樹每年靠非常少的水存活。"
+ },
+ {
+  "w": "sweet",
+  "stem": "The fruit tastes ＿＿ only when it is fully red.",
+  "o": [
+   "sweet",
+   "digital",
+   "major",
+   "honest"
+  ],
+  "c": 0,
+  "zh": "那種水果只有在完全變紅時才嘗起來是甜的。"
+ },
+ {
+  "w": "talent",
+  "stem": "The school started a class for students with musical ＿＿ .",
+  "o": [
+   "talent",
+   "candle",
+   "coupon",
+   "headline"
+  ],
+  "c": 0,
+  "zh": "學校為有音樂天分的學生開了一個班。"
+ },
+ {
+  "w": "tennis",
+  "stem": "He practices ＿＿ every morning before the sun gets hot.",
+  "o": [
+   "tennis",
+   "suitcase",
+   "lemon",
+   "lamp"
+  ],
+  "c": 0,
+  "zh": "他每天早上在太陽變熱之前練網球。"
+ },
+ {
+  "w": "than",
+  "stem": "Doing the work yourself is safer ＿＿ copying an answer.",
+  "o": [
+   "than",
+   "during",
+   "behind",
+   "inside"
+  ],
+  "c": 0,
+  "zh": "自己做比抄答案安全。"
+ },
+ {
+  "w": "tomato",
+  "stem": "One ＿＿ is enough for a bowl of this soup.",
+  "o": [
+   "tomato",
+   "corner",
+   "stair",
+   "shelf"
+  ],
+  "c": 0,
+  "zh": "一顆番茄就足夠煮一碗這種湯。"
+ },
+ {
+  "w": "tooth",
+  "stem": "The baby's first ＿＿ appeared just before her birthday.",
+  "o": [
+   "tooth",
+   "village",
+   "ocean",
+   "hill"
+  ],
+  "c": 0,
+  "zh": "寶寶的第一顆牙齒就在她生日前出現了。"
+ },
+ {
+  "w": "unless",
+  "stem": "The team will not practice outside ＿＿ the field is dry.",
+  "o": [
+   "unless",
+   "during",
+   "behind",
+   "inside"
+  ],
+  "c": 0,
+  "zh": "除非場地是乾的，那支隊伍不會在外面練習。"
+ },
+ {
+  "w": "until",
+  "stem": "He saved a little money every month ＿＿ he had enough.",
+  "o": [
+   "until",
+   "behind",
+   "inside",
+   "beside"
+  ],
+  "c": 0,
+  "zh": "他每個月存一點錢，直到存夠為止。"
+ },
+ {
+  "w": "wallet",
+  "stem": "A thin ＿＿ fits better in a back pocket.",
+  "o": [
+   "wallet",
+   "prize",
+   "score",
+   "noon"
+  ],
+  "c": 0,
+  "zh": "薄的皮夾比較適合放在後面的口袋。"
+ },
+ {
+  "w": "whether",
+  "stem": "The coach asked ＿＿ anyone wanted to try the new position.",
+  "o": [
+   "whether",
+   "during",
+   "behind",
+   "inside"
+  ],
+  "c": 0,
+  "zh": "教練問是否有人想試試那個新位置。"
  }
 ]
