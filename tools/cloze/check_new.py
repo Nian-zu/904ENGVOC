@@ -13,13 +13,9 @@ CL = os.path.join(ROOT, 'tools', 'cloze')
 B = json.load(open(os.path.join(ROOT, 'docs', 'bank.json'), encoding='utf-8'))
 WORDS = {str(l): [w.lower() for w in ws] for l, ws in zip(B['labels'], B['words'])}
 
-def forms(w):
-    s = {w, w + 's', w + 'es', w + 'ed', w + 'ing'}
-    if w.endswith('e'): s |= {w + 'd', w[:-1] + 'ing'}
-    if w.endswith('y'): s |= {w[:-1] + 'ies', w[:-1] + 'ied'}
-    if w.endswith('es'): s.add(w[:-2])
-    if w.endswith('s'): s.add(w[:-1])
-    return s
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))
+from inflect import forms   # 全專案共用一份變化形（tools/inflect.py）
 
 def parse(path):
     unit = os.path.basename(path)[:-4]

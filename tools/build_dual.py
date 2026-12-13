@@ -62,8 +62,13 @@ def subj_info(subj):
     return PRON['he']
 
 
-def forms(bank):
-    """每個動詞的 s／過去式／p.p.／V-ing（從題庫的中文標籤推回來）。"""
+def verb_forms_from_gloss(bank):
+    """每個動詞的 s／過去式／p.p.／V-ing（從題庫的中文標籤推回來）。
+
+    注意：這支和 tools/inflect.py 的 forms() 是兩回事 —— 那支是「用規則＋不規則表
+    產生變化形」，這支是「從既有題庫的中文標籤反查已經有的形式」。原本兩支都叫
+    forms()，差點被當成重複實作而合併掉，所以改名。
+    """
     F = {}
     for k, lab in bank['gl'].items():
         if not k.startswith('v|') or k.count('|') < 2: continue
@@ -87,7 +92,7 @@ GLOSS = {
 def main():
     bank = json.load(open(BANK, encoding='utf-8'))
     items, gl = bank['bank'], bank['gl']
-    F = forms(bank)
+    F = verb_forms_from_gloss(bank)
     inday = set(i for d in bank['days'] for i in d)
     made = {'T1': 0, 'T3': 0, 'T4': 0}
     new = []
