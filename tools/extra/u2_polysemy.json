@@ -6227,5 +6227,181 @@
 "He always buys whole milk at the store.",
 "Whole milk has more fat than skim milk."
 ]
+},
+{
+"w": "fat",
+"zh": "胖的",
+"ex": [
+"The cat grew fat after eating all the leftovers.",
+"He was a fat boy who later became a marathon runner."
+]
+},
+{
+"w": "fat",
+"zh": "脂肪",
+"ex": [
+"This kind of milk has very little fat in it.",
+"She cut the fat off the pork before cooking it."
+]
+},
+{
+"w": "smooth",
+"zh": "平滑的",
+"ex": [
+"The stone felt smooth and cold against her palm.",
+"Sand the board until the whole surface is smooth."
+]
+},
+{
+"w": "smooth",
+"zh": "順利的",
+"ex": [
+"The whole trip was smooth until the last day.",
+"Her careful planning made the whole opening smooth."
+]
+},
+{
+"w": "promise",
+"zh": "承諾；答應",
+"ex": [
+"He promised to call his grandmother every Sunday.",
+"She promised she would never tell anyone the secret."
+]
+},
+{
+"w": "promise",
+"zh": "諾言",
+"ex": [
+"A promise made in front of the whole class is hard to break.",
+"He kept his promise even after ten long years."
+]
+},
+{
+"w": "cheat",
+"zh": "作弊",
+"ex": [
+"Two students were caught trying to cheat on the final exam.",
+"Nobody wants to win a game by cheating."
+]
+},
+{
+"w": "cheat",
+"zh": "詐騙；騙取",
+"ex": [
+"The man cheated the old farmer out of his land.",
+"She felt cheated when the phone broke in one week."
+]
+},
+{
+"w": "replace",
+"zh": "取代",
+"ex": [
+"A young player replaced him as the team captain.",
+"No machine can replace a patient teacher."
+]
+},
+{
+"w": "replace",
+"zh": "換掉；更換",
+"ex": [
+"We had to replace the old battery in the clock.",
+"He replaced the broken window the same afternoon."
+]
+},
+{
+"w": "project",
+"zh": "專題；計畫",
+"ex": [
+"Our group finished the science project two days early.",
+"The city started a big project to clean the river."
+]
+},
+{
+"w": "project",
+"zh": "投影；放映",
+"ex": [
+"The teacher projected the map onto the white wall.",
+"They projected old family films in the living room."
+]
+},
+{
+"w": "snack",
+"zh": "零食",
+"ex": [
+"She keeps a box of snacks in her desk drawer.",
+"Too many sweet snacks will ruin your dinner."
+]
+},
+{
+"w": "snack",
+"zh": "隨便吃一點",
+"ex": [
+"They snacked on fruit while waiting for the train.",
+"He snacked all afternoon and skipped the real meal."
+]
+},
+{
+"w": "valentine",
+"zh": "情人節",
+"ex": [
+"Flower shops are busiest on Valentine's Day.",
+"They got married on Valentine's Day ten years ago."
+]
+},
+{
+"w": "valentine",
+"zh": "心上人",
+"ex": [
+"He asked the girl next door to be his Valentine.",
+"She sent a card to her Valentine without signing it."
+]
+},
+{
+"w": "attend",
+"zh": "參加；上(學、課)",
+"ex": [
+"All the students must attend the morning meeting.",
+"She attended a cooking class every Thursday night."
+]
+},
+{
+"w": "attend",
+"zh": "照料；處理",
+"ex": [
+"The nurse attended to the injured boy right away.",
+"He had some urgent business to attend to."
+]
+},
+{
+"w": "prevent",
+"zh": "預防",
+"ex": [
+"Washing your hands often helps prevent disease.",
+"The new fence was built to prevent accidents."
+]
+},
+{
+"w": "prevent",
+"zh": "使無法；阻止",
+"ex": [
+"Heavy snow prevented the team from leaving the airport.",
+"Nothing could prevent him from telling the truth."
+]
+},
+{
+"w": "audience",
+"zh": "觀眾",
+"ex": [
+"The whole audience stood up and clapped for her.",
+"A small audience watched the play on a rainy night."
+]
+},
+{
+"w": "audience",
+"zh": "收聽的群眾",
+"ex": [
+"This radio show has an audience of two million.",
+"The station changed the music to reach a younger audience."
+]
 }
 ]
