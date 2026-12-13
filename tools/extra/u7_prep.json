@@ -7317,5 +7317,1084 @@
   "c": 0,
   "zh": "這是打掃地板的快方法。",
   "why": "a way of＋V-ing＝做某事的方法。"
+ },
+ {
+  "w": "shoulder",
+  "stem": "She felt a sharp pain ＿＿ her left shoulder.",
+  "o": [
+   "in",
+   "on",
+   "to",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她感覺左肩裡有一陣刺痛。",
+  "why": "身體內部的疼痛用 a pain in＋部位。on 是表面，to 和 of 不能接疼痛的部位。"
+ },
+ {
+  "w": "finger",
+  "stem": "He cut his finger ＿＿ a piece of broken glass.",
+  "o": [
+   "on",
+   "in",
+   "to",
+   "for"
+  ],
+  "c": 0,
+  "zh": "他的手指被一片碎玻璃割到。",
+  "why": "cut＋部位＋on＋割傷的東西，表示碰到那個東西而受傷。in 是插進去，to 和 for 都不表示受傷的原因。"
+ },
+ {
+  "w": "medicine",
+  "stem": "The doctor told her to take this medicine ＿＿ three days.",
+  "o": [
+   "for",
+   "in",
+   "during",
+   "since"
+  ],
+  "c": 0,
+  "zh": "醫生叫她把這個藥吃三天。",
+  "why": "持續多久用 for＋一段時間。in 是「在…之內」，during 要接事件，since 要接起點。"
+ },
+ {
+  "w": "exercise",
+  "stem": "Thirty minutes ＿＿ exercise a day is enough for him.",
+  "o": [
+   "of",
+   "for",
+   "in",
+   "to"
+  ],
+  "c": 0,
+  "zh": "一天三十分鐘的運動對他就夠了。",
+  "why": "數量＋of＋名詞表示「多少的…」。for 是目的，in 是地點，to 是方向。"
+ },
+ {
+  "w": "rice",
+  "stem": "In many countries people live mainly ＿＿ rice.",
+  "o": [
+   "on",
+   "in",
+   "of",
+   "with"
+  ],
+  "c": 0,
+  "zh": "在許多國家，人們主要以米為主食。",
+  "why": "live on＝以…為主食／維生。live in 是住在某地，live of 和 live with 都不是這個意思。"
+ },
+ {
+  "w": "vegetable",
+  "stem": "This soup is made ＿＿ six different vegetables.",
+  "o": [
+   "from",
+   "for",
+   "at",
+   "by"
+  ],
+  "c": 0,
+  "zh": "這道湯是用六種不同的蔬菜做的。",
+  "why": "be made from＝由…製成（看不出原料）。be made for 是為某人做，at 和 by 不接原料。"
+ },
+ {
+  "w": "tomato",
+  "stem": "She paid thirty dollars ＿＿ a basket of tomatoes.",
+  "o": [
+   "for",
+   "to",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她花三十元買一籃番茄。",
+  "why": "pay＋金額＋for＋買的東西。pay to 接人，pay on 和 pay of 都不成立。"
+ },
+ {
+  "w": "candy",
+  "stem": "The children were asking ＿＿ more candy after dinner.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "孩子們晚餐後一直要更多糖果。",
+  "why": "ask for＝要求得到某物。ask to 接動詞，ask at 和 ask of 都不是「要東西」。"
+ },
+ {
+  "w": "coat",
+  "stem": "It was freezing, so he put his coat ＿＿ before going outside.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "天冷得要命，所以他出門前把大衣穿上。",
+  "why": "put on＝穿上（衣物）。put in 是放進去，put at 和 put of 都不成立。"
+ },
+ {
+  "w": "customer",
+  "stem": "The clerk apologized ＿＿ the waiting customers.",
+  "o": [
+   "to",
+   "for",
+   "at",
+   "with"
+  ],
+  "c": 0,
+  "zh": "店員向等待的客人道歉。",
+  "why": "apologize to＋人＝向某人道歉；apologize for 後面接的是道歉的事。at 和 with 都不能接道歉的對象。"
+ },
+ {
+  "w": "receipt",
+  "stem": "Always check the total ＿＿ the receipt before you leave the shop.",
+  "o": [
+   "on",
+   "in",
+   "to",
+   "of"
+  ],
+  "c": 0,
+  "zh": "離開店裡之前，一定要核對收據上的總金額。",
+  "why": "印在紙面上的資訊用 on＋紙本。in 是裡面，to 是方向，of 表示所屬。"
+ },
+ {
+  "w": "wall",
+  "stem": "A large map of Taiwan hangs ＿＿ the classroom wall.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "教室牆上掛著一張很大的台灣地圖。",
+  "why": "貼附在平面上用 on。in 是裡面，at 是一個點，to 是方向。"
+ },
+ {
+  "w": "roof",
+  "stem": "Workers were standing ＿＿ the roof of the old house.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "over"
+  ],
+  "c": 0,
+  "zh": "工人站在那棟老房子的屋頂上。",
+  "why": "站在表面上用 on the roof。in 是屋頂裡面，at 太籠統，over 是上方沒接觸。"
+ },
+ {
+  "w": "lamp",
+  "stem": "She read the whole letter ＿＿ the light of a small lamp.",
+  "o": [
+   "by",
+   "on",
+   "for",
+   "at"
+  ],
+  "c": 0,
+  "zh": "她藉著一盞小燈的光讀完整封信。",
+  "why": "by the light of＝藉著…的光。這是固定搭配，on、for、at 都不能表示「藉著」。"
+ },
+ {
+  "w": "blackboard",
+  "stem": "The teacher pointed ＿＿ the word on the blackboard.",
+  "o": [
+   "at",
+   "to",
+   "for",
+   "of"
+  ],
+  "c": 0,
+  "zh": "老師指著黑板上那個字。",
+  "why": "point at＝指向某個具體目標。point to 多用於指示方向或證據，for 和 of 都不成立。"
+ },
+ {
+  "w": "fishing",
+  "stem": "My uncle goes ＿＿ fishing every Sunday morning.",
+  "o": [
+   "out",
+   "in",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "我叔叔每個星期天早上都出去釣魚。",
+  "why": "go out＋動名詞表示出門去做某件事。in 是進入，at 和 of 都不能接這個動名詞。"
+ },
+ {
+  "w": "train",
+  "stem": "We changed ＿＿ a different train at the next station.",
+  "o": [
+   "to",
+   "in",
+   "for",
+   "at"
+  ],
+  "c": 0,
+  "zh": "我們在下一站換了另一班火車。",
+  "why": "change to＝換成…。change in 是改變內部，change for 是換取，change at 只說地點。"
+ },
+ {
+  "w": "passport",
+  "stem": "Nobody can travel abroad ＿＿ a valid passport.",
+  "o": [
+   "without",
+   "except",
+   "besides",
+   "beyond"
+  ],
+  "c": 0,
+  "zh": "沒有有效的護照，沒有人能出國。",
+  "why": "without＝沒有。except 是「除…之外」，besides 是「此外還有」，beyond 是「超過」。"
+ },
+ {
+  "w": "neighbor",
+  "stem": "She borrowed a ladder ＿＿ her neighbor last weekend.",
+  "o": [
+   "from",
+   "to",
+   "for",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她上週末從鄰居那裡借了一把梯子。",
+  "why": "borrow＋物＋from＋人＝向某人借。to 和 for 都是給出去的方向，of 不接借出的人。"
+ },
+ {
+  "w": "waiter",
+  "stem": "The waiter brought the bill ＿＿ our table.",
+  "o": [
+   "to",
+   "at",
+   "for",
+   "in"
+  ],
+  "c": 0,
+  "zh": "服務生把帳單送到我們桌上。",
+  "why": "bring＋物＋to＋地點／人，表示送到。at 只說位置不說移動，for 是為了某人，in 是裡面。"
+ },
+ {
+  "w": "mail",
+  "stem": "She sent the photos ＿＿ mail instead of by email.",
+  "o": [
+   "by",
+   "in",
+   "on",
+   "with"
+  ],
+  "c": 0,
+  "zh": "她用郵寄而不是電子郵件寄照片。",
+  "why": "by＋傳送方式（by mail／by email／by phone）。in、on、with 都不能表示傳送手段。"
+ },
+ {
+  "w": "stomach",
+  "stem": "Do not swim right after a meal ＿＿ a full stomach.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "剛吃飽不要馬上游泳。",
+  "why": "on a full stomach＝在吃飽的狀態下。in、at、of 都不能表示這種身體狀態。"
+ },
+ {
+  "w": "mask",
+  "stem": "Everyone ＿＿ the room was wearing a mask that morning.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "那天早上房間裡的每個人都戴著口罩。",
+  "why": "在空間內部用 in the room。on 是表面，at 是一個點，to 是方向。"
+ },
+ {
+  "w": "noodle",
+  "stem": "These noodles taste much better ＿＿ a little black vinegar.",
+  "o": [
+   "with",
+   "by",
+   "for",
+   "of"
+  ],
+  "c": 0,
+  "zh": "這些麵加一點黑醋好吃多了。",
+  "why": "with＝加上；帶有。by 是方式，for 是目的，of 表示所屬。"
+ },
+ {
+  "w": "grape",
+  "stem": "He filled the basket ＿＿ grapes from his own garden.",
+  "o": [
+   "with",
+   "of",
+   "by",
+   "for"
+  ],
+  "c": 0,
+  "zh": "他把籃子裝滿自己園子裡的葡萄。",
+  "why": "fill A with B＝把 A 裝滿 B。full of 才用 of，by 和 for 都不接裝的內容。"
+ },
+ {
+  "w": "jeans",
+  "stem": "There was a small hole ＿＿ the knee of his jeans.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "他牛仔褲的膝蓋處有一個小洞。",
+  "why": "破洞在布料裡面用 a hole in。on 是表面上放著，at 是一個點，to 是方向。"
+ },
+ {
+  "w": "living",
+  "stem": "The whole family gathered ＿＿ the living room after dinner.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "晚餐後全家人聚在客廳。",
+  "why": "房間內部用 in。on 是表面，at 用於較小的定點，to 是方向。"
+ },
+ {
+  "w": "elevator",
+  "stem": "We waited ＿＿ the elevator for almost five minutes.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "我們等電梯等了快五分鐘。",
+  "why": "wait for＝等待。wait to 接動詞，wait at 只說地點，wait of 不成立。"
+ },
+ {
+  "w": "sofa",
+  "stem": "The cat was sleeping ＿＿ the sofa when we came home.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "我們回家時，貓正睡在沙發上。",
+  "why": "睡在表面上用 on the sofa。in 是陷進去，at 是定點，to 是方向。"
+ },
+ {
+  "w": "scissors",
+  "stem": "Keep these scissors ＿＿ the reach of small children.",
+  "o": [
+   "out",
+   "in",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "把這把剪刀放在小孩拿不到的地方。",
+  "why": "out of reach＝拿不到。這是固定用法，in、at、for 都不能表示「超出範圍」。"
+ },
+ {
+  "w": "chess",
+  "stem": "He has been good ＿＿ chess since he was seven years old.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "for"
+  ],
+  "c": 0,
+  "zh": "他從七歲起就很會下棋。",
+  "why": "be good at＝擅長。be good in 和 be good on 都不是這個搭配，be good for 是「對…有益」。"
+ },
+ {
+  "w": "ship",
+  "stem": "They crossed the ocean ＿＿ ship instead of flying.",
+  "o": [
+   "by",
+   "in",
+   "on",
+   "with"
+  ],
+  "c": 0,
+  "zh": "他們搭船而不是搭飛機橫越大洋。",
+  "why": "by＋交通工具（不加冠詞）表示方式。in、on、with 都不是這個用法。"
+ },
+ {
+  "w": "hotel",
+  "stem": "We stayed ＿＿ a small hotel near the train station.",
+  "o": [
+   "at",
+   "on",
+   "to",
+   "of"
+  ],
+  "c": 0,
+  "zh": "我們住在火車站附近一間小旅館。",
+  "why": "stay at＋旅館／地點。stay on 是繼續留著，to 是方向，of 表示所屬。"
+ },
+ {
+  "w": "downtown",
+  "stem": "Her office is downtown, so she walks ＿＿ work in ten minutes.",
+  "o": [
+   "to",
+   "at",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她的辦公室在市區，所以她走十分鐘就到公司。",
+  "why": "walk to＋地點＝走去某處。walk at、walk on work、walk of 都不能表示前往的目的地。"
+ },
+ {
+  "w": "engineer",
+  "stem": "The engineer is responsible ＿＿ checking every bridge.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "那位工程師負責檢查每一座橋。",
+  "why": "be responsible for＝對…負責。to 接的是人，at 和 of 都不是這個搭配。"
+ },
+ {
+  "w": "pilot",
+  "stem": "The pilot apologized ＿＿ the long delay.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "with"
+  ],
+  "c": 0,
+  "zh": "機長為長時間的延誤道歉。",
+  "why": "apologize for＋事情。apologize to 接的是人，at 和 with 都不能接道歉的原因。"
+ },
+ {
+  "w": "cloudy",
+  "stem": "The sky stayed cloudy ＿＿ the whole afternoon.",
+  "o": [
+   "for",
+   "in",
+   "at",
+   "on"
+  ],
+  "c": 0,
+  "zh": "天空整個下午都是多雲的。",
+  "why": "for＋一段時間表示持續多久。in 是「在…之內」，at 和 on 接的是時間點。"
+ },
+ {
+  "w": "rabbit",
+  "stem": "The rabbit was hiding ＿＿ the big wooden box.",
+  "o": [
+   "behind",
+   "to",
+   "of",
+   "for"
+  ],
+  "c": 0,
+  "zh": "那隻兔子躲在那個大木箱後面。",
+  "why": "hide behind＝躲在…後面。to 是方向，of 表示所屬，for 是目的。"
+ },
+ {
+  "w": "snake",
+  "stem": "Many people are afraid ＿＿ snakes without ever seeing one.",
+  "o": [
+   "of",
+   "for",
+   "to",
+   "at"
+  ],
+  "c": 0,
+  "zh": "很多人沒見過蛇就怕蛇。",
+  "why": "be afraid of＝害怕。be afraid for 是「為…擔心」，to 和 at 都不是這個搭配。"
+ },
+ {
+  "w": "bee",
+  "stem": "The boy was stung ＿＿ a bee while picking flowers.",
+  "o": [
+   "by",
+   "from",
+   "with",
+   "at"
+  ],
+  "c": 0,
+  "zh": "那男孩採花時被蜜蜂螫了。",
+  "why": "被動語態用 by＋動作者。from 是來源，with 是工具，at 是目標。"
+ },
+ {
+  "w": "weekend",
+  "stem": "They visit their grandmother ＿＿ the weekend.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "他們週末去看奶奶。",
+  "why": "美式英語的週末用 on the weekend。in 接月份年份，at 接時間點，to 是方向。"
+ },
+ {
+  "w": "century",
+  "stem": "Paper money was first used ＿＿ the eleventh century.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "紙幣最早在十一世紀被使用。",
+  "why": "世紀、年代、月份用 in。on 接日期，at 接鐘點，to 是方向。"
+ },
+ {
+  "w": "envelope",
+  "stem": "She wrote his name ＿＿ the front of the envelope.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "她把他的名字寫在信封正面。",
+  "why": "寫在表面用 on the front of。in 是裝在裡面，at 是定點，to 是方向。"
+ },
+ {
+  "w": "internet",
+  "stem": "Half of the village still has no access ＿＿ the Internet.",
+  "o": [
+   "to",
+   "for",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "那個村子有一半的人還是連不上網路。",
+  "why": "access to＝使用…的管道。access for、access at、access of 都不是這個搭配。"
+ },
+ {
+  "w": "screen",
+  "stem": "Do not sit too close ＿＿ the screen for a long time.",
+  "o": [
+   "to",
+   "at",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "不要長時間坐得離螢幕太近。",
+  "why": "close to＝靠近。close at、close on、close of 都不是這個搭配。"
+ },
+ {
+  "w": "pleased",
+  "stem": "Her parents were very pleased ＿＿ the test results.",
+  "o": [
+   "with",
+   "for",
+   "to",
+   "at"
+  ],
+  "c": 0,
+  "zh": "她的父母對考試結果非常滿意。",
+  "why": "be pleased with＝對…滿意。be pleased to 接動詞，for 和 at 都不是這個搭配。"
+ },
+ {
+  "w": "tradition",
+  "stem": "This tradition has been passed ＿＿ for over two hundred years.",
+  "o": [
+   "down",
+   "up",
+   "out",
+   "off"
+  ],
+  "c": 0,
+  "zh": "這個傳統已經傳承了兩百多年。",
+  "why": "pass down＝世代相傳。pass up 是放棄，pass out 是昏倒，pass off 是蒙混過去。"
+ },
+ {
+  "w": "law",
+  "stem": "Riding without a helmet is ＿＿ the law here.",
+  "o": [
+   "against",
+   "for",
+   "of",
+   "to"
+  ],
+  "c": 0,
+  "zh": "在這裡不戴安全帽騎車是違法的。",
+  "why": "against the law＝違法。for the law、of the law、to the law 都不能表示「違反」。"
+ },
+ {
+  "w": "emergency",
+  "stem": "Break this glass only ＿＿ an emergency.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "只有在緊急情況下才打破這片玻璃。",
+  "why": "in an emergency＝在緊急情況下。on、at、for 都不是這個固定搭配。"
+ },
+ {
+  "w": "situation",
+  "stem": "Nobody knew what to do ＿＿ that situation.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "在那種情況下，沒有人知道該怎麼辦。",
+  "why": "in＋situation＝在某種情況下。on、at、for 都不能接「情況」。"
+ },
+ {
+  "w": "hardly",
+  "stem": "There was hardly any food left ＿＿ the end of the party.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "c": 0,
+  "zh": "派對結束時幾乎沒剩下食物。",
+  "why": "at the end of＝在…的結尾。in the end 是「最後」，不接 of；on 和 to 都不成立。"
+ },
+ {
+  "w": "therefore",
+  "stem": "The road was flooded, and therefore we turned ＿＿ .",
+  "o": [
+   "back",
+   "up",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "路淹水了，因此我們折返。",
+  "why": "turn back＝折返。turn up 是出現，turn on 是打開，turn of 不成立。"
+ },
+ {
+  "w": "view",
+  "stem": "The room they chose looked ＿＿ the harbor.",
+  "o": [
+   "over",
+   "for",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "他們選的房間可以俯視港口。",
+  "why": "look over＝越過…看出去。look for 是尋找，look at 是看著，look of 不成立。"
+ },
+ {
+  "w": "attract",
+  "stem": "The old temple attracts visitors ＿＿ all over the world.",
+  "o": [
+   "from",
+   "to",
+   "at",
+   "by"
+  ],
+  "c": 0,
+  "zh": "那座老廟吸引來自世界各地的遊客。",
+  "why": "from all over the world＝來自世界各地。to、at、by 都不能表示來源。"
+ },
+ {
+  "w": "despite",
+  "stem": "Despite the heavy rain, they went ＿＿ with the parade.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "儘管下大雨，他們還是繼續遊行。",
+  "why": "go on with＝繼續進行。go in with、go at with、go of with 都不成立。"
+ },
+ {
+  "w": "nurse",
+  "stem": "The nurse took good care ＿＿ him after the operation.",
+  "o": [
+   "of",
+   "for",
+   "to",
+   "with"
+  ],
+  "c": 0,
+  "zh": "手術後護士把他照顧得很好。",
+  "why": "take care of＝照顧。take care for、take care to、take care with 都不是這個搭配。"
+ },
+ {
+  "w": "soup",
+  "stem": "She poured the hot soup ＿＿ a large white bowl.",
+  "o": [
+   "into",
+   "in",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "她把熱湯倒進一個大白碗裡。",
+  "why": "倒進容器用 into（強調動作方向）。in 只說位置，at 是定點，of 表示所屬。"
+ },
+ {
+  "w": "sugar",
+  "stem": "Would you like some sugar ＿＿ your coffee?",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "你的咖啡要加點糖嗎?",
+  "why": "加在液體裡面用 in。on 是撒在表面，at 是定點，to 是方向。"
+ },
+ {
+  "w": "belt",
+  "stem": "He could not find his belt ＿＿ any of the drawers.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "他在任何一個抽屜裡都找不到他的皮帶。",
+  "why": "在抽屜內部用 in。on 是放在表面上，at 是定點，to 是方向。"
+ },
+ {
+  "w": "balcony",
+  "stem": "They grow four small trees ＿＿ the balcony.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "他們在陽台上種了四棵小樹。",
+  "why": "陽台這種平台用 on the balcony。in 是裡面，at 是定點，to 是方向。"
+ },
+ {
+  "w": "mirror",
+  "stem": "The candlelight was reflected ＿＿ the old mirror.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "燭光映照在那面老鏡子裡。",
+  "why": "be reflected in＋鏡子／水面。on 是貼在表面，at 是定點，to 是方向。"
+ },
+ {
+  "w": "basketball",
+  "stem": "My cousin is really good ＿＿ basketball.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "for"
+  ],
+  "c": 0,
+  "zh": "我的表親很會打籃球。",
+  "why": "be good at＝擅長。be good in、be good on 都不是這個搭配，be good for 是「對…有益」。"
+ },
+ {
+  "w": "subway",
+  "stem": "We usually go to school ＿＿ subway.",
+  "o": [
+   "by",
+   "in",
+   "on",
+   "with"
+  ],
+  "c": 0,
+  "zh": "我們通常搭地鐵上學。",
+  "why": "by＋交通工具（不加冠詞）表示方式。in、on、with 都不是這個用法。"
+ },
+ {
+  "w": "crosswalk",
+  "stem": "Always wait ＿＿ the green light at the crosswalk.",
+  "o": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "在斑馬線前一定要等綠燈。",
+  "why": "wait for＝等待。wait to 接動詞，wait at 只說地點，wait of 不成立。"
+ },
+ {
+  "w": "souvenir",
+  "stem": "He spent all his money ＿＿ souvenirs for his family.",
+  "o": [
+   "on",
+   "for",
+   "to",
+   "of"
+  ],
+  "c": 0,
+  "zh": "他把所有的錢都花在為家人買紀念品上。",
+  "why": "spend＋金錢＋on＋物品。spend for、spend to、spend of 都不是這個搭配。"
+ },
+ {
+  "w": "thunder",
+  "stem": "The little dog was shaking ＿＿ fear at every clap of thunder.",
+  "o": [
+   "with",
+   "for",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "每一聲雷響，那隻小狗都因恐懼而發抖。",
+  "why": "shake with＋情緒＝因某種情緒而發抖。shake for、shake at、shake of 都不能接情緒。"
+ },
+ {
+  "w": "christmas",
+  "stem": "The whole family gets together ＿＿ Christmas every year.",
+  "o": [
+   "at",
+   "in",
+   "to",
+   "of"
+  ],
+  "c": 0,
+  "zh": "每年聖誕節全家人都會聚在一起。",
+  "why": "節日用 at Christmas。in 接月份年份，to 是方向，of 表示所屬。"
+ },
+ {
+  "w": "newspaper",
+  "stem": "I read ＿＿ the accident in this morning's newspaper.",
+  "o": [
+   "about",
+   "to",
+   "at",
+   "of"
+  ],
+  "c": 0,
+  "zh": "我在今天早報上讀到那場意外。",
+  "why": "read about＝讀到關於…的事。read to 是讀給人聽，read at 和 read of 都不是這個搭配。"
+ },
+ {
+  "w": "peace",
+  "stem": "The two villages have lived ＿＿ peace for fifty years.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "那兩個村子和平共處了五十年。",
+  "why": "in peace＝和平地。on peace、at peace for 都不是這個固定搭配。"
+ },
+ {
+  "w": "invent",
+  "stem": "The printing press was invented ＿＿ a German craftsman.",
+  "o": [
+   "by",
+   "from",
+   "with",
+   "for"
+  ],
+  "c": 0,
+  "zh": "印刷機是一位德國工匠發明的。",
+  "why": "被動語態用 by＋發明者。from 是來源，with 是工具，for 是目的。"
+ },
+ {
+  "w": "pressure",
+  "stem": "Many students are ＿＿ great pressure before the exam.",
+  "o": [
+   "under",
+   "on",
+   "in",
+   "at"
+  ],
+  "c": 0,
+  "zh": "許多學生在考試前承受很大的壓力。",
+  "why": "under pressure＝承受壓力。on、in、at 都不能表示承受壓力的狀態。"
+ },
+ {
+  "w": "schedule",
+  "stem": "The train arrived ten minutes ahead ＿＿ schedule.",
+  "o": [
+   "of",
+   "to",
+   "for",
+   "at"
+  ],
+  "c": 0,
+  "zh": "火車比表定時間早十分鐘到。",
+  "why": "ahead of schedule＝比預定時間早。ahead to、ahead for、ahead at 都不成立。"
+ },
+ {
+  "w": "adult",
+  "stem": "Children must be with an adult ＿＿ all times in the pool.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "for"
+  ],
+  "c": 0,
+  "zh": "在游泳池裡，小孩必須隨時有大人陪同。",
+  "why": "at all times＝隨時。in all times、on all times、for all times 都不是這個固定用法。"
+ },
+ {
+  "w": "highway",
+  "stem": "There was a long line of trucks ＿＿ the highway.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "c": 0,
+  "zh": "高速公路上有一長排卡車。",
+  "why": "道路用 on the highway。in 是裡面，at 是定點，to 是方向。"
+ },
+ {
+  "w": "basic",
+  "stem": "Everyone should be familiar ＿＿ these basic rules.",
+  "o": [
+   "with",
+   "to",
+   "for",
+   "at"
+  ],
+  "c": 0,
+  "zh": "每個人都應該熟悉這些基本規則。",
+  "why": "be familiar with＝熟悉某事物。be familiar to 是「為某人所熟悉」，for 和 at 都不是這個搭配。"
+ },
+ {
+  "w": "classmate",
+  "stem": "He sat next ＿＿ his new classmate on the first day.",
+  "o": [
+   "to",
+   "at",
+   "on",
+   "of"
+  ],
+  "c": 0,
+  "zh": "開學第一天他坐在新同學旁邊。",
+  "why": "next to＝在…旁邊。next at、next on、next of 都不是這個搭配。"
+ },
+ {
+  "w": "subject",
+  "stem": "Which subject are you best ＿＿ this year?",
+  "o": [
+   "at",
+   "of",
+   "to",
+   "by"
+  ],
+  "c": 0,
+  "zh": "今年你最拿手的科目是哪一科?",
+  "why": "be best at＝最擅長。best of 是「之中最好的」，best to 和 best by 都不成立。"
+ },
+ {
+  "w": "math",
+  "stem": "He spent two whole hours ＿＿ his math homework.",
+  "o": [
+   "on",
+   "for",
+   "to",
+   "of"
+  ],
+  "c": 0,
+  "zh": "他整整花了兩小時做數學作業。",
+  "why": "spend＋時間＋on＋事情。spend for、spend to、spend of 都不是這個搭配。"
+ },
+ {
+  "w": "geography",
+  "stem": "Our geography teacher comes ＿＿ a small town in Tainan.",
+  "o": [
+   "from",
+   "of",
+   "at",
+   "by"
+  ],
+  "c": 0,
+  "zh": "我們的地理老師來自台南的一個小鎮。",
+  "why": "come from＝來自。come of、come at、come by 的意思完全不同。"
+ },
+ {
+  "w": "goal",
+  "stem": "She reached her goal ＿＿ the end of the second year.",
+  "o": [
+   "by",
+   "at",
+   "in",
+   "on"
+  ],
+  "c": 0,
+  "zh": "她在第二年結束前達成了目標。",
+  "why": "by the end of＝在…結束之前。at the end of 是「在結尾那一刻」，in 和 on 都不接 the end of。"
+ },
+ {
+  "w": "education",
+  "stem": "Her parents strongly believe ＿＿ a good education.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "c": 0,
+  "zh": "她的父母深信良好的教育。",
+  "why": "believe in＝相信…的價值。believe on、believe at、believe for 都不是這個搭配。"
+ },
+ {
+  "w": "memory",
+  "stem": "That old song brings ＿＿ memories of her first school.",
+  "o": [
+   "back",
+   "up",
+   "off",
+   "down"
+  ],
+  "c": 0,
+  "zh": "那首老歌帶回她第一所學校的回憶。",
+  "why": "bring back＝使想起；帶回。bring up 是養育／提出，bring off 是成功做到，bring down 是使下降。"
+ },
+ {
+  "w": "method",
+  "stem": "This method is quite different ＿＿ the one we used before.",
+  "o": [
+   "from",
+   "of",
+   "to",
+   "at"
+  ],
+  "c": 0,
+  "zh": "這個方法和我們以前用的那個相當不同。",
+  "why": "be different from＝和…不同。different of、different at 都不成立，different to 是英式用法但不考。"
  }
 ]
