@@ -67,6 +67,11 @@ PLURAL = {
     'loaf': ['loaves'], 'scarf': ['scarves'],
     'potato': ['potatoes'], 'tomato': ['tomatoes'], 'hero': ['heroes'], 'echo': ['echoes'],
     'mango': ['mangoes', 'mangos'], 'mosquito': ['mosquitoes', 'mosquitos'],
+    # 單字表本身就是複數形的，要認得它的單數（D68 的 fireworks／文章寫 firework 就栽在這）。
+    # 只收單數形不會撞到別的字的：glasses→glass（玻璃）、shorts→short（短的）、
+    # jeans→jean、news→new 都會誤判，所以不收。
+    'fireworks': ['firework'], 'chopsticks': ['chopstick'],
+    'scissors': ['scissor'], 'sneakers': ['sneaker'],
 }
 
 
@@ -74,7 +79,8 @@ def forms(w):
     """w 的所有變化形（小寫）。規則變化＋不規則動詞＋不規則複數。"""
     w = w.lower()
     f = {w, w + 's', w + 'es', w + 'ed', w + 'd', w + 'ing', w + 'er', w + 'est'}
-    if w.endswith('e'): f |= {w[:-1] + 'ing', w[:-1] + 'ed'}
+    # e 結尾：比較級／最高級要去 e（gentle→gentlest，不是 gentleest）
+    if w.endswith('e'): f |= {w[:-1] + 'ing', w[:-1] + 'ed', w[:-1] + 'er', w[:-1] + 'est'}
     if w.endswith('y'): f |= {w[:-1] + 'ies', w[:-1] + 'ied', w[:-1] + 'ier', w[:-1] + 'iest'}
     if re.search(r'[^aeiou][aeiou][bdgklmnprt]$', w):
         f |= {w + w[-1] + 'ing', w + w[-1] + 'ed', w + w[-1] + 'er', w + w[-1] + 'est'}
