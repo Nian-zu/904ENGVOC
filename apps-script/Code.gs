@@ -2157,14 +2157,32 @@ function buy_(seat, cat, id) {
 const BOSS_NAME = 'BOSS戰';
 const BOSS_PER_DAY = 3;
 const BOSS_PITY = 4;   // 保底：同一隻 BOSS 連續打倒 4 次都沒掉寶，第 4 次一定掉
-// 難度設計（答對率 95% 的學生大約的勝率）：史萊姆王 97%、石像巨人 75%、暗影巫師 62%、冰霜巨龍 21%、混沌魔王 13%
-// 有限時、題型也比較難，實際勝率會再低一些
+// 難度設計。勝率＝「答對 hp 題之前，錯不到 hearts 題」的機率（負二項分布）。
+// 2026/12 依實際戰績重算過一次。原本的問題是整條階梯兩頭都反了：
+//
+//   王          標示   原設計   實際（扣掉點進去隨便試兩題就放棄的場次）
+//   史萊姆王    簡單    97%      65%
+//   石像巨人    普通    75%      54%
+//   暗影巫師    困難    62%      23%   ← 真正的牆：25 題只給 2 顆心，要撐住 92% 答對率
+//   冰霜巨龍    極難    21%      33%
+//   混沌魔王    地獄    13%      50%   ← 只有 1 人打到過，而且嫌太簡單
+//
+// 前三隻各加一顆心，冰霜巨龍從 1 顆加到 2 顆（原本暗影巫師到冰霜巨龍是 8 倍斷崖）。
+// 調整後，以答對率 92% 的中上學生估：97%／79%／63%／28%／13%。
+//
+// 混沌魔王的 hp／hearts 刻意不動。它對頂標學生太簡單不是數字問題 ——
+// 要把答對率 99% 的人壓到 15%，hp 得開到 189 題。真正的槓桿是題目本身：
+//   1. 拿掉英翻中。原本最後一隻王是 e+c+s，前一隻冰霜巨龍反而是 c+s，
+//      等於最難的王含了最簡單的題型，這純粹是設定寫反了。
+//   2. 限時 7→5 秒。通關那場 40 題花 152 秒，每題 3.8 秒，7 秒根本沒咬到。
+//   3. 題目改抽最新的 U21–U30（當期段考範圍，最沒被刷熟），其餘四隻改成 U1–U30。
+// 這三項把有效答對率從 ~99% 壓到 ~95% 一帶，勝率回到當初設計的 13%。
 const BOSSES = [
-  { id: 'slime', name: '史萊姆王', icon: '🟢', diff: '簡單', hp: 12, hearts: 3, sec: 15, u: [1, 10], j: ['e'], coin: 10, drop: 20, items: ['pet:crownslime', 'hold:slimewand'] },
-  { id: 'golem', name: '石像巨人', icon: '🗿', diff: '普通', hp: 18, hearts: 2, sec: 12, u: [1, 20], j: ['e', 'c'], coin: 20, drop: 22, items: ['pet:golem', 'acc:runeband'] },
-  { id: 'wizard', name: '暗影巫師', icon: '🧙', diff: '困難', hp: 25, hearts: 2, sec: 10, u: [1, 20], j: ['e', 'c', 's'], coin: 30, drop: 25, items: ['pet:shadowcat', 'hold:shadowstaff'] },
-  { id: 'icedragon', name: '冰霜巨龍', icon: '🐉', diff: '極難', hp: 30, hearts: 1, sec: 8, u: [1, 20], j: ['c', 's'], coin: 50, drop: 30, items: ['pet:icedragon', 'bg:glacier'] },
-  { id: 'chaos', name: '混沌魔王', icon: '😈', diff: '地獄', hp: 40, hearts: 1, sec: 7, u: [1, 20], j: ['e', 'c', 's'], coin: 80, drop: 35, items: ['pet:imp', 'acc:demonhorns'] }
+  { id: 'slime', name: '史萊姆王', icon: '🟢', diff: '簡單', hp: 12, hearts: 4, sec: 15, u: [1, 30], j: ['e'], coin: 10, drop: 20, items: ['pet:crownslime', 'hold:slimewand'] },
+  { id: 'golem', name: '石像巨人', icon: '🗿', diff: '普通', hp: 18, hearts: 3, sec: 12, u: [1, 30], j: ['e', 'c'], coin: 20, drop: 22, items: ['pet:golem', 'acc:runeband'] },
+  { id: 'wizard', name: '暗影巫師', icon: '🧙', diff: '困難', hp: 25, hearts: 3, sec: 10, u: [1, 30], j: ['e', 'c', 's'], coin: 30, drop: 25, items: ['pet:shadowcat', 'hold:shadowstaff'] },
+  { id: 'icedragon', name: '冰霜巨龍', icon: '🐉', diff: '極難', hp: 30, hearts: 2, sec: 8, u: [1, 30], j: ['c', 's'], coin: 50, drop: 30, items: ['pet:icedragon', 'bg:glacier'] },
+  { id: 'chaos', name: '混沌魔王', icon: '😈', diff: '地獄', hp: 40, hearts: 1, sec: 5, u: [21, 30], j: ['c', 's'], coin: 80, drop: 35, items: ['pet:imp', 'acc:demonhorns'] }
 ];
 function bossSheet_() {
   const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
