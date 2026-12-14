@@ -61,6 +61,33 @@ for i in range(min(6061, len(bank))):
     q = bank[i]
     if i >= len(K) or K[i] != [q['c'], q['w'], q['d']]: E(f'答案檔第 {i} 筆和題庫不一致')
 
+# ---- 重複題
+# build_dual.py 單獨跑會「累加」—— 它不會先清掉自己上一輪的產出，要靠接在後面的
+# build_extra.py 做 cut 一起清。我這個 session 單獨跑了它好幾次，結果上線的題庫
+# 多了 806 題一模一樣的雙重判斷題（1,784 題，正常是 978 題），而當時沒有任何檢查
+# 擋得住。生成的題目（dual 或 build_extra 的 x 題號）不准有完全相同的；基礎題庫
+# 本來就有 14 組重複，但它們的 g 相同，抽題會去重，學生不會在同一份考卷看到兩次。
+def _dupkey(q):
+    return (q['k'], str(q.get('a', '')), str(q.get('b', '')), tuple(q.get('o', [])), q.get('c'))
+
+
+_seen = {}
+_dup_gen, _dup_base = 0, 0
+for i, q in enumerate(bank):
+    k = _dupkey(q)
+    if k in _seen:
+        if q.get('dual') or re.fullmatch(r'x\d+', str(q.get('g', ''))):
+            _dup_gen += 1
+            if _dup_gen <= 3:
+                E(f'生成的題目重複：#{i} 和 #{_seen[k]} 完全一樣（{str(q.get("a", ""))[:40]}）'
+                  f'　← build_dual.py 要接 build_extra.py 才會清掉舊的')
+        else:
+            _dup_base += 1
+    else:
+        _seen[k] = i
+if _dup_gen > 3: E(f'生成的題目還有 {_dup_gen - 3} 組重複（只列前 3 組）')
+if _dup_base: warns.append(f'基礎題庫有 {_dup_base} 組完全相同的題目（g 相同，抽題會去重，不影響學生）')
+
 # ---- 克漏字
 vocab = set(w.lower() for day in B['words'] for w in day)
 # 不規則動詞過去式／過去分詞 → 原形

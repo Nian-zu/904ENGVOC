@@ -7,7 +7,11 @@
 判斷不出來、或規則判斷的形式和答案對不上時，就不寫（寧可不說，也不要說錯）。
 在 tools/build.sh、tools/todo.sh 中，接在 add_zh.py 後面執行；只改 docs/bank.json 的 y 欄位。
 """
-import json, os, re
+import json, os, re, sys
+
+OVERWRITE = '--overwrite' in sys.argv   # 預設不覆蓋既有說明，見 main() 裡的註解
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import inflect                     # 全專案共用一份變化形（tools/inflect.py）
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANK = os.path.join(ROOT, 'docs', 'bank.json')
@@ -137,7 +141,10 @@ def why(q):
         return f'{L[-2]}＋人＋原形動詞（使役動詞），所以用 {ans}。'
     if f == 'base' and not L:
         return f'句子用原形動詞開頭，是祈使句（叫別人做事），所以用 {ans}。'
-    if f == 'ed' and prev in ('get', 'gets', 'got', 'become', 'became', 'feel', 'felt', 'seem', 'seemed', 'look', 'looked', 'keep', 'kept'):
+    if f == 'ed' and prev in ('get', 'gets', 'got'):
+        # get married／get lost／get tired：get＋過去分詞是固定用法，不是被動也不是完成式
+        return f'get＋過去分詞是固定用法（get married＝結婚、get lost＝迷路），所以用 {ans}。'
+    if f == 'ed' and prev in ('become', 'became', 'feel', 'felt', 'seem', 'seemed', 'look', 'looked', 'keep', 'kept'):
         return None
     if f == 'ed':
         t = find(PAST_T, full)
@@ -147,6 +154,17 @@ def why(q):
         other = next((x for x in rest if x in PAST_W), None)
         if other and prev not in BE | HAVE | PREPS | {"'s", 'the', 'a', 'an'} and not (set(rest) & {'is', 'are', 'am', "'m", "'re"}):
             return f'句中另一個動詞 {other} 是過去式，說的是過去發生的同一件事，時態要一致，所以也用過去式 {ans}。'
+        # 線索不在空格前後，也沒有時間詞（Edison ___ the light bulb.）。
+        # 但答案本身就是過去式，不必推測時態，照實說就好。
+        # 只在「整句沒有任何助動詞、空格前也沒有別的動詞」時才說 —— 否則可能是
+        # 分詞構句（The letter written yesterday was…），那樣講就錯了。
+        _, past, _ = inflect.verb_table(str(q.get('w', '')).lower())
+        before = toks(q['a'])
+        if past and ans.lower() == past.lower() \
+                and not (set(toks(full)) & (BE | HAVE | MODALS | DO)) \
+                and not (set(before) & PAST_W) \
+                and not (set(before) & {'who', 'which', 'that', 'when', 'while'}):
+            return f'這句講的是已經發生、結束的事，所以動詞要用過去式 {ans}。'
     if f == 's' and L and prev not in SUBJ_P | MODALS | DO | HAVE | BE | {'to'}:
         h = next((x for x in HABIT if re.search(r'\b' + re.escape(x) + r'\b', full)), None)
         if find(PAST_T, full): return None
@@ -191,7 +209,7 @@ def caution(y):
 
 def main():
     b = json.load(open(BANK, encoding='utf-8'))
-    n = tot = 0
+    n = tot = kept = made = 0
     GL = b.get('gl', {})
     # 「單字選擇」題：答案是動詞、而且空格前面是助動詞／to／完成式／進行式這類一看就知道動詞形式的位置，也給說明
     #（不用「現在式加 s」「過去時間」這類規則，因為名詞也可能長得一樣，例如 apples）
@@ -219,9 +237,17 @@ def main():
             continue
         if q['k'] != 'verb' or q.get('trap'): continue
         tot += 1
+        # 已經有說明的就不動 ——
+        # 題庫裡有 905 條說明比這裡的規則寫得好（更早的人工修訂），而這支程式
+        # 原本是整批重寫：直接跑一次會改掉 2,480 題的文字，還讓那 905 題因為
+        # 「沒有說明就不出題」整批消失。build.sh 裡它排在 add_zh 後面，所以任何人
+        # 跑一次正常建置就會踩到。要重新產生全部說明請加 --overwrite。
+        if q.get('y') and not OVERWRITE:
+            n += 1; kept += 1
+            continue
         # 規則判斷不出來、但答案明確的題目：人工寫的說明（tools/extra/verb_why.json）
         y = VW.get(q['a'] + '|' + q['b']) or why(q)
-        if y: q['y'] = y; n += 1
+        if y: q['y'] = y; n += 1; made += 1
         else: q.pop('y', None)
         c = caution(y) if y else None
         if c: q['yc'] = c
@@ -231,12 +257,23 @@ def main():
     # 判斷不出原因的動詞變化題（可能有兩個說得通的答案）不出題：只從每天的題目清單拿掉，題目本身和題號不動
     hide = {i for i, q in enumerate(b['bank']) if q['k'] == 'verb' and not q.get('y')}
     b['days'] = [[i for i in d if i not in hide] for d in b['days']]
+    # 反過來也要放回去。本來只會移除，所以一旦某題曾經沒有說明被拿掉，後來補上
+    # 說明也永遠不會再出題 —— 這次補的 26 題就卡在這裡。改成「有說明就該在清單裡」。
+    back = 0
+    for i, q in enumerate(b['bank']):
+        if q['k'] != 'verb' or not q.get('y'): continue
+        d = q.get('d')
+        if d is None or not (0 <= d < len(b['days'])): continue
+        if i not in b['days'][d]:
+            b['days'][d].append(i); back += 1
+    if back: print(f'補回每日題目清單：{back} 題（原本因為沒有說明被拿掉，現在有說明了）')
     json.dump(b, open(BANK, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     # 家長查詢頁用的小字典（只有單字書的字，不用下載整個題庫）
     words = {w for d in b['words'] for w in d}
     json.dump({'gl': {w: GL[w] for w in sorted(words) if GL.get(w)}, 'more': b['more']},
               open(os.path.join(ROOT, 'docs', 'gl.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print(f'動詞變化說明：{n}/{tot} 題；沒有說明、不出題 {len(hide)} 題')
+    print(f'動詞變化說明：{n}/{tot} 題（保留既有 {kept}、新產生 {made}）；'
+          f'沒有說明、不出題 {len(hide)} 題' + ('　※ --overwrite：整批重寫' if OVERWRITE else ''))
 
 
 if __name__ == '__main__':

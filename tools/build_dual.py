@@ -73,6 +73,10 @@ def verb_forms_from_gloss(bank):
     for k, lab in bank['gl'].items():
         if not k.startswith('v|') or k.count('|') < 2: continue
         _, w, o = k.split('|', 2)
+        # 只收單一變化形。u5／u6 陷阱題的選項是整個動詞片語（will be announced），
+        # 它的標籤「過去式被動（was/were＋p.p.：被…）」開頭就是「過去式」，會被下面
+        # 的前綴比對誤認成這個動詞的過去式形，造出 was announced 這種假形式。
+        if ' ' in o: continue
         f = F.setdefault(w, {'base': w})
         if lab.startswith('第三人稱'): f['s'] = o
         elif lab.startswith('現在分詞'): f['ing'] = o
@@ -167,6 +171,8 @@ def main():
         bank['days'][nq['d']].append(start + j)
     json.dump(bank, open(BANK, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('雙重判斷版本：', made, '共', len(new), '題')
+    print('※ 這支會「累加」，不會清掉自己上一輪的產出 —— 一定要接著跑 build_extra.py，'
+          '由它的 cut 一起清掉，否則題庫會多出一份一模一樣的題目。')
 
 
 if __name__ == '__main__':
