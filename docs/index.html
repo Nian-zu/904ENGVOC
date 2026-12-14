@@ -1673,7 +1673,20 @@ function loadJt(){
     JT = {units: j.units, idx};
     const f = $('jtFrom'), t = $('jtTo');
     Object.keys(j.units).map(Number).sort((a, b) => a - b).forEach(u => { const txt = 'U' + u + '｜' + j.units[u]; f.add(new Option(txt, u)); t.add(new Option(txt, u)); });
-    let r = JT_EXAM; try { const x = JSON.parse(localStorage.getItem('jtRange') || 'null'); if (Array.isArray(x)) r = x; } catch (e) {}
+    // 段考範圍一換，就把瀏覽器裡的舊存檔丟掉。
+    // 不然改了 JT_EXAM，用過寂天的人（存了 jtRange）畫面還是停在舊範圍 ——
+    // 2026/12 把範圍改成 U21–U30 時就是這樣，看起來像「沒更新」。
+    let r = JT_EXAM;
+    try {
+      const stamp = JT_EXAM.join('-');
+      if (localStorage.getItem('jtExamStamp') !== stamp) {
+        localStorage.setItem('jtExamStamp', stamp);
+        localStorage.removeItem('jtRange');
+      } else {
+        const x = JSON.parse(localStorage.getItem('jtRange') || 'null');
+        if (Array.isArray(x)) r = x;
+      }
+    } catch (e) {}
     f.value = r[0]; t.value = r[1];
     update();
   }).catch(() => { jtP = null; $('jtHint').textContent = '寂天題庫載入失敗，請重新整理頁面。'; });
