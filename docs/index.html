@@ -1853,42 +1853,43 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'Enter' && session.answered){ e.preventDefault(); next(); }
 });
 // ---- student info
-// 班級座號（沒有 8、22 號；30 號是老師測試用）
-// 904：1–29；915：91503 等（91503 = 915 班 3 號）；916：91601–91630；30 號以後是測試／老師／來賓
-const SEATS904 = [1,2,3,4,5,6,7,9,10,11,12,13,14,15,16,17,18,19,20,21,23,24,25,26,27,28,29];
+// 座號的真正來源是試算表的「名單」分頁 —— 開頁時 action=boot 會回傳，由 mergeSeats() 併進下拉。
+// 下面這份只是 boot 還沒回來（或 Apps Script 連不上）時的後備，讓學生仍然選得到自己。
+// 2026/12：30 號給了真的學生，測試帳號搬到 35 號。沒有 8、22 號。
+const TEST_SEAT = 35;
+const SEATS904 = [1,2,3,4,5,6,7,9,10,11,12,13,14,15,16,17,18,19,20,21,23,24,25,26,27,28,29,30];
 const SEATS916 = [1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30].map(n => 91600 + n);
 const SEATS915 = [1,3,6,7,16,17,22,23,26,28].map(n => 91500 + n);
-const SEATS_STAFF = [30,31,32,33,34];
+const SEATS_STAFF = [31,32,33,34,TEST_SEAT];
 const SEATS = [...SEATS904, ...SEATS915, ...SEATS916, ...SEATS_STAFF];
 // 31 號是玠汝老師：上排行榜，但不算進老師儀表板的班級統計
 const TEACHERS = {31: '玠汝', 32: 'Cathy', 33: 'Cindy', 34: '千瑜'};
 const seatSel = $('seat');
 [['904 班', SEATS904], ['915 班', SEATS915], ['916 班', SEATS916], ['老師／測試', SEATS_STAFF]].forEach(([lab, list]) => {
   const g = document.createElement('optgroup'); g.label = lab;
-  list.forEach(i => g.appendChild(new Option(TEACHERS[i] || (i === 30 ? '30 號（測試用）' : (i > 90000 ? Math.floor(i / 100) + ' 班 ' + (i % 100) : '904 班 ' + i) + ' 號'), i)));
+  list.forEach(i => g.appendChild(new Option(TEACHERS[i] || (i === TEST_SEAT ? i + ' 號（測試用）' : (i > 90000 ? Math.floor(i / 100) + ' 班 ' + (i % 100) : '904 班 ' + i) + ' 號'), i)));
   seatSel.appendChild(g);
 });
-// 伺服器（名單分頁）才是座號的真正來源：boot 回來之後把漏掉的補進下拉。
-// 上面那份寫死的清單只是 boot 還沒回來前的後備。
+// boot 回來之後，把名單上有、下拉還沒有的座號補進去。
 function mergeSeats(list){
   if (!Array.isArray(list) || !list.length) return;
   const has = new Set([...seatSel.options].map(o => +o.value).filter(Boolean));
-  const want = list.filter(x => x.seat && x.seat !== 30 && !has.has(x.seat));
+  const want = list.filter(x => x.seat && !has.has(x.seat));
   if (!want.length) return;
   const keep = seatSel.value;
   want.forEach(x => {
-    const cls = x.seat > 90000 ? Math.floor(x.seat / 100) + ' 班' : x.seat < 30 ? '904 班' : '老師／測試';
+    const cls = x.seat > 90000 ? Math.floor(x.seat / 100) + ' 班' : x.seat <= 30 ? '904 班' : '老師／測試';
     let g = [...seatSel.querySelectorAll('optgroup')].find(o => o.label === cls);
     if (!g) { g = document.createElement('optgroup'); g.label = cls; seatSel.appendChild(g); }
     const txt = x.seat > 90000 ? Math.floor(x.seat / 100) + ' 班 ' + (x.seat % 100) + ' 號'
-      : x.seat < 30 ? '904 班 ' + x.seat + ' 號' : (TEACHERS[x.seat] || x.given || x.seat);
+      : x.seat <= 30 ? '904 班 ' + x.seat + ' 號' : (TEACHERS[x.seat] || (x.seat === TEST_SEAT ? x.seat + ' 號（測試用）' : x.given || x.seat));
     const opt = new Option(txt, x.seat);
     const after = [...g.children].find(o => +o.value > x.seat);
     g.insertBefore(opt, after || null);
   });
   if (keep) seatSel.value = keep;
 }
-const clsOf = n => (n = +n) > 90000 ? String(Math.floor(n / 100)) : n > 0 && n < 30 ? '904' : '';
+const clsOf = n => (n = +n) > 90000 ? String(Math.floor(n / 100)) : n > 0 && n <= 30 ? '904' : '';
 const seatNo = n => (n = +n) > 90000 ? n % 100 : n;
 const seatLabel = n => TEACHERS[n] ? '老師' : clsOf(n) + '-' + seatNo(n);
 try { const st = JSON.parse(localStorage.getItem('student') || '{}'); if (st.seat) $('seat').value = st.seat; if (st.name) $('sname').value = st.name; if (st.pin) $('spin').value = st.pin; } catch (e) {}
@@ -2019,9 +2020,9 @@ async function openDuel(){
   $('duMsg').textContent = '';
   if (!GF.names) { try { const j = await fetch(SHEET_URL + '?action=names').then(r => r.json()); GF.names = j.names; GF.msgs = j.msgs; } catch (e) {} }
   const me = +$('seat').value, groups = {};
-  (GF.names || []).filter(x => x.seat !== me).forEach(x => (groups[x.cls] = groups[x.cls] || []).push(x));
+  (GF.names || []).filter(x => x.seat !== me && !x.test).forEach(x => (groups[x.cls] = groups[x.cls] || []).push(x));
   $('duTo').innerHTML = '<option value="">請選擇同學</option>' + Object.keys(groups).map(c => `<optgroup label="${esc(c === '老師' ? '老師' : c + ' 班')}">` +
-    groups[c].map(x => `<option value="${x.seat}">${x.seat > 90000 ? x.seat % 100 + ' 號 ' : x.seat < 30 ? x.seat + ' 號 ' : ''}${esc(x.given)}</option>`).join('') + '</optgroup>').join('');
+    groups[c].map(x => `<option value="${x.seat}">${x.seat > 90000 ? x.seat % 100 + ' 號 ' : x.seat <= 30 ? x.seat + ' 號 ' : ''}${esc(x.given)}</option>`).join('') + '</optgroup>').join('');
   DUPICK = []; drawPick();
   loadDuels(true);
 }
@@ -2292,10 +2293,10 @@ async function openGift(){
     try { const j = await fetch(SHEET_URL + '?action=names').then(r => r.json()); GF.names = j.names; GF.msgs = j.msgs; } catch (e) {}
   }
   const me = +$('seat').value, groups = {};
-  (GF.names || []).filter(x => x.seat !== me).forEach(x => (groups[x.cls] = groups[x.cls] || []).push(x));
+  (GF.names || []).filter(x => x.seat !== me && !x.test).forEach(x => (groups[x.cls] = groups[x.cls] || []).push(x));
   const prev = $('gfTo').value;
   $('gfTo').innerHTML = '<option value="">請選擇同學</option>' + Object.keys(groups).map(c => `<optgroup label="${esc(c === '老師' ? '老師' : c + ' 班')}">` +
-    groups[c].map(x => `<option value="${x.seat}">${x.seat > 90000 ? x.seat % 100 + ' 號 ' : x.seat < 30 ? x.seat + ' 號 ' : ''}${esc(x.given)}</option>`).join('') + '</optgroup>').join('');
+    groups[c].map(x => `<option value="${x.seat}">${x.seat > 90000 ? x.seat % 100 + ' 號 ' : x.seat <= 30 ? x.seat + ' 號 ' : ''}${esc(x.given)}</option>`).join('') + '</optgroup>').join('');
   if (prev) $('gfTo').value = prev;
   $('gfMsg').innerHTML = (GF.msgs || ['加油！']).map((m, i) => staff || !m.includes('老師') ? `<option value="${i}">${esc(m)}</option>` : '').join('') + '<option value="custom">✏️ 自己寫…</option>';
   $('gfText').classList.add('hidden');

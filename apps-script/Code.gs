@@ -9,11 +9,15 @@ const DETAIL_HEAD = ['日期', '座號', '姓名', '回', '題號', '單字', '�
 // 直接指定試算表，不論這段程式放在哪個 Apps Script 專案都會寫進同一份試算表
 const SPREADSHEET_ID = '1v_YtQtmFH29t1Zugvi4A8pej9MHkGRB7_Oe9VtpiK3o';
 
-// ===== 兩個班：904 座號 1–29；916 用 91601–91699（例如 91605 = 916 班 5 號）；30–99 是測試／老師／來賓帳號 =====
+// ===== 三個班：904 座號 1–30；915／916 用 91501–91699（例如 91605 = 916 班 5 號）；31–99 是老師／來賓／測試帳號 =====
 const CLASSES = ['904', '915', '916'];
 // 老師帳號加入某一班（算進那班的排行、週目標、班級對抗），例如 31 號玠汝老師算 916
 const STAFF_CLASS = { 31: '916' };
-function classOf_(seat) { seat = +seat; return seat >= 90000 ? String(Math.floor(seat / 100)) : seat > 0 && seat < 30 ? '904' : STAFF_CLASS[seat] || ''; }
+// 測試帳號：不上排行榜、不收每日信、不能送禮或收禮。
+// 2026/12 從 30 號搬到 35 號（30 號給了真的學生詹凱勳）。這個座號本來在程式裡
+// 寫死了 14 次，改名單的時候不會有人想到要一起改 —— 所以集中成一個常數。
+const TEST_SEAT = 35;
+function classOf_(seat) { seat = +seat; return seat >= 90000 ? String(Math.floor(seat / 100)) : seat > 0 && seat <= 30 ? '904' : STAFF_CLASS[seat] || ''; }
 function isStudent_(seat) { return !!classOf_(seat); }
 function validSeat_(seat) { seat = +seat; return (seat >= 1 && seat <= 99) || (seat >= 91501 && seat <= 91599) || (seat >= 91601 && seat <= 91699); }
 function sheet_() {
@@ -324,7 +328,7 @@ function daily_() {
     const k = seat + '|' + today, rs = by[k] || [], dk = dkBy[k] || {};
     P(+seat).today = qs.map(function (q) { return Math.min(q.need, q.val(rs, dk)); });
   });
-  const survTop = Object.keys(per).filter(function (k) { return per[k].survWeek > 0 && +k !== 30; })
+  const survTop = Object.keys(per).filter(function (k) { return per[k].survWeek > 0 && +k !== TEST_SEAT; })
     .map(function (k) { return { seat: +k, given: givenName(roster_()[k] || ''), best: per[k].survWeek }; })
     .sort(function (a, b) { return b.best - a.best; }).slice(0, 10);
   return { ok: true, today: today, quests: qs.map(function (q) { return { id: q.id, t: q.t, need: q.need, coin: q.coin, tier: q.tier }; }), clear: QUEST_CLEAR,
@@ -527,7 +531,7 @@ function readRows_() {
   const w = Math.min(15, sh.getLastColumn());
   sh.getRange(2, 1, n, w).getValues().forEach(function (r) { // A:O（O＝計分答對）
     const seat = parseInt(r[2], 10);
-    if (!seat || seat === 30) return;
+    if (!seat || seat === TEST_SEAT) return;
     const d = r[1] instanceof Date ? Utilities.formatDate(r[1], tz, 'yyyy-MM-dd') : String(r[1]);
     if (invMatch_(seat, r[4], d)) return;   // 老師標成無效的紀錄
     out.push({ d: d, seat: seat, name: roster_()[seat] || String(r[3]),
@@ -572,7 +576,7 @@ function digest_() {
   if (lastRow > dg.last) {
     const inv = invStamps_();
     sh.getRange(dg.last + 1, 1, lastRow - dg.last, Math.min(12, sh.getLastColumn())).getValues().forEach(function (r) {
-      const seat = parseInt(r[1], 10); if (!seat || seat === 30) return;
+      const seat = parseInt(r[1], 10); if (!seat || seat === TEST_SEAT) return;
       if (inv.n && inv.s[seat + '|' + String(r[10])]) return;   // 老師標成無效的紀錄
       const d = r[0] instanceof Date ? Utilities.formatDate(r[0], tz, 'yyyy-MM-dd') : String(r[0]).replace(/^'/, '').slice(0, 10);
       const k = seat + '|' + String(r[10]) + '|' + String(r[6]);
@@ -1016,7 +1020,7 @@ function badges_() {
   if (n > 0) {
     sh.getRange(2, 1, n, 11).getValues().forEach(function (r) { // A:K
       const seat = parseInt(r[2], 10);
-      if (!seat || seat === 30) return;
+      if (!seat || seat === TEST_SEAT) return;
       const p = per[seat] = per[seat] || { days: {}, early: false, earlyD: {}, full: false, fullN: 0, ans: 0, right: 0, redoN: 0, dayAns: {}, big: false, speed: false };
       const d = r[1] instanceof Date ? Utilities.formatDate(r[1], tz, 'yyyy-MM-dd') : String(r[1]).replace(/\//g, '-');
       if (invMatch_(seat, r[4], d)) return;
@@ -1294,7 +1298,7 @@ function oweAll_(today) {
 
 // 補做任務：以前的任務還沒過關的（從這位同學第一次交卷那天之後的任務才算），最近的在前面
 function oweFor_(seat, today) {
-  if (seat === 30 || isStaff_(seat)) return [];
+  if (seat === TEST_SEAT || isStaff_(seat)) return [];
   try {
     const A = oweAll_(today);
     const f = A.first[seat];
@@ -1335,7 +1339,7 @@ function tasks_(key, seatOnly, todayOnly, internal) {
     }
     sh.getRange(top, 1, cnt, w).getValues().forEach(function (r) { // A:N
       const seat = parseInt(r[2], 10);
-      if (!seat || seat === 30) return;
+      if (!seat || seat === TEST_SEAT) return;
       names[seat] = roster_()[seat] || String(r[3]);
       const days = dayNums_(r[4]);
       const answered = Number(r[7]) || 0;
@@ -1723,7 +1727,7 @@ function profiles_() {
   const today0 = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd');
   const res = {};
   Object.keys(roster_()).concat(Object.keys(out)).forEach(function (k) {
-    k = parseInt(k, 10); if (!k || k === 30 || res[k]) return;
+    k = parseInt(k, 10); if (!k || k === TEST_SEAT || res[k]) return;
     const o = out[k] || { right: 0, quiz: 0, days: {} }, days = Object.keys(o.days).length;
     const xp = o.right * L.xp.right + o.quiz * L.xp.quiz + days * L.xp.day;
     const lv = avLevel_(xp, L.base), tr = (bd[k] || []).slice(), dk = det[k] || {};
@@ -1846,13 +1850,18 @@ function giftTotals_() {
 const isStaff_ = function (seat) { return seat >= 31 && seat < 100; };
 function names_() {
   const ro = roster_(), out = [];
-  Object.keys(ro).forEach(function (k) { if (+k !== 30) out.push({ seat: +k, given: givenName(ro[k]), cls: isStaff_(+k) ? '老師' : classOf_(+k) }); });
+  // 全部回傳（含測試帳號 —— 登入選單需要看得到它），送禮那邊自己認 test:1 濾掉
+  Object.keys(ro).forEach(function (k) {
+    const o = { seat: +k, given: givenName(ro[k]), cls: isStaff_(+k) ? '老師' : classOf_(+k) };
+    if (+k === TEST_SEAT) o.test = 1;
+    out.push(o);
+  });
   return { ok: true, names: out.sort(function (a, b) { return a.seat - b.seat; }), msgs: GIFT_MSGS };
 }
 function gift_(seat, b) {
   const to = parseInt(b.to, 10), staff = isStaff_(seat);
   const ro = roster_();
-  if (!to || !ro[to] || to === 30) return { ok: false, error: '找不到收禮的同學' };
+  if (!to || !ro[to] || to === TEST_SEAT) return { ok: false, error: '找不到收禮的同學' };
   if (to === seat) return { ok: false, error: '不能送給自己喔' };
   let msg;
   if (b.text != null && String(b.text).trim()) {
@@ -2048,7 +2057,7 @@ function duelTotals_() {
 }
 function duelNew_(seat, b) {
   const to = parseInt(b.to, 10), ro = roster_();
-  if (!to || !ro[to] || to === 30) return { ok: false, error: '找不到這位同學' };
+  if (!to || !ro[to] || to === TEST_SEAT) return { ok: false, error: '找不到這位同學' };
   if (to === seat) return { ok: false, error: '不能跟自己對戰喔' };
   const qs = (Array.isArray(b.qs) ? b.qs : []).map(function (x) { return parseInt(x, 10); }).filter(function (x, i, a) { return x >= 0 && a.indexOf(x) === i; }).slice(0, 10);
   if (qs.length !== 10) return { ok: false, error: '題目不完整' };
@@ -2209,7 +2218,7 @@ function bossTotals_() {
   return t;
 }
 function bossOpen_(seat) {
-  if (seat === 30 || isStaff_(seat)) return true;
+  if (seat === TEST_SEAT || isStaff_(seat)) return true;
   const u = parseInt(Utilities.formatDate(new Date(), 'Asia/Taipei', 'u'), 10);   // 1＝週一 … 7＝週日
   return u >= 6;
 }
@@ -2317,7 +2326,7 @@ function avItemName_(key) {
 }
 // 檢查這個人有沒有新的成就要廣播
 function newsCheck_(seat) {
-  if (seat === 30) return;
+  if (seat === TEST_SEAT) return;
   const p = profiles_()[seat]; if (!p) return;
   const items = avItems_(), TR = {};
   (items.treasures || []).forEach(function (t) { TR[t.t] = t; });
@@ -2370,7 +2379,7 @@ function clap_(seat, id) {
 // ===== 老師儀表板：依期間統計（格式和「儀表板資料」分頁的各區塊相同）=====
 function dashRange_(from, to) {
   const tz = 'Asia/Taipei', ok = function (d) { return d && (!from || d >= from) && (!to || d <= to); };
-  const skip = function (seat) { return !seat || seat === 30 || isStaff_(seat); };
+  const skip = function (seat) { return !seat || seat === TEST_SEAT || isStaff_(seat); };
   const dstr = function (v) { return v instanceof Date ? Utilities.formatDate(v, tz, 'yyyy-MM-dd') : String(v || '').slice(0, 10).replace(/\//g, '-'); };
   // 成績：每日（不含錯題重做）＋錯題重做次數
   const sh = sheet_(), n = sh.getLastRow() - 1;
@@ -2657,7 +2666,7 @@ function anomalyDoneSheet_() {
 function anomalies_(from, to) {
   const tz = 'Asia/Taipei', today = Utilities.formatDate(new Date(), tz, 'yyyy-MM-dd');
   to = to || today; from = from || shift_(to, -6);
-  const ro = roster_(), stu = function (s) { return s && s !== 30 && !isStaff_(s); };
+  const ro = roster_(), stu = function (s) { return s && s !== TEST_SEAT && !isStaff_(s); };
   const fmt = function (t) { return Utilities.formatDate(new Date(t), tz, 'HH:mm'); };
   const items = [], add = function (type, seat, d, ev, range) {
     items.push({ k: type + '|' + seat + '|' + d, type: type, seat: seat, name: ro[seat] || '', cls: classOf_(seat) || '', d: d, ev: ev, range: range || '' });
