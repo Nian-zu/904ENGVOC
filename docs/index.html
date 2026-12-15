@@ -459,7 +459,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
   <div id="jtBox" class="field hidden">
     <div class="label">寂天單元</div>
     <div class="quick">
-      <button id="jtExam">📝 段考範圍 U11–U20</button>
+      <button id="jtExam">📝 段考範圍</button>
       <button id="jtAll">全部 U1–U50</button>
     </div>
     <div class="hint" style="margin-top:6px">或自訂範圍：</div>
@@ -861,12 +861,15 @@ function update(){
   else if (book === 'jt') {
     const [a, b] = JT ? jtRange() : [0, 0];
     $('jtHint').innerHTML = JT ? `範圍：<b>U${a}${a !== b ? '–U' + b : ''}</b>，共 ${sentences} 個單字／片語` + (a === JT_EXAM[0] && b === JT_EXAM[1] ? '（本次段考範圍）' : '') : '寂天題庫載入中…';
+    // 按鈕文字一律從 JT_EXAM 產生。本來是寫死在 HTML 裡的「段考範圍 U11–U20」，
+    // 改了 JT_EXAM 也不會跟著變，學生看到的還是舊範圍。
+    $('jtExam').textContent = `📝 段考範圍 U${JT_EXAM[0]}–U${JT_EXAM[1]}`;
     $('jtExam').setAttribute('aria-pressed', JT && a === JT_EXAM[0] && b === JT_EXAM[1]);
     $('jtAll').setAttribute('aria-pressed', JT && a === 1 && b === 50);
     const hasS = JT && JT.idx.some(qi => { const q = DATA.bank[qi]; return q.j === 's' && q.u >= a && q.u <= b; });
-    if (jtDirs.has('s') && !hasS && jtDirs.size > 1) $('jtHint').innerHTML += '<br>選擇題（例句填空）目前只有 U11–U20，這個範圍只會出英翻中／中翻英。';
+    if (jtDirs.has('s') && !hasS && jtDirs.size > 1) $('jtHint').innerHTML += '<br>這個範圍沒有選擇題（例句填空），只會出英翻中／中翻英。';
     if (!jtDirs.size) msg = '請至少勾選一種題型';
-    else if (!sentences) msg = '這個範圍沒有勾選的題型，選擇題（例句填空）目前只有 U11–U20。';
+    else if (!sentences) msg = '這個範圍沒有勾選的題型，請換個範圍或改勾別的題型。';
   }
   else if (!days.length) msg = '還沒有選天數';
   else if (!types.size) msg = '請至少勾選一種題型';
