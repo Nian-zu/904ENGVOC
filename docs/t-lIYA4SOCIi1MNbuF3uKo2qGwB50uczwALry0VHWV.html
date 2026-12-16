@@ -319,11 +319,19 @@ const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-M
       const st = document.getElementById('status');
       state = 'loading'; redraw(); st.textContent = '載入中…';
       try {
-        const [d, b, jt] = await Promise.all([
+        const [d, b, jt, nm] = await Promise.all([
           fetch(SHEET_URL + '?action=dash&key=' + encodeURIComponent(key) + '&from=' + T904.FROM + '&to=' + T904.TO).then(r => r.json()),
           raw.items ? null : fetch('bank.json').then(r => r.json()),
-          raw.items ? null : fetch('jitian.json').then(r => r.json()).catch(() => null)
+          raw.items ? null : fetch('jitian.json').then(r => r.json()).catch(() => null),
+          // 座號清單以試算表「名單」為準。這頁本來自己寫死一份（SEATS），
+          // 加了新同學就得記得改這裡，不然他不會出現在「學生總表」「應交人數」
+          // 「今日未交」—— 2026/12 加 30 號詹凱勳時就是這樣整個人不見。
+          fetch(SHEET_URL + '?action=names').then(r => r.json()).catch(() => null)
         ]);
+        if (nm && nm.ok && Array.isArray(nm.names)) {
+          const mine = nm.names.filter(x => x.cls === T904.CLASS && !x.test).map(x => x.seat).sort((p, q) => p - q);
+          if (mine.length) T904.SEATS = mine;
+        }
         if (!d.ok) throw new Error(d.error || '讀取失敗');
         if (b) {
           const kz = {word: '單字', verb: '動詞變化', prep: '介系詞', sense: '一字多義', phrase: '片語', cap: '會考文法'}, items = [];
@@ -349,7 +357,9 @@ const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-M
 <script>
 // 班級固定設定
 window.T904 = {
-  SEATS: [1,2,3,4,5,6,7,9,10,11,12,13,14,15,16,17,18,19,20,21,23,24,25,26,27,28,29],
+  CLASS: '904',
+  // 載入時會被伺服器的「名單」覆蓋（見上面的 action=names）。這份只是還沒載到時的後備。
+  SEATS: [1,2,3,4,5,6,7,9,10,11,12,13,14,15,16,17,18,19,20,21,23,24,25,26,27,28,29,30],
   START: '2026-11-13',
   today() { return new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei'}).format(new Date()); },
   // 統計期間（空字串＝全部）；「今日」「近 7 天」改以期間最後一天為準
