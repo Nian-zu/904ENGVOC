@@ -2310,9 +2310,39 @@ $('duClose').onclick = () => $('duelModal').classList.add('hidden');
 let GF = {kind: 'coin', amount: 10, item: '', names: null, sure: false};
 const isStaffSeat = s => +s >= 31 && +s < 100;
 async function postJ(body){
-  const r = await fetch(SHEET_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'},
-    body: JSON.stringify(Object.assign({seat: $('seat').value, pin: $('spin').value.trim()}, body))});
-  return r.json();
+  // 以前是直接 return r.json()，完全沒有錯誤處理。Apps Script 逾時或配額用盡時會回
+  // HTML 錯誤頁、網路斷線則整個 reject，而 13 個呼叫端全都是
+  //   const j = await postJ(...); if (!j.ok) ...
+  // 所以 j 變成 undefined 時，j.ok 丟出的 TypeError 就被原封不動印到學生畫面上
+  // ——「undefined is not an object」。學生看到這種訊息完全不知道發生什麼事。
+  // 現在一律回傳 {ok:false, error:<看得懂的話>}，呼叫端的判斷照舊，不用改。
+  const KEY = 'jsErr';
+  const note = (detail) => {
+    try {
+      const a = JSON.parse(localStorage.getItem(KEY) || '[]');
+      a.push({msg: 'postJ ' + (body && body.type) + '：' + detail, at: 'postJ', t: new Date().toISOString()});
+      localStorage.setItem(KEY, JSON.stringify(a.slice(-5)));
+    } catch (e) {}
+    console.error('[postJ]', body && body.type, detail);
+  };
+  let r;
+  try {
+    r = await fetch(SHEET_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'},
+      body: JSON.stringify(Object.assign({seat: $('seat').value, pin: $('spin').value.trim()}, body))});
+  } catch (e) {
+    note('連不上：' + (e && e.message));
+    return {ok: false, error: '連不上伺服器，請確認網路後再試一次'};
+  }
+  const text = await r.text().catch(() => '');
+  if (!r.ok) { note('HTTP ' + r.status + '：' + text.slice(0, 200)); return {ok: false, error: '伺服器忙線中（' + r.status + '），請過一下再試'}; }
+  try {
+    const j = JSON.parse(text);
+    if (!j || typeof j !== 'object') { note('回傳不是物件：' + text.slice(0, 200)); return {ok: false, error: '伺服器回傳的資料不完整，請再試一次'}; }
+    return j;
+  } catch (e) {
+    note('不是 JSON：' + text.slice(0, 200));
+    return {ok: false, error: '伺服器暫時沒有正常回應，請過一下再試'};
+  }
 }
 async function checkInbox(){
   if (!PIN_OK || !SHEET_URL) return;
