@@ -679,10 +679,15 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
 // 開發者工具，重新整理之後主控台就空了，根本查不到是哪一行出事。
-// 所以把未攔截的錯誤抓下來，存進 localStorage（最多 5 筆），並在畫面底部顯示一行
-// 可以點開的細節，方便截圖回報。只記錄，不改變任何行為。
+// 所以把未攔截的錯誤抓下來，存進 localStorage（最多 5 筆）和主控台。
+//
+// 畫面上那條紅字只在網址帶 ?debug=1 時才顯示 —— 不然一個無害的既有錯誤
+// （例如語音播放失敗）會讓全班每個人螢幕底下都出現一條嚇人的紅字，
+// 比原本的問題還糟。要抓錯時才請學生開 ?debug=1 重現。
+// 只記錄，不改變任何行為。
 (function () {
   const KEY = 'jsErr';
+  const SHOW = /[?&]debug=1\b/.test(location.search);
   const save = (o) => {
     try {
       const a = JSON.parse(localStorage.getItem(KEY) || '[]');
@@ -701,17 +706,18 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     }
     bar.textContent = '⚠️ 程式出錯（點一下看細節，請截圖給老師）：' + o.msg + ' @ ' + o.at + (o.stack ? '\n' + o.stack : '');
   };
+  const report = (o) => { save(o); console.error('[jsErr]', o); if (SHOW) show(o); };
   window.addEventListener('error', function (e) {
     if (!e || !e.message) return;          // 圖片／音檔載入失敗不算
     const o = {msg: String(e.message), at: (e.filename || '').split('/').pop() + ':' + e.lineno + ':' + e.colno,
       stack: e.error && e.error.stack ? String(e.error.stack).slice(0, 600) : '', t: new Date().toISOString()};
-    save(o); show(o);
+    report(o);
   });
   window.addEventListener('unhandledrejection', function (e) {
     const r = e && e.reason;
     const o = {msg: 'Promise 未處理：' + (r && r.message ? r.message : String(r)), at: '-',
       stack: r && r.stack ? String(r.stack).slice(0, 600) : '', t: new Date().toISOString()};
-    save(o); show(o);
+    report(o);
   });
   // 在主控台印出先前存下來的錯誤，方便事後追查
   try {
