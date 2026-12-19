@@ -235,7 +235,7 @@ _AUX = {'do': '助動詞 do（現在式、原形主詞）', 'does': '助動詞 d
 def _strip_neg(o):
     """去掉否定成分，回 (去掉後的片語, 是否為否定)。"""
     s = re.sub(r"n't\b", '', o, flags=re.I)
-    s = re.sub(r'\bnot\b', '', s, flags=re.I)
+    s = re.sub(r'\b(?:not|never)\b', '', s, flags=re.I)   # never 也是否定，漏掉它「are never mixed」就標不出形式
     return ' '.join(s.split()), s != o
 
 

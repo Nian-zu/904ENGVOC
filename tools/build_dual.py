@@ -73,10 +73,16 @@ def verb_forms_from_gloss(bank):
     for k, lab in bank['gl'].items():
         if not k.startswith('v|') or k.count('|') < 2: continue
         _, w, o = k.split('|', 2)
-        # 只收單一變化形。u5／u6 陷阱題的選項是整個動詞片語（will be announced），
-        # 它的標籤「過去式被動（was/were＋p.p.：被…）」開頭就是「過去式」，會被下面
-        # 的前綴比對誤認成這個動詞的過去式形，造出 was announced 這種假形式。
-        if ' ' in o: continue
+        # 只收「這個字自己的變化形」。u5／u6 陷阱題的選項是整個動詞片語
+        # （will be announced），標籤「過去式被動（was/were＋p.p.：被…）」開頭就是
+        # 「過去式」，會被下面的前綴比對誤認成 announce 的過去式，造出假形式。
+        #
+        # 但不能用「有沒有空格」來擋：片語動詞的變化形本來就是多字
+        # （hang out → hanging out），用空格擋會把它們全部誤殺，hang out 的
+        # 誘答變化題就整組消失。變化形的字數和字尾跟原形一樣，助動詞片語會多出字，
+        # 用這兩點分辨才準。
+        ow, ww = o.split(), w.split()
+        if len(ow) != len(ww) or ow[1:] != ww[1:]: continue
         f = F.setdefault(w, {'base': w})
         if lab.startswith('第三人稱'): f['s'] = o
         elif lab.startswith('現在分詞'): f['ing'] = o

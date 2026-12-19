@@ -15,6 +15,30 @@ bank, gl, labels = B['bank'], B.get('gl', {}), B['labels']
 errs, warns = [], []
 E = errs.append
 
+_AUX = (r'(?:am|is|are|was|were|be|been|being|have|has|had|do|does|did'
+        r'|will|would|can|could|shall|should|may|might|must)')
+_AUX_NEG = re.compile(r'\b(' + _AUX + r")\s+(?:not|n't|never)\s+\1\b", re.I)
+
+
+def filled_check(q, tag):
+    """把正確答案填進底線，檢查組出來的句子本身是不是通順的英文。
+
+    複習頁和朗讀都是用 a＋o[c]＋b 組句子，所以這裡錯了學生一定看得到。
+    這個檢查以前只掛在「句子題」迴圈裡，而那個迴圈開頭就把陷阱題 continue 掉，
+    所以從來沒驗到陷阱題 —— 偏偏只有陷阱題的選項會自帶助動詞，這類錯誤全長在那裡。
+    """
+    s = str(q['a']) + str(q['o'][q['c']]) + str(q['b'])
+    # 相鄰重複：u5 答案是「to＋原形」但題幹已經有 to → refused to to lend
+    #           u6 選項含助動詞、題幹也留著助動詞   → The phone is is answered
+    m = re.search(r"\b([A-Za-z']+)\s+\1\b", s, re.I)
+    if m and m.group(1).lower() not in ('lang',):
+        E(f'{tag} 題幹加答案組起來有重複的字「{m.group(1)}」：{s.strip()}')
+    # 隔著否定詞的重複：題幹 They have not ＿＿ ／ 選項 have received
+    #                 → They have not have received（上面那條抓不到）
+    m = _AUX_NEG.search(re.sub(r'\s+', ' ', s))
+    if m:
+        E(f'{tag} 題幹加答案組起來有「{m.group(0)}」（助動詞隔著否定詞重複）：{s.strip()}')
+
 # ---- 講義題（一字多義／片語／會考文法，tools/build_extra.py 產生；答案在 answer-key-extra.json）
 EXTRA = ('sense', 'phrase', 'cap')
 KX = json.load(open(os.path.join(ROOT, 'docs', 'answer-key-extra.json'), encoding='utf-8')) \
@@ -31,6 +55,7 @@ for i, q in enumerate(bank):
     if q['k'] == 'verb':
         for o in q['o']:
             if not gl.get('v|' + q['w'] + '|' + o): E(f'{tag} 選項「{o}」缺中文解釋')
+    filled_check(q, tag)
     if i not in set(B['days'][q['d']]): E(f'{tag} 不在當天題目清單')
 
 # ---- 句子題
@@ -41,14 +66,7 @@ for i, q in enumerate(bank):
     if not 0 <= q['c'] < len(q['o']): E(f'{tag} 答案位置錯誤')
     if not q.get('z'): E(f'{tag} 缺中文翻譯')
     if '____' in q['a'] + q['b']: E(f'{tag} 題目裡多了空格')
-    # 題幹＋正確答案組起來不能有連續重複的字。兩種真實踩過的錯：
-    #   u5 把答案設成「to＋原形」，但題幹本來就有 to → refused to to lend
-    #   u6 選項本身含助動詞，題幹卻也留著助動詞   → The phone is is answered
-    # 複習頁和朗讀都是用 a＋o[c]＋b 組句子，所以這是會被學生看到的錯。
-    _s = str(q['a']) + str(q['o'][q['c']]) + str(q['b'])
-    _m = re.search(r"\b([A-Za-z']+)\s+\1\b", _s, re.I)
-    if _m and _m.group(1).lower() not in ('lang',):
-        E(f'{tag} 題幹加答案組起來有重複的字「{_m.group(1)}」：{_s.strip()}')
+    filled_check(q, tag)
     # r 在 base 區是「原題的索引」（誘答變化題），在 build_extra 產出的題目裡卻是全域 id
     # （4 萬多），拿去當索引會 IndexError。build_extra 的題目 g 一定長成 x<數字>，用這個分辨。
     if 'r' in q and not re.fullmatch(r'x\d+', str(q.get('g', ''))) and q['r'] < len(bank) \

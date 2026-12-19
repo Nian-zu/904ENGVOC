@@ -2269,16 +2269,16 @@
  },
  {
   "v": "mix",
-  "stem": "Oil and water are never ＿＿ well together.",
+  "stem": "Oil and water ＿＿ well together in a glass.",
   "o": [
-   "are mixed",
-   "are mixing",
-   "were mixed",
-   "have mixed"
+   "are never mixed",
+   "are never mixing",
+   "were never mixed",
+   "have never mixed"
   ],
   "c": 0,
   "zh": "油和水從來混不勻。",
-  "why": "油和水是「被」混的 → are＋p.p.。never 插在中間不影響。",
+  "why": "油和水是「被」混的 → are＋p.p.，never 插在 are 和過去分詞中間，不影響後面的形式。",
   "trap": "never 插在 are 和動詞之間，後面還是過去分詞。"
  },
  {
@@ -2479,16 +2479,16 @@
  },
  {
   "v": "touch",
-  "stem": "These old books are never ＿＿ by visitors.",
+  "stem": "These old books ＿＿ by visitors to the museum.",
   "o": [
-   "are touched",
-   "are touching",
-   "were touched",
-   "have touched"
+   "are never touched",
+   "are never touching",
+   "were never touched",
+   "have never touched"
   ],
   "c": 0,
   "zh": "這些舊書從來不讓參觀的人碰。",
-  "why": "書是「被」碰的（by visitors）→ are＋p.p.。never 插在中間不影響。",
+  "why": "書是「被」碰的（by visitors）→ are＋p.p.，never 插在中間不影響後面的形式。",
   "trap": "never 插在 are 和動詞之間，後面還是過去分詞。"
  },
  {
@@ -3725,16 +3725,16 @@
  },
  {
   "v": "receive",
-  "stem": "They have not ＿＿ any answer yet.",
+  "stem": "They ＿＿ any answer from the school yet.",
   "o": [
-   "have received",
-   "are receiving",
-   "were receiving",
-   "are received"
+   "have not received",
+   "are not receiving",
+   "were not receiving",
+   "are not received"
   ],
   "c": 0,
   "zh": "他們還沒收到任何回覆。",
-  "why": "yet 配 have → have＋p.p.；not 插在中間不影響。",
+  "why": "yet 配 have → have＋p.p.；not 插在 have 和過去分詞中間，不影響後面的形式。",
   "trap": "not 插在 have 和動詞之間，後面還是過去分詞。"
  },
  {
