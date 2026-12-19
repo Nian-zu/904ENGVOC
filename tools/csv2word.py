@@ -74,6 +74,7 @@ def main():
     u9 = json.load(open(u9f, encoding='utf-8')) if os.path.exists(u9f) else []
     B = json.load(open(os.path.join(ROOT, 'docs', 'bank.json'), encoding='utf-8'))
     VOCAB = {w.lower() for ws in B['words'] for w in ws}
+    CANON = {w.lower(): w for ws in B['words'] for w in ws}   # 小寫 → 單字表原本的寫法
     GL = dict(B.get('gl', {}))
     for extra in ('tb_gloss.json', 'u7_gloss.json', 'u9_gloss.json'):
         p = os.path.join(SRC, extra)
@@ -86,7 +87,11 @@ def main():
     errs, warns, out, seen = [], [], [], set()
     wc = Counter()
     for i, r in enumerate(rows, 2):
-        w = r['word'].strip().lower()
+        # 大小寫要照每日單字表，不能一律轉小寫 —— MRT 變成 mrt、Christmas 變成
+        # christmas 之後，在題庫裡就成了「另一個字」：抽題的「同一個字一份考卷只出
+        # 一次」會把兩者當兩個字，學生可能在同一份考卷看到同一個字的兩題。
+        # 9 個專有名詞共 90 題就是這樣被拆開的。
+        w = CANON.get(r['word'].strip().lower(), r['word'].strip())
         stem = r['stem'].strip()
         opts = [r[f'opt{k}'].strip() for k in range(1, 5)]
         ans = r['answer'].strip()
