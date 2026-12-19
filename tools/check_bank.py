@@ -18,6 +18,65 @@ E = errs.append
 _AUX = (r'(?:am|is|are|was|were|be|been|being|have|has|had|do|does|did'
         r'|will|would|can|could|shall|should|may|might|must)')
 _AUX_NEG = re.compile(r'\b(' + _AUX + r")\s+(?:not|n't|never)\s+\1\b", re.I)
+_HAVE_DO = {'have', 'has', 'had', 'do', 'does', 'did'}
+_NUMWORD = {'hundred', 'thousand', 'million', 'billion', 'trillion', 'dozen'}
+_IRR_PP_RAW = ('been done gone had made said seen come become run known taken given written '
+               'found told thought left felt kept heard held brought bought caught sent '
+               'spent built sold won lost met paid read put set cut let eaten drunk spoken '
+               'broken chosen driven forgotten gotten gone grown ridden risen shown sung '
+               'stolen swum worn torn beaten hidden')
+IRR_PP_SET = set(_IRR_PP_RAW.split())
+
+
+def prose_check(s, tag, E):
+    """把答案填進空格之後，整段唸一次，抓組起來才看得見的錯。
+
+    規則是照著 3,870 篇實際掃描的結果調出來的 —— 一開始用跟句子題一樣的規則，
+    掃出 30 筆全是誤判（都是正確英文），所以每一條都加了排除條件。
+    守門員誤報一多就會被當成雜訊、最後被改弱，那比沒有還糟。
+    """
+    s = re.sub(r'\s+', ' ', s)
+
+    # 1) 助動詞隔著否定詞重複：They have not have received（學生回報的錯）
+    #    但 had never had this problem 是對的 —— 前面是助動詞、後面是「擁有」的本動詞。
+    #    be 動詞和情態動詞重複一定是錯的；have／do 這兩家要看後面接的是不是動詞。
+    for m in _AUX_NEG.finditer(s):
+        aux = m.group(1).lower()
+        if aux in _HAVE_DO:
+            nxt = s[m.end():].lstrip().split(' ')[0].strip('.,!?;:"\'').lower()
+            if not (nxt.endswith(('ed', 'ing')) or nxt in IRR_PP_SET):
+                continue          # had never had a concert：後面是名詞，正確
+        E(f'{tag} 填完是「{m.group(0)}」（助動詞隔著否定詞重複）')
+
+    # 3) to 接 to
+    if re.search(r'\bto to\b', s, re.I): E(f'{tag} 填完出現「to to」')
+
+
+def seam_check(before, ans, after, tag, E):
+    """只檢查「底線接縫處」：答案的頭和前一個字、答案的尾和後一個字。
+
+    「相鄰重複的字」（refused to to lend）這條規則，套在整段手寫文章上誤報率太高 ——
+    掃過 3,870 篇克漏字，8 筆全是誤判：Busker Busker（團名）、teru teru bozu（日文）、
+    Xiao Xiao／Lei Lei（熊貓名）、Gin Gin's（店名）、The Late Late Show（節目名）、
+    thirty-seven million million（＝三十七兆）。疊字在人名、外來語、數字裡本來就合法。
+    會「組起來才出錯」的地方只有接縫，所以只看接縫，誤報就歸零。
+    """
+    bw = re.findall(r"[A-Za-z']+", str(before))
+    aw = re.findall(r"[A-Za-z']+", str(ans))
+    fw = re.findall(r"[A-Za-z']+", str(after))
+    if not aw: return
+    head, tail = str(before).rstrip(), str(after).lstrip()
+    # 兩個合法的重複，掃全庫只有這兩種：
+    #   "Mirror, mirror on the wall"（隔著逗號的呼喚句）
+    #   thirty-seven million million（＝三十七兆，數字單位疊用）
+    def ok(w, gap):
+        return ',' in gap or w.lower() in _NUMWORD
+    if bw and bw[-1].lower() == aw[0].lower() and not ok(aw[0], head[-2:]):
+        E(f'{tag} 底線前是「{bw[-1]}」，答案又是「{aw[0]}」開頭')
+    if fw and aw[-1].lower() == fw[0].lower() and not tail.startswith('-') \
+            and not ok(aw[-1], tail[:2]):
+        E(f'{tag} 答案結尾是「{aw[-1]}」，底線後又是「{fw[0]}」')
+
 
 
 def filled_check(q, tag):
@@ -27,17 +86,17 @@ def filled_check(q, tag):
     這個檢查以前只掛在「句子題」迴圈裡，而那個迴圈開頭就把陷阱題 continue 掉，
     所以從來沒驗到陷阱題 —— 偏偏只有陷阱題的選項會自帶助動詞，這類錯誤全長在那裡。
     """
-    s = str(q['a']) + str(q['o'][q['c']]) + str(q['b'])
-    # 相鄰重複：u5 答案是「to＋原形」但題幹已經有 to → refused to to lend
-    #           u6 選項含助動詞、題幹也留著助動詞   → The phone is is answered
-    m = re.search(r"\b([A-Za-z']+)\s+\1\b", s, re.I)
-    if m and m.group(1).lower() not in ('lang',):
-        E(f'{tag} 題幹加答案組起來有重複的字「{m.group(1)}」：{s.strip()}')
-    # 隔著否定詞的重複：題幹 They have not ＿＿ ／ 選項 have received
-    #                 → They have not have received（上面那條抓不到）
-    m = _AUX_NEG.search(re.sub(r'\s+', ' ', s))
-    if m:
-        E(f'{tag} 題幹加答案組起來有「{m.group(0)}」（助動詞隔著否定詞重複）：{s.strip()}')
+    _ans = q['o'][q['c']]
+    _s = str(q['a']) + str(_ans) + str(q['b'])
+    prose_check(_s, tag, E)
+    seam_check(q['a'], _ans, q['b'], tag, E)
+    # 「相鄰重複的字」只在題庫跑，不套到克漏字：題幹是短句、用字受控，掃 25,823 題
+    # 誤報 0；克漏字是手寫散文，同一條規則 8 筆全是誤判（團名、日文、數字單位疊用），
+    # 所以克漏字只驗接縫（seam_check）。
+    for _m in re.finditer(r"\b([A-Za-z']+)\s+\1\b", _s, re.I):
+        if _m.group(1).lower() in ('lang',) or _m.group(1).lower() in _NUMWORD: continue
+        if ',' in _m.group(0): continue
+        E(f'{tag} 題幹加答案組起來有重複的字「{_m.group(1)}」：{_s.strip()}')
 
 # ---- 講義題（一字多義／片語／會考文法，tools/build_extra.py 產生；答案在 answer-key-extra.json）
 EXTRA = ('sense', 'phrase', 'cap')
@@ -162,6 +221,14 @@ for unit in sorted(units, key=lambda u: -int(u[1:])):
             if not b.get('why'): E(f'{tag} 第 {k} 格缺詳解')
             if b['id'] >= len(K) or K[b['id']][0] != b['c'] or K[b['id']][1] != ans: E(f'{tag} 第 {k} 格答案檔不一致')
             if not all(known(w) for w in ans.split()): warns.append(f'{tag} 第 {k} 格答案「{ans}」不在單字表')
+        prose_check(full, tag, E)
+        for _k, _b in enumerate(bl, 1):
+            _mk = '{%d}' % _k
+            _i = p['text'].find(_mk)
+            if _i < 0: continue
+            seam_check(p['text'][max(0, _i - 60):_i],
+                       _b['o'][_b['c']] if 0 <= _b['c'] < len(_b['o']) else '',
+                       p['text'][_i + len(_mk):][:60], f'{tag} 第 {_k} 格', E)
         n = len(re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?", full))
         if n > 250: E(f'{tag} 全文 {n} 字，超過 250 字')
         if len(p['gloss']) > 5: E(f'{tag} 生字解釋 {len(p["gloss"])} 個，超過 5 個')
