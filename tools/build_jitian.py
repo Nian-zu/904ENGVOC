@@ -145,6 +145,7 @@ def main():
     byw = {}
     for x in W: byw.setdefault(x['w'].lower(), x)
     nsent = 0
+    seen_s = {}      # (單元, 單字) → 已經讀到第幾句
     for line in open(os.path.join(ROOT, 'tools', 'jitian', 'sentences.txt'), encoding='utf-8'):
         line = line.rstrip('\n')
         if not line.strip() or line.startswith('#'): continue
@@ -160,7 +161,13 @@ def main():
             assert f.lower() != ans.lower(), line
             opts.append((f, base))
         assert len(opts) == 4, line
-        sid = f"jt|{x['u']}|{x['n']}|{x['w']}|s"
+        # 一個字可以有好幾句例句，所以題號要帶序號。第一句沿用舊的 sid（不帶序號），
+        # 已經編過的題號才不會變動、歷史成績才算得對；第二句之後才加 -2、-3…
+        # 原本 sid 不帶序號，同一個字的第二句會拿到同一個題號，答案檔只記得其中一句，
+        # 另一句就會算錯 —— 委外補例句之前一定要先修這裡。
+        seen_s[(x['u'], x['w'])] = seen_s.get((x['u'], x['w']), 0) + 1
+        nth = seen_s[(x['u'], x['w'])]
+        sid = f"jt|{x['u']}|{x['n']}|{x['w']}|s" + ('' if nth == 1 else f'-{nth}')
         if sid not in ids:
             ids[sid] = nxt; nxt += 1
         i = ids[sid]
