@@ -142,8 +142,19 @@ def main():
             items.append(q)
             key[str(i)] = [c, x['w'], 'U%d' % x['u']]
     # ---------- 例句選擇題（j = 's'）：tools/jitian/sentences.txt，句子與誘答人工編寫 ----------
+    # 誘答可以用的字：SR3 的 775 字，加上 SR2（如果 tools/jitian/rs2.json 存在）。
+    # 老師的指示是「SR2 當題幹或選項」—— 所以 SR2 只當誘答和句子裡的字，
+    # 不會變成被考的答案（答案一定是 SR3 的字，由上面 (單元, 單字) 的比對保證）。
+    # 加 SR2 是為了把誘答池從 775 字擴大：同詞性、意思不重疊的誘答最難找，
+    # 池子大一倍，出題品質才拉得起來。
     byw = {}
-    for x in W: byw.setdefault(x['w'].lower(), x)
+    for x in W: byw.setdefault(x['w'].lower(), x)      # SR3 優先
+    rs2p = os.path.join(ROOT, 'tools', 'jitian', 'rs2.json')
+    n2 = 0
+    if os.path.exists(rs2p):
+        for x in json.load(open(rs2p, encoding='utf-8'))['words']:
+            if byw.setdefault(x['w'].lower(), x) is x: n2 += 1
+        print('誘答池：SR3 %d 字 ＋ SR2 %d 字（SR2 只當誘答，不當答案）' % (len(W), n2))
     nsent = 0
     seen_s = {}      # (單元, 單字) → 已經讀到第幾句
     for line in open(os.path.join(ROOT, 'tools', 'jitian', 'sentences.txt'), encoding='utf-8'):
