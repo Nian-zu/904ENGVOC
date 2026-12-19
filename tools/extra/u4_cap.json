@@ -1042,5 +1042,101 @@
    "turn back"
   ],
   "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Steve was ＿＿ late for school this morning; the bell rang right after he walked into the classroom.",
+  "o": [
+   "almost",
+   "already",
+   "really",
+   "seldom"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "You're really ＿＿ to go swimming in the lake on a cold winter day. Don't you feel cold?",
+  "o": [
+   "crazy",
+   "smart",
+   "sweet",
+   "weak"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "109",
+  "stem": "Mozart ＿＿ his first music when he was only six years old.",
+  "o": [
+   "is writing",
+   "has written",
+   "will write",
+   "wrote"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "I ＿＿ a bath when someone turned off the light. I was scared and shouted for help.",
+  "o": [
+   "was taking",
+   "took",
+   "am taking",
+   "had taken"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "被動式",
+  "tag": "會考",
+  "stem": "The cellphones that ＿＿ in that country are good but expensive.",
+  "o": [
+   "make",
+   "are making",
+   "have made",
+   "are made"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "James: Do you see the street vendor over there? Philip: Which one? James: The one ＿＿ is wearing a hat.",
+  "o": [
+   "it",
+   "he",
+   "who",
+   "which"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "This pencil is too short. Please give me a ＿＿ one.",
+  "o": [
+   "lighter",
+   "longer",
+   "smaller",
+   "taller"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I live ＿＿ my office, so I walk to work every morning.",
+  "o": [
+   "along",
+   "between",
+   "near",
+   "out of"
+  ],
+  "c": 2
  }
 ]

@@ -980,7 +980,17 @@ function moreHTML(q){
   const base = GL[w];
   return `<span class="more">📚 <b>${esc(w)}</b> 還有這些意思：${esc(M[w])}${base ? `<small>課本：${esc(base)}</small>` : ''}</span>`;
 }
-const capTag = t => { const m = String(t || '').match(/^(\d+)(-補)?-(\d+)$/); return m ? `${m[1]} 年${m[2] ? '補考' : '會考'}第 ${m[3]} 題` : ''; };
+const capTag = t => {
+  // 出處標籤有三種：113-20（年份＋題號）、109（只知道年份，文件沒給題號）、
+  // 基測／會考（歷屆彙編，連年份都沒標）。對不上就回空字串，不會印出 undefined。
+  const s = String(t || '');
+  let m = s.match(/^(\d+)(-補)?-(\d+)$/);
+  if (m) return `${m[1]} 年${m[2] ? '補考' : '會考'}第 ${m[3]} 題`;
+  m = s.match(/^(\d+)$/);
+  if (m) return `${m[1]} 年${+m[1] <= 102 ? '基測' : '會考'}`;
+  if (s === '基測' || s === '會考') return '歷屆' + s;
+  return '';
+};
 // 同一個字（片語）在講義裡的所有意思
 let SENSES = null;
 function sensesOf(q){
@@ -1102,7 +1112,7 @@ function show(){
   $('qAsk').textContent = q.k === 'sense' ? `句中畫線的「${q.m}」是什麼意思？` : q.k === 'phrase' ? '句中畫線的片語是什麼意思？' : '＿＿＿ 處適合填入何者？';
   $('qText').className = 'sentence';
   $('qDay').textContent = lab(q.d);
-  $('qKind').textContent = KIND_ZH[q.k] + (q.k === 'cap' ? '・' + capTag(q.t) : '') + (session_days.has(q.d) ? '' : '・複習');
+  $('qKind').textContent = KIND_ZH[q.k] + (q.k === 'cap' && capTag(q.t) ? '・' + capTag(q.t) : '') + (session_days.has(q.d) ? '' : '・複習');
   $('qProg').textContent = progText(s);
   if (!s.surv) $('qBar').style.width = (s.i / s.items.length * 100) + '%';
   $('qText').innerHTML = qHTML(q);
