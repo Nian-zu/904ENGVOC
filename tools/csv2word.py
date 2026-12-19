@@ -27,6 +27,27 @@ import csv, json, os, re, sys
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from inflect import forms
+
+
+def is_form_of(ans, w):
+    """ans 是不是 w 的變化形。
+
+    以前這裡是自己寫的前綴比對（取前幾個字母相同就算），結果把一整批正確的
+    不規則變化全擋掉：blew／broke／caught／mice／teeth，連規則的 y→ied
+    （cried、tried、fried）都過不了。變化形的判斷只有 tools/inflect.py 這一份
+    權威實作，不要在這裡重寫第二份。
+    forms() 會多產一些不存在的拼法（blowd、mouseing），對這個檢查無所謂 ——
+    寧可放過一個怪答案，也不要擋掉一整批正確的題目。
+    """
+    a, b = ans.lower().strip(), w.lower().strip()
+    if a == b or a in forms(b): return True
+    # 片語動詞只變化第一個字：hang out → hung out、give up → gave up
+    aw, bw = a.split(), b.split()
+    if len(aw) == len(bw) > 1 and aw[1:] == bw[1:] and aw[0] in forms(bw[0]):
+        return True
+    return False
 SRC = os.path.join(ROOT, 'tools', 'extra')
 COLS = ['word', 'stem', 'opt1', 'opt2', 'opt3', 'opt4', 'answer', 'zh']
 STOP = {'a', 'an', 'the', 'and', 'or', 'but', 'is', 'are', 'was', 'were', 'be', 'been',
@@ -88,9 +109,7 @@ def main():
             errs.append(f'{tag} 選項 {nogl} 在單字中文對照表裡查不到，'
                         f'學生會看到沒有中文的選項。請先加進 tools/extra/tb_gloss.json')
         # 答案必須是 word 本身或它的變化形，不然這題掛錯單字
-        al, wl = ans.lower(), w.lower()
-        if not (al == wl or al.startswith(wl[:max(3, len(wl) - 2)])
-                or wl.startswith(al[:max(3, len(al) - 2)])):
+        if not is_form_of(ans, w):
             errs.append(f'{tag} answer「{ans}」看起來不是「{w}」的形式，這題會掛在錯的單字下')
         if re.search(r'[A-Za-z]', zh):
             errs.append(f'{tag} zh 裡有英文字母（zh 是整句中文翻譯，學生看得到）')
