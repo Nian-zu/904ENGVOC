@@ -15,12 +15,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 
 HEAD = '''# {name}克漏字　外包規格（{tag}{u}：{title}）
 
-**交付物：一個 CSV 檔，檔名 `{tag}{u}.csv`。** 不要回傳 .txt、JSON，也不要動 repo 裡任何檔案。
+**交付物：一個 CSV 檔，檔名 `{tag}{u}.csv`，共 {np} 篇。** 不要回傳 .txt、JSON，也不要動 repo 裡任何檔案。
 
 ## 一、任務
 
-{tag}{u} = **30 篇**英文克漏字短文，給台灣國中生（2009–2011 年出生）讀。
-每篇 5 個空格，共 150 格。
+{tag}{u} = **{np} 篇**英文克漏字短文，給台灣國中生（2009–2011 年出生）讀。
+每篇 5 個空格，共 {nb} 格。
 
 ## 二、單字範圍（和日曆版克漏字的唯一差別）
 
@@ -29,7 +29,7 @@ HEAD = '''# {name}克漏字　外包規格（{tag}{u}：{title}）
 - **每格的正確答案只能用「本回單字」，或國中基本 1200 字裡的字。**
 - **每篇 5 個空格裡，至少 3 格的答案必須是「本回單字」。**
 - 答案可以是變化形（-s／-es／-ed／-ing／複數／比較級）。
-- 30 篇 × 至少 3 格 ＝ 90 個名額分給 {nw} 個字，平均每個字會用到 {per} 次左右，
+- {np} 篇 × 至少 3 格 ＝ {nown} 個名額分給 {nw} 個字，平均每個字會用到 {per} 次左右，
   所以**要刻意分散**，不要前幾個字用光名額、後面的字一次都沒出現。
 
 ## 三、每一篇的硬性規則（驗證程式會擋）
@@ -46,19 +46,19 @@ HEAD = '''# {name}克漏字　外包規格（{tag}{u}：{title}）
 7. 美式拼法（meter、centimeter、color），不要英式（metre、colour）。
 8. 標題用中文，**同一檔內不可重複，也不要和既有的 3,870 篇重複**。
 9. **空格位置要打散**：不可以每一篇都把同一個字放在第 1 格或第 5 格。
-   同一個位置上、答案是同一個單字的篇數不得超過 21 篇（超過 18 篇會收到提醒）。
+   同一個位置上、答案是同一個單字的篇數不得超過 {cap} 篇（超過 {warn} 篇會收到提醒）。
 10. 誘答要用「同詞性、意思相近、但搭配不對」的字。
     `[[pleased|angry|bored|hungry]]` 這種一眼就排除的，整檔用太多次題目就沒有難度。
 
-## 四、題材配額（剛好 30 篇）
+## 四、題材配額（剛好 {np} 篇）
 
 | 題材 | 篇數 | 說明 |
 |---|---|---|
-| 時事 | 6 | 真實、可查證的近年新聞或數據，**每篇至少附 2 個來源網址**，兩個來源最好不同網站 |
-| 校園與家庭 | 8 | 台灣國中生的日常 |
-| 科普與自然 | 6 | 動物、天文、環境 |
-| 人物與故事 | 5 | 真實人物或寓言 |
-| 文化與節慶 | 5 | 台灣或各國 |
+| 時事 | {q1} | 真實、可查證的近年新聞或數據，**每篇至少附 2 個來源網址**，兩個來源最好不同網站 |
+| 校園與家庭 | {q2} | 台灣國中生的日常 |
+| 科普與自然 | {q3} | 動物、天文、環境 |
+| 人物與故事 | {q4} | 真實人物或寓言 |
+| 文化與節慶 | {q5} | 台灣或各國 |
 
 時事類如果找不到可查證的來源，**寧可改成別的題材也不要編造數據**。
 
@@ -78,7 +78,7 @@ title,text,why1,why2,why3,why4,why5,gl1,gl2,gl3,gl4,gl5,zh,src1,src2
 '''
 
 
-def main(kind, units=None):
+def main(kind, units=None, np=50):
     if kind == 'jt':
         src = json.load(open(os.path.join(ROOT, 'tools', 'jitian', 'rs3.json'), encoding='utf-8'))
         by = collections.defaultdict(list)
@@ -96,18 +96,36 @@ def main(kind, units=None):
 
     out = os.path.join(ROOT, 'tools', 'spec')
     os.makedirs(out, exist_ok=True)
+    np_want = np
     for u in (units or sorted(by)):
         ws = by[int(u)]
         lines = ['- **%s**　%s　%s' % (w['w'], w['p'], w['zh']) for w in sorted(ws, key=lambda x: x['w'].lower())]
+        # 已經交過的篇數要扣掉，不然會叫對方重做。標題也要列出來避開。
+        done = []
+        tp = os.path.join(ROOT, 'tools', 'cloze', '%s%s.txt' % (tag, u))
+        if os.path.exists(tp):
+            done = [l[3:].strip() for l in open(tp, encoding='utf-8') if l.startswith('## ')]
+        np = max(0, np_want - len(done))
+        if np == 0:
+            print('%s%s 已經有 %d 篇，不用再出' % (tag2, u, len(done))); continue
+        extra = ('\n\n> **這個單元已經有 %d 篇了，這次只要再寫 %d 篇。**\n> 以下標題已經用過，不可以重複：\n> %s\n'
+                 % (len(done), np, '、'.join(done))) if done else ''
+        nown = np * 3
         doc = HEAD.format(name=name, tag=tag, tag2=tag2, u=u, title=titles.get(str(u), ''),
-                          nw=len(ws), per=max(1, round(90 / max(1, len(ws)))),
-                          words='\n'.join(lines))
+                          nw=len(ws), np=np, nb=np * 5, nown=nown,
+                          per=max(1, round(nown / max(1, len(ws)))),
+                          cap=max(3, round(np * 0.7)), warn=max(3, round(np * 0.6)),
+                          q1=round(np * .2), q2=round(np * .27), q3=round(np * .2),
+                          q4=round(np * .165), q5=np - round(np * .2) - round(np * .27)
+                                                  - round(np * .2) - round(np * .165),
+                          words='\n'.join(lines)) + extra
         fn = 'cloze_%s%s.md' % (tag.lower(), u)
         open(os.path.join(out, fn), 'w', encoding='utf-8').write(doc)
-        print('%s：%s%s「%s」%d 個字，%.1f KB'
-              % (fn, tag2, u, titles.get(str(u), ''), len(ws), len(doc.encode()) / 1024))
+        print('%s：%s%s %d 個字 → %d 篇，%.1f KB'
+              % (fn, tag2, u, len(ws), np, len(doc.encode()) / 1024))
 
 
 if __name__ == '__main__':
-    k = sys.argv[1]
-    main(k, sys.argv[2:] or None)
+    a = [x for x in sys.argv[1:] if not x.startswith('--')]
+    n = int(next((x.split('=')[1] for x in sys.argv if x.startswith('--n=')), 50))
+    main(a[0], a[1:] or None, n)
