@@ -17,7 +17,7 @@
 題號：從 50000 開始，記在 tools/jitian_ids.json，已編過的永不改變。
 輸出：docs/jitian.json（題目）、docs/answer-key-jt.json（{題號: [答案位置, 字, 'U12']}，給 Apps Script 重新計分）。
 """
-import json, os, re, random
+import json, os, re, random, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'tools', 'jitian', 'rs3.json')
@@ -193,6 +193,45 @@ def main():
         items.append(q); nsent += 1
         key[str(i)] = [c, x['w'], 'U%d' % x['u']]
     print('例句選擇題', nsent, '題')
+
+    # ---------- 單字＋文法題（j = 'g'）：tools/jitian/grammar.txt ----------
+    # 和例句題的差別：四個選項全部是「同一個字」的不同形式，考文法不考字義。
+    # 所以選項旁邊不能標字義（四個都一樣），要標「這是哪一個形式」——
+    # 標籤由 gram_label() 依詞性推導，標不出來就留空白，絕不標錯誤導學生。
+    # 檔案裡的「文法點」是這一題要教的觀念（在這個句子裡的用法，例如「被動語態」），
+    # 和選項標籤的「形式名稱」（例如「過去分詞」）是互補的兩件事，不要混為一談。
+    gp_path = os.path.join(ROOT, 'tools', 'jitian', 'grammar.txt')
+    ngram = 0
+    if os.path.exists(gp_path):
+        sys.path.insert(0, os.path.join(ROOT, 'tools', 'jitian'))
+        from gram_label import gram_label
+        seen_g = {}
+        for line in open(gp_path, encoding='utf-8'):
+            line = line.rstrip('\n')
+            if not line.strip() or line.lstrip().startswith('#'): continue
+            u, w, sent, ans, ds, zh, gp = line.split('|')
+            x = next((y for y in W if y['u'] == int(u) and y['w'] == w), None)
+            assert x, ('找不到單字', u, w)
+            assert sent.count('___') == 1, sent
+            opts = [ans] + [d.strip().partition('=')[0] for d in ds.split(',')]
+            assert len(opts) == 4, line
+            assert len({o.lower() for o in opts}) == 4, ('選項重複', line)
+            seen_g[(x['u'], x['w'])] = seen_g.get((x['u'], x['w']), 0) + 1
+            nth = seen_g[(x['u'], x['w'])]
+            sid = f"jt|{x['u']}|{x['n']}|{x['w']}|g" + ('' if nth == 1 else f'-{nth}')
+            if sid not in ids:
+                ids[sid] = nxt; nxt += 1
+            i = ids[sid]
+            order = list(range(4)); random.Random(sid).shuffle(order)
+            o = [opts[k] for k in order]
+            c = order.index(0)
+            a_, b_ = sent.split('___')
+            q = {'k': 'jt', 'j': 'g', 'u': x['u'], 'w': x['w'], 'p': x['p'], 'zh': x['zh'],
+                 'r': i, 'g': f"jt{x['u']}-{x['n']}", 'a': a_, 'b': b_, 'z': zh, 'c': c,
+                 'o': o, 'oz': [gram_label(x['w'], x['p'], f) for f in o], 'gp': gp.strip()}
+            items.append(q); ngram += 1
+            key[str(i)] = [c, x['w'], 'U%d' % x['u']]
+        print('單字＋文法題', ngram, '題')
     json.dump({'book': src['book'], 'units': src['units'], 'items': items}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(key, open(KEY, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(ids, open(IDS, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)

@@ -335,3 +335,4 @@ occur|occurs|occurred
 refer|refers|referred
 admit|admits|admitted
 regret|regrets|regretted
+rebuild|rebuilds|rebuilt

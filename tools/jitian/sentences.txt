@@ -778,3 +778,701 @@
 50|painting|The Mona Lisa is a famous ___ by Leonardo da Vinci.|painting|index,army,pole|《蒙娜麗莎》是達文西的名畫。
 50|army|He joined the ___ and became a soldier.|army|pole,index,cave|他加入軍隊成為一名士兵。
 50|pole|The flag hung from a tall ___.|pole|army,index,cave|旗子掛在一根高高的竿子上。
+36|age|My grandpa started working on the farm at the ___ of fourteen.|age|needle,helmet,chin|我爺爺十四歲就開始在農場工作了。
+36|age|We live in the computer ___, so almost everyone uses the Internet.|age|needle,helmet,chin|我們活在電腦時代，所以幾乎每個人都會上網。
+36|age|Children of all ___ can join the summer camp this year.|ages|needles=needle,helmets=helmet,chins=chin|今年各個年齡層的孩子都可以參加夏令營。
+36|war|Many people lost their homes and families during the ___.|war|needle,helmet,chin|戰爭期間，很多人失去了家園和家人。
+36|war|The two countries were at ___ for more than ten years.|war|dung,awe,grammar|這兩個國家打了十多年的仗。
+36|war|My great-grandfather fought in the ___ when he was young.|war|needle,helmet,chin|我曾祖父年輕時打過仗。
+36|shock|The news of the earthquake ___ everyone in the country.|shocked|mended=mend,married=marry,retired=retire|地震的消息震驚了全國的人。
+36|shock|It may ___ you, but I've never eaten a hamburger.|shock|mend,marry,retire|說了你可能會嚇一跳，但我從來沒吃過漢堡。
+36|shock|Hearing that my best friend was moving away was a big ___.|shock|needle,helmet,chin|聽到我最好的朋友要搬走，讓我大受打擊。
+36|halfway|We stopped for lunch ___ to Kenting at a small town.|halfway|upstairs,altogether,furthermore|我們在去墾丁的半路上，在一個小鎮停下來吃午餐。
+36|halfway|I fell asleep ___ through the boring movie.|halfway|altogether,furthermore,rarely|那部無聊的電影我看到一半就睡著了。
+36|halfway|The runners turned around when they were ___ up the hill.|halfway|altogether,furthermore,rarely|跑者們跑到半山腰時就折返了。
+36|century|This old temple was built in the 18th ___.|century|needle,helmet,chin|這座古廟建於十八世紀。
+36|century|A ___ is a period of one hundred years.|century|needle,helmet,chin|一世紀是一百年的時間。
+36|century|Life in Taiwan has changed a lot over the last ___.|century|needle,helmet,chin|台灣的生活在過去一百年間改變了很多。
+36|peaceful|After the war, the country slowly became ___ again.|peaceful|oval,sour,vertical|戰爭結束後，這個國家慢慢又恢復了和平。
+36|peaceful|The lake is quiet and ___ in the early morning.|peaceful|oval,sour,vertical|清晨的湖面安靜又平和。
+36|peaceful|The people wanted a ___ way to solve the problem.|peaceful|oval,sour,pregnant|人民希望用和平的方式解決問題。
+36|bloody|It was one of the most ___ wars in history.|bloody|oval,sour,vertical|那是歷史上最血腥的戰爭之一。
+36|bloody|He had a ___ nose after he fell off his bike.|bloody|sour,pregnant,glutinous|他從腳踏車上摔下來後流了鼻血。
+36|bloody|The movie was too ___ for young children to watch.|bloody|oval,sour,glutinous|那部電影太血腥了，不適合小孩子看。
+36|civil war|The American ___ lasted from 1861 to 1865.|Civil War|needle,helmet,chin|美國內戰從一八六一年持續到一八六五年。
+36|civil war|During the ___, people in the same country fought each other.|civil war|needle,helmet,chin|內戰期間，同一個國家的人互相打仗。
+36|civil war|Many families were broken apart by the long ___.|civil war|needle,helmet,chin|很多家庭因為漫長的內戰而分離。
+36|timeline|Our history book has a ___ of important events.|timeline|needle,helmet,chin|我們的歷史課本有一張重要事件的時間軸。
+36|timeline|We made a ___ of our class's year for the yearbook.|timeline|needle,helmet,chin|我們為畢業紀念冊做了一張班上這一年的時間軸。
+36|timeline|Look at the ___ to see when each war started.|timeline|needle,helmet,chin|看看時間軸就知道每場戰爭是什麼時候開始的。
+36|event|The school sports day is the biggest ___ of the year.|event|needle,helmet,chin|學校運動會是一年中最大的活動。
+36|event|The swimming ___ will start at ten o'clock.|event|needle,helmet,chin|游泳項目將在十點開始。
+36|event|We studied the major ___ of Taiwan's history.|events|needles=needle,helmets=helmet,chins=chin|我們研讀了台灣歷史上的重大事件。
+36|major|Traffic is a ___ problem in big cities.|major|oval,sour,vertical|交通是大城市的主要問題。
+36|major|The typhoon caused ___ damage to the farms.|major|oval,sour,vertical|颱風對農場造成重大損害。
+36|major|There are three ___ rivers in this area.|major|oval,sour,pregnant|這個地區有三條主要河流。
+36|modern|Taipei is a ___ city with tall buildings and fast trains.|modern|oval,sour,pregnant|台北是一座有高樓和快速列車的現代化城市。
+36|modern|___ phones can do almost anything you need.|Modern|Sour=sour,Pregnant=pregnant,Glutinous=glutinous|現代的手機幾乎可以做到你需要的任何事。
+36|modern|The old house has a ___ kitchen inside.|modern|sour,pregnant,glutinous|那棟老房子裡面有一間現代化的廚房。
+36|last|The terrible war ___ for seven long years in that country.|lasted|inhaled=inhale,polluted=pollute,flushed=flush|那場可怕的戰爭在那個國家持續了漫長的七年。
+36|last|Do you know how long the movie will ___ tonight?|last|inhale,pollute,flush|你知道今晚的電影會演多久嗎？
+36|last|These new batteries ___ much longer than the old ones.|last|inhale,pollute,flush|這些新電池比舊的耐用多了。
+36|continue|Please ___ reading quietly at your desk after the short break.|continue|mend,marry,retire|短暫休息過後，請在座位上繼續安靜閱讀。
+36|continue|The heavy rain ___ all night, so the river rose.|continued|mended=mend,married=marry,retired=retire|大雨下了一整夜，所以河水上漲了。
+36|continue|If you ___ to work hard, you'll get better.|continue|mend,marry,retire|如果你繼續努力，就會越來越好。
+36|invasion|The country was ready to fight against any ___.|invasion|needle,helmet,chin|這個國家準備好抵抗任何入侵。
+36|invasion|The ___ started early in the morning when the army crossed the river.|invasion|needle,helmet,chin|入侵行動在清晨軍隊渡河時展開。
+36|invasion|Many people left their homes after the ___.|invasion|needle,helmet,chin|入侵發生後，許多人離開了家園。
+37|insect|Ants, bees, and beetles are all different kinds of ___.|insects|needles=needle,helmets=helmet,chins=chin|螞蟻、蜜蜂和甲蟲都是不同種類的昆蟲。
+37|insect|An ___ has six legs and a body with three parts.|insect|oak,onion,oven|昆蟲有六隻腳，身體分成三個部分。
+37|insect|Some ___ like mosquitoes can carry diseases to people.|insects|needles=needle,helmets=helmet,chins=chin|有些昆蟲像蚊子會把疾病傳給人類。
+37|everywhere|There were people ___ at the night market.|everywhere|altogether,furthermore,therefore|夜市裡到處都是人。
+37|everywhere|My little brother follows me ___ I go.|everywhere|altogether,furthermore,therefore|我弟弟我走到哪裡就跟到哪裡。
+37|flowerpot|Mom planted some herbs in a small ___.|flowerpot|needle,helmet,chin|媽媽在一個小花盆裡種了一些香草。
+37|flowerpot|The cat knocked the ___ off the window.|flowerpot|needle,chin,tongue|貓把花盆從窗台上撞了下去。
+37|flowerpot|Some insects were living under the ___ in our garden.|flowerpot|needle,chin,tongue|有些昆蟲住在我們花園的花盆底下。
+37|garbage|Please take out the ___ before you go to bed.|garbage|oxygen,awe,grammar|睡覺前請把垃圾拿出去倒。
+37|garbage|Don't throw ___ on the street; use the trash can.|garbage|oxygen,awe,grammar|不要把垃圾丟在街上，要丟進垃圾桶。
+37|garbage|The ___ truck comes to our street every evening.|garbage|oxygen,awe,grammar|垃圾車每天傍晚都會來我們這條街。
+37|successful|Our school fair was very ___; we raised a lot of money.|successful|oval,sour,vertical|我們的園遊會非常成功，募到了很多錢。
+37|successful|She became a ___ writer after years of hard work.|successful|oval,sour,pregnant|經過多年的努力，她成了一位成功的作家。
+37|successful|The ___ businessman gave money to the school.|successful|oval,sour,pregnant|那位成功的商人捐錢給學校。
+37|energy|Kids have so much ___ that they can play all day.|energy|dung,awe,grammar|孩子們精力充沛，可以玩一整天。
+37|energy|Solar ___ comes from the sun and is clean.|energy|dung,awe,grammar|太陽能來自太陽，而且很乾淨。
+37|energy|I don't have the ___ to cook tonight; I'm too tired.|energy|dung,awe,grammar|我今晚沒力氣煮飯，太累了。
+37|danger|Some insects are a ___ to farmers' crops.|danger|needle,helmet,chin|有些昆蟲對農夫的作物是一種威脅。
+37|danger|The hikers were in ___ when the storm came.|danger|dung,awe,grammar|暴風雨來時，登山客們陷入了危險。
+37|danger|Many animals are in ___ of disappearing forever.|danger|dung,awe,grammar|許多動物面臨永遠消失的危險。
+37|skeleton|The adult human ___ is made up of 206 bones.|skeleton|needle,helmet,wrapper|成人的骨骼是由兩百零六塊骨頭組成的。
+37|skeleton|We saw a huge dinosaur ___ at the museum.|skeleton|needle,wrapper,oven|我們在博物館看到一具巨大的恐龍骨架。
+37|skeleton|Insects don't have a ___ inside their bodies.|skeleton|needle,wrapper,oven|昆蟲的身體裡沒有骨骼。
+37|protect|Wear a helmet to ___ your head when you ride a bike.|protect|mend,marry,retire|騎腳踏車時要戴安全帽保護頭部。
+37|protect|Mother birds always try hard to ___ their eggs from danger.|protect|mend,marry,retire|鳥媽媽總是努力保護牠們的蛋免於危險。
+37|protect|The police work hard to ___ people in the city.|protect|mend,marry,retire|警察努力保護市民的安全。
+37|advantage|One ___ of living in the city is good public transport.|advantage|needle,helmet,chin|住在城市的一個好處是大眾運輸很方便。
+37|advantage|Being tall is a big ___ when you play basketball.|advantage|needle,helmet,chin|打籃球時，長得高是一大優勢。
+37|advantage|What are the ___ of learning a second language?|advantages|needles=needle,helmets=helmet,chins=chin|學第二外語有什麼好處？
+37|no wonder|You didn't sleep last night? ___ you're so tired!|No wonder|For sale=for sale,In short=in short,Due to=due to|你昨晚沒睡？難怪你這麼累！
+37|no wonder|It's raining hard. ___ the bus is late.|No wonder|For sale=for sale,In short=in short,Due to=due to|雨下得好大，難怪公車遲到了。
+37|no wonder|He practices every day, so it's ___ he plays so well.|no wonder|for sale,in short,due to|他每天都練習，難怪他打得這麼好。
+37|content|Look at the table of ___ to find the chapter on insects.|contents|needles=needle,helmets=helmet,chins=chin|看看目錄，找到關於昆蟲的那一章。
+37|content|The ___ page shows all the chapters in the book.|contents|chins=chin,tongues=tongue,ovens=oven|目錄頁列出了書中所有的章節。
+37|content|Please check the ___ before you buy the book.|contents|needles=needle,helmets=helmet,chins=chin|買書之前請先看一下目錄。
+37|chapter|Please read ___ three of the book for homework.|chapter|needle,helmet,chin|回家作業請讀這本書的第三章。
+37|chapter|Each ___ of this book is about a different animal.|chapter|needle,helmet,chin|這本書的每一章都在介紹不同的動物。
+37|chapter|I can't wait to read the last ___ of the story.|chapter|needle,helmet,chin|我等不及要讀這個故事的最後一章了。
+37|introduction|The ___ of the book explains what it is about.|introduction|needle,helmet,chin|這本書的引言說明了它的內容。
+37|introduction|After a short ___, the speaker started her talk.|introduction|needle,helmet,chin|簡短的開場介紹後，講者開始了她的演講。
+37|introduction|Write a short ___ for your essay before you start the main part.|introduction|needle,helmet,chin|在開始寫主體之前，先為你的作文寫一段簡短的引言。
+37|social|Many teenagers spend hours on ___ media every day.|social|oval,sour,vertical|很多青少年每天花好幾個小時在社群媒體上。
+37|social|Humans are ___ animals who like to live in groups.|social|oval,sour,vertical|人類是喜歡群居的社會性動物。
+37|social|Bees and ants are ___ insects that work together.|social|oval,sour,pregnant|蜜蜂和螞蟻是會合作的群居昆蟲。
+37|disappear|The sun slowly ___ behind the dark clouds in the afternoon.|disappeared|mended=mend,married=marry,retired=retire|下午太陽慢慢躲到烏雲後面不見了。
+37|disappear|Many kinds of animals may ___ forever if we don't help.|disappear|mend,marry,retire|如果我們不幫忙，許多種動物可能會永遠消失。
+37|disappear|My socks always ___ in the washing machine.|disappear|mend,marry,retire|我的襪子總是在洗衣機裡不見。
+38|fold|Please ___ your clothes and put them in the closet.|fold|inhale,pollute,flush|請把你的衣服摺好放進衣櫥。
+38|fold|She ___ the paper into a beautiful crane.|folded|inhaled=inhale,polluted=pollute,flushed=flush|她把紙摺成一隻漂亮的紙鶴。
+38|fold|Can you teach me how to ___ a paper airplane?|fold|inhale,pollute,flush|你可以教我怎麼摺紙飛機嗎？
+38|explain|Can you ___ this math problem to me again?|explain|mend,marry,retire|你可以再跟我解釋一次這道數學題嗎？
+38|explain|The teacher ___ the rules of the game.|explained|mended=mend,married=marry,retired=retire|老師解釋了遊戲規則。
+38|explain|Please ___ why you were late this morning.|explain|mend,marry,retire|請解釋一下你今天早上為什麼遲到。
+38|patience|Folding paper cranes takes a lot of ___.|patience|dung,oxygen,mud|摺紙鶴需要很大的耐心。
+38|patience|Teachers need ___ when working with young kids.|patience|dung,oxygen,mud|老師教小孩子時需要耐心。
+38|patience|I'm losing my ___ with this slow computer.|patience|dung,oxygen,mud|這台慢吞吞的電腦快讓我失去耐心了。
+38|basic|You need to learn the ___ rules before playing.|basic|oval,sour,vertical|玩之前你必須先學會基本規則。
+38|basic|Food and water are ___ needs for everyone.|basic|oval,sour,vertical|食物和水是每個人的基本需求。
+38|basic|This summer class teaches ___ English for young beginners.|basic|oval,sour,pregnant|這個暑期班教年幼初學者基礎英文。
+38|design|I love the ___ of your new dress.|design|needle,helmet,chin|我很喜歡你新洋裝的設計。
+38|design|The ___ of this building is very modern.|design|needle,helmet,chin|這棟建築物的設計非常現代。
+38|design|She wants to ___ clothes when she grows up.|design|marry,retire,inhale|她長大後想設計衣服。
+38|crane|In Japan, the ___ is a symbol of long life.|crane|needle,helmet,chin|在日本，鶴是長壽的象徵。
+38|crane|She folded a thousand paper ___ for her sick friend.|cranes|needles=needle,helmets=helmet,chins=chin|她為生病的朋友摺了一千隻紙鶴。
+38|crane|A huge ___ lifted the heavy steel onto the building.|crane|needle,helmet,chin|一台巨大的起重機把沉重的鋼材吊到大樓上。
+38|in no time|Don't worry; the bus will be here ___.|in no time|for sale,due to,ahead of|別擔心，公車馬上就來了。
+38|in no time|With practice, you'll learn to fold cranes ___.|in no time|for sale,due to,ahead of|只要多練習，你很快就能學會摺紙鶴。
+38|in no time|The hungry kids ate all the cookies ___.|in no time|for sale,due to,short on|飢腸轆轆的孩子們一下子就把餅乾全吃光了。
+38|search|After a long ___, we finally found the lost cat.|search|needle,helmet,chin|找了很久之後，我們終於找到了走失的貓。
+38|search|Type the word into the ___ box at the top.|search|needle,helmet,chin|在最上面的搜尋框輸入這個字。
+38|search|The police are ___ for the missing boy.|searching|mending=mend,marrying=marry,retiring=retire|警方正在搜尋那個失蹤的男孩。
+38|engine|My dad's old car ___ won't start on cold mornings.|engine|needle,helmet,chin|我爸爸那台舊車的引擎在冷天的早上發不動。
+38|engine|A search ___ helps you find information online.|engine|needle,helmet,chin|搜尋引擎能幫你在網路上找資料。
+38|engine|The big airplane has four powerful ___ on its wings.|engines|needles=needle,helmets=helmet,chins=chin|這架大飛機的機翼上有四具強力引擎。
+38|site|Check the ___ for directions to fold a paper crane.|site|needle,helmet,chin|上網站看看怎麼摺紙鶴。
+38|site|This is the ___ of the old castle.|site|needle,helmet,chin|這裡是古城堡的遺址。
+38|site|The building ___ next to our school is closed to visitors.|site|needle,helmet,chin|我們學校旁邊的工地不開放給訪客進入。
+38|type|Can you ___ fast on a computer without looking at the keys?|type|mend,marry,retire|你可以不看鍵盤就在電腦上快速打字嗎？
+38|type|She ___ her name into the search box.|typed|mended=mend,married=marry,retired=retire|她在搜尋框裡輸入自己的名字。
+38|type|My grandpa learned to ___ with two fingers when he was sixty.|type|mend,marry,retire|我爺爺六十歲時學會用兩根手指打字。
+38|poem|The students wrote a ___ about the sea.|poem|needle,helmet,chin|學生們寫了一首關於大海的詩。
+38|poem|Li Bai, a great writer in China, wrote many famous ___.|poems|needles=needle,helmets=helmet,chins=chin|中國的大文豪李白寫了許多有名的詩。
+38|poem|Can you read the ___ out loud to the class?|poem|needle,helmet,chin|你可以把這首詩大聲唸給全班聽嗎？
+38|wedding|My aunt's ___ will be held at a big hotel.|wedding|needle,helmet,chin|我阿姨的婚禮將在一家大飯店舉行。
+38|wedding|The bride wore a white dress at her ___.|wedding|needle,helmet,chin|新娘在婚禮上穿著白紗。
+38|wedding|We folded paper cranes as a ___ gift.|wedding|needle,helmet,chin|我們摺紙鶴當作結婚禮物。
+38|selection|This shop has a great ___ of books.|selection|needle,helmet,chin|這家店有很多書可以挑選。
+38|selection|The ___ of players for the team will be next week.|selection|needle,helmet,chin|球隊的選手選拔將在下星期舉行。
+38|selection|There is a wide ___ of drinks at the café.|selection|needle,helmet,chin|這家咖啡廳有很多種飲料可以選。
+39|simple|She lives a ___ life in the countryside.|simple|oval,sour,vertical|她在鄉下過著簡單的生活。
+39|simple|Please use ___ words so that everyone in the class can understand.|simple|oval,sour,pregnant|請用簡單的字，讓班上每個人都能懂。
+39|in short|___, the trip was a big success.|In short|For sale=for sale,Due to=due to,Ahead of=ahead of|簡單來說，這趟旅行非常成功。
+39|in short|The food was cold and the service was slow. ___, it was terrible.|In short|For sale=for sale,Due to=due to,Ahead of=ahead of|食物是冷的，服務又慢。總之，糟透了。
+39|in short|___, we need more time to finish the project.|In short|For sale=for sale,Due to=due to,Ahead of=ahead of|簡而言之，我們需要更多時間完成這個專題。
+39|tend to|People ___ eat more when they are stressed.|tend to|feed on,fall out,come off|人們壓力大時往往會吃比較多。
+39|tend to|My little brother ___ forget his homework.|tends to|feeds on=feed on,passes away=pass away,falls out=fall out|我弟弟常常忘記寫功課。
+39|tend to|Prices ___ go up during the holidays.|tend to|feed on,pass away,fall out|物價在假期期間往往會上漲。
+39|joyful|The children's ___ laughter filled the whole playground.|joyful|oval,sour,vertical|孩子們愉快的笑聲充滿了整個遊樂場。
+39|joyful|The ___ music made everyone want to dance.|joyful|oval,sour,plastic|歡樂的音樂讓每個人都想跳舞。
+39|merry|We wish you a ___ Christmas and a happy New Year!|merry|oval,sour,vertical|祝你聖誕快樂，新年快樂！
+39|merry|The ___ children sang songs around the fire.|merry|oval,sour,vertical|快樂的孩子們圍著火堆唱歌。
+39|merry|Everyone at the party was ___ and full of laughter.|merry|oval,sour,vertical|派對上每個人都很開心，笑聲不斷。
+39|describe|Can you ___ the man you saw at the station?|describe|mend,marry,retire|你可以描述一下你在車站看到的那個男人嗎？
+39|describe|She ___ her trip to Japan in her blog.|described|mended=mend,married=marry,retired=retire|她在部落格上描述了她的日本之旅。
+39|describe|Please use three words to ___ yourself to the class.|describe|mend,marry,retire|請用三個字向全班描述你自己。
+39|thesaurus|Use a ___ to find a better word for "happy."|thesaurus|needle,helmet,chin|用同義詞詞典找一個比「快樂」更好的字。
+39|thesaurus|A ___ is a book that lists words with similar meanings.|thesaurus|needle,helmet,chin|同義詞詞典是一本列出意思相近的字的書。
+39|thesaurus|My teacher told me to check the ___ when I write essays.|thesaurus|needle,helmet,chin|老師叫我寫作文時查一下同義詞詞典。
+39|dictionary|If you don't know a word, look it up in your ___.|dictionary|needle,helmet,chin|如果你不懂某個字，就查一下字典。
+39|dictionary|This English ___ has more than 50,000 words.|dictionary|needle,helmet,chin|這本英文字典收錄了五萬多個字。
+39|dictionary|Can I borrow your ___ for the English test?|dictionary|needle,helmet,chin|英文考試時可以借我你的字典嗎？
+39|synonym|The word "big" is a ___ of the word "large."|synonym|needle,helmet,chin|「大」這個字是「巨大」的同義字。
+39|synonym|Can you think of a ___ for "happy"?|synonym|needle,helmet,chin|你能想到「快樂」的同義字嗎？
+39|synonym|Use a thesaurus to find ___ for common words.|synonyms|needles=needle,helmets=helmet,chins=chin|用同義詞詞典找常見字的同義字。
+39|antonym|The word "hot" is the ___ of the word "cold."|antonym|needle,helmet,chin|「熱」這個字是「冷」的反義字。
+39|antonym|Do you know what the ___ of "happy" is?|antonym|needle,helmet,chin|你知道「快樂」的反義字是什麼嗎？
+39|antonym|Match each word on the left with its ___ on the right.|antonym|needle,helmet,chin|把左邊的每個字和右邊的反義字配對。
+39|entry|Each ___ in the dictionary shows how to say the word.|entry|needle,helmet,chin|字典裡的每個詞條都會告訴你這個字怎麼唸。
+39|entry|The sign on the door says that there is no ___.|entry|dung,awe,grammar|門上的告示寫著禁止進入。
+39|entry|My ___ won first prize in the writing contest.|entry|needle,helmet,chin|我的參賽作品在寫作比賽中得到第一名。
+39|pleasure|It's a great ___ to meet you, Mr. Chen.|pleasure|needle,helmet,chin|陳先生，很高興認識您。
+39|pleasure|Reading good books gives me a lot of ___ every day.|pleasure|dung,oxygen,mud|每天讀好書帶給我很多樂趣。
+39|pleasure|My aunt paints for ___, not for money or fame.|pleasure|dung,oxygen,mud|我阿姨畫畫是為了樂趣，不是為了錢或名氣。
+39|satisfied|The customer was not ___ with the slow service at the restaurant.|satisfied|oval,sour,vertical|那位顧客對餐廳緩慢的服務很不滿意。
+39|satisfied|Are you ___ with the score you got on the math test?|satisfied|oval,sour,vertical|你對你數學考試的分數滿意嗎？
+39|satisfied|My mom is never ___ until the house is clean.|satisfied|oval,sour,pregnant|我媽媽要等到房子打掃乾淨才會滿意。
+39|customer|The ___ asked the waiter for more water.|customer|needle,helmet,chin|那位顧客請服務生再給他一些水。
+39|customer|This shop gives free gifts to its first 100 ___.|customers|needles=needle,helmets=helmet,chins=chin|這家店送免費禮物給前一百位顧客。
+39|customer|Many shop owners believe that the ___ is always right.|customer|needle,helmet,chin|很多店家老闆相信顧客永遠是對的。
+39|accident|He broke his leg in a car ___ last year.|accident|needle,helmet,chin|他去年在一場車禍中摔斷了腿。
+39|accident|I'm so sorry; I broke your cup by ___.|accident|dung,awe,grammar|真對不起，我不小心打破了你的杯子。
+39|accident|There was a bad ___ on the highway this morning.|accident|needle,helmet,chin|今天早上高速公路上發生了一場嚴重的車禍。
+40|tasty|The beef noodle soup at this shop is really ___.|tasty|oval,vertical,pregnant|這家店的牛肉麵真的很好吃。
+40|tasty|Mom made a ___ salad with fresh vegetables.|tasty|oval,vertical,pregnant|媽媽用新鮮蔬菜做了一盤美味的沙拉。
+40|tasty|Healthy food can be cheap and ___ at the same time.|tasty|oval,vertical,pregnant|健康的食物也可以既便宜又美味。
+40|ingredient|Rice is the main ___ in this traditional dish.|ingredient|needle,helmet,chin|米是這道傳統料理的主要食材。
+40|ingredient|Always read the list of ___ on the back of a snack bag.|ingredients|needles=needle,helmets=helmet,chins=chin|一定要看看零食包裝背面的成分表。
+40|ingredient|You only need three ___ to make this cake.|ingredients|needles=needle,helmets=helmet,chins=chin|做這個蛋糕只需要三種材料。
+40|flavor|Which ice cream ___ do you like best?|flavor|needle,helmet,chin|你最喜歡哪一種口味的冰淇淋？
+40|flavor|Lemon juice adds a fresh ___ to the salad.|flavor|needle,helmet,chin|檸檬汁為沙拉增添清新的風味。
+40|flavor|This tea has a strong ___ of flowers.|flavor|needle,helmet,chin|這種茶有濃濃的花香味。
+40|a ton of|She put ___ cheese on her pizza.|a ton of|due to,ahead of,in short|她在披薩上放了一大堆起司。
+40|a ton of|My grandma always cooks ___ food when we visit her.|a ton of|due to,ahead of,in short|我們去看奶奶時，她總是煮一大堆菜。
+40|vitamin|Oranges and lemons are full of ___ C.|vitamin|needle,helmet,chin|柳橙和檸檬富含維生素Ｃ。
+40|vitamin|Fresh fruits and vegetables give you many important ___.|vitamins|needles=needle,helmets=helmet,chins=chin|新鮮的蔬果提供你許多重要的維生素。
+40|vitamin|My mom takes a ___ with a glass of water every morning.|vitamin|helmet,chin,tongue|我媽媽每天早上配一杯水吃一顆維他命。
+40|recipe|This is my grandma's ___ for beef noodle soup.|recipe|needle,helmet,chin|這是我奶奶的牛肉麵食譜。
+40|recipe|Follow the ___ carefully if you want the cake to be good.|recipe|needle,helmet,chin|如果你想把蛋糕做好，就要仔細照著食譜做。
+40|recipe|I found a new salad ___ online and tried it last night.|recipe|needle,helmet,chin|我在網路上找到一個新的沙拉食譜，昨晚試做了。
+40|peanut|Some people get very sick if they eat ___.|peanuts|needles=needle,helmets=helmet,chins=chin|有些人吃了花生會病得很嚴重。
+40|peanut|Add some crushed ___ on top of the noodles.|peanuts|needles=needle,helmets=helmet,chins=chin|在麵上撒一些花生碎。
+40|peanut|This candy is made of ___ and sugar.|peanuts|needles=needle,helmets=helmet,chins=chin|這種糖果是用花生和糖做的。
+40|dressing|This salad ___ is made with oil and vinegar.|dressing|helmet,chin,tongue|這種沙拉醬是用油和醋做的。
+40|dressing|I like to put sesame ___ on my cold noodles.|dressing|dung,mud,oxygen|我喜歡在涼麵上淋芝麻醬。
+40|water|Don't forget to ___ the plants every morning.|water|mend,marry,retire|別忘了每天早上澆花。
+40|water|My eyes always ___ when I cut onions.|water|mend,marry,retire|我切洋蔥時總是會流眼淚。
+40|serve|This restaurant ___ the best dumplings in town.|serves|mends=mend,marries=marry,retires=retire|這家餐廳供應鎮上最好吃的水餃。
+40|serve|Dinner will be ___ in the hotel restaurant at seven o'clock.|served|mended=mend,married=marry,retired=retire|晚餐將在七點於飯店餐廳供應。
+40|serve|___ the soup hot with some bread and butter on the side.|Serve|Mend=mend,Marry=marry,Retire=retire|湯要趁熱上桌，旁邊配一些麵包和奶油。
+40|vinegar|Add a little ___ to the salad for a sour taste.|vinegar|dung,oxygen,mud|在沙拉裡加一點醋增添酸味。
+40|vinegar|Dumplings taste better with soy sauce and ___.|vinegar|dung,oxygen,mud|水餃沾醬油和醋比較好吃。
+40|vinegar|You can clean windows with water and ___.|vinegar|dung,oxygen,awe|你可以用水和醋來清潔窗戶。
+40|lettuce|Put some ___ and tomato in your sandwich.|lettuce|dung,oxygen,mud|在你的三明治裡放一些萵苣和番茄。
+40|lettuce|Rabbits in the pet shop were happily eating fresh ___ leaves.|lettuce|dung,oxygen,mud|寵物店裡的兔子開心地吃著新鮮的萵苣葉。
+40|lettuce|Wash the ___ well before you eat it.|lettuce|dung,oxygen,awe|萵苣吃之前要洗乾淨。
+40|cabbage|Grandma makes spicy kimchi with Chinese ___ every winter.|cabbage|dung,oxygen,mud|奶奶每年冬天都用大白菜做辣泡菜。
+40|cabbage|Fried ___ is a common dish in Taiwan.|cabbage|dung,oxygen,mud|炒高麗菜在台灣是很常見的菜。
+40|cabbage|We grew ___ in our school garden this spring.|cabbage|dung,oxygen,awe|今年春天我們在學校的菜園裡種了高麗菜。
+40|carrot|Rabbits love to eat fresh ___ and green leaves.|carrots|needles=needle,helmets=helmet,chins=chin|兔子很愛吃新鮮的紅蘿蔔和綠葉。
+40|carrot|Cut the ___ into small pieces for the soup.|carrot|needle,helmet,chin|把紅蘿蔔切成小塊放進湯裡。
+40|carrot|Eating ___ is said to be good for your eyes.|carrots|needles=needle,helmets=helmet,chins=chin|據說吃紅蘿蔔對眼睛很好。
+40|pepper|Add some salt and ___ to the soup.|pepper|dung,oxygen,mud|在湯裡加一些鹽和胡椒。
+40|pepper|Red and green ___ make the salad colorful.|peppers|needles=needle,helmets=helmet,chins=chin|紅椒和青椒讓沙拉色彩繽紛。
+40|pepper|Too much black ___ in the soup made me sneeze.|pepper|dung,oxygen,awe|湯裡黑胡椒放太多，害我打噴嚏。
+40|onion|Cutting an ___ in the kitchen always makes me cry.|onion|oak,oven,ant|在廚房切洋蔥總是讓我流眼淚。
+40|onion|Fry the ___ in a little oil until it turns brown.|onion|needle,helmet,chin|用一點油把洋蔥炒到變成褐色。
+40|onion|Green ___ are often put on top of noodles in Taiwan.|onions|needles=needle,helmets=helmet,chins=chin|在台灣，麵上常常會撒蔥花。
+40|nut|Squirrels collect and hide ___ before the cold winter.|nuts|needles=needle,helmets=helmet,chins=chin|松鼠會在寒冬來臨前收集並藏起堅果。
+40|nut|This cake has ___ and dried fruit in it.|nuts|needles=needle,helmets=helmet,chins=chin|這個蛋糕裡有堅果和果乾。
+40|nut|Some people can't eat any kind of ___.|nut|needle,helmet,chin|有些人不能吃任何堅果。
+39|similar|My sister and I have ___ hobbies; we both love drawing.|similar|oval,sour,vertical|我姊姊和我的嗜好很相似，我們都喜歡畫畫。
+39|similar|These two words look ___, but their meanings are different.|similar|oval,sour,pregnant|這兩個字看起來很像，但意思不一樣。
+39|similar|My new phone is ___ to my old one, but it is faster.|similar|oval,sour,glutinous|我的新手機跟舊的很像，不過速度比較快。
+39|opposite|The bank is on the ___ side of the street from the park.|opposite|oval,sour,vertical|銀行在公園對面的街上。
+39|opposite|Tom and his brother have ___ ideas about almost everything.|opposite|oval,sour,pregnant|湯姆和他哥哥幾乎對每件事的看法都相反。
+39|opposite|The two cars were driving in ___ directions on the bridge.|opposite|oval,sour,glutinous|那兩輛車在橋上朝相反的方向行駛。
+41|mend|My grandma used a needle and thread to ___ the hole in my sock.|mend|marry,retire,inhale|奶奶用針線把我襪子上的破洞補好。
+41|mend|The two friends tried to ___ their friendship after the big fight.|mend|marry,retire,inhale|這兩個朋友大吵一架後，試著修補彼此的友誼。
+41|mend|Dad ___ the broken fence in the backyard last weekend.|mended|married=marry,retired=retire,inhaled=inhale|爸爸上週末修好了後院壞掉的籬笆。
+41|traditional|Rice dumplings are a ___ food for the Dragon Boat Festival.|traditional|oval,sour,pregnant|粽子是端午節的傳統食物。
+41|traditional|My aunt wore a ___ Japanese dress at the summer festival.|traditional|oval,sour,pregnant|我阿姨在夏日祭典上穿了一件傳統的日本服裝。
+41|traditional|Many ___ stories teach children to be kind and honest.|traditional|oval,sour,pregnant|很多傳統故事教孩子要善良和誠實。
+41|folk|We learned an old Taiwanese ___ song in music class today.|folk|oval,sour,pregnant|我們今天在音樂課學了一首台灣老民謠。
+41|folk|The museum shows ___ art made by people in small villages.|folk|oval,sour,plastic|這間博物館展出小村莊居民創作的民俗藝術。
+41|folk|My grandpa loves to tell ___ tales about ghosts and gods.|folk|oval,sour,pregnant|我爺爺很愛講有關鬼神的民間故事。
+41|goddess|In the old story, the ___ fixed the broken sky with colorful stones.|goddess|helmet,chin,bucket|在古老的故事裡，那位女神用彩色石頭補好了破掉的天。
+41|goddess|Many fishermen in Taiwan pray to Mazu, the ___ of the sea.|goddess|helmet,chin,bucket|台灣很多漁民會向海上女神媽祖祈禱。
+41|goddess|The Greeks believed that each ___ had special powers.|goddess|helmet,chin,bucket|希臘人相信每位女神都有特殊的力量。
+41|legend|According to a Chinese ___, Chang'e flew to the moon.|legend|helmet,chin,bucket|根據中國的傳說，嫦娥飛到了月亮上。
+41|legend|The old man told us the ___ of the white snake by the lake.|legend|helmet,chin,bucket|老人在湖邊跟我們講白蛇的傳說。
+41|legend|Many ___ explain how festivals began a long time ago.|legends|helmets=helmet,chins=chin,buckets=bucket|很多傳說解釋了很久以前節日是怎麼開始的。
+41|pillar|The roof of the old temple stands on four red ___.|pillars|helmets=helmet,chins=chin,buckets=bucket|老廟的屋頂立在四根紅色柱子上。
+41|pillar|My dad is the ___ of our family, and we all depend on him.|pillar|helmet,chin,bucket|我爸爸是我們家的支柱，我們都依靠他。
+41|pillar|The little boy hid behind a big ___ in the hall.|pillar|helmet,chin,bucket|小男孩躲在大廳裡一根大柱子後面。
+41|heaven|Some people believe that good people go to ___ after they die.|heaven|dung,awe,oxygen|有些人相信好人死後會上天堂。
+41|heaven|This beach with clear water is like ___ on earth.|heaven|dung,awe,oxygen|這片海水清澈的海灘就像人間天堂。
+41|heaven|In the legend, the goddess lived in ___ above the clouds.|heaven|dung,awe,oxygen|在傳說裡，那位女神住在雲端之上的天上。
+41|crack|Be careful not to ___ the eggs when you carry the bag.|crack|marry,retire,inhale|提袋子的時候小心別把蛋弄破了。
+41|crack|The police finally ___ the case after three months.|cracked|married=marry,retired=retire,inhaled=inhale|三個月後，警方終於破了這個案子。
+41|crack|The ice on the lake began to ___ under the weight of the boy.|crack|marry,retire,inhale|湖上的冰在男孩的重量下開始裂開。
+41|disaster|The flood was a terrible ___ for the small village.|disaster|helmet,chin,bucket|那場水災對這個小村莊來說是一場可怕的災難。
+41|disaster|Earthquakes and typhoons are natural ___ in Taiwan.|disasters|helmets=helmet,chins=chin,buckets=bucket|地震和颱風是台灣的天然災害。
+41|disaster|Our class picnic was a ___ because it rained all day.|disaster|helmet,chin,bucket|我們班的野餐是一場災難，因為下了一整天的雨。
+41|temple|Many people visit the ___ to pray on the first day of the year.|temple|helmet,chin,bucket|很多人在大年初一到廟裡拜拜。
+41|temple|The old ___ in Lukang is more than two hundred years old.|temple|helmet,chin,bucket|鹿港那座老廟有兩百多年的歷史了。
+41|temple|She touched her ___ because she had a bad headache.|temple|helmet,wrapper,bucket|她頭痛得厲害，摸了摸自己的太陽穴。
+41|glutinous|Rice dumplings are made with ___ rice and pork.|glutinous|oval,sour,pregnant|粽子是用糯米和豬肉做的。
+41|glutinous|My grandma makes sweet ___ rice balls for the Lantern Festival.|glutinous|oval,shallow,pregnant|奶奶在元宵節會做甜的糯米湯圓。
+41|glutinous|Rice cakes made of ___ rice feel soft and chewy.|glutinous|oval,shallow,pregnant|用糯米做的年糕吃起來軟軟Ｑ Ｑ的。
+41|sticky|My hands are ___ after eating the cotton candy.|sticky|oval,shallow,pregnant|吃完棉花糖後我的手黏黏的。
+41|sticky|The floor was ___ because someone spilled juice on it.|sticky|oval,shallow,monthly|有人把果汁打翻了，所以地板黏黏的。
+41|sticky|It's hot and ___ in Taipei in the middle of summer.|sticky|oval,plastic,monthly|台北盛夏的天氣又熱又悶黏。
+41|decorate|We ___ the classroom with red paper for the New Year.|decorated|married=marry,retired=retire,inhaled=inhale|我們用紅紙布置教室迎接新年。
+41|decorate|Let's ___ the Christmas tree with lights and stars tonight.|decorate|marry,retire,inhale|我們今晚用燈和星星裝飾聖誕樹吧。
+41|decorate|My sister likes to ___ her cakes with fresh fruit.|decorate|marry,retire,inhale|我姊姊喜歡用新鮮水果裝飾她的蛋糕。
+41|needle|My grandma can't see well enough to thread a ___ anymore.|needle|helmet,chin,bucket|奶奶的眼力已經不夠好，沒辦法穿針了。
+41|needle|The nurse used a ___ to give me a shot.|needle|helmet,chin,bucket|護士用針幫我打了一針。
+41|needle|The ___ on the old clock stopped at three o'clock.|needle|helmet,chin,bucket|老時鐘上的指針停在三點。
+41|calendar|I marked my birthday on the ___ with a red pen.|calendar|helmet,chin,bucket|我用紅筆在月曆上標出我的生日。
+41|calendar|The lunar ___ tells us when Chinese festivals are each year.|calendar|helmet,chin,bucket|農曆告訴我們每年中國節日是哪一天。
+41|calendar|Check the school ___ to see when the exams start.|calendar|helmet,chin,bucket|看看學校行事曆就知道考試什麼時候開始。
+41|movement|The doctor checked the ___ of my arm after the accident.|movement|helmet,chin,bucket|車禍後，醫生檢查了我手臂的活動情形。
+41|movement|The cat watched every ___ of the little bird.|movement|helmet,chin,bucket|貓盯著那隻小鳥的一舉一動。
+41|movement|The dancer's ___ were smooth and beautiful on stage.|movements|helmets=helmet,chins=chin,buckets=bucket|舞者在舞台上的動作流暢又優美。
+41|honor|Our school will ___ the best students at the end of the year.|honor|marry,retire,inhale|我們學校會在學期末表揚最優秀的學生。
+41|honor|People hold the Dragon Boat Festival to ___ Qu Yuan.|honor|marry,retire,inhale|人們過端午節是為了紀念屈原。
+41|honor|The city ___ the firefighters for saving many lives.|honored|married=marry,retired=retire,inhaled=inhale|市政府表揚消防員救了許多人的性命。
+42|suffer|Many people ___ from colds during the winter months.|suffer|marry,retire,inhale|很多人在冬季月份會感冒。
+42|suffer|The farmers ___ a lot after the long dry season.|suffered|married=marry,retired=retire,inhaled=inhale|漫長的乾季過後，農民們吃了很多苦。
+42|suffer|Nobody should ___ because of war or hunger.|suffer|marry,retire,inhale|沒有人應該因為戰爭或飢餓而受苦。
+42|hunger|Millions of children in the world still die from ___.|hunger|dung,awe,oxygen|世界上仍有數百萬名兒童死於飢餓。
+42|hunger|After the long hike, I felt real ___ for the first time.|hunger|dung,awe,oxygen|健行好久之後，我第一次感受到真正的飢餓。
+42|hunger|The group raises money to fight ___ in poor countries.|hunger|dung,awe,oxygen|這個團體募款對抗貧窮國家的飢荒。
+42|reduce|We should ___ the amount of plastic we use every day.|reduce|marry,retire,inhale|我們應該減少每天使用的塑膠量。
+42|reduce|The store ___ the prices of all its shoes last week.|reduced|married=marry,retired=retire,inhaled=inhale|那家店上週把所有鞋子都降價了。
+42|reduce|Walking to school can help ___ air pollution in the city.|reduce|marry,retire,inhale|走路上學有助於減少城市的空氣污染。
+42|serve|My uncle ___ in the army for two years.|served|married=marry,retired=retire,inhaled=inhale|我叔叔在軍中服役了兩年。
+42|serve|The library ___ everyone who lives in this town.|serves|marries=marry,retires=retire,inhales=inhale|這間圖書館為鎮上所有居民提供服務。
+42|serve|Doctors and nurses ___ people who are sick or hurt.|serve|marry,retire,inhale|醫生和護士為生病或受傷的人服務。
+42|operation|The new hospital will be in ___ next spring.|operation|helmet,chin,bucket|新醫院明年春天將開始營運。
+42|operation|My grandpa had an ___ on his heart last year.|operation|oven,onion,oak|我爺爺去年動了心臟手術。
+42|operation|The ___ of the night market is managed by the city.|operation|helmet,chin,bucket|夜市的經營是由市政府管理的。
+42|go hand in hand|Good food and good health ___.|go hand in hand|pass away,take place,fall out|好的飲食和健康密不可分。
+42|go hand in hand|Hard work and success often ___ in life.|go hand in hand|pass away,take place,fall out|努力和成功在人生中往往息息相關。
+42|go hand in hand|Some people think money and happiness ___, but it isn't true.|go hand in hand|pass away,take place,fall out|有些人認為金錢和快樂密切相關，但事實並非如此。
+42|drive|The farmer used a stick to ___ the birds away from the rice.|drive|marry,retire,inhale|農夫用棍子把鳥從稻田趕走。
+42|drive|My mom ___ me to school every morning before work.|drives|marries=marry,retires=retire,inhales=inhale|我媽媽每天早上上班前開車送我上學。
+42|drive|The loud noise ___ the cats out of the garden.|drove|married=marry,retired=retire,inhaled=inhale|巨大的聲響把貓趕出了花園。
+42|likely|It is ___ to rain this afternoon, so take an umbrella.|likely|oval,shallow,pregnant|今天下午很可能會下雨，所以帶把傘吧。
+42|likely|Kids who read a lot are more ___ to do well in school.|likely|oval,shallow,monthly|常讀書的孩子在學校比較可能表現好。
+42|likely|What is the most ___ reason for the accident?|likely|oval,shallow,monthly|這場意外最有可能的原因是什麼？
+42|violence|There is too much ___ in some video games for kids.|violence|dung,awe,oxygen|有些電玩對小孩來說暴力內容太多了。
+42|violence|We should never use ___ to solve our problems.|violence|dung,awe,oxygen|我們絕不應該用暴力解決問題。
+42|violence|The ___ of the storm surprised everyone in the town.|violence|dung,awe,oxygen|暴風雨的猛烈讓鎮上的每個人都很驚訝。
+42|achieve|She ___ her goal of running ten kilometers in an hour.|achieved|married=marry,retired=retire,inhaled=inhale|她實現了一小時跑十公里的目標。
+42|achieve|The team ___ a lot in a short time this year.|achieved|married=marry,retired=retire,inhaled=inhale|這支隊伍今年在短時間內完成了很多事。
+42|goal|My ___ this year is to read fifty books.|goal|helmet,chin,bucket|我今年的目標是讀五十本書。
+42|goal|The player kicked the ball into the ___ and won the game.|goal|helmet,chin,bucket|那名球員把球踢進球門，贏得了比賽。
+42|goal|The main ___ of the group is to help poor children.|goal|helmet,chin,bucket|這個團體的主要目標是幫助貧困兒童。
+42|break out|A fire ___ in the kitchen of the restaurant last night.|broke out|passed away=pass away,took place=take place,fell out=fall out|昨晚那家餐廳的廚房發生了火災。
+42|break out|The war ___ when my grandfather was only ten.|broke out|passed away=pass away,took place=take place,fell out=fall out|戰爭爆發時，我爺爺才十歲。
+42|break out|Doctors worry that the disease may ___ again this winter.|break out|pass away,take place,fall out|醫生擔心這種疾病今年冬天可能會再次爆發。
+42|(be) caught up|Many people were ___ in the fight on the street.|caught up|short on,due to,ahead of|很多人被捲入了街頭的打架事件。
+42|(be) caught up|I was so ___ in the book that I missed my bus stop.|caught up|short on,due to,ahead of|我太沉迷於那本書，結果坐過站了。
+42|(be) caught up|The kids were ___ in the exciting game and forgot dinner.|caught up|short on,due to,ahead of|孩子們沉迷於刺激的比賽，忘了吃晚餐。
+42|rebuild|The village had to ___ many houses after the earthquake.|rebuild|marry,retire,inhale|地震後，這個村莊必須重建許多房子。
+42|rebuild|The old bridge was ___ after the typhoon broke it.|rebuilt|married=marry,retired=retire,inhaled=inhale|那座舊橋被颱風沖壞後重建了。
+42|rebuild|It takes time to ___ trust after you tell a lie.|rebuild|marry,retire,inhale|說謊之後，要重建信任需要時間。
+42|effort|She made a great ___ to finish the race.|effort|helmet,chin,bucket|她盡了很大的努力跑完比賽。
+42|effort|Thanks to everyone's ___, the school fair was a success.|effort|dung,awe,oxygen|多虧大家的努力，園遊會辦得很成功。
+42|effort|Learning a new language takes time and ___.|effort|dung,awe,oxygen|學一種新語言需要時間和努力。
+42|deserve|You worked so hard; you ___ a good rest this weekend.|deserve|marry,retire,inhale|你那麼努力，這個週末應該好好休息。
+42|deserve|The team ___ to win because they practiced every day.|deserved|married=marry,retired=retire,inhaled=inhale|這支隊伍每天練習，贏得勝利是應得的。
+42|deserve|Every child ___ a safe home and a good education.|deserves|marries=marry,retires=retire,inhales=inhale|每個孩子都應該擁有安全的家和良好的教育。
+43|mystery|How the old castle was built is still a ___ today.|mystery|helmet,chin,bucket|那座古堡是怎麼建造的，至今仍是個謎。
+43|mystery|My brother loves reading ___ stories about detectives.|mystery|helmet,chin,bucket|我哥哥很愛讀偵探推理小說。
+43|mystery|There are still many ___ about the deep sea.|mysteries|helmets=helmet,chins=chin,buckets=bucket|深海還有許多未解之謎。
+43|object|Scientists saw a strange ___ flying across the night sky.|object|helmet,chin,bucket|科學家看到一個奇怪的物體飛過夜空。
+43|object|In the sentence "I like cats," "cats" is the ___.|object|helmet,chin,bucket|在「我喜歡貓」這個句子裡，「貓」是受詞。
+43|object|Please don't put any metal ___ in the microwave.|objects|helmets=helmet,chins=chin,buckets=bucket|請不要把任何金屬物品放進微波爐。
+43|space|The first man went into ___ in 1961.|space|dung,awe,oxygen|第一個人在一九六一年進入太空。
+43|space|There isn't enough ___ in my room for a new desk.|space|dung,awe,oxygen|我房間沒有足夠的空間放新書桌。
+43|space|Astronauts can see the whole Earth from ___.|space|dung,awe,mud|太空人從太空可以看到整個地球。
+43|though|___ it was raining, we still went to the beach.|Though|Whether=whether,Until=until,Whenever=whenever|雖然在下雨，我們還是去了海邊。
+43|though|The test was hard; I passed it, ___.|though|whether,until,whenever|考試很難，不過我還是通過了。
+43|though|She kept smiling ___ she was very tired.|though|whether,until,whenever|雖然她很累，還是一直保持微笑。
+43|vertical|Draw a ___ line from the top of the page to the bottom.|vertical|oval,shallow,pregnant|從頁面的頂端畫一條垂直線到底部。
+43|vertical|Some ___ farms grow vegetables on many floors inside a building.|vertical|oval,shallow,pregnant|有些垂直農場在建築物裡的好幾層樓種蔬菜。
+43|vertical|The climber slowly went up the ___ rock wall.|vertical|oval,plastic,pregnant|攀岩者慢慢爬上垂直的岩壁。
+43|above|The people in the apartment ___ are very noisy at night.|above|altogether,furthermore,therefore|樓上公寓的人晚上很吵。
+43|above|Please read the example ___ before you answer the questions.|above|altogether,furthermore,therefore|回答問題前請先讀上面的例子。
+43|above|We looked at the stars shining ___ in the dark sky.|above|altogether,furthermore,therefore|我們看著漆黑的天空中閃耀的星星。
+43|surround|Tall mountains ___ the small village on all sides.|surround|marry,retire,inhale|高山從四面八方環繞著這個小村莊。
+43|surround|The fans ___ the singer when she came out of the hotel.|surrounded|married=marry,retired=retire,inhaled=inhale|歌手走出飯店時，歌迷們把她團團圍住。
+43|surround|Our house is ___ by rice fields and a small river.|surrounded|married=marry,retired=retire,inhaled=inhale|我們家被稻田和一條小河圍繞著。
+43|dive|The boy likes to ___ into the pool from the high board.|dive|marry,retire,inhale|那個男孩喜歡從高台跳進游泳池。
+43|dive|We went to Green Island to ___ and see the colorful fish.|dive|marry,retire,inhale|我們去綠島潛水，看五顏六色的魚。
+43|dive|She made a perfect ___ and won the gold medal.|dive|helmet,chin,bucket|她完美地跳了一次水，贏得金牌。
+43|cemetery|We visit my grandpa's grave at the ___ every Tomb Sweeping Day.|cemetery|helmet,chin,bucket|我們每年清明節都會去公墓掃爺爺的墓。
+43|cemetery|The ___ on the hill is quiet and full of trees.|cemetery|helmet,chin,bucket|山坡上的墓園很安靜，種滿了樹。
+43|cemetery|Some people are afraid to walk past the ___ at night.|cemetery|helmet,chin,bucket|有些人晚上不敢走過墓地。
+43|as well as|She can speak Japanese ___ English.|as well as|due to,short on,ahead of|她不但會說英文，也會說日文。
+43|as well as|The museum is good for kids ___ adults.|as well as|due to,short on,ahead of|這間博物館不只適合大人，也適合小孩。
+43|as well as|He plays the piano ___ the violin very well.|as well as|due to,short on,ahead of|他不但小提琴拉得很好，鋼琴也彈得很好。
+43|bottom|There are some coins at the ___ of the fountain.|bottom|helmet,chin,bucket|噴水池底部有一些硬幣。
+43|bottom|Write your name at the ___ of the page, please.|bottom|helmet,chin,wrapper|請把你的名字寫在這一頁的最下面。
+43|bottom|I want to thank you from the ___ of my heart.|bottom|helmet,chin,wrapper|我打從心底想要謝謝你。
+43|hardly|I could ___ hear the teacher because the room was so noisy.|hardly|altogether,furthermore,therefore|教室太吵了，我幾乎聽不到老師說話。
+43|hardly|There is ___ any milk left in the fridge.|hardly|altogether,furthermore,therefore|冰箱裡幾乎沒有牛奶了。
+43|hardly|My grandpa ___ ever watches TV; he prefers reading.|hardly|altogether,furthermore,therefore|我爺爺幾乎不看電視，他比較喜歡看書。
+43|bacteria|Wash your hands to get rid of the ___ on them.|bacteria|helmets=helmet,chins=chin,buckets=bucket|洗手可以除掉手上的細菌。
+43|bacteria|Some ___ are good for our stomachs, like those in yogurt.|bacteria|helmets=helmet,chins=chin,buckets=bucket|有些細菌對我們的腸胃有益，像是優格裡的細菌。
+43|bacteria|Food goes bad quickly when ___ grow in warm weather.|bacteria|helmets=helmet,chins=chin,buckets=bucket|天氣暖和時細菌滋生，食物很快就會壞掉。
+43|exist|Do you think aliens really ___ somewhere in space?|exist|marry,retire,inhale|你覺得外星人真的存在於太空某處嗎？
+43|exist|Dinosaurs ___ on Earth millions of years before humans.|existed|married=marry,retired=retire,inhaled=inhale|恐龍在人類出現之前好幾百萬年就存在於地球上了。
+43|exist|No plants or animals can ___ without water and air.|exist|marry,retire,inhale|沒有水和空氣，任何動植物都無法生存。
+43|planet|There are eight ___ in our solar system.|planets|helmets=helmet,chins=chin,buckets=bucket|我們的太陽系有八顆行星。
+43|planet|We must protect our ___ for future children.|planet|helmet,chin,bucket|我們必須為未來的孩子保護我們的地球。
+44|dear|My ___ friend Amy sent me a card from Canada.|dear|oval,shallow,pregnant|我親愛的朋友艾咪從加拿大寄了一張卡片給我。
+44|dear|The letter began with "___ Mr. Wang" at the top.|Dear|Oval=oval,Shallow=shallow,Pregnant=pregnant|那封信一開頭寫著「親愛的王先生」。
+44|dear|Come here, my ___, and let me tie your shoes.|dear|helmet,chin,bucket|過來，親愛的，讓我幫你綁鞋帶。
+44|graduate|My sister will ___ from junior high school next June.|graduate|marry,retire,inhale|我姊姊明年六月就要國中畢業了。
+44|graduate|He ___ from college and found a job as an engineer.|graduated|married=marry,retired=retire,inhaled=inhale|他大學畢業後找到了一份工程師的工作。
+44|graduate|After she ___ from high school, she wants to study in Japan.|graduates|marries=marry,retires=retire,inhales=inhale|她高中畢業後想去日本念書。
+44|vocational|My brother goes to a ___ high school to learn cooking.|vocational|oval,shallow,pregnant|我哥哥讀高職學烹飪。
+44|vocational|___ schools teach students skills they can use at work.|Vocational|Oval=oval,Shallow=shallow,Pregnant=pregnant|職業學校教學生可以用在工作上的技能。
+44|vocational|She took a ___ course to become a hairdresser.|vocational|oval,shallow,pregnant|她上了職業訓練課程，成為一名美髮師。
+44|academic|Students at this school do well in ___ subjects like math.|academic|oval,shallow,pregnant|這所學校的學生在數學這類學科上表現很好。
+44|academic|Some students prefer ___ high schools to vocational ones.|academic|oval,shallow,monthly|有些學生比較喜歡普通高中而不是高職。
+44|academic|The ___ year in Taiwan starts in late August.|academic|oval,shallow,pregnant|台灣的學年在八月底開始。
+44|practical|Cooking is a ___ skill that everyone should learn.|practical|oval,shallow,pregnant|煮飯是每個人都該學的實用技能。
+44|practical|Your idea is good, but it's not very ___.|practical|oval,shallow,pregnant|你的點子不錯，但不太實際。
+44|practical|We need a ___ way to save water at home.|practical|oval,shallow,pregnant|我們需要一個在家省水的實際方法。
+44|passion|She has a real ___ for music and plays every day.|passion|helmet,chin,bucket|她真的很熱愛音樂，每天都在彈奏。
+44|passion|Follow your ___ when you choose what to study.|passion|helmet,chin,bucket|選擇要念什麼的時候，追隨你的熱情。
+44|passion|He talked about cooking with great ___ on the show.|passion|dung,awe,oxygen|他在節目上滿懷熱情地談論烹飪。
+44|path|We walked along a narrow ___ through the forest.|path|helmet,chin,bucket|我們沿著一條穿過森林的小徑走。
+44|path|Everyone can choose their own ___ in life.|path|helmet,chin,bucket|每個人都可以選擇自己的人生道路。
+44|path|The storm left a ___ of fallen trees across the town.|path|helmet,chin,bucket|暴風雨在整個小鎮留下一路倒下的樹。
+44|hard|Tom studied ___ for the exam and got full marks.|hard|altogether,furthermore,therefore|湯姆為考試努力念書，拿到了滿分。
+44|hard|It rained ___ all night, so the river rose.|hard|altogether,furthermore,therefore|雨下了一整晚，所以河水上漲了。
+44|hard|My parents work ___ to give us a good life.|hard|altogether,furthermore,therefore|我爸媽努力工作，讓我們過好日子。
+44|wonderful|We had a ___ time at the beach last summer.|wonderful|oval,shallow,pregnant|去年夏天我們在海邊玩得很愉快。
+44|wonderful|What a ___ idea! Let's do it together.|wonderful|oval,shallow,pregnant|多好的主意啊！我們一起做吧。
+44|wonderful|The view from the top of the mountain was ___.|wonderful|oval,shallow,pregnant|從山頂看出去的景色美極了。
+44|job|My mom has a ___ at a bank in Taipei.|job|helmet,chin,bucket|我媽媽在台北的一家銀行工作。
+44|job|You did a great ___ on your science project!|job|helmet,chin,bucket|你的自然科專題做得很棒！
+44|job|It's my ___ to wash the dishes after dinner.|job|helmet,chin,bucket|晚餐後洗碗是我的工作。
+44|tour|We took a bus ___ around the city on our first day.|tour|helmet,chin,bucket|第一天我們搭巴士遊覽了市區。
+44|tour|The band will ___ Asia next year and play in Taipei.|tour|marry,retire,inhale|那個樂團明年將巡迴亞洲，並在台北演出。
+44|tour|Our guide gave us a ___ of the old castle.|tour|helmet,chin,bucket|導遊帶我們參觀了那座古堡。
+44|dream|Being a pilot has always been my ___ job.|dream|oval,shallow,pregnant|當機師一直是我理想的工作。
+44|dream|They finally bought their ___ house by the sea.|dream|oval,shallow,pregnant|他們終於買下了海邊的理想房子。
+44|dream|Winning the singing contest was her ___ goal since she was little.|dream|oval,shallow,pregnant|贏得歌唱比賽是她從小的理想目標。
+44|strong|There is a ___ wind blowing from the sea today.|strong|oval,shallow,pregnant|今天海上吹來一陣強風。
+44|strong|She has a ___ wish to help poor children.|strong|oval,shallow,pregnant|她有很強烈的願望要幫助貧困兒童。
+44|strong|You need ___ arms to carry that heavy box.|strong|oval,shallow,pregnant|你需要有力的手臂才搬得動那個重箱子。
+44|helpful|Thank you for your ___ advice about my essay.|helpful|oval,shallow,pregnant|謝謝你對我的作文給的寶貴建議。
+44|helpful|The staff at the hotel were very kind and ___.|helpful|oval,shallow,pregnant|飯店的員工非常親切又樂於助人。
+44|helpful|This map is really ___ when we travel in Japan.|helpful|oval,shallow,pregnant|我們在日本旅行時，這張地圖真的很有用。
+45|go together|Do you think this blue shirt and these red pants ___?|go together|pass away,take place,fall out|你覺得這件藍襯衫和這條紅褲子搭嗎？
+45|go together|Milk and chocolate cookies always ___ really well.|go together|pass away,take place,fall out|牛奶和巧克力餅乾總是非常搭。
+45|go together|Rice and soy sauce ___ perfectly in this dish.|go together|pass away,take place,fall out|這道菜裡白飯和醬油搭配得恰到好處。
+45|remember|Do you ___ the name of our first teacher?|remember|marry,retire,inhale|你記得我們第一位老師的名字嗎？
+45|remember|I suddenly ___ that I left my key at school.|remembered|married=marry,retired=retire,inhaled=inhale|我突然想起我把鑰匙忘在學校了。
+45|remember|Please ___ to turn off the lights when you leave.|remember|marry,retire,inhale|離開時請記得關燈。
+45|relax|Listening to music helps me ___ after school.|relax|marry,retire,inhale|聽音樂能幫助我在放學後放鬆。
+45|relax|Take a deep breath and try to ___ before the test.|relax|marry,retire,owe|考試前深呼吸，試著放輕鬆。
+45|relax|The school ___ the rules about uniforms this year.|relaxed|married=marry,retired=retire,inhaled=inhale|學校今年放寬了制服的規定。
+45|mood|My mom is in a good ___ because she got a gift.|mood|helmet,chin,bucket|我媽媽收到禮物，心情很好。
+45|mood|Rainy days always put me in a bad ___.|mood|helmet,chin,bucket|下雨天總是讓我心情不好。
+45|mood|A happy song can change your ___ very quickly.|mood|helmet,chin,bucket|一首快樂的歌可以很快改變你的心情。
+45|pressure|Students feel a lot of ___ before big exams.|pressure|dung,awe,oxygen|大考前學生感受到很大的壓力。
+45|pressure|My parents never put ___ on me to get high grades.|pressure|dung,awe,oxygen|我爸媽從不逼我拿高分。
+45|pressure|The nurse checked my blood ___ at the hospital.|pressure|dung,awe,oxygen|護士在醫院幫我量了血壓。
+45|lighten (sth.) up|Come on, ___! It's only a game, not a test.|lighten up|pass away,take place,fall out|拜託，放輕鬆點！這只是遊戲，又不是考試。
+45|lighten (sth.) up|The teacher told a funny joke to ___ the mood in class.|lighten up|pass away,take place,fall out|老師說了個好笑的笑話來緩和班上的氣氛。
+45|lighten (sth.) up|Bright yellow curtains can ___ a dark room.|lighten up|pass away,take place,fall out|鮮黃色的窗簾能讓昏暗的房間明亮起來。
+45|period|Summer vacation is my favorite ___ of the year.|period|helmet,chin,bucket|暑假是我一年中最喜歡的時期。
+45|period|The Tang Dynasty was a great ___ in Chinese history.|period|helmet,chin,bucket|唐朝是中國歷史上的一個偉大時期。
+45|period|We have math in the third ___ on Monday.|period|helmet,chin,bucket|我們星期一第三節是數學課。
+45|add|Please ___ a little sugar and milk to my coffee.|add|marry,retire,inhale|請在我的咖啡裡加一點糖和牛奶。
+45|add|If you ___ two and three, you get five.|add|marry,retire,inhale|二加三等於五。
+45|add|The new paintings ___ color to the classroom walls.|add|marry,retire,inhale|新的畫作為教室牆壁增添了色彩。
+45|pleasant|We had a ___ walk in the park after dinner.|pleasant|oval,shallow,pregnant|晚餐後我們在公園愉快地散了步。
+45|pleasant|The weather in spring is warm and ___ in Taipei.|pleasant|oval,shallow,pregnant|台北的春天天氣溫暖宜人。
+45|pleasant|The flowers in the garden have a ___ smell.|pleasant|oval,shallow,pregnant|花園裡的花有一股好聞的香味。
+45|affect|Too much screen time can ___ your eyes.|affect|marry,retire,inhale|看螢幕太久會影響你的眼睛。
+45|affect|The typhoon ___ many farms in southern Taiwan.|affected|married=marry,retired=retire,inhaled=inhale|颱風影響了南台灣的許多農場。
+45|affect|Lack of sleep ___ how well you study.|affects|marries=marry,retires=retire,inhales=inhale|睡眠不足會影響你念書的效果。
+45|create|The artist ___ a huge painting for the train station.|created|married=marry,retired=retire,inhaled=inhale|那位藝術家為火車站創作了一幅巨大的畫。
+45|create|The new factory will ___ many jobs for the town.|create|marry,retire,inhale|新工廠將為這個小鎮創造許多工作機會。
+45|create|Let's ___ a poster for the school fair together.|create|marry,retire,inhale|我們一起為園遊會做一張海報吧。
+45|distraction|My phone is a big ___ when I do homework.|distraction|helmet,chin,bucket|我寫功課時，手機是讓我分心的一大來源。
+45|distraction|The noise outside was a ___ during the test.|distraction|helmet,chin,bucket|考試時外面的噪音讓人分心。
+45|distraction|Study in a quiet room with no ___.|distractions|helmets=helmet,chins=chin,buckets=bucket|在沒有干擾的安靜房間裡念書。
+45|task|Cleaning the whole house is a big ___ for one person.|task|helmet,chin,bucket|打掃整間房子對一個人來說是一項大任務。
+45|task|The teacher gave each group a different ___ to do.|task|helmet,chin,bucket|老師給每一組不同的任務。
+45|task|Finish one ___ before you start another one.|task|helmet,chin,bucket|完成一項任務後再開始另一項。
+45|influence|My grandma had a great ___ on my love of cooking.|influence|helmet,chin,bucket|我奶奶對我熱愛烹飪有很大的影響。
+45|influence|Friends can ___ the way you think and act.|influence|marry,retire,inhale|朋友會影響你的思考和行為方式。
+45|influence|TV ads ___ what kids want to buy.|influence|marry,retire,inhale|電視廣告會影響孩子們想買的東西。
+46|profile|I changed the photo on my ___ to a picture of my dog.|profile|chin,bucket,wrapper|我把個人檔案上的照片換成了我家狗的照片。
+46|profile|Don't put your home address on your online ___.|profile|chin,bucket,wrapper|不要把你家地址放在網路個人檔案上。
+46|profile|Her ___ says she loves music, cats, and traveling.|profile|chin,bucket,wrapper|她的個人檔案寫著她喜歡音樂、貓和旅行。
+46|conversation|We had a long ___ about our plans for the summer.|conversation|chin,bucket,wrapper|我們針對暑假計畫聊了很久。
+46|conversation|It is rude to listen to other people's ___ on the bus.|conversations|chins=chin,buckets=bucket,wrappers=wrapper|在公車上偷聽別人的談話很沒禮貌。
+46|conversation|Practicing English ___ with a friend helps you speak better.|conversation|dung,awe,grammar|和朋友練習英語會話能幫助你說得更好。
+46|photo|Can you take a ___ of us in front of the temple?|photo|chin,bucket,wrapper|你可以幫我們在廟前拍張照片嗎？
+46|photo|My grandma keeps old family ___ in a big box.|photos|chins=chin,buckets=bucket,wrappers=wrapper|我奶奶把家裡的老照片放在一個大盒子裡。
+46|photo|Think twice before you post a ___ of your friends online.|photo|chin,bucket,wrapper|把朋友的照片上傳到網路前要三思。
+46|parent|Students should talk to their ___ about their problems.|parents|chins=chin,buckets=bucket,wrappers=wrapper|學生應該跟父母談談自己的煩惱。
+46|parent|Every ___ wants their children to be safe and happy.|parent|chin,bucket,wrapper|每位家長都希望自己的孩子平安快樂。
+46|parent|My ___ will come to the school play on Friday night.|parents|chins=chin,buckets=bucket,wrappers=wrapper|我爸媽星期五晚上會來看學校話劇。
+46|what if|___ a stranger sees your home address online?|What if|Due to=due to,Short on=short on,Ahead of=ahead of|要是陌生人在網路上看到你家地址怎麼辦？
+46|what if|___ it rains on the day of our class picnic?|What if|Due to=due to,Short on=short on,Ahead of=ahead of|要是我們班野餐那天下雨怎麼辦？
+46|what if|I'm worried. ___ I forget my lines on stage tonight?|What if|Due to=due to,Short on=short on,Ahead of=ahead of|我好擔心，要是今晚我在台上忘詞怎麼辦？
+46|end up|If you don't study, you may ___ failing the test.|end up|pass away,take place,fall out|如果你不念書，最後可能會考不及格。
+46|end up|We got lost and ___ at a small beach far from the hotel.|ended up|passed away=pass away,took place=take place,fell out=fall out|我們迷路了，最後到了一個離飯店很遠的小海灘。
+46|end up|He wanted to be a doctor, but he ___ becoming a teacher.|ended up|passed away=pass away,took place=take place,fell out=fall out|他本來想當醫生，結果最後當了老師。
+46|steal|Someone ___ my bike while I was in the library.|stole|married=marry,retired=retire,owed=owe|我在圖書館的時候，有人偷了我的腳踏車。
+46|steal|Bad people may ___ your personal information from the Internet.|steal|marry,retire,owe|壞人可能會從網路上竊取你的個人資料。
+46|steal|It is wrong to ___ other people's ideas and say they are yours.|steal|marry,retire,owe|偷別人的點子說成是自己的是不對的。
+46|happen|What ___ to your arm? Did you fall down?|happened|married=marry,retired=retire,owed=owe|你的手臂怎麼了？你跌倒了嗎？
+46|happen|Accidents often ___ when people drive too fast.|happen|marry,retire,owe|人們開車太快時常常會發生意外。
+46|happen|I ___ to see my teacher at the night market yesterday.|happened|married=marry,retired=retire,owed=owe|我昨天碰巧在夜市看到我的老師。
+46|possibly|We will ___ go to Japan next summer if we have enough money.|possibly|altogether,furthermore,therefore|如果錢夠的話，我們明年夏天也許會去日本。
+46|possibly|Could you ___ help me carry these heavy boxes?|possibly|altogether,furthermore,therefore|你可以幫我搬這些重箱子嗎？
+46|possibly|This is ___ the best movie I have ever seen.|possibly|altogether,furthermore,therefore|這也許是我看過最棒的電影。
+46|nearly|I ___ missed the bus this morning because I woke up late.|nearly|upstairs,furthermore,therefore|我今天早上晚起，差點沒趕上公車。
+46|nearly|It's ___ ten o'clock, so you should go to bed now.|nearly|upstairs,furthermore,therefore|快十點了，你現在應該去睡覺了。
+46|nearly|___ all the students in my class have a cell phone.|Nearly|Upstairs=upstairs,Furthermore=furthermore,Therefore=therefore|我們班上幾乎所有學生都有手機。
+46|threaten|The big dog ___ the children, so they ran away.|threatened|married=marry,retired=retire,owed=owe|那隻大狗威脅著孩子們，所以他們跑走了。
+46|threaten|Never ___ other people online, even as a joke.|threaten|marry,retire,owe|絕對不要在網路上威脅別人，就算是開玩笑也不行。
+46|threaten|Pollution may ___ the lives of many sea animals.|threaten|marry,retire,owe|污染可能會威脅許多海洋動物的生命。
+46|physical|Playing sports is good for both your ___ and mental health.|physical|sour,pregnant,plastic|運動對身心健康都有益。
+46|physical|We have ___ education class twice a week at school.|physical|sour,pregnant,plastic|我們學校一週上兩次體育課。
+46|physical|Hitting someone is a kind of ___ violence.|physical|sour,pregnant,monthly|打人是一種肢體暴力。
+46|harm|Too much sugar can do ___ to your teeth.|harm|dung,awe,oxygen|吃太多糖會傷害你的牙齒。
+46|harm|The dog looks scary, but it won't ___ you.|harm|marry,retire,owe|那隻狗看起來很可怕，但不會傷害你。
+46|harm|Posting your address online may bring ___ to your family.|harm|dung,awe,oxygen|把住址貼到網路上可能會為家人帶來危害。
+46|thought|Can I share my ___ on this book with the class?|thoughts|chins=chin,buckets=bucket,wrappers=wrapper|我可以跟全班分享我對這本書的想法嗎？
+46|thought|The ___ of the big test makes me nervous.|thought|chin,bucket,wrapper|一想到大考就讓我很緊張。
+46|thought|She was lost in ___ and didn't hear me call her.|thought|dung,awe,oxygen|她陷入沉思，沒聽到我叫她。
+46|try out|I want to ___ the new skateboard in the park.|try out|pass away,take place,fall out|我想在公園試試新滑板。
+46|try out|My brother ___ for the school basketball team last week.|tried out|passed away=pass away,took place=take place,fell out=fall out|我哥哥上週參加了校籃隊的選拔。
+46|try out|Let's ___ the new noodle shop near the station tonight.|try out|pass away,take place,fall out|我們今晚去試試車站附近那家新開的麵店吧。
+47|relate|Can you ___ this story to your own life?|relate|marry,retire,owe|你能把這個故事和你自己的生活連結起來嗎？
+47|relate|The teacher ___ the math lesson to shopping in real life.|related|married=marry,retired=retire,owed=owe|老師把數學課和現實生活中的購物連結起來。
+47|relate|Many health problems ___ to what we eat every day.|relate|marry,retire,owe|許多健康問題和我們每天吃的東西有關。
+47|trap|The fire ___ ten people on the top floor of the building.|trapped|married=marry,retired=retire,owed=owe|火災把十個人困在大樓頂樓。
+47|trap|Farmers use cages to ___ the wild pigs that eat their crops.|trap|marry,retire,owe|農夫用籠子誘捕吃他們作物的野豬。
+47|trap|We were ___ in the elevator for an hour when the power went out.|trapped|married=marry,retired=retire,owed=owe|停電時我們被困在電梯裡一個小時。
+47|typical|Rice and soup are a ___ dinner for many Taiwanese families.|typical|sour,pregnant,plastic|飯和湯是許多台灣家庭典型的晚餐。
+47|typical|It's ___ of my brother to be late for everything.|typical|sour,pregnant,plastic|我哥哥做什麼都遲到，真是他的作風。
+47|typical|On a ___ school day, I get up at six thirty.|typical|sour,pregnant,plastic|平常上學的日子，我六點半起床。
+47|fire service|Call the ___ right away if you see smoke.|fire service|chin,bucket,wrapper|如果你看到煙，請立刻打電話給消防單位。
+47|fire service|My uncle has worked for the ___ for fifteen years.|fire service|chin,bucket,wrapper|我叔叔在消防單位工作了十五年。
+47|fire service|The ___ teaches students what to do in a fire.|fire service|chin,bucket,wrapper|消防單位教導學生發生火災時該怎麼做。
+47|toxic|The smoke from burning plastic is ___ to breathe.|toxic|sour,pregnant,monthly|燃燒塑膠產生的煙吸進去是有毒的。
+47|toxic|Keep ___ cleaning products away from little children.|toxic|sour,pregnant,monthly|把有毒的清潔用品放在小孩拿不到的地方。
+47|toxic|The factory put ___ waste into the river.|toxic|sour,pregnant,monthly|那間工廠把有毒廢物排進河裡。
+47|settle|Smoke rises, but heavy dust ___ on the floor.|settles|marries=marry,retires=retire,owes=owe|煙會往上升，但重的灰塵會沉積在地板上。
+47|settle|My family ___ in Taichung after we moved from the south.|settled|married=marry,retired=retire,owed=owe|我們家從南部搬來後在台中定居下來。
+47|settle|Wait for the sand to ___ before you drink the water.|settle|marry,retire,owe|等沙子沉澱後再喝水。
+47|toward(s)|In a fire, crawl ___ the nearest exit.|toward|despite,plus,including|發生火災時，要朝最近的出口爬。
+47|toward(s)|The little puppy ran ___ me when I called its name.|toward|despite,plus,including|我叫小狗的名字時，牠朝我跑了過來。
+47|toward(s)|Her feelings ___ her new classmates were warm and friendly.|toward|despite,plus,including|她對新同學的感覺很溫暖友善。
+47|base|The ___ of the lamp is made of heavy stone.|base|chin,bucket,wrapper|檯燈的底座是用很重的石頭做的。
+47|base|There is a military ___ near the beach.|base|chin,bucket,wrapper|海邊附近有一個軍事基地。
+47|base|Smoke is thinnest near the ___ of the wall in a fire.|base|chin,bucket,wrapper|發生火災時，牆腳附近的煙最稀薄。
+47|fabric|This shirt is made of soft cotton ___.|fabric|dung,awe,oxygen|這件襯衫是用柔軟的棉布做的。
+47|fabric|Mom bought some colorful ___ to make curtains.|fabric|dung,awe,oxygen|媽媽買了一些彩色布料來做窗簾。
+47|fabric|Strong families are the ___ that holds our society together.|fabric|dung,awe,oxygen|健全的家庭是維繫社會的基本結構。
+47|wet|Cover your nose with a ___ towel if there is smoke.|wet|sour,pregnant,plastic|如果有煙，用濕毛巾摀住鼻子。
+47|wet|My shoes got ___ when I walked in the rain.|wet|sour,pregnant,plastic|我在雨中走路，鞋子都濕了。
+47|wet|Be careful! The floor is still ___ after cleaning.|wet|sour,pregnant,monthly|小心！地板剛拖完還是濕的。
+47|shallow|Little kids should only swim in the ___ end of the pool.|shallow|sour,pregnant,plastic|小孩子只能在游泳池的淺水區游泳。
+47|shallow|The river is ___ enough to walk across in summer.|shallow|sour,pregnant,plastic|這條河在夏天淺到可以走過去。
+47|shallow|Don't be so ___; beauty is not everything.|shallow|sour,pregnant,monthly|別那麼膚淺，外表不代表一切。
+47|reach|We finally ___ the top of the mountain at noon.|reached|married=marry,retired=retire,owed=owe|我們終於在中午抵達山頂。
+47|reach|I'm too short to ___ the books on the top shelf.|reach|marry,retire,owe|我太矮了，拿不到書架最上層的書。
+47|reach|You can ___ me by phone after six o'clock.|reach|marry,retire,owe|六點以後你可以打電話聯絡我。
+47|immediately|Leave the building ___ when you hear the fire alarm.|immediately|altogether,furthermore,therefore|聽到火災警報時，請立刻離開大樓。
+47|immediately|She answered my message ___ after she got it.|immediately|altogether,furthermore,upstairs|她一收到我的訊息就立刻回覆了。
+47|immediately|Call the doctor ___ if the baby has a high fever.|immediately|altogether,furthermore,therefore|如果寶寶發高燒，要立刻打電話給醫生。
+47|briefly|The teacher ___ explained the rules before the game started.|briefly|altogether,furthermore,therefore|比賽開始前，老師簡短地說明了規則。
+47|briefly|I met the famous singer ___ after her show.|briefly|altogether,furthermore,therefore|表演結束後，我和那位知名歌手短暫見了一面。
+47|briefly|Please tell us ___ about your summer vacation.|briefly|altogether,furthermore,therefore|請簡短地跟我們說說你的暑假。
+47|directly|This bus goes ___ to the airport without stopping.|directly|altogether,furthermore,therefore|這班公車中途不停，直達機場。
+47|directly|Don't look ___ at the sun; it can hurt your eyes.|directly|altogether,furthermore,therefore|不要直視太陽，會傷害你的眼睛。
+47|directly|You should talk to your teacher ___ about the problem.|directly|altogether,furthermore,therefore|你應該直接和老師談談這個問題。
+47|exit|Where is the nearest ___ in this shopping mall?|exit|chin,bucket,wrapper|這間購物中心最近的出口在哪裡？
+47|exit|Take ___ 3 of the MRT station to get to the museum.|Exit|Chin=chin,Bucket=bucket,Wrapper=wrapper|從捷運站三號出口出去就可以到博物館。
+47|exit|Don't block the fire ___ with boxes or bikes.|exit|chin,bucket,wrapper|不要用箱子或腳踏車擋住逃生出口。
+47|inhale|Try not to ___ the smoke when you escape from a fire.|inhale|marry,retire,owe|逃離火場時，盡量不要吸入濃煙。
+47|inhale|___ slowly through your nose and then breathe out.|Inhale|Marry=marry,Retire=retire,Owe=owe|用鼻子慢慢吸氣，然後吐氣。
+47|inhale|The hungry boy ___ his lunch in two minutes.|inhaled|married=marry,retired=retire,owed=owe|那個餓壞的男孩兩分鐘就把午餐吃光了。
+48|comfortably|The cat is sleeping ___ on the warm sofa.|comfortably|altogether,furthermore,therefore|貓咪舒服地睡在溫暖的沙發上。
+48|comfortably|This big family car can seat seven people ___.|comfortably|altogether,furthermore,therefore|這台大型家庭房車可以舒適地坐七個人。
+48|comfortably|Sit ___ and close your eyes for a minute.|comfortably|altogether,furthermore,therefore|舒服地坐好，閉上眼睛一分鐘。
+48|suddenly|The lights ___ went out during the storm.|suddenly|altogether,furthermore,therefore|暴風雨時燈突然熄滅了。
+48|suddenly|___, the ground began to shake, and everyone ran outside.|Suddenly|Altogether=altogether,Furthermore=furthermore,Therefore=therefore|突然間地面開始搖晃，大家都跑到外面去。
+48|suddenly|The baby ___ started to cry in the middle of the night.|suddenly|altogether,furthermore,therefore|寶寶半夜突然哭了起來。
+48|back and forth|The lamp swung ___ during the earthquake.|back and forth|due to,short on,ahead of|地震時檯燈來回搖晃。
+48|back and forth|He walked ___ in the room while he waited for the news.|back and forth|due to,short on,ahead of|他在房間裡來回踱步，等待消息。
+48|back and forth|The kids threw the ball ___ in the yard.|back and forth|due to,short on,ahead of|孩子們在院子裡把球丟來丟去。
+48|realize|I didn't ___ that it was so late until I looked at the clock.|realize|marry,retire,owe|直到看了時鐘，我才發現已經這麼晚了。
+48|realize|She ___ that she had left her phone on the bus.|realized|married=marry,retired=retire,owed=owe|她發現自己把手機忘在公車上了。
+48|realize|Do you ___ how important sleep is for your health?|realize|marry,retire,owe|你了解睡眠對健康有多重要嗎？
+48|earthquake|Taiwan has hundreds of small ___ every single year.|earthquakes|chins=chin,buckets=bucket,wrappers=wrapper|台灣每年都有好幾百次小地震。
+48|earthquake|During an ___, hide under a strong table.|earthquake|oven,oak,onion|地震時要躲在堅固的桌子底下。
+48|earthquake|The big ___ in 1999 destroyed many buildings in central Taiwan.|earthquake|chin,bucket,wrapper|一九九九年的大地震毀了台灣中部許多建築。
+48|per|The speed limit here is fifty kilometers ___ hour.|per|despite,amid,onto|這裡的速限是每小時五十公里。
+48|per|The tickets cost three hundred dollars ___ person.|per|despite,amid,onto|票價每人三百元。
+48|per|My cousin earns two hundred dollars ___ hour at the coffee shop.|per|despite,amid,onto|我表哥在咖啡店每小時賺兩百元。
+48|undersea|Some big earthquakes happen because of ___ volcanoes near Japan.|undersea|sour,pregnant,plastic|有些大地震是日本附近的海底火山造成的。
+48|undersea|The long ___ tunnel connects the two islands by train.|undersea|sour,pregnant,monthly|這條長長的海底隧道用火車連接兩座島嶼。
+48|undersea|Divers love to explore the beautiful ___ world.|undersea|sour,pregnant,monthly|潛水員喜歡探索美麗的海底世界。
+48|plate|Earthquakes happen when the ___ under the ground move.|plates|chins=chin,buckets=bucket,wrappers=wrapper|地底下的板塊移動時就會發生地震。
+48|plate|Please put a ___ and a pair of chopsticks on the table.|plate|chin,bucket,wrapper|請在桌上擺一個盤子和一雙筷子。
+48|plate|He ate a whole ___ of fried rice by himself.|plate|chin,bucket,wrapper|他一個人吃了一整盤炒飯。
+48|cause|Smoking can ___ many serious health problems for you and others.|cause|marry,retire,owe|抽菸會對你和別人引起許多嚴重的健康問題。
+48|cause|The heavy rain ___ floods in many cities.|caused|married=marry,retired=retire,owed=owe|大雨在許多城市造成了水災。
+48|cause|What ___ the car accident on the highway last night?|caused|married=marry,retired=retire,owed=owe|昨晚高速公路上的車禍是什麼造成的？
+48|beneath|The cat is sleeping ___ the table in the kitchen.|beneath|despite,plus,including|貓在廚房的桌子底下睡覺。
+48|beneath|The plates ___ the ground move slowly all the time.|beneath|despite,plus,including|地底下的板塊一直在緩慢移動。
+48|beneath|We found some old coins ___ the floor of the house.|beneath|despite,plus,including|我們在房子的地板下找到一些舊錢幣。
+48|active|My grandma is still very ___ at the age of eighty.|active|sour,pregnant,plastic|我奶奶八十歲了還是很活躍。
+48|active|There are still many ___ volcanoes in Japan today.|active|sour,pregnant,plastic|日本至今仍有很多活火山。
+48|active|She is an ___ member of the school music club.|active|edible,iced,oral|她是學校音樂社的活躍成員。
+48|zone|Taiwan is in an earthquake ___, so we have many quakes.|zone|chin,bucket,wrapper|台灣位於地震帶，所以地震很多。
+48|zone|Please drive slowly when you are in the school ___.|zone|chin,bucket,wrapper|在學校區域內請慢慢開車。
+48|zone|This part of the park is a no-smoking ___.|zone|chin,bucket,wrapper|公園的這個區域是禁菸區。
+48|constant|The baby needs ___ care from her parents.|constant|sour,pregnant,plastic|寶寶需要父母不斷的照顧。
+48|constant|The ___ noise from the street kept me awake all night.|constant|sour,pregnant,plastic|街上不停的噪音讓我整晚睡不著。
+48|constant|Keep the water at a ___ temperature for the fish.|constant|sour,pregnant,monthly|為了魚，把水保持在恆定的溫度。
+48|amount|Eat a small ___ of food before you go swimming.|amount|chin,bucket,wrapper|游泳前只吃少量的食物。
+48|amount|The ___ of rain this year is less than last year.|amount|chin,bucket,wrapper|今年的雨量比去年少。
+48|amount|A large ___ of money was stolen from the bank.|amount|chin,bucket,wrapper|一大筆錢從銀行被偷走了。
+48|occur|Earthquakes ___ quite often in countries like Japan and Taiwan.|occur|marry,retire,owe|在日本和台灣這樣的國家，地震相當常發生。
+48|occur|The accident ___ at about nine o'clock last night.|occurred|married=marry,retired=retire,owed=owe|那場意外大約發生在昨晚九點。
+48|occur|Did it ever ___ to you that she might be sad?|occur|marry,retire,owe|你有沒有想過她可能很難過？
+48|unlucky|I was ___ to miss the last train home.|unlucky|sour,pregnant,plastic|我很倒霉，錯過了回家的末班車。
+48|unlucky|Some people think thirteen is an ___ number.|unlucky|edible,iced,oral|有些人認為十三是不吉利的數字。
+48|unlucky|The ___ team lost the game in the last minute.|unlucky|sour,pregnant,plastic|那支運氣不好的隊伍在最後一分鐘輸了比賽。
+48|quake|The whole building began to ___ during the earthquake.|quake|marry,retire,owe|地震時整棟大樓開始震動。
+48|quake|The little boy was ___ with fear in the dark.|quaking|marrying=marry,retiring=retire,owing=owe|小男孩在黑暗中怕得發抖。
+48|quake|My legs ___ when I stood on the stage for the first time.|quaked|married=marry,retired=retire,owed=owe|我第一次站上舞台時腿都在發抖。
+49|football|In the U.S., ___ players wear helmets to protect their heads.|football|chin,bucket,wrapper|在美國，美式足球員會戴頭盔保護頭部。
+49|football|My brother and his friends play ___ in the park every Sunday.|football|dung,awe,grammar|我哥哥和他的朋友每個星期天都在公園踢足球。
+49|football|The ___ game on TV last night was really exciting.|football|chin,bucket,wrapper|昨晚電視上的足球賽真的很刺激。
+49|player|He is the best ___ on our school basketball team.|player|chin,bucket,wrapper|他是我們校籃隊裡最厲害的球員。
+49|player|Each team has eleven ___ on the field during a soccer game.|players|chins=chin,buckets=bucket,wrappers=wrapper|足球賽時，每隊在場上有十一名球員。
+49|player|My dad bought an old music ___ at the flea market last Sunday.|player|chin,bucket,wrapper|我爸爸上星期天在跳蚤市場買了一台舊的音樂播放機。
+49|helmet|Always wear a ___ when you ride a bike or a scooter.|helmet|chin,bucket,wrapper|騎腳踏車或機車時一定要戴安全帽。
+49|helmet|The football player took off his ___ after the game.|helmet|chin,bucket,wrapper|那名美式足球員賽後脫下了頭盔。
+49|helmet|The workers at the building site must wear hard ___.|helmets|chins=chin,buckets=bucket,wrappers=wrapper|工地的工人必須戴工程安全帽。
+49|oval|The football used in American football has an ___ shape.|oval|edible,iced,oral|美式足球用的球是橢圓形的。
+49|oval|We sat around a big ___ table in the meeting room.|oval|sour,pregnant,plastic|我們圍坐在會議室裡一張大橢圓形桌子旁。
+49|oval|Her face is ___, so short hair looks good on her.|oval|sour,pregnant,plastic|她是鵝蛋臉，所以短髮很適合她。
+49|aim|The ___ of this game is to score more points than the other team.|aim|chin,bucket,wrapper|這個遊戲的目的是比對方得更多分。
+49|aim|My ___ is to read one English book every month.|aim|chin,bucket,wrapper|我的目標是每個月讀一本英文書。
+49|aim|The main ___ of our club is to help kids learn to swim.|aim|chin,bucket,wrapper|我們社團的主要目標是幫助孩子學游泳。
+49|score|Our team ___ three goals in the first half.|scored|married=marry,retired=retire,owed=owe|我們隊在上半場踢進了三球。
+49|score|You need to ___ at least sixty points to pass the test.|score|marry,retire,owe|你至少要考到六十分才能及格。
+49|score|The famous player ___ twenty points in the basketball game last night.|scored|married=marry,retired=retire,owed=owe|那位知名球員昨晚在籃球賽中得了二十分。
+49|field|The players ran onto the ___ when the game began.|field|chin,bucket,wrapper|比賽開始時，球員們跑進了球場。
+49|field|Farmers are working in the rice ___ under the hot sun.|fields|chins=chin,buckets=bucket,wrappers=wrapper|農夫們在烈日下的稻田裡工作。
+49|field|My aunt is an expert in the ___ of science.|field|chin,bucket,wrapper|我阿姨是科學領域的專家。
+49|goal|The goalkeeper jumped high to stop the ball from going into the ___.|goal|chin,bucket,wrapper|守門員高高跳起，擋住球不讓它進球門。
+49|goal|He scored the winning ___ in the last minute of the game.|goal|chin,bucket,wrapper|他在比賽最後一分鐘踢進致勝的一球。
+49|goal|The ball hit the top of the ___ and bounced out.|goal|chin,bucket,wrapper|球打到球門的上緣彈了出去。
+49|confusion|There was a lot of ___ about the new rules at first.|confusion|dung,awe,oxygen|一開始大家對新規則很困惑。
+49|confusion|To avoid ___, please write your name on your bag.|confusion|dung,awe,oxygen|為了避免搞混，請在你的書包上寫名字。
+49|confusion|In the ___ after the earthquake, I lost my little brother.|confusion|dung,awe,oxygen|地震後一片混亂中，我和弟弟走散了。
+49|former|Of the two shirts, I like the ___ better than the latter.|former|chin,bucket,wrapper|兩件襯衫之中，我比較喜歡前者。
+49|former|Of the two ideas, the ___ is cheaper but the latter is faster.|former|chin,bucket,wrapper|這兩個點子之中，前者比較便宜，但後者比較快。
+49|former|I have a cat and a dog; the ___ sleeps all day, but the latter loves to run.|former|chin,bucket,wrapper|我養了一隻貓和一隻狗，前者整天睡覺，後者卻很愛跑。
+49|latter|Between tea and coffee, I prefer the ___ in the morning.|latter|chin,bucket,wrapper|茶和咖啡之間，早上我比較喜歡後者。
+49|latter|Amy can sing and dance, but she is better at the ___.|latter|chin,bucket,wrapper|艾咪會唱歌也會跳舞，但她比較擅長後者。
+49|latter|Tom and Ben are brothers; the ___ is taller.|latter|chin,bucket,wrapper|湯姆和班是兄弟，後者比較高。
+49|shoulder|My ___ hurts after carrying the heavy bag all day.|shoulder|chin,bucket,wrapper|揹了一整天的重包包，我的肩膀好痛。
+49|shoulder|The little girl sat on her father's ___ to watch the parade.|shoulders|chins=chin,buckets=bucket,wrappers=wrapper|小女孩坐在爸爸的肩膀上看遊行。
+49|shoulder|He carried his little sister on his ___ all the way home.|shoulders|chins=chin,buckets=bucket,wrappers=wrapper|他一路把妹妹扛在肩上回家。
+49|pad|Wear knee ___ when you learn to skate.|pads|chins=chin,buckets=bucket,wrappers=wrapper|學溜冰的時候要戴護膝。
+49|pad|She wrote the phone number on a small ___ of paper.|pad|chin,bucket,wrapper|她把電話號碼寫在一小本便條紙上。
+49|gear|Don't forget to bring your camping ___ for the trip.|gear|dung,awe,oxygen|別忘了帶你的露營裝備去旅行。
+49|gear|Football players need a lot of special ___ to play safely.|gear|dung,awe,oxygen|美式足球員需要很多特殊裝備才能安全比賽。
+49|gear|Put your swimming ___ in this bag before we go.|gear|dung,awe,oxygen|出發前把你的游泳用具放進這個袋子。
+49|except|Everyone ___ Tom came to the class party on Friday.|except|despite,onto,within|除了湯姆之外，大家都來參加了星期五的班級派對。
+49|except|The shop is open every day ___ Monday.|except|despite,onto,within|這家店除了星期一，每天都有營業。
+49|except|I like all vegetables ___ carrots and onions.|except|despite,onto,within|除了紅蘿蔔和洋蔥，我所有蔬菜都喜歡。
+49|goalkeeper|Only the ___ can touch the ball with his hands in soccer.|goalkeeper|chin,bucket,wrapper|足球比賽中只有守門員可以用手碰球。
+49|goalkeeper|Our ___ stopped five shots in the final game.|goalkeeper|chin,bucket,wrapper|我們的守門員在決賽中擋下了五次射門。
+50|cave|We used flashlights to explore the dark ___.|cave|chin,bucket,wrapper|我們用手電筒探索黑暗的洞穴。
+50|cave|Bats sleep in the ___ during the day.|cave|chin,bucket,wrapper|蝙蝠白天在洞穴裡睡覺。
+50|cave|Early humans lived in ___ and drew pictures on the walls.|caves|chins=chin,buckets=bucket,wrappers=wrapper|早期人類住在洞穴裡，並在牆上畫畫。
+50|statue|There is a bronze ___ of Confucius in front of the school.|statue|chin,bucket,wrapper|學校前面有一尊孔子銅像。
+50|statue|The Statue of Liberty is a famous ___ in New York.|statue|chin,bucket,wrapper|自由女神像是紐約一座有名的雕像。
+50|statue|The museum has many stone ___ from ancient China.|statues|chins=chin,buckets=bucket,wrappers=wrapper|博物館有許多來自古代中國的石雕像。
+50|metal|This box is made of ___, so it is very heavy.|metal|dung,awe,oxygen|這個箱子是金屬做的，所以很重。
+50|metal|Gold and silver are both valuable kinds of ___.|metal|dung,awe,oxygen|金和銀都是貴重的金屬。
+50|metal|Don't put ___ spoons in the microwave oven.|metal|chin,bucket,wrapper|不要把金屬湯匙放進微波爐。
+50|detailed|The teacher gave us a ___ plan for the school trip.|detailed|sour,pregnant,plastic|老師給了我們一份詳細的校外教學計畫。
+50|detailed|This map is very ___ and shows every small street.|detailed|sour,pregnant,plastic|這張地圖非常詳細，每條小街都有標出來。
+50|detailed|She wrote a ___ report about the old temple.|detailed|sour,pregnant,monthly|她寫了一份關於那座老廟的詳細報告。
+50|scene|The ___ from the top of Taipei 101 is amazing.|scene|chin,bucket,wrapper|從台北一〇一頂樓看出去的景色很驚人。
+50|scene|This painting shows a ___ of people at a busy market.|scene|chin,bucket,wrapper|這幅畫描繪了熱鬧市場裡人們的景象。
+50|scene|The last ___ of the movie made everyone cry.|scene|chin,bucket,wrapper|電影的最後一幕讓大家都哭了。
+50|scroll|The old Chinese painting is on a long ___.|scroll|chin,bucket,wrapper|那幅中國古畫畫在一幅長卷軸上。
+50|scroll|The museum keeps the ancient ___ in a dark room.|scrolls|chins=chin,buckets=bucket,wrappers=wrapper|博物館把古老的卷軸存放在暗室裡。
+50|scroll|The artist painted the whole river on one long paper ___.|scroll|chin,bucket,wrapper|畫家把整條河畫在一幅長長的紙卷軸上。
+50|effect|The medicine had a quick ___ on my headache.|effect|chin,bucket,wrapper|這個藥對我的頭痛很快就見效了。
+50|effect|The movie used amazing special ___ to show the war.|effects|chins=chin,buckets=bucket,wrappers=wrapper|那部電影用了驚人的特效呈現戰爭場面。
+50|effect|Too much screen time has a bad ___ on children's eyes.|effect|chin,bucket,wrapper|看太多螢幕對孩子的眼睛有不好的影響。
+50|complete|My little brother has a ___ set of dinosaur cards.|complete|sour,pregnant,plastic|我弟弟有一整套完整的恐龍卡。
+50|complete|This is the ___ set of Harry Potter books.|complete|sour,pregnant,plastic|這是一整套完整的哈利波特書。
+50|complete|The plan was a ___ failure, and nobody came to the party.|complete|sour,pregnant,plastic|這個計畫徹底失敗，沒有人來參加派對。
+50|history|Taiwan has a long and interesting ___ that we should learn.|history|dung,awe,oxygen|台灣有悠久又有趣的歷史，值得我們學習。
+50|history|I learned about the Tang Dynasty in ___ class today.|history|dung,awe,grammar|我今天在歷史課學到了唐朝。
+50|history|This old house has more than a hundred years of ___.|history|dung,awe,oxygen|這棟老房子有一百多年的歷史。
+50|cover|Please ___ your mouth with your arm when you cough.|cover|marry,retire,owe|咳嗽時請用手臂摀住嘴巴。
+50|cover|The test will ___ chapters one to five.|cover|marry,retire,owe|這次考試範圍涵蓋第一到第五章。
+50|cover|Snow ___ the top of the mountain in winter.|covers|marries=marry,retires=retire,owes=owe|冬天時，雪覆蓋著山頂。
+50|specific|Can you give me a more ___ example?|specific|sour,pregnant,plastic|你可以給我一個更具體的例子嗎？
+50|specific|Each student has a ___ job to do for the class party.|specific|sour,pregnant,plastic|每個學生都有一項特定的工作要為班級派對做。
+50|specific|The museum is open only at ___ times on weekends.|specific|sour,pregnant,monthly|博物館週末只在特定時間開放。
+50|index|Look up the word "temple" in the ___ at the back of the book.|index|chin,bucket,wrapper|在書後面的索引查「寺廟」這個字。
+50|index|The ___ shows on which page each topic appears.|index|chin,bucket,wrapper|索引顯示每個主題出現在哪一頁。
+50|index|The price ___ went up again this month.|index|chin,bucket,wrapper|這個月的物價指數又上漲了。
+50|photography|My uncle is very interested in ___ and takes pictures every weekend.|photography|dung,awe,grammar|我叔叔對攝影很有興趣，每個週末都會去拍照。
+50|photography|She took a ___ class to learn how to use her new camera.|photography|dung,awe,grammar|她上了攝影課，學習怎麼用她的新相機。
+50|photography|The museum has a special show of ___ from the 1950s.|photography|dung,awe,grammar|博物館有一場一九五〇年代攝影作品的特展。
+50|painting|This ___ of the mountains was made by a famous artist.|painting|chin,bucket,wrapper|這幅山景畫是一位知名畫家畫的。
+50|painting|My sister enjoys ___ and drawing in her free time.|painting|dung,awe,grammar|我姊姊空閒時喜歡畫畫和素描。
+50|painting|The museum has more than five hundred ___ on display.|paintings|chins=chin,buckets=bucket,wrappers=wrapper|博物館展出五百多幅畫作。
+50|army|My cousin joined the ___ after he graduated from college.|army|chin,bucket,wrapper|我表哥大學畢業後加入了陸軍。
+50|army|The ___ helped people after the big earthquake.|army|chin,bucket,wrapper|大地震後軍隊幫助了民眾。
+50|army|The clay ___ in Xi'an is more than two thousand years old.|army|chin,bucket,wrapper|西安的兵馬俑有兩千多年的歷史。
+50|pole|There is a flag on the top of the tall ___.|pole|chin,bucket,wrapper|高高的旗竿頂端有一面旗子。
+50|pole|Polar bears and seals live near the North ___.|Pole|Chin=chin,Bucket=bucket,Wrapper=wrapper|北極熊和海豹生活在北極附近。
+50|pole|The fisherman sat by the river with his fishing ___.|pole|chin,bucket,wrapper|漁夫拿著釣竿坐在河邊。
