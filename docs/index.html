@@ -471,7 +471,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     <div class="seg multi" role="group" aria-label="寂天題型">
       <button data-j="e" aria-pressed="true">英翻中</button>
       <button data-j="c" aria-pressed="true">中翻英</button>
-      <button data-j="s" aria-pressed="true">選擇題（例句填空）</button><button data-j="g" aria-pressed="true">單字＋文法</button>
+      <button data-j="s" aria-pressed="true">選擇題（例句填空）</button><button data-j="g" aria-pressed="true">單字＋文法</button><button data-j="z" aria-pressed="true">克漏字</button>
     </div>
     <div class="hint" id="jtHint"></div>
   </div>
@@ -749,16 +749,16 @@ let types = new Set(KINDS);
 try { const t = JSON.parse(localStorage.getItem('types') || 'null'); if (Array.isArray(t)) { types = new Set(t.filter(k => KINDS.includes(k))); if (!localStorage.getItem('types2')) EXTRA.forEach(k => types.add(k)); } } catch (e) {}
 const kindCode = () => book === 'jt' ? 'jt' : book === 'kb' ? 'tb' : types.size === KINDS.length ? 'all' : KINDS.filter(k => types.has(k)).join('+');
 // 寂天 Ready for Reading Success 3：另一本教材，用單元（U1–U50）選範圍；題目在 jitian.json，載入後接在 DATA.bank 後面
-let book = 'main', JT = null, jtDirs = new Set(['e', 'c', 's', 'g']);
+let book = 'main', JT = null, jtDirs = new Set(['e', 'c', 's', 'g', 'z']);
 const JT_EXAM = [21, 30];   // 本次段考範圍
 // 課本（翰林 iEnglish 三年級 L3–L4）：題目在 textbook.json，題型代碼 k = 'tb'
-let KB = null, kbUnits = new Set([3, 4]), kbJs = new Set(['e', 'c', 's', 'g', 'q', 'd', 't', 'r']);
-try { const x = JSON.parse(localStorage.getItem('kbJs') || 'null'); if (Array.isArray(x) && x.length) { kbJs = new Set(x); if (!localStorage.getItem('kbJsR')) kbJs.add('r'); } localStorage.setItem('kbJsR', '1'); const y = JSON.parse(localStorage.getItem('kbUnits') || 'null'); if (Array.isArray(y) && y.length) kbUnits = new Set(y); } catch (e) {}
-const KB_J = {e: '英翻中', c: '中翻英', s: '例句填空', g: '文法句型', q: '會考考古題', d: '習作對話', t: '背誦句', r: '課文理解'};
+let KB = null, kbUnits = new Set([3, 4]), kbJs = new Set(['e', 'c', 's', 'g', 'q', 'd', 't', 'r', 'z']);
+try { const x = JSON.parse(localStorage.getItem('kbJs') || 'null'); if (Array.isArray(x) && x.length) { kbJs = new Set(x); if (!localStorage.getItem('kbJsR')) kbJs.add('r'); if (!localStorage.getItem('kbJsZ')) kbJs.add('z'); } localStorage.setItem('kbJsR', '1'); const y = JSON.parse(localStorage.getItem('kbUnits') || 'null'); if (Array.isArray(y) && y.length) kbUnits = new Set(y); } catch (e) {}
+const KB_J = {e: '英翻中', c: '中翻英', s: '例句填空', g: '文法句型', q: '會考考古題', d: '習作對話', t: '背誦句', r: '課文理解', z: '克漏字'};
 const isBk = q => q.k === 'jt' || q.k === 'tb';
 // 二段複習（課本 L3–L4）已經下架：入口拿掉了，渲染用的分支留著當死碼（和寂天共用），
 // 以後要為別次段考復活比較快。舊的 localStorage 值要退回單字書，不然會卡在沒有 UI 的模式。
-try { if (localStorage.getItem('book') === 'kb') { localStorage.removeItem('book'); } if (localStorage.getItem('book') === 'jt') book = 'jt'; const d = JSON.parse(localStorage.getItem('jtDirs') || 'null'); if (Array.isArray(d) && d.length) jtDirs = new Set(d.filter(x => 'ecsg'.includes(x))); if (!localStorage.getItem('jtDirs2')) jtDirs.add('s'); if (!localStorage.getItem('jtDirs3')) jtDirs.add('g'); } catch (e) {}
+try { if (localStorage.getItem('book') === 'kb') { localStorage.removeItem('book'); } if (localStorage.getItem('book') === 'jt') book = 'jt'; const d = JSON.parse(localStorage.getItem('jtDirs') || 'null'); if (Array.isArray(d) && d.length) jtDirs = new Set(d.filter(x => 'ecsgz'.includes(x))); if (!localStorage.getItem('jtDirs2')) jtDirs.add('s'); if (!localStorage.getItem('jtDirs3')) jtDirs.add('g'); if (!localStorage.getItem('jtDirs4')) jtDirs.add('z'); } catch (e) {}
 const jtRange = () => { let a = +$('jtFrom').value, b = +$('jtTo').value; if (a > b) [a, b] = [b, a]; return [a, b]; };
 const jtLab = q => 'U' + q.u;
 // 克漏字：docs/cloze/index.json 列出各回篇數，作答時才載入該回的文章
@@ -818,14 +818,18 @@ function pool(){
     if (!KB) return {days: [], all: [], sentences: 0, passages: []};
     const all = [], keys = new Set();
     KB.idx.forEach(qi => { const q = DATA.bank[qi]; if (kbUnits.has(q.u) && kbJs.has(q.j)) { all.push(qi); keys.add(q.g); } });
-    return {days: [3], all, sentences: keys.size, passages: [], words: keys.size};
+    const kbP = [];
+    if (kbJs.has('z')) kbUnits.forEach(u => { const k = 'TB' + u; for (let p = 0; p < (CLOZE.units[k] || 0); p++) kbP.push({u: k, p}); });
+    return {days: [3], all, sentences: keys.size, passages: kbP, words: keys.size};
   }
   if (book === 'jt') {
     session_days = new Set();
     if (!JT) return {days: [], all: [], sentences: 0, passages: []};
     const [a, b] = jtRange(), all = [], keys = new Set();
     JT.idx.forEach(qi => { const q = DATA.bank[qi]; if (q.u >= a && q.u <= b && jtDirs.has(q.j)) { all.push(qi); keys.add(q.g); } });
-    return {days: [a], all, sentences: keys.size, passages: [], words: keys.size};
+    const jtP = [];
+    if (jtDirs.has('z')) for (let u = a; u <= b; u++) { const k = 'JT' + u; for (let p = 0; p < (CLOZE.units[k] || 0); p++) jtP.push({u: k, p}); }
+    return {days: [a], all, sentences: keys.size, passages: jtP, words: keys.size};
   }
   const days = selectedDays(); const all = new Set(); const keys = new Set();
   days.forEach(i => DATA.days[i].forEach(qi => {
@@ -1788,7 +1792,7 @@ $('jtFrom').onchange = $('jtTo').onchange = () => { const [a, b] = jtRange(); jt
 document.querySelectorAll('[data-j]').forEach(b => b.onclick = () => {
   const j = b.dataset.j; jtDirs.has(j) ? jtDirs.delete(j) : jtDirs.add(j);
   document.querySelectorAll('[data-j]').forEach(x => x.setAttribute('aria-pressed', jtDirs.has(x.dataset.j)));
-  try { localStorage.setItem('jtDirs', JSON.stringify([...jtDirs])); localStorage.setItem('jtDirs2', '1'); localStorage.setItem('jtDirs3', '1'); } catch (e) {}
+  try { localStorage.setItem('jtDirs', JSON.stringify([...jtDirs])); localStorage.setItem('jtDirs2', '1'); localStorage.setItem('jtDirs3', '1'); localStorage.setItem('jtDirs4', '1'); } catch (e) {}
   update(); });
 document.querySelectorAll('[data-j]').forEach(x => x.setAttribute('aria-pressed', jtDirs.has(x.dataset.j)));
 $('mRange').onclick = () => setMode('range');

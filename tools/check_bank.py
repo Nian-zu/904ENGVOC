@@ -204,7 +204,13 @@ def known(w):
 idx_path = os.path.join(ROOT, 'docs', 'cloze', 'index.json')
 units = json.load(open(idx_path, encoding='utf-8'))['units'] if os.path.exists(idx_path) else {}
 short = []
-for unit in sorted(units, key=lambda u: -int(u[1:])):
+# 回次有兩種寫法：D<天數>（日曆版）和 JT<單元>／TB<單元>（寂天／單字書），
+# 所以不能直接 int(u[1:])，要先照前綴分組再照數字排。
+def _ukey(u):
+    return (re.sub(r'\d+.*', '', u), -int(re.sub(r'\D', '', u) or 0))
+
+
+for unit in sorted(units, key=_ukey):
     data = json.load(open(os.path.join(ROOT, 'docs', 'cloze', unit + '.json'), encoding='utf-8'))
     for p in data['passages']:
         tag = f'克漏字 {p["id"]}「{p["title"]}」'

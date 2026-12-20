@@ -57,12 +57,29 @@ def main():
     nxt = max([BASE - 1] + list(ids.values())) + 1
     index, errs = {}, []
     os.makedirs(OUT, exist_ok=True)
-    for path in sorted(glob.glob(os.path.join(SRC, 'D*.txt')), key=lambda p: -int(re.sub(r'\D', '', os.path.basename(p)))):
+    # D* 是日曆版（按天），JT*／TB* 是按單元出的（寂天／單字書）。
+    # 排序先照前綴再照數字，混在一起才不會交錯；題號一旦編過就固定在 cloze_ids.json，
+    # 所以順序只影響「新題號的配發次序」，不影響既有題目。
+    def sortkey2(kv):
+        u = kv[0]
+        return (re.sub(r'\d+.*', '', u), -int(re.sub(r'\D', '', u) or 0))
+
+    def sortkey(p):
+        b = os.path.basename(p)
+        return (re.sub(r'\d+.*', '', b), -int(re.sub(r'\D', '', b) or 0))
+    paths = sorted(glob.glob(os.path.join(SRC, 'D*.txt'))
+                   + glob.glob(os.path.join(SRC, 'JT*.txt'))
+                   + glob.glob(os.path.join(SRC, 'TB*.txt')), key=sortkey)
+    for path in paths:
         unit, ps, e = parse(path)
         errs += e
-        if unit not in labels:
-            errs.append(f'{unit}：不是有效的回數'); continue
-        d = labels.index(unit)
+        if unit in labels:
+            d = labels.index(unit)                    # 日曆版：天數索引
+        elif re.fullmatch(r'(JT|TB)\d+', unit):
+            d = unit                                  # 按單元：直接存字串
+            # Code.gs 第 145 行：第三個欄位是字串就直接當範圍名稱用，是數字才換算成 D<n>
+        else:
+            errs.append(f'{unit}：不是有效的回數或單元'); continue
         pub = []
         for p in ps:
             pid = f'{unit}-{p["n"]:02d}'
@@ -87,7 +104,7 @@ def main():
     json.dump({'units': index}, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(key, open(KEY, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(ids, open(IDS, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
-    print('克漏字：', ', '.join(f'{u} {n} 篇' for u, n in sorted(index.items(), key=lambda x: -int(x[0][1:]))) or '（無）')
+    print('克漏字：', ', '.join(f'{u} {n} 篇' for u, n in sorted(index.items(), key=sortkey2)) or '（無）')
     for e in errs: print('錯誤：', e)
     sys.exit(1 if errs else 0)
 
