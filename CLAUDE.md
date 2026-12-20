@@ -41,7 +41,46 @@
 
 ---
 
-## 2. 建置流程：順序會壞事
+## 2. 從收稿到上線的完整流程
+
+新的對話第一件事是把 repo 弄到手（工作區不會跟著對話走）：
+
+```bash
+git clone https://github.com/Nian-zu/904ENGVOC.git /home/claude/904engvoc
+cd /home/claude/904engvoc
+```
+
+收到外部交回的內容之後，**整條路是這樣**：
+
+```bash
+# 1. 驗證（先不寫檔，看完所有問題再動手）—— 各任務的指令見第 7 節
+python3 tools/csv2word.py 新檔.csv --dry-run
+
+# 2. 跨檔重複要另外比對（驗證程式只看同一個檔案內）
+
+# 3. 併入來源檔，然後重建
+bash tools/build.sh
+python3 tools/check_bank.py      # 沒過就不要往下走
+python3 tools/split_bank.py
+
+# 4. 上線 = 推到 main
+git add -A && git commit && git pull --rebase origin main && git push origin HEAD:main
+```
+
+**推到 `main` 之後 GitHub Pages 會自動發布 `docs/`，1–2 分鐘後學生重新整理就拿到新題目。
+不需要任何額外的部署動作。**
+
+唯一的例外是 `apps-script/Code.gs` —— **那個不會自動上線**，見第 5 節。
+
+### 外部協作不碰 repo（刻意的）
+
+產題的帳號只交檔案（CSV／TXT／JSONL），**驗證和併入都在這邊做**。
+規格書裡明寫「不要動 repo 裡任何檔案」。這樣內容有錯不會直接弄壞線上網站，
+而且每一批都一定會過守門員。不要為了省事改成讓對方直接提交。
+
+---
+
+## 3. 建置流程：順序會壞事
 
 ```bash
 bash tools/build.sh          # apply_review → add_zh → add_why → build_dual
@@ -62,7 +101,7 @@ python3 tools/split_bank.py  # 切分檔
 
 ---
 
-## 3. 驗證程式的排除條件是調校過的，不是漏洞
+## 4. 驗證程式的排除條件是調校過的，不是漏洞
 
 `check_bank.py` 和 `tools/cloze/check_new.py` 裡有一些看起來像「漏掉」的排除條件。
 **那些都是掃過全庫、逐筆判斷誤報之後才加的**，拿掉會讓守門員變成雜訊來源。
@@ -89,7 +128,7 @@ python3 tools/split_bank.py  # 切分檔
 
 ---
 
-## 4. 只有老師能做的事
+## 5. 只有老師能做的事
 
 我改了檔案不會自動生效的部分：
 
@@ -97,7 +136,7 @@ python3 tools/split_bank.py  # 切分檔
    不重新部署，`Code.gs` 的改動（BOSS 平衡、名單、測試帳號）都不會上線。
 2. **`setupDailyMail` 要手動跑一次**（建立 21:30 的觸發器並授權寄信），老師還沒跑過。
 
-## 5. 名單與帳號
+## 6. 名單與帳號
 
 - **名單以試算表的「名單」分頁為準**，前端和儀表板都改成從伺服器讀（`action=names`），
   寫死的清單只當 fallback。改名單**不需要改程式**。
@@ -109,7 +148,7 @@ python3 tools/split_bank.py  # 切分檔
 
 ---
 
-## 6. 委外流程
+## 7. 委外流程
 
 外部協作（另一個 Claude 帳號）產內容，我驗證後併入。規格書都在 `tools/spec/`。
 
@@ -171,7 +210,7 @@ python3 tools/split_bank.py  # 切分檔
 
 ---
 
-## 7. 已知的資料怪癖
+## 8. 已知的資料怪癖
 
 - **「級數 1／2／\*」不是書本編號**，是教育部的「基本 1200 字／其他常用 800 字／超出 2000 字」。
   不要和 RS2／RS3 混在一起。
@@ -188,7 +227,7 @@ python3 tools/split_bank.py  # 切分檔
 
 ---
 
-## 8. 還沒做的事
+## 9. 還沒做的事
 
 依優先度：
 
@@ -204,7 +243,7 @@ python3 tools/split_bank.py  # 切分檔
 
 ---
 
-## 9. 工作慣例
+## 10. 工作慣例
 
 - **commit 訊息寫「為什麼」，不只寫「做了什麼」** —— 這個 repo 的 commit 是主要的決策紀錄
 - 每個 commit 附 `Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>`
