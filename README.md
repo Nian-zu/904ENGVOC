@@ -1,4 +1,7 @@
-# 永中904每日背英單（GitHub Pages ＋ Google 試算表）
+# 永中每日背英單（GitHub Pages ＋ Google 試算表）
+
+> 接手開發前請先讀 **[CLAUDE.md](CLAUDE.md)** —— 那裡記的是決策脈絡和踩過的坑。
+> 這份 README 只講操作。
 
 - 學生測驗頁：https://nian-zu.github.io/904ENGVOC/
 - 成績：自動寫進 Google 試算表「904 英文每日測驗成績」
@@ -7,7 +10,10 @@
 
 ```
 docs/index.html        學生測驗頁（GitHub Pages 從 docs 資料夾發布）
-docs/bank.json         題庫（183 天 × 每天 100 題）
+docs/bank.json         題庫（183 天，30,101 題；每天從中抽題）
+docs/jitian.json       寂天 RS3 題庫（3,196 題）
+docs/textbook.json     學校課本題庫（695 題）
+docs/cloze/            克漏字（129 回、3,870 篇）
 docs/answer-key.json   答案卷（Apps Script 用來重新計分）
 apps-script/Code.gs    貼到 Google 試算表 Apps Script 的成績接收程式
 ```
@@ -38,5 +44,6 @@ apps-script/Code.gs    貼到 Google 試算表 Apps Script 的成績接收程式
 
 ## 可以自己改的地方
 
-- 座號清單：`docs/index.html` 的 `const SEATS = [...]`（目前沒有 8、22 號，30 號是測試用）
+- **座號清單不用改程式**：以試算表「名單」分頁為準，前端和儀表板都從伺服器讀（`action=names`），
+  程式裡寫死的只當連線失敗時的備援。測試帳號是 **35 號**（座號 30 是真學生）。
 - 起始日期：`docs/index.html` 的 `const START = new Date(2026, 10, 13);`（2026/11/13 = D183，月份從 0 算）
