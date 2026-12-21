@@ -244,7 +244,24 @@ for unit in sorted(units, key=_ukey):
         if not p.get('title'): E(f'{tag} 缺標題')
     if len(data['passages']) < 30: short.append(f'{unit} {len(data["passages"])} 篇')
 
+# ===== 題號撞號：最重要的一關 =====
+# Apps Script 的 loadKey_() 是「主檔 → 附加 → 寂天 → 課本」依序覆蓋同一個 map，
+# 兩種題目撞到同一個題號時後載的會蓋掉先載的，學生選對也會被判錯，而且錯得無聲無息。
+# 2026-12-19 真的發生過：附加題型沒有配號上限，從 40000 配到 50949 撞進寂天，
+# 950 題拿錯答案判，其中 700 題正解位置不同 → 12/20、12/21 兩天 45 次確定誤判。
+# 這一關就是當時沒有、所以沒擋下來的那一關。
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import idspace
+spaces = {'main': set(range(6061)), 'cloze': set(range(6061, len(K)))}
+for nm, fn in (('extra', 'answer-key-extra.json'), ('jt', 'answer-key-jt.json'), ('tb', 'answer-key-tb.json')):
+    fp = os.path.join(ROOT, 'docs', fn)
+    if os.path.exists(fp):
+        spaces[nm] = {int(x) for x in json.load(open(fp, encoding='utf-8'))}
+for e in idspace.check(spaces):
+    E(e)
+
 print(f'句子題 {len(bank)} 題；克漏字 {sum(units.values())} 篇（{len(units)} 回）')
+print('題號號段：' + '／'.join('%s %d 筆' % (k, len(v)) for k, v in spaces.items()))
 if short: print('未滿 30 篇的回：', '、'.join(short))
 missing = [l for l in labels if l not in units]
 if missing: print(f'還沒有克漏字的回：{len(missing)} 回（{missing[0]} … {missing[-1]}）')

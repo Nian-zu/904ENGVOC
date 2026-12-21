@@ -38,6 +38,7 @@ KINDS = ('sense', 'phrase', 'cap')
 # cloze 的三支工具各寫各的，cloze/check_new.py 那份最弱，不認 mice／teeth／won，
 # 把 45 篇其實合格的克漏字報成不合格。
 import inflect
+import idspace
 IRR, forms, word_re = inflect.IRR, inflect.forms, inflect.word_re
 
 
@@ -132,7 +133,9 @@ def main():
     bank = json.load(open(BANK, encoding='utf-8'))
     key = {}
     ids = json.load(open(IDS, encoding='utf-8')) if os.path.exists(IDS) else {}
-    nxt = max([BASE - 1] + list(ids.values())) + 1
+    # 配號一定要走 idspace：這支原本是 max(已用)+1，沒有上限，
+    # 2026-12-19 就這樣從 40000 一路配到 50949，跨進寂天的號段害 700 題誤判。
+    nxt_alloc = idspace.allocator('extra', ids.values())
 
     # 先拿掉舊的（都在最後面）
     items = bank['bank']
@@ -174,9 +177,7 @@ def main():
         key[str(i)] = [q['c'], q['w'], d]
 
     def nxt_id():
-        nonlocal nxt
-        nxt += 1
-        return nxt - 1
+        return nxt_alloc()
 
     # ---------- Unit 2 一字多義 ----------
     ZH = json.load(open(os.path.join(SRC, 'zh_examples.json'), encoding='utf-8'))   # 例句中文翻譯

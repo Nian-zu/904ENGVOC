@@ -4,11 +4,15 @@
 每一格有固定題號（tools/cloze_ids.json：「D183-01-1」→ 數字），從 6061 往後編，已編過的永不改變。
 answer-key.json 前 6061 筆是句子題，不會動到。
 """
-import json, os, random, re, sys, glob
+import json, os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import idspace, random, re, sys, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'tools', 'cloze')
 OUT = os.path.join(ROOT, 'docs', 'cloze')
+CLOZE_MAX = idspace.BLOCKS['cloze'][0][1]      # 39999；號段定義在 tools/idspace.py
 IDS = os.path.join(ROOT, 'tools', 'cloze_ids.json')
 KEY = os.path.join(ROOT, 'docs', 'answer-key.json')
 BASE = 6061
@@ -87,6 +91,16 @@ def main():
             for b, opts in enumerate(p['opts'], 1):
                 bid = f'{pid}-{b}'
                 if bid not in ids:
+                    # 克漏字的答案檔是用題號當陣列索引的清單，所以號段只能往上連續長。
+                    # 一旦長到 40000 就會撞進附加題型的號段（2026-12-19 那次誤判就是撞號造成的），
+                    # 所以這裡寧可讓建置失敗，也不要悄悄配下去。
+                    if nxt > CLOZE_MAX:
+                        errs.append('克漏字題號用完了（已到 %d，上限 %d）。'
+                                    '要再加克漏字，得先把新題號改存成另一個字典式答案檔'
+                                    '（比照 answer-key-extra.json），並在 Code.gs 的 loadKey_() '
+                                    '加一個 KEY_URL —— 那需要老師手動重新部署。'
+                                    '絕對不要直接把上限調高，40000 以上是附加題型在用的。' % (nxt, CLOZE_MAX))
+                        break
                     ids[bid] = nxt; nxt += 1
                 i = ids[bid]
                 order = list(range(len(opts)))
