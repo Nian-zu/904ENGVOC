@@ -839,7 +839,7 @@ const BADGE_DEFS = [
   { id: 'q1000', icon: '🧠', name: '千題大師', desc: '累積作答 1000 題' },
   { id: 'early', icon: '🌅', name: '早鳥', desc: '早上 4 點到 7 點之間交卷' },
   { id: 'redo10', icon: '♻️', name: '錯題獵人', desc: '完成錯題重做 10 次' },
-  { id: 'improve', icon: '📈', name: '進步之星', desc: '某一週的答對率比前一週高 10 分以上（兩週各作答 20 題）' },
+  { id: 'improve', icon: '📈', name: '進步之星', desc: '某一週比前一週答對率高 10 分以上，或錯誤率少 4 成（兩週各作答 20 題）' },
   { id: 'cloze85', icon: '📖', name: '克漏字高手', desc: '克漏字作答 50 題以上，答對率 85% 以上' },
   { id: 'allkind', icon: '🎨', name: '全能選手', desc: '四種題型各作答 30 題以上' },
   { id: 'week', icon: '🏆', name: '週冠王', desc: '拿下一次完整一週的答對數冠軍' },
@@ -1000,8 +1000,19 @@ function improveEver_(rows, today) {
     Object.keys(s).forEach(function (w) {
       if (w === curW) return;
       const a = s[w], b = s[prevWeek_(w)];
-      if (a && b && a.fa >= 20 && b.fa >= 20 &&
-        Math.round(a.fr / a.fa * 100) - Math.round(b.fr / b.fa * 100) >= 10) out[seat] = 1;
+      if (!(a && b && a.fa >= 20 && b.fa >= 20)) return;
+      // 兩種算法取其一就算進步：
+      // 1) 答對率比前一週高 10 個百分點
+      // 2) 錯誤率比前一週少 4 成
+      // 為什麼要有第 2 條：百分點的進步幅度被自己原本的答對率鎖死 ——
+      // 長期穩在 92% 的人最多只能進步 8 分（衝到 100%），**數學上永遠拿不到 10 分**，
+      // 除非先考壞一次再爬回來。2026-12 就有學生反映這件事：他長期 92%，
+      // 掉到 80% 之後爬回 89%，進步 9 分，差 1 分拿不到，而班上拿到的 8 個人
+      // 全是從低基期跳上來的。那樣這個徽章獎勵的是波動，不是進步。
+      // 錯誤率降幅在任何基期都走得通：8% 的錯誤率降到 4.8% 和 20% 降到 12% 一樣是少 4 成。
+      const ra = Math.round(a.fr / a.fa * 100), rb = Math.round(b.fr / b.fa * 100);
+      const ea = 1 - a.fr / a.fa, eb = 1 - b.fr / b.fa;
+      if (ra - rb >= 10 || (eb > 0 && (eb - ea) / eb >= 0.40)) out[seat] = 1;
     });
   });
   return out;
