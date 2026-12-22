@@ -260,6 +260,73 @@ for nm, fn in (('extra', 'answer-key-extra.json'), ('jt', 'answer-key-jt.json'),
 for e in idspace.check(spaces):
     E(e)
 
+# ===== 量詞用錯 =====
+# 2026-12-21 學生回報「選到的答案是一塊紙」—— 片語 a piece of 的中譯寫成
+# 「他把號碼寫在一塊紙上」，紙的量詞是「張」不是「塊」。
+#
+# 這一關調校過兩次，寫法很重要：
+# 1) 第一版用「名詞 → 只能配這個量詞」，在全庫誤報 30 筆、真錯只有 1 筆。
+#    因為容器／集合量詞本來就對：一堆毛巾、一串鑰匙、一盒蛋糕、一壺水、
+#    一碗魚、一塊魚（魚肉）、一杯湯、一根麵（一根麵條）、一顆巧克力都是正確中文。
+#    所以改成「名詞 → 絕對不能配的量詞」，只列不可能的組合。
+# 2) 量詞後面必須接「完整的名詞」，否則會把複合名詞的第一個字當成名詞：
+#    「那位歌手」被讀成「位歌」、「兩支球拍」被讀成「支球」、
+#    「那家麵包店」被讀成「家麵包」、「一塊蛋糕」被讀成「塊蛋」。
+#    所以名詞後面要接句尾或虛詞才算數（FOLLOW）。
+# 兩條都不要拿掉，拿掉這一關就會變成雜訊來源。
+BAD_MW = {
+    '紙': '塊條根顆隻匹頭棵朵',
+    '書': '張條顆隻匹頭棵朵',
+    '魚': '棵朵件棟座',
+    '車': '隻朵顆棵匹頭',
+    '狗': '張朵棵棟座件',
+    '貓': '張朵棵棟座件',
+    '褲子': '塊顆隻棵朵',
+    '鞋': '棵朵棟座',
+    '歌': '隻朵棵匹頭棟',
+    '樹': '隻匹頭輛艘',
+    '花': '隻匹頭輛艘棟',
+    '蛋': '棵朵匹頭輛艘',
+    '傘': '隻匹頭棵朵',
+    '信': '隻匹頭棵朵輛',
+}
+# 注意：「的」不在這裡 —— 名詞後面接「的」代表它是修飾語、不是被數的主體
+# （「一張貓的圖片」是算圖片，不是算貓），放進來會誤報。
+_FOLLOW = set('。，、！？；：…「」『』（）()了是在上中裡內外很也都就會把被和跟與而且但所可嗎呢吧啊'
+              '給拿放寫看吃喝買賣送丟掉下來去還又\n\t"\',.!?')
+_MWCH = '個件塊張片條根支枝把本份杯碗盤瓶罐包盒串群套道則首部台架輛艘匹頭隻朵棵株粒顆滴束堆排層間所棟座家位名封只枚雙對盆桶班列頓壺疊捲'
+_NUMCH = '[一二兩三四五六七八九十幾這那每半]'
+
+
+def mw_check(texts):
+    for noun, bad in BAD_MW.items():
+        pat = re.compile(_NUMCH + '([%s])%s' % (_MWCH, re.escape(noun)))
+        for label, s in texts:
+            for m in pat.finditer(s):
+                nxt = s[m.end()] if m.end() < len(s) else '\n'
+                if nxt not in _FOLLOW:
+                    continue                      # 後面還有字 → 多半是複合名詞
+                if m.group(1) not in bad:
+                    continue
+                E('%s：量詞用錯「%s%s」—— %s 不能用「%s」。…%s…'
+                  % (label, m.group(1), noun, noun, m.group(1),
+                     s[max(0, m.start() - 20):m.end() + 10]))
+
+
+_zh = []
+for i, q in enumerate(bank):
+    for f in ('z', 'y', 'zh'):
+        if isinstance(q.get(f), str):
+            _zh.append(('題號 %s' % q.get('r', i), q[f]))
+for _u in sorted(units, key=_ukey):
+    _d = json.load(open(os.path.join(ROOT, 'docs', 'cloze', _u + '.json'), encoding='utf-8'))
+    for _p in _d['passages']:
+        _lbl = '克漏字 %s「%s」' % (_p['id'], _p['title'])
+        _st = [_p.get('zh', '')] + [str(_b.get('why', '')) for _b in _p['blanks']]
+        for _s in _st:
+            if isinstance(_s, str) and _s: _zh.append((_lbl, _s))
+mw_check(_zh)
+
 print(f'句子題 {len(bank)} 題；克漏字 {sum(units.values())} 篇（{len(units)} 回）')
 print('題號號段：' + '／'.join('%s %d 筆' % (k, len(v)) for k, v in spaces.items()))
 if short: print('未滿 30 篇的回：', '、'.join(short))

@@ -41,7 +41,7 @@
  },
  {
   "w": "a piece of",
-  "zh": "一塊",
+  "zh": "一塊；一張",
   "ex": [
    "She gave me a piece of chocolate.",
    "He wrote the number on a piece of paper."
@@ -981,7 +981,7 @@
  },
  {
   "w": "by mistake",
-  "zh": "弄錯",
+  "zh": "不小心",
   "ex": [
    "She took my umbrella by mistake.",
    "He sent the message to the wrong person by mistake."
@@ -1606,7 +1606,7 @@
  },
  {
   "w": "feed on",
-  "zh": "餵食",
+  "zh": "以……為食",
   "ex": [
    "The goat feeds on grass."
   ]
