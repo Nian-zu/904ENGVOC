@@ -39,6 +39,25 @@ def main():
     mb, ib, sb = (os.path.getsize(p) / 1048576 for p in (mp, ip, src))
     print(f'v={v}  meta.json {mb:.2f} MB ＋ items.json {ib:.2f} MB'
           f'（原本 bank.json {sb:.2f} MB，開頁只要先載 {mb / sb * 100:.0f}%）')
+    # 未踏地探險的地圖：首頁要算「還有幾題沒去過」，但不想為了一個數字就載 1.8 MB 的寂天題庫
+    # 和一百多個克漏字檔，所以把題號另外抽成一個小檔。
+    # jt：單元 → 題號（排序後的相鄰差值）；cloze：回 → 每篇第一格的題號（一篇 5 格一定連號）
+    jt = {}
+    for q in json.load(open(os.path.join(DOCS, 'jitian.json'), encoding='utf-8'))['items']:
+        jt.setdefault(q['u'], set()).add(q['r'])
+    for u, ids in jt.items():
+        ids = sorted(ids)
+        jt[u] = [b - a for a, b in zip([0] + ids, ids)]
+    cz = {}
+    for u in json.load(open(os.path.join(DOCS, 'cloze', 'index.json'), encoding='utf-8'))['units']:
+        cz[u] = []
+        for p in json.load(open(os.path.join(DOCS, 'cloze', u + '.json'), encoding='utf-8'))['passages']:
+            ids = [b['id'] for b in p['blanks']]
+            assert ids == list(range(ids[0], ids[0] + 5)), f'{p["id"]} 的 5 格題號不連續，land.json 表示不了'
+            cz[u].append(ids[0])
+    lp = os.path.join(DOCS, 'land.json')
+    json.dump({'jt': jt, 'cloze': cz}, open(lp, 'w', encoding='utf-8'), separators=(',', ':'))
+    print(f'land.json {os.path.getsize(lp) / 1024:.0f} KB')
     if extra:
         print('meta 另外帶了這些欄位：', extra)
 

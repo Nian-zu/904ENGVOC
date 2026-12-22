@@ -39,6 +39,8 @@ header.top .today b{color:var(--chalk);font-size:1.15rem;font-variant-numeric:ta
 .wrap{max-width:760px;margin:0 auto}
 main{padding:18px 16px 40px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:18px}
+.panel>*{min-width:0}   /* 不然姓名欄會把整個面板撐得比手機螢幕還寬 */
+#sname,#spin{max-width:100%}
 .field{display:grid;gap:8px}
 .label{font-weight:700;font-size:.95rem}
 .hint{color:var(--muted);font-size:.85rem}
@@ -342,6 +344,11 @@ svg.avatar{border-radius:50%;display:block;flex:none}
 .survbox{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
 .survbtn{font:inherit;font-weight:900;border:0;border-radius:12px;padding:9px 14px;background:#2b2523;color:#fff;cursor:pointer}
 .survbtn:hover{background:#c8473a}
+.excard{border-color:#46a894;background:linear-gradient(180deg,rgba(70,168,148,.12),var(--paper))}
+.excard .qbar i{background:#2f8f7c}
+.exbtn{background:#1f6f60}
+.exbtn:hover{background:#17574b}
+.exbtn:disabled{opacity:.55;cursor:default}
 .survbox small{color:var(--muted);font-size:.8rem;line-height:1.5}
 #quiz.survmode .bar span{background:#c8473a;transition:width .2s linear}
 .survend{display:block;color:#c8473a;margin-bottom:4px}
@@ -449,6 +456,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     <div id="oweList" class="owelist"></div>
   </div>
   <div class="chcard hidden" id="chCard" aria-live="polite"></div>
+  <div class="chcard excard hidden" id="exCard"></div>
   <div class="field">
     <div class="label">教材</div>
     <div class="seg" role="group" aria-label="教材">
@@ -1589,6 +1597,106 @@ function drawChallenge(before){
   }
 }
 
+// ===== 🧭 未踏地探險：只抽這個人從來沒做過的題 =====
+// 地圖＝目前開放的題目：單字書 D183 到今天（還沒教到的天數不算，每天多開一天份）＋寂天 U1 到段考範圍＋兩邊的克漏字。
+// 「做過哪些題」由伺服器給（type: seen）；伺服器還是舊版時會回錯誤，卡片就不出現。
+// 這台裝置留一份，開頁直接畫，不用每次開頁都打伺服器；真的要開始探險時才更新（別台裝置寫的也要算進來）。
+const EX = {seat: '', seen: null, at: 0, land: null, ok: false};
+const exUnpack = t => { const s = new Set(); let p = 0; if (t) t.split(',').forEach(x => { p += parseInt(x, 36); s.add(p); }); return s; };
+const exPack = s => { let p = 0; return [...s].sort((a, b) => a - b).map(x => { const d = x - p; p = x; return d.toString(36); }).join(','); };
+function exSave(){ try { localStorage.setItem('seen1', JSON.stringify({seat: EX.seat, at: EX.at, t: exPack(EX.seen)})); } catch (e) {} }
+function exHide(){ EX.seat = ''; EX.seen = null; EX.at = 0; EX.ok = false; $('exCard').classList.add('hidden'); }
+async function exFetch(){
+  const seat = $('seat').value, ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const to = ac ? setTimeout(() => ac.abort(), 60000) : 0;   // 第一次有人用要整張建索引，會比較久
+  try {
+    const r = await fetch(SHEET_URL, Object.assign({method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'},
+      body: JSON.stringify({type: 'seen', seat, pin: $('spin').value.trim()})}, ac ? {signal: ac.signal} : {}));
+    const j = await r.json();
+    if (seat !== $('seat').value || !j.ok || typeof j.seen !== 'string') return false;
+    const got = exUnpack(j.seen);
+    if (EX.seat === seat && EX.seen) EX.seen.forEach(x => got.add(x));   // 剛寫完、還沒上傳成功的也算做過
+    Object.assign(EX, {seat, seen: got, at: Date.now(), ok: true});
+    exSave(); return true;
+  } catch (e) { return false; } finally { clearTimeout(to); }
+}
+async function exRefresh(){
+  const seat = $('seat').value;
+  if (!SHEET_URL || !seat || !PIN_OK) return;
+  if (EX.seat !== seat) {
+    exHide();
+    try { const c = JSON.parse(localStorage.getItem('seen1') || 'null'); if (c && c.seat === seat) Object.assign(EX, {seat, at: c.at, seen: exUnpack(c.t), ok: true}); } catch (e) {}
+  }
+  exDraw();
+  if (Date.now() - EX.at > 6 * 3600 * 1000) { await new Promise(r => setTimeout(r, 4000)); if (seat === $('seat').value && PIN_OK && await exFetch()) exDraw(); }
+}
+async function exLand(){
+  if (!EX.land) EX.land = await fetch('land.json').then(r => { if (!r.ok) throw 0; return r.json(); });
+  return EX.land;
+}
+function exOpen(){   // 目前開放的題號：{main, jt, cloze: [{u, p, id}]}
+  const L = EX.land, t = todayIdx(), main = new Set(), jt = new Set(), cloze = [];
+  const add = u => (L.cloze[u] || []).forEach((id, p) => cloze.push({u, p, id}));
+  for (let i = 0; i <= t; i++) { (DATA.days[i] || []).forEach(qi => main.add(qidOf(qi))); add(DATA.labels[i]); }
+  for (let u = 1; u <= JT_EXAM[1]; u++) { let p = 0; (L.jt[u] || []).forEach(d => { p += d; jt.add(p); }); add('JT' + u); }
+  return {main, jt, cloze};
+}
+async function exDraw(){
+  if (!EX.ok || !EX.seen || !DATA || !DATA.bank || !DATA.bank.length) return;
+  try { await exLand(); } catch (e) { return; }
+  if (!EX.seen) return;
+  const O = exOpen(), has = x => EX.seen.has(x);
+  let done = 0, all = O.main.size + O.jt.size + O.cloze.length * 5;
+  O.main.forEach(x => { if (has(x)) done++; }); O.jt.forEach(x => { if (has(x)) done++; });
+  O.cloze.forEach(c => { for (let k = 0; k < 5; k++) if (has(c.id + k)) done++; });
+  const pc = all ? done / all * 100 : 0;
+  $('exCard').innerHTML = `<h3>🧭 未踏地探險 <small>已經走過 ${pc.toFixed(1)}%</small></h3>` +
+    `<div class="chline">你走過 <b>${done.toLocaleString()}</b> 題，還有 <b>${(all - done).toLocaleString()}</b> 題從來沒去過<div class="qbar" role="progressbar" aria-label="探索進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pc.toFixed(1)}"><i style="width:${done ? Math.max(1, pc) : 0}%"></i></div></div>` +
+    `<div class="survbox"><button type="button" class="survbtn exbtn" id="exBtn"${all > done ? '' : ' disabled'}>🧭 出發探險</button><small>只出你從沒做過的題：單字書到今天＋寂天 U1–U${JT_EXAM[1]}，每天會再多開一天份。<br>第一次遇到就答對，代幣雙倍（1 題 2 枚 🪙）。</small><span class="hint" id="exMsg" role="status"></span></div>`;
+  $('exCard').classList.remove('hidden');
+  $('exBtn').onclick = startExplore;
+}
+async function startExplore(){
+  const msg = t => { if ($('exMsg')) $('exMsg').textContent = t; }, btn = $('exBtn');
+  if (!PIN_OK || !$('sname').value.trim()) { msg('請先填座號和密碼'); return; }
+  btn.disabled = true;
+  try {
+    msg('正在確認你走過哪些地方…');
+    const seat = $('seat').value;
+    if (Date.now() - EX.at > 10 * 60000) await exFetch();   // 連不上就用這台裝置記得的
+    await loadJt();
+    if (!JT) throw new Error('jt');
+    if (seat !== $('seat').value || !EX.seen) return;
+    const O = exOpen(), has = x => EX.seen.has(x), items = [];
+    // 每 20 題配一篇克漏字；做到一半的文章只出還沒做過的那幾格
+    const ps = shuffle(O.cloze.filter(c => [0, 1, 2, 3, 4].some(k => !has(c.id + k)))).slice(0, num >= 15 ? Math.max(1, Math.round(num / 20)) : 0);
+    if (ps.length) {
+      msg('載入克漏字…');
+      try { await loadCloze([...new Set(ps.map(c => c.u))]); } catch (e) { ps.length = 0; }
+    }
+    const blocks = ps.map(c => [0, 1, 2, 3, 4].filter(b => !has(c.id + b)).map(b => ({u: c.u, p: c.p, b})));
+    const m = num - blocks.flat().length;
+    const jt = JT.idx.filter(qi => O.jt.has(qidOf(qi)) && !has(qidOf(qi)));
+    const main = [...new Set(DATA.days.slice(0, todayIdx() + 1).flat())].filter(qi => !has(qidOf(qi)));
+    const take = (list, n) => { if (n <= 0) return; const w = new Set(items.map(qi => DATA.bank[qi].w)), id = new Set(items.map(qidOf));
+      items.push(...pickItems(list.filter(qi => !w.has(DATA.bank[qi].w) && !id.has(qidOf(qi))), n)); };
+    take(jt, Math.round(m * 0.4)); take(main, m - items.length); take(jt, m - items.length);   // 哪邊快走完了就由另一邊補
+    items.forEach(qi => blocks.push([qi]));
+    if (!blocks.length) { msg('太強了，目前開放的地方全部走過了！明天會再開一天份。'); return; }
+    msg('');
+    pendingQuiz = null; pendingMakeup = null;
+    session_days = new Set(DATA.labels.map((_, i) => i).slice(0, todayIdx() + 1));
+    start(shuffle(blocks).flat());
+    session.explore = true; session.kind = 'all+jt';
+    session.rangeText = `未踏地探險｜${lab(0)}–${lab(todayIdx())}＋寂天 U1–U${JT_EXAM[1]}`;
+  } catch (e) { msg('題庫載入失敗，請重新整理頁面再試。'); }
+  finally { btn.disabled = false; }
+}
+function exDone(s){   // 上傳成功後把這份的題號記成走過
+  if (!EX.seen || EX.seat !== $('seat').value) return;
+  s.log.forEach(a => EX.seen.add(a[0])); exSave(); exDraw();
+}
+
 // 今日任務：老師在試算表「每日任務」設定；範圍、題數要完全照任務才算數
 let TODAY_TASK = null, pendingQuiz = null;
 const pwKey = d => 'quizpw-' + d;
@@ -1909,7 +2017,7 @@ function doQuit(){
 function back(){ $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); }
 $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
-$('againBtn').onclick = () => { if (session.surv && session.surv.boss) { openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
+$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.surv && session.surv.boss) { openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
 document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden')) return;
   const k = e.key.toUpperCase(); const map = {A:0,B:1,C:2,D:3,'1':0,'2':1,'3':2,'4':3};
@@ -2665,7 +2773,7 @@ async function checkPin(quiet){
   try {
     const j = await fetch(SHEET_URL + '?action=login&seat=' + seat + '&pin=' + encodeURIComponent(pin)).then(r => r.json());
     if (my !== pinSeq) return;
-    if (j.ok) { PIN_OK = true; pinMsg('✓', 'ok'); if (j.given && !TEACHERS[seat]) $('sname').value = j.given; loadProfile(); if (boardData) loadBoard(); }
+    if (j.ok) { PIN_OK = true; pinMsg('✓', 'ok'); if (j.given && !TEACHERS[seat]) $('sname').value = j.given; loadProfile(); exRefresh(); if (boardData) loadBoard(); }
     else { PIN_OK = false; pinMsg(j.error || '密碼不對', 'bad'); }
   } catch (e) { if (my === pinSeq) { PIN_OK = true; pinMsg(''); } }   // 網路不穩時先讓他考，交卷時伺服器會再檢查
   saveStudent(); update();
@@ -2677,7 +2785,7 @@ $('spin').oninput = () => { PIN_OK = false; lastTried = ''; update(); pinMsg($('
 $('spin').onchange = tryPin;
 $('spin').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); tryPin(); } };
 $('pinBtn').onclick = () => { lastTried = ''; tryPin(); };
-$('logoutBtn').onclick = () => { ME = null; $('meCard').classList.add('hidden'); $('qAv').innerHTML = ''; $('seat').value = ''; $('sname').value = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); try { localStorage.removeItem('student'); } catch (e) {} $('taskBan').classList.add('hidden'); update(); if (typeof drawBoard === 'function') drawBoard(); };
+$('logoutBtn').onclick = () => { exHide(); ME = null; $('meCard').classList.add('hidden'); $('qAv').innerHTML = ''; $('seat').value = ''; $('sname').value = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); try { localStorage.removeItem('student'); } catch (e) {} $('taskBan').classList.add('hidden'); update(); if (typeof drawBoard === 'function') drawBoard(); };
 // 選座號就從「名單」帶入名字；名單上沒有的座號（30 號測試）才自己輸入
 async function fillName(){
   const seat = $('seat').value;
@@ -2692,7 +2800,7 @@ async function fillName(){
   $('sname').placeholder = $('sname').readOnly ? '選座號後自動帶入' : '請輸入姓名';
   saveStudent(); update();
 }
-$('seat').onchange = () => { ME = null; $('meCard').classList.add('hidden'); $('qAv').innerHTML = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); fillName(); setTimeout(loadTodayTask, 0); CH = null; $('chCard').classList.add('hidden'); setTimeout(loadChallenge, 0); saveStudent(); update(); if (typeof drawBoard === 'function') drawBoard(); };
+$('seat').onchange = () => { exHide(); ME = null; $('meCard').classList.add('hidden'); $('qAv').innerHTML = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); fillName(); setTimeout(loadTodayTask, 0); CH = null; $('chCard').classList.add('hidden'); setTimeout(loadChallenge, 0); saveStudent(); update(); if (typeof drawBoard === 'function') drawBoard(); };
 $('sname').oninput = () => { saveStudent(); update(); };
 
 // Google Apps Script 網頁應用程式網址（部署後貼在這裡）
@@ -2774,6 +2882,8 @@ async function upload(){
     if (j.quiz === false) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但小考密碼不對（或已過了當天），這次沒有算成每日小考。'; }
     else if (j.retry) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但這次沒有寫完全部題目，不算每日小考，只算練習。'; }
     else { box.className = 'upload ok'; box.textContent = okMsg(j.score) + (j.counted != null && j.counted < j.right ? `・其中 ${j.right - j.counted} 題今天已經答對過，不重複計分` : '') + (j.quiz ? '・📝 已記錄為每日小考' : j.makeup ? `・📌 已記錄為補做 ${j.makeup.slice(5).replace('-', '/')} 的任務` : ''); }
+    if (j.fresh) box.insertAdjacentHTML('beforeend', `<br>🧭 第一次踏到就答對 ${j.fresh} 題，多拿 +${j.fresh} 🪙`);
+    exDone(s);
     if (j.ungraded) box.insertAdjacentHTML('beforeend', `<br>⚠️ 有 ${j.ungraded} 題剛剛新增、答案檔還在更新，這次沒有列入計分（分數已經按實際計分的題數算，不會被扣分）。`);
     if (j.cn) box.insertAdjacentHTML('beforeend', `<br>🔒 盲測題：${j.cn.ok ? '答對了！' : '答錯了'}正確答案是「${esc(j.cn.ans)}」`);
     if (j.makeup) { const t = OWE.find(x => x.date === j.makeup); if (t && j.score >= t.pass && s.log.length >= t.n) { MADE_UP.add(j.makeup); drawOwe(OWE); } }
@@ -2967,6 +3077,7 @@ function bootMeta(){
   initSelects(); initGrid(); setMode('range');
 }
 function bootBank(){
+  setTimeout(exDraw, 0);       // 密碼比題庫先確認好的話，探險卡要等到這時候才畫得出來
   setBook(book);               // 寂天／課本要有題庫才能切，所以放在這裡
   if ($('spin').value) { PIN_OK = true; pinMsg('✓', 'ok'); checkPin(true); }
   update();

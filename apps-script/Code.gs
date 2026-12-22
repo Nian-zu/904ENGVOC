@@ -52,6 +52,7 @@ function doPost(e) {
     if (body.type === 'bossinfo') return out_(bossInfo_(seat));
     if (body.type === 'boss') return out_(bossFight_(seat, body));
     if (body.type === 'news') return out_(news_(seat, !!body.check));
+    if (body.type === 'seen') return out_({ ok: true, seen: seenPack_(Object.keys(seenFor_(seat))) });   // 未踏地探險：這個人做過哪些題
     if (body.type === 'clap') return out_(clap_(seat, parseInt(body.id, 10)));
     // 名單上有這個座號就用名單的姓名（學生打錯字也會自動更正）
     const name = (roster_()[seat] || String(body.name || '').trim()).slice(0, 20);
@@ -93,6 +94,14 @@ function doPost(e) {
     detail.forEach(function (x) {
       if (x[2] && !okSet[x[0]]) { okSet[x[0]] = 1; x.push(1); counted++; } else x.push(0);
     });
+    // 未踏地探險：這一題是第一次遇到、而且答對，多 1 枚代幣（等於雙倍）。做過沒有由伺服器自己查，不信前端。
+    // 索引查不到時當成都沒做過（抽題本來就只抽沒做過的），不能因為索引壞掉讓整份成績交不上來。
+    let fresh = 0;
+    if (!redo && range.indexOf(EXPL) === 0) {
+      let sn = {};
+      try { sn = seenFor_(seat); } catch (e) {}
+      detail.forEach(function (x) { if (x[5] && !sn[x[0]]) fresh++; });
+    }
     // body.total 是前端發出的題數；有題目判不出分時要一起扣掉，不然會被誤判成「沒寫完」
     const planned = Math.min(300, parseInt(body.total, 10) || answered) - ungraded;
     const total = Math.max(answered, planned);
@@ -138,7 +147,9 @@ function doPost(e) {
       if (!sh.getRange(1, 14).getValue()) sh.getRange(1, 14).setValue('小考').setFontWeight('bold');
       row.push(counted);   // O 欄：計分答對（同題同日只算第一次答對）
       if (!sh.getRange(1, 15).getValue()) sh.getRange(1, 15).setValue('計分答對').setFontWeight('bold');
+      if (fresh) row.push('', fresh);   // P 欄是「修正備註」，留空；Q 欄：探險新題（每題多 1 枚代幣）
       append_(sh, [row]);
+      if (fresh && !sh.getRange(1, 17).getValue()) sh.getRange(1, 17).setValue('探險新題').setFontWeight('bold');
       const day = "'" + p[0] + '-' + ('0' + p[1]).slice(-2) + '-' + ('0' + p[2]).slice(-2);
       const stamp = "'" + day.slice(1) + ' ' + ('0' + p[3]).slice(-2) + ':' + ('0' + p[4]).slice(-2) + ':' + ('0' + p[5]).slice(-2);
       const rows = detail.map(function (x) {
@@ -158,7 +169,7 @@ function doPost(e) {
     let cnRes = null;
     try { cnRes = logBehavior_(seat, body, answered, right, tk.v); } catch (e) {}
     return out_({ ok: true, score: score, right: right, answered: answered, counted: counted, retry: retry || null,
-      ungraded: ungraded || null,
+      ungraded: ungraded || null, fresh: fresh || null,
       quiz: quiz ? true : (body.quiz && !retry ? false : null), makeup: makeup || null, cn: cnRes });
   } catch (err) {
     return out_({ ok: false, error: String(err) });
@@ -528,8 +539,8 @@ function dash_(key, from, to) {
 function readRows_() {
   const tz = 'Asia/Taipei', sh = sheet_(), n = sh.getLastRow() - 1, out = [];
   if (n <= 0) return out;
-  const w = Math.min(15, sh.getLastColumn());
-  sh.getRange(2, 1, n, w).getValues().forEach(function (r) { // A:O（O＝計分答對）
+  const w = Math.min(17, sh.getLastColumn());
+  sh.getRange(2, 1, n, w).getValues().forEach(function (r) { // A:Q（O＝計分答對、P＝修正備註、Q＝探險新題）
     const seat = parseInt(r[2], 10);
     if (!seat || seat === TEST_SEAT) return;
     const d = r[1] instanceof Date ? Utilities.formatDate(r[1], tz, 'yyyy-MM-dd') : String(r[1]);
@@ -537,6 +548,7 @@ function readRows_() {
     out.push({ d: d, seat: seat, name: roster_()[seat] || String(r[3]),
       redo: String(r[4]).indexOf('錯題重做') >= 0, answered: Number(r[7]) || 0,
       right: (w >= 15 && r[14] !== '' && r[14] != null) ? Number(r[14]) || 0 : Number(r[8]) || 0,   // 計分答對（同題同日只算一次）
+      expl: w >= 17 ? Number(r[16]) || 0 : 0,
       raw: Number(r[8]) || 0,                                                                     // 實際答對（算答對率用）
       range: String(r[4]), kind: String(r[5]), h: r[0] instanceof Date ? Number(Utilities.formatDate(r[0], tz, 'H')) : 12 });
   });
@@ -603,6 +615,65 @@ function digestRows_() {
     const p = k.split('|'), v = dg.S[k];
     return { seat: +p[0], stamp: p[1], kind: p.slice(2).join('|'), d: v[0], redo: v[1] === 1, answered: v[2], right: v[4] != null ? v[4] : v[3], raw: v[3] };
   });
+}
+// ===== 未踏地探險：每個人做過哪些題 =====
+// 「作答明細」十幾萬列，不能每次整張掃。另外存一張「踏過題號」：一個座號一列，題號排序後存相鄰差值（36 進位），
+// 讀到第幾列記在指令碼屬性 SEEN_LAST，之後只補讀新增的列。
+// 故意不動 digest_()：那支一壞，排行榜、徽章、每日挑戰會一起掛掉。
+// 要整個重建：把「踏過題號」分頁刪掉即可。
+const EXPL = '未踏地探險', SEEN_NAME = '踏過題號', SEEN_CELL = 45000;   // 試算表一格上限 5 萬字
+function seenPack_(ids) {
+  let p = 0;
+  return ids.map(Number).sort(function (a, b) { return a - b; }).map(function (x) { const d = x - p; p = x; return d.toString(36); }).join(',');
+}
+function seenUnpack_(t) {
+  const o = {}; let p = 0;
+  if (t) t.split(',').forEach(function (x) { p += parseInt(x, 36); o[p] = 1; });
+  return o;
+}
+function seenFor_(seat) {
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID), P = PropertiesService.getScriptProperties();
+  const read = function () {
+    const sh = ss.getSheetByName(SEEN_NAME), m = {};
+    if (sh && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn()).getValues().forEach(function (r, i) {
+      if (r[0]) m[r[0]] = { row: i + 2, t: r.slice(1).map(function (x) { return String(x).slice(1); }).join('') };   // 每格開頭的 s 是防止試算表當成數字
+    });
+    return m;
+  };
+  const before = String(P.getProperty('SEEN_LAST'));   // 一定要在讀索引之前記下來，存檔時才看得出有沒有別人插隊
+  let map = read(), last = parseInt(before, 10) || 1;
+  const dt = ss.getSheetByName(DETAIL_NAME), end = dt ? dt.getLastRow() : 1;
+  const rebuild = last > end || !Object.keys(map).length;   // 有人刪了明細、或索引分頁不見了 → 從頭建
+  if (rebuild) { last = 1; map = {}; }
+  if (end <= last) return seenUnpack_((map[seat] || {}).t);
+  // 慢的部分（讀明細）放在鎖外面：交卷也用同一把鎖，第一次建索引不能把全班的成績卡住
+  const add = {};
+  dt.getRange(last + 1, 2, end - last, 4).getValues().forEach(function (r) {
+    const s = parseInt(r[0], 10), id = parseInt(r[3], 10);
+    if (s && id >= 0) (add[s] = add[s] || {})[id] = 1;
+  });
+  const merged = function (m, s) { return Object.assign(seenUnpack_((m[s] || {}).t), add[s] || {}); };
+  const mine = merged(map, seat), lock = LockService.getScriptLock();
+  if (!lock.tryLock(3000)) return mine;   // 搶不到鎖就先用，下次再存
+  try {
+    if (String(P.getProperty('SEEN_LAST')) !== before) return mine;   // 別人剛存過
+    let sh = ss.getSheetByName(SEEN_NAME);
+    if (!sh) { sh = ss.insertSheet(SEEN_NAME); sh.getRange(1, 1, 1, 2).setValues([['座號', '做過的題號（系統用，請勿修改）']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+    const cur = rebuild ? {} : read();
+    if (rebuild && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn()).clearContent();
+    let next = rebuild ? 2 : sh.getLastRow() + 1;
+    Object.keys(add).forEach(function (s) {
+      const t = seenPack_(Object.keys(merged(cur, s))), row = [+s];
+      for (let i = 0; i < t.length; i += SEEN_CELL) row.push('s' + t.slice(i, i + SEEN_CELL));
+      const at = cur[s] ? cur[s].row : next++;
+      if (at > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), 50);
+      if (row.length > sh.getMaxColumns()) sh.insertColumnsAfter(sh.getMaxColumns(), row.length - sh.getMaxColumns());
+      sh.getRange(at, 1, 1, row.length).setValues([row]);
+    });
+    SpreadsheetApp.flush();
+    P.setProperty('SEEN_LAST', String(end));   // 最後才前進：中途失敗下次會重讀，重複加入沒有影響
+  } finally { lock.releaseLock(); }
+  return mine;
 }
 function readDetail_(kindZh) {
   const ro = roster_();
@@ -1703,6 +1774,7 @@ function profiles_() {
   rows.forEach(function (r) {
     const o = out[r.seat] || (out[r.seat] = { right: 0, quiz: 0, days: {}, fix: 0 });
     o.right += r.right; o.days[r.d] = 1;
+    o.expl = (o.expl || 0) + r.expl;   // 未踏地探險：第一次遇到就答對，每題多 1 枚代幣
     if (r.redo) o.fix += r.right;   // 錯題重做答對（訂正成功）：每題多 1 枚代幣
   });
   const tk = tasks_(PropertiesService.getScriptProperties().getProperty('TEACHER_KEY') || '');
@@ -1753,7 +1825,7 @@ function profiles_() {
     if (nb >= BADGE_DEFS.length) tr.push('b40');
     [['一字多義', 50, 'sense50'], ['片語', 50, 'phrase50'], ['會考文法', 30, 'cap30']].forEach(function (x) { if (dk[x[0]] && dk[x[0]].right >= x[1]) tr.push(x[2]); });
     const dp = dper[k] || {};
-    const earn = o.right * CR.right + (o.fix || 0) * (CR.fix == null ? 1 : CR.fix) + o.quiz * CR.quiz + (bd[k] || []).length * CR.badge + (dp.qcoin || 0) + (dp.scoin || 0) + (dp.gcoin || 0) + (dp.bcoin || 0);
+    const earn = o.right * CR.right + (o.fix || 0) * (CR.fix == null ? 1 : CR.fix) + (o.expl || 0) + o.quiz * CR.quiz + (bd[k] || []).length * CR.badge + (dp.qcoin || 0) + (dp.scoin || 0) + (dp.gcoin || 0) + (dp.bcoin || 0);
     const g = G[k] || { recv: 0, cost: 0, items: [] };
     const bt = BT[k] || { coin: 0, drops: [] };
     const owned = (own[k] || []).concat(g.items.concat(bt.drops).filter(function (x, i, a) { return (own[k] || []).indexOf(x) < 0 && a.indexOf(x) === i; }));
