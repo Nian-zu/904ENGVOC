@@ -53,6 +53,7 @@ function doPost(e) {
     if (body.type === 'boss') return out_(bossFight_(seat, body));
     if (body.type === 'news') return out_(news_(seat, !!body.check));
     if (body.type === 'seen') return out_({ ok: true, seen: seenPack_(Object.keys(seenFor_(seat))) });   // 未踏地探險：這個人做過哪些題
+    if (body.type === 'report') return out_(report_(seat, body));
     if (body.type === 'clap') return out_(clap_(seat, parseInt(body.id, 10)));
     // 名單上有這個座號就用名單的姓名（學生打錯字也會自動更正）
     const name = (roster_()[seat] || String(body.name || '').trim()).slice(0, 20);
@@ -149,6 +150,7 @@ function doPost(e) {
       if (!sh.getRange(1, 15).getValue()) sh.getRange(1, 15).setValue('計分答對').setFontWeight('bold');
       if (fresh) row.push('', fresh);   // P 欄是「修正備註」，留空；Q 欄：探險新題（每題多 1 枚代幣）
       append_(sh, [row]);
+      GRADE_VALUES_ = ROWS_ = null;
       if (fresh && !sh.getRange(1, 17).getValue()) sh.getRange(1, 17).setValue('探險新題').setFontWeight('bold');
       const day = "'" + p[0] + '-' + ('0' + p[1]).slice(-2) + '-' + ('0' + p[2]).slice(-2);
       const stamp = "'" + day.slice(1) + ' ' + ('0' + p[3]).slice(-2) + ':' + ('0' + p[4]).slice(-2) + ':' + ('0' + p[5]).slice(-2);
@@ -200,7 +202,7 @@ function doGet(e) {
   if (p.action === 'who') { const ws = parseInt(p.seat, 10), wn = roster_()[ws]; return out_({ ok: true, given: wn ? givenName(wn) : '' }); }
   if (p.action === 'login') {
     const ls = parseInt(p.seat, 10), lc = checkPin_(ls, p.pin);
-    return out_(lc.ok ? { ok: true, given: roster_()[ls] ? givenName(roster_()[ls]) : '' } : { ok: false, error: lc.error });
+    return out_(lc.ok ? { ok: true, given: roster_()[ls] ? givenName(roster_()[ls]) : '', rep: 1 } : { ok: false, error: lc.error });   // rep：這一版收得到題目回報，網頁才顯示按鈕
   }
   if (p.action === 'quizpw') { const qt = quizTask_(p.pw); return out_(qt ? { ok: true, date: qt.date, n: qt.n, days: qt.days } : { ok: false, error: '密碼不對，或今天沒有小考' }); }
   if (p.action !== 'board') return out_({ ok: true, message: '成績接收程式運作中' });
@@ -536,22 +538,40 @@ function dash_(key, from, to) {
   return { ok: true, at: Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd HH:mm'), blocks: blocks };
 }
 
+// ===== 讀成績表（加速）=====
+// 算一次排行榜或個人等級要用到成績表的地方有好幾處（等級、任務、徽章、每日挑戰……），以前每一處都自己
+// 整張讀一次：2026-12-22 實測一次 board 會讀 7 次、77 萬格，還呼叫 16 萬次 Utilities.formatDate，
+// 線上要等 14–26 秒。所以同一次執行只讀一次，日期用 fmt_ 自己換算。
+// 這兩個變數只活在同一次請求裡。寫進成績表之後要把它們設回 null，不然同一次執行會讀到舊的。
+let GRADE_VALUES_ = null, ROWS_ = null;
+function gradeValues_() {
+  if (GRADE_VALUES_) return GRADE_VALUES_;
+  const sh = sheet_(), n = sh.getLastRow() - 1;
+  GRADE_VALUES_ = n <= 0 ? [] : sh.getRange(2, 1, n, Math.min(17, sh.getLastColumn())).getValues();
+  return GRADE_VALUES_;
+}
+// 台灣固定比 UTC 快 8 小時、沒有日光節約，自己加就好。Utilities.formatDate 每叫一次都要離開程式
+// 去問 Google 的服務，放在逐列的迴圈裡就是幾萬次。只有迴圈裡才需要用這支，其他地方照舊。
+function fmt_(d, p) {
+  const t = new Date(d.getTime() + 288e5).toISOString();   // yyyy-MM-ddTHH:mm:ss.sssZ
+  return p === 'yyyy-MM-dd' ? t.slice(0, 10) : p === 'yyyy-MM-dd HH:mm' ? t.slice(0, 10) + ' ' + t.slice(11, 16) : p === 'HH' ? t.slice(11, 13) : t.slice(0, 10) + ' ' + t.slice(11, 19);
+}
 function readRows_() {
-  const tz = 'Asia/Taipei', sh = sheet_(), n = sh.getLastRow() - 1, out = [];
-  if (n <= 0) return out;
-  const w = Math.min(17, sh.getLastColumn());
-  sh.getRange(2, 1, n, w).getValues().forEach(function (r) { // A:Q（O＝計分答對、P＝修正備註、Q＝探險新題）
+  if (ROWS_) return ROWS_;
+  const vals = gradeValues_(), w = vals.length ? vals[0].length : 0, out = [];
+  vals.forEach(function (r) { // A:Q（O＝計分答對、P＝修正備註、Q＝探險新題）
     const seat = parseInt(r[2], 10);
     if (!seat || seat === TEST_SEAT) return;
-    const d = r[1] instanceof Date ? Utilities.formatDate(r[1], tz, 'yyyy-MM-dd') : String(r[1]);
+    const d = r[1] instanceof Date ? fmt_(r[1], 'yyyy-MM-dd') : String(r[1]);
     if (invMatch_(seat, r[4], d)) return;   // 老師標成無效的紀錄
     out.push({ d: d, seat: seat, name: roster_()[seat] || String(r[3]),
       redo: String(r[4]).indexOf('錯題重做') >= 0, answered: Number(r[7]) || 0,
       right: (w >= 15 && r[14] !== '' && r[14] != null) ? Number(r[14]) || 0 : Number(r[8]) || 0,   // 計分答對（同題同日只算一次）
       expl: w >= 17 ? Number(r[16]) || 0 : 0,
       raw: Number(r[8]) || 0,                                                                     // 實際答對（算答對率用）
-      range: String(r[4]), kind: String(r[5]), h: r[0] instanceof Date ? Number(Utilities.formatDate(r[0], tz, 'H')) : 12 });
+      range: String(r[4]), kind: String(r[5]), h: r[0] instanceof Date ? Number(fmt_(r[0], 'HH')) : 12 });
   });
+  ROWS_ = out;   // 全部讀完才記住：中途出錯不能留半份給後面的程式用
   return out;
 }
 
@@ -590,7 +610,7 @@ function digest_() {
     sh.getRange(dg.last + 1, 1, lastRow - dg.last, Math.min(12, sh.getLastColumn())).getValues().forEach(function (r) {
       const seat = parseInt(r[1], 10); if (!seat || seat === TEST_SEAT) return;
       if (inv.n && inv.s[seat + '|' + String(r[10])]) return;   // 老師標成無效的紀錄
-      const d = r[0] instanceof Date ? Utilities.formatDate(r[0], tz, 'yyyy-MM-dd') : String(r[0]).replace(/^'/, '').slice(0, 10);
+      const d = r[0] instanceof Date ? fmt_(r[0], 'yyyy-MM-dd') : String(r[0]).replace(/^'/, '').slice(0, 10);
       const k = seat + '|' + String(r[10]) + '|' + String(r[6]);
       const t = dg.S[k] = dg.S[k] || [d, Number(r[9]) === 1 ? 1 : 0, 0, 0, 0];
       t[2]++; if (Number(r[7]) === 1) { t[3]++; if (r[11] === '' || r[11] == null || Number(r[11]) === 1) t[4] = (t[4] || 0) + 1; }
@@ -724,7 +744,7 @@ function rank_(list, val, entry) {
 }
 
 function shift_(d, n) {
-  return Utilities.formatDate(new Date(Date.parse(d + 'T12:00:00+08:00') + n * 86400000), 'Asia/Taipei', 'yyyy-MM-dd');
+  return fmt_(new Date(Date.parse(d + 'T12:00:00+08:00') + n * 86400000), 'yyyy-MM-dd');
 }
 // 週次：第一週是 11/14（六）～11/22（日）共 9 天，之後每週一到週日
 const FIRST_WEEK = ['2026-11-14', '2026-11-22'];
@@ -1098,13 +1118,13 @@ function maxStreak_(daysObj) {
 
 function badges_() {
   const tz = 'Asia/Taipei', today = Utilities.formatDate(new Date(), tz, 'yyyy-MM-dd');
-  const sh = sheet_(), n = sh.getLastRow() - 1, per = {}, first = {};
-  if (n > 0) {
-    sh.getRange(2, 1, n, 11).getValues().forEach(function (r) { // A:K
+  const vals = gradeValues_(), per = {}, first = {};
+  if (vals.length) {
+    vals.forEach(function (r) { // 用到 A:K
       const seat = parseInt(r[2], 10);
       if (!seat || seat === TEST_SEAT) return;
       const p = per[seat] = per[seat] || { days: {}, early: false, earlyD: {}, full: false, fullN: 0, ans: 0, right: 0, redoN: 0, dayAns: {}, big: false, speed: false };
-      const d = r[1] instanceof Date ? Utilities.formatDate(r[1], tz, 'yyyy-MM-dd') : String(r[1]).replace(/\//g, '-');
+      const d = r[1] instanceof Date ? fmt_(r[1], 'yyyy-MM-dd') : String(r[1]).replace(/\//g, '-');
       if (invMatch_(seat, r[4], d)) return;
       p.days[d] = 1;
       const answered = Number(r[7]) || 0, right = Number(r[8]) || 0;
@@ -1119,7 +1139,7 @@ function badges_() {
       const ts = r[0] instanceof Date ? r[0].getTime() : Date.parse(String(r[0]).replace(/\//g, '-').replace(' ', 'T'));
       if (isFinite(ts) && (!first[d] || ts < first[d].ts)) first[d] = { ts: ts, seat: seat };
       let hh = -1;
-      if (r[0] instanceof Date) hh = Number(Utilities.formatDate(r[0], tz, 'HH'));
+      if (r[0] instanceof Date) hh = Number(fmt_(r[0], 'HH'));
       else { const m = String(r[0]).match(/(\d{1,2}):\d{2}/); if (m) hh = Number(m[1]); }
       if (hh >= 4 && hh < 7) { p.early = true; p.earlyD[d] = 1; }
     });
@@ -1261,7 +1281,7 @@ function taskSheet_() {
 }
 
 function ymd_(v) {
-  if (v instanceof Date) return Utilities.formatDate(v, 'Asia/Taipei', 'yyyy-MM-dd');
+  if (v instanceof Date) return fmt_(v, 'yyyy-MM-dd');
   const m = String(v).trim().match(/(\d{4})\D(\d{1,2})\D(\d{1,2})/);
   return m ? m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : '';
 }
@@ -1414,12 +1434,12 @@ function tasks_(key, seatOnly, todayOnly, internal) {
     // 今天的紀錄一定在最後面。先讀尾巴 TAIL 列；萬一尾巴第一列就已經是今天的
     // （那天交卷特別多），再退回去整張讀，結果才不會漏。
     const TAIL = 1500;
-    let top = 2, cnt = n;
-    if (todayOnly && n > TAIL) {
+    let vals = null;
+    if (todayOnly && n > TAIL && !GRADE_VALUES_) {   // 這次執行已經讀過整張就直接用，不必再讀尾巴
       const probe = sh.getRange(n + 1 - TAIL + 1, 2).getValue();
-      if (ymd_(probe) < today) { top = n + 1 - TAIL + 1; cnt = TAIL; }
+      if (ymd_(probe) < today) vals = sh.getRange(n + 1 - TAIL + 1, 1, TAIL, w).getValues();
     }
-    sh.getRange(top, 1, cnt, w).getValues().forEach(function (r) { // A:N
+    (vals || gradeValues_()).forEach(function (r) { // 用到 A:N
       const seat = parseInt(r[2], 10);
       if (!seat || seat === TEST_SEAT) return;
       names[seat] = roster_()[seat] || String(r[3]);
@@ -1429,7 +1449,7 @@ function tasks_(key, seatOnly, todayOnly, internal) {
       rows.push({ seat: seat, days: days, key: days.join(','), range: String(r[4]), d: ymd_(r[1]),
         answered: answered, right: Number(r[8]) || 0,
         quiz: w >= 14 && String(r[13]).indexOf('重考') < 0 ? ymd_(r[13]) : '', retry: w >= 14 && String(r[13]).indexOf('重考') >= 0 ? ymd_(r[13]) : '',
-        when: r[0] instanceof Date ? Utilities.formatDate(r[0], tz, 'yyyy-MM-dd HH:mm') : String(r[0]).replace(/\//g, '-') });
+        when: r[0] instanceof Date ? fmt_(r[0], 'yyyy-MM-dd HH:mm') : String(r[0]).replace(/\//g, '-') });
     });
   }
   const rateOf = function (x) { return Math.round(x.right / x.answered * 1000) / 10; };
@@ -2678,7 +2698,7 @@ function invRules_() {
   } catch (e) {}
   return INV_RULES_;
 }
-function invReset_() { INV_RULES_ = null; INV_STAMPS_ = null; DETAIL_VALUES_ = null; DIGEST_ = null; }   // 測試用
+function invReset_() { INV_RULES_ = null; INV_STAMPS_ = null; DETAIL_VALUES_ = null; DIGEST_ = null; GRADE_VALUES_ = null; ROWS_ = null; }   // 測試用
 function invMatch_(seat, range, d) {
   const R = invRules_(); if (!R.length) return false;
   range = String(range || '');
@@ -2717,6 +2737,46 @@ function okToday_(seat, today) {
 }
 function saveOkToday_(seat, today, set) {
   try { CacheService.getScriptCache().put('okq|' + seat + '|' + today, Object.keys(set).join(','), 21600); } catch (e) {}
+}
+
+
+// ===================== 題目回報 =====================
+// 學生作答後覺得答案或詳解怪怪的，按「這題有問題」就記在「題目回報」分頁，一則一列。
+// 更新題庫前先看「處理狀態」空白的列；查完在最後兩欄填狀態和說明，填了就算處理完。
+// 題目、選項、詳解存的是學生當下看到的內容：題庫會改版，只留題號以後會對不起來。
+const REP_NAME = '題目回報', REP_MAX = 20;   // 每人每天最多回報幾題，避免亂按灌爆
+const REP_WHY = { ans: '答案錯了', multi: '不只一個答案對', why: '詳解不對或看不懂', zh: '中文怪怪的', typo: '題目有錯字', other: '其他' };
+const REP_HEAD = ['時間', '座號', '姓名', '題號', '位置', '題型', '哪裡有問題', '學生補充', '題目', '選項', '網頁上的答案', '學生選的', '詳解／翻譯', '和計分答案比對', '處理狀態', '處理說明'];
+function report_(seat, b) {
+  const id = parseInt(b.id, 10), why = REP_WHY[String(b.why)];
+  if (!(id >= 0) || !why) return { ok: false, error: '回報內容不完整，請再試一次' };
+  const txt = function (v, n) { return "'" + String(v == null ? '' : v).replace(/\s+/g, ' ').trim().slice(0, n); };   // 開頭的 ' 讓試算表一律當文字，不會變成公式
+  const stamp = fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss');
+  // 網頁上的答案和計分用的答案是兩份檔案，對不起來時學生選對也會被判錯（2026-12-19 發生過），所以順便比對
+  let same = '';
+  try {
+    const k = loadKey_()[id];
+    same = !k ? '計分用的答案檔沒有這一題' : k[0] === parseInt(b.c, 10) ? '一致' : '不一致！計分用的是第 ' + (k[0] + 1) + ' 個選項';
+  } catch (e) {}
+  const row = ["'" + stamp, seat, "'" + (roster_()[seat] || ''), id, txt(b.at, 60), txt(b.kind, 20), why, txt(b.note, 100), txt(b.q, 600),
+    txt(b.o, 300), txt(b.ans, 80), txt(b.pick, 80), txt(b.ex, 800), same, '', ''];
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+    let sh = ss.getSheetByName(REP_NAME);
+    if (!sh) { sh = ss.insertSheet(REP_NAME); sh.getRange(1, 1, 1, REP_HEAD.length).setValues([REP_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+    const n = sh.getLastRow() - 1;
+    let at = 0, today = 0;
+    if (n > 0) sh.getRange(2, 1, n, 15).getValues().forEach(function (r, i) {
+      if (parseInt(r[1], 10) !== seat) return;
+      if (String(r[0]).replace(/^'/, '').slice(0, 10) === stamp.slice(0, 10)) today++;
+      if (parseInt(r[3], 10) === id && !String(r[14]).trim()) at = i + 2;   // 同一題還沒處理：改原本那一列，不另外加
+    });
+    if (!at && today >= REP_MAX) return { ok: false, error: '你今天已經回報 ' + REP_MAX + ' 題了，明天再繼續，謝謝！' };
+    if (at) sh.getRange(at, 1, 1, row.length).setValues([row]); else append_(sh, [row]);
+  } finally { lock.releaseLock(); }
+  return { ok: true };
 }
 
 

@@ -116,6 +116,16 @@ input[type=text]{flex:1;min-width:200px}
 .feedback.ok{background:var(--ok-bg);color:var(--ink);border-left:5px solid var(--ok)}
 .feedback.bad{background:var(--bad-bg);color:var(--ink);border-left:5px solid var(--bad)}
 .feedback .full{font-family:var(--font-en)}
+.rep{margin-top:8px;padding-top:6px;border-top:1px dashed var(--line);font-family:var(--font-body);font-size:.92rem;font-weight:400}
+.repbtn{font:inherit;font-size:.85rem;color:var(--muted);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.repbtn:hover{color:var(--ink)}
+.repform{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);padding:4px 0 2px}
+.repform .why6{display:flex;flex-wrap:wrap;gap:8px}
+.repform .why6 button{font:inherit;font-size:.9rem;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+.repform .why6 button[aria-pressed="true"]{background:var(--board);border-color:var(--board);color:#fff}
+.repform input{width:100%;min-width:0;background:var(--card)}
+.repform .do{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.repform .do button{padding:8px 16px;min-height:40px}
 .actions{display:flex;justify-content:flex-end;gap:10px;margin-top:16px;flex-wrap:wrap}
 /* result */
 .score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
@@ -416,6 +426,15 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
 .actions .quitbtn{margin-right:auto;font-size:.85rem;padding:6px 12px;opacity:.75}
 .actions .quitbtn.armed{opacity:1;background:#fdeaea;border-color:#e2445f;color:#c8333f;font-weight:800}
 #qProg.hurry{color:#c8333f;font-weight:800}
+/* 這些區塊的底色寫死成淺色，深色模式的字也是淺色，疊在一起會看不到（2026-12-22 量到對比只有 1.1）。
+   所以在這些區塊裡，字一律用淺色模式的深色字。新增淺底色的區塊時要加進來。 */
+.trapnote,.carenote,.chcard,.taskban,.tbpw,.badge,.bk,.bkhead .goal.ok,.owerow,.clap,.dupick button,.bsrow .drops span,.tts button.on,#ttsBtn[aria-pressed="true"],#sndBtn[aria-pressed="true"]{--ink:#1c2321;--muted:#5f6b67;--line:#dde3df;--paper:#fbfaf6;--card:#ffffff;--ok:#1f8a4c;--bad:#c2412d;color:#1c2321}
+/* 填進句子裡的答案：深色模式原本是深綠字配深色底 */
+:root[data-theme="dark"] .blank{color:var(--ok)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .blank{color:var(--ok)}}
+/* 選到的回報原因：深色模式底色和旁邊差不多，加個勾和黃框才看得出來 */
+.repform .why6 button[aria-pressed="true"]{border-color:var(--chalk)}
+.repform .why6 button[aria-pressed="true"]::before{content:'✓ '}
 </style>
 </head>
 <body>
@@ -1257,6 +1276,61 @@ function answerCloze(oi){
   const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : (last ? '下一題' : '下一格'); nb.classList.remove('hidden'); nb.focus();
   fxAnswer(ok);
 }
+// ===== 回報題目：看到答案或詳解怪怪的就按，記在老師的試算表，下次更新題庫時檢查 =====
+let REP = false;                 // 伺服器收得到回報才顯示按鈕（登入時伺服器會說，見 checkPin）
+const REPD = new Set();          // 這次開網頁已經回報過的「座號|題號」
+const REP_WHY = [['ans', '答案錯了'], ['multi', '不只一個答案對'], ['why', '詳解不對或看不懂'], ['zh', '中文怪怪的'], ['typo', '題目有錯字'], ['other', '其他']];
+// 連同學生當下看到的內容一起送：題庫會改版，只送題號以後會對不起來
+function repInfo(st, pick){
+  const say = (o, i) => i == null || i < 0 ? '（超時）' : o[i];
+  if (typeof st === 'object') {
+    const P = clozeOf(st), B = P.blanks[st.b], T = P.text.replace(/\{(\d)\}/g, (m, k) => +k - 1 === st.b ? '＿＿＿' : `(${k})`), at = T.indexOf('＿＿＿');
+    return {id: B.id, at: `${CLOZE.data[st.u].unit}〈${P.title}〉第 ${st.b + 1} 格`, kind: '克漏字', q: '…' + T.slice(Math.max(0, at - 220), at + 220) + '…',
+      o: B.o.join('／'), c: B.c, ans: B.o[B.c], pick: say(B.o, pick), ex: B.why || ''};
+  }
+  const q = DATA.bank[st], ask = q.k === 'jt' || q.k === 'tb' ? q.j : '';
+  return {id: q.r ?? st, at: q.k === 'jt' ? '寂天 U' + q.u : q.k === 'tb' ? '課本 L' + q.u : lab(q.d), kind: ask ? (q.k === 'jt' ? '寂天' : '課本') + '・' + (KB_J[ask] || '') : KIND_ZH[q.k] || '',
+    q: ask === 'e' ? q.w : ask === 'c' ? q.zh : q.m != null ? `${q.a}【${q.m}】${q.b}` : q.a + (q.nb ? '' : '＿＿＿') + (q.b || ''),
+    o: q.o.join('／'), c: q.c, ans: q.o[q.c], pick: say(q.o, pick),
+    ex: [q.z && '中文：' + q.z, q.y && '詳解：' + q.y, q.x && '詳解：' + q.x.join('｜'), q.tc || q.yc, ask && `單字：${q.w || ''} ${q.p || ''} ${q.zh || ''}`].filter(Boolean).join('　')};
+}
+function repMount(host, st, pick){
+  if (!REP || !host) return;
+  const box = document.createElement('div'); box.className = 'rep'; host.appendChild(box);
+  const id = $('seat').value + '|' + repInfo(st, pick).id;
+  const idle = () => {
+    if (REPD.has(id)) { box.innerHTML = '<span class="hint">✓ 這一題你回報過了，謝謝！</span>'; return; }
+    box.innerHTML = '<button type="button" class="repbtn">🚩 這題有問題？</button>';
+    box.firstChild.onclick = open;
+  };
+  const open = () => {
+    let why = '';
+    box.innerHTML = `<div class="repform"><b>哪裡怪怪的？</b><div class="why6" role="group" aria-label="哪裡怪怪的">${REP_WHY.map(([k, t]) => `<button type="button" data-k="${k}" aria-pressed="false">${t}</button>`).join('')}</div>` +
+      '<input type="text" maxlength="100" aria-label="補充說明" placeholder="想補充什麼？可以不寫"><div class="do"><button type="button" class="primary" disabled>送出回報</button><button type="button" class="ghost">取消</button><span class="hint" role="status"></span></div></div>';
+    const [send, no] = box.querySelectorAll('.do button'), msg = box.querySelector('.do .hint'), note = box.querySelector('input');
+    box.querySelectorAll('.why6 button').forEach(b => b.onclick = () => { why = b.dataset.k; box.querySelectorAll('.why6 button').forEach(x => x.setAttribute('aria-pressed', x === b)); send.disabled = false; });
+    no.onclick = idle;
+    note.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); if (!send.disabled) send.click(); else msg.textContent = '先選上面一個原因'; } };
+    send.onclick = async () => {
+      send.disabled = true; msg.textContent = '送出中…';
+      const body = JSON.stringify(Object.assign({type: 'report', seat: $('seat').value, pin: $('spin').value.trim(), why, note: note.value.trim()}, repInfo(st, pick)));
+      let err = '';
+      for (let k = 0; k < 2; k++) {     // 網路不穩時自動再試一次；重送不會變成兩筆，伺服器認得同一個人的同一題
+        const ac = typeof AbortController !== 'undefined' ? new AbortController() : null, to = ac ? setTimeout(() => ac.abort(), 40000) : 0;
+        try {
+          const j = await fetch(SHEET_URL, Object.assign({method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body}, ac ? {signal: ac.signal} : {})).then(r => r.json());
+          err = j.ok ? '' : String(j.error || '伺服器沒有收下');
+          clearTimeout(to); break;
+        } catch (e) { err = '網路不穩，請再按一次'; clearTimeout(to); if (!k) await new Promise(r => setTimeout(r, 2500)); }
+      }
+      if (!err) { REPD.add(id); box.innerHTML = '<span class="hint">✓ 收到了，謝謝！下次更新題庫時會檢查這一題。</span>'; return; }
+      send.disabled = false; msg.textContent = '⚠️ 沒送出去：' + err;
+      if (!box.offsetParent) tip('剛才那一題的回報沒送出去：' + esc(err));   // 已經跳到下一題，畫面上看不到這個表單了
+    };
+    box.scrollIntoView({block: 'nearest'});
+  };
+  idle();
+}
 // 防程式作弊：記下每題作答秒數，以及「不是真人點的」點擊（程式用 element.click() 或假造按鍵，瀏覽器會標成 isTrusted = false）
 let KEY_TRUST = false;
 function answer(oi, ev){
@@ -1265,9 +1339,11 @@ function answer(oi, ev){
   if (ev) { s.ev = (s.ev || 0) + 1; if (!(ev.isTrusted || KEY_TRUST)) s.ut = (s.ut || 0) + 1; }
   KEY_TRUST = false;
   if (s.qt) { clearInterval(s.qt.timer); s.qt.left = null; $('qProg').classList.remove('hurry'); }
-  if (typeof s.items[s.i] === 'object') return answerCloze(oi);
+  if (typeof s.items[s.i] === 'object') { answerCloze(oi); repMount($('qFb'), s.items[s.i], oi); return; }
   const q0 = DATA.bank[s.items[s.i]];
   if (q0.cn != null) return answerCn(q0, oi);
+  const now = s.items[s.i];
+  setTimeout(() => { if (session === s && s.answered && s.items[s.i] === now) repMount($('qFb'), now, oi); }, 0);   // 等下面把詳解畫好
   const q = DATA.bank[s.items[s.i]], ok = oi === q.c;
   if (ok) s.right++; else s.wrong.push({st: s.items[s.i], qi: s.items[s.i], pick: oi});
   s.log.push([q.r ?? s.items[s.i], oi, oi < 0 ? '（超時）' : q.o[oi], q.k]);
@@ -1368,6 +1444,7 @@ function finish(){
       ttsBar(q) + `<div class="a">${lab(q.d)}・你選 <s>${esc(q.o[w.pick] ?? '（超時）')}</s>${gloss(q, w.pick) ? '（' + esc(gloss(q, w.pick)) + '）' : ''}，正確是 <b>${esc(q.o[q.c])}</b>${gloss(q, q.c) ? '（' + esc(gloss(q, q.c)) + '）' : ''}</div>`;
     ul.appendChild(li);
   });
+  s.wrong.forEach((w, i) => repMount(ul.children[i], w.st, w.pick));
   session.last = s.items;
   if (s.log.length) upload(); else { $('rUpload').className = 'upload'; $('rUpload').textContent = '沒有作答，不上傳成績。'; }
   $('rBadgesBox').classList.add('hidden'); $('rNew').textContent = ''; $('rCh').textContent = '';
@@ -2019,7 +2096,7 @@ $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
 $('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.surv && session.surv.boss) { openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
 document.addEventListener('keydown', e => {
-  if ($('quiz').classList.contains('hidden')) return;
+  if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   const k = e.key.toUpperCase(); const map = {A:0,B:1,C:2,D:3,'1':0,'2':1,'3':2,'4':3};
   if (k in map && !session.answered){ const btn = $('qOpts').children[map[k]]; if (btn) { KEY_TRUST = e.isTrusted; btn.click(); } }
   else if (e.key === 'Enter' && session.answered){ e.preventDefault(); next(); }
@@ -2773,7 +2850,7 @@ async function checkPin(quiet){
   try {
     const j = await fetch(SHEET_URL + '?action=login&seat=' + seat + '&pin=' + encodeURIComponent(pin)).then(r => r.json());
     if (my !== pinSeq) return;
-    if (j.ok) { PIN_OK = true; pinMsg('✓', 'ok'); if (j.given && !TEACHERS[seat]) $('sname').value = j.given; loadProfile(); exRefresh(); if (boardData) loadBoard(); }
+    if (j.ok) { PIN_OK = true; REP = !!j.rep; pinMsg('✓', 'ok'); if (j.given && !TEACHERS[seat]) $('sname').value = j.given; loadProfile(); exRefresh(); if (boardData) loadBoard(); }
     else { PIN_OK = false; pinMsg(j.error || '密碼不對', 'bad'); }
   } catch (e) { if (my === pinSeq) { PIN_OK = true; pinMsg(''); } }   // 網路不穩時先讓他考，交卷時伺服器會再檢查
   saveStudent(); update();
