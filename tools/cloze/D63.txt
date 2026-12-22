@@ -1,10 +1,10 @@
 ## 十天之後沒有結果
 Between 5 and 15 August 2025, more than two thousand six hundred people gathered at the United Nations in Geneva to finish the world's first treaty on plastic pollution. There were over fourteen hundred delegates from 183 countries and about a thousand observers from more than four hundred organisations. They had been working on it for two and a half years. On the second-to-last day the chair released a draft text and many countries said at once that it was not strong enough. Negotiations ran all through 14 August, the plenary closed near midnight, a new text appeared at one in the morning, and the session resumed at dawn and adjourned without agreement. The committee said it would meet again on a date to be announced, which one newspaper called a [[promise|hug|whisper|smile]] with no date in it. The deadlock was over two things: whether the treaty would limit how much plastic the world produces, and whether it would place binding controls on the chemicals used to make it. A [[promise|hug|whisper|smile]] to meet again is not the same as a treaty. Several delegates said so plainly, and the official [[reply|hug|whisper|smile]] from the UN environment chief was that countries still wanted to stay at the table. In the corridor afterwards, somebody filmed two negotiators from opposite sides of the argument share a short [[hug|promise|reply|whisper]] before leaving, and neither would [[smile|promise|whisper|reply]] for the camera.
 > 1 a promise to meet again is not the same as a treaty「再開會的承諾和一份條約不是同一件事」。hug、whisper、smile 都不是會被許下的保證。
-> 2 the official reply from the UN environment chief「聯合國環境署署長的正式回應」。hug、whisper、smile 都不是對質疑的答覆。
-> 3 share a short hug before leaving「離開前短短地抱了一下」。promise、reply、whisper 都不是兩個人身體上的動作。
-> 4 neither would smile for the camera「兩個人都不願意對鏡頭微笑」。promise、whisper、reply 都接不上面對鏡頭的這個動作。
-> 5 a promise with no date in it「一個沒有日期的承諾」。hug、whisper、smile 都不能這樣被形容。
+> 2 a promise with no date in it「一個沒有日期的承諾」。hug、whisper、smile 都不能這樣被形容。
+> 3 the official reply from the UN environment chief「聯合國環境署署長的正式回應」。hug、whisper、smile 都不是對質疑的答覆。
+> 4 share a short hug before leaving「離開前短短地抱了一下」。promise、reply、whisper 都不是兩個人身體上的動作。
+> 5 neither would smile for the camera「兩個人都不願意對鏡頭微笑」。promise、whisper、reply 都接不上面對鏡頭的這個動作。
 + treaty = 條約
 + delegate = 代表
 + plenary = 全體會議
@@ -59,8 +59,8 @@ A research firm asked customers whether they wanted companies to use AI in custo
 > 1 much faster reply times「回覆時間快得多」。hug、whisper、smile 都不是會被計時的指標。
 > 2 you want somebody to promise that it will be fixed「你想要有人承諾它會被解決」。hug、whisper、smile 都不是會被許下的保證。
 > 3 no hug is required「不需要擁抱」。promise、reply、whisper 都不是身體上的動作。
-> 4 she did not want a smile「她不想要一個微笑」。promise、reply、hug 都接不上這個對照。
-> 5 a promise with a date attached「一個附上日期的承諾」。hug、whisper、smile 都不能附上日期。
+> 4 a promise with a date attached「一個附上日期的承諾」。hug、whisper、smile 都不能附上日期。
+> 5 she did not want a smile「她不想要一個微笑」。promise、reply、hug 都接不上這個對照。
 + deploy = 部署、採用
 + take apart = 拆解分析
 + stuck = 卡住、動不了

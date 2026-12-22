@@ -1432,7 +1432,7 @@
 50|cave|Bats sleep in the ___ during the day.|cave|chin,bucket,wrapper|蝙蝠白天在洞穴裡睡覺。
 50|cave|Early humans lived in ___ and drew pictures on the walls.|caves|chins=chin,buckets=bucket,wrappers=wrapper|早期人類住在洞穴裡，並在牆上畫畫。
 50|statue|There is a bronze ___ of Confucius in front of the school.|statue|chin,bucket,wrapper|學校前面有一尊孔子銅像。
-50|statue|The Statue of Liberty is a famous ___ in New York.|statue|chin,bucket,wrapper|自由女神像是紐約一座有名的雕像。
+50|statue|A tall ___ of a king stands in the middle of the park.|statue|chin,bucket,wrapper|公園中央立著一尊高大的國王雕像。
 50|statue|The museum has many stone ___ from ancient China.|statues|chins=chin,buckets=bucket,wrappers=wrapper|博物館有許多來自古代中國的石雕像。
 50|metal|This box is made of ___, so it is very heavy.|metal|dung,awe,oxygen|這個箱子是金屬做的，所以很重。
 50|metal|Gold and silver are both valuable kinds of ___.|metal|dung,awe,oxygen|金和銀都是貴重的金屬。
@@ -3230,7 +3230,7 @@
 8|natural|Her smile looks warm and ___ in the photo.|natural|nearby,necessary,basic|照片裡她的笑容看起來溫暖又自然。
 9|step|The first ___ is to wash the rice.|step|army,journey,customer|第一個步驟是洗米。
 9|step|Follow the ___ in the video, and you can fold a paper crane.|steps|armies=army,journeys=journey,customers=customer|跟著影片裡的步驟，你就能摺出紙鶴。
-9|step|Learning a language takes time; do it ___ by step.|step|army,journey,customer|學語言需要時間，要一步一步來。
+9|step|No one can learn a language in a day, so take it one ___ at a time.|step|army,journey,customer|沒有人能在一天內學會一種語言，所以一步一步來吧。
 9|step|Be careful! The ___ are wet after the rain.|steps|myths=myth,artists=artist,volunteers=volunteer|小心！雨後台階很濕。
 9|step|We sat on the front ___ and watched the stars.|steps|myths=myth,artists=artist,volunteers=volunteer|我們坐在門前的台階上看星星。
 9|step|There are three hundred ___ up to the temple.|steps|myths=myth,artists=artist,volunteers=volunteer|通往廟的路上有三百個台階。

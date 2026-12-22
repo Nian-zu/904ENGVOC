@@ -211,10 +211,10 @@ A basketball court is a diagram of its own rules. The three-point [[line|circle|
 ## 終點線上的那張照片
 A modern finish is not judged by eye. A camera sits exactly level with the finish [[line|circle|square|meter]] and records a narrow strip of it, thousands of times a second, and the result is an image in which time runs sideways: the horizontal direction of the photograph is not space but time. That is why photo-finish pictures look strange, with runners stretched or squashed. The rule is that the torso crosses the line, not a hand or a foot, which is why sprinters throw their chests forward and why a dipping finish can win a race that a faster runner lost. In cycling, the front edge of the tyre counts, which produces different behaviour. In swimming there is no camera at all; the wall decides, and a touch pad covers a [[square|circle|line|kilogram]] of it. These systems exist to settle what people cannot, because two athletes can be separated by a thousandth of a second, which at ten metres a second is one centimetre: less than the width of the painted [[line|circle|square|kilogram]] itself. That last fact produces an odd consequence. The line has a thickness, so the rule has to define which edge of it counts. Officials measure from the near edge, and the whole [[square|circle|line|meter]] of white paint is treated as being inside the race, and a runner who is one [[meter|circle|square|kilogram]] behind at the bell has, in these terms, lost by a distance you can see from the stand and the camera cannot usefully measure.
 > 1 level with the finish line「與終點線齊平」。circle、square、meter 都不是比賽的終點標記。
-> 2 less than the width of the painted line「比那條漆上去的線還窄」。circle、square、kilogram 都不是畫在地上的那個標記。
-> 3 the whole square of white paint「整塊白漆的方形區域」。circle、line、meter 都不能這樣形容那片漆。
-> 4 a runner who is one meter behind at the bell「在鈴響時落後一公尺的選手」。circle、square、kilogram 都不是距離單位。
-> 5 a touch pad covers a square of it「一片觸板覆蓋牆上一塊方形的區域」。circle、line、kilogram 都不能形容那片板子。
+> 2 a touch pad covers a square of it「一片觸板覆蓋牆上一塊方形的區域」。circle、line、kilogram 都不能形容那片板子。
+> 3 less than the width of the painted line「比那條漆上去的線還窄」。circle、square、kilogram 都不是畫在地上的那個標記。
+> 4 the whole square of white paint「整塊白漆的方形區域」。circle、line、meter 都不能這樣形容那片漆。
+> 5 a runner who is one meter behind at the bell「在鈴響時落後一公尺的選手」。circle、square、kilogram 都不是距離單位。
 + level with = 與…齊平
 + torso = 軀幹
 + dip = 傾身向前

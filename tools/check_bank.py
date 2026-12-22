@@ -337,6 +337,23 @@ for _u in sorted(units, key=_ukey):
             if isinstance(_s, str) and _s: _zh.append((_lbl, _s))
 mw_check(_zh)
 
+# 克漏字：詳解必須是「這一格」的詳解。只認「英文引句「中文」。A、B、C 都不…」這種寫法，
+# 其他寫法（文法說明、中文敘述）不判斷，不然會誤報 35 筆。抓兩種真的發生過的錯：
+#   1) A、B、C 裡點名了正解   → 詳解錯位（2026-12-22 修了 5 篇）
+#   2) 引句裡只有誘答、沒有正解 → 正解標錯（D66-01 的 outdoors 被標成 online）
+import re as _re
+def _hasw(s, w): return _re.search(r'(?<![A-Za-z])' + _re.escape(w) + r'(?![A-Za-z])', s, _re.I)
+for _u in sorted(units, key=_ukey):
+    for _p in json.load(open(os.path.join(ROOT, 'docs', 'cloze', _u + '.json'), encoding='utf-8'))['passages']:
+        for _j, _b in enumerate(_p['blanks'], 1):
+            _m = _re.match(r"([A-Za-z][^「」一-鿿]*)「[^」]*」[。，,；;]?\s*([A-Za-z][A-Za-z' \-]*(?:、[A-Za-z][A-Za-z' \-]*)+)", str(_b.get('why', '')))
+            if not _m: continue
+            _ans = _b['o'][_b['c']]
+            if _ans.lower() in [x.strip().lower() for x in _m.group(2).split('、')]:
+                errs.append('克漏字 %s 第 %d 格：詳解把正解 %s 說成錯的（詳解錯位？）' % (_p['id'], _j, _ans))
+            elif not _hasw(_m.group(1), _ans) and any(_hasw(_m.group(1), x) for x in _b['o'] if x != _ans):
+                errs.append('克漏字 %s 第 %d 格：詳解引的句子裡是別的選項，不是正解 %s' % (_p['id'], _j, _ans))
+
 print(f'句子題 {len(bank)} 題；克漏字 {sum(units.values())} 篇（{len(units)} 回）')
 print('題號號段：' + '／'.join('%s %d 筆' % (k, len(v)) for k, v in spaces.items()))
 if short: print('未滿 30 篇的回：', '、'.join(short))
