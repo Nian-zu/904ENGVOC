@@ -54,6 +54,10 @@ function doPost(e) {
     if (body.type === 'news') return out_(news_(seat, !!body.check));
     if (body.type === 'seen') return out_({ ok: true, seen: seenPack_(Object.keys(seenFor_(seat))) });   // 未踏地探險：這個人做過哪些題
     if (body.type === 'report') return out_(report_(seat, body));
+    if (body.type === 'pledge') return out_(pledge_(seat, body));   // 押自己
+    if (body.type === 'rest') return out_(rest_(seat, body));       // 休息券、救回連續天數
+    if (body.type === 'beast') return out_(feedBeast_(seat, body)); // 餵班級聖獸
+    if (body.type === 'ask') return out_(ask_(seat, body));         // 出題權
     if (body.type === 'clap') return out_(clap_(seat, parseInt(body.id, 10)));
     // 名單上有這個座號就用名單的姓名（學生打錯字也會自動更正）
     const name = (roster_()[seat] || String(body.name || '').trim()).slice(0, 20);
@@ -71,7 +75,7 @@ function doPost(e) {
     // 新加的克漏字題號可能還不在快取裡：缺題號就重新抓一次答案檔
     if (answers.some(function (a) { return !key[parseInt(a[0], 10)]; })) key = loadKey_(true);
     const kindZh = { word: '單字', verb: '動詞變化', prep: '介系詞', cloze: '克漏字', sense: '一字多義', phrase: '片語', cap: '會考文法', jt: '寂天', tb: '課本' };
-    const range = String(body.range || '').slice(0, 120);
+    let range = String(body.range || '').slice(0, 120);
     const redo = range.indexOf('錯題重做') >= 0 ? 1 : 0;
     let right = 0;
     const wrong = [], detail = [];
@@ -89,6 +93,16 @@ function doPost(e) {
     // 絕對不要把 0 分寫進成績。
     if (!detail.length) throw new Error('答案檔對不上任何題號，這次不算分（下次會自動重送）');
     const answered = detail.length;
+    // 接關：三條命之外多錯幾題就是接了幾次。範圍後面註明，紀錄只看第三條命用完之前答對幾題
+    let cont = 0;
+    if (!redo && range.indexOf(SURV) === 0) {
+      cont = Math.max(Math.min(parseInt(body.cont, 10) || 0, 20), answered - right - 3, 0);
+      if (cont) {
+        let miss = 0, solo = 0;
+        detail.forEach(function (x) { if (miss < 3) { if (x[2]) solo++; else miss++; } });
+        range = range.slice(0, 90) + '（接關 ' + cont + ' 次・一命到底 ' + solo + ' 題）';
+      }
+    }
     // 同一題同一天只有「第一次答對」算進答對數／代幣／排行榜（答錯後訂正答對也算；已經答對過再刷就不算）
     const todayK = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), okSet = okToday_(seat, todayK);
     let counted = 0;
@@ -150,7 +164,8 @@ function doPost(e) {
       if (!sh.getRange(1, 15).getValue()) sh.getRange(1, 15).setValue('計分答對').setFontWeight('bold');
       if (fresh) row.push('', fresh);   // P 欄是「修正備註」，留空；Q 欄：探險新題（每題多 1 枚代幣）
       append_(sh, [row]);
-      GRADE_VALUES_ = ROWS_ = null;
+      GRADE_VALUES_ = ROWS_ = PLEDGED_ = null;
+      if (cont) ledgerAdd_(seat, '接關', contCost_(cont), cont + ' 次');
       if (fresh && !sh.getRange(1, 17).getValue()) sh.getRange(1, 17).setValue('探險新題').setFontWeight('bold');
       const day = "'" + p[0] + '-' + ('0' + p[1]).slice(-2) + '-' + ('0' + p[2]).slice(-2);
       const stamp = "'" + day.slice(1) + ' ' + ('0' + p[3]).slice(-2) + ':' + ('0' + p[4]).slice(-2) + ':' + ('0' + p[5]).slice(-2);
@@ -171,7 +186,7 @@ function doPost(e) {
     let cnRes = null;
     try { cnRes = logBehavior_(seat, body, answered, right, tk.v); } catch (e) {}
     return out_({ ok: true, score: score, right: right, answered: answered, counted: counted, retry: retry || null,
-      ungraded: ungraded || null, fresh: fresh || null,
+      ungraded: ungraded || null, fresh: fresh || null, cont: cont ? { n: cont, cost: contCost_(cont) } : null,
       quiz: quiz ? true : (body.quiz && !retry ? false : null), makeup: makeup || null, cn: cnRes });
   } catch (err) {
     return out_({ ok: false, error: String(err) });
@@ -195,7 +210,7 @@ function doGet(e) {
   if (p.action === 'badges') return out_(badgesC_());
   if (p.action === 'tasks') return out_(tasks_(p.key, p.seat));
   if (p.action === 'profile') return out_(profile_(p.seat, p.fresh === '1'));
-  if (p.action === 'daily') return out_(dailyFor_(p.seat));
+  if (p.action === 'daily') return out_(dailyFor_(p.seat, p.fresh === '1'));
   if (p.action === 'names') return out_(names_());
   if (p.action === 'news') return out_(newsC_());   // 光榮榜：不用登入也能看
   if (p.action === 'parent') return out_(parent_(p.key, p.seat));
@@ -214,6 +229,7 @@ function doGet(e) {
 const QUEST_START = '2026-11-19';
 const SURV = '生存挑戰';
 const isSurv_ = function (r) { return r.range.indexOf(SURV) === 0; };
+function survTop_(rs) { return rs.filter(isSurv_).reduce(function (a, r) { return Math.max(a, Math.min(r.right, survN_(r))); }, 0); }
 // 每天從三個難度各抽一個（全班同一組）；val(當天這個人的成績列) 算出進度
 const QUESTS = [
   { id: 'r30', tier: 1, coin: 10, need: 30, t: '今天答對 30 題', val: function (rs) { return sum_(rs, 'right'); } },
@@ -225,11 +241,11 @@ const QUESTS = [
   { id: 'three', tier: 2, coin: 20, need: 3, t: '今天交卷 3 次', val: function (rs) { return rs.length; } },
   { id: 'acc90', tier: 2, coin: 20, need: 1, t: '一次作答 20 題以上，答對率 90% 以上', val: function (rs) { return rs.filter(function (r) { return r.answered >= 20 && r.raw >= r.answered * 0.9; }).length; } },
   { id: 'jt20', tier: 2, coin: 20, need: 20, t: '寂天答對 20 題', val: function (rs, dk) { return dk['寂天'] || 0; } },
-  { id: 'surv8', tier: 2, coin: 20, need: 8, t: '生存挑戰撐到 8 題', val: function (rs) { return max_(rs.filter(isSurv_), 'right'); } },
+  { id: 'surv8', tier: 2, coin: 20, need: 8, t: '生存挑戰撐到 8 題', val: survTop_ },
   { id: 'verb10', tier: 2, coin: 20, need: 10, t: '動詞變化答對 10 題', val: function (rs, dk) { return dk['動詞變化'] || 0; } },
   { id: 'r100', tier: 3, coin: 30, need: 100, t: '今天答對 100 題', val: function (rs) { return sum_(rs, 'right'); } },
   { id: 'full15', tier: 3, coin: 30, need: 1, t: '一次作答 15 題以上全對', val: function (rs) { return rs.filter(function (r) { return !isSurv_(r) && r.answered >= 15 && r.raw === r.answered; }).length; } },
-  { id: 'surv15', tier: 3, coin: 30, need: 15, t: '生存挑戰撐到 15 題', val: function (rs) { return max_(rs.filter(isSurv_), 'right'); } },
+  { id: 'surv15', tier: 3, coin: 30, need: 15, t: '生存挑戰撐到 15 題', val: survTop_ },
   { id: 'big40', tier: 3, coin: 30, need: 1, t: '一次作答 40 題以上，答對率 80% 以上', val: function (rs) { return rs.filter(function (r) { return r.answered >= 40 && r.raw >= r.answered * 0.8; }).length; } }
 ];
 const QUEST_CLEAR = 30;   // 三項全完成的額外獎勵
@@ -270,16 +286,13 @@ function daily_() {
     if (n === 3) { p.qcoin += QUEST_CLEAR; p.clear++; }
   });
   // 2) 連續交卷獎勵：連續第 n 天交卷得 min(n,10)×2 代幣（從挑戰開始那天算）
-  Object.keys(days).forEach(function (seat) {
-    const ds = Object.keys(days[seat]).sort(), p = P(+seat);
-    let run = 0, prev = '';
-    ds.forEach(function (d) {
-      run = prev && shift_(prev, 1) === d ? run + 1 : 1; prev = d;
-      if (d >= QUEST_START) p.scoin += Math.min(run, 10) * 2;
-    });
-    let st = 0, d = days[seat][today] ? today : shift_(today, -1);
-    while (days[seat][d]) { st++; d = shift_(d, -1); }
-    p.streak = st; p.done = !!days[seat][today];
+  const bySeat = {};
+  rows.forEach(function (r) { (bySeat[r.seat] = bySeat[r.seat] || []).push(r); });
+  Object.keys(roster_()).concat(Object.keys(days)).forEach(function (seat) {
+    const p = P(+seat); if (p.play) return;
+    const y = playOf_(+seat, bySeat[seat] || []);
+    Object.keys(y.streak.run).forEach(function (d) { if (d >= QUEST_START) p.scoin += Math.min(y.streak.run[d], 10) * 2; });
+    p.streak = y.streak.cur; p.done = y.done; p.play = y.play;
   });
   // 3) 全班週目標：本週全班答對題數；目標＝上週的 1.1 倍（至少 2000）。達成時本週作答 50 題以上的人各得 50 代幣
   // 每個班各自的週目標（鍵：班級|週一日期）
@@ -332,8 +345,8 @@ function daily_() {
   rows.forEach(function (r) {
     if (!isSurv_(r)) return;
     const p = P(r.seat);
-    p.survBest = Math.max(p.survBest, r.raw);
-    if (r.d >= thisW) p.survWeek = Math.max(p.survWeek, r.raw);
+    p.survBest = Math.max(p.survBest, survN_(r));
+    if (r.d >= thisW) p.survWeek = Math.max(p.survWeek, survN_(r));
   });
   // 今天每個人的挑戰進度
   const qs = questsOf_(today);
@@ -346,16 +359,18 @@ function daily_() {
     .sort(function (a, b) { return b.best - a.best; }).slice(0, 10);
   return { ok: true, today: today, quests: qs.map(function (q) { return { id: q.id, t: q.t, need: q.need, coin: q.coin, tier: q.tier }; }), clear: QUEST_CLEAR,
     week: CLASSES.reduce(function (o, c) { const cw = c + '|' + thisW; o[c] = { from: thisW, total: wk[cw] || 0, goal: goalOf(cw), mine: wkSeat[cw] || {} }; return o; }, {}),
-    survTop: survTop, battle: battle, per: per };
+    survTop: survTop, battle: battle, per: per, beasts: beastsPub_(), fed: (function () { const B = beasts_(), o = {}; CLASSES.forEach(function (c) { o[c] = { by: B[c].by, day: B[c].day }; }); return o; })(), authors: authors_() };
 }
-function dailyC_() { return cachedSoft_('daily2|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 120, daily_); }
-function dailyFor_(seat) {
-  const D = dailyC_(), s = parseInt(seat, 10), p = D.per[s] || { today: [0, 0, 0], streak: 0, survBest: 0, survWeek: 0 };
+function dailyC_(fresh) { return cachedSoft_('daily3|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, fresh ? 0 : 120, daily_); }
+function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進度，不沿用兩分鐘內的舊資料
+  const D = dailyC_(fresh), s = parseInt(seat, 10), p = D.per[s] || { today: [0, 0, 0], streak: 0, survBest: 0, survWeek: 0 };
   return { ok: true, today: D.today, quests: D.quests.map(function (q, i) { return Object.assign({ val: (p.today || [])[i] || 0 }, q); }), clear: D.clear,
     streak: p.streak, doneToday: !!p.done, streakCoin: Math.min(p.done ? p.streak : p.streak + 1, 10) * 2, survBest: p.survBest, survWeek: p.survWeek, survTop: D.survTop,
     week: (function () { const W = D.week[classOf_(s) || '904'] || {}, M = W.mine || {};
       return { cls: classOf_(s) || '904', from: W.from, total: W.total || 0, goal: W.goal || 2000, mine: M[s] || 0, people: Object.keys(M).filter(function (k) { return M[k] >= 50; }).length }; })(),
     battle: D.battle || null, wins: p.wins || 0, mvp: p.mvp || 0,
+    play: Object.assign({}, p.play || playOf_(s, []).play, { beasts: D.beasts, authors: D.authors, rules: playRules_(),
+      fed: BEASTS[classOf_(s)] ? { cls: classOf_(s), all: (D.fed[classOf_(s)].by || {})[s] || 0, today: (D.fed[classOf_(s)].day || {})[s] || 0 } : null }),
     coins: { quest: p.qcoin || 0, streak: p.scoin || 0, goal: p.gcoin || 0, battle: p.bcoin || 0 }, clearDays: p.clear || 0 };
 }
 // ===== 開頁一次抓完 =====
@@ -494,10 +509,9 @@ function boardCore_(p) {
   rows.forEach(function (r) { (days[r.seat] = days[r.seat] || {})[r.d] = 1; });
   const names = {};
   rows.forEach(function (r) { names[r.seat] = r.name; });
+  const TK = type === 'all' ? tickets_() : {};   // 只看某一種題型時，不套用休息券
   const streaks = Object.keys(days).map(function (seat) {
-    let d = days[seat][today] ? today : shift_(today, -1), k = 0;
-    while (days[seat][d]) { k++; d = shift_(d, -1); }
-    return { seat: +seat, name: names[seat], streak: k };
+    return { seat: +seat, name: names[seat], streak: streakOf_(days[seat], today, TK[seat]).cur };
   });
 
   // 每個人自己的成績（沒進前 10 名也看得到；回傳前只留下帶對密碼的那一位）
@@ -1109,13 +1123,6 @@ function improveEver_(rows, today) {
   return out;
 }
 
-function maxStreak_(daysObj) {
-  const ds = Object.keys(daysObj).sort();
-  let best = 0, run = 0, prev = '';
-  ds.forEach(function (d) { run = prev && shift_(prev, 1) === d ? run + 1 : 1; if (run > best) best = run; prev = d; });
-  return best;
-}
-
 function badges_() {
   const tz = 'Asia/Taipei', today = Utilities.formatDate(new Date(), tz, 'yyyy-MM-dd');
   const vals = gradeValues_(), per = {}, first = {};
@@ -1170,13 +1177,13 @@ function badges_() {
   try { GT = giftTotals_(); } catch (e) {}
   try { DTb = duelTotals_(); } catch (e) {}
   try { PAb = petAll_(); } catch (e) {}
-  const KINDS4 = ['單字', '動詞變化', '介系詞', '克漏字'];
+  const KINDS4 = ['單字', '動詞變化', '介系詞', '克漏字'], TK = tickets_();
   const out = {}, firstN = {};
   Object.keys(first).forEach(function (d) { const k = first[d].seat; firstN[k] = (firstN[k] || 0) + 1; });
   Object.keys(per).forEach(function (seat) {
     const p = per[seat], ids = [];
     if (p.full) ids.push('full');
-    const st = maxStreak_(p.days);
+    const st = streakOf_(p.days, today, TK[seat]).best;
     if (st >= 3) ids.push('streak3');
     if (st >= 7) ids.push('streak7');
     if (st >= 14) ids.push('streak14');
@@ -1822,12 +1829,13 @@ function profiles_() {
   });
   const CR = L.coin || { right: 1, quiz: 20, badge: 20 };
   const G = giftTotals_();
-  let DT = {}, PA = {}, last = {}, BT = {};
+  let DT = {}, PA = {}, last = {}, BT = {}, LT = {}, PL = {}, BS = {};
+  try { LT = ledgerTotals_(); PL = pledges_(); BS = beasts_(); } catch (e) {}
   try { DT = duelTotals_(); } catch (e) {}
   try { BT = bossTotals_(); } catch (e) {}
   try { PA = petAll_(); } catch (e) {}
   readRows_().forEach(function (r) { if (!last[r.seat] || r.d > last[r.seat]) last[r.seat] = r.d; });
-  const today0 = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd');
+  const today0 = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), W0 = weekStart_(today0);
   const res = {};
   Object.keys(roster_()).concat(Object.keys(out)).forEach(function (k) {
     k = parseInt(k, 10); if (!k || k === TEST_SEAT || res[k]) return;
@@ -1851,7 +1859,8 @@ function profiles_() {
     const owned = (own[k] || []).concat(g.items.concat(bt.drops).filter(function (x, i, a) { return (own[k] || []).indexOf(x) < 0 && a.indexOf(x) === i; }));
     res[k] = { xp: xp, lv: lv, right: o.right, quiz: o.quiz, days: days, a: av[k] || null, tr: tr,
       own: owned, earn: earn, spent: spent[k] || 0, giftIn: g.recv, giftOut: g.cost,
-      coin: Math.max(0, earn + g.recv - g.cost - (spent[k] || 0) + ((DT[k] || {}).coin || 0) + bt.coin),
+      coin: Math.max(0, earn + g.recv - g.cost - (spent[k] || 0) + ((DT[k] || {}).coin || 0) + bt.coin + (LT[k] || 0)),   // LT：代幣帳，花掉的是負的
+      fl: flameOf_(PL[k], W0), bst: (BS[classOf_(k)] || {}).stage || 0,
       duel: DT[k] || { coin: 0, win: 0, n: 0 },
       pets: PA[k] || {}, petXp: ((PA[k] || {})[(av[k] || {}).pet] || 0), petLv: petLv_((PA[k] || {})[(av[k] || {}).pet] || 0),
       away: last[k] ? Math.round((new Date(today0 + 'T12:00:00+08:00') - new Date(last[k] + 'T12:00:00+08:00')) / 864e5) : 99,
@@ -1863,7 +1872,7 @@ function profiles_() {
 function avMap_() {
   try {
     const p = profilesSoft_(), m = {};
-    Object.keys(p).forEach(function (k) { m[k] = { lv: p[k].lv, a: p[k].a, show: p[k].show || [], petLv: p[k].petLv || 1 }; });
+    Object.keys(p).forEach(function (k) { m[k] = { lv: p[k].lv, a: p[k].a, show: p[k].show || [], petLv: p[k].petLv || 1, fl: p[k].fl || null }; });
     return m;
   } catch (e) { return {}; }
 }
@@ -1877,7 +1886,7 @@ function profile_(seat, fresh) {
   const L = avItems_().levels;
   return { ok: true, seat: s, xp: p.xp, lv: p.lv, title: avTitle_(p.lv, L.titles), cur: avNeed_(p.lv, L.base), next: p.lv >= 50 ? null : avNeed_(p.lv + 1, L.base),
     right: p.right, quiz: p.quiz, days: p.days, a: p.a, xpRule: L.xp, tr: p.tr || [],
-    coin: p.coin || 0, earn: p.earn || 0, own: p.own || [], show: p.show || [],
+    coin: p.coin || 0, earn: p.earn || 0, own: p.own || [], show: p.show || [], fl: p.fl || null, bst: [classOf_(s), p.bst || 0],
     pets: p.pets || {}, petXp: p.petXp || 0, petLv: p.petLv || 1, petNeed: PET_NEED, away: p.away == null ? 99 : p.away, duel: p.duel || { coin: 0, win: 0, n: 0 }, coinRule: L.coin || { right: 1, quiz: 20, badge: 20 } };
 }
 // 存造型：每個部件都要存在、而且等級夠才能用，否則換回預設
@@ -1887,6 +1896,7 @@ function saveAvatar_(seat, a) {
     const want = a && a[c.key], it = c.items.filter(function (x) { return x.id === want; })[0];
     // 寵物配件（pl）：要看「這次選的寵物」養到幾級
     const ok = it && (it.pl != null ? clean.pet && clean.pet !== 'none' && petLv_((p.pets || {})[clean.pet] || 0) >= it.pl
+      : it.bst ? classOf_(seat) === it.bst[0] && (p.bst || 0) >= it.bst[1]   // 班級聖獸養到成獸，全班都能帶牠的小分身
       : it.t ? (p.tr || []).indexOf(it.t) >= 0
       : (it.lv != null && it.lv <= p.lv) || ((it.s != null || it.b) && (p.own || []).indexOf(c.key + ':' + it.id) >= 0));
     clean[c.key] = ok ? it.id : items.default[c.key];
@@ -2440,10 +2450,13 @@ function newsCheck_(seat) {
   ((badgesC_().badges || {})[seat] || []).forEach(function (id) {
     const d = B[id]; if (d && d.tier >= 3) want.push(['badge', id, '拿到' + TIER[d.tier] + '徽章「' + d.icon + ' ' + d.name + '」', '']);
   });
+  (pledges_()[seat] || []).forEach(function (x) {   // 押得大、或一週天天交卷的才廣播，不然每週五會洗版
+    if (x.st === 'won' && (x.g === 'd7' || x.stake >= 500)) want.push(['pledge', x.w + '-' + x.g, '說到做到！押 ' + x.stake + ' 枚，完成「' + PLEDGES.filter(function (g) { return g.id === x.g; })[0].t + '」🔥', '']);
+  });
   for (let L = 5; L <= (p.lv || 0); L += 5) want.push(['lv', String(L), '升到 Lv.' + L + '！', '']);
   const mine = newsRows_().filter(function (r) { return r.seat === seat; }), have = {};
   mine.forEach(function (r) { have[r.type + '|' + r.key] = 1; });
-  const seed = !mine.some(function (r) { return r.type !== 'drop' && r.type !== 'boss'; });   // 第一次檢查：舊成就不廣播
+  const seed = !mine.some(function (r) { return r.type !== 'drop' && r.type !== 'boss' && r.type !== 'beast'; });   // 第一次檢查：舊成就不廣播
   let lvTop = 0;
   want.forEach(function (w) { if (w[0] === 'lv' && !have['lv|' + w[1]]) lvTop = Math.max(lvTop, +w[1]); });
   want.forEach(function (w) {
@@ -2698,7 +2711,7 @@ function invRules_() {
   } catch (e) {}
   return INV_RULES_;
 }
-function invReset_() { INV_RULES_ = null; INV_STAMPS_ = null; DETAIL_VALUES_ = null; DIGEST_ = null; GRADE_VALUES_ = null; ROWS_ = null; }   // 測試用
+function invReset_() { INV_RULES_ = null; INV_STAMPS_ = null; DETAIL_VALUES_ = null; DIGEST_ = null; GRADE_VALUES_ = null; ROWS_ = null; LEDGER_ = TICKETS_ = PLEDGED_ = ASKS_ = null; }   // 測試用
 function invMatch_(seat, range, d) {
   const R = invRules_(); if (!R.length) return false;
   range = String(range || '');
@@ -2738,6 +2751,318 @@ function okToday_(seat, today) {
 function saveOkToday_(seat, today, set) {
   try { CacheService.getScriptCache().put('okq|' + seat + '|' + today, Object.keys(set).join(','), 21600); } catch (e) {}
 }
+
+
+// ===================== 花代幣的新玩法（2026-12-23） =====================
+// 為什麼要有：答對超過 200 題的學生，手上的代幣中位數兩千多枚、商店買完就沒了，「多給代幣」已經沒有吸引力。
+//   休息券：連續天數不會斷在週末　　押自己：每週給自己一個目標，做到拿回本金
+//   接關：生存挑戰死掉可以繼續　　　班級聖獸：全班一起養　　　出題權：自己寫的例句進全班的考卷
+// 花的代幣全部記在「代幣帳」分頁，一筆一列、只加不改。餘額＝賺到的－商店－送禮＋這張表（表裡都是負的）。
+// 押自己做到了的本金、被退回的出題費，是看成績和審稿狀態當場加回去的，不會另外記一列。
+// 要取消某一筆：把「代幣帳」那一列刪掉就好。
+const LED_NAME = '代幣帳', LED_HEAD = ['時間', '座號', '姓名', '項目', '代幣', '內容'];
+let LEDGER_ = null, TICKETS_ = null, PLEDGED_ = null, ASKS_ = null;   // 只活在同一次請求裡
+function dstr_(v) { return v instanceof Date ? fmt_(v, 'yyyy-MM-dd HH:mm:ss') : String(v == null ? '' : v).replace(/^'/, ''); }
+function ledger_() {
+  if (LEDGER_) return LEDGER_;
+  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(LED_NAME), n = sh ? sh.getLastRow() - 1 : 0, out = [];
+  if (n > 0) sh.getRange(2, 1, n, 6).getValues().forEach(function (r) {
+    const seat = parseInt(r[1], 10);
+    if (seat) out.push({ d: dstr_(r[0]).slice(0, 10), seat: seat, item: String(r[3]), n: Number(r[4]) || 0, ref: dstr_(r[5]) });
+  });
+  LEDGER_ = out;
+  return out;
+}
+function ledgerAdd_(seat, item, cost, ref) {   // 呼叫的人要先拿到鎖
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID), stamp = fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss');
+  let sh = ss.getSheetByName(LED_NAME);
+  if (!sh) { sh = ss.insertSheet(LED_NAME); sh.getRange(1, 1, 1, LED_HEAD.length).setValues([LED_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+  const L = ledger_();
+  append_(sh, [["'" + stamp, seat, "'" + (roster_()[seat] || ''), item, -cost, "'" + ref]]);
+  L.push({ d: stamp.slice(0, 10), seat: seat, item: item, n: -cost, ref: String(ref) });
+  TICKETS_ = PLEDGED_ = null;
+}
+// 每個人在新玩法花掉的淨額（負的）
+function ledgerTotals_() {
+  const t = {}, add = function (s, n) { t[s] = (t[s] || 0) + n; };
+  ledger_().forEach(function (x) { add(x.seat, x.n); });
+  const P = pledges_();
+  Object.keys(P).forEach(function (s) { P[s].forEach(function (p) { if (p.st === 'won') add(s, p.stake); }); });
+  asks_().forEach(function (a) { if (a.st === '退回') add(a.seat, a.cost); });
+  return t;
+}
+// 花代幣的共同流程：拿鎖 → plan 檢查規則、決定價錢 → 看餘額 → 記帳 → 回傳新的餘額和狀態
+function spend_(seat, item, plan) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const p = profiles_()[seat];
+    if (!p) return { ok: false, error: '找不到這個座號' };
+    const w = plan(p);
+    if (w.error) return { ok: false, error: w.error, coin: p.coin };
+    if (p.coin < w.cost) return { ok: false, error: '代幣不夠，還差 ' + (w.cost - p.coin) + ' 枚', coin: p.coin };
+    ledgerAdd_(seat, item, w.cost, w.ref);
+    if (w.done) w.done();
+    bump_();
+    return { ok: true, coin: p.coin - w.cost, cost: w.cost, play: playFull_(seat) };
+  } finally { lock.releaseLock(); }
+}
+const weekday_ = function (d) { return new Date(Date.parse(d + 'T12:00:00+08:00')).getUTCDay() || 7; };   // 1＝週一 … 7＝週日
+
+// ---------- 連續天數和休息券 ----------
+// 首頁、徽章、排行榜的「連續達人」都用 streakOf_，不然同一個人在三個地方會看到三個數字。
+//   · 沒交卷的那天自動用掉一張券，連續天數就不會斷。那天不加 1：連續 30 天還是要真的寫 30 天
+//   · 連續滿 3 天才會用券；中間空幾天就要有幾張，不夠的話一張也不用（不浪費）
+//   · 券只能保護買了之後的日子。已經斷掉的，回來的 3 天內可以用兩倍的價錢救回來
+const REST_COST = 100, REST_LATE = 200, REST_MAX = 3, REST_KEEP = 3, REST_GAP = 3;
+function tickets_() {   // {座號: [每張券從哪天起可以用, …]}
+  if (TICKETS_) return TICKETS_;
+  const m = {};
+  ledger_().forEach(function (x) {
+    if (x.item !== '休息券' && x.item !== '救連續') return;
+    x.ref.split(',').forEach(function (d) { d = d.trim().slice(0, 10); if (/^\d{4}-\d\d-\d\d$/.test(d)) (m[x.seat] = m[x.seat] || []).push(d); });
+  });
+  TICKETS_ = m;
+  return m;
+}
+function streakOf_(days, today, tickets) {
+  const ds = Object.keys(days).sort(), run = {}, kept = [];
+  let free = (tickets || []).slice().sort(), cur = 0, best = 0, prev = '', last = null;
+  // 補一段空白：每一天找一張那天已經可以用的券。全部補得起來才真的用掉
+  const cover = function (a, b) {
+    const pool = free.slice(), lack = [], got = [];
+    for (let d = a; d <= b; d = shift_(d, 1)) {
+      const i = pool.length && pool[0] <= d ? 0 : -1;
+      if (i < 0) lack.push(d); else { pool.shift(); got.push(d); }
+    }
+    if (!lack.length) { free = pool; got.forEach(function (d) { kept.push(d); }); }
+    return lack;
+  };
+  ds.forEach(function (d) {
+    if (d > today) return;
+    if (!prev) cur = 1;
+    else if (shift_(prev, 1) === d) cur++;
+    else {
+      const a = shift_(prev, 1), b = shift_(d, -1), lack = cur >= REST_KEEP ? cover(a, b) : null;
+      if (lack && !lack.length) cur++;
+      else { last = { from: a, to: b, run: cur, back: d, lack: lack }; cur = 1; }
+    }
+    run[d] = cur; if (cur > best) best = cur; prev = d;
+  });
+  let live = 0;
+  if (prev === today || (prev && shift_(prev, 1) === today)) live = cur;
+  else if (prev) {   // 昨天（或更早）就沒寫了：券夠的話連續天數還在，今天寫了就接下去
+    const a = shift_(prev, 1), b = shift_(today, -1), lack = cur >= REST_KEEP ? cover(a, b) : null;
+    if (lack && !lack.length) live = cur;
+    else last = { from: a, to: b, run: cur, back: '', lack: lack };
+  }
+  // 可以救回的：最後一次斷掉的地方，空不超過 3 天、回來不超過 3 天
+  let save = null;
+  if (last && last.lack && last.run >= REST_KEEP && shift_(last.from, REST_GAP) > last.to && (!last.back || shift_(last.back, 2) >= today))
+    save = { run: last.run, from: last.from, to: last.to, lack: last.lack, cost: last.lack.length * REST_LATE };
+  return { cur: live, best: best, run: run, left: free.length, kept: kept, save: save };
+}
+
+// ---------- 押自己 ----------
+// 週一到週三選一個目標、押上代幣。到週日前做到：本金還你，頭像外面有一圈火焰，亮到下週日。沒做到：押的代幣變成班級聖獸的飼料。
+// 只看自己有沒有做到，沒有運氣成分。門檻用 2026-11/12 的紀錄定的：交卷 5 天每週約 55% 的人做得到、7 天約 10%、訂正 30 題約 25%。
+const PLEDGE_STAKES = [100, 200, 300, 500], PLEDGE_BY = 3;   // PLEDGE_BY：最晚週三可以押
+const PLEDGES = [
+  { id: 'd5', t: '這週交卷 5 天', need: 5, unit: '天', hint: '每天至少作答 10 題' },
+  { id: 'd7', t: '這週天天交卷', need: 7, unit: '天', hint: '每天至少作答 10 題，休息券不算' },
+  { id: 'fix30', t: '錯題重做答對 30 題', need: 30, unit: '題', hint: '考完按「只重做答錯的題目」' },
+  { id: 'new60', t: '探險答對 60 題新題', need: 60, unit: '題', hint: '首頁的「出發探險」' }
+];
+function pledgeVal_(id, rows) {   // rows：這個人這週的成績
+  if (id === 'fix30') return rows.reduce(function (a, r) { return a + (r.redo ? r.right : 0); }, 0);
+  if (id === 'new60') return rows.reduce(function (a, r) { return a + (r.expl || 0); }, 0);
+  const d = {};
+  rows.forEach(function (r) { d[r.d] = (d[r.d] || 0) + r.answered; });
+  return Object.keys(d).filter(function (k) { return d[k] >= 10; }).length;
+}
+function pledges_() {   // {座號: [{w 週一, g 目標, stake, val, need, st: on 進行中／won 做到／lost 沒做到}]}
+  if (PLEDGED_) return PLEDGED_;
+  const L = ledger_().filter(function (x) { return x.item === '押自己'; }), out = {}, by = {};
+  if (L.length) {
+    const today = fmt_(new Date(), 'yyyy-MM-dd'), G = {};
+    PLEDGES.forEach(function (g) { G[g.id] = g; });
+    const who = {};
+    L.forEach(function (x) { who[x.seat] = 1; by[x.seat + '|' + x.ref.split('|')[0]] = []; });
+    readRows_().forEach(function (r) { const b = who[r.seat] && by[r.seat + '|' + weekStart_(r.d)]; if (b) b.push(r); });
+    L.forEach(function (x) {
+      const a = x.ref.split('|'), g = G[a[1]];
+      if (!g || !/^\d{4}-\d\d-\d\d$/.test(a[0])) return;
+      const val = pledgeVal_(g.id, by[x.seat + '|' + a[0]]);
+      (out[x.seat] = out[x.seat] || []).push({ w: a[0], g: g.id, stake: -x.n, val: val, need: g.need, st: val >= g.need ? 'won' : today > shift_(a[0], 6) ? 'lost' : 'on' });
+    });
+  }
+  PLEDGED_ = out;
+  return out;
+}
+// 火焰外框：這週或上週做到的人才有；n＝連續幾週做到
+function flameOf_(list, thisW) {
+  const won = {}, prevW = prevWeek_(thisW);
+  (list || []).forEach(function (p) { if (p.st === 'won') won[p.w] = p; });
+  const top = won[thisW] || won[prevW];
+  if (!top) return null;
+  let n = 0, w = won[thisW] ? thisW : prevW;
+  while (won[w]) { n++; w = prevWeek_(w); }
+  return { c: top.g === 'd7' ? 'd7' : 's' + top.stake, n: n };
+}
+function pledge_(seat, b) {
+  const g = PLEDGES.filter(function (x) { return x.id === b.g; })[0], stake = parseInt(b.stake, 10);
+  if (!g || PLEDGE_STAKES.indexOf(stake) < 0) return { ok: false, error: '請選一個目標和要押的代幣' };
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), W = weekStart_(today), u = weekday_(today);
+  if (u > PLEDGE_BY) return { ok: false, error: '每週一到週三才能押，下週一再來！' };
+  return spend_(seat, '押自己', function () {
+    if ((pledges_()[seat] || []).some(function (p) { return p.w === W; })) return { error: '這週已經押過了' };
+    const rs = readRows_().filter(function (r) { return r.seat === seat && weekStart_(r.d) === W; }), v = pledgeVal_(g.id, rs);
+    if (v >= g.need) return { error: '這個目標你這週已經做到了，選一個還沒做到的' };
+    if (g.unit === '天' && v + 8 - u - (pledgeVal_(g.id, rs.filter(function (r) { return r.d === today; })) ? 1 : 0) < g.need) return { error: '這週剩下的天數不夠了，選別的目標' };
+    return { cost: stake, ref: W + '|' + g.id };
+  });
+}
+function rest_(seat, b) {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), save = b.act === 'save';
+  return spend_(seat, save ? '救連續' : '休息券', function () {
+    const s = streakOf_(daysOf_(seat), today, tickets_()[seat]);
+    if (save) return s.save ? { cost: s.save.cost, ref: s.save.lack.join(',') } : { error: '現在沒有可以救回的連續天數' };
+    return s.left >= REST_MAX ? { error: '最多放 ' + REST_MAX + ' 張，用掉再買' } : { cost: REST_COST, ref: today };
+  });
+}
+function daysOf_(seat) {
+  const d = {};
+  readRows_().forEach(function (r) { if (r.seat === seat) d[r.d] = 1; });
+  return d;
+}
+
+// ---------- 班級聖獸 ----------
+// n：最近四週真的有在寫的人數（2026-12-22 量的）。需要的量按人數算，小班才追得上；人數變很多時要跟著改。
+const BEASTS = { '904': { name: '蒼龍', n: 28 }, '915': { name: '翠鹿', n: 6 }, '916': { name: '焰鳳', n: 5 } };
+const BEAST_FORM = ['蛋', '破殼', '幼獸', '成獸', '聖獸', '神獸'];
+const BEAST_STEP = [0, 40, 150, 450, 1000, 2000];   // 平均每人餵到多少會進化；滿級之後每人再 500 多一顆星
+const BEAST_GIVE = [20, 50, 100, 200], BEAST_DAY = 200;   // 每人每天最多餵 200，才會每天回來
+function beasts_() {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), out = {};
+  CLASSES.forEach(function (c) { out[c] = { total: 0, lost: 0, by: {}, day: {} }; });
+  ledger_().forEach(function (x) {
+    const o = x.item === '餵聖獸' && out[x.ref]; if (!o) return;
+    o.total -= x.n; o.by[x.seat] = (o.by[x.seat] || 0) - x.n;
+    if (x.d === today) o.day[x.seat] = (o.day[x.seat] || 0) - x.n;
+  });
+  const P = pledges_();
+  Object.keys(P).forEach(function (s) { const o = out[classOf_(+s)]; if (o) P[s].forEach(function (p) { if (p.st === 'lost') { o.total += p.stake; o.lost += p.stake; } }); });
+  CLASSES.forEach(function (c) { Object.assign(out[c], beastStage_(c, out[c].total)); });
+  return out;
+}
+function beastStage_(c, total) {
+  const n = BEASTS[c].n, top = BEAST_STEP.length - 1;
+  let i = 0; while (i < top && total >= BEAST_STEP[i + 1] * n) i++;
+  const over = i === top ? Math.floor((total - BEAST_STEP[top] * n) / (500 * n)) : 0;
+  return { stage: i, star: over, from: i === top ? (BEAST_STEP[top] + over * 500) * n : BEAST_STEP[i] * n, next: i === top ? (BEAST_STEP[top] + (over + 1) * 500) * n : BEAST_STEP[i + 1] * n };
+}
+function beastsPub_() {
+  const B = beasts_(), ro = roster_();
+  return CLASSES.map(function (c) {
+    const o = B[c];
+    return { cls: c, name: BEASTS[c].name, form: BEAST_FORM[o.stage], stage: o.stage, star: o.star, total: o.total, from: o.from, next: o.next, lost: o.lost, people: Object.keys(o.by).length,
+      top: Object.keys(o.by).sort(function (a, b) { return o.by[b] - o.by[a]; }).slice(0, 8).map(function (s) { return { seat: +s, given: givenName(ro[s] || ''), n: o.by[s] }; }) };
+  });
+}
+function feedBeast_(seat, b) {
+  const n = parseInt(b.n, 10), c = classOf_(seat);
+  if (!BEASTS[c]) return { ok: false, error: '只有班上的同學可以餵' };
+  if (BEAST_GIVE.indexOf(n) < 0) return { ok: false, error: '請選要餵多少' };
+  const was = beasts_()[c].stage;
+  const res = spend_(seat, '餵聖獸', function () {
+    const did = beasts_()[c].day[seat] || 0;
+    if (did + n > BEAST_DAY) return { error: did >= BEAST_DAY ? '你今天餵滿 ' + BEAST_DAY + ' 枚了，明天再來！' : '每人每天最多餵 ' + BEAST_DAY + ' 枚，你今天還可以餵 ' + (BEAST_DAY - did) + ' 枚' };
+    return { cost: n, ref: c };
+  });
+  if (res.ok) {
+    const now = beasts_()[c].stage;
+    if (now > was) {
+      res.evolved = BEAST_FORM[now];
+      try { newsAdd_(seat, 'beast', c + '-' + now, '餵下關鍵的一口，' + c + ' 的' + BEASTS[c].name + '進化成「' + BEAST_FORM[now] + '」了！', ''); } catch (e) {}
+    }
+  }
+  return res;
+}
+
+// ---------- 出題權 ----------
+// 學生寫一個例句，存進「學生出題」等老師這邊審稿（審稿步驟在 CLAUDE.md 第 15 節）。
+// 狀態空白＝審稿中；填「採用」並填上題號，同學考到那一題就會看到出題人；填「退回」會自動退代幣。
+const ASK_NAME = '學生出題', ASK_COST = 300, ASK_OPEN = 2;   // ASK_OPEN：每人同時最多幾題在審
+const ASK_HEAD = ['時間', '座號', '姓名', '單字', '句子', '要考的字', '中文翻譯', '代幣', '狀態', '說明', '題號'];
+function asks_() {
+  if (ASKS_) return ASKS_;
+  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(ASK_NAME), n = sh ? sh.getLastRow() - 1 : 0, out = [];
+  if (n > 0) sh.getRange(2, 1, n, ASK_HEAD.length).getValues().forEach(function (r) {
+    const seat = parseInt(r[1], 10); if (!seat) return;
+    out.push({ d: dstr_(r[0]).slice(0, 10), seat: seat, w: String(r[3]), s: String(r[4]), cost: Number(r[7]) || 0, st: String(r[8]).trim(), note: String(r[9]).trim(), id: parseInt(r[10], 10) });
+  });
+  ASKS_ = out;
+  return out;
+}
+function authors_() {   // {題號: 名字}：不寫在題庫裡，因為題庫是公開的
+  const ro = roster_(), m = {};
+  asks_().forEach(function (a) { if (a.st === '採用' && a.id >= 0 && ro[a.seat]) m[a.id] = givenName(ro[a.seat]); });
+  return m;
+}
+function ask_(seat, b) {
+  const one = function (v, n) { return String(v == null ? '' : v).replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n); };
+  const w = one(b.w, 40), s = one(b.s, 160), h = one(b.h, 40), z = one(b.z, 100), words = s.split(' ').length;
+  if (!w || !h) return { ok: false, error: '請先選單字，再點出句子裡要考的字' };
+  if (words < 5 || words > 20) return { ok: false, error: '句子請寫 5 到 20 個英文字（現在 ' + words + ' 個）' };
+  if (!/^[\x20-\x7e\u2018\u2019\u201c\u201d]+$/.test(s) || !/[A-Za-z]/.test(s)) return { ok: false, error: '句子只能用英文' };
+  if (!new RegExp('(^|[^A-Za-z])' + h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^A-Za-z])', 'i').test(s)) return { ok: false, error: '句子裡找不到「' + h + '」' };
+  if (!/[\u4e00-\u9fff]{3}/.test(z)) return { ok: false, error: '請寫上這句話的中文意思' };
+  if (badWord_(s) || badWord_(z)) return { ok: false, error: '這句話好像不太友善，換個說法吧！' };
+  return spend_(seat, '出題', function () {
+    const mine = asks_().filter(function (a) { return a.seat === seat; });
+    if (mine.filter(function (a) { return !a.st; }).length >= ASK_OPEN) return { error: '你有 ' + ASK_OPEN + ' 題還在審稿，等結果出來再出新的' };
+    if (asks_().some(function (a) { return a.st !== '退回' && a.s.toLowerCase() === s.toLowerCase(); })) return { error: '這個句子已經有人出過了' };
+    return { cost: ASK_COST, ref: w, done: function () {
+      const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+      let sh = ss.getSheetByName(ASK_NAME);
+      if (!sh) { sh = ss.insertSheet(ASK_NAME); sh.getRange(1, 1, 1, ASK_HEAD.length).setValues([ASK_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+      append_(sh, [["'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), seat, "'" + (roster_()[seat] || ''), "'" + w, "'" + s, "'" + h, "'" + z, ASK_COST, '', '', '']]);
+      ASKS_ = null;
+    } };
+  });
+}
+
+// ---------- 一個人的新玩法狀態 ----------
+// 首頁（daily_ 幫全部的人算好放快取）和花完代幣之後的回應，都用這一支，兩邊才不會不一樣
+function playOf_(seat, rows) {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), W = weekStart_(today), days = {}, wk = [];
+  rows.forEach(function (r) { days[r.d] = 1; if (r.d >= W) wk.push(r); });
+  const s = streakOf_(days, today, tickets_()[seat]), mine = pledges_()[seat] || [];
+  const at = function (w) { return mine.filter(function (p) { return p.w === w; })[0] || null; };
+  const did = pledgeVal_('d5', wk);
+  return { streak: s, done: !!days[today],
+    play: { rest: { left: s.left, save: s.save, kept: s.kept.slice(-3) },
+      pledge: { cur: at(W), last: at(prevWeek_(W)), val: { d5: did, d7: did, fix30: pledgeVal_('fix30', wk), new60: pledgeVal_('new60', wk) }, today10: pledgeVal_('d5', wk.filter(function (r) { return r.d === today; })) },
+      flame: flameOf_(mine, W),
+      asks: asks_().filter(function (a) { return a.seat === seat; }).slice(-5).reverse().map(function (a) { return { w: a.w, s: a.s, st: a.st || '審稿中', note: a.note, d: a.d }; }) } };
+}
+// 規則和價錢由伺服器給，網頁不要自己寫死一份
+function playRules_() {
+  const u = weekday_(fmt_(new Date(), 'yyyy-MM-dd'));
+  return { u: u, open: u <= PLEDGE_BY, pledges: PLEDGES, stakes: PLEDGE_STAKES, rest: { cost: REST_COST, late: REST_LATE, max: REST_MAX, keep: REST_KEEP }, beast: { give: BEAST_GIVE, day: BEAST_DAY, form: BEAST_FORM }, ask: { cost: ASK_COST, open: ASK_OPEN }, cont: CONT_COST };
+}
+function playFull_(seat) {
+  const b = beasts_()[classOf_(seat)];
+  return Object.assign(playOf_(seat, readRows_().filter(function (r) { return r.seat === seat; })).play,
+    { beasts: beastsPub_(), fed: b ? { cls: classOf_(seat), all: b.by[seat] || 0, today: b.day[seat] || 0 } : null, authors: authors_(), rules: playRules_() });
+}
+
+// ---------- 接關（生存挑戰） ----------
+// 三條命用完時花代幣補 1 條命、從下一題繼續：第 1 次 30，之後每次加倍。交卷時一起扣，答題途中不用等伺服器。
+// 接了幾次從答錯的題數反推（一條命錯一題），網頁少報也沒用。紀錄、徽章、每日挑戰只看「一命到底」的題數，不然紀錄就能用買的。
+const CONT_COST = 30;
+const contCost_ = function (n) { return CONT_COST * (Math.pow(2, n) - 1); };
+const survN_ = function (r) { const m = r.range.match(/一命到底 (\d+) 題/); return m ? Math.min(+m[1], r.raw) : r.raw; };
 
 
 // ===================== 題目回報 =====================
