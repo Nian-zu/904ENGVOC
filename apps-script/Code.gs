@@ -14,7 +14,7 @@ const CLASSES = ['904', '915', '916'];
 // 老師帳號加入某一班（算進那班的排行、週目標、班級對抗），例如 31 號玠汝老師算 916
 const STAFF_CLASS = { 31: '916' };
 // 測試帳號：不上排行榜、不收每日信、不能送禮或收禮。
-// 2026/12 從 30 號搬到 35 號（30 號給了真的學生詹凱勳）。這個座號本來在程式裡
+// 2026/12 從 30 號搬到 35 號（30 號給了真的學生）。這個座號本來在程式裡
 // 寫死了 14 次，改名單的時候不會有人想到要一起改 —— 所以集中成一個常數。
 const TEST_SEAT = 35;
 function classOf_(seat) { seat = +seat; return seat >= 90000 ? String(Math.floor(seat / 100)) : seat > 0 && seat <= 30 ? '904' : STAFF_CLASS[seat] || ''; }
@@ -846,7 +846,7 @@ function givenName(n) {
   // 30 號以後是老師／來賓帳號：名單上怎麼寫就怎麼顯示（不去掉姓）
   const ro = roster_();
   if (Object.keys(ro).some(function (k) { return +k >= 30 && +k < 100 && ro[k] === n; })) return n;
-  if (!/^[\u4e00-\u9fff]{3,5}$/.test(n)) return n;   // 兩個字的名字（蒲桃、林琳）整個顯示
+  if (!/^[\u4e00-\u9fff]{3,5}$/.test(n)) return n;   // 兩個字的名字整個顯示
   const two = ['歐陽', '司馬', '諸葛', '上官', '張簡', '范姜', '端木', '皇甫', '司徒', '東方', '公孫', '令狐', '夏侯', '慕容', '尉遲', '長孫', '宇文', '軒轅', '單于', '呼延'];
   const cut = (n.length >= 4 || (n.length === 3 && two.indexOf(n.slice(0, 2)) >= 0)) ? 2 : 1;
   return n.slice(cut) || n;

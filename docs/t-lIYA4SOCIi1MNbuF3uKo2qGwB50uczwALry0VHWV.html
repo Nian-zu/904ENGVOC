@@ -325,7 +325,7 @@ const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-M
           raw.items ? null : fetch('jitian.json').then(r => r.json()).catch(() => null),
           // 座號清單以試算表「名單」為準。這頁本來自己寫死一份（SEATS），
           // 加了新同學就得記得改這裡，不然他不會出現在「學生總表」「應交人數」
-          // 「今日未交」—— 2026/12 加 30 號詹凱勳時就是這樣整個人不見。
+          // 「今日未交」—— 2026/12 加 30 號新同學時就是這樣整個人不見。
           fetch(SHEET_URL + '?action=names').then(r => r.json()).catch(() => null)
         ]);
         if (nm && nm.ok && Array.isArray(nm.names)) {
