@@ -48,7 +48,12 @@ def main(path, write):
                             % (tag, f, LETTER.search(v).group(0))); bad = True
         # no 必須講到三個錯選項
         wrong = [o for k, o in enumerate(x['o']) if k != x['c']]
-        miss = [o for o in wrong if o.lower() not in str(r.get('no', '')).lower()]
+        # 比對時要把選項的句尾標點拿掉：會考的對話題選項常常自帶句點
+        # （「Since yesterday.」「To the park.」），而詳解裡自然是寫
+        # 「Since yesterday 是『從昨天起』」不會把句點也抄進去。
+        # 不處理的話，講得好好的詳解會被退回（2026-12-22 退了 id 528、548 兩筆）。
+        _nos = str(r.get('no', '')).lower()
+        miss = [o for o in wrong if o.lower().rstrip(' .!?,;:').strip() not in _nos]
         if miss: errs.append('%s no 沒講到：%s' % (tag, '、'.join(miss))); bad = True
         if not bad: ok.append((i, r))
 

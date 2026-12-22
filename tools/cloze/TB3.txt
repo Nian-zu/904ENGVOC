@@ -410,3 +410,283 @@ Thanksgiving is one of the biggest holidays in the United States. It is held on 
 + crust = 派皮
 + bread roll = 小餐包
 = 感恩節是美國最重要的節日之一。它在十一月的第四個星期四。這一天，家人們聚在一起吃一頓豐盛的晚餐，並說出自己感謝的事情。我阿姨住在俄亥俄州，去年我們和她一家人一起過節。從一大早廚房就很忙碌。姨丈把一隻巨大的火雞放進烤箱，花了五個小時才烤好。阿姨在一個大鍋子裡煮馬鈴薯，再做成綿密的馬鈴薯泥。我和表妹幫她烤了兩個南瓜派。我們把南瓜、蛋、牛奶和香料混在一起，再全部倒進派皮裡。晚餐前，表妹在籃子裡裝滿溫熱的小餐包，再蓋上一塊布。在餐桌上，每個人輪流分享一件自己感謝的事。我說我很感謝自己在兩個國家都有家人。阿姨笑著說，有我們在這裡是她的榮幸。晚餐後，我們吃得好飽，就躺在沙發上看美式足球。
+
+## 東京失物中心的錢包山
+In 2024, people in Tokyo found and turned in a record 4.49 billion yen in lost cash to the police. That is about 30 million US dollars! Most of the money was found in lost [[wallets|towels|tickets|blankets]], bags, and coats. Some was even found on trains, in parks, and on the street. Police say the number of tourists in Japan grew a lot that year, so more people [[dropped|carried|filled|wrapped]] money or forgot their things in busy places. Many visitors were surprised that strangers returned cash instead of putting it in their own [[pockets|baskets|bottles|drawers]]. In Japan, children learn from a young age to take lost things to a police box, called a koban. When someone [[notices|guesses|invents|repeats]] a wallet on the ground, they usually pick it up and hand it in. If the owner cannot be found after three months, the money may go to the person who found it. Each year, thousands of owners get back things they thought were [[missing|modern|hungry|crowded]] forever.
+> 1 lost **wallets**（遺失的錢包）。wallet 是「錢包」，裡面放的就是現金。towels 是「毛巾」，tickets 是「票」，blankets 是「毯子」，平常不會用來裝錢，也就不會是大部分現金被找到的地方。
+> 2 more people **dropped** money（更多人掉了錢）。drop 是「掉落；弄掉」，和後面 forgot their things（忘了東西）都是遺失的原因。carried 是「攜帶」，帶著錢不會讓錢遺失；filled 是「裝滿」，wrapped 是「包起來」，都不能說明為什麼有人撿到錢。
+> 3 putting it in their own **pockets**（放進自己的口袋）。put sth in one's pocket 就是「據為己有」，和 returned cash（把錢還回去）形成對比。baskets 是「籃子」，bottles 是「瓶子」，drawers 是「抽屜」，都不是「把錢偷偷收起來」的常用說法。
+> 4 someone **notices** a wallet on the ground（有人注意到地上有個錢包）。notice 是「注意到」，看到之後才會撿起來交出去。guesses 是「猜」，invents 是「發明」，repeats 是「重複」，都不能接 a wallet on the ground 表示「看見」。
+> 5 things they thought were **missing** forever（以為永遠找不回來的東西）。missing 是「遺失的；找不到的」，所以失主拿回來才會驚喜。modern 是「現代的」，hungry 是「飢餓的」，crowded 是「擁擠的」，都不能形容遺失的東西。
++ record = 創紀錄的
++ tourists = 觀光客
++ strangers = 陌生人
++ police box = 派出所
++ owner = 失主
+= 2024 年，東京的民眾撿到並交給警方的遺失現金達到創紀錄的四十四億九千萬日圓，大約是三千萬美元！大部分的錢是在遺失的錢包、包包和外套裡找到的，有些甚至是在火車上、公園裡和街上撿到的。警方說，那一年到日本的觀光客大幅增加，所以有更多人在熱鬧的地方掉了錢或忘了東西。許多遊客很驚訝，陌生人竟然會把現金還回來，而不是放進自己的口袋。在日本，孩子從小就學會把撿到的東西送到派出所，也就是「交番」。當有人注意到地上有錢包時，通常會撿起來交出去。如果三個月後還找不到失主，這筆錢可能就歸撿到的人。每年都有成千上萬的失主，拿回了他們以為永遠找不回來的東西。
+
+## 每小時一百人的寂寞警訊
+On June 30, 2025, the World Health Organization shared a worrying report. It said that about one in six people around the world feel lonely. Loneliness is linked to about 871,000 deaths every year, which is around 100 deaths every hour. Lonely people have a higher chance of heart disease, strokes, and sadness. The problem is found in every [[area|ocean|hobby|period]] of the world, in big cities and small villages. Young people and older people are both at risk. Experts say a simple phone call or a short visit can [[cheer|blow|fill|mix]] someone up. Many towns have opened [[senior centers|car factories|gas stations|parking lots]] where older people can sing, dance, and eat lunch together. Some schools also start [[programs|pockets|problems|prizes]] that send students to visit grandparents in their neighborhood. The WHO also asks governments to build more parks, libraries, and other places where people can meet. The report reminds us that we should not [[notice|ignore|imagine|invent]] only screens and forget the people right next to us. Saying hello to a neighbor may be a small step, but it can mean a lot.
+> 1 every **area** of the world（世界的每個地區）。area 是「區域；地區」，後面說大城市和小村莊都有。ocean 是「海洋」，hobby 是「嗜好」，period 是「時期」，寂寞的人不會住在海洋裡，「世界的每個嗜好／時期」也不合語意。
+> 2 **cheer** someone up（讓某人振作起來）。cheer sb up 是「讓某人打起精神」，一通電話或探望能讓人開心。blow up 是「爆炸；吹氣」，fill up 是「裝滿」，mix up 是「搞混」，都不是安慰人的意思。
+> 3 opened **senior centers**（開設樂齡中心）。senior center 是「樂齡中心」，後面說長者可以在那裡唱歌、跳舞、一起吃午餐。car factories 是「汽車工廠」，gas stations 是「加油站」，parking lots 是「停車場」，都不是長者聚會活動的地方。
+> 4 start **programs** that send students to visit grandparents（推出讓學生去探望長輩的計畫）。program 是「計畫；活動方案」，後面用 that 說明內容。pockets 是「口袋」，problems 是「問題」，prizes 是「獎品」，學校不會「推出口袋」或「問題」來讓學生去探望長者。
+> 5 we should not **notice** only screens（不該只注意到螢幕）。notice 是「注意到」，後面說不要忘了身邊的人，提醒大家把注意力從螢幕移開。ignore 是「忽視」，意思相反，should not ignore only screens 說不通；imagine 是「想像」，invent 是「發明」，都不能和 forget the people 形成對比。
++ worrying = 令人擔憂的
++ linked = 有關聯的
++ strokes = 中風
++ governments = 政府
++ neighborhood = 社區
+= 2025 年 6 月 30 日，世界衛生組織發表了一份令人擔憂的報告。報告指出，全世界大約每六個人就有一個人感到寂寞。寂寞每年和大約八十七萬一千人的死亡有關，相當於每小時約一百人。寂寞的人比較容易得到心臟病、中風和憂鬱。這個問題出現在世界的每個地區，不論大城市或小村莊都有。年輕人和老年人都有風險。專家說，一通簡單的電話或短短的探望，就能讓人振作起來。許多鄉鎮開設了樂齡中心，讓長者能在那裡唱歌、跳舞、一起吃午餐。有些學校也推出計畫，讓學生去探望社區裡的爺爺奶奶。世衛也呼籲各國政府多蓋公園、圖書館和其他讓人們見面的地方。這份報告提醒我們，不要只注意到螢幕，卻忘了就在身邊的人。和鄰居打聲招呼也許只是一小步，卻可能意義重大。
+
+## 手機留在口袋裡就好
+A UNESCO report in 2026 found that 114 countries now have rules that limit how students use phones at school. A few years ago, the number was much smaller. Some schools ask students to keep their phones turned off in their [[pockets|bridges|baskets|tunnels]] or bags all day. Others collect phones in a box in the [[middle|matter|method|member]] of the classroom and give them back after school. Why are so many countries doing this? Teachers have [[noticed|invented|repeated|ordered]] that phones make it hard for students to pay attention. A single message can pull a student away from a lesson. Some studies also show that students who use phones less get better grades. However, the rules are not the same in every [[area|army|actor|answer]]. In some places, students can still use phones for class [[programs|pipes|puppies|pots]], such as learning apps or video projects. UNESCO says phones can be useful tools for learning, but only when teachers decide how and when to use them. The debate will continue, but one thing is clear: many classrooms are becoming quieter.
+> 1 keep their phones turned off in their **pockets**（把手機關機放在口袋裡）。pocket 是「口袋」，和 or bags（或書包）是同類的收納處。bridges 是「橋」，tunnels 是「隧道」，不可能隨身放手機；baskets 是「籃子」，學生不會隨身帶著籃子整天放手機。
+> 2 in the **middle** of the classroom（在教室中間）。in the middle of 是「在…的中間」。matter 是「事情」，method 是「方法」，member 是「成員」，in the matter／method／member of the classroom 都不是表示地點的說法。
+> 3 Teachers have **noticed** that phones make it hard（老師注意到手機讓學生很難專心）。notice that 是「注意到…」，是老師觀察到的現象。invented 是「發明」，repeated 是「重複」，ordered 是「命令」，接 that phones make it hard... 都不合語意。
+> 4 not the same in every **area**（每個地區都不一樣）。area 是「地區」，後面 In some places 也是在說不同地方。army 是「軍隊」，actor 是「演員」，answer 是「答案」，都不能和 In some places 呼應。
+> 5 class **programs**（課堂上的學習方案）。program 是「計畫；課程方案」，後面舉例是學習 app 或影片專題。pipes 是「水管」，puppies 是「小狗」，pots 是「鍋子」，都不是用手機進行的課堂活動。
++ UNESCO = 聯合國教科文組織
++ limit = 限制
++ collect = 收集
++ grades = 成績
++ debate = 爭論
+= 聯合國教科文組織 2026 年的一份報告發現，現在有 114 個國家訂了限制學生在校使用手機的規定，幾年前這個數字少得多。有些學校要求學生整天把手機關機放在口袋或書包裡；有些學校則把手機收進教室中間的盒子裡，放學後再還給學生。為什麼這麼多國家這樣做呢？老師們注意到，手機讓學生很難專心。一則訊息就能把學生的注意力從課堂上拉走。有些研究也顯示，比較少用手機的學生成績比較好。不過，每個地區的規定都不一樣。在某些地方，學生仍然可以在課堂的學習方案中使用手機，例如學習 app 或影片專題。教科文組織表示，手機可以是很有用的學習工具，但只有在老師決定怎麼用、什麼時候用的時候才是如此。這場爭論還會持續下去，但有一件事很清楚：許多教室正變得越來越安靜。
+
+## 四十八隊的世界盃
+The 2026 FIFA World Cup will be the biggest one ever. For the first time, 48 teams will play, and there will be 104 matches in 16 cities across Canada, Mexico, and the United States. The first match will be played on June 11 at Mexico City's famous Estadio Azteca. The final will take place on July 19 at MetLife Stadium in the New York New Jersey [[area|army|angle|anger]]. Millions of [[fans|bakers|pilots|farmers]] are planning to travel to watch the games. Some will [[carry|bake|fold|paste]] flags and wear their team's colors from head to toe. Others will watch on big screens at home with their families. Because the host cities are far from each other, some teams must fly long distances between games. In summer, the heat can also be a problem, so organizers have planned water breaks for players. Before big games, many fans [[pray|pack|drop|swing]] for their teams to win. When the final whistle blows, people on both [[sides|seeds|tools|toes]] will have strong feelings, some happy and some sad. One thing is sure: the whole world will be watching.
+> 1 the New York New Jersey **area**（紐約紐澤西地區）。area 是「地區」，指一個城市周邊的區域。army 是「軍隊」，angle 是「角度」，anger 是「憤怒」，都不能放在地名後面表示地方。
+> 2 Millions of **fans**（數百萬的球迷）。fan 是「迷；愛好者」（也有「風扇」的意思），這裡指足球迷，後面說他們要去看比賽。bakers 是「麵包師傅」，pilots 是「飛行員」，farmers 是「農夫」，這些職業的人不見得會去看球，整句描述的是看球的人。
+> 3 Some will **carry** flags（有些人會帶著國旗）。carry 是「攜帶；拿著」。bake 是「烘焙」，fold 是「摺疊」，paste 是「黏貼」，雖然旗子可以摺，但後面 and wear their team's colors 描述的是在現場展示支持，要「拿著」旗子。
+> 4 many fans **pray** for their teams to win（許多球迷祈禱自己的隊伍獲勝）。pray for 是「為…祈禱」。pack 是「打包」，drop 是「丟下」，swing 是「搖擺」，都不能接 for their teams to win 表示希望球隊贏。
+> 5 people on both **sides**（雙方的人）。both sides 是「雙方」，後面說有人開心有人難過，指贏的一方和輸的一方。seeds 是「種子」，tools 是「工具」，toes 是「腳趾」，都不能表示比賽的兩隊支持者。
++ matches = 比賽
++ final = 決賽
++ host = 主辦的
++ organizers = 主辦單位
++ whistle = 哨聲
+= 2026 年國際足總世界盃將是史上規模最大的一屆。第一次有 48 支隊伍參賽，在加拿大、墨西哥和美國的 16 個城市舉行 104 場比賽。開幕賽將在 6 月 11 日於墨西哥城著名的阿茲特克球場進行。決賽則會在 7 月 19 日於紐約紐澤西地區的大都會人壽球場舉行。數百萬名球迷正計畫前往觀賽。有些人會拿著國旗，從頭到腳穿上自己球隊的顏色；也有人會和家人在家裡看大螢幕。因為主辦城市彼此相距很遠，有些球隊得在比賽之間長途飛行。夏天的高溫也可能是個問題，所以主辦單位安排了讓球員喝水的暫停時間。大賽前，許多球迷會祈禱自己的隊伍獲勝。當終場哨聲響起，雙方的人都會有強烈的情緒，有人開心，有人難過。有一件事是肯定的：全世界都會盯著看。
+
+## 下課十分鐘的遊樂場
+The bell rang, and my little brother Leo ran out of his classroom like a rocket. His elementary school has a small playground behind the gym. First, he climbed up the ladder and went down the [[slide|swing|seesaw|bench]] three times. The red plastic was warm from the sun. Then he waited in line for the [[swings|bridges|pipes|tools]]. When it was his turn, he pushed hard with his feet and flew higher and higher. His friend Mia wanted to play on the [[seesaw|sofa|pillow|blanket]], but she needed a partner of the same weight. Leo jumped off and sat on the other end, and they went up and down, laughing. Suddenly, Leo hit his foot on a rock and hurt his big [[toe|tooth|tongue|thumb]]. He sat on a [[bench|basket|bottle|bucket]] and almost cried. Mia brought him a bandage from the teacher. Ten minutes later, the bell rang again, and Leo walked back to class slowly. "My toe is fine," he told me after school. "Tomorrow I'm going down the slide first!"
+> 1 went down the **slide**（溜滑梯）。go down the slide 是「溜下滑梯」，先爬上梯子再溜下來。swing 是「鞦韆」，seesaw 是「翹翹板」，bench 是「長凳」，都不需要先爬梯子，也不能「go down」。
+> 2 waited in line for the **swings**（排隊等盪鞦韆）。swing 是「鞦韆」，後面說他用腳用力一蹬就越盪越高。bridges 是「橋」，pipes 是「水管」，tools 是「工具」，都不能盪得越來越高。
+> 3 play on the **seesaw**（玩翹翹板）。seesaw 是「翹翹板」，需要一位體重差不多的夥伴，坐在另一頭上上下下。sofa 是「沙發」，pillow 是「枕頭」，blanket 是「毯子」，都不需要「體重相同的夥伴」，也不會上上下下。
+> 4 hurt his big **toe**（弄傷了大腳趾）。big toe 是「大腳趾」，因為他是用腳踢到石頭。tooth 是「牙齒」，tongue 是「舌頭」，thumb 是「大拇指」，都不會因為腳踢到石頭而受傷。
+> 5 sat on a **bench**（坐在長凳上）。bench 是「長凳」，是遊樂場可以坐的地方。basket 是「籃子」，bottle 是「瓶子」，bucket 是「水桶」，都不是讓人坐下休息的東西。
++ rocket = 火箭
++ playground = 遊樂場
++ ladder = 梯子
++ partner = 夥伴
++ bandage = 繃帶
+= 鐘聲一響，我弟弟里歐就像火箭一樣衝出教室。他的國小在體育館後面有一座小遊樂場。他先爬上梯子，連續溜了三次滑梯，紅色的塑膠被太陽曬得暖暖的。接著，他排隊等盪鞦韆。輪到他時，他用腳用力一蹬，越盪越高。他的朋友米亞想玩翹翹板，但她需要一個體重差不多的夥伴。里歐跳下鞦韆，坐到另一頭，兩人笑著上上下下。突然，里歐的腳撞到一顆石頭，弄傷了大腳趾。他坐在長凳上，差點哭出來。米亞從老師那裡拿來一片 OK 繃。十分鐘後，鐘聲又響了，里歐慢慢走回教室。「我的腳趾沒事了，」放學後他對我說，「明天我要第一個去溜滑梯！」
+
+## 黏不住的海報
+For our science project, my group had to make a big poster about the water cycle. We met at my house on Saturday. My job was to [[paste|taste|waste|wave]] pictures of clouds and rain onto the poster. I used a stick of [[glue|gas|smoke|steam]], but the pictures kept falling off. "Try the white kind from the bottle," said my friend Ken. It worked much better. Ken drew a big sun in the [[middle|model|method|moment]] of the poster, and Amy wrote short notes next to each picture. Then we noticed a problem. We had used the wrong colors for the arrows, and the order did not make sense. Amy found a small cutting [[tool|toe|tooth|towel]] in her bag and carefully cut the arrows off. We had to start that part again. By dinner time, we were tired but proud. On Monday, our teacher said our poster was clear and creative. "The best part," she said, "is how carefully you worked together." Next time, I will [[carry|fold|bake|pray]] the poster to school in a big plastic bag so it does not get wet.
+> 1 My job was to **paste** pictures（我的工作是把圖片貼上去）。paste 是「黏貼」，後面 onto the poster 和用膠水都說明是貼圖片。taste 是「品嚐」，waste 是「浪費」，wave 是「揮動」，都不是把圖片固定在海報上的動作。
+> 2 a stick of **glue**（一條口紅膠）。glue 是「膠水」，a stick of glue 就是口紅膠，後面又說換成瓶裝白膠。gas 是「氣體」，smoke 是「煙」，steam 是「蒸氣」，都不能做成一條拿來黏東西。
+> 3 in the **middle** of the poster（在海報中間）。in the middle of 是「在…的中間」。model 是「模型」，method 是「方法」，moment 是「時刻」，in the model／method／moment of the poster 都不能表示位置。
+> 4 a small cutting **tool**（一個小的切割工具）。tool 是「工具」，cutting tool 可以把箭頭割下來。toe 是「腳趾」，tooth 是「牙齒」，towel 是「毛巾」，都不能從包包裡拿出來切東西。
+> 5 I will **carry** the poster to school（我會把海報帶去學校）。carry 是「攜帶」，放進塑膠袋就不會淋濕。fold 是「摺疊」，摺海報會弄壞，也不會說 fold the poster to school；bake 是「烘焙」，pray 是「祈禱」，都不能把海報送到學校。
++ water cycle = 水循環
++ stick = 一條
++ arrows = 箭頭
++ creative = 有創意的
++ plastic = 塑膠
+= 為了自然科專題，我們這組要做一張關於水循環的大海報。星期六我們在我家集合。我的工作是把雲和雨的圖片貼到海報上。我用了一條口紅膠，可是圖片一直掉下來。「試試瓶裝的白膠。」我的朋友阿健說。效果好多了。阿健在海報中間畫了一個大太陽，艾咪則在每張圖片旁邊寫上簡短的說明。後來，我們發現了一個問題：箭頭的顏色用錯了，而且順序也不合理。艾咪從包包裡找出一個小的切割工具，小心地把箭頭割下來。那一部分我們得重做。到了晚餐時間，我們雖然很累，卻很有成就感。星期一，老師說我們的海報清楚又有創意。「最棒的地方，」她說，「是你們合作得多麼用心。」下次，我會把海報裝在大塑膠袋裡帶去學校，這樣才不會被淋濕。
+
+## 球場上的祖孫
+My grandpa is 75 years old, but he still plays [[tennis|piano|chess|cards]] every Tuesday morning. He hits the ball over the net with great power, and his rackets are older than my mom. Last month, he hurt his back and had to stay home. He felt bored and sad, so I tried to [[cheer|cheat|chew|check]] him up. I asked him to teach me [[badminton|baseball|swimming|skating]] in our yard, because it is easier on his back. We hung a net between two trees, and he sat on a chair and told me how to move my feet and hold the racket. "Watch the birdie, not your hand!" he kept saying. Soon, his friends from the [[senior center|post office|police station|fire station]] came to watch. They sat on the [[bench|pocket|bridge|basket]] by the gate and clapped every time I hit a good shot. Grandpa smiled the whole afternoon. Now his back is better, and he is back on the court. But every Sunday, we still play together in the yard, and he says it is the best part of his week.
+> 1 still plays **tennis**（仍然打網球）。tennis 是「網球」，後面說他把球打過網，還有 rackets（球拍）。piano 是「鋼琴」，chess 是「西洋棋」，cards 是「紙牌」，都不需要把球打過網。
+> 2 tried to **cheer** him up（試著讓他振作起來）。cheer sb up 是「讓某人打起精神」，因為他又無聊又難過。cheat 是「欺騙」，chew 是「咀嚼」，check 是「檢查」，check up 雖然是片語，但不能治好難過的心情。
+> 3 teach me **badminton**（教我打羽毛球）。badminton 是「羽毛球」，後面提到 birdie（羽毛球）和 racket（球拍），還在兩棵樹之間掛網子。baseball 是「棒球」，swimming 是「游泳」，skating 是「溜冰」，都不需要掛網子和羽毛球。
+> 4 friends from the **senior center**（樂齡中心的朋友）。senior center 是「樂齡中心」，是爺爺這個年紀的人會去的地方。post office 是「郵局」，police station 是「警察局」，fire station 是「消防局」，這些地方的人通常是工作人員，不會被稱為爺爺的「朋友」來陪他。
+> 5 sat on the **bench** by the gate（坐在門邊的長凳上）。bench 是「長凳」，可以坐好幾個人。pocket 是「口袋」，bridge 是「橋」，basket 是「籃子」，都不是院子門邊能讓一群老人坐下的地方。
++ net = 網子
++ rackets = 球拍
++ birdie = 羽毛球
++ clapped = 拍手
++ court = 球場
+= 我爺爺七十五歲了，但每星期二早上還是去打網球。他擊球過網很有力，他的球拍比我媽媽年紀還大。上個月，他傷到背，只好待在家裡。他覺得又無聊又難過，所以我想辦法讓他振作起來。我請他在院子裡教我打羽毛球，因為這對他的背比較輕鬆。我們在兩棵樹之間掛上網子，他坐在椅子上，教我怎麼移動腳步、怎麼握拍。「看球，不要看你的手！」他一直說。沒多久，他在樂齡中心的朋友們也來看。他們坐在門邊的長凳上，每次我打出好球就拍手。爺爺整個下午都笑容滿面。現在他的背好多了，又回到球場上打球。不過每個星期天，我們還是會在院子裡一起打球，他說那是他一週中最開心的時刻。
+
+## 停電的夏夜
+Last July, a big storm hit our town, and the power went out for a whole night. Without the electric [[fan|pan|pot|pipe]], our apartment soon felt like an oven. My little sister started crying because she was too hot to sleep. Dad found some candles, and Mom [[carried|cooked|copied|counted]] a big bowl of ice from the freezer before it melted. We decided to go outside. Our building has a small [[yard|card|scarf|cage]] with a few trees, and the air there was cooler. Our neighbors had the same idea. Mr. Wang brought out a radio, and Mrs. Chen shared cold watermelon. We sat on mats and looked at the stars, which were brighter than usual because all the city lights were off. Around midnight, we heard water running. A [[pipe|pot|pocket|puppy]] near the building had broken during the storm, and water was flowing onto the street. Dad called the city, and a worker came to fix it. The power came back at five in the morning. Strangely, all of us felt a little sad that the night was [[over|open|empty|alive]].
+> 1 Without the electric **fan**（沒有電風扇）。electric fan 是「電風扇」，停電後風扇不會轉，房子才熱得像烤箱。pan 是「平底鍋」，pot 是「鍋子」，pipe 是「水管」，沒有它們房子並不會變熱。
+> 2 Mom **carried** a big bowl of ice from the freezer（媽媽從冷凍庫端出一大碗冰塊）。carry 是「搬；拿」，把冰塊從冷凍庫拿出來。cooked 是「煮」，copied 是「影印；抄」，counted 是「數」，都不能和 from the freezer 一起表示把冰拿出來。
+> 3 a small **yard** with a few trees（一個有幾棵樹的小院子）。yard 是「庭院」，人可以出去坐、乘涼。card 是「卡片」，scarf 是「圍巾」，cage 是「籠子」，都不是有樹、可以讓鄰居坐下的地方。
+> 4 A **pipe** near the building had broken（大樓旁的一條水管破了）。pipe 是「水管」，所以才有水流到街上。pot 是「鍋子」，pocket 是「口袋」，puppy 是「小狗」，都不會破了以後讓水一直流到街上，也不需要市府派工人修理。
+> 5 the night was **over**（夜晚結束了）。be over 是「結束」，因為電來了，大家有點捨不得。open 是「開著的」，empty 是「空的」，alive 是「活著的」，都不能說明「捨不得」的原因。
++ storm = 暴風雨
++ oven = 烤箱
++ candles = 蠟燭
++ freezer = 冷凍庫
++ flowing = 流動
+= 去年七月，一場大暴風雨侵襲我們鎮上，整晚都停電。沒有電風扇，我們的公寓很快就熱得像烤箱。我妹妹熱得睡不著，開始哭了。爸爸找出一些蠟燭，媽媽趁冰塊融化前從冷凍庫端出一大碗冰。我們決定到外面去。我們大樓有一個種了幾棵樹的小院子，那裡的空氣比較涼。鄰居們也有同樣的想法。王先生拿出一台收音機，陳太太分享冰涼的西瓜。我們坐在墊子上看星星，因為城市的燈全熄了，星星比平常更亮。大約半夜時，我們聽到流水聲。大樓旁的一條水管在暴風雨中破了，水一直流到街上。爸爸打電話給市府，一位工人來把它修好。早上五點電終於來了。奇怪的是，我們每個人都覺得有點捨不得那一晚就這樣結束了。
+
+## 一籃送給新鄰居的麵包
+A new family moved into the apartment across the hall from us. On Sunday morning, Mom and I decided to welcome them. We [[baked|blew|burned|boiled]] two loaves of banana bread and some cookies. The kitchen smelled wonderful. When everything cooled down, I put the bread into a small [[basket|bucket|bridge|bench]] and covered it with a clean towel. I also wrote a [[note|nose|net|nest]] that said, "Welcome to the building! We live in 5B. Please let us know if you need anything." When we knocked on their door, a little girl opened it. Behind her, a brown [[puppy|turtle|parrot|goldfish]] was barking and jumping around her legs. Her mother thanked us and invited us in. Their living room was full of boxes, and they had not [[opened|answered|invited|ordered]] them yet. The girl's name is Rina, and she is in the same grade as me. Now we walk to school together every morning, and her puppy waits by the window for her to come home.
+> 1 We **baked** two loaves of banana bread（我們烤了兩條香蕉麵包）。bake 是「烘焙」，麵包和餅乾都要用烤箱烤。blew 是「吹」，burned 是「燒焦」，boiled 是「水煮」；燒焦的麵包不會拿去送人，麵包也不是用水煮的，後面又說廚房很香。
+> 2 a small **basket**（一個小籃子）。basket 是「籃子」，送麵包時常放在籃子裡蓋上布。bucket 是「水桶」，不適合裝麵包送人；bridge 是「橋」，bench 是「長凳」，都不能把麵包放進去。
+> 3 wrote a **note**（寫了一張紙條）。note 是「紙條」，後面就是紙條的內容。nose 是「鼻子」，net 是「網子」，nest 是「鳥巢」，都不能用來寫字。
+> 4 a brown **puppy** was barking（一隻棕色的小狗在叫）。puppy 是「小狗」，barking（吠叫）是狗的叫聲，最後一句也說 her puppy waits by the window。turtle 是「烏龜」，parrot 是「鸚鵡」，goldfish 是「金魚」，都不會吠叫、在腿邊跳來跳去。
+> 5 they had not **opened** them yet（他們還沒把箱子打開）。open 是「打開」，them 指前面堆滿客廳的 boxes（箱子）。answered 是「回答」，invited 是「邀請」，ordered 是「訂購；命令」，都不能拿箱子當受詞表示搬家後還沒整理。
++ hall = 走廊
++ loaves = （麵包）條
++ towel = 毛巾
++ barking = 吠叫
++ grade = 年級
+= 有一家人搬進了我們家走廊對面的公寓。星期天早上，媽媽和我決定去歡迎他們。我們烤了兩條香蕉麵包和一些餅乾，廚房聞起來好香。等東西都涼了以後，我把麵包放進一個小籃子裡，蓋上一條乾淨的毛巾。我還寫了一張紙條：「歡迎搬來這棟大樓！我們住在 5B，需要什麼請告訴我們。」我們敲門時，一個小女孩來開門。她身後有一隻棕色的小狗，在她腳邊又叫又跳。她媽媽向我們道謝，請我們進去坐。他們的客廳堆滿了箱子，東西都還沒拆開。小女孩叫莉娜，跟我同一個年級。現在我們每天早上一起走路上學，而她的小狗都會在窗邊等她回家。
+
+## 冬天水管為什麼會爆開
+In very cold places, people worry about something strange in winter: water [[pipes|pockets|pillows|programs]] can break. Why does this happen? Most things get smaller when they get colder, but water is different. When water freezes into ice, it gets bigger by about nine percent. If the water inside a pipe freezes, the ice pushes hard on every [[side|seed|slide|swing]] of the pipe. The pressure can become so strong that metal or plastic pipes crack. Sometimes they even seem to [[blow up|give up|pick up|grow up]] with a loud sound. The real trouble starts later. When the ice melts, water rushes out of the crack and floods the house. To stop this, people in cold [[areas|armies|actors|answers]] wrap their pipes in warm materials. On very cold nights, some leave their taps open a little, because moving water does not freeze as easily. Others keep the heat on even when they go on vacation. So if you ever travel somewhere cold, remember that ice is not just pretty. It is also very [[powerful|polite|patient|peaceful]].
+> 1 water **pipes** can break（水管可能會破裂）。pipe 是「管子；水管」，下文都在講管子裡的水結冰。pockets 是「口袋」，pillows 是「枕頭」，programs 是「節目」，都沒有水在裡面流，也不會因結冰破裂。
+> 2 every **side** of the pipe（水管的每一面）。side 是「邊；面」，冰往四面八方推擠管壁。seed 是「種子」，slide 是「滑梯」，swing 是「鞦韆」，都不是水管的部位。
+> 3 seem to **blow up**（好像爆炸一樣）。blow up 是「爆炸」，和 with a loud sound（發出巨響）一起描述水管裂開。give up 是「放棄」，pick up 是「撿起」，grow up 是「長大」，都不能形容水管裂開的情形。
+> 4 people in cold **areas**（住在寒冷地區的人）。area 是「地區」，cold areas 是「寒冷地區」。armies 是「軍隊」，actors 是「演員」，answers 是「答案」，in cold armies／actors／answers 都不是表示地點的說法。
+> 5 very **powerful**（力量很大）。powerful 是「強而有力的」，因為結冰能把金屬水管撐破。polite 是「有禮貌的」，patient 是「有耐心的」，peaceful 是「和平的」，都是形容人的個性或氣氛，不能說明冰的力量。
++ freezes = 結冰
++ pressure = 壓力
++ crack = 裂縫
++ floods = 淹水
++ taps = 水龍頭
+= 在很冷的地方，人們冬天會擔心一件奇怪的事：水管可能會破裂。為什麼會這樣呢？大部分的東西變冷時會縮小，但水不一樣。水結成冰時，體積會變大大約百分之九。如果水管裡的水結冰了，冰就會用力推擠水管的每一面。壓力可能大到讓金屬或塑膠水管裂開，有時甚至會發出巨響，好像爆炸一樣。真正的麻煩在後頭：冰融化後，水會從裂縫衝出來，把房子淹了。為了防止這種情況，寒冷地區的人會用保暖材料把水管包起來。在非常冷的夜晚，有些人會讓水龍頭開著一點點，因為流動的水比較不容易結冰。也有人去度假時仍然開著暖氣。所以，如果你哪天到寒冷的地方旅行，記得冰不只是漂亮而已，它的力量也非常強大。
+
+## 鯊魚其實很少攻擊人
+Many movies show sharks as scary monsters, but the truth is very different. Shark [[attacks|actions|answers|adventures]] on people are actually very rare. Around the world, there are usually fewer than 100 such cases a year. You are more likely to be hit by lightning than bitten by a shark. Most sharks do not want to eat humans at all. When a shark does bite, it is often because it mistakes a swimmer or surfer for a seal. In murky water, a person on a surfboard may look like food from below. Scientists say you can stay safer if you swim in [[areas|arrows|apples|armies]] with lifeguards and avoid swimming at dawn or dusk. Do not wear shiny jewelry, because sharks may [[notice|follow|invent|repeat]] it and think it is a fish. Also, stay close to other swimmers instead of swimming alone. Sadly, humans are a much bigger danger to sharks. Every year, millions of sharks are caught, and many are [[missing|modern|famous|popular]] from places where they used to live. We should learn about sharks and protect them, because the ocean needs them to stay [[healthy|honest|lazy|polite]].
+> 1 Shark **attacks** on people（鯊魚對人的攻擊）。attack on 是「對…的攻擊」，後面說每年事件不到一百起，以及被咬的原因。actions 是「行動」，太籠統，不會說 shark actions on people；answers 是「答案」，adventures 是「冒險」，都不能和「被咬」的事件呼應。
+> 2 swim in **areas** with lifeguards（在有救生員的區域游泳）。area 是「區域」。arrows 是「箭」，apples 是「蘋果」，armies 是「軍隊」，都不是可以游泳的地方。
+> 3 sharks may **notice** it（鯊魚可能會注意到它）。notice 是「注意到」，閃亮的飾品會吸引鯊魚的目光，以為是魚。follow 是「跟隨」，鯊魚雖然可能跟過來，但「跟著飾品然後認為它是魚」的順序不合理；invent 是「發明」，repeat 是「重複」，都不合語意。
+> 4 many are **missing** from places where they used to live（許多鯊魚從牠們原本生活的地方消失了）。be missing from 是「從…不見了」，因為大量被捕捉。modern 是「現代的」，famous 是「有名的」，popular 是「受歡迎的」，都不能說明鯊魚數量變少。
+> 5 the ocean needs them to stay **healthy**（海洋需要牠們才能保持健康）。stay healthy 是「保持健康」，鯊魚對海洋生態很重要。honest 是「誠實的」，lazy 是「懶惰的」，polite 是「有禮貌的」，都不能形容海洋。
++ lightning = 閃電
++ seal = 海豹
++ murky = 混濁的
++ lifeguards = 救生員
++ jewelry = 珠寶飾品
+= 很多電影把鯊魚演成可怕的怪物，但事實非常不同。鯊魚攻擊人的事件其實非常少見，全世界每年通常不到一百起。你被閃電打到的機會，比被鯊魚咬到的機會還大。大部分的鯊魚根本不想吃人。鯊魚真的咬人時，常常是因為牠把游泳或衝浪的人誤認成海豹。在混濁的海水裡，從下面看，趴在衝浪板上的人可能就像食物。科學家說，在有救生員的區域游泳、避免在清晨或黃昏下水，就能比較安全。不要戴閃亮的首飾，因為鯊魚可能會注意到它，以為是一條魚。另外，要待在其他泳客附近，不要一個人游。可悲的是，人類對鯊魚的威脅大得多。每年有數百萬隻鯊魚被捕捉，許多鯊魚已經從牠們原本生活的地方消失了。我們應該認識鯊魚、保護牠們，因為海洋需要牠們才能保持健康。
+
+## 企鵝用肚子滑雪
+Penguins cannot fly, but they have many smart ways to move. On land, they walk slowly, moving from [[side|seed|toe|tool]] to side like a small wobbly toy. But when they want to go faster on snow and ice, they [[lie|lay|lead|lean]] down on their bellies and push with their feet and wings. This is called "tobogganing." It looks like a child going down a [[slide|swing|seesaw|bench]] at the park! It also helps them save energy. Penguins' feet are special too. Each foot has three front [[toes|teeth|tongues|tails]] with sharp claws, which help them hold onto slippery ice and climb rocks. In the water, penguins are amazing swimmers. Some can dive more than 500 meters deep. Emperor penguins live in the coldest [[areas|armies|actors|arrows]] on Earth. In winter, the males stand close together in a huge group to stay warm, and they take turns moving from the outside to the warm center. Next time you see a penguin video, watch how they move. You will see that they are not as clumsy as they look.
+> 1 moving from **side** to side（左右搖擺）。from side to side 是固定說法「從一邊到另一邊；左右擺動」，形容企鵝走路搖搖晃晃。seed 是「種子」，toe 是「腳趾」，tool 是「工具」，都不能放進 from ... to side 這個片語。
+> 2 they **lie** down on their bellies（牠們趴下來用肚子貼地）。lie down 是「躺下；趴下」，lie 是不及物動詞。lay 是「放置」，後面要接受詞，lay down on their bellies 少了受詞；lead 是「帶領」，lean 是「傾身」，都不能表示整個身體趴在地上滑行。
+> 3 going down a **slide**（溜滑梯）。go down a slide 是「溜下滑梯」，和企鵝趴在雪上往下滑很像。swing 是「鞦韆」，seesaw 是「翹翹板」，bench 是「長凳」，都不能「go down」往下滑。
+> 4 three front **toes** with sharp claws（三根有尖爪的前腳趾）。toe 是「腳趾」，句子講的是 each foot（每隻腳）。teeth 是「牙齒」，tongues 是「舌頭」，tails 是「尾巴」，都不長在腳上。
+> 5 the coldest **areas** on Earth（地球上最冷的地區）。area 是「地區」，皇帝企鵝住在南極。armies 是「軍隊」，actors 是「演員」，arrows 是「箭」，都不是表示地方的字。
++ wobbly = 搖搖晃晃的
++ bellies = 肚子
++ claws = 爪子
++ slippery = 滑的
++ clumsy = 笨拙的
+= 企鵝不會飛，但牠們有很多聰明的移動方式。在陸地上，牠們走得很慢，像搖搖晃晃的小玩具一樣左右擺動。但當牠們想在冰雪上走快一點時，就會趴下來用肚子貼地，再用腳和翅膀推，這叫做「肚子滑行」。看起來就像小朋友在公園溜滑梯！這樣也能幫牠們節省體力。企鵝的腳也很特別。每隻腳有三根帶著尖爪的前腳趾，能幫助牠們抓住滑溜的冰、爬上岩石。在水裡，企鵝是很厲害的游泳高手，有些能潛到超過五百公尺深。皇帝企鵝住在地球上最冷的地區。冬天時，雄企鵝會緊緊靠在一起，形成一大群來保暖，並輪流從外圍移到溫暖的中央。下次你看企鵝影片時，注意看牠們怎麼移動，你會發現牠們沒有看起來那麼笨拙。
+
+## 蒲公英的降落傘
+Have you ever blown on a white, fluffy dandelion and watched it fly away? Each tiny piece is actually a [[seed|seat|sheet|sheep]] with its own little parachute. A single dandelion can have about 150 of them. When the wind blows, the seeds float through the air and can travel many kilometers. Scientists found that a small ring of air forms above each parachute and helps it stay up longer. Because of this, the seeds can land [[somewhere|nowhere|anyhow|seldom]] far from the parent plant. That is good for the plant, because young dandelions do not have to fight their parents for sunlight and water. Dandelions are tough. They can grow in cracks in the sidewalk, in a [[yard|card|cart|yarn]], or even in a flower [[pot|pet|pit|pin]] on a balcony. Many gardeners think they are weeds, but bees love their yellow flowers in spring. In some countries, people even eat the young leaves in salads. So the next time you [[notice|forget|invent|explain]] a dandelion, think about how far its seeds might travel.
+> 1 a **seed** with its own little parachute（一顆帶著小降落傘的種子）。seed 是「種子」，後面說種子隨風飄。seat 是「座位」，sheet 是「一張（紙）」，sheep 是「羊」，都不是蒲公英會飛的小東西。
+> 2 land **somewhere** far from the parent plant（落在離母株很遠的某個地方）。somewhere 是「在某處」，種子不知道會落在哪裡。nowhere 是「無處」，意思變成種子哪裡都沒落下，和後面「對植物有好處」矛盾；anyhow 是「無論如何」，seldom 是「很少」，都不是表示地點的副詞。
+> 3 in a **yard**（在院子裡）。yard 是「庭院」，和人行道裂縫、花盆並列為蒲公英生長的地方。card 是「卡片」，cart 是「推車」，yarn 是「毛線」，都不是植物會長出來的地方。
+> 4 a flower **pot** on a balcony（陽台上的花盆）。flower pot 是「花盆」。pet 是「寵物」，pit 是「坑洞」，pin 是「別針」；陽台上通常不會有坑洞，flower pit／pin 也不是英文說法。
+> 5 the next time you **notice** a dandelion（下次你注意到一株蒲公英時）。notice 是「注意到」。forget 是「忘記」，invent 是「發明」，explain 是「解釋」，都不能接「到時候想想它的種子能飛多遠」這個語意。
++ fluffy = 毛茸茸的
++ dandelion = 蒲公英
++ parachute = 降落傘
++ sidewalk = 人行道
++ weeds = 雜草
+= 你有沒有吹過白色、毛茸茸的蒲公英，看著它飛走？每一小片其實都是一顆帶著小降落傘的種子，一朵蒲公英大約有一百五十顆。風一吹，種子就在空中飄，可以飛好幾公里遠。科學家發現，每個降落傘上方會形成一個小小的空氣環，幫助它在空中停留更久。因為這樣，種子可以落在離母株很遠的某個地方。這對植物有好處，因為小蒲公英不必和父母搶陽光和水。蒲公英很強韌，可以長在人行道的裂縫裡、院子裡，甚至陽台上的花盆裡。很多園丁認為它們是雜草，但春天時蜜蜂很喜歡它們的黃色花朵。在一些國家，人們甚至把嫩葉拿來做沙拉。所以下次你注意到一株蒲公英時，想一想它的種子可能會飛多遠吧。
+
+## 車站前等主人的八公
+In 1924, a professor named Hidesaburo Ueno in Tokyo got a white Akita [[puppy|pocket|pillow|parrot]] and named him Hachiko. Every morning, Hachiko walked with Ueno to Shibuya Station. Every afternoon, he waited at the station and walked home by his owner's [[side|seed|toe|tool]]. One day in May 1925, Ueno died suddenly at work and never came back. Hachiko did not understand. The next day, he went to the station again and waited. He did this every day for almost ten years. Some station workers did not like the dog at first, but soon people began to [[notice|imagine|invent|refuse]] how loyal he was. A newspaper story in 1932 made him famous. Visitors brought him food, and some even said they would [[pray|pack|paste|drop]] for him. Hachiko died in 1935. Today, a bronze statue of him stands outside Shibuya Station. It is one of the most popular [[areas|arrows|actors|armies]] to meet friends in Tokyo, and his story has been made into books and movies around the world.
+> 1 a white Akita **puppy**（一隻白色的秋田小狗）。puppy 是「小狗」，後面說八公每天陪主人走去車站。pocket 是「口袋」，pillow 是「枕頭」，都不會走路；parrot 是「鸚鵡」，而 Akita（秋田）是狗的品種。
+> 2 walked home by his owner's **side**（走在主人身邊回家）。by one's side 是「在某人身旁」。seed 是「種子」，toe 是「腳趾」，tool 是「工具」，by his owner's seed／toe／tool 都不是英文說法。
+> 3 people began to **notice** how loyal he was（人們開始注意到牠有多忠心）。notice 是「注意到」，原本不喜歡牠的人後來發現牠的忠心。imagine 是「想像」，牠的忠心是真實看到的，不是想像；invent 是「發明」，refuse 是「拒絕」，都不合語意。
+> 4 **pray** for him（為牠祈禱）。pray for 是「為…祈禱」，表達對八公的關心。pack 是「打包」，paste 是「黏貼」，drop 是「丟下」，接 for him 都不合語意。
+> 5 one of the most popular **areas** to meet friends（最受歡迎的會面地點之一）。area 是「區域；地點」，澀谷八公像前是有名的約見面地方。arrows 是「箭」，actors 是「演員」，armies 是「軍隊」，都不能用來和朋友見面。
++ professor = 教授
++ owner = 主人
++ loyal = 忠心的
++ bronze = 青銅的
++ statue = 雕像
+= 1924 年，東京一位名叫上野英三郎的教授養了一隻白色的秋田小狗，取名為八公。每天早上，八公陪著上野走到澀谷車站；每天下午，牠在車站等待，再走在主人身邊一起回家。1925 年 5 月的某一天，上野在工作時突然過世，再也沒有回來。八公不明白。隔天，牠又到車站等待。牠就這樣每天去，持續了將近十年。有些車站員工一開始不喜歡這隻狗，但很快地，人們開始注意到牠有多麼忠心。1932 年的一篇報紙報導讓牠出了名。遊客會帶食物給牠，有些人甚至說要為牠祈禱。八公在 1935 年過世。如今，澀谷車站外立著一座牠的青銅雕像。那裡是東京最受歡迎的會面地點之一，牠的故事也被拍成書和電影，流傳到世界各地。
+
+## 螞蟻與蚱蜢
+One summer day, a grasshopper was singing and dancing in a field. He saw an ant walking by, working hard to [[carry|copy|count|cancel]] a big grain of corn on its back. "Why work so hard?" asked the grasshopper. "Come and sing with me! The weather is lovely." "I'm saving food for winter," said the ant. "You should do the same." The grasshopper laughed. He spent the rest of the summer playing in the [[middle|minute|method|message]] of the warm field. Every day, the ants stored [[seeds|seats|sheets|sheep]] and grains in their home under the ground. Then winter came. Snow covered the field, and the grasshopper could not find any food. [[Hungry|Honest|Modern|Polite]] and cold, he knocked on the ants' door. "Please, can I have something to eat?" he asked. The ants remembered how he had laughed at them. Still, the ant gave him a few grains and said, "Next summer, remember to plan ahead." This old story by Aesop teaches us that hard work today can give us [[pleasure|pressure|pollution|poison]] and comfort tomorrow.
+> 1 working hard to **carry** a big grain of corn on its back（努力把一大粒玉米背在背上）。carry 是「搬運；背」，螞蟻在搬食物。copy 是「抄寫」，count 是「數」，cancel 是「取消」，都不能和 on its back 一起描述搬東西。
+> 2 in the **middle** of the warm field（在溫暖的田野中間）。in the middle of 是「在…的中間」。minute 是「分鐘」，method 是「方法」，message 是「訊息」，in the minute／method／message of the field 都不是表示地點的說法。
+> 3 the ants stored **seeds** and grains（螞蟻儲存了種子和穀粒）。seed 是「種子」，和穀粒都是過冬的食物。seats 是「座位」，sheets 是「床單；紙張」，sheep 是「羊」，螞蟻不會把這些存在地底下的家裡當食物。
+> 4 **Hungry** and cold, he knocked（又餓又冷，牠去敲門）。hungry 是「飢餓的」，因為前一句說牠找不到任何食物，所以才去討東西吃。Honest 是「誠實的」，Modern 是「現代的」，Polite 是「有禮貌的」，都不是找不到食物造成的狀態，也不能和 cold 並列說明牠的處境。
+> 5 give us **pleasure** and comfort tomorrow（明天帶給我們愉快和舒適）。pleasure 是「愉快」，和 comfort 一樣是好的結果。pressure 是「壓力」，pollution 是「汙染」，poison 是「毒藥」，都是壞東西，和「今天努力的好處」相反。
++ grasshopper = 蚱蜢
++ grain = 穀粒
++ stored = 儲存
++ plan ahead = 事先計畫
++ comfort = 舒適
+= 一個夏日，一隻蚱蜢在田野裡唱歌跳舞。牠看到一隻螞蟻經過，正努力把一大粒玉米背在背上。「幹嘛這麼辛苦？」蚱蜢問，「來跟我一起唱歌吧！天氣這麼好。」「我在為冬天存糧，」螞蟻說，「你也應該這麼做。」蚱蜢哈哈大笑。整個夏天剩下的日子，牠都在溫暖的田野中間玩耍。螞蟻們則每天把種子和穀粒存進地底下的家。後來冬天來了，雪蓋住了田野，蚱蜢到處都找不到食物。又餓又冷的牠去敲螞蟻家的門。「拜託，可以給我一點吃的嗎？」牠問。螞蟻們記得牠曾經嘲笑過他們。儘管如此，螞蟻還是給了牠幾粒穀子，並說：「明年夏天，記得要事先計畫。」這個伊索寓言告訴我們，今天的努力能在明天帶給我們愉快和舒適。
+
+## 走好幾哩路還零錢的林肯
+Before Abraham Lincoln became the 16th president of the United States, he worked in a small store in New Salem, Illinois. There is a well-known story about him from those days. One evening, after closing the store, Lincoln counted the money and [[noticed|nodded|needed|named]] something was wrong. A woman had paid a few cents too much earlier that day. Most people would just keep the money in their [[pockets|parks|pipes|pots]], but Lincoln did not. That night, he walked several miles to her house to return it. Another time, he gave a customer less tea than she paid for. When he found out, he [[packed|picked|pushed|parked]] the rest of the tea and brought it to her. Some historians say these stories may not be completely true, but they show how people saw him. Lincoln was known as "Honest Abe." He grew up poor and had very little school, so he read books whenever he could. He would [[carry|cancel|cover|catch]] a book with him even while working in the fields. His honesty and hard work helped him become one of the most respected leaders in [[modern|missing|lonely|empty]] American history.
+> 1 **noticed** something was wrong（注意到有地方不對）。notice 是「注意到」，算錢時發現多收了錢。nodded 是「點頭」，needed 是「需要」，named 是「命名」，接 something was wrong 都不合語意。
+> 2 keep the money in their **pockets**（把錢收進自己口袋）。keep money in one's pocket 就是「留下來自己用」，和林肯把錢送回去形成對比。parks 是「公園」，pipes 是「水管」，pots 是「鍋子」，都不是放錢的地方。
+> 3 he **packed** the rest of the tea（他把剩下的茶葉包好）。pack 是「打包；包裝」，包好再送過去。picked 是「挑選；採」，pushed 是「推」，parked 是「停（車）」，都不能表示把茶葉包好帶給客人。
+> 4 **carry** a book with him（隨身帶著一本書）。carry sth with sb 是「隨身攜帶」。cancel 是「取消」，cover 是「覆蓋」，catch 是「接住；抓住」，都不能和 with him 一起表示把書帶在身上。
+> 5 **modern** American history（美國近代史）。modern 是「現代的；近代的」，modern history 是「近現代史」。missing 是「遺失的」，lonely 是「寂寞的」，empty 是「空的」，都不能形容歷史的時期。
++ president = 總統
++ cents = 分（錢）
++ customer = 顧客
++ historians = 歷史學家
++ respected = 受尊敬的
+= 亞伯拉罕．林肯成為美國第十六任總統之前，曾在伊利諾州新塞勒姆的一家小店工作。有一個關於他那段時期的有名故事。某天晚上關店後，林肯數錢時注意到有地方不對：那天稍早，一位婦人多付了幾分錢。大部分的人可能就把錢收進自己口袋，但林肯沒有。那天晚上，他走了好幾哩路到她家把錢還給她。還有一次，他賣給一位客人的茶葉比她付的錢少。他發現之後，把剩下的茶葉包好，親自送去給她。有些歷史學家說這些故事不一定完全是真的，但它們顯示了人們怎麼看待他。林肯被稱為「誠實的亞伯」。他家境貧窮，幾乎沒上什麼學，所以一有機會就讀書，甚至在田裡工作時也會隨身帶著一本書。他的誠實和努力，讓他成為美國近代史上最受尊敬的領袖之一。
+
+## 跟著媽祖遶境
+Every spring, one of the biggest religious events in Taiwan takes place: the Dajia Mazu Pilgrimage. For nine days, hundreds of thousands of people walk about 340 kilometers with a sedan chair that [[carries|catches|cancels|copies]] the statue of Mazu, the goddess of the sea. They travel through many towns in the central [[area|army|actor|apple]] of Taiwan. Along the way, people come out of their homes to [[pray|pack|paste|swing]] for good health and safety. Some kneel down on the road and let the sedan chair pass over them, which they believe brings good luck. The air is full of firecracker [[smoke|smile|stone|snake]], and the sound of drums is everywhere. Kind people set up tables by the [[side|seed|slide|tool]] of the road with free water, fruit, and rice for the walkers. Many people join the walk to thank Mazu for answering their wishes. Others come to see the culture or to challenge themselves. Walking so far is tiring, but many say the friendly faces along the road give them the strength to keep going.
+> 1 a sedan chair that **carries** the statue of Mazu（載著媽祖神像的神轎）。carry 是「運送；抬著」。catches 是「接住」，cancels 是「取消」，copies 是「複製」，神轎不會「接住」或「複製」神像。
+> 2 the central **area** of Taiwan（台灣中部地區）。area 是「地區」，遶境經過中部的許多鄉鎮。army 是「軍隊」，actor 是「演員」，apple 是「蘋果」，都不能表示地理區域。
+> 3 come out of their homes to **pray**（走出家門祈禱）。pray for 是「祈求」，祈求健康平安。pack 是「打包」，paste 是「黏貼」，swing 是「擺動」，都不能接 for good health and safety。
+> 4 firecracker **smoke**（鞭炮的煙）。smoke 是「煙霧」，放鞭炮會產生煙，空氣中瀰漫著它。smile 是「微笑」，stone 是「石頭」，snake 是「蛇」，都不會「充滿空氣中」。
+> 5 by the **side** of the road（在路邊）。by the side of the road 是「在路旁」。seed 是「種子」，slide 是「滑梯」，tool 是「工具」，都不能和 of the road 表示位置。
++ religious = 宗教的
++ pilgrimage = 進香；朝聖
++ sedan chair = 轎子
++ goddess = 女神
++ firecracker = 鞭炮
+= 每年春天，台灣最大的宗教活動之一「大甲媽祖遶境進香」就會登場。九天之中，數十萬人跟著載有海上女神媽祖神像的神轎，步行大約三百四十公里。他們會經過台灣中部地區的許多鄉鎮。沿途，人們走出家門祈求健康平安。有些人跪在路上，讓神轎從身上經過，相信這樣能帶來好運。空氣中瀰漫著鞭炮的煙，鼓聲四處響起。好心人在路邊擺桌子，免費提供水、水果和米飯給步行的人。很多人參加遶境是為了感謝媽祖讓他們心願成真；也有人是來體驗文化或挑戰自己。走這麼遠的路很累，但很多人說，沿路一張張友善的臉孔給了他們繼續走下去的力量。
+
+## 平溪的天燈願望
+During the Lantern Festival, the small town of Pingxi in New Taipei becomes one of the most beautiful places in Taiwan. Thousands of people gather there to release sky lanterns. Before lighting a lantern, families use brushes to write their wishes on each [[side|seed|toe|pot]] of the paper. Some wish for good grades, while others [[pray|pack|drop|bake]] for health or love. Then a small fire is lit at the bottom, and hot air fills the lantern. Slowly, it rises into the night sky. When hundreds of lanterns go up together, the sky looks like it is full of floating stars. People say it is a great [[pleasure|pressure|problem|pollution]] to watch your wishes fly away. However, the lanterns also cause problems. When they fall back down, they can land in forests or rivers. To keep the [[area|army|actor|arrow]] clean, local groups pay people to collect the fallen lanterns. Some lanterns are now made of materials that break down more easily. If you visit, you can also [[notice|invent|refuse|repeat]] the old train line that runs through the town, which makes the trip even more special.
+> 1 on each **side** of the paper（在紙的每一面）。side 是「面；邊」，天燈有四面可以寫願望。seed 是「種子」，toe 是「腳趾」，pot 是「鍋子」，都不是紙燈可以寫字的地方。
+> 2 others **pray** for health or love（有人祈求健康或愛情）。pray for 是「祈求」，和前面 wish for 是同類的動作。pack 是「打包」，drop 是「丟下」，bake 是「烘焙」，接 for health or love 都說不通。
+> 3 a great **pleasure**（很大的樂趣）。pleasure 是「愉快；樂趣」，看著願望飛上天是令人開心的事。pressure 是「壓力」，problem 是「問題」，pollution 是「汙染」，雖然後面講到天燈帶來的問題，但 However 才轉折，這一句是正面的感受。
+> 4 keep the **area** clean（保持這個地區乾淨）。area 是「地區」，落下的天燈會弄髒森林和河川。army 是「軍隊」，actor 是「演員」，arrow 是「箭」，都不是需要撿垃圾保持乾淨的地方。
+> 5 you can also **notice** the old train line（你也會注意到穿過小鎮的老鐵道）。notice 是「注意到；看到」。invent 是「發明」，refuse 是「拒絕」，repeat 是「重複」，都不能接 the old train line 表示旅途中看到的東西。
++ Lantern Festival = 元宵節
++ release = 施放
++ brushes = 毛筆
++ floating = 漂浮的
++ materials = 材料
+= 元宵節期間，新北市的平溪小鎮會變成全台灣最美的地方之一。成千上萬的人聚集在那裡施放天燈。點燈之前，一家人會用毛筆在紙的每一面寫下願望。有人希望考試考好，有人祈求健康或愛情。接著在底部點一小把火，熱空氣就會讓天燈鼓起來，慢慢升上夜空。當幾百盞天燈一起升空時，天空看起來就像布滿了漂浮的星星。人們說，看著自己的願望飛走是一大樂事。不過，天燈也帶來一些問題。它們落下來時，可能掉進森林或河裡。為了保持這個地區的乾淨，當地團體會付錢請人撿拾掉落的天燈。現在也有些天燈改用比較容易分解的材料做成。如果你去參觀，還會注意到穿過小鎮的老鐵道，讓這趟旅程更加特別。
+
+## 院子裡飄揚的鯉魚旗
+May 5 is Children's Day in Japan. In the weeks before the holiday, many families with children put up koinobori, or carp streamers, outside their homes. These colorful cloth fish are tied to a tall pole in the [[yard|yarn|card|cage]] or on a balcony. When the wind blows, the fish fill with air and look like they are swimming in the sky. Usually, a big black carp at the top stands for the father, and a smaller red one in the [[middle|matter|member|method]] stands for the mother. Below them, there is one more carp for each child. Why carp? An old Chinese story says that a carp swam up a waterfall and became a dragon. So parents hope their children will grow strong and brave. On this day, families also eat special rice cakes [[covered|counted|copied|cheered]] in oak leaves. Some put an old Japanese helmet or a doll in their homes. In [[modern|missing|lonely|crowded]] cities, many families live in small apartments, so they hang small streamers from their windows instead. Whether big or small, the flying fish bring [[pleasure|pressure|poison|pollution]] to children and their parents every spring.
+> 1 a tall pole in the **yard**（院子裡的高竿）。yard 是「庭院」，和 or on a balcony（或陽台上）都是住家掛旗的地方。yarn 是「毛線」，card 是「卡片」，cage 是「籠子」，都不能豎立高高的竿子。
+> 2 a smaller red one in the **middle**（中間比較小的紅色鯉魚）。in the middle 是「在中間」，上面是父親，下面是孩子。matter 是「事情」，member 是「成員」，method 是「方法」，in the matter／member／method 都不是表示位置的說法。
+> 3 rice cakes **covered** in oak leaves（用橡樹葉包著的年糕）。covered in 是「被…覆蓋、包住」。counted 是「被數過的」，copied 是「被複製的」，cheered 是「被歡呼的」，都不能和 in oak leaves 一起描述食物的樣子。
+> 4 In **modern** cities（在現代都市中）。modern 是「現代的」，現代都市的住宅空間小。missing 是「遺失的」，lonely 是「寂寞的」，crowded 是「擁擠的」；crowded 雖能形容城市，但「擁擠的城市裡很多家庭住小公寓」不如「現代都市」對照前面的「古老故事」，而且 lonely、missing 都不能形容城市。
+> 5 bring **pleasure** to children and their parents（為孩子和父母帶來歡樂）。pleasure 是「愉快；樂趣」。pressure 是「壓力」，poison 是「毒藥」，pollution 是「汙染」，都是壞東西，和節日的祝福相反。
++ carp = 鯉魚
++ streamers = 飄帶；旗幟
++ pole = 竿子
++ waterfall = 瀑布
++ helmet = 頭盔
+= 五月五日是日本的兒童節。節日前幾週，許多有小孩的家庭會在家門外掛起「鯉魚旗」。這些色彩繽紛的布做的魚綁在院子或陽台上的高竿上。風一吹，魚就會灌滿空氣，看起來就像在天空中游泳。通常最上面那條大黑鯉魚代表爸爸，中間比較小的紅鯉魚代表媽媽，下面每個孩子各有一條。為什麼是鯉魚呢？一個中國的古老故事說，有一條鯉魚游上瀑布後變成了龍。所以父母希望孩子能長得又強壯又勇敢。這一天，家家戶戶也會吃用橡樹葉包著的特別年糕。有些人會在家裡擺放古老的日本頭盔或人偶。在現代都市裡，很多家庭住在小公寓，所以改在窗外掛小型的鯉魚旗。無論大小，每年春天，這些飛舞的魚都為孩子和父母帶來歡樂。
+
+## 除夕的返鄉路
+The day before Lunar New Year is one of the busiest travel days in Taiwan. Millions of people go back to their hometowns for the family reunion dinner. Last year, my family left Taipei at six in the morning. Dad filled the car with [[gas|glue|smoke|soap]] the night before, so we would not have to stop on the way. Mom [[packed|picked|pushed|prayed]] red envelopes, snacks, and gifts for our grandparents into the trunk. Even so early, the highway was full of cars. When we drove over a long [[bridge|badge|brush|branch]], I could see a line of red taillights all the way to the hills. My little brother kept asking, "Are we there yet?" To kill time, we played word games and listened to old songs. In the end, the trip took six hours instead of three. Still, we arrived [[in time|on foot|by hand|at once]] for dinner, just as Grandma brought out the steamed fish. The whole family sat around a big round table, and everyone talked and laughed at the same time. After dinner, my cousins and I went out to the [[yard|card|cage|cart]] to play with sparklers. The long trip was tiring, but it was worth it.
+> 1 filled the car with **gas**（把車加滿油）。gas 是「汽油」，fill the car with gas 是「加滿油」，所以路上不用停。glue 是「膠水」，smoke 是「煙」，soap 是「肥皂」，都不能裝進車子讓車子跑。
+> 2 Mom **packed** red envelopes ... into the trunk（媽媽把紅包、零食和禮物裝進後車廂）。pack 是「打包；裝」，pack A into B 是「把 A 裝進 B」。picked 是「挑選」，pushed 是「推」，prayed 是「祈禱」，接 into the trunk 都不合語意。
+> 3 drove over a long **bridge**（開過一座長橋）。bridge 是「橋」，車子可以 drive over（開過去），在高處才看得到一長串車燈。badge 是「徽章」，brush 是「刷子」，branch 是「樹枝」，車子都不能開過去。
+> 4 arrived **in time** for dinner（及時趕上晚餐）。in time for 是「及時趕上…」，雖然路上花了六小時，還是趕上了團圓飯。on foot 是「走路」，但他們是開車；by hand 是「用手」；at once 是「立刻」，arrive at once for dinner 不合語意，而且車程很久，不是「立刻」到。
+> 5 went out to the **yard**（走到院子裡）。yard 是「庭院」，可以在那裡玩仙女棒。card 是「卡片」，cage 是「籠子」，cart 是「推車」，都不是可以讓一群孩子出去玩的地方。
++ reunion = 團圓
++ envelopes = 信封
++ trunk = 後車廂
++ taillights = 車尾燈
++ sparklers = 仙女棒
+= 除夕是台灣最忙碌的交通日之一。數百萬人返回家鄉吃團圓飯。去年，我們家早上六點就從台北出發。爸爸前一晚就把車加滿油，這樣路上就不必停下來。媽媽把要給爺爺奶奶的紅包、零食和禮物裝進後車廂。即使這麼早，高速公路上還是擠滿了車。我們開過一座長橋時，我看到一長串紅色的車尾燈一路延伸到山邊。弟弟一直問：「到了沒？」為了打發時間，我們玩文字遊戲、聽老歌。最後，原本三小時的車程花了六個小時。不過，我們還是及時趕上晚餐，奶奶正好端出清蒸魚。全家人圍坐在一張大圓桌旁，大家同時又說又笑。吃完飯後，我和表兄弟姊妹們到院子裡玩仙女棒。長途旅程雖然很累，但很值得。

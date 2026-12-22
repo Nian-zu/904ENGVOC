@@ -1,0 +1,698 @@
+## 全球第五大網站的聊天機器人
+In just a few years, ChatGPT has become one of the busiest [[websites|webcams|weekdays|wetlands]] on the internet. According to Similarweb, a company that studies web traffic, the site had billions of visits in September 2025. That made it the fifth most visited site in the world, behind only Google, YouTube, Facebook, and Instagram. In October 2025, OpenAI also said that ChatGPT had reached 800 million weekly users. Many people now use it to [[assist|adjust|admit|accuse]] them with daily tasks, such as writing emails or planning trips. Some students use it when a math problem is [[tricky|tasty|thirsty|tidy]] or when they cannot [[understand|undertake|undergo|underpay]] a hard idea in science class. Others ask it to check the [[grammar|granary|grocery|gravity]] in their English essays. However, teachers warn that AI answers are not always correct, so it is important to check the facts and think for yourself.
+> 1 the busiest **websites**（最繁忙的網站）。websites 是「網站」。webcams 是「網路攝影機」；weekdays 是「平日」；wetlands 是「濕地」，放進句中都不合語意。
+> 2 **assist** them with daily tasks（協助他們處理日常事務）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
+> 3 a math problem is **tricky**（數學題很難搞）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 4 cannot **understand** a hard idea（無法理解困難的概念）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 check the **grammar**（檢查文法）。grammar 是「文法」。granary 是「穀倉」；grocery 是「食品雜貨（店）」；gravity 是「重力」，放進句中都不合語意。
++ internet = 網路
++ traffic = 流量
++ visits = 造訪次數
++ weekly = 每週的
++ essays = 作文
+= 短短幾年內，ChatGPT 已成為網路上最繁忙的網站之一。根據研究網路流量的公司 Similarweb，這個網站在 2025 年 9 月有數十億次造訪，成為全球第五大造訪量的網站，僅次於 Google、YouTube、臉書和 Instagram。2025 年 10 月，OpenAI 也表示 ChatGPT 每週使用者已達 8 億人。現在很多人用它來協助處理日常事務，例如寫電子郵件或規劃旅行。有些學生在數學題很難搞、或在自然課聽不懂困難的概念時使用它。也有人請它檢查英文作文的文法。不過，老師提醒，AI 的答案不一定正確，所以一定要查證事實、自己思考。
+
+## Google 被判違法壟斷搜尋
+When most people want to find something online, they search for it on Google. In fact, Google handles about 89 percent of general online searches, and almost 95 percent on phones. On August 5, 2024, a U.S. judge named Amit Mehta ruled that Google had broken the law to keep this power. The case was [[tricky|salty|silky|stormy]], and it took years to reach a decision. In the end, the judge explained that Google paid other companies, such as phone makers, more than 26 billion dollars in 2021 to make Google the default search engine on their devices. Because of this, other search [[websites|wardrobes|warehouses|windmills]] had little chance to grow. Many people do not [[understand|underfeed|undercook|underpay]] that they can change the search engine on their phones [[through|beneath|beside|beyond]] the settings. Google said it would appeal. The case shows that the rules of fair competition apply even to the biggest tech companies, and that it is a useful [[skill|skull|skirt|ski]] to know how the tools we use every day really work.
+> 1 The case was **tricky**（這個案子很棘手）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 2 other search **websites**（其他搜尋網站）。websites 是「網站」。wardrobes 是「衣櫃」；warehouses 是「倉庫」；windmills 是「風車」，放進句中都不合語意。
+> 3 do not **understand**（不了解）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 **through** the settings（透過設定）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 5 a useful **skill**（一項有用的技能）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
++ judge = 法官
++ ruled = 判決
++ default = 預設的
++ appeal = 上訴
++ competition = 競爭
+= 大多數人想在網路上找東西時，都會用 Google 搜尋。事實上，Google 處理了大約 89% 的一般網路搜尋，在手機上更將近 95%。2024 年 8 月 5 日，美國法官阿米特‧梅塔判決 Google 違法維持這股力量。這個案子很棘手，花了好幾年才做出判決。最後，法官解釋，Google 在 2021 年付給手機製造商等其他公司超過 260 億美元，讓 Google 成為他們裝置上的預設搜尋引擎。因此，其他搜尋網站幾乎沒有成長的機會。很多人不了解，他們可以透過設定更改手機上的搜尋引擎。Google 表示會上訴。這個案子顯示，公平競爭的規則連最大的科技公司也適用，而了解我們每天使用的工具如何運作，也是一項有用的技能。
+
+## 牛津選出「腦腐」
+Every year, Oxford University Press chooses a Word of the Year to describe the mood of the past twelve months. In December 2024, the winner was "brain rot." According to the dictionary, it means the supposed decline of a person's mental state, especially from watching too much silly or simple content online. More than 37,000 people took part in the public vote [[through|across|along|toward]] the Oxford [[website|webcam|weekday|wetland]]. Surprisingly, the phrase is not new. Its first recorded use was in 1854, in Henry David Thoreau's book "Walden." Today, many people use the term on social media when they talk about spending hours watching short videos. Some people say it is [[tricky|tasty|thirsty|tidy]] to stop scrolling once you start. If you want to [[get rid of|get hold of|catch sight of|make fun of]] this habit, try putting your phone in another room for an hour. You can use that time to practice a real [[skill|spill|still|shell]], like drawing or playing an instrument.
+> 1 **through** the Oxford website（透過牛津的網站）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
+> 2 the Oxford **website**（牛津的網站）。website 是「網站」。webcam 是「網路攝影機」；weekday 是「平日」；wetland 是「濕地」，放進句中都不合語意。
+> 3 it is **tricky** to stop scrolling（要停止滑手機很難）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 4 **get rid of** this habit（擺脫這個習慣）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 5 a real **skill**（一項真正的技能）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
++ decline = 衰退
++ mental state = 心智狀態
++ content = 內容
++ recorded = 有紀錄的
++ scrolling = 滑動螢幕
+= 每年，牛津大學出版社都會選出一個年度詞彙，描述過去十二個月的社會氛圍。2024 年 12 月，得獎的是「腦腐」。根據字典，它的意思是一個人的心智狀態被認為衰退，尤其是因為在網路上看太多無聊或簡單的內容。超過 37,000 人透過牛津的網站參加了公開票選。令人意外的是，這個詞並不新。它最早的紀錄出現在 1854 年亨利‧大衛‧梭羅的書《湖濱散記》裡。現在，很多人在社群媒體上談到花好幾個小時看短影片時，會用這個詞。有些人說，一旦開始滑手機就很難停下來。如果你想擺脫這個習慣，試著把手機放到另一個房間一小時。你可以用那段時間練習一項真正的技能，例如畫畫或演奏樂器。
+
+## 劍橋字典的新詞
+Language changes all the time, and dictionaries must keep up. In August 2025, the Cambridge Dictionary announced that it had added about 6,000 new words and phrases over the past year. Many of them came from social media. Anyone can look them up for free on the dictionary's [[website|wardrobe|warehouse|windmill]]. One new entry is "skibidi," which comes from a popular YouTube series. The dictionary says it can mean "cool" or "bad," or it can be used with no real meaning at all. This makes the word [[tricky|salty|silky|stormy]], even for people who speak English well. Another new word is "delulu," a short form of "delusional." It describes believing things that are not true, usually because you choose to. Parents and teachers may not [[understand|undertake|undergo|underpay]] these words at first, but students often learn them [[through|beneath|beside|beyond]] videos and games. Of course, slang words like these are not always correct in formal writing, so you should still learn proper [[grammar|hammer|summer|banner]] for school.
+> 1 the dictionary's **website**（字典的網站）。website 是「網站」。wardrobe 是「衣櫃」；warehouse 是「倉庫」；windmill 是「風車」，放進句中都不合語意。
+> 2 makes the word **tricky**（讓這個字很難搞）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 3 may not **understand**（可能不懂）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 **through** videos and games（透過影片和遊戲）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 5 proper **grammar**（正確的文法）。grammar 是「文法」。hammer 是「鐵鎚」；summer 是「夏天」；banner 是「橫幅」，放進句中都不合語意。
++ phrases = 片語
++ entry = 詞條
++ delusional = 妄想的
++ slang = 俚語
++ formal = 正式的
+= 語言一直在改變，字典也必須跟上。2025 年 8 月，劍橋字典宣布，過去一年新增了大約 6,000 個新詞和片語，其中很多來自社群媒體。任何人都可以在字典的網站上免費查詢。其中一個新詞條是「skibidi」，來自一部很紅的 YouTube 系列影片。字典說，它可以表示「酷」或「糟」，也可以完全沒有實際意思。這讓這個字很難搞，即使是英文很好的人也一樣。另一個新詞是「delulu」，是「delusional（妄想的）」的簡寫，形容相信不真實的事，而且通常是自己選擇相信。父母和老師一開始可能不懂這些字，但學生常常透過影片和遊戲學會它們。當然，這類俚語在正式寫作中不一定正確，所以為了學校課業，你還是要學好正確的文法。
+
+## 用說的就能寫程式
+In November 2025, Collins Dictionary named "vibe coding" its Word of the Year. The term describes a new way of making computer programs. Instead of writing code line by line, people tell an AI what they want in simple everyday language, and the AI writes the code for them. For example, a student could ask an AI to build a [[website|webcam|weekday|wetland]] for a school club. The term was first used in February 2025 by Andrej Karpathy, one of the people who started OpenAI. Vibe coding can [[assist|adjust|admit|accuse]] beginners who have never learned to write code. However, some programmers worry that people who use it may not fully [[understand|underfeed|undercook|underpay]] how their programs work. When there is a [[tricky|tasty|thirsty|tidy]] problem, they may not know how to fix it. That is why learning basic coding is still an important [[skill|skull|skirt|ski]], even in the age of AI.
+> 1 build a **website**（建立網站）。website 是「網站」。webcam 是「網路攝影機」；weekday 是「平日」；wetland 是「濕地」，放進句中都不合語意。
+> 2 **assist** beginners（協助初學者）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
+> 3 fully **understand**（完全理解）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 a **tricky** problem（棘手的問題）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 5 an important **skill**（一項重要的技能）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
++ programs = 程式
++ code = 程式碼
++ everyday = 日常的
++ beginners = 初學者
++ programmers = 程式設計師
+= 2025 年 11 月，柯林斯字典選出「氛圍編程」為年度詞彙。這個詞描述一種寫電腦程式的新方式：人們不再一行一行地寫程式碼，而是用簡單的日常語言告訴 AI 他們想要什麼，由 AI 替他們寫程式碼。例如，學生可以請 AI 幫社團建立一個網站。這個詞最早是在 2025 年 2 月由 OpenAI 創辦人之一安德烈‧卡帕西使用的。氛圍編程可以協助從沒學過寫程式的初學者。不過，有些程式設計師擔心，使用它的人可能無法完全理解自己的程式是怎麼運作的。遇到棘手的問題時，他們可能不知道該怎麼修正。所以即使在 AI 時代，學習基本的程式設計仍是一項重要的技能。
+
+## 世界技能大賽的台灣選手
+In September 2024, about 1,400 young people from around 70 countries and regions met in Lyon, France, for the WorldSkills Competition. It is like the Olympics for job [[skills|skulls|skirts|skis]], with contests in cooking, hairdressing, building machines, and more. Some contestants even had to [[bake|bark|bathe|blame]] cakes and bread in front of the judges. Taiwan sent a team of 58 people, and they won two gold medals, three silver medals, and ten bronze medals. Tsai Yun-jung won gold in cabinetmaking, and Chen Si-yuan won gold in refrigeration and air conditioning. Many of them trained for years. The tasks in the contest are [[tricky|salty|silky|stormy]], and the contestants must finish them under time pressure. Teachers and coaches [[assist|adjust|admit|accuse]] them during training, but in the contest, they must work alone. Their success shows that practical skills can be just as valuable as good [[grades|graces|grapes|grains]] at school.
+> 1 job **skills**（職業技能）。skills 是「技能」。skulls 是「頭骨」；skirts 是「裙子」；skis 是「滑雪板」，放進句中都不合語意。
+> 2 **bake** cakes and bread（烤蛋糕和麵包）。bake 是「烘烤」。bark 是「吠叫」；bathe 是「洗澡」；blame 是「責怪」，放進句中都不合語意。
+> 3 The tasks are **tricky**（題目很棘手）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 coaches **assist** them（教練協助他們）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
+> 5 good **grades**（好成績）。grades 是「成績；年級」。graces 是「優雅」；grapes 是「葡萄」；grains 是「穀粒」，放進句中都不合語意。
++ contestants = 參賽者
++ hairdressing = 美髮
++ cabinetmaking = 家具木工
++ refrigeration = 冷凍
++ practical = 實用的
+= 2024 年 9 月，來自大約 70 個國家和地區、約 1,400 名年輕人齊聚法國里昂，參加世界技能大賽。它就像職業技能的奧運，有烹飪、美髮、組裝機器等比賽項目。有些參賽者甚至必須在評審面前烤蛋糕和麵包。台灣派出 58 人的隊伍，拿下兩金、三銀和十銅。選手 Tsai Yun-jung 贏得家具木工金牌，Chen Si-yuan 贏得冷凍空調金牌。他們很多人都訓練了好幾年。比賽題目很棘手，參賽者必須在時間壓力下完成。訓練時，老師和教練會協助他們，但比賽時他們必須獨自完成。他們的成功顯示，實用的技能可以和學校的好成績一樣有價值。
+
+## 墨西哥校園禁賣垃圾食物
+On March 29, 2025, Mexico banned the sale of junk food in schools across the country. Foods and drinks that carry black warning labels for too much sugar, salt, fat, or calories can no longer be [[for sale|for short|for sure|for real]] at school. These include sugary drinks, chips, cookies, and candies. The government made this rule because about one-third of Mexican children are overweight or obese. Under the new rule, students cannot buy these snacks at [[lunchtime|lifetime|overtime|wartime]] or during breaks. Now schools must [[get rid of|get hold of|catch sight of|make fun of]] these snacks and offer healthier choices, such as bean tacos, fruits, and vegetables. Plain water must also be [[available|avoidable|adorable|admirable]] for all students. Schools that break the rule can be fined. However, the plan may be [[tricky|tasty|thirsty|tidy]] to carry out, because it is not clear how street sellers outside school gates will be stopped.
+> 1 be **for sale** at school（在學校販售）。for sale 是「出售中」。for short 是「簡稱」；for sure 是「確定」；for real 是「真的」，放進句中都不合語意。
+> 2 at **lunchtime**（在午餐時間）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 3 **get rid of** these snacks（處理掉這些零食）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 4 must be **available**（必須可以取得）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
+> 5 may be **tricky** to carry out（執行起來可能很棘手）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
++ junk food = 垃圾食物
++ warning labels = 警示標籤
++ calories = 卡路里
++ obese = 肥胖的
++ fined = 罰款
+= 2025 年 3 月 29 日，墨西哥禁止全國學校販售垃圾食物。標有含糖、鹽、脂肪或熱量過高黑色警示標籤的食物和飲料，不能再在學校販售，包括含糖飲料、洋芋片、餅乾和糖果。政府訂下這條規定，是因為大約三分之一的墨西哥兒童過重或肥胖。根據新規定，學生在午餐時間或下課時都不能買這些零食。現在學校必須處理掉這些零食，改提供比較健康的選擇，例如豆子塔可、水果和蔬菜。學校也必須讓所有學生都能取得白開水。違反規定的學校可能被罰款。不過，這個計畫執行起來可能很棘手，因為還不清楚要怎麼阻止校門外的街頭小販。
+
+## 瑞典糖果在美國爆紅
+In January 2024, an American TikTok user posted a video of the candy she had bought at BonBon, a Swedish candy shop in New York. The video became very popular, and other users soon made many similar videos. Many Americans learned about Swedish candy [[through|across|along|toward]] these videos. People all over the United States wanted to try Swedish candy, but it was not always [[available|awkward|anxious|ashamed]] in local stores. Some shops in New York had long lines, and the candy they had [[for sale|for short|for sure|for real]] often sold out quickly. Due to this sudden demand, Bubs, one of Sweden's biggest candy makers, stopped taking new customers from other countries in late 2024. The company said it had to take care of its Nordic customers first. It is easy to [[understand|undertake|undergo|underpay]] why the candy is so popular in Sweden. Many Swedish families have a tradition called "Saturday sweets." Children eat candy on only one day of the week, so they look forward to it. This tradition grew out of a study in the 1950s that linked limits on sweets to better [[teeth|tents|tears|tails]].
+> 1 **through** these videos（透過這些影片）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
+> 2 not always **available**（不一定買得到）。available 是「可取得的」。awkward 是「尷尬的」；anxious 是「焦慮的」；ashamed 是「羞愧的」，放進句中都不合語意。
+> 3 the candy they had **for sale**（他們販售的糖果）。for sale 是「出售中」。for short 是「簡稱」；for sure 是「確定」；for real 是「真的」，放進句中都不合語意。
+> 4 easy to **understand**（很容易理解）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 better **teeth**（更好的牙齒）。tents（帳篷）、tears（眼淚）、tails（尾巴）放進句中都不合。
++ popular = 受歡迎的
++ demand = 需求
++ customers = 顧客
++ tradition = 傳統
+= 2024 年 1 月，一位美國 TikTok 使用者發了一段影片，介紹她在紐約一家瑞典糖果店 BonBon 買的糖果。這段影片很紅，其他使用者很快也拍了許多類似的影片。許多美國人透過這些影片認識了瑞典糖果。全美各地的人都想嚐嚐瑞典糖果，但當地商店不一定買得到。紐約有些店大排長龍，店裡販售的糖果常常很快就賣光了。由於需求突然大增，瑞典最大的糖果製造商之一 Bubs 在 2024 年底停止接受來自其他國家的新客戶。這家公司說，必須先照顧北歐的客戶。糖果在瑞典為什麼這麼受歡迎，其實很容易理解。很多瑞典家庭有一個叫「星期六糖果」的傳統。孩子一週只有一天能吃糖，所以會很期待那一天。這個傳統源自 1950 年代的一項研究，那項研究把限制吃糖和更好的牙齒連結在一起。
+
+## 杜拜巧克力讓開心果漲價
+In 2021, a small chocolate company in Dubai called Fix created a special chocolate bar. It is filled with pistachio cream and thin, crispy pastry, which gives it a green inside. In 2023, a food reviewer posted a video of herself eating it, and the video was watched more than 100 million times. Soon, "Dubai chocolate" became a worldwide trend, and big chocolate makers such as Lindt made their own versions. Home cooks also tried to [[bake|bend|blink|beg]] the crispy pastry and make the chocolate themselves, following recipes they found on [[websites|webcams|weekdays|wetlands]]. Due to the huge demand, the price of pistachios rose from $7.65 to $10.30 per pound in a single year. A poor U.S. harvest in 2024 made things worse. In some places, the chocolate was hard to find, and stores that had it [[available|avoidable|adorable|admirable]] let each customer buy only a few bars. Fake products have also appeared [[for sale|for short|for sure|for real]] online. It can be [[tricky|salty|silky|stormy]] to tell real from fake, so it is wise to buy only from shops you trust.
+> 1 **bake** the crispy pastry（烤酥脆的麵皮）。bake 是「烘烤」。bend 是「彎曲」；blink 是「眨眼」；beg 是「乞求」，放進句中都不合語意。
+> 2 recipes they found on **websites**（在網站上找到的食譜）。websites 是「網站」。webcams 是「網路攝影機」；weekdays 是「平日」；wetlands 是「濕地」，放進句中都不合語意。
+> 3 had it **available**（有貨可賣）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
+> 4 appeared **for sale** online（出現在網路上販售）。for sale 是「出售中」。for short 是「簡稱」；for sure 是「確定」；for real 是「真的」，放進句中都不合語意。
+> 5 It can be **tricky**（可能很難）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
++ pistachio = 開心果
++ crispy = 酥脆的
++ pastry = 麵皮
++ trend = 潮流
++ harvest = 收成
+= 2021 年，杜拜一家叫 Fix 的小巧克力公司做出了一款特別的巧克力棒。它裡面夾著開心果醬和酥脆的細麵皮，所以內餡是綠色的。2023 年，一位美食評論者發了一段自己吃這款巧克力的影片，觀看次數超過一億次。很快地，「杜拜巧克力」成為全球潮流，瑞士蓮等大型巧克力廠也推出了自己的版本。在家下廚的人也依照在網站上找到的食譜，試著烤酥脆的麵皮，自己做巧克力。由於需求大增，開心果的價格在短短一年內從每磅 7.65 美元漲到 10.30 美元。2024 年美國收成不佳，讓情況更糟。在一些地方，這款巧克力很難買到，有貨可賣的商店也限制每位顧客只能買幾條。網路上也出現了販售中的假貨。要分辨真假可能很難，所以最好只向你信任的商店購買。
+
+## 刻著詩飛向木衛二
+It sounds like something from a [[science fiction|science fair|science lab|science class]] movie, but it is real. On October 14, 2024, NASA's Europa Clipper spacecraft left Earth on a Falcon Heavy rocket. Its long journey to Jupiter's moon Europa will take nearly six years. Scientists hope it will help them [[understand|undertake|undergo|underpay]] whether the ocean under Europa's icy surface could support life. The spacecraft carries more than science tools. It also carries a poem called "In Praise of Mystery," written by Ada Limon, who was the U.S. Poet Laureate at that time. The poem is engraved on a metal plate in her own handwriting. People could also add their names to the mission [[through|across|along|toward]] a NASA [[website|wardrobe|warehouse|windmill]]. More than 2.6 million people from around the world signed up, and their names were put on a tiny microchip that travels with the poem. Building a spacecraft like this takes great [[skill|spill|still|shell]], and thousands of people worked on it for years.
+> 1 a **science fiction** movie（一部科幻電影）。science fiction 是「科幻作品」。science fair 是「科展」；science lab 是「科學實驗室」；science class 是「自然課」，放進句中都不合語意。
+> 2 help them **understand**（幫助他們了解）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 3 **through** a NASA website（透過 NASA 的網站）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
+> 4 a NASA **website**（NASA 的網站）。website 是「網站」。wardrobe 是「衣櫃」；warehouse 是「倉庫」；windmill 是「風車」，放進句中都不合語意。
+> 5 takes great **skill**（需要高超的技術）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
++ spacecraft = 太空船
++ journey = 旅程
++ surface = 表面
++ engraved = 刻上
++ microchip = 微晶片
+= 這聽起來像科幻電影裡的情節，但它是真的。2024 年 10 月 14 日，NASA 的歐羅巴快艇太空船搭乘獵鷹重型火箭離開地球。它前往木星衛星歐羅巴（木衛二）的漫長旅程將花上將近六年。科學家希望它能幫助他們了解，歐羅巴冰冷表面下的海洋是否可能支持生命。這艘太空船載的不只是科學儀器，還載著一首名為〈讚美神祕〉的詩，作者是當時的美國桂冠詩人艾達‧利蒙。這首詩以她的親筆字跡刻在一塊金屬板上。人們也可以透過 NASA 的網站把自己的名字加入這項任務。全世界超過 260 萬人報名，他們的名字被放進一個小小的微晶片，和詩一起旅行。建造這樣一艘太空船需要高超的技術，數千人為它工作了好幾年。
+
+## 午餐時間也不能用手機
+A UNESCO report in 2026 found that 114 countries now restrict the use of phones in schools. Many teachers support these rules because phones are a big distraction in class. In some schools, students put their phones in lockers in the morning and get them back after class. Other schools ban phones altogether, even during [[lunchtime|lifetime|overtime|wartime]]. At first, some students missed their favorite games and videos. But many now say that they enjoy talking to friends during breaks. During breaks, students can also [[swap|snap|slap|soap]] books and comics with friends instead of scrolling through social media. UNESCO says that banning phones is not enough. Schools should also teach students the [[skills|skulls|skirts|skis]] they need to use technology wisely. For example, students should learn how to tell whether a [[website|webcam|weekday|wetland]] is trustworthy. This can be [[tricky|tasty|thirsty|tidy]], because fake news often looks real. Parents can help, too, by setting phone rules at home.
+> 1 even during **lunchtime**（甚至在午餐時間）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 2 **swap** books and comics（交換書和漫畫）。swap 是「交換」。snap 是「折斷」；slap 是「打耳光」；soap 是「肥皂」，放進句中都不合語意。
+> 3 the **skills** they need（他們需要的技能）。skills 是「技能」。skulls 是「頭骨」；skirts 是「裙子」；skis 是「滑雪板」，放進句中都不合語意。
+> 4 whether a **website** is trustworthy（一個網站是否可信）。website 是「網站」。webcam 是「網路攝影機」；weekday 是「平日」；wetland 是「濕地」，放進句中都不合語意。
+> 5 This can be **tricky**（這可能很難）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
++ restrict = 限制
++ distraction = 使人分心的事物
++ lockers = 置物櫃
++ comics = 漫畫
++ trustworthy = 值得信賴的
+= 2026 年一份聯合國教科文組織的報告發現，現在有 114 個國家限制在學校使用手機。很多老師支持這些規定，因為手機在課堂上很讓人分心。在一些學校，學生早上把手機放進置物櫃，下課後再拿回來。其他學校則完全禁止手機，甚至在午餐時間也不行。一開始，有些學生很想念他們最愛的遊戲和影片。但現在很多人說，他們喜歡在下課時間和朋友聊天。下課時，學生也可以和朋友交換書和漫畫，而不是滑社群媒體。教科文組織說，光是禁止手機還不夠。學校也應該教學生聰明使用科技所需要的技能。例如，學生應該學會判斷一個網站是否值得信賴。這可能很難，因為假新聞常常看起來像真的。父母也可以幫忙，在家裡訂下手機規定。
+
+## 公布欄上的換書活動
+Last month, our school library put up a big notice on the bulletin board: "Book Swap Day! Bring a book, take a book." The idea was simple. Students could [[swap|swim|sweep|swing]] the books they had already read for new ones. It was a great way to [[get rid of|get hold of|catch sight of|make fun of]] old books that were just sitting on our shelves at home. I brought three comic books and a [[science fiction|science fair|science lab|science class]] novel about robots on Mars. The swap took place in the library at [[lunchtime|lifetime|overtime|wartime]], so many students came after eating. Some students even brought books from when they were in the first [[grade|grace|grape|grain]]. In the end, I took home two mystery novels and a book about drawing. The librarian said that more than 300 books changed hands that day. Next time, I will bring even more!
+> 1 **swap** the books（交換書）。swap 是「交換」。swim 是「游泳」；sweep 是「掃」；swing 是「搖擺」，放進句中都不合語意。
+> 2 **get rid of** old books（處理掉舊書）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 3 a **science fiction** novel（一本科幻小說）。science fiction 是「科幻作品」。science fair 是「科展」；science lab 是「科學實驗室」；science class 是「自然課」，放進句中都不合語意。
+> 4 at **lunchtime**（在午餐時間）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 5 in the first **grade**（在一年級）。grade 是「年級；成績」。grace 是「優雅」；grape 是「葡萄」；grain 是「穀粒」，放進句中都不合語意。
++ notice = 公告
++ bulletin board = 公布欄
++ comic books = 漫畫書
++ mystery = 推理
++ librarian = 圖書館員
+= 上個月，學校圖書館在公布欄貼了一張大公告：「換書日！帶一本書，換一本書。」這個點子很簡單：學生可以用已經讀過的書交換新書。這是處理掉家裡書架上那些放著不動的舊書的好方法。我帶了三本漫畫書和一本關於火星上機器人的科幻小說。換書活動在午餐時間於圖書館舉行，所以很多學生吃完飯就來了。有些學生甚至帶來他們一年級時看的書。最後，我帶回家兩本推理小說和一本關於畫畫的書。圖書館員說，那天有超過 300 本書換了主人。下次，我要帶更多書來！
+
+## 義賣會上的手工餅乾
+Every December, our school holds a charity sale. Each class sells something, and the money goes to children's hospitals. This year, my class decided to [[bake|bark|bathe|blame]] cookies. None of us had much experience, so our home economics teacher offered to [[assist|adjust|admit|accuse]] us. She showed us how to measure flour and sugar carefully. "Baking is like science," she said. "If you change one thing, the result changes too." The first batch came out burned, and the second batch was too hard. Getting the temperature right was [[tricky|salty|silky|stormy]]! Finally, the third batch was perfect. On the day of the sale, we put up a sign that said "Cookies [[for sale|for short|for sure|for real]]: 20 dollars a bag." By the end of [[lunchtime|lifetime|overtime|wartime]], we had sold all 150 bags. We raised 3,000 dollars, and our teacher said she was proud of us.
+> 1 **bake** cookies（烤餅乾）。bake 是「烘烤」。bark 是「吠叫」；bathe 是「洗澡」；blame 是「責怪」，放進句中都不合語意。
+> 2 **assist** us（協助我們）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
+> 3 was **tricky**（很棘手）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 Cookies **for sale**（餅乾出售中）。for sale 是「出售中」。for short 是「簡稱」；for sure 是「確定」；for real 是「真的」，放進句中都不合語意。
+> 5 By the end of **lunchtime**（到午餐時間結束時）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
++ charity = 慈善
++ home economics = 家政
++ measure = 量
++ batch = 一批
++ raised = 募得
+= 每年十二月，我們學校都會舉辦義賣會。每個班級賣一樣東西，所得捐給兒童醫院。今年，我們班決定烤餅乾。我們都沒什麼經驗，所以家政老師主動說要協助我們。她教我們如何仔細量麵粉和糖。「烘焙就像科學，」她說，「只要改變一樣東西，結果也會跟著改變。」第一批烤焦了，第二批又太硬。要把溫度調對真的很棘手！最後，第三批終於完美了。義賣當天，我們掛上一個牌子，寫著「餅乾出售中：一袋 20 元」。到午餐時間結束時，我們已經賣光了全部 150 袋。我們募到了 3,000 元，老師說她以我們為榮。
+
+## 難搞的文法小考
+Our English teacher gives us a [[grammar|granary|grocery|gravity]] quiz every Friday. This week, the quiz was about the present perfect tense, and it was really [[tricky|tasty|thirsty|tidy]]. I could never remember when to use "for" and when to use "since." I got a bad [[grade|grace|grape|grain]], only 65 points, and I felt terrible. After class, I asked my teacher for help. She was very patient. She drew a timeline on the board and explained it again with many examples. "Since" is for a point in time, like "since 2020," and "for" is for a length of time, like "for three years." Suddenly, I began to [[understand|undertake|undergo|underpay]] the difference. She also told me about a [[website|webcam|weekday|wetland]] with free practice games. I played the games every night for a week. The next Friday, I got 95 points on the quiz! Now I know that asking for help is not something to be ashamed of.
+> 1 a **grammar** quiz（文法小考）。grammar 是「文法」。granary 是「穀倉」；grocery 是「食品雜貨（店）」；gravity 是「重力」，放進句中都不合語意。
+> 2 really **tricky**（真的很難搞）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 3 a bad **grade**（很差的成績）。grade 是「年級；成績」。grace 是「優雅」；grape 是「葡萄」；grain 是「穀粒」，放進句中都不合語意。
+> 4 began to **understand**（開始了解）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 a **website** with free practice games（一個有免費練習遊戲的網站）。website 是「網站」。webcam 是「網路攝影機」；weekday 是「平日」；wetland 是「濕地」，放進句中都不合語意。
++ quiz = 小考
++ present perfect tense = 現在完成式
++ patient = 有耐心的
++ timeline = 時間軸
++ ashamed = 羞愧的
+= 我們的英文老師每個星期五都會考文法小考。這週考的是現在完成式，真的很難搞。我老是記不得什麼時候用「for」、什麼時候用「since」。我考得很差，只有 65 分，心情糟透了。下課後，我去找老師幫忙。她非常有耐心，在黑板上畫了一條時間軸，舉了很多例子再解釋一次。「since」用在一個時間點，例如「since 2020」；「for」用在一段時間，例如「for three years」。突然間，我開始了解兩者的差別了。她也告訴我一個有免費練習遊戲的網站。我連續一週每天晚上都玩那些遊戲。下個星期五，我小考考了 95 分！現在我知道，開口求助並不是什麼丟臉的事。
+
+## 午餐時間的科幻讀書會
+I love reading [[science fiction|fire drill|first aid|fast food]], especially stories about time travel and space. Last semester, I started a book club with three friends who like the same kind of books. We meet in an empty classroom every Wednesday at [[lunchtime|lifetime|overtime|wartime]]. Each month, we choose one book to read together. Some of the books are long, and the science in them can be [[tricky|salty|silky|stormy]]. When someone does not [[understand|underfeed|undercook|underpay]] a part of the story, we explain it to each other. We also [[swap|swim|sweep|swing]] our own books, so each of us can read more without spending money. Our club has grown to twelve members now. Last week, our English teacher saw us and said she would like to join us next time. I think reading together makes books even more fun.
+> 1 reading **science fiction**（讀科幻小說）。science fiction 是「科幻作品」。fire drill 是「消防演習」；first aid 是「急救」；fast food 是「速食」，放進句中都不合語意。
+> 2 at **lunchtime**（在午餐時間）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 3 can be **tricky**（可能很難懂）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 does not **understand**（不懂）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 **swap** our own books（交換我們自己的書）。swap 是「交換」。swim 是「游泳」；sweep 是「掃」；swing 是「搖擺」，放進句中都不合語意。
++ time travel = 時光旅行
++ semester = 學期
++ book club = 讀書會
++ empty = 空的
++ members = 成員
+= 我很愛讀科幻小說，尤其是關於時光旅行和太空的故事。上學期，我和三個喜歡同類型書的朋友成立了一個讀書會。我們每個星期三午餐時間在一間空教室聚會。每個月，我們會選一本書一起讀。有些書很長，裡面的科學也可能很難懂。有人看不懂故事的某個部分時，我們就互相解釋。我們也會交換自己的書，這樣每個人不用花錢就能讀更多。我們的讀書會現在已經有十二個成員了。上週，英文老師看到我們，說下次想加入。我覺得一起讀書讓書變得更有趣。
+
+## 幫班上做網站
+This semester, our computer teacher gave each class a project: build a class [[website|wardrobe|warehouse|windmill]]. At first, many of us thought it would be too hard. None of us had ever made a web page before. Our teacher showed us how to use a simple online tool, and a few students who knew more about computers offered to [[assist|adjust|admit|accuse]] the rest of us. We divided the work into small groups. One group took photos, another wrote stories about our class trips, and my group designed the layout. Choosing the right colors and fonts was more [[tricky|tasty|thirsty|tidy]] than I expected. We also learned how to share files [[through|beneath|beside|beyond]] the school's online system. After four weeks, our website was finished. Our parents can now see what we do at school, and we all learned a useful [[skill|spill|still|shell]].
+> 1 a class **website**（班級網站）。website 是「網站」。wardrobe 是「衣櫃」；warehouse 是「倉庫」；windmill 是「風車」，放進句中都不合語意。
+> 2 **assist** the rest of us（協助我們其他人）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
+> 3 more **tricky** than I expected（比我預期的更難搞）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 4 **through** the school's online system（透過學校的線上系統）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 5 a useful **skill**（一項有用的技能）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
++ semester = 學期
++ project = 專題
++ divided = 分配
++ layout = 版面
++ fonts = 字型
+= 這學期，電腦老師給每個班一個專題：建立班級網站。一開始，我們很多人覺得這太難了，因為我們都沒做過網頁。老師教我們用一個簡單的線上工具，幾個比較懂電腦的同學也主動說要協助我們其他人。我們把工作分成幾個小組：一組拍照，另一組寫我們班校外教學的故事，我這組負責設計版面。挑選合適的顏色和字型比我預期的更難搞。我們也學會透過學校的線上系統分享檔案。四週後，我們的網站完成了。現在爸媽可以看到我們在學校做了什麼，我們也都學會了一項有用的技能。
+
+## 把舊腳踏車放上網賣
+I grew too tall for my old bike, so my parents told me to [[get rid of|get hold of|catch sight of|make fun of]] it. Instead of throwing it away, I decided to sell it. My older brother helped me post an ad on a secondhand shopping [[website|webcam|weekday|wetland]]. We took clear photos and wrote: "Blue bike [[for sale|for free|for fun|for good]], 1,500 dollars, good condition." Writing the ad was [[tricky|salty|silky|stormy]], because I had to be honest about the small scratches but also make the bike sound good. Within two days, three people sent me messages. One man asked whether the bike was still [[available|awkward|anxious|ashamed]]. He came to see it the next weekend with his daughter, who was in the third grade. She rode it around the park and loved it. He paid me 1,400 dollars. I was happy that my bike went to a new home, and I used the money to buy a new one.
+> 1 **get rid of** it（處理掉它）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 2 a secondhand shopping **website**（二手購物網站）。website 是「網站」。webcam 是「網路攝影機」；weekday 是「平日」；wetland 是「濕地」，放進句中都不合語意。
+> 3 Blue bike **for sale**, 1,500 dollars（藍色腳踏車出售，1,500 元）。for sale 是「出售中」。for free 是「免費」；for fun 是「為了好玩」；for good 是「永遠」，放進句中都不合語意。
+> 4 was **tricky**（很棘手）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 5 still **available**（還在）。available 是「可取得的」。awkward 是「尷尬的」；anxious 是「焦慮的」；ashamed 是「羞愧的」，放進句中都不合語意。
++ ad = 廣告
++ secondhand = 二手的
++ condition = 狀況
++ honest = 誠實的
++ scratches = 刮痕
+= 我長得太高，騎不了舊腳踏車了，所以爸媽要我把它處理掉。我沒有把它丟掉，而是決定賣掉它。哥哥幫我在一個二手購物網站上刊登廣告。我們拍了清楚的照片，寫上：「藍色腳踏車出售，1,500 元，狀況良好。」寫廣告很棘手，因為我得誠實說明小刮痕，又要讓腳踏車聽起來很不錯。兩天內就有三個人傳訊息給我。一位先生問腳踏車還在不在。下個週末，他帶著讀三年級的女兒來看。她在公園騎了一圈，非常喜歡。他付了我 1,400 元。我很高興我的腳踏車有了新家，我也用這筆錢買了一台新的。
+
+## 跟奶奶學做鳳梨酥
+My grandma is famous in our family for her pineapple cakes. Every Lunar New Year, she makes hundreds of them for our relatives. This year, I asked her to teach me how to [[bake|bend|blink|beg]] them. "It's not hard," she said, "but it takes patience." First, we cooked the pineapple filling for almost two hours. Then we made the pastry. The [[tricky|tasty|thirsty|tidy]] part was wrapping the filling inside the pastry without breaking it. My first few cakes looked terrible, and I wanted to give up. Grandma laughed and said her first ones looked even worse. She showed me how to use my palms instead of my fingers. Slowly, I began to [[understand|undertake|undergo|underpay]] how much pressure to use. By the end of the afternoon, my cakes looked almost as good as hers. Grandma said that baking is a [[skill|skull|skirt|ski]] that comes with practice. I learned more than just a recipe that day. I learned that some things are worth passing down [[through|beneath|beside|beyond]] the generations.
+> 1 **bake** them（烤它們）。bake 是「烘烤」。bend 是「彎曲」；blink 是「眨眼」；beg 是「乞求」，放進句中都不合語意。
+> 2 The **tricky** part（最難的部分）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 3 began to **understand**（開始了解）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 a **skill** that comes with practice（熟能生巧的技能）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
+> 5 **through** the generations（一代一代）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
++ pineapple = 鳳梨
++ patience = 耐心
++ filling = 內餡
++ pastry = 酥皮
++ palms = 手掌
+= 奶奶的鳳梨酥在我們家很有名。每年農曆新年，她都會做好幾百個送給親戚。今年，我請她教我怎麼烤鳳梨酥。「不難，」她說，「但需要耐心。」首先，我們把鳳梨內餡煮了將近兩個小時。接著我們做酥皮。最難的部分是把內餡包進酥皮裡又不讓它破掉。我最先做的幾個看起來很糟，我很想放棄。奶奶笑著說，她第一次做的更醜。她教我用手掌而不是手指。慢慢地，我開始了解要用多少力氣。到了傍晚，我做的鳳梨酥看起來幾乎和她的一樣好。奶奶說，烘焙是一項熟能生巧的技能。那天我學到的不只是一份食譜，我也學到有些東西值得一代一代傳下去。
+
+## 當學弟妹的小老師
+This year, our school started a program in which ninth graders help younger students with their homework. Twice a week at [[lunchtime|lifetime|overtime|wartime]], I go to a seventh-[[grade|glade|grave|grid]] classroom to help a boy named Kevin with English. At first, Kevin was very shy and did not say much. English [[grammar|hammer|summer|banner]] was hard for him, especially verb tenses. I tried to explain the rules, but he still looked confused. So I changed my way of teaching. Instead of only explaining rules, I helped him learn [[through|across|along|toward]] songs and short stories. Little by little, he began to [[understand|underfeed|undercook|underpay]]. Last week, he showed me his test. He got 85 points, his best score ever! Teaching Kevin has also helped me. I have learned to be patient, and I now know the grammar rules better than before.
+> 1 at **lunchtime**（在午餐時間）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 2 a seventh-**grade** classroom（七年級的教室）。grade 是「年級；成績」。glade 是「林間空地」；grave 是「墳墓」；grid 是「格子」，放進句中都不合語意。
+> 3 English **grammar**（英文文法）。grammar 是「文法」。hammer 是「鐵鎚」；summer 是「夏天」；banner 是「橫幅」，放進句中都不合語意。
+> 4 learn **through** songs（透過歌曲學習）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
+> 5 began to **understand**（開始懂了）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
++ program = 計畫
++ graders = 年級學生
++ verb tenses = 動詞時態
++ confused = 困惑的
++ patient = 有耐心的
+= 今年，我們學校開始一個計畫，讓九年級生幫學弟妹寫功課。每週兩次，我會在午餐時間到七年級的教室，教一個叫凱文的男生英文。一開始，凱文很害羞，話不多。英文文法對他來說很難，尤其是動詞時態。我試著解釋規則，但他看起來還是很困惑。所以我改變了教法。我不再只解釋規則，而是幫他透過歌曲和短篇故事學習。慢慢地，他開始懂了。上週，他給我看他的考卷。他考了 85 分，是他有史以來最好的成績！教凱文也幫助了我。我學會了要有耐心，現在我也比以前更懂文法規則了。
+
+## 畢業學長姐的制服交換
+Every June, our school's student council holds a uniform [[swap|snap|slap|soap]]. Students in the ninth [[grade|glade|grave|grid]] who are about to graduate bring their old school uniforms and sportswear. Younger students and their families can take them for free. Uniforms are expensive, and students grow quickly, so many families find this very helpful. It is also a good way to [[get rid of|get hold of|catch sight of|make fun of]] clothes that would otherwise end up in the trash. Before the event, volunteers wash the clothes and sort them by size. Information about which sizes are [[available|avoidable|adorable|admirable]] is posted on the school [[website|wardrobe|warehouse|windmill]] a week before the event. This year, more than 400 pieces of clothing were given away. My mom said the swap saved us at least 2,000 dollars, and it is good for the environment, too.
+> 1 a uniform **swap**（制服交換）。swap 是「交換」。snap 是「折斷」；slap 是「打耳光」；soap 是「肥皂」，放進句中都不合語意。
+> 2 in the ninth **grade**（九年級的）。grade 是「年級；成績」。glade 是「林間空地」；grave 是「墳墓」；grid 是「格子」，放進句中都不合語意。
+> 3 **get rid of** clothes（處理掉衣服）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 4 which sizes are **available**（有哪些尺寸）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
+> 5 the school **website**（學校網站）。website 是「網站」。wardrobe 是「衣櫃」；warehouse 是「倉庫」；windmill 是「風車」，放進句中都不合語意。
++ student council = 學生會
++ graduate = 畢業
++ sportswear = 運動服
++ volunteers = 志工
++ environment = 環境
+= 每年六月，我們學校的學生會都會舉辦制服交換活動。即將畢業的九年級生會帶來他們的舊制服和運動服，學弟妹和家人可以免費拿走。制服很貴，學生又長得很快，所以很多家庭覺得這很有幫助。這也是處理掉原本會被丟進垃圾桶的衣服的好方法。活動前，志工會把衣服洗好，按尺寸分類。有哪些尺寸，會在活動前一週公布在學校網站上。今年，總共送出了超過 400 件衣服。媽媽說這個交換活動至少幫我們省了 2,000 元，而且對環境也很好。
+
+## 搬家前的大清理
+Next month, my family is moving to a smaller apartment in Taichung. My parents said we have to [[get rid of|get hold of|catch sight of|make fun of]] at least half of our things before we move. At first, I did not want to give away anything. But when I looked through my closet, I found clothes I had not worn in years and toys from when I was in the second [[grade|grace|grape|grain]]. We sorted everything into three boxes: keep, give away, and sell. My dad put some furniture [[for sale|for short|for sure|for real]] on a secondhand [[website|webcam|weekday|wetland]], and most of it sold within a week. I gave my old toys to my little cousins, and I [[swapped|snapped|slapped|soaped]] some of my books with a friend who was also moving. It was hard to say goodbye to some things, but I felt lighter afterward. Now I understand that we do not need so many things to be happy.
+> 1 **get rid of** half of our things（處理掉一半的東西）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 2 in the second **grade**（在二年級時）。grade 是「年級；成績」。grace 是「優雅」；grape 是「葡萄」；grain 是「穀粒」，放進句中都不合語意。
+> 3 put some furniture **for sale**（把一些家具拿出來賣）。for sale 是「出售中」。for short 是「簡稱」；for sure 是「確定」；for real 是「真的」，放進句中都不合語意。
+> 4 a secondhand **website**（二手網站）。website 是「網站」。webcam 是「網路攝影機」；weekday 是「平日」；wetland 是「濕地」，放進句中都不合語意。
+> 5 **swapped** some of my books（交換了一些書）。swapped 是「交換」。snapped 是「折斷」；slapped 是「打耳光」；soaped 是「抹肥皂」，放進句中都不合語意。
++ apartment = 公寓
++ closet = 衣櫥
++ sorted = 分類
++ furniture = 家具
++ afterward = 之後
+= 下個月，我們家要搬到台中一間比較小的公寓。爸媽說，搬家前我們至少要處理掉一半的東西。一開始，我什麼都不想送人。但當我翻看衣櫥時，發現好幾年沒穿的衣服，還有二年級時的玩具。我們把所有東西分成三箱：留下、送人和賣掉。爸爸把一些家具放到二手網站上賣，大部分在一週內就賣掉了。我把舊玩具送給年紀小的表弟妹，也和一個同樣要搬家的朋友交換了一些書。和某些東西說再見很難，但之後我覺得輕鬆多了。現在我明白，我們不需要那麼多東西也能快樂。
+
+## 和外國筆友視訊
+Last year, my English teacher introduced our class to a pen pal program. I was matched with a girl named Emma from Canada. We write to each other [[through|beneath|beside|beyond]] a safe [[website|wardrobe|warehouse|windmill]] that our schools chose. At first, writing in English was [[tricky|salty|silky|stormy]] for me. I worried about making [[grammar|granary|grocery|gravity]] mistakes, so I checked every sentence many times. Emma told me not to worry. "I can [[understand|undertake|undergo|underpay]] you perfectly," she wrote. She told me about ice hockey and maple syrup, and I told her about night markets and bubble tea. Last month, we had our first video call. I was nervous, but we laughed a lot. My English has improved a lot, and now I have a real friend on the other side of the world.
+> 1 **through** a safe website（透過一個安全的網站）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 2 a safe **website**（一個安全的網站）。website 是「網站」。wardrobe 是「衣櫃」；warehouse 是「倉庫」；windmill 是「風車」，放進句中都不合語意。
+> 3 was **tricky** for me（對我來說很難）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 **grammar** mistakes（文法錯誤）。grammar 是「文法」。granary 是「穀倉」；grocery 是「食品雜貨（店）」；gravity 是「重力」，放進句中都不合語意。
+> 5 I can **understand** you（我看得懂你寫的）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
++ pen pal = 筆友
++ matched = 配對
++ ice hockey = 冰上曲棍球
++ maple syrup = 楓糖漿
++ improved = 進步
+= 去年，英文老師介紹我們班參加一個筆友計畫。我和一個來自加拿大、名叫艾瑪的女生配成一對。我們透過兩校選定的一個安全網站互相寫信。一開始，用英文寫信對我來說很難。我擔心會犯文法錯誤，所以每個句子都檢查很多次。艾瑪叫我別擔心。「我完全看得懂你寫的。」她寫道。她跟我介紹冰上曲棍球和楓糖漿，我跟她介紹夜市和珍珠奶茶。上個月，我們第一次視訊通話。我很緊張，但我們笑得很開心。我的英文進步了很多，現在我在地球另一端有了一個真正的朋友。
+
+## 自己寫一款太空遊戲
+Ever since I watched my first [[science fiction|science fair|science lab|science class]] movie, I have dreamed of exploring space. Last summer, I decided to make my own space game. I signed up for a free online coding class [[through|across|along|toward]] the city library. The class taught me the basic [[skills|skulls|skirts|skis]] I needed, like how to make a spaceship move and how to count points. Some parts were [[tricky|tasty|thirsty|tidy]]. For example, it took me three days to make the asteroids fly in random directions. When I got stuck, I watched videos or asked questions on a coding [[website|webcam|weekday|wetland]] for students. After two months, my game was finished. Players fly a spaceship and try to collect stars without hitting the asteroids. My little sister has played it more than 50 times! Now I want to learn more so I can make an even better game.
+> 1 a **science fiction** movie（一部科幻電影）。science fiction 是「科幻作品」。science fair 是「科展」；science lab 是「科學實驗室」；science class 是「自然課」，放進句中都不合語意。
+> 2 **through** the city library（透過市立圖書館）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
+> 3 the basic **skills**（基本技能）。skills 是「技能」。skulls 是「頭骨」；skirts 是「裙子」；skis 是「滑雪板」，放進句中都不合語意。
+> 4 Some parts were **tricky**（有些部分很難搞）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 5 a coding **website** for students（給學生的程式設計網站）。website 是「網站」。webcam 是「網路攝影機」；weekday 是「平日」；wetland 是「濕地」，放進句中都不合語意。
++ exploring = 探索
++ coding = 寫程式
++ spaceship = 太空船
++ asteroids = 小行星
++ random = 隨機的
+= 自從看了我的第一部科幻電影，我就夢想著探索太空。去年夏天，我決定做一款自己的太空遊戲。我透過市立圖書館報名了一堂免費的線上程式課。這堂課教我需要的基本技能，像是怎麼讓太空船移動、怎麼計分。有些部分很難搞，例如，我花了三天才讓小行星朝隨機的方向飛。卡關時，我就看影片，或在一個給學生的程式設計網站上發問。兩個月後，我的遊戲完成了。玩家駕駛太空船，要在不撞到小行星的情況下收集星星。我妹妹已經玩了超過 50 次！現在我想學更多，這樣就能做出更棒的遊戲。
+
+## 午餐時間的圖書館小志工
+Since seventh [[grade|glade|grave|grid]], I have volunteered at our school library during [[lunchtime|lifetime|overtime|wartime]]. My job is to [[assist|adjust|admit|accuse]] the librarian, Ms. Lin. I put returned books back on the shelves, help students check out books, and sometimes help younger students find what they need. Many students ask me whether a certain book is [[available|awkward|anxious|ashamed]]. I can check the library system on the computer and tell them in a few seconds. Some questions are harder. Once, a student asked me for "a book about a boy who lives with wolves," but he did not know the title. It took me a while, but I finally found The Jungle Book. Working in the library has taught me many [[skills|spills|stills|shells]], such as how to organize things and how to talk politely to people. Best of all, I get to read new books before anyone else!
+> 1 Since seventh **grade**（從七年級起）。grade 是「年級；成績」。glade 是「林間空地」；grave 是「墳墓」；grid 是「格子」，放進句中都不合語意。
+> 2 during **lunchtime**（在午餐時間）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 3 **assist** the librarian（協助圖書館員）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
+> 4 whether a certain book is **available**（某本書能不能借）。available 是「可取得的」。awkward 是「尷尬的」；anxious 是「焦慮的」；ashamed 是「羞愧的」，放進句中都不合語意。
+> 5 many **skills**（許多技能）。skills 是「技能」。spills 是「溢出」；stills 是「劇照」；shells 是「貝殼」，放進句中都不合語意。
++ volunteered = 當志工
++ librarian = 圖書館員
++ check out = 借出
++ organize = 整理
++ politely = 有禮貌地
+= 從七年級起，我就在午餐時間到學校圖書館當志工。我的工作是協助圖書館員林老師。我把還回來的書放回書架、幫同學借書，有時也幫學弟妹找他們需要的書。很多同學會問我某本書能不能借。我可以在電腦上查圖書館系統，幾秒鐘就能告訴他們。有些問題比較難。有一次，一個學生要找「一本關於和狼一起生活的男孩的書」，但他不知道書名。我花了一段時間，終於找到了《叢林奇譚》。在圖書館工作教會我許多技能，例如怎麼整理東西、怎麼有禮貌地和別人說話。最棒的是，我可以比別人先讀到新書！
+
+## 為媽媽烤生日蛋糕
+Last Sunday was my mom's birthday, and my sister and I wanted to surprise her. We decided to [[bake|bark|bathe|blame]] a chocolate cake by ourselves. We found a recipe on a cooking [[website|wardrobe|warehouse|windmill]] that said it was "easy for beginners." It was not! The [[tricky|salty|silky|stormy]] part was mixing the batter. If you mix it too much, the cake becomes hard. Our first cake did not rise at all, so we had to try again. Luckily, all the ingredients we needed were still [[available|avoidable|adorable|admirable]] at the supermarket near our home, so my sister ran out to buy more eggs and flour. The second cake was much better. We decorated it with strawberries and wrote "Happy Birthday, Mom" on top. When my mom came home and saw the cake, she was so happy that she almost cried. Now I [[understand|undertake|undergo|underpay]] why she always says that food made with love tastes the best.
+> 1 **bake** a chocolate cake（烤巧克力蛋糕）。bake 是「烘烤」。bark 是「吠叫」；bathe 是「洗澡」；blame 是「責怪」，放進句中都不合語意。
+> 2 a cooking **website**（烹飪網站）。website 是「網站」。wardrobe 是「衣櫃」；warehouse 是「倉庫」；windmill 是「風車」，放進句中都不合語意。
+> 3 The **tricky** part（最難的部分）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 still **available**（還買得到）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
+> 5 Now I **understand**（現在我懂了）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
++ recipe = 食譜
++ beginners = 初學者
++ batter = 麵糊
++ ingredients = 材料
++ decorated = 裝飾
+= 上星期天是媽媽的生日，姊姊和我想給她一個驚喜。我們決定自己烤一個巧克力蛋糕。我們在一個烹飪網站上找到一份食譜，上面寫著「初學者也很容易」。根本不是！最難的部分是攪拌麵糊，攪太久蛋糕就會變硬。我們的第一個蛋糕完全沒有膨起來，只好再試一次。幸好，我們需要的材料在家附近的超市都還買得到，所以姊姊跑出去買更多蛋和麵粉。第二個蛋糕好多了。我們用草莓裝飾，並在上面寫「媽媽生日快樂」。媽媽回家看到蛋糕時，高興得差點哭出來。現在我懂了，為什麼她總是說用愛做的食物最好吃。
+
+## 寄居蟹排隊換殼
+Hermit crabs have soft bodies, so they live inside empty seashells for protection. But as a hermit crab grows, its shell becomes too small. It must find a bigger one and [[get rid of|get hold of|catch sight of|make fun of]] the old one. This is [[tricky|tasty|thirsty|tidy]], because good empty shells are not always [[available|awkward|anxious|ashamed]] on the beach. Scientists have discovered something amazing. When a hermit crab finds a shell that is too big for it, it sometimes waits nearby. Other crabs gather and line up from the biggest to the smallest. When a large crab moves into the new shell, the next crab moves into its old shell, and so on down the line. In this way, many crabs can [[swap|swim|sweep|swing]] shells at the same time. It helps scientists [[understand|underfeed|undercook|underpay]] how animals can work together, even without planning it.
+> 1 **get rid of** the old one（擺脫舊的殼）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 2 This is **tricky**（這很棘手）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 3 not always **available**（不一定找得到）。available 是「可取得的」。awkward 是「尷尬的」；anxious 是「焦慮的」；ashamed 是「羞愧的」，放進句中都不合語意。
+> 4 **swap** shells（交換殼）。swap 是「交換」。swim 是「游泳」；sweep 是「掃」；swing 是「搖擺」，放進句中都不合語意。
+> 5 **understand** how animals can work together（了解動物如何合作）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
++ hermit crabs = 寄居蟹
++ seashells = 貝殼
++ protection = 保護
++ discovered = 發現
++ gather = 聚集
+= 寄居蟹的身體很軟，所以住在空的貝殼裡保護自己。但寄居蟹長大後，殼就變得太小了。牠必須找一個更大的殼，擺脫舊的殼。這很棘手，因為海灘上不一定找得到好的空殼。科學家發現了一件很神奇的事。當寄居蟹找到一個對牠來說太大的殼時，有時會在附近等待。其他寄居蟹聚集過來，從大到小排成一列。當一隻大寄居蟹搬進新殼後，下一隻就搬進牠的舊殼，就這樣一路換下去。這樣一來，很多寄居蟹就能同時交換殼。這幫助科學家了解，動物即使沒有事先計畫，也能互相合作。
+
+## 山雀也懂文法
+We often think that only humans use [[grammar|hammer|summer|banner]], the rules that tell us how to put words in the right order. But a Japanese scientist named Toshitaka Suzuki found that a small bird called the Japanese tit may use it too. These birds make different calls for different meanings. One call means "watch out," and another means "come here." When they put the two calls together in the usual order, other birds look around and then fly closer. But when Suzuki played the calls in the reverse order [[through|beneath|beside|beyond]] a speaker, the birds did not react the same way. This suggests that the birds [[understand|undertake|undergo|underpay]] that the order of calls matters. Studying animal language is [[tricky|salty|silky|stormy]], because scientists cannot ask the animals what they mean. Still, Suzuki's work shows that the [[skill|skull|skirt|ski]] of combining sounds into meaningful messages may not belong to humans alone.
+> 1 only humans use **grammar**（只有人類會用文法）。grammar 是「文法」。hammer 是「鐵鎚」；summer 是「夏天」；banner 是「橫幅」，放進句中都不合語意。
+> 2 **through** a speaker（透過喇叭）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 3 the birds **understand**（鳥懂得）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 is **tricky**（很棘手）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 5 the **skill** of combining sounds（組合聲音的能力）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
++ Japanese tit = 日本山雀
++ calls = 叫聲
++ reverse = 相反的
++ react = 反應
++ combining = 組合
+= 我們常以為只有人類會用文法，也就是告訴我們如何把字按正確順序排列的規則。但一位名叫鈴木俊貴的日本科學家發現，一種叫日本山雀的小鳥可能也會用。這些鳥會用不同的叫聲表達不同的意思：一種叫聲的意思是「小心」，另一種是「過來」。當牠們按照平常的順序把兩種叫聲接在一起時，其他鳥會先四處張望，然後飛近。但當鈴木透過喇叭以相反的順序播放叫聲時，鳥兒就沒有同樣的反應。這顯示鳥懂得叫聲的順序很重要。研究動物語言很棘手，因為科學家無法問動物牠們是什麼意思。即使如此，鈴木的研究顯示，把聲音組合成有意義訊息的能力，可能不是人類獨有的。
+
+## 麵包為什麼會膨脹
+Have you ever wondered why bread gets soft and big when you [[bake|bend|blink|beg]] it? The secret is a tiny living thing called yeast. Yeast is a kind of fungus. When it is mixed with flour, water, and a little sugar, it starts to eat the sugar. As it eats, it produces a gas called carbon dioxide. The gas forms small bubbles in the dough, and the dough slowly rises. When the bread goes into the hot oven, the bubbles get bigger, and the heat makes the bread firm. That is why bread is full of tiny holes. Making good bread can be [[tricky|tasty|thirsty|tidy]]. If the water is too hot, it kills the yeast. If the room is too cold, the dough rises very slowly. Bakers need a lot of [[skill|spill|still|shell]] and patience. Today, fresh yeast is [[available|avoidable|adorable|admirable]] in most supermarkets, so you can try it at home. Once you [[understand|underfeed|undercook|underpay]] the science, baking becomes even more fun.
+> 1 when you **bake** it（當你烤它時）。bake 是「烘烤」。bend 是「彎曲」；blink 是「眨眼」；beg 是「乞求」，放進句中都不合語意。
+> 2 can be **tricky**（可能很難）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 3 a lot of **skill**（很多技巧）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
+> 4 is **available**（買得到）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
+> 5 Once you **understand** the science（一旦你了解其中的科學）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
++ yeast = 酵母
++ fungus = 真菌
++ carbon dioxide = 二氧化碳
++ dough = 麵團
++ firm = 結實的
+= 你有沒有想過，為什麼麵包烤了之後會變得又軟又大？祕密就在一種叫酵母的微小生物。酵母是一種真菌。它和麵粉、水和一點糖混在一起時，就會開始吃糖。它一邊吃，一邊產生一種叫二氧化碳的氣體。氣體在麵團裡形成小泡泡，麵團就慢慢膨脹。麵包放進熱烤箱後，泡泡變得更大，熱度則讓麵包變得結實。這就是為什麼麵包裡充滿小洞。要做出好麵包可能很難：水太熱會殺死酵母，房間太冷麵團就發得很慢。麵包師傅需要很多技巧和耐心。現在大部分超市都買得到新鮮酵母，所以你可以在家試試看。一旦你了解其中的科學，烘焙就會變得更有趣。
+
+## 章魚的逃脫本領
+Octopuses are some of the smartest animals in the ocean. They have no bones, so they can squeeze [[through|across|along|toward]] holes as small as a coin. In aquariums, some octopuses have escaped from their tanks at night and crawled to other tanks to eat fish. Octopuses also have amazing [[skills|skulls|skirts|skis]]. They can open jars to get food inside, and some can change the color and texture of their skin in less than a second to hide from enemies. Scientists say studying octopuses is [[tricky|salty|silky|stormy]], because their brains are very different from ours. Most of their neurons are in their eight arms, not in their heads. Each arm can taste and touch things on its own. Scientists are still trying to [[understand|undertake|undergo|underpay]] how an octopus thinks. Some even say octopuses are so strange that they seem like aliens from a [[science fiction|fire drill|first aid|fast food]] story.
+> 1 squeeze **through** holes（從洞鑽過去）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
+> 2 amazing **skills**（驚人的本領）。skills 是「技能」。skulls 是「頭骨」；skirts 是「裙子」；skis 是「滑雪板」，放進句中都不合語意。
+> 3 is **tricky**（很棘手）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 trying to **understand**（試著了解）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 a **science fiction** story（一個科幻故事）。science fiction 是「科幻作品」。fire drill 是「消防演習」；first aid 是「急救」；fast food 是「速食」，放進句中都不合語意。
++ octopuses = 章魚
++ squeeze = 擠
++ aquariums = 水族館
++ texture = 質地
++ neurons = 神經元
+= 章魚是海洋裡最聰明的動物之一。牠們沒有骨頭，所以能從像硬幣一樣小的洞鑽過去。在水族館裡，有些章魚曾在夜裡逃出水族箱，爬到別的水族箱吃魚。章魚也有驚人的本領。牠們會打開罐子吃裡面的食物，有些還能在不到一秒內改變皮膚的顏色和質地，躲避敵人。科學家說，研究章魚很棘手，因為牠們的大腦和我們的非常不同。牠們大部分的神經元在八隻腕足裡，而不是在頭部。每隻腕足都能自己嚐味道、觸摸東西。科學家仍在試著了解章魚是怎麼思考的。有些人甚至說，章魚奇特到好像是科幻故事裡的外星人。
+
+## 用陽光烤餅乾
+Did you know that you can [[bake|bark|bathe|blame]] cookies without electricity or gas? All you need is a solar oven. A simple solar oven can be made from a pizza box, aluminum foil, and plastic wrap. The foil reflects sunlight into the box, and the plastic wrap lets sunlight come [[through|beneath|beside|beyond]] but keeps the heat inside. On a sunny day, the inside of the box can get hot enough to melt cheese and cook simple foods. Making one is a fun science project for students in any [[grade|grace|grape|grain]]. It helps them [[understand|underfeed|undercook|underpay]] how the sun's energy can be turned into heat. Solar ovens are also useful in the real world. In some places where fuel is not [[available|awkward|anxious|ashamed]] or is very expensive, families use larger solar ovens to cook rice and boil water. This saves money and keeps the air cleaner.
+> 1 **bake** cookies（烤餅乾）。bake 是「烘烤」。bark 是「吠叫」；bathe 是「洗澡」；blame 是「責怪」，放進句中都不合語意。
+> 2 lets sunlight come **through**（讓陽光透進來）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 3 students in any **grade**（任何年級的學生）。grade 是「年級；成績」。grace 是「優雅」；grape 是「葡萄」；grain 是「穀粒」，放進句中都不合語意。
+> 4 helps them **understand**（幫助他們了解）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 fuel is not **available**（取不到燃料）。available 是「可取得的」。awkward 是「尷尬的」；anxious 是「焦慮的」；ashamed 是「羞愧的」，放進句中都不合語意。
++ electricity = 電力
++ solar oven = 太陽能烤箱
++ aluminum foil = 鋁箔紙
++ reflects = 反射
++ fuel = 燃料
+= 你知道不用電或瓦斯也能烤餅乾嗎？你只需要一個太陽能烤箱。用披薩盒、鋁箔紙和保鮮膜就能做出一個簡單的太陽能烤箱。鋁箔紙把陽光反射進盒子裡，保鮮膜讓陽光透進來，又能把熱留在裡面。晴天時，盒子裡面可以熱到融化起司、煮簡單的食物。做太陽能烤箱對任何年級的學生來說都是有趣的科學專題，能幫助他們了解太陽的能量如何轉換成熱。太陽能烤箱在現實生活中也很有用。在一些取不到燃料或燃料很貴的地方，家庭會用比較大的太陽能烤箱煮飯和燒開水。這樣能省錢，也讓空氣更乾淨。
+
+## 會用工具解謎的烏鴉
+Crows are among the smartest birds in the world. Scientists have tested them with many [[tricky|tasty|thirsty|tidy]] puzzles. In one famous experiment, a piece of food was floating in a tall, narrow tube of water. The water level was too low for the crow to reach the food. Some crows dropped stones into the tube to raise the water level until the food came close enough to grab. Scientists say that in this test, some crows did about as well as young children in the first [[grade|glade|grave|grid]]. New Caledonian crows have another special [[skill|spill|still|shell]]. They make hooks out of sticks to pull insects out of holes in trees. Young crows learn this by watching their parents. Crows can even recognize human faces and remember people who have treated them badly. Scientists hope that studying crows will help them [[understand|undertake|undergo|underpay]] how intelligence develops [[through|across|along|toward]] learning.
+> 1 **tricky** puzzles（棘手的謎題）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 2 in the first **grade**（一年級的）。grade 是「年級；成績」。glade 是「林間空地」；grave 是「墳墓」；grid 是「格子」，放進句中都不合語意。
+> 3 another special **skill**（另一項特殊技能）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
+> 4 help them **understand**（幫助他們了解）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 **through** learning（透過學習）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
++ experiment = 實驗
++ floating = 漂浮
++ narrow = 窄的
++ recognize = 認出
++ intelligence = 智力
+= 烏鴉是世界上最聰明的鳥類之一。科學家用許多棘手的謎題測試牠們。在一個有名的實驗裡，一塊食物漂浮在一根又高又窄、裝了水的管子裡。水位太低，烏鴉搆不到食物。有些烏鴉把石頭丟進管子，讓水位升高，直到食物靠近到可以叼到。科學家說，在這項測試中，有些烏鴉的表現和一年級的小孩差不多。新喀里多尼亞烏鴉還有另一項特殊技能：牠們會把樹枝做成鉤子，把蟲從樹洞裡勾出來。年輕的烏鴉是看父母做而學會的。烏鴉甚至能認出人的臉，記住對牠們不好的人。科學家希望研究烏鴉能幫助他們了解，智力是如何透過學習發展的。
+
+## 蛇為什麼要蛻皮
+Have you ever found an empty snake skin in the grass? It is not a dead snake. It is the old skin that a snake left behind. Unlike human skin, which grows with our bodies, a snake's outer skin does not grow. So when a snake gets bigger, it has to [[get rid of|get hold of|catch sight of|make fun of]] its old skin. This is called shedding. Young snakes shed often because they grow quickly, sometimes once a month. Before shedding, a snake's eyes turn cloudy blue, and it cannot see well. It may hide and become nervous. Then it rubs its nose against a rock to break the old skin. Crawling out of it takes some [[skill|spill|still|shell]], because the snake must turn the skin inside out like a sock. Shedding can be [[tricky|salty|silky|stormy]] if the air is too dry, because the skin may come off in pieces. Pet owners should keep the air moist to [[assist|adjust|admit|accuse]] their snakes. Shedding also helps snakes [[get rid of|get hold of|catch sight of|make fun of]] tiny insects that live on their skin.
+> 1 **get rid of** its old skin（擺脫舊皮）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 2 takes some **skill**（需要一些技巧）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
+> 3 can be **tricky**（可能很麻煩）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 **assist** their snakes（協助牠們的蛇）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
+> 5 **get rid of** tiny insects（擺脫小蟲子）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
++ outer = 外層的
++ shedding = 蛻皮
++ cloudy = 混濁的
++ rubs = 摩擦
++ moist = 濕潤的
+= 你有沒有在草地上發現過空的蛇皮？那不是死掉的蛇，而是蛇留下的舊皮。人的皮膚會隨身體長大，但蛇的外層皮膚不會長大。所以蛇長大後，就必須擺脫舊皮，這叫作蛻皮。年輕的蛇長得快，所以蛻皮很頻繁，有時一個月一次。蛻皮前，蛇的眼睛會變成混濁的藍色，看不太清楚。牠可能會躲起來，變得很緊張。接著，牠用鼻子摩擦石頭，把舊皮弄破。從舊皮裡爬出來需要一些技巧，因為蛇必須像翻襪子一樣把皮翻過來。如果空氣太乾，蛻皮可能會很麻煩，因為皮可能會一塊一塊地脫落。養蛇的人應該讓空氣保持濕潤，來協助他們的蛇。蛻皮也能幫助蛇擺脫住在皮膚上的小蟲子。
+
+## 科幻小說裡的發明成真了
+Many inventions we use today first appeared in [[science fiction|science fair|science lab|science class]] stories. More than 150 years ago, the French writer Jules Verne wrote a story about people who flew to the moon. About 100 years later, astronauts really walked on the moon. In the 1960s, the TV show Star Trek showed people talking [[through|beneath|beside|beyond]] small devices that flipped open. Some people say these devices inspired early cell phones. Today, smart speakers and AI helpers can [[assist|adjust|admit|accuse]] us with simple tasks, just like the talking computers in old movies. Of course, not every idea becomes real. Building a time machine is still impossible, and flying cars are still [[tricky|tasty|thirsty|tidy]] because of safety and noise problems. Still, science fiction helps people imagine the future. Maybe one day, students will look back and [[understand|undertake|undergo|underpay]] that today's stories were tomorrow's inventions.
+> 1 **science fiction** stories（科幻故事）。science fiction 是「科幻作品」。science fair 是「科展」；science lab 是「科學實驗室」；science class 是「自然課」，放進句中都不合語意。
+> 2 talking **through** small devices（透過小型裝置說話）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 3 **assist** us with simple tasks（協助我們做簡單的事）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
+> 4 flying cars are **tricky**（飛天車很難實現）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 5 look back and **understand**（回顧時就會明白）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
++ inventions = 發明
++ astronauts = 太空人
++ devices = 裝置
++ inspired = 啟發
++ imagine = 想像
+= 我們今天使用的許多發明，最早都出現在科幻故事裡。150 多年前，法國作家朱爾‧凡爾納寫了一個人類飛上月球的故事。大約 100 年後，太空人真的在月球上漫步。1960 年代，電視影集《星艦迷航記》裡的人透過可以翻開的小型裝置說話。有人說，這些裝置啟發了早期的手機。今天，智慧音箱和 AI 助理可以協助我們做簡單的事，就像老電影裡會說話的電腦一樣。當然，不是每個點子都會成真。時光機器至今仍不可能造出來，飛天車也仍因為安全和噪音問題而很難實現。即使如此，科幻作品幫助人們想像未來。也許有一天，學生回顧時會明白，今天的故事就是明天的發明。
+
+## 蜜蜂用跳舞報路
+When a honeybee finds a field full of flowers, how does it tell the other bees where to go? It dances! This "waggle dance" was first explained by an Austrian scientist named Karl von Frisch, who won a Nobel Prize in 1973 for his work. When the bee returns to the hive, it walks in a figure-eight pattern and shakes its body. The direction of the dance shows the direction of the flowers compared to the sun. The length of the waggle shows how far away the food is. Other bees follow the dancer closely and [[understand|undertake|undergo|underpay]] the message, even in the dark hive. Studying the dance was [[tricky|salty|silky|stormy]], because bees move very fast. Von Frisch watched them for years [[through|beneath|beside|beyond]] glass-walled hives. Thanks to this special [[skill|skull|skirt|ski]], bees can quickly find food when it is [[available|avoidable|adorable|admirable]] and share it with the whole colony.
+> 1 **understand** the message（了解訊息）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 2 was **tricky**（很棘手）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 3 **through** glass-walled hives（透過玻璃牆的蜂箱）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 4 this special **skill**（這項特殊技能）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
+> 5 when it is **available**（當有食物可取得時）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
++ honeybee = 蜜蜂
++ hive = 蜂巢
++ figure-eight = 8 字形的
++ direction = 方向
++ colony = 蜂群
+= 一隻蜜蜂找到一片開滿花的田野時，牠要怎麼告訴其他蜜蜂往哪裡飛？牠會跳舞！這種「搖擺舞」最早是由奧地利科學家卡爾‧馮‧弗里希解釋的，他在 1973 年因這項研究獲得諾貝爾獎。蜜蜂回到蜂巢時，會走出 8 字形的路線並搖動身體。舞蹈的方向表示花朵相對於太陽的方向，搖擺的長度則表示食物有多遠。其他蜜蜂緊跟著跳舞的蜜蜂，就能了解訊息，即使在黑暗的蜂巢裡也一樣。研究這種舞蹈很棘手，因為蜜蜂動得很快。馮‧弗里希多年來透過玻璃牆的蜂箱觀察牠們。多虧了這項特殊技能，蜜蜂能在有食物時迅速找到，並和整個蜂群分享。
+
+## 發明全球資訊網的人
+Every day, billions of people visit [[websites|wardrobes|warehouses|windmills]] to read the news, watch videos, and talk to friends. But just over 30 years ago, there was no World Wide Web. It was invented by a British scientist named Tim Berners-Lee. In 1989, he was working at CERN, a large science lab in Switzerland. Scientists there had a [[tricky|tasty|thirsty|tidy]] problem. They had a lot of information on different computers, but it was hard to share it. Berners-Lee came up with an idea: link documents together so that people could move from one page to another [[through|beneath|beside|beyond]] simple links. In 1991, the first website went online. It explained what the web was and how to use it. Berners-Lee decided not to make money from his invention. Instead, he made it [[available|awkward|anxious|ashamed]] to everyone for free. He believed that this would [[assist|adjust|admit|accuse]] people all over the world in sharing knowledge.
+> 1 visit **websites**（造訪網站）。websites 是「網站」。wardrobes 是「衣櫃」；warehouses 是「倉庫」；windmills 是「風車」，放進句中都不合語意。
+> 2 a **tricky** problem（棘手的問題）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 3 **through** simple links（透過簡單的連結）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 4 made it **available** to everyone（讓每個人都能使用）。available 是「可取得的」。awkward 是「尷尬的」；anxious 是「焦慮的」；ashamed 是「羞愧的」，放進句中都不合語意。
+> 5 **assist** people（協助人們）。assist 是「協助」。adjust 是「調整」；admit 是「承認」；accuse 是「指控」，放進句中都不合語意。
++ invented = 發明
++ lab = 實驗室
++ information = 資訊
++ documents = 文件
++ knowledge = 知識
+= 每天，數十億人造訪網站看新聞、看影片、和朋友聊天。但就在 30 多年前，還沒有全球資訊網。它是由一位名叫提姆‧柏納茲－李的英國科學家發明的。1989 年，他在瑞士的大型科學實驗室 CERN 工作。那裡的科學家有一個棘手的問題：他們在不同的電腦上有很多資訊，卻很難分享。柏納茲－李想到一個點子：把文件連結在一起，讓人們可以透過簡單的連結從一頁移到另一頁。1991 年，第一個網站上線了，它解釋了網路是什麼以及如何使用。柏納茲－李決定不靠他的發明賺錢，而是讓每個人都能免費使用。他相信，這會協助全世界的人分享知識。
+
+## 十八歲寫下科學怪人的瑪麗
+Mary Shelley was born in London in 1797. In the summer of 1816, when she was only 18, she stayed near Lake Geneva in Switzerland with her future husband, the poet Percy Shelley, and some friends. The weather was cold and rainy, so they stayed indoors and read ghost stories. One night, the writer Lord Byron suggested a contest: everyone should write a scary story. At first, Mary could not think of anything. Finding a good idea was [[tricky|salty|silky|stormy]]. Then she had a frightening dream about a scientist who created life. That dream became the novel Frankenstein, published in 1818. In the story, a young scientist builds a creature, but he does not [[understand|underfeed|undercook|underpay]] what he has done and runs away from it. Many people call Frankenstein the first true [[science fiction|fire drill|first aid|fast food]] novel. Mary's writing [[skill|spill|still|shell]] was amazing for someone so young. Today, many young people first meet her story [[through|beneath|beside|beyond]] movies and plays.
+> 1 was **tricky**（很難）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 2 does not **understand**（不了解）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
+> 3 the first true **science fiction** novel（第一部真正的科幻小說）。science fiction 是「科幻作品」。fire drill 是「消防演習」；first aid 是「急救」；fast food 是「速食」，放進句中都不合語意。
+> 4 Mary's writing **skill**（瑪麗的寫作技巧）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
+> 5 **through** movies and plays（透過電影和戲劇）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
++ poet = 詩人
++ indoors = 在室內
++ contest = 比賽
++ frightening = 可怕的
++ creature = 生物
+= 瑪麗‧雪萊 1797 年出生於倫敦。1816 年夏天，年僅 18 歲的她和未來的丈夫、詩人珀西‧雪萊以及幾位朋友待在瑞士日內瓦湖附近。天氣又冷又多雨，所以他們待在室內讀鬼故事。一天晚上，作家拜倫勳爵提議來場比賽：每個人都要寫一個恐怖故事。一開始，瑪麗什麼都想不出來，要找到好點子很難。後來她做了一個可怕的夢，夢見一位科學家創造了生命。那個夢成了 1818 年出版的小說《科學怪人》。故事中，一位年輕科學家造出一個生物，卻不了解自己做了什麼，於是逃離了它。很多人稱《科學怪人》為第一部真正的科幻小說。對這麼年輕的人來說，瑪麗的寫作技巧真是驚人。今天，很多年輕人是透過電影和戲劇第一次認識她的故事。
+
+## 巧克力豆餅乾的發明者
+Ruth Wakefield and her husband ran the Toll House Inn, a popular restaurant in Massachusetts, in the 1930s. Ruth was a skilled cook, and she loved to [[bake|bark|bathe|blame]] desserts for her guests. Around 1938, she came up with a new kind of cookie. She cut a bar of Nestle chocolate into small pieces and mixed them into her cookie dough. The chocolate pieces kept their shape in the oven, and the chocolate chip cookie was born. Her guests loved the cookies, and the recipe became famous [[through|beneath|beside|beyond]] newspapers and radio. Soon, Nestle began printing her recipe on its chocolate bars, and chocolate chips became [[available|avoidable|adorable|admirable]] in stores. In return, Ruth reportedly received free chocolate for the rest of her life. Making the perfect cookie takes [[skill|spill|still|shell]]: the butter must be soft and the oven must be just right. Getting the details right can be [[tricky|tasty|thirsty|tidy]], but Ruth's recipe is still used in kitchens around the world today.
+> 1 **bake** desserts（烤甜點）。bake 是「烘烤」。bark 是「吠叫」；bathe 是「洗澡」；blame 是「責怪」，放進句中都不合語意。
+> 2 famous **through** newspapers and radio（透過報紙和廣播出名）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 3 chocolate chips became **available**（巧克力豆開始買得到）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
+> 4 takes **skill**（需要技巧）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
+> 5 can be **tricky**（可能很棘手）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
++ inn = 旅館
++ skilled = 熟練的
++ desserts = 甜點
++ dough = 麵團
++ reportedly = 據說
+= 1930 年代，露絲‧韋克菲爾德和丈夫在麻薩諸塞州經營一家很受歡迎的餐廳「收費站旅館」。露絲是一位手藝高超的廚師，很喜歡為客人烤甜點。大約 1938 年，她想出了一種新餅乾。她把一條雀巢巧克力切成小塊，拌進餅乾麵團裡。巧克力塊在烤箱裡保持原來的形狀，巧克力豆餅乾就這樣誕生了。客人很愛這種餅乾，這份食譜也透過報紙和廣播出了名。很快地，雀巢開始把她的食譜印在巧克力棒上，巧克力豆也開始在商店裡買得到。作為回報，據說露絲終身都能免費拿到巧克力。做出完美的餅乾需要技巧：奶油必須軟，烤箱溫度也要剛好。把細節做好可能很棘手，但露絲的食譜至今仍在世界各地的廚房裡使用。
+
+## 走好幾公里借文法書的林肯
+Abraham Lincoln, the 16th president of the United States, grew up in a poor family on the frontier. Altogether, he went to school for less than a year. But he loved to read, and he taught himself by reading every book he could find. When he was a young man in New Salem, Illinois, he wanted to improve his English. He heard that a farmer several miles away had a [[grammar|granary|grocery|gravity]] book. Lincoln walked all the way there to borrow it. At night, he read the book by firelight and practiced the rules again and again. Some parts were [[tricky|salty|silky|stormy]], but he did not give up until he could [[understand|underfeed|undercook|underpay]] them. Later, Lincoln became a lawyer and a great speaker. His writing [[skill|skull|skirt|ski]] helped him write famous speeches like the Gettysburg Address. His story shows that people can learn a lot [[through|across|along|toward]] hard work, even without much schooling.
+> 1 a **grammar** book（一本文法書）。grammar 是「文法」。granary 是「穀倉」；grocery 是「食品雜貨（店）」；gravity 是「重力」，放進句中都不合語意。
+> 2 were **tricky**（很難）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 3 could **understand** them（能理解它們）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 His writing **skill**（他的寫作技巧）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
+> 5 **through** hard work（透過努力）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
++ president = 總統
++ frontier = 邊疆
++ firelight = 火光
++ lawyer = 律師
++ schooling = 學校教育
+= 美國第 16 任總統亞伯拉罕‧林肯在邊疆一個貧窮的家庭長大。他上學的時間加起來不到一年。但他很愛讀書，靠讀遍找得到的每一本書自學。年輕時住在伊利諾州新塞勒姆的他想加強英文。他聽說幾英里外的一位農夫有一本文法書，便一路走過去借。晚上，他就著火光讀那本書，一次又一次地練習規則。有些部分很難，但他一直不放棄，直到能理解為止。後來，林肯成為律師和優秀的演說家。他的寫作技巧幫助他寫出蓋茲堡演說等著名的演講。他的故事顯示，即使沒受過多少學校教育，人也能透過努力學到很多。
+
+## 狐狸與烏鴉
+In one of Aesop's fables, a crow found a piece of cheese around [[lunchtime|lifetime|overtime|wartime]] and flew up to a tree branch to eat it. A hungry fox saw her and wanted the cheese. But the crow was high up in the tree, so the fox had to use a [[tricky|tasty|thirsty|tidy]] plan. "Good afternoon, beautiful bird!" said the fox. "Your feathers are so shiny, and your eyes are so bright. I'm sure your voice is even lovelier. Won't you sing a song for me?" The crow did not [[understand|undertake|undergo|underpay]] that the fox was lying. She felt proud and opened her mouth to sing. The moment she did, the cheese fell to the ground. The fox grabbed it and ran away, laughing. "I did not want to hear you sing," he said. "I only wanted your lunch." The lesson is clear: be careful of people who say nice things only because they want something from you. Learning to see [[through|across|along|toward]] sweet words is an important life [[skill|spill|still|shell]].
+> 1 around **lunchtime**（午餐時間左右）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 2 a **tricky** plan（一個狡猾的計畫）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 3 did not **understand**（不明白）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 see **through** sweet words（看穿甜言蜜語）。through 是「透過；穿過」。across 是「橫越」；along 是「沿著」；toward 是「朝向」，放進句中都不合語意。
+> 5 an important life **skill**（一項重要的生活技能）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
++ fables = 寓言
++ branch = 樹枝
++ feathers = 羽毛
++ shiny = 有光澤的
++ grabbed = 抓住
+= 在伊索的一則寓言中，一隻烏鴉在午餐時間左右找到一塊乳酪，飛上樹枝準備享用。一隻飢餓的狐狸看到了她，想要那塊乳酪。但烏鴉在高高的樹上，所以狐狸得想個狡猾的計畫。「午安，美麗的鳥兒！」狐狸說，「你的羽毛這麼有光澤，眼睛這麼明亮。我相信你的歌聲一定更動聽。可以為我唱首歌嗎？」烏鴉不明白狐狸在說謊。她很得意，張開嘴巴準備唱歌。就在那一刻，乳酪掉到了地上。狐狸一把抓住乳酪，笑著跑走了。「我才不想聽你唱歌，」他說，「我只是想要你的午餐。」教訓很清楚：要小心那些只因為想從你身上得到東西才說好話的人。學會看穿甜言蜜語，是一項重要的生活技能。
+
+## 讓美國英文自成一格的韋伯斯特
+Have you ever wondered why American spelling is sometimes different from British spelling? Much of the answer comes from one man: Noah Webster. Webster was born in Connecticut in 1758. After working as a teacher, he felt that American children needed their own schoolbooks. In 1783, he published a spelling book, often called the "Blue-Backed Speller." It taught spelling, reading, and [[grammar|hammer|summer|banner]], and it was used by children in many [[grades|graces|grapes|grains]] for more than 100 years. Webster believed that spelling should be simple and easy to [[understand|undertake|undergo|underpay]]. So he removed letters that he thought were not needed, such as the "k" at the end of old spellings like "musick" and "publick." This was a [[tricky|salty|silky|stormy]] job, because many people did not like changes to their language. In 1828, after more than 20 years of work, he published An American Dictionary of the English Language. His work helped American English develop its own style, and today his name lives on [[through|beneath|beside|beyond]] the Merriam-Webster dictionaries.
+> 1 reading, and **grammar**（閱讀和文法）。grammar 是「文法」。hammer 是「鐵鎚」；summer 是「夏天」；banner 是「橫幅」，放進句中都不合語意。
+> 2 children in many **grades**（許多年級的孩子）。grades 是「成績；年級」。graces 是「優雅」；grapes 是「葡萄」；grains 是「穀粒」，放進句中都不合語意。
+> 3 easy to **understand**（容易理解）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 a **tricky** job（一份棘手的工作）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 5 lives on **through** the dictionaries（透過字典流傳下去）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
++ published = 出版
++ spelling = 拼字
++ removed = 去掉
++ dictionary = 字典
++ style = 風格
+= 你有沒有想過，為什麼美式拼法有時和英式拼法不一樣？答案很大一部分來自一個人：諾亞‧韋伯斯特。韋伯斯特 1758 年出生於康乃狄克州。當過老師後，他覺得美國的孩子需要自己的課本。1783 年，他出版了一本拼字書，常被稱為「藍皮拼字書」。這本書教拼字、閱讀和文法，被許多年級的孩子使用了超過 100 年。韋伯斯特認為拼字應該簡單、容易理解，所以他把他認為不需要的字母拿掉，例如舊拼法「musick」和「publick」結尾的「k」。這是一份棘手的工作，因為很多人不喜歡自己的語言被改變。1828 年，經過 20 多年的努力，他出版了《美國英語詞典》。他的努力幫助美式英語發展出自己的風格，今天他的名字也透過韋氏字典流傳下去。
+
+## 磨坊主人、兒子和驢子
+In one of Aesop's fables, a miller and his son decided to take their donkey to the market, because it was [[for sale|for free|for fun|for good]] and they needed the money. As they walked [[through|beneath|beside|beyond]] a village, some girls laughed. "How silly! They walk when they could ride!" So the father put his son on the donkey. Soon, some old men said, "Look at that lazy boy! He rides while his poor father walks." So the son got down, and the father rode. Then some women said, "What a selfish father!" So both of them got on the donkey. Later, people shouted, "That poor donkey! You are too heavy for it." It was a [[tricky|tasty|thirsty|tidy]] situation. Finally, the father and son tied the donkey's legs to a pole and carried it. When they crossed a bridge, the frightened donkey kicked, fell into the river, and was lost. The miller then began to [[understand|underfeed|undercook|underpay]] his mistake. The lesson is that if you try to please everyone, you will please no one. Learning to think for yourself is an important [[skill|skull|skirt|ski]].
+> 1 it was **for sale**（牠要被賣掉）。for sale 是「出售中」。for free 是「免費」；for fun 是「為了好玩」；for good 是「永遠」，放進句中都不合語意。
+> 2 walked **through** a village（走過一個村莊）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 3 a **tricky** situation（棘手的情況）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 4 began to **understand** his mistake（開始明白自己的錯）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 an important **skill**（一項重要的技能）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
++ fables = 寓言
++ miller = 磨坊主人
++ selfish = 自私的
++ pole = 竿子
++ frightened = 受驚的
+= 在伊索的一則寓言中，磨坊主人和兒子決定把驢子牽到市場去，因為他們要把牠賣掉換錢。他們走過一個村莊時，一些女孩笑了。「真傻！明明可以騎，卻用走的！」於是父親讓兒子騎上驢子。不久，幾個老人說：「看那個懶惰的男孩！自己騎驢，可憐的父親卻在走路。」於是兒子下來，換父親騎。接著一些婦女說：「多麼自私的父親！」於是兩人都騎上驢子。後來，有人大喊：「可憐的驢子！你們太重了。」這真是個棘手的情況。最後，父子倆把驢子的腳綁在一根竿子上，扛著牠走。過橋時，受驚的驢子一踢，掉進河裡不見了。磨坊主人這才開始明白自己的錯。這個故事的教訓是：如果你想討好每個人，結果誰也討好不了。學會自己思考是一項重要的技能。
+
+## 寫了五百本書的艾西莫夫
+Isaac Asimov was one of the most famous [[science fiction|science fair|science lab|science class]] writers of the 20th century. He was born in Russia around 1920, and his family moved to New York when he was three. His parents ran a candy store, and young Isaac read the magazines that were [[for sale|for short|for sure|for real]] in the shop. He fell in love with stories about robots and space. Isaac was a very good student and skipped several [[grades|graces|grapes|grains]] in school. He later became a professor of biochemistry. But writing was his true passion. During his life, he wrote or edited about 500 books, not only science fiction but also books that helped ordinary people [[understand|undertake|undergo|underpay]] science, history, and even the Bible. In his robot stories, he created the "Three Laws of Robotics," rules to make sure robots never hurt humans. Today, as AI and robots become part of our lives, his ideas are still discussed by engineers. He showed that a good writer can explain even [[tricky|salty|silky|stormy]] ideas in simple words.
+> 1 **science fiction** writers（科幻作家）。science fiction 是「科幻作品」。science fair 是「科展」；science lab 是「科學實驗室」；science class 是「自然課」，放進句中都不合語意。
+> 2 magazines that were **for sale**（店裡賣的雜誌）。for sale 是「出售中」。for short 是「簡稱」；for sure 是「確定」；for real 是「真的」，放進句中都不合語意。
+> 3 skipped several **grades**（跳了好幾級）。grades 是「成績；年級」。graces 是「優雅」；grapes 是「葡萄」；grains 是「穀粒」，放進句中都不合語意。
+> 4 helped ordinary people **understand**（幫助一般人了解）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 **tricky** ideas（難懂的概念）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
++ professor = 教授
++ biochemistry = 生物化學
++ passion = 熱情
++ edited = 編輯
++ robotics = 機器人學
+= 以撒‧艾西莫夫是 20 世紀最有名的科幻作家之一。他大約 1920 年出生在俄羅斯，三歲時全家搬到紐約。他的父母開了一家糖果店，小以撒會讀店裡賣的雜誌。他愛上了關於機器人和太空的故事。以撒是個非常優秀的學生，在學校跳了好幾級。他後來成為生物化學教授，但寫作才是他真正的熱情所在。他一生寫作或編輯了大約 500 本書，不只是科幻小說，還有幫助一般人了解科學、歷史，甚至《聖經》的書。在他的機器人故事裡，他創造了「機器人三大法則」，確保機器人永遠不會傷害人類。今天，隨著 AI 和機器人成為我們生活的一部分，工程師們仍在討論他的想法。他證明了好的作家能用簡單的文字解釋即使很難懂的概念。
+
+## 美國學校的烘焙義賣
+In the United States, bake sales are a common way for schools to raise money. Parents and students [[bake|bend|blink|beg]] cookies, brownies, cupcakes, and pies at home and bring them to school. The treats are put on long tables with signs that show they are [[for sale|for free|for fun|for good]] at low prices, usually one or two dollars each. Bake sales are often held at [[lunchtime|lifetime|overtime|wartime]] or after school, when many students and parents are around. The money may help pay for a class trip, new library books, or sports uniforms. Students in every [[grade|glade|grave|grid]] can help. Younger students make posters, and older students handle the money, which helps them practice math [[skills|skulls|skirts|skis]]. Some schools now have rules about sugary foods, so many bake sales also sell fruit and healthier snacks. Still, for many Americans, bake sales are a happy school memory.
+> 1 **bake** cookies（烤餅乾）。bake 是「烘烤」。bend 是「彎曲」；blink 是「眨眼」；beg 是「乞求」，放進句中都不合語意。
+> 2 **for sale** at low prices（低價出售）。for sale 是「出售中」。for free 是「免費」；for fun 是「為了好玩」；for good 是「永遠」，放進句中都不合語意。
+> 3 at **lunchtime**（在午餐時間）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 4 Students in every **grade**（每個年級的學生）。grade 是「年級；成績」。glade 是「林間空地」；grave 是「墳墓」；grid 是「格子」，放進句中都不合語意。
+> 5 math **skills**（數學技能）。skills 是「技能」。skulls 是「頭骨」；skirts 是「裙子」；skis 是「滑雪板」，放進句中都不合語意。
++ raise = 募集
++ brownies = 布朗尼
++ treats = 點心
++ uniforms = 制服
++ memory = 回憶
+= 在美國，烘焙義賣是學校募款常見的方式。家長和學生在家烤餅乾、布朗尼、杯子蛋糕和派，再帶到學校。這些點心擺在長桌上，旁邊的牌子寫著低價出售，通常一個一兩美元。烘焙義賣常在午餐時間或放學後舉行，那時有很多學生和家長在場。募到的錢可能用來支付班級旅行、新的圖書館藏書或運動制服。每個年級的學生都能幫忙：低年級生做海報，高年級生負責收錢，這能幫助他們練習數學技能。有些學校現在對含糖食物有規定，所以很多烘焙義賣也賣水果和比較健康的點心。不過，對許多美國人來說，烘焙義賣仍是快樂的校園回憶。
+
+## 日本的可愛便當
+In Japan, a packed lunch box is called a bento. Many parents make bento for their children to take to school or on trips. Some parents make a special kind called kyaraben, or "character bento." They shape rice, vegetables, and eggs into cute animals or cartoon characters. It takes a lot of [[skill|spill|still|shell]] and time. Making small details like eyes and mouths can be [[tricky|salty|silky|stormy]], so parents use special tools such as tiny cutters and food picks. Many get ideas [[through|beneath|beside|beyond]] cooking books and social media. When children open their lunch boxes at [[lunchtime|lifetime|overtime|wartime]], a cute bento can make them smile. Some children who do not like vegetables are more willing to eat them when they are shaped like a panda. Today, bento boxes and tools are [[available|awkward|anxious|ashamed]] in many countries, and people around the world enjoy making them.
+> 1 a lot of **skill**（很多技巧）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
+> 2 can be **tricky**（可能很棘手）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 3 **through** cooking books and social media（透過食譜書和社群媒體）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 4 at **lunchtime**（在午餐時間）。lunchtime 是「午餐時間」。lifetime 是「一生」；overtime 是「加班時間」；wartime 是「戰時」，放進句中都不合語意。
+> 5 are **available**（買得到）。available 是「可取得的」。awkward 是「尷尬的」；anxious 是「焦慮的」；ashamed 是「羞愧的」，放進句中都不合語意。
++ packed = 打包好的
++ character = 角色
++ cartoon = 卡通
++ details = 細節
++ willing = 願意的
+= 在日本，打包好的午餐盒叫作「便當」。很多父母會做便當讓孩子帶去學校或出遊。有些父母會做一種特別的「角色便當」，把米飯、蔬菜和蛋做成可愛的動物或卡通人物。這需要很多技巧和時間。做眼睛和嘴巴這類小細節可能很棘手，所以父母會用小壓模和食物叉等特殊工具。很多人透過食譜書和社群媒體找點子。孩子在午餐時間打開便當盒時，一個可愛的便當能讓他們露出笑容。有些不喜歡吃蔬菜的孩子，看到蔬菜被做成熊貓的形狀，就比較願意吃。現在，很多國家都買得到便當盒和工具，世界各地的人都喜歡做便當。
+
+## 聖誕節的餅乾交換派對
+In the United States and Canada, many people hold cookie exchange parties before Christmas. The idea is simple. Each guest [[bakes|barks|bathes|blames]] a big batch of one kind of cookie at home, such as gingerbread men, sugar cookies, or peanut butter cookies. At the party, everyone puts their cookies on a table, and then the guests [[swap|snap|slap|soap]] them. In the end, each person goes home with many different kinds of cookies, but they only had to make one kind. It is a great way to share recipes and spend time with friends. Some hosts send invitations [[through|beneath|beside|beyond]] email or social media weeks before the party, so guests have time to prepare. Deciding how many cookies to bring can be [[tricky|tasty|thirsty|tidy]]. A common rule is to bake one dozen for each guest. Many cookie recipes are [[available|avoidable|adorable|admirable]] online, so even beginners can join the fun.
+> 1 Each guest **bakes**（每位客人烤）。bakes 是「烘焙」。barks 是「吠叫」；bathes 是「洗澡」；blames 是「責怪」，放進句中都不合語意。
+> 2 the guests **swap** them（客人們交換）。swap 是「交換」。snap 是「折斷」；slap 是「打耳光」；soap 是「肥皂」，放進句中都不合語意。
+> 3 **through** email or social media（透過電子郵件或社群媒體）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 4 can be **tricky**（可能很難決定）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 5 are **available** online（在網路上找得到）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
++ exchange = 交換
++ batch = 一批
++ gingerbread = 薑餅
++ invitations = 邀請函
++ dozen = 一打
+= 在美國和加拿大，很多人會在聖誕節前舉辦餅乾交換派對。這個點子很簡單：每位客人在家烤一大批同一種餅乾，例如薑餅人、糖霜餅乾或花生醬餅乾。派對上，大家把餅乾放在桌上，然後客人們互相交換。最後，每個人都帶著很多種不同的餅乾回家，卻只需要做一種。這是分享食譜、和朋友共度時光的好方法。有些主人會在派對前幾週透過電子郵件或社群媒體寄出邀請函，讓客人有時間準備。決定要帶多少餅乾可能很難，常見的規則是每位客人烤一打。網路上找得到很多餅乾食譜，所以連初學者也能一起同樂。
+
+## 美國的車庫拍賣
+On weekends in spring and summer, you may see handmade signs on street corners in American neighborhoods that say "Garage Sale." At a garage sale, a family puts things they no longer need [[for sale|for short|for sure|for real]] in their garage or front yard. It is a popular way to [[get rid of|get hold of|catch sight of|make fun of]] old clothes, toys, books, and furniture. Prices are usually very low, and buyers often try to bargain. Bargaining can be [[tricky|salty|silky|stormy]] if you are shy, but it is part of the fun. Many families advertise their sales [[through|beneath|beside|beyond]] local [[websites|wardrobes|warehouses|windmills]] or apps, so people can plan which sales to visit. Some people visit garage sales every weekend, hoping to find treasures at low prices. For the sellers, it is a chance to make some money and clear space at home. For the buyers, it is like a treasure hunt.
+> 1 **for sale** in their garage（在車庫裡出售）。for sale 是「出售中」。for short 是「簡稱」；for sure 是「確定」；for real 是「真的」，放進句中都不合語意。
+> 2 **get rid of** old clothes（處理掉舊衣服）。get rid of 是「擺脫；處理掉」。get hold of 是「拿到」；catch sight of 是「看見」；make fun of 是「嘲笑」，放進句中都不合語意。
+> 3 can be **tricky**（可能很難）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 **through** local websites（透過當地網站）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 5 local **websites**（當地網站）。websites 是「網站」。wardrobes 是「衣櫃」；warehouses 是「倉庫」；windmills 是「風車」，放進句中都不合語意。
++ neighborhoods = 社區
++ garage = 車庫
++ furniture = 家具
++ bargain = 討價還價
++ treasures = 寶物
+= 在春夏的週末，你可能會在美國社區的街角看到寫著「車庫拍賣」的手寫牌子。在車庫拍賣中，一家人把不再需要的東西放在車庫或前院出售。這是處理掉舊衣服、玩具、書和家具的熱門方式。價格通常很低，買家也常常討價還價。如果你很害羞，討價還價可能很難，但這也是樂趣的一部分。很多家庭會透過當地網站或應用程式宣傳拍賣，讓大家可以規劃要去哪幾場。有些人每個週末都去逛車庫拍賣，希望用低價找到寶物。對賣家來說，這是賺點錢、清出家裡空間的機會；對買家來說，就像一場尋寶遊戲。
+
+## 中秋前自己烤月餅
+Before the Mid-Autumn Festival, mooncakes are [[for sale|for free|for fun|for good]] in almost every bakery and convenience store in Taiwan at many different prices. But in recent years, more families have started to [[bake|bark|bathe|blame]] their own mooncakes at home. Many community centers and bakeries offer short classes, and recipes are [[available|avoidable|adorable|admirable]] on many cooking websites. The [[tricky|tasty|thirsty|tidy]] part is pressing the dough and filling into a wooden mold to make the beautiful patterns on top. If the dough is too soft, the pattern will not show. It takes some [[skill|spill|still|shell]] and patience, but children love helping. Popular fillings include red bean, lotus seed, and egg yolk. Making mooncakes together is a fun way for families to spend time together and enjoy the festival.
+> 1 mooncakes are **for sale**（月餅在販售）。for sale 是「出售中」。for free 是「免費」；for fun 是「為了好玩」；for good 是「永遠」，放進句中都不合語意。
+> 2 **bake** their own mooncakes（自己烤月餅）。bake 是「烘烤」。bark 是「吠叫」；bathe 是「洗澡」；blame 是「責怪」，放進句中都不合語意。
+> 3 recipes are **available**（找得到食譜）。available 是「可取得的」。avoidable 是「可避免的」；adorable 是「可愛的」；admirable 是「令人欽佩的」，放進句中都不合語意。
+> 4 The **tricky** part（最難的部分）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 5 some **skill**（一些技巧）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
++ bakery = 麵包店
++ community = 社區
++ mold = 模具
++ patterns = 花紋
++ lotus seed = 蓮子
+= 中秋節前，台灣幾乎每家麵包店和便利商店都在賣月餅，價格高低都有。但近年來，越來越多家庭開始在家自己烤月餅。很多社區中心和麵包店會開短期課程，許多烹飪網站上也找得到食譜。最難的部分是把麵團和內餡壓進木頭模具裡，在上面壓出漂亮的花紋。麵團太軟的話，花紋就壓不出來。這需要一些技巧和耐心，但孩子們都很喜歡幫忙。受歡迎的內餡有紅豆、蓮子和蛋黃。一起做月餅，是家人共度時光、享受節日的好方法。
+
+## 三月四日的文法日
+In the United States, March 4 is National Grammar Day. The date was chosen because it sounds like a command: "March forth!" The day was started in 2008 by Martha Brockenbrough, a writer who wanted people to care more about [[grammar|granary|grocery|gravity]]. On this day, teachers often give fun lessons, and some newspapers and dictionary [[websites|webcams|weekdays|wetlands]] share quizzes and jokes about common mistakes. For example, many people mix up "your" and "you're," or "its" and "it's." These words sound the same, so they can be [[tricky|salty|silky|stormy]]. Some people even write funny poems about grammar rules. The goal is not to make fun of people who make mistakes. Instead, it is to help everyone [[understand|underfeed|undercook|underpay]] that clear writing helps us communicate better. Good writing is a [[skill|skull|skirt|ski]] that anyone can improve with practice.
+> 1 care more about **grammar**（更在意文法）。grammar 是「文法」。granary 是「穀倉」；grocery 是「食品雜貨（店）」；gravity 是「重力」，放進句中都不合語意。
+> 2 dictionary **websites**（字典網站）。websites 是「網站」。webcams 是「網路攝影機」；weekdays 是「平日」；wetlands 是「濕地」，放進句中都不合語意。
+> 3 can be **tricky**（可能很容易搞混）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
+> 4 help everyone **understand**（幫助大家了解）。understand 是「理解」。underfeed 是「餵不飽」；undercook 是「煮得不夠熟」；underpay 是「少付工資」，放進句中都不合語意。
+> 5 Good writing is a **skill**（好的寫作是一項技能）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
++ command = 命令
++ March forth = 向前邁進
++ quizzes = 小測驗
++ communicate = 溝通
++ improve = 改進
+= 在美國，3 月 4 日是全國文法日。選這一天，是因為它聽起來像一個命令：「March forth（向前邁進）！」這個節日是 2008 年由作家瑪莎‧布羅肯布勞發起的，她希望人們更在意文法。這一天，老師常會上有趣的課，有些報紙和字典網站會分享關於常見錯誤的小測驗和笑話。例如，很多人會把「your」和「you're」、「its」和「it's」搞混。這些字聽起來一樣，所以很容易搞混。有些人甚至會寫關於文法規則的搞笑詩。目的不是嘲笑犯錯的人，而是幫助大家了解，清楚的寫作能讓我們溝通得更好。好的寫作是一項任何人都能透過練習進步的技能。
+
+## 日本的新年賀卡
+In Japan, people send special New Year's cards called nengajo to friends, family, and coworkers. If you mail your cards by about December 25, the post office will keep them and deliver them all on January 1. Some people write the cards by hand with a brush, and good handwriting is seen as an important [[skill|spill|still|shell]]. Writing hundreds of cards can be [[tricky|tasty|thirsty|tidy]], especially if you want each one to look neat. Children often enjoy getting cards from their classmates and teachers. They also learn how to write polite New Year greetings, which helps them [[understand|undertake|undergo|underpay]] Japanese manners. However, in recent years, the number of cards sent has dropped a lot. Many young people now send greetings [[through|beneath|beside|beyond]] apps and social media instead. Some companies even offer [[websites|wardrobes|warehouses|windmills]] where you can design and print your cards online.
+> 1 an important **skill**（一項重要的技能）。skill 是「技能」。spill 是「溢出」；still 是「靜止」；shell 是「貝殼」，放進句中都不合語意。
+> 2 can be **tricky**（可能很麻煩）。tricky 是「難應付的」。tasty 是「美味的」；thirsty 是「口渴的」；tidy 是「整齊的」，放進句中都不合語意。
+> 3 **understand** Japanese manners（了解日本的禮儀）。understand 是「理解」。undertake 是「承擔」；undergo 是「經歷」；underpay 是「少付工資」，放進句中都不合語意。
+> 4 **through** apps and social media（透過應用程式和社群媒體）。through 是「透過；穿過」。beneath 是「在…下方」；beside 是「在…旁邊」；beyond 是「超過」，放進句中都不合語意。
+> 5 offer **websites**（提供網站）。websites 是「網站」。wardrobes 是「衣櫃」；warehouses 是「倉庫」；windmills 是「風車」，放進句中都不合語意。
++ coworkers = 同事
++ deliver = 遞送
++ brush = 毛筆
++ polite = 有禮貌的
++ greetings = 問候
+= 在日本，人們會寄一種叫「年賀狀」的特別新年賀卡給朋友、家人和同事。只要在 12 月 25 日左右寄出，郵局就會保留這些卡片，在 1 月 1 日一起送達。有些人用毛筆手寫賀卡，一手好字被視為一項重要的技能。要寫好幾百張卡片可能很麻煩，尤其是想讓每一張都很整齊的時候。孩子們通常很喜歡收到同學和老師寄來的卡片。他們也會學習寫有禮貌的新年問候語，這幫助他們了解日本的禮儀。不過，近年來寄出的賀卡數量大幅減少。現在很多年輕人改透過應用程式和社群媒體傳送問候。有些公司甚至提供網站，讓你在線上設計和印製賀卡。
+
+## 聖地牙哥動漫展
+Every summer, more than 100,000 fans gather in San Diego, California, for Comic-Con International. It started in 1970 as a small meeting of about 300 comic book fans. Today, it is one of the biggest pop culture events in the world. Fans of comics, movies, video games, and [[science fiction|fire drill|first aid|fast food]] come from all over the world. Many of them dress up as their favorite characters, from superheroes to space travelers. Making a costume takes a lot of [[skill|skull|skirt|ski]], and some fans spend months working on theirs. In the huge exhibit hall, rare comics, toys, and posters are [[for sale|for short|for sure|for real]]. Some fans also [[swap|swim|sweep|swing]] collectible pins and cards with each other. Getting tickets can be [[tricky|salty|silky|stormy]], because they often sell out within an hour after they go on sale online.
+> 1 **science fiction**（科幻作品）。science fiction 是「科幻作品」。fire drill 是「消防演習」；first aid 是「急救」；fast food 是「速食」，放進句中都不合語意。
+> 2 a lot of **skill**（很多技巧）。skill 是「技能」。skull 是「頭骨」；skirt 是「裙子」；ski 是「滑雪板」，放進句中都不合語意。
+> 3 are **for sale**（出售中）。for sale 是「出售中」。for short 是「簡稱」；for sure 是「確定」；for real 是「真的」，放進句中都不合語意。
+> 4 **swap** collectible pins（交換收藏徽章）。swap 是「交換」。swim 是「游泳」；sweep 是「掃」；swing 是「搖擺」，放進句中都不合語意。
+> 5 can be **tricky**（可能很難）。tricky 是「難應付的」。salty 是「鹹的」；silky 是「絲滑的」；stormy 是「暴風雨的」，放進句中都不合語意。
++ comic book = 漫畫書
++ pop culture = 流行文化
++ costume = 服裝
++ exhibit hall = 展覽廳
++ collectible = 收藏的
+= 每年夏天，超過十萬名粉絲聚集在加州聖地牙哥，參加聖地牙哥國際動漫展。它在 1970 年以大約 300 名漫畫迷的小型聚會起家，如今已是全世界最大的流行文化活動之一。漫畫、電影、電玩和科幻作品的粉絲從世界各地前來。很多人打扮成自己最喜歡的角色，從超級英雄到太空旅人都有。做一套服裝需要很多技巧，有些粉絲會花好幾個月製作。在巨大的展覽廳裡，稀有的漫畫、玩具和海報都在出售。有些粉絲也會互相交換收藏徽章和卡片。要買到票可能很難，因為門票在網路上開賣後常常一小時內就賣光。

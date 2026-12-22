@@ -1,0 +1,699 @@
+## 花蓮清晨的強震
+At 7:58 a.m. on April 3, 2024, many people in Hualien were getting ready for school and work. [[Suddenly|Politely|Honestly|Kindly]], the ground began to shake hard. It was the strongest [[earthquake|flood|drought|typhoon]] in Taiwan in 25 years, and the U.S. Geological Survey measured it at magnitude 7.4. Taiwan lies in a [[zone|menu|hobby|recipe]] where large pieces of the Earth's surface push against each other, so quakes [[occur|obey|offer|invite]] here often. In Hualien City, the Uranus Building leaned sharply after its ground floor broke. Landslides [[blocked|cooked|painted|copied]] the Suhua Highway in at least nine places, and about 60 people were trapped near a tunnel north of the city. More than 50 aftershocks followed, and one of them reached magnitude 6.5. Even so, rescue workers kept working until everyone was safe.
+> 1 **Suddenly**, the ground began to shake（突然間，地面開始劇烈搖晃）。suddenly 是「突然地」，地震總是沒有預警地發生。Politely 是「有禮貌地」，Honestly 是「誠實地」，Kindly 是「親切地」，都不能用來形容地面開始搖晃。
+> 2 the strongest **earthquake**（最強烈的地震）。earthquake 是「地震」，前面說地面劇烈搖晃，又用規模 7.4 來量。flood 是「洪水」，drought 是「乾旱」，typhoon 是「颱風」，都不會讓地面搖晃，也不用地震規模來量。
+> 3 lies in a **zone**（位在一個地帶）。zone 是「地區；地帶」，台灣位在板塊互相推擠的地帶。menu 是「菜單」，hobby 是「嗜好」，recipe 是「食譜」，都不是地理上的區域，不能說台灣位在其中。
+> 4 quakes **occur** here often（地震在這裡經常發生）。occur 是「發生」，不接受詞。obey 是「服從」，offer 是「提供」，invite 是「邀請」，都必須接受詞，而且地震不會做這些事。
+> 5 Landslides **blocked** the Suhua Highway（山崩堵住了蘇花公路）。block 是「阻擋；堵住」。cooked 是「煮」，painted 是「油漆」，copied 是「抄寫」，都不是山崩對道路造成的結果。
++ magnitude = 規模
++ leaned = 傾斜
++ Landslides = 山崩
++ tunnel = 隧道
++ aftershocks = 餘震
+= 2024 年 4 月 3 日早上七點五十八分，花蓮有許多人正準備去上學和上班。突然間，地面開始劇烈搖晃。這是台灣二十五年來最強烈的地震，美國地質調查局測得的規模是 7.4。台灣位在地球表面大塊岩層互相推擠的地帶，所以這裡經常發生地震。在花蓮市，天王星大樓的一樓崩壞之後，整棟樓嚴重傾斜。山崩在至少九個地方堵住了蘇花公路，大約六十人受困在市區北邊的一條隧道附近。之後發生了五十多次餘震，其中一次達到規模 6.5。即使如此，救難人員仍持續工作，直到每個人都安全為止。
+
+## 台北一〇一的大鋼球
+During the Hualien earthquake on April 3, 2024, people in Taipei also felt the shaking. Near the top of Taipei 101, a tower 508 meters tall, hangs a huge steel ball that weighs 660,000 kilograms. It is called a damper. When the building moves, the ball swings [[back and forth|sooner or later|more or less|by and large]] in the opposite direction, so the tower moves less. A video of the swinging ball [[spread|borrowed|cooked|folded]] quickly online. Many viewers did not [[realize|remind|repair|rescue]] that a building could have such a big helper inside it. A ring around the ball keeps it from swinging more than 1.5 meters. The damper also helps during typhoons, when [[strong|empty|polite|honest]] winds push against the tower. Thanks to it, people in the offices can work [[comfortably|rudely|honestly|politely]] even on stormy days. Visitors can see the giant ball from the observation deck on the 89th floor.
+> 1 swings **back and forth**（來回擺動）。back and forth 是「來回地」，鋼球擺盪就是一來一回。sooner or later 是「遲早」，more or less 是「差不多」，by and large 是「大致上」，都不能描述擺動的方式。
+> 2 A video **spread** quickly online（影片很快在網路上流傳）。spread 是「散布；流傳」，和 quickly online 搭配。borrowed 是「借」，cooked 是「煮」，folded 是「摺」，影片都不會自己做這些動作。
+> 3 did not **realize** that（沒有意識到）。realize 是「了解；意識到」，後面接 that 子句。remind 是「提醒」，要接人當受詞；repair 是「修理」，rescue 是「拯救」，都不能接 that 子句表示「知道某件事」。
+> 4 **strong** winds（強風）。strong 是「強烈的」，颱風的風很強才會推動高樓。empty 是「空的」，polite 是「有禮貌的」，honest 是「誠實的」，都不能用來形容颱風的風。
+> 5 work **comfortably**（舒服地工作）。comfortably 是「舒服地」，因為大樓搖得少，裡面的人不會不舒服。rudely 是「無禮地」，honestly 是「誠實地」，politely 是「有禮貌地」，都和阻尼器減少搖晃的效果無關。
++ steel = 鋼
++ damper = 阻尼器
++ opposite = 相反的
++ typhoons = 颱風
++ observation deck = 觀景台
+= 2024 年 4 月 3 日花蓮地震時，台北的人也感受到了搖晃。在高 508 公尺的台北一〇一大樓頂端附近，掛著一顆重達六十六萬公斤的巨大鋼球，它叫做阻尼器。大樓晃動時，這顆球會朝相反的方向來回擺動，讓大樓晃得少一點。鋼球擺動的影片很快在網路上流傳開來。許多觀眾沒有意識到，一棟大樓裡面竟然有這麼大的幫手。鋼球周圍有一圈環，讓它的擺幅不會超過 1.5 公尺。颱風來時，強風吹向大樓，阻尼器也能幫忙。多虧了它，辦公室裡的人即使在暴風雨的日子也能舒服地工作。遊客可以從八十九樓的觀景台看到這顆巨大的球。
+
+## 堪察加的超級地震
+On July 30, 2025, a magnitude 8.8 earthquake [[occurred|obeyed|offered|invited]] off the coast of Kamchatka in Russia. It tied for the sixth-largest earthquake ever recorded. The area lies on the Pacific Ring of Fire, where one [[plate|river|cloud|road]] of the Earth's crust slides under another. Because the [[undersea|upstairs|homemade|indoor]] quake moved the ocean floor, it pushed a huge [[amount|address|habit|hobby]] of water and started tsunami waves across the Pacific. Officials in Japan told more than 1.9 million people to leave the coast, and the governor of Hawaii asked people near the beaches to move to higher ground. A wave of about 1.2 meters [[reached|wrapped|tasted|knocked]] Oahu, Hawaii. Warnings were also given in places as far away as Chile and California. Luckily, the warnings gave many people enough time to get to safe places.
+> 1 an earthquake **occurred**（發生了一場地震）。occur 是「發生」，不接受詞。obeyed 是「服從」，offered 是「提供」，invited 是「邀請」，都需要受詞，也不能用來說地震發生。
+> 2 one **plate** of the Earth's crust（地殼的一個板塊）。plate 在這裡是「板塊」，一個板塊滑到另一個板塊下面。river 是「河流」，cloud 是「雲」，road 是「道路」，都不是地殼的一部分。
+> 3 the **undersea** quake（海底地震）。undersea 是「海底的」，後面說它移動了海床、推動海水。upstairs 是「樓上的」，homemade 是「自製的」，indoor 是「室內的」，都不能形容發生在海床的地震。
+> 4 a huge **amount** of water（大量的海水）。amount 是「數量」，接不可數名詞 water。address 是「地址」，habit 是「習慣」，hobby 是「嗜好」，都不能放在 a huge ___ of water 裡表示多少。
+> 5 A wave **reached** Oahu（一道浪抵達歐胡島）。reach 是「抵達；到達」。wrapped 是「包裹」，tasted 是「嚐」，knocked 是「敲」，都不能表示海浪到達某地。
++ Ring of Fire = 火環帶
++ crust = 地殼
++ tsunami = 海嘯
++ governor = 州長
++ Officials = 官員
+= 2025 年 7 月 30 日，俄羅斯堪察加外海發生了一場規模 8.8 的地震。這次地震和另外兩次並列有紀錄以來第六大的地震。這個地區位在太平洋火環帶上，那裡地殼的一個板塊會滑到另一個板塊下面。因為這場海底地震移動了海床，推動了大量海水，引發橫越太平洋的海嘯。日本官員要求超過一百九十萬人離開海岸，夏威夷州長也請海灘附近的人移到地勢較高的地方。一道大約 1.2 公尺的浪抵達了夏威夷的歐胡島。遠在智利和加州等地也都發布了警報。幸好，警報讓許多人有足夠的時間前往安全的地方。
+
+## 曼谷工地的那一刻
+Around midday on March 28, 2025, a magnitude 7.7 earthquake struck near Mandalay, the second-largest city in Myanmar. It was shallow, only about 10 kilometers [[beneath|toward|during|despite]] the surface, so the shaking was very strong. In Mandalay, a monastery fell down and bridges broke. Far away in Bangkok, Thailand, tall buildings moved [[back and forth|sooner or later|all in all|first of all]]. One tourist saw water pour out of a swimming pool on a rooftop. Near the Chatuchak market, a 33-story building that was still being built [[suddenly|politely|honestly|warmly]] fell into a cloud of dust. The workers who were [[unlucky|polite|honest|plastic]] enough to be inside it were trapped. For safety, the city [[stopped|planted|boiled|wrapped]] its subway and rapid transit trains for hours. The quake reminded people in both countries how fast a normal day can change.
+> 1 10 kilometers **beneath** the surface（地表下十公里）。beneath 是「在…下方」，震源在地底下。toward 是「朝向」，during 是「在…期間」，despite 是「儘管」，都不能和 the surface 搭配表示地底下的位置。
+> 2 moved **back and forth**（來回晃動）。back and forth 是「來回地」，高樓在地震中左右搖擺。sooner or later 是「遲早」，all in all 是「總而言之」，first of all 是「首先」，都不能描述大樓晃動的方式。
+> 3 **suddenly** fell into a cloud of dust（突然倒塌，揚起一團灰塵）。suddenly 是「突然地」。politely 是「有禮貌地」，honestly 是「誠實地」，warmly 是「溫暖地」，都不能形容建築物倒塌。
+> 4 **unlucky** enough to be inside it（不幸剛好在裡面）。unlucky 是「不幸的；倒楣的」，人在倒塌的大樓裡是運氣不好。polite 是「有禮貌的」，honest 是「誠實的」，plastic 是「塑膠的」，都不能說明為什麼他們會被困住。
+> 5 the city **stopped** its subway（市政府停駛地鐵）。stop 是「停止」。planted 是「種植」，boiled 是「煮沸」，wrapped 是「包裹」，都不能用在地鐵和捷運列車上。
++ monastery = 寺院
++ shallow = 淺的
++ rooftop = 屋頂
++ dust = 灰塵
++ trapped = 受困
+= 2025 年 3 月 28 日中午左右，緬甸第二大城曼德勒附近發生了規模 7.7 的地震。這次地震很淺，震源只在地表下約十公里，所以搖晃非常強烈。在曼德勒，一座寺院倒塌，橋梁也斷了。在遙遠的泰國曼谷，高樓也來回晃動。一位遊客看到水從屋頂上的游泳池倒灌出來。在恰圖恰市集附近，一棟還在興建中的三十三層大樓突然倒塌，揚起一團灰塵。不幸剛好在裡面的工人受困其中。為了安全，曼谷停駛地鐵和捷運列車好幾個小時。這場地震提醒了兩國的人，平凡的一天可以多快就改變。
+
+## 元旦下午的能登半島
+Most families in Japan relax at home on New Year's Day. But at 4:10 p.m. on January 1, 2024, a magnitude 7.5 earthquake hit near the coast of the Noto Peninsula. The shaking reached level 7, the highest level on the Japanese scale. Instead of sitting [[comfortably|rudely|honestly|angrily]] with their relatives and eating holiday food, people ran outside. It was a very [[unlucky|polite|honest|cotton]] start to the new year. Tsunami waves of 1.2 meters [[hit|cooked|taught|borrowed]] the city of Wajima soon after. Smaller quakes [[occurred|obeyed|offered|ordered]] again and again in the following days. Scientists explain that Japan sits above several [[plates|rivers|clouds|roads]] that keep pushing against each other, so strong earthquakes are part of life there. Many towns now hold earthquake drills so that people know what to do.
+> 1 sitting **comfortably**（舒服地坐著）。comfortably 是「舒服地」，原本元旦大家都在家放鬆。rudely 是「無禮地」，honestly 是「誠實地」，angrily 是「生氣地」，都不是在家和親戚吃年菜放鬆的樣子。
+> 2 a very **unlucky** start（非常倒楣的開始）。unlucky 是「不幸的；倒楣的」，新年第一天就碰上大地震。polite 是「有禮貌的」，honest 是「誠實的」，cotton 是「棉製的」，都不能形容一年的開始碰上災難。
+> 3 Tsunami waves **hit** the city（海嘯襲擊這座城市）。hit 是「打；襲擊」，海浪打上岸。cooked 是「煮」，taught 是「教」，borrowed 是「借」，海浪都不會做這些事。
+> 4 Smaller quakes **occurred**（較小的地震發生了）。occur 是「發生」，不接受詞。obeyed 是「服從」，offered 是「提供」，ordered 是「命令」，都需要受詞，也不能說地震發生。
+> 5 sits above several **plates**（位在幾個板塊上方）。plate 是「板塊」，板塊互相推擠才造成強烈地震。rivers 是「河流」，clouds 是「雲」，roads 是「道路」，日本不是坐落在這些東西上方，它們也不會互相推擠造成地震。
++ Peninsula = 半島
++ scale = 等級
++ relatives = 親戚
++ Tsunami = 海嘯
++ drills = 演習
+= 日本大多數家庭會在元旦待在家裡放鬆。但是 2024 年 1 月 1 日下午四點十分，能登半島沿岸附近發生了規模 7.5 的地震。搖晃程度達到日本震度的最高級 7 級。人們沒能和親戚舒服地坐著吃年菜，而是跑到屋外。這真是新年非常倒楣的開始。不久之後，1.2 公尺高的海嘯襲擊了輪島市。接下來幾天，較小的地震一次又一次地發生。科學家解釋，日本位在幾個不斷互相推擠的板塊上方，所以強烈地震是那裡生活的一部分。現在許多城鎮都會舉辦地震演習，讓人們知道該怎麼做。
+
+## 搖個不停的聖托里尼島
+In early 2025, the Greek island of Santorini, famous for its white houses and blue roofs, began to [[quake|smile|laugh|sleep]] again and again. Hundreds of earthquakes, some up to magnitude 5, hit the area in just a few days. The island sits near a volcano that is still [[active|polite|wooden|plastic]], so scientists watched it closely. The [[constant|careful|cheerful|generous]] shaking made people nervous. Thousands of residents and seasonal workers left, and ferry companies and airlines [[added|wasted|copied|hated]] extra trips for them. Schools on several islands [[closed|baked|painted|tasted]], and public events were canceled. Some older buildings got cracks, but no one was hurt. A few brave tourists stayed and walked through the quiet streets, enjoying the famous views almost alone. For a few weeks, one of the busiest islands in Europe became one of the quietest.
+> 1 began to **quake**（開始震動）。quake 是「震動；顫抖」，後面說幾天內發生了數百次地震。smile 是「微笑」，laugh 是「大笑」，sleep 是「睡覺」，島嶼都不會做這些動作。
+> 2 still **active**（仍然活躍的）。active 是「活躍的」，active volcano 是「活火山」，所以科學家要密切觀察。polite 是「有禮貌的」，wooden 是「木製的」，plastic 是「塑膠的」，都不能形容火山。
+> 3 The **constant** shaking（不斷的搖晃）。constant 是「不斷的」，前面說幾天內就有數百次地震。careful 是「小心的」，cheerful 是「愉快的」，generous 是「慷慨的」，都是形容人的字，不能形容搖晃。
+> 4 **added** extra trips（增加額外的班次）。add 是「增加」，和 extra trips 搭配。wasted 是「浪費」，copied 是「抄寫」，hated 是「討厭」，都不能說明公司為了疏散居民所做的事。
+> 5 Schools **closed**（學校停課）。close 是「關閉；停課」。baked 是「烘烤」，painted 是「油漆」，tasted 是「嚐」，都需要受詞，學校也不會自己做這些事。
++ volcano = 火山
++ nervous = 緊張的
++ seasonal = 季節性的
++ ferry = 渡輪
++ cracks = 裂縫
+= 2025 年初，以白色房屋和藍色屋頂聞名的希臘聖托里尼島開始一次又一次地震動。短短幾天內，這個地區就發生了數百次地震，有些達到規模 5。這座島靠近一座仍然活躍的火山，所以科學家密切觀察。不斷的搖晃讓人們很緊張。數千名居民和季節性工人離開了，渡輪公司和航空公司為他們增加了額外的班次。好幾座島上的學校停課，公開活動也取消了。有些老建築出現裂縫，但沒有人受傷。少數勇敢的遊客留了下來，走在安靜的街道上，幾乎獨享著有名的美景。有幾個星期，歐洲最熱鬧的島嶼之一變成了最安靜的島嶼之一。
+
+## 日本第一次發布巨大地震注意
+On August 8, 2024, a magnitude 7.1 earthquake struck off the coast of southern Japan. Soon after, Japan's weather agency gave its first-ever "megaquake advisory." It said the risk of strong shaking and tsunamis along the Nankai Trough was [[greater|taller|younger|thinner]] than usual for about a week. Along the trough, the Philippine Sea [[plate|river|cloud|road]] is pushed under the Eurasian one. Experts had said there is a 70 to 80 percent chance of a huge quake there [[within|beside|toward|except]] 30 years. Many people did not [[realize|remind|repair|relax]] how serious the warning was until they saw empty shelves in stores. Thousands canceled their holidays and bought water and food, and the prime minister canceled a trip abroad. On August 15, nothing unusual had [[occurred|obeyed|offered|ordered]], so the government ended the advisory and told people to go back to normal life.
+> 1 was **greater** than usual（比平常更高）。greater 是「更大的」，the risk is greater 是「風險更高」。taller 是「更高的（身高）」，younger 是「更年輕的」，thinner 是「更瘦的」，都不能和 risk 搭配。
+> 2 the Philippine Sea **plate**（菲律賓海板塊）。plate 是「板塊」，一個板塊被推到另一個板塊下方。river 是「河流」，cloud 是「雲」，road 是「道路」，都不能被推到歐亞板塊下面。
+> 3 **within** 30 years（在三十年內）。within 是「在…之內」，表示時間範圍。beside 是「在旁邊」，toward 是「朝向」，except 是「除了」，都不能和 30 years 搭配說機率的時間範圍。
+> 4 did not **realize** how serious（沒有意識到有多嚴重）。realize 是「了解；意識到」，後面接 how 子句。remind 是「提醒」，要接人；repair 是「修理」，relax 是「放鬆」，都不能接 how serious the warning was。
+> 5 nothing unusual had **occurred**（沒有發生任何異常）。occur 是「發生」。obeyed 是「服從」，offered 是「提供」，ordered 是「命令」，都需要受詞，也不能和 nothing unusual 搭配表示沒發生事情。
++ advisory = 注意報
++ tsunamis = 海嘯
++ trough = 海槽
++ shelves = 貨架
++ prime minister = 首相
+= 2024 年 8 月 8 日，日本南部外海發生了規模 7.1 的地震。不久之後，日本氣象廳發布了史上第一次的「巨大地震注意」。內容是說，大約一個星期內，南海海槽沿線發生強烈搖晃和海嘯的風險比平常更高。在海槽沿線，菲律賓海板塊被推到歐亞板塊下方。專家先前說過，那裡在三十年內發生巨大地震的機率是百分之七十到八十。許多人直到在商店看到空空的貨架，才意識到這個警告有多嚴重。數千人取消了假期，買了水和食物，首相也取消了出國行程。到了 8 月 15 日，沒有發生任何異常，所以政府結束了注意報，請大家恢復正常生活。
+
+## 阿富汗深夜的地震
+Late at night on August 31, 2025, a magnitude 6.0 earthquake hit eastern Afghanistan near the border with Pakistan. Most families were asleep when the ground [[suddenly|politely|neatly|kindly]] started to shake. The quake was only about 8 kilometers [[beneath|toward|during|until]] the surface, so the shaking was very strong. In Kunar province, many homes made of mud brick and wood fell down. More than 800 people died and more than 2,500 were hurt. The timing was very [[unlucky|careful|patient|cheerful]], because the people were indoors and had no time to run out. Blocked roads made rescue hard, and some aid workers had to [[walk|swim|dance|skate]] four to five hours to reach the villages. Helicopters [[carried|cooked|painted|copied]] injured people to hospitals. People around the world sent money and supplies to help the survivors.
+> 1 the ground **suddenly** started to shake（地面突然開始搖晃）。suddenly 是「突然地」，大家正在睡覺時地震毫無預警地來了。politely 是「有禮貌地」，neatly 是「整齊地」，kindly 是「親切地」，都不能形容地面開始搖晃。
+> 2 8 kilometers **beneath** the surface（地表下八公里）。beneath 是「在…下方」。toward 是「朝向」，during 是「在…期間」，until 是「直到」，都不能和 the surface 搭配說明震源在地底多深。
+> 3 The timing was very **unlucky**（時間點非常不幸）。unlucky 是「不幸的」，地震剛好發生在大家都在屋裡睡覺時。careful 是「小心的」，patient 是「有耐心的」，cheerful 是「愉快的」，都不能用來形容地震發生的時間點。
+> 4 had to **walk** four to five hours（必須走四到五個小時）。walk 是「走路」，道路被堵住，只能步行進村。swim 是「游泳」，dance 是「跳舞」，skate 是「溜冰」，都不是在山區被堵住的路上前進的方式。
+> 5 Helicopters **carried** injured people（直升機載運傷者）。carry 是「運送」。cooked 是「煮」，painted 是「油漆」，copied 是「抄寫」，都不能和 injured people 搭配。
++ border = 邊界
++ province = 省
++ mud brick = 泥磚
++ Helicopters = 直升機
++ survivors = 倖存者
+= 2025 年 8 月 31 日深夜，阿富汗東部靠近巴基斯坦邊界的地方發生了規模 6.0 的地震。地面突然開始搖晃時，大多數家庭都在睡覺。這次地震的震源只在地表下約八公里，所以搖晃非常強烈。在庫納爾省，許多用泥磚和木頭蓋的房屋倒塌了。超過八百人死亡，超過兩千五百人受傷。發生的時間點非常不幸，因為人們都在屋裡，沒有時間跑出來。道路被堵住讓救援變得困難，有些救援人員必須走四到五個小時才能到達村莊。直升機把傷者載到醫院。世界各地的人捐錢和物資來幫助倖存者。
+
+## 土耳其與敘利亞的雙強震
+On February 6, 2023, two powerful earthquakes hit southern Turkey and northern Syria, only hours apart. Turkey has many earthquakes because it lies where several [[plates|rivers|clouds|roads]] meet. The two quakes [[caused|obeyed|invited|cured]] terrible damage. The Turkish government said about 173,000 buildings fell down or were badly damaged. By February 25, the number of deaths had risen above 50,000. More than 9,000 aftershocks followed, and the [[constant|careful|polite|honest]] fear kept many people out of their homes. About 1.9 million people stayed in shelters, hotels, or public buildings. Rescue teams from around the world [[rushed|wasted|tasted|hated]] to help. They [[searched|baked|folded|copied]] through broken concrete day and night, and they sometimes found people alive after many days. Since then, Turkey has talked a lot about building safer homes.
+> 1 where several **plates** meet（幾個板塊交會的地方）。plate 是「板塊」，板塊交會處容易發生地震。rivers 是「河流」，clouds 是「雲」，roads 是「道路」，它們交會的地方不會讓一個國家地震特別多。
+> 2 **caused** terrible damage（造成嚴重的破壞）。cause 是「引起；造成」，常和 damage 搭配。obeyed 是「服從」，invited 是「邀請」，cured 是「治療」，都不能和 damage 搭配表示造成損害。
+> 3 the **constant** fear（持續不斷的恐懼）。constant 是「不斷的」，餘震超過九千次，恐懼一直都在。careful 是「小心的」，polite 是「有禮貌的」，honest 是「誠實的」，都是形容人的字，不能形容 fear。
+> 4 **rushed** to help（趕來幫忙）。rush 是「急忙趕去」，後面接 to help。wasted 是「浪費」，tasted 是「嚐」，hated 是「討厭」，都不能和 to help 搭配說明救難隊趕來救援。
+> 5 **searched** through broken concrete（在碎裂的水泥中搜尋）。search through 是「仔細搜尋」，所以有時候能找到生還者。baked 是「烘烤」，folded 是「摺」，copied 是「抄寫」，都不能和 through broken concrete 搭配。
++ powerful = 強大的
++ aftershocks = 餘震
++ shelters = 收容所
++ concrete = 混凝土
++ alive = 活著的
+= 2023 年 2 月 6 日，兩場強烈地震相隔僅數小時，襲擊了土耳其南部和敘利亞北部。土耳其地震很多，因為它位在幾個板塊交會的地方。這兩場地震造成了嚴重的破壞。土耳其政府說，大約十七萬三千棟建築倒塌或嚴重受損。到了 2 月 25 日，死亡人數已經超過五萬人。之後發生了九千多次餘震，持續不斷的恐懼讓許多人不敢回家。大約一百九十萬人住在收容所、旅館或公共建築裡。來自世界各地的救難隊趕來幫忙。他們日夜在碎裂的混凝土中搜尋，有時在好幾天之後還能找到活著的人。從那時起，土耳其就經常討論要蓋更安全的房屋。
+
+## 口袋裡的地震儀
+Many people carry a small earthquake detector without knowing it: their phone. Inside every smartphone is a sensor that notices when the screen turns. Google uses this sensor in its Android Earthquake Alerts System. When a phone that is lying still feels the first shaking, it sends a signal to a server. If many phones in one area send signals at the same time, the system decides the [[earthquake|flood|drought|typhoon]] is real and warns people nearby. Most phone users never [[realize|remind|repair|recycle]] that their phones are helping. Even a small [[amount|address|habit|fashion]] of warning time helps, because people can [[hide|bake|swim|sing]] under a desk before the strong shaking arrives. In a study, Google said the system had found more than 18,000 earthquakes and [[sent|tasted|folded|painted]] alerts in 98 countries. In one survey, 85 percent of users said the alerts were very helpful.
+> 1 decides the **earthquake** is real（判定地震是真的）。earthquake 是「地震」，手機感應到的是搖晃。flood 是「洪水」，drought 是「乾旱」，typhoon 是「颱風」，手機的感應器都不是靠搖晃來發現這些災害。
+> 2 never **realize** that（從來沒有意識到）。realize 是「了解；意識到」，接 that 子句。remind 是「提醒」，要接人；repair 是「修理」，recycle 是「回收」，都不能接 that their phones are helping。
+> 3 a small **amount** of warning time（一點點預警時間）。amount 是「數量」，接不可數名詞 time。address 是「地址」，habit 是「習慣」，fashion 是「流行」，都不能放在 a small ___ of warning time 裡表示多少。
+> 4 **hide** under a desk（躲到桌子底下）。hide 是「躲藏」，地震時要躲到桌下保護自己。bake 是「烘烤」，swim 是「游泳」，sing 是「唱歌」，都不能和 under a desk 搭配，也不是地震來時該做的事。
+> 5 **sent** alerts（發出警報）。send 是「發送」，和 alerts 搭配。tasted 是「嚐」，folded 是「摺」，painted 是「油漆」，都不能和 alerts 搭配。
++ detector = 偵測器
++ sensor = 感應器
++ signal = 訊號
++ server = 伺服器
++ survey = 調查
+= 許多人身上都帶著一台小小的地震偵測器卻不知道，那就是他們的手機。每支智慧型手機裡都有一個感應器，能察覺螢幕何時轉向。谷歌把這個感應器用在它的安卓地震警報系統裡。當一支靜止放著的手機感覺到最初的搖晃時，它會傳送訊號到伺服器。如果同一地區有許多手機同時傳送訊號，系統就會判定地震是真的，並警告附近的人。大多數手機使用者從來沒有意識到自己的手機正在幫忙。即使只有一點點預警時間也有幫助，因為人們可以在強烈搖晃來臨前躲到桌子底下。谷歌在一項研究中說，這個系統已經偵測到超過一萬八千次地震，並在九十八個國家發出警報。在一項調查中，百分之八十五的使用者說這些警報非常有幫助。
+
+## 鈴響之後躲到桌下
+Last Thursday, our school held a big [[earthquake|picnic|birthday|concert]] drill. At ten o'clock, a loud bell rang, and our teacher shouted, "Drop, cover, and hold on!" We quickly got down and hid [[beneath|toward|during|since]] our desks. I held the leg of my desk with one hand and covered my head with the other. After one minute, the teacher told us to walk out of the classroom. We did not run or talk, and we covered our heads with our schoolbags. Everyone went to the safe [[zone|menu|hobby|joke]] in the middle of the playground, far from buildings and trees. Then each class [[counted|baked|wrapped|tasted]] its students. Our principal said we did a good job, but some students in other classes were too slow. She said that we should [[practice|borrow|forget|copy]] again next month, because a real quake gives us no time to think.
+> 1 an **earthquake** drill（地震演習）。earthquake 是「地震」，後面的「趴下、掩護、穩住」就是地震時的動作。picnic 是「野餐」，birthday 是「生日」，concert 是「音樂會」，都不需要躲到桌子底下演習。
+> 2 hid **beneath** our desks（躲在桌子底下）。beneath 是「在…下方」。toward 是「朝向」，during 是「在…期間」，since 是「自從」，都不能和 our desks 搭配表示躲藏的位置。
+> 3 the safe **zone**（安全區域）。zone 是「地區；區域」，操場中間遠離建築物的地方就是安全區。menu 是「菜單」，hobby 是「嗜好」，joke 是「笑話」，都不是可以走過去集合的地方。
+> 4 each class **counted** its students（每班清點人數）。count 是「計算；點數」，疏散後要點名。baked 是「烘烤」，wrapped 是「包裹」，tasted 是「嚐」，都不能用在學生身上表示點名。
+> 5 we should **practice** again（我們應該再練習一次）。practice 是「練習」，演習就是練習。borrow 是「借」，forget 是「忘記」，copy 是「抄寫」，都和校長希望大家下次做得更好的意思不合。
++ drill = 演習
++ cover = 掩護
++ schoolbags = 書包
++ playground = 操場
++ principal = 校長
+= 上星期四，我們學校舉行了地震演習。十點整，響起很大的鈴聲，老師大喊：「趴下、掩護、穩住！」我們很快蹲下，躲在桌子底下。我一手抓住桌腳，另一手護住頭。一分鐘後，老師要我們走出教室。我們不跑也不說話，並用書包護著頭。大家走到操場中間的安全區域，遠離建築物和樹木。接著每一班清點自己的學生。校長說我們做得很好，但其他班有些學生動作太慢。她說我們下個月應該再練習一次，因為真正的地震不會給我們時間思考。
+
+## 每週一百元的零用錢
+When I started junior high, my parents decided to give me 100 dollars [[per|through|among|beside]] week. At first, I felt rich. I bought bubble tea on Monday, snacks on Tuesday, and stickers on Wednesday. By Thursday, my wallet was empty. I did not [[realize|remind|repair|rent]] how fast small things could add up. My older sister showed me how to write down every dollar I spent. After two weeks, I saw that I spent a large [[amount|address|habit|temple]] of my money on drinks. So I made a new plan. Now I [[save|cook|paint|fold]] 30 dollars every week in a jar on my desk, and I only buy bubble tea on Fridays. Last month, I used my savings to buy a birthday gift for my mom. She was so [[surprised|thirsty|sleepy|empty]] that she hugged me for a long time.
+> 1 100 dollars **per** week（每週一百元）。per 是「每…」，per week 是「每週」。through 是「穿過」，among 是「在…之中」，beside 是「在旁邊」，都不能接 week 表示每週給多少錢。
+> 2 did not **realize** how fast（沒有意識到有多快）。realize 是「了解；意識到」，接 how 子句。remind 是「提醒」，要接人；repair 是「修理」，rent 是「租」，都不能接 how fast small things could add up。
+> 3 a large **amount** of my money（我的錢中很大的一部分）。amount 是「數量」，接 money 這種不可數名詞。address 是「地址」，habit 是「習慣」，temple 是「廟宇」，都不能放在 a large ___ of my money 裡表示多少錢。
+> 4 I **save** 30 dollars（我存三十元）。save 是「存（錢）」，後面說放進罐子、用存款買禮物。cook 是「煮」，paint 是「油漆」，fold 是「摺」，都不能和 30 dollars 搭配表示存錢。
+> 5 so **surprised**（那麼驚喜）。surprised 是「驚訝的」，收到孩子用存款買的禮物而感動地抱住他。thirsty 是「口渴的」，sleepy 是「想睡的」，empty 是「空的」，都不會讓媽媽抱住孩子很久。
++ bubble tea = 珍珠奶茶
++ stickers = 貼紙
++ wallet = 錢包
++ jar = 罐子
++ savings = 存款
+= 我上國中的時候，爸媽決定每週給我一百元。一開始，我覺得自己很富有。我星期一買珍珠奶茶，星期二買零食，星期三買貼紙。到了星期四，我的錢包就空了。我沒有意識到小東西加起來會花得這麼快。姊姊教我把花的每一塊錢都記下來。兩週後，我發現自己把很大一部分的錢花在飲料上。所以我訂了新計畫。現在我每週把三十元存在書桌上的罐子裡，而且只在星期五買珍珠奶茶。上個月，我用存款買了生日禮物給媽媽。她非常驚喜，抱了我好久。
+
+## 打破奶奶的盤子
+My grandmother has a set of blue and white [[plates|pillows|rulers|blankets]] that she got on her wedding day. She only uses them for Lunar New Year dinners. Last year, I offered to help her carry them to the table. The kitchen floor was wet, and that [[caused|obeyed|invited|rented]] me to slip. One plate fell and broke into pieces. I felt so [[unlucky|polite|wooden|cotton]] and so sorry. I thought Grandma would be angry, but she only checked my hands to see if I was hurt. Then she smiled and said a Taiwanese saying: breaking something at New Year means peace every year. She [[picked|baked|tasted|hated]] up the pieces carefully and kept one in a small box. "Now this plate has a story," she said. This year, I carried the plates again, very slowly, and none of them broke. Grandma [[laughed|whispered|slept|yawned]] and said I had learned well.
+> 1 blue and white **plates**（青花盤子）。plate 在這裡是「盤子」，後面說年夜飯時拿來用、打破成碎片。pillows 是「枕頭」，rulers 是「尺」，blankets 是「毯子」，都不會放上餐桌，也不會摔成碎片。
+> 2 that **caused** me to slip（害我滑倒）。cause 是「引起；導致」，cause + 人 + to V 表示「使某人…」。obeyed 是「服從」，invited 是「邀請」，rented 是「租」，濕地板都不能做這些事。
+> 3 felt so **unlucky**（覺得好倒楣）。unlucky 是「倒楣的」，在過年打破奶奶珍貴的盤子。polite 是「有禮貌的」，wooden 是「木製的」，cotton 是「棉製的」，都不是打破盤子後的心情。
+> 4 **picked** up the pieces（撿起碎片）。pick up 是「撿起」。baked 是「烘烤」，tasted 是「嚐」，hated 是「討厭」，都不能和 up 搭配表示把碎片撿起來。
+> 5 Grandma **laughed**（奶奶笑了）。laugh 是「笑」，奶奶看到孫子學會小心而開心。whispered 是「低語」，slept 是「睡覺」，yawned 是「打呵欠」，都和她說「你學得很好」時的高興心情不合。
++ wedding = 婚禮
++ Lunar New Year = 農曆新年
++ slip = 滑倒
++ pieces = 碎片
++ peace = 平安
+= 我奶奶有一套藍白相間的盤子，是她結婚那天收到的。她只在農曆年夜飯時使用。去年，我主動幫她把盤子端上桌。廚房地板是濕的，害我滑了一跤。一個盤子掉下去摔成碎片。我覺得好倒楣，也非常抱歉。我以為奶奶會生氣，但她只是檢查我的手有沒有受傷。接著她笑著說了一句台灣俗語：過年打破東西代表歲歲平安。她小心地把碎片撿起來，留了一片放在小盒子裡。她說：「現在這個盤子有故事了。」今年我又端了盤子，走得非常慢，一個都沒打破。奶奶笑了，說我學得很好。
+
+## 隔壁裝潢的噪音
+Last month, our neighbors started to fix up their apartment. From eight in the morning until six at night, there was a [[constant|careful|cheerful|generous]] noise of machines. I could not study at home, and my baby brother could not sleep [[comfortably|rudely|honestly|wisely]] during his afternoon nap. The noise even [[caused|obeyed|invited|hired]] my mom to get headaches. My dad decided to talk to the neighbors [[politely|lazily|wildly|noisily]] instead of getting angry. They said sorry and promised to stop the loudest work during lunchtime. They also gave us a box of pineapple cakes. After that, I went to the library on weekday afternoons, and my brother napped in my grandparents' apartment. The work [[ended|cooked|wrapped|painted]] two weeks later. Now our neighbors have a beautiful new home, and we have become good friends.
+> 1 a **constant** noise（不斷的噪音）。constant 是「不斷的」，從早上八點到晚上六點都有噪音。careful 是「小心的」，cheerful 是「愉快的」，generous 是「慷慨的」，都是形容人的字，不能形容 noise。
+> 2 sleep **comfortably**（舒服地睡）。comfortably 是「舒服地」，噪音讓弟弟睡不好。rudely 是「無禮地」，honestly 是「誠實地」，wisely 是「明智地」，都不能形容嬰兒睡覺的樣子。
+> 3 **caused** my mom to get headaches（讓媽媽頭痛）。cause 是「引起；導致」，cause + 人 + to V。obeyed 是「服從」，invited 是「邀請」，hired 是「雇用」，噪音都不能做這些事。
+> 4 talk to the neighbors **politely**（有禮貌地和鄰居談）。politely 是「有禮貌地」，和後面的 instead of getting angry 相對。lazily 是「懶散地」，wildly 是「狂野地」，noisily 是「吵鬧地」，都不是和「不生氣」相對的說話方式。
+> 5 The work **ended**（工程結束了）。end 是「結束」，後面說鄰居有了新家。cooked 是「煮」，wrapped 是「包裹」，painted 是「油漆」，都需要受詞，也不能說工程結束。
++ apartment = 公寓
++ machines = 機器
++ headaches = 頭痛
++ pineapple cakes = 鳳梨酥
++ napped = 小睡
+= 上個月，我們的鄰居開始整修他們的公寓。從早上八點到晚上六點，機器的噪音不斷。我在家無法讀書，小弟弟下午也沒辦法舒服地睡午覺。噪音甚至讓我媽媽頭痛。我爸爸決定有禮貌地去和鄰居談，而不是生氣。他們道了歉，並答應在午餐時間停止最吵的工程。他們還送我們一盒鳳梨酥。之後，我平日下午都去圖書館，弟弟則在爺爺奶奶的公寓午睡。工程在兩週後結束了。現在我們的鄰居有了漂亮的新家，我們也成了好朋友。
+
+## 公園裡的鞦韆
+My little sister is five years old, and she is the most [[active|wooden|plastic|cotton]] person in our family. She never sits still. Every Sunday afternoon, I take her to the park near our home. Her favorite thing is the swing. She sits on it, holds the ropes, and shouts, "Higher!" I push her, and she flies [[back and forth|sooner or later|more or less|as a result]] while she laughs. Last week, she told me she wanted to swing by herself. I showed her how to move her legs. At first she could not do it, and she almost cried. But she kept trying. [[Suddenly|Politely|Neatly|Warmly]], she found the right timing, and the swing started to move on its own. She was so [[proud|thirsty|sleepy|rainy]] of herself. On the way home, she held my hand and [[told|cooked|painted|folded]] every person we met, "I can swing by myself now!"
+> 1 the most **active** person（最活潑的人）。active 是「活躍的；好動的」，後面說她從來坐不住。wooden 是「木製的」，plastic 是「塑膠的」，cotton 是「棉製的」，都和「從來坐不住」的描述不合。
+> 2 flies **back and forth**（來回飛盪）。back and forth 是「來回地」，盪鞦韆就是前後來回。sooner or later 是「遲早」，more or less 是「差不多」，as a result 是「結果」，都不能描述鞦韆的擺動。
+> 3 **Suddenly**, she found the right timing（突然間，她抓到了節奏）。suddenly 是「突然地」，一直失敗之後突然成功了。Politely 是「有禮貌地」，Neatly 是「整齊地」，Warmly 是「溫暖地」，都不能形容抓到節奏的那一刻。
+> 4 so **proud** of herself（對自己很驕傲）。be proud of 是「以…為榮」，後面她到處跟人炫耀。thirsty 是「口渴的」，sleepy 是「想睡的」，rainy 是「下雨的」，都不能接 of herself。
+> 5 **told** every person we met（告訴遇到的每個人）。tell 是「告訴」，後面接說的話。cooked 是「煮」，painted 是「油漆」，folded 是「摺」，都不能接人再接一句話。
++ still = 靜止的
++ swing = 鞦韆
++ ropes = 繩子
++ timing = 時機
++ on its own = 自己
+= 我妹妹五歲，是我們家最活潑好動的人，她從來坐不住。每個星期天下午，我都帶她去家附近的公園。她最喜歡盪鞦韆。她坐上去，抓著繩子，大喊：「再高一點！」我推她，她一邊笑一邊來回飛盪。上星期，她說她想自己盪。我教她怎麼擺動雙腳。一開始她做不到，差點哭了。但她一直嘗試。突然間，她抓到了正確的時機，鞦韆開始自己動了起來。她對自己感到非常驕傲。回家的路上，她牽著我的手，告訴遇到的每一個人：「我現在會自己盪鞦韆了！」
+
+## 演講比賽前的雙腿
+Last spring, my English teacher chose me to give a speech in front of the whole school. I practiced every night for three weeks. On the day of the contest, I walked up to the front of the hall, and I [[suddenly|politely|honestly|neatly]] forgot my first sentence. My legs began to [[quake|smile|laugh|cheer]], and my hands were cold. Then I saw my best friend in the third row. She smiled and gave me a thumbs-up. I took a deep breath and [[realized|reminded|repaired|rescued]] that I knew the speech very well. I started again, slowly, and the words came back. When I finished, everyone [[cheered|whispered|slept|argued]]. I did not win first place, but I won third. More important, I learned that being nervous is normal. Now, whenever I feel [[afraid|thirsty|hungry|sleepy]] before a test, I take a deep breath and remember that day.
+> 1 I **suddenly** forgot（我突然忘了）。suddenly 是「突然地」，明明練習了三週，上台卻一下子忘詞。politely 是「有禮貌地」，honestly 是「誠實地」，neatly 是「整齊地」，都不能形容忘記台詞。
+> 2 My legs began to **quake**（我的雙腿開始發抖）。quake 是「顫抖」，緊張時腿會發抖。smile 是「微笑」，laugh 是「大笑」，cheer 是「歡呼」，腿都不會做這些事。
+> 3 **realized** that I knew the speech（意識到我很熟這篇演講）。realize 是「領悟；意識到」，接 that 子句。reminded 是「提醒」，要接人；repaired 是「修理」，rescued 是「拯救」，都不能接 that I knew the speech。
+> 4 everyone **cheered**（大家鼓掌）。cheer 是「歡呼」，演講結束時觀眾會為他歡呼。whispered 是「低語」，slept 是「睡覺」，argued 是「爭吵」，都不是聽完演講後全場的反應。
+> 5 feel **afraid** before a test（考試前感到害怕）。afraid 是「害怕的」，和前面的 nervous 相呼應。thirsty 是「口渴的」，hungry 是「飢餓的」，sleepy 是「想睡的」，深呼吸都不能解決這些感覺，也和演講時的緊張無關。
++ speech = 演講
++ contest = 比賽
++ thumbs-up = 比讚
++ breath = 呼吸
++ nervous = 緊張的
+= 去年春天，英文老師選我在全校面前演講。我連續三週每天晚上都在練習。比賽那天，我走到禮堂前面，突然忘了第一句話。我的雙腿開始發抖，雙手冰冷。這時我看到最好的朋友坐在第三排。她對我微笑，還比了個讚。我深吸一口氣，意識到自己其實非常熟悉這篇演講。我慢慢地重新開始，話語就回來了。我講完時，大家都為我歡呼。我沒有得到第一名，但得了第三名。更重要的是，我學到緊張是很正常的。現在每當我在考試前感到害怕，就會深呼吸，想起那一天。
+
+## 海生館的海底隧道
+During summer vacation, my family visited the National Museum of Marine Biology and Aquarium in Pingtung. The best part was the long [[undersea|homemade|secondhand|handmade]] tunnel. We stood on a moving walkway while sharks and huge fish swam over our heads. It felt like we were walking on the ocean floor. My little brother pressed his face against the glass for a long time. A worker told us that the fish are most [[active|wooden|honest|cotton]] at feeding time, so we waited until three o'clock. When the diver dropped food into the water, the fish [[rushed|wasted|tasted|hated]] toward him. The worker explained that he must give the right [[amount|address|fault|hobby]] of food every day, because too much food makes the water dirty. Before we left, my brother bought a toy shark and said he wanted to [[become|borrow|forget|repair]] an ocean scientist one day.
+> 1 the long **undersea** tunnel（長長的海底隧道）。undersea 是「海底的」，後面說鯊魚從頭上游過，像走在海床上。homemade 是「自製的」，secondhand 是「二手的」，handmade 是「手工的」，都不能說明為什麼魚會在頭上游。
+> 2 most **active** at feeding time（餵食時間最活躍）。active 是「活躍的」，魚在吃東西時最活潑。wooden 是「木製的」，honest 是「誠實的」，cotton 是「棉製的」，都不是值得等到三點去看的樣子。
+> 3 the fish **rushed** toward him（魚衝向他）。rush 是「衝；急忙前往」，接 toward。wasted 是「浪費」，tasted 是「嚐」，hated 是「討厭」，都不能和 toward him 搭配表示魚游過去。
+> 4 the right **amount** of food（適量的食物）。amount 是「數量」，接不可數名詞 food，後面說太多會讓水變髒。address 是「地址」，fault 是「過錯」，hobby 是「嗜好」，都不能放在 the right ___ of food 裡表示分量。
+> 5 **become** an ocean scientist（成為海洋科學家）。become 是「成為」。borrow 是「借」，forget 是「忘記」，repair 是「修理」，都不能和 an ocean scientist 搭配表示未來的夢想。
++ Aquarium = 水族館
++ walkway = 走道
++ sharks = 鯊魚
++ diver = 潛水員
++ feeding = 餵食
+= 暑假期間，我們全家去參觀了屏東的國立海洋生物博物館。最棒的是長長的海底隧道。我們站在電動走道上，鯊魚和巨大的魚從我們頭上游過，感覺就像走在海床上。我弟弟把臉貼在玻璃上好久。一位工作人員告訴我們，魚在餵食時間最活躍，所以我們等到三點。潛水員把食物丟進水裡時，魚群都衝向他。工作人員解釋，他每天必須給適量的食物，因為食物太多會讓水變髒。離開前，弟弟買了一隻玩具鯊魚，說他有一天想成為海洋科學家。
+
+## 學校旁的限速三十
+The road in front of our school is a school [[zone|menu|hobby|fever]]. Cars must not go faster than 30 kilometers [[per|through|among|toward]] hour there. But many drivers ignore the sign, especially in the morning when they are late. Last year, a fast motorcycle almost hit a student at the crosswalk. Speeding can [[cause|obey|rent|borrow]] terrible accidents, so our student council decided to do something. We made big colorful posters and [[hung|boiled|tasted|fried]] them on the school fence. Every morning, two student volunteers in yellow vests stand near the crosswalk with the traffic police. They wave flags and remind drivers to slow down. The city also painted bright red lines on the road. Now most drivers go more [[slowly|loudly|rudely|bravely]] near our school. Our principal says the street has become much safer for everyone.
+> 1 a school **zone**（學校區域）。zone 是「地區；區域」，school zone 是學校周邊的限速區。menu 是「菜單」，hobby 是「嗜好」，fever 是「發燒」，都不能指學校前面的那段路。
+> 2 30 kilometers **per** hour（每小時三十公里）。per 是「每…」，per hour 是「每小時」。through 是「穿過」，among 是「在…之中」，toward 是「朝向」，都不能接 hour 表示速度。
+> 3 Speeding can **cause** terrible accidents（超速會造成可怕的意外）。cause 是「導致」，和 accidents 搭配。obey 是「服從」，rent 是「租」，borrow 是「借」，都不能和 accidents 搭配。
+> 4 **hung** them on the school fence（把它們掛在學校圍牆上）。hang 的過去式 hung 是「掛」。boiled 是「煮沸」，tasted 是「嚐」，fried 是「油炸」，都不能和 on the school fence 搭配表示把海報掛起來。
+> 5 go more **slowly**（開得比較慢）。slowly 是「慢慢地」，這正是放慢速度的結果。loudly 是「大聲地」，rudely 是「無禮地」，bravely 是「勇敢地」，都不是限速宣導想讓駕駛做到的事。
++ ignore = 忽視
++ crosswalk = 斑馬線
++ Speeding = 超速
++ student council = 學生會
++ volunteers = 志工
+= 我們學校前面的道路是學校區域，車子在那裡不能開超過每小時三十公里。但很多駕駛不理會標誌，特別是早上快遲到的時候。去年，一輛快速的機車差點在斑馬線上撞到一名學生。超速會造成可怕的意外，所以我們的學生會決定做點什麼。我們做了色彩鮮豔的大海報，掛在學校圍牆上。每天早上，兩名穿黃色背心的學生志工和交通警察一起站在斑馬線旁。他們揮舞旗子，提醒駕駛放慢速度。市政府也在路上漆了鮮紅色的線。現在大多數駕駛在我們學校附近都開得比較慢。校長說這條街對每個人來說都安全多了。
+
+## 倒楣透頂的星期一
+Last Monday was the most [[unlucky|polite|plastic|cotton]] day of my life. First, my alarm clock did not ring, so I woke up late. I ran to the bus stop, but the bus left just as I got there. When I finally reached school, it [[suddenly|politely|kindly|warmly]] started to rain, and I did not have an umbrella. In class, I realized that I had left my homework on the kitchen table. At lunch, I dropped my lunch box on the floor. My friend Kevin laughed and said, "Bad things often [[occur|obey|offer|borrow]] together." He shared his rice with me. After school, my mom picked me up and [[brought|baked|wasted|hated]] my favorite soup. She said that a bad day is just one day, not a bad life. That night, I went to bed early and set [[two|zero|half|empty]] alarm clocks.
+> 1 the most **unlucky** day（最倒楣的一天）。unlucky 是「倒楣的」，後面列出鬧鐘沒響、錯過公車等一連串倒楣事。polite 是「有禮貌的」，plastic 是「塑膠的」，cotton 是「棉製的」，都不能用來形容發生這些事的一天。
+> 2 it **suddenly** started to rain（突然下起雨來）。suddenly 是「突然地」，而且他沒帶傘。politely 是「有禮貌地」，kindly 是「親切地」，warmly 是「溫暖地」，都不能形容天氣開始下雨。
+> 3 Bad things often **occur** together（壞事常常一起發生）。occur 是「發生」，不接受詞。obey 是「服從」，offer 是「提供」，borrow 是「借」，都需要受詞，也不能說事情發生。
+> 4 **brought** my favorite soup（帶來我最喜歡的湯）。bring 的過去式 brought 是「帶來」。baked 是「烘烤」，湯不是烤的；wasted 是「浪費」，hated 是「討厭」，都和媽媽安慰孩子的情境不合。
+> 5 set **two** alarm clocks（設了兩個鬧鐘）。two 是「兩個」，因為早上鬧鐘沒響，所以多設一個以防萬一。zero 是「零」，half 是「一半」，empty 是「空的」，都不能和 alarm clocks 搭配表示多設鬧鐘。
++ alarm clock = 鬧鐘
++ bus stop = 公車站
++ umbrella = 雨傘
++ lunch box = 便當盒
++ shared = 分享
+= 上星期一是我人生中最倒楣的一天。首先，我的鬧鐘沒響，所以我睡過頭了。我跑到公車站，公車卻剛好在我到的時候開走。我終於到學校時，突然下起雨來，我又沒帶傘。上課時，我發現自己把作業忘在廚房餐桌上。午餐時，我把便當盒掉在地上。我的朋友凱文笑著說：「壞事常常一起發生。」他把他的飯分給我吃。放學後，媽媽來接我，還帶了我最喜歡的湯。她說糟糕的一天只是一天，不是糟糕的人生。那天晚上，我早早上床，設了兩個鬧鐘。
+
+## 手搖飲裡的糖
+Many students in my class drink bubble tea almost every day. In health class, our teacher showed us how much sugar is in one large cup. The [[amount|address|fault|fashion]] surprised all of us: it had more than ten spoons of sugar! She said that some students drink three or four cups [[per|through|among|despite]] week. Too much sugar can [[cause|cure|rent|obey]] health problems like bad teeth and weight gain. After class, my friends and I made a deal. We would order drinks with less sugar, and we would only buy one cup on Fridays. At first, the drinks tasted strange. But after two weeks, we [[realized|reminded|repaired|rented]] that we could still enjoy the tea flavor. Now, when I drink something too sweet, I feel [[sick|proud|brave|honest]]. Our teacher was happy to hear about our deal and shared it with other classes.
+> 1 The **amount** surprised all of us（那個量讓我們都很驚訝）。amount 是「數量」，指一杯飲料裡的糖量。address 是「地址」，fault 是「過錯」，fashion 是「流行」，後面說「超過十匙糖」，指的是數量，不是這些東西。
+> 2 three or four cups **per** week（每週三、四杯）。per 是「每…」。through 是「穿過」，among 是「在…之中」，despite 是「儘管」，都不能接 week 表示頻率。
+> 3 can **cause** health problems（會導致健康問題）。cause 是「導致」，和 problems 搭配。cure 是「治療」，糖不能治療蛀牙和體重增加；rent 是「租」，obey 是「服從」，都不能和 health problems 搭配。
+> 4 we **realized** that（我們發現）。realize 是「了解；發現」，接 that 子句。reminded 是「提醒」，要接人；repaired 是「修理」，rented 是「租」，都不能接 that we could still enjoy the tea flavor。
+> 5 I feel **sick**（我覺得不舒服）。sick 是「噁心的；不舒服的」，習慣少糖後，太甜的東西會讓人不舒服。proud 是「驕傲的」，brave 是「勇敢的」，honest 是「誠實的」，喝到太甜的東西都不會讓人有這些感覺。
++ spoons = 湯匙
++ weight gain = 體重增加
++ deal = 約定
++ flavor = 味道
++ sweet = 甜的
+= 我們班上很多同學幾乎每天都喝珍珠奶茶。健康課時，老師讓我們看一大杯飲料裡有多少糖。那個量讓我們都很驚訝：裡面有超過十匙的糖！她說有些學生每週喝三、四杯。太多糖會導致蛀牙和體重增加等健康問題。下課後，我和朋友們做了一個約定。我們點飲料時要選少糖，而且只在星期五買一杯。一開始，飲料喝起來怪怪的。但兩週後，我們發現自己仍然能享受茶的味道。現在我喝到太甜的東西會覺得不舒服。老師很高興聽到我們的約定，還分享給其他班級。
+
+## 花蓮旅館裡的小地震
+Last winter, my family took a trip to Hualien. On the second night, we were sitting [[comfortably|rudely|honestly|unfairly]] on the hotel bed and watching TV. Then the windows began to [[quake|smile|laugh|giggle]], and the lamp moved a little. "It's an [[earthquake|orange|umbrella|oven]]!" my mom said. My dad told us to stay away from the windows and protect our heads. The shaking stopped after about ten seconds. On the news, we learned that it was only magnitude 4.5. My dad explained that small quakes happen in Hualien quite often, and the hotel was built to be strong. Still, my little brother was [[scared|thirsty|crowded|hungry]] and slept in my parents' bed that night. The next morning, the hotel staff [[checked|fried|boiled|swallowed]] every room and gave each guest a free breakfast. We all laughed about it later.
+> 1 sitting **comfortably**（舒服地坐著）。comfortably 是「舒服地」，全家在旅館床上看電視放鬆。rudely 是「無禮地」，honestly 是「誠實地」，unfairly 是「不公平地」，都不是坐在床上看電視的樣子。
+> 2 the windows began to **quake**（窗戶開始震動）。quake 是「震動」，地震時窗戶會晃動。smile 是「微笑」，laugh 是「大笑」，giggle 是「咯咯笑」，窗戶都不會做這些動作。
+> 3 It's an **earthquake**!（是地震！）。earthquake 是「地震」，窗戶震動、燈在晃、後面也說規模 4.5。orange 是「柳橙」，umbrella 是「雨傘」，oven 是「烤箱」，都不能用規模來量，也不會讓爸爸叫大家保護頭部遠離窗戶。
+> 4 was **scared**（很害怕）。scared 是「害怕的」，所以那晚和爸媽一起睡。thirsty 是「口渴的」，crowded 是「擁擠的」，hungry 是「飢餓的」，都不會讓弟弟跑去和爸媽一起睡的理由。
+> 5 **checked** every room（檢查每個房間）。check 是「檢查」，地震後要確認房間沒有損壞。fried 是「油炸」，boiled 是「煮沸」，swallowed 是「吞下」，都不能和 every room 搭配。
++ lamp = 燈
++ protect = 保護
++ magnitude = 規模
++ staff = 員工
++ guest = 客人
+= 去年冬天，我們全家去花蓮旅行。第二天晚上，我們正舒服地坐在旅館床上看電視。接著窗戶開始震動，檯燈也晃了一下。「是地震！」媽媽說。爸爸要我們遠離窗戶、保護頭部。搖晃大約十秒後就停了。從新聞上，我們得知那只是規模 4.5 的地震。爸爸解釋，花蓮常常有小地震，而且這間旅館蓋得很堅固。不過，我弟弟還是很害怕，那天晚上睡在爸媽的床上。隔天早上，旅館員工檢查了每個房間，還送每位客人一份免費早餐。後來我們都笑著談起這件事。
+
+## 爺爺的搖椅
+My grandfather has an old wooden rocking chair on his balcony. Every evening after dinner, he sits in it and moves slowly [[back and forth|sooner or later|by and large|all in all]]. He says it helps him think. When I was little, I sat on his lap and listened to his stories about the farm where he grew up. The chair made a [[constant|careful|patient|cheerful]] creaking sound, but I loved it. Last year, one leg of the chair broke. Grandpa was very sad, so my dad and I [[repaired|rented|reminded|refused]] it together on a Sunday. It took us four hours. When Grandpa sat in it again, he leaned back [[comfortably|rudely|politely|angrily]] and closed his eyes. "It's even better than before," he said. Now I sometimes sit in the chair myself when I need to think. I hope I can [[keep|borrow|forget|fold]] it forever.
+> 1 moves slowly **back and forth**（慢慢地前後搖動）。back and forth 是「來回地」，搖椅就是前後搖。sooner or later 是「遲早」，by and large 是「大致上」，all in all 是「總而言之」，都不能描述搖椅的動作。
+> 2 a **constant** creaking sound（不停的嘎吱聲）。constant 是「不斷的」，搖椅一直搖就一直響。careful 是「小心的」，patient 是「有耐心的」，cheerful 是「愉快的」，都是形容人的字，不能形容 sound。
+> 3 we **repaired** it（我們修好了它）。repair 是「修理」，椅腳斷了需要修。rented 是「租」，reminded 是「提醒」，refused 是「拒絕」，都不能解決椅腳斷掉的問題，也不需要花四個小時。
+> 4 leaned back **comfortably**（舒服地往後靠）。comfortably 是「舒服地」，後面爺爺說比以前更好。rudely 是「無禮地」，politely 是「有禮貌地」，angrily 是「生氣地」，都不能形容坐在搖椅上往後靠的樣子。
+> 5 **keep** it forever（永遠留著它）。keep 是「保有」，和 forever 搭配。borrow 是「借」，forget 是「忘記」，fold 是「摺」，都和他珍惜這張椅子、希望一直擁有它的心情不合。
++ rocking chair = 搖椅
++ balcony = 陽台
++ lap = 腿上
++ creaking = 嘎吱作響的
++ leaned = 靠
+= 我爺爺的陽台上有一張舊木頭搖椅。每天晚餐後，他都坐在上面，慢慢地前後搖動。他說這樣有助於他思考。我小時候會坐在他腿上，聽他講他從小長大的農場的故事。椅子一直發出嘎吱嘎吱的聲音，但我很喜歡。去年，椅子的一隻腳斷了。爺爺非常難過，所以我和爸爸在一個星期天一起把它修好，花了我們四個小時。爺爺再次坐上去時，他舒服地往後靠，閉上眼睛。他說：「比以前更好了。」現在我需要思考的時候，有時也會自己坐在那張椅子上。我希望能永遠留著它。
+
+## 一天兩小時的螢幕約定
+Last semester, I spent almost every evening on my phone. I watched short videos until midnight and felt tired every morning. My grades dropped, and I stopped going out with my friends. One day, my mom showed me my screen time: six hours [[per|through|among|across]] day! I could not believe it. I finally [[realized|reminded|repaired|rented]] that my phone was taking over my life. My parents and I made a deal: two hours of screen time a day, and no phone after ten at night. To stay [[active|plastic|cotton|honest]], I joined the school basketball team. At first, I felt bored without my phone. But soon I started to [[enjoy|borrow|waste|forget]] playing ball and reading comic books again. Now I sleep better, and my grades are going up. Last week, my little cousin asked me to [[teach|bake|wrap|paint]] her how to shoot a basketball, and I was happy to help.
+> 1 six hours **per** day（每天六小時）。per 是「每…」，per day 是「每天」。through 是「穿過」，among 是「在…之中」，across 是「越過」，都不能接 day 表示每天的使用時間。
+> 2 I finally **realized**（我終於意識到）。realize 是「領悟；意識到」，接 that 子句。reminded 是「提醒」，要接人；repaired 是「修理」，rented 是「租」，都不能接 that my phone was taking over my life。
+> 3 To stay **active**（為了保持活躍）。active 是「活躍的」，stay active 是「多活動」，所以去參加籃球隊。plastic 是「塑膠的」，cotton 是「棉製的」，honest 是「誠實的」，都不是加入籃球隊的目的。
+> 4 started to **enjoy** playing ball（開始享受打球）。enjoy 是「享受」，後面接動名詞 playing。borrow 是「借」，waste 是「浪費」，forget 是「忘記」，都和他之後睡得更好、成績進步的正面結果不合。
+> 5 asked me to **teach** her（請我教她）。teach 是「教」，teach + 人 + how to V。bake 是「烘烤」，wrap 是「包裹」，paint 是「油漆」，都不能接 her how to shoot a basketball。
++ semester = 學期
++ midnight = 午夜
++ screen time = 螢幕使用時間
++ taking over = 掌控
++ comic books = 漫畫書
+= 上學期，我幾乎每天晚上都在滑手機。我看短影片看到半夜，每天早上都很累。我的成績退步了，也不再和朋友出去。有一天，媽媽給我看我的螢幕使用時間：每天六小時！我簡直不敢相信。我終於意識到手機正在掌控我的生活。我和爸媽做了一個約定：每天螢幕時間兩小時，晚上十點後不用手機。為了多活動，我加入了學校籃球隊。一開始，沒有手機讓我覺得很無聊。但很快我又開始享受打球和看漫畫書。現在我睡得比較好，成績也在進步。上星期，我的小表妹請我教她怎麼投籃，我很樂意幫忙。
+
+## 搬進新家的第一晚
+Last month, my family moved from a small apartment in the city to a house near the sea. On the first night, I could not sleep. The house was too quiet, and I missed the noise of cars and people. In my new bedroom, I could hear only the [[constant|careful|patient|polite]] sound of the waves. I did not [[realize|remind|repair|rent]] how much I would miss my old neighborhood. The next morning, my mom made pancakes, and my dad took me for a walk on the beach. We found shells and watched fishing boats come back with their catch. A boy my age [[smiled|borrowed|wasted|folded]] at us from his boat. His name was Alan, and he became my first new friend. Now I sleep [[comfortably|rudely|politely|wisely]] every night, and the sound of the waves helps me relax. I think I will [[love|forget|repair|rent]] this new home for a long time.
+> 1 the **constant** sound of the waves（海浪不停的聲音）。constant 是「不斷的」，海浪聲一直都在。careful 是「小心的」，patient 是「有耐心的」，polite 是「有禮貌的」，都是形容人的字，不能形容 sound。
+> 2 did not **realize** how much（沒想到會那麼…）。realize 是「了解；意識到」，接 how much 子句。remind 是「提醒」，要接人；repair 是「修理」，rent 是「租」，都不能接 how much I would miss my old neighborhood。
+> 3 A boy **smiled** at us（一個男孩對我們微笑）。smile at 是「對…微笑」，之後兩人成了朋友。borrowed 是「借」，wasted 是「浪費」，folded 是「摺」，都不能和 at us 搭配。
+> 4 sleep **comfortably**（睡得很舒服）。comfortably 是「舒服地」，和第一晚睡不著相對，海浪聲還能讓他放鬆。rudely 是「無禮地」，politely 是「有禮貌地」，wisely 是「明智地」，都不能形容睡覺的樣子。
+> 5 I will **love** this new home（我會喜愛這個新家）。love 是「喜愛」，和前面交到新朋友、睡得好的開心心情相符。forget 是「忘記」，repair 是「修理」，rent 是「租」，都和他喜歡上新家的意思不合。
++ apartment = 公寓
++ waves = 海浪
++ neighborhood = 社區
++ shells = 貝殼
++ catch = 漁獲
+= 上個月，我們全家從城市裡的小公寓搬到海邊的一棟房子。第一天晚上，我睡不著。房子太安靜了，我想念車子和人群的聲音。在新臥室裡，我只聽得到海浪不停的聲音。我沒想到自己會那麼想念以前的社區。隔天早上，媽媽做了鬆餅，爸爸帶我去海灘散步。我們撿到貝殼，看著漁船載著漁獲回來。一個和我同年紀的男孩從他的船上對我們微笑。他叫艾倫，成了我的第一個新朋友。現在我每晚都睡得很舒服，海浪聲幫助我放鬆。我想我會喜愛這個新家很久很久。
+
+## 會移動的大地拼圖
+The ground under our feet feels solid, but it is always moving very slowly. The outer layer of the Earth is broken into about a dozen large pieces called [[plates|pillows|rulers|wallets]]. They float on hot, soft rock [[beneath|toward|except|despite]] them and move only a few centimeters each year, about as fast as your fingernails grow. In some places, two plates push against each other. In others, one plate slides under another. The area where plates meet is called a boundary [[zone|menu|hobby|habit]]. When the plates get stuck and then slip, the ground shakes, and we feel an [[earthquake|accident|elephant|airplane]]. Taiwan was formed by two plates pushing together, and that is why the Central Mountain Range keeps getting a little [[higher|younger|thinner|cheaper]] every year. Our island is still growing today.
+> 1 large pieces called **plates**（稱為板塊的大塊岩層）。plate 是「板塊」，後面說它們會移動、互相推擠。pillows 是「枕頭」，rulers 是「尺」，wallets 是「錢包」，都不是地球外層的一部分。
+> 2 hot, soft rock **beneath** them（在它們下方又熱又軟的岩石）。beneath 是「在…下方」，板塊浮在下面的岩石上。toward 是「朝向」，except 是「除了」，despite 是「儘管」，都不能和 them 搭配說明岩石的位置。
+> 3 a boundary **zone**（交界地帶）。zone 是「地帶」，板塊交會的區域。menu 是「菜單」，hobby 是「嗜好」，habit 是「習慣」，都不能用來稱呼地理上的區域。
+> 4 we feel an **earthquake**（我們感覺到地震）。earthquake 是「地震」，前面說地面在搖晃。accident 是「意外」，elephant 是「大象」，airplane 是「飛機」，都不是板塊滑動造成的現象。
+> 5 getting a little **higher**（變得更高一點）。higher 是「更高的」，兩個板塊推擠讓山脈長高。younger 是「更年輕的」，thinner 是「更薄的」，cheaper 是「更便宜的」，都不能說明山脈因推擠而產生的變化，也和後面「島嶼還在長大」不合。
++ solid = 堅固的
++ layer = 層
++ fingernails = 指甲
++ boundary = 邊界
++ Range = 山脈
+= 我們腳下的地面感覺很堅固，但它其實一直在非常緩慢地移動。地球的外層碎裂成大約十幾塊稱為板塊的大岩層。它們浮在下方又熱又軟的岩石上，每年只移動幾公分，大約和你指甲生長的速度一樣快。在某些地方，兩個板塊互相推擠；在其他地方，一個板塊滑到另一個板塊下面。板塊交會的區域稱為交界地帶。當板塊卡住後又突然滑動，地面就會搖晃，我們就感覺到地震。台灣是由兩個板塊互相推擠形成的，這也是中央山脈每年都會長高一點的原因。我們的島嶼到今天都還在長大。
+
+## 大屯山會再噴發嗎
+A volcano is an opening in the Earth's surface. Deep [[beneath|toward|except|until]] it, there is very hot melted rock called magma. When pressure builds up, the magma can push its way out. Scientists call a volcano [[active|honest|wooden|plastic]] if it has erupted recently or may erupt again. Many people in Taiwan do not know that the Tatun Volcano Group is in the north of Taipei. For a long time, people thought it was "dead." But scientists have found hot gas, small quakes, and magma under the area. Small earthquakes [[occur|obey|offer|order]] there almost every day. So now some experts believe the volcanoes are only sleeping. Scientists [[watch|boil|fry|pour]] the area closely with special machines. They say there is no reason to be afraid, but it is always smart to [[prepare|borrow|waste|forget]] for natural disasters.
+> 1 Deep **beneath** it（在它的深處下方）。beneath 是「在…下方」，岩漿在火山底下深處。toward 是「朝向」，except 是「除了」，until 是「直到」，都不能和 deep、it 搭配說明岩漿的位置。
+> 2 call a volcano **active**（稱一座火山為活火山）。active 是「活躍的」，active volcano 是「活火山」，指最近噴發過或可能再噴發。honest 是「誠實的」，wooden 是「木製的」，plastic 是「塑膠的」，都不能形容火山。
+> 3 Small earthquakes **occur**（小地震發生）。occur 是「發生」，不接受詞。obey 是「服從」，offer 是「提供」，order 是「命令」，都需要受詞，地震也不會做這些事。
+> 4 Scientists **watch** the area（科學家觀察這個地區）。watch 是「觀察；監看」，和 closely、special machines 搭配。boil 是「煮沸」，fry 是「油炸」，pour 是「倒」，都不能用在一整個火山區上。
+> 5 **prepare** for natural disasters（為天然災害做準備）。prepare for 是「為…做準備」。borrow 是「借」，waste 是「浪費」，forget 是「忘記」，都不能和 for natural disasters 搭配表示聰明的做法。
++ volcano = 火山
++ magma = 岩漿
++ pressure = 壓力
++ erupted = 噴發
++ disasters = 災害
+= 火山是地球表面的一個開口。在它的深處下方，有非常熱的熔化岩石，叫做岩漿。當壓力累積時，岩漿就可能衝出來。如果一座火山最近噴發過或可能再噴發，科學家就稱它為活火山。很多台灣人不知道，大屯火山群就在台北北邊。長久以來，人們認為它已經「死了」。但科學家在這個地區發現了熱氣體、小地震和地底下的岩漿。那裡幾乎每天都會發生小地震。所以現在有些專家認為這些火山只是在沉睡。科學家用特殊的機器密切觀察這個地區。他們說沒有理由害怕，但為天然災害做好準備總是明智的。
+
+## 黑暗海底的熱泉
+Far down in the ocean, there are [[undersea|upstairs|secondhand|handmade]] hot springs called hydrothermal vents. They are found in places where the ocean floor is [[active|honest|wooden|cotton]], often near volcanoes. Hot water full of minerals comes out of cracks in the rocks. The water can be hotter than 350 degrees Celsius, but it does not boil because of the high pressure. Sunlight cannot reach this deep [[zone|menu|hobby|receipt]] of the ocean, so there are no plants. Still, many animals live there, such as giant tube worms, white crabs, and strange fish. These animals do not need sunlight. Tiny bacteria [[turn|cook|bake|fold]] chemicals from the water into food, and other animals eat the bacteria. Scientists first found these vents in 1977. The discovery [[changed|borrowed|tasted|hated]] what people thought about life on Earth, and maybe on other planets too.
+> 1 **undersea** hot springs（海底溫泉）。undersea 是「海底的」，前面說在海洋深處。upstairs 是「樓上的」，secondhand 是「二手的」，handmade 是「手工的」，都不能形容海洋深處的溫泉。
+> 2 the ocean floor is **active**（海床很活躍）。active 是「活躍的」，指地質活動頻繁，常在火山附近。honest 是「誠實的」，wooden 是「木製的」，cotton 是「棉製的」，都不能形容海床。
+> 3 this deep **zone** of the ocean（海洋的這個深層區域）。zone 是「地帶；區域」，陽光照不到的深海區。menu 是「菜單」，hobby 是「嗜好」，receipt 是「收據」，都不能接 of the ocean 指海洋的一個區域。
+> 4 bacteria **turn** chemicals into food（細菌把化學物質轉變成食物）。turn A into B 是「把 A 變成 B」。cook 是「煮」，bake 是「烘烤」，fold 是「摺」，細菌都不會做這些事，也不能和 into 搭配表示轉變。
+> 5 The discovery **changed** what people thought（這個發現改變了人們的想法）。change 是「改變」。borrowed 是「借」，tasted 是「嚐」，hated 是「討厭」，發現都不能對想法做這些事。
++ hydrothermal vents = 熱泉噴口
++ minerals = 礦物質
++ tube worms = 管蟲
++ bacteria = 細菌
++ chemicals = 化學物質
+= 在海洋深處，有一種叫做熱泉噴口的海底溫泉。它們出現在海床活動活躍的地方，常常在火山附近。充滿礦物質的熱水從岩石的裂縫中冒出來。水溫可以超過攝氏三百五十度，但因為壓力很高，所以不會沸騰。陽光照不到海洋的這個深層區域，所以沒有植物。不過，還是有許多動物住在那裡，像是巨大的管蟲、白色的螃蟹和奇怪的魚。這些動物不需要陽光。微小的細菌把水中的化學物質轉變成食物，其他動物再吃這些細菌。科學家在 1977 年第一次發現這些噴口。這個發現改變了人們對地球上生命的想法，也許對其他星球上的生命也是。
+
+## 心跳最快的小鳥
+Hummingbirds are the smallest birds in the world. The bee hummingbird of Cuba is only about five centimeters long. These tiny birds are very [[active|honest|plastic|cotton]]. They fly from flower to flower all day to drink sweet nectar. Their wings can beat up to about 80 times [[per|through|among|along]] second, so fast that they make a humming sound. A hummingbird's heart can beat more than 1,000 times a minute when it is flying. Because they use so much energy, they need a [[constant|careful|patient|honest]] supply of food. Some hummingbirds eat about half of their body weight in sugar every day. At night, they [[save|waste|copy|hate]] energy by going into a deep sleep, and their body gets much colder. Hummingbirds can also fly backward, which no other bird can do. They are truly small [[wonders|pillows|rulers|envelopes]] of nature.
+> 1 very **active**（非常活躍）。active 是「活躍的」，後面說牠們整天飛來飛去。honest 是「誠實的」，plastic 是「塑膠的」，cotton 是「棉製的」，都不能說明牠們整天到處飛的特性。
+> 2 80 times **per** second（每秒八十次）。per 是「每…」，per second 是「每秒」。through 是「穿過」，among 是「在…之中」，along 是「沿著」，都不能接 second 表示頻率。
+> 3 a **constant** supply of food（持續不斷的食物來源）。constant 是「不斷的」，因為消耗大量能量，必須一直進食。careful 是「小心的」，patient 是「有耐心的」，honest 是「誠實的」，都是形容人的字，不能形容 supply。
+> 4 they **save** energy（牠們節省能量）。save 是「節省」，晚上深眠、體溫降低就是為了省能量。waste 是「浪費」，和深眠省電的意思相反；copy 是「抄寫」，hate 是「討厭」，都不能和 energy 搭配說明這個行為。
+> 5 small **wonders** of nature（大自然的小奇蹟）。wonder 是「奇蹟；奇觀」，總結前面提到的驚人特點。pillows 是「枕頭」，rulers 是「尺」，envelopes 是「信封」，都不能用來稱讚蜂鳥是大自然的一部分。
++ Hummingbirds = 蜂鳥
++ nectar = 花蜜
++ humming = 嗡嗡的
++ supply = 供應
++ backward = 向後
+= 蜂鳥是世界上最小的鳥。古巴的吸蜜蜂鳥只有大約五公分長。這些小鳥非常活躍，牠們整天從一朵花飛到另一朵花，吸取甜甜的花蜜。牠們的翅膀每秒可以拍動多達約八十次，快到會發出嗡嗡聲。蜂鳥飛行時，心臟每分鐘可以跳一千多下。因為牠們消耗這麼多能量，所以需要持續不斷的食物來源。有些蜂鳥每天吃下大約自己體重一半的糖。晚上，牠們會進入深層睡眠來節省能量，體溫也會變得低很多。蜂鳥還能向後飛，這是其他鳥類都做不到的。牠們真是大自然的小奇蹟。
+
+## 動物能預知地震嗎
+For hundreds of years, people have told stories about animals acting strangely before an [[earthquake|orange|umbrella|oven]]. Dogs bark for no reason, cats hide, and fish jump out of ponds. Some farmers say their cows [[suddenly|politely|honestly|neatly]] refuse to go into the barn. But can animals really know before the ground starts to [[quake|smile|laugh|yawn]]? Scientists are still not sure. Some believe that animals can feel very small shaking or changes in the air that humans cannot notice. Others say that people only [[remember|borrow|waste|repair]] the strange behavior after a quake happens and forget the many times when nothing followed. In one study in Italy, scientists put sensors on cows, sheep, and dogs on a farm. The animals seemed more [[nervous|wooden|plastic|cotton]] before some quakes. Still, more research is needed before we can use animals to warn people.
+> 1 before an **earthquake**（在地震之前）。earthquake 是「地震」，後面說地面開始震動。orange 是「柳橙」，umbrella 是「雨傘」，oven 是「烤箱」，都不是全文在討論動物能否預知的事件。
+> 2 cows **suddenly** refuse（乳牛突然拒絕）。suddenly 是「突然地」，平常會進牛棚，那天卻突然不肯。politely 是「有禮貌地」，honestly 是「誠實地」，neatly 是「整齊地」，都不能形容動物的異常行為。
+> 3 the ground starts to **quake**（地面開始震動）。quake 是「震動」。smile 是「微笑」，laugh 是「大笑」，yawn 是「打呵欠」，地面都不會做這些事。
+> 4 people only **remember** the strange behavior（人們只記得奇怪的行為）。remember 是「記得」，和後面的 forget 相對。borrow 是「借」，waste 是「浪費」，repair 是「修理」，都不能和 forget 形成對比。
+> 5 more **nervous**（更加緊張不安）。nervous 是「緊張的；不安的」，研究發現動物在某些地震前比較躁動。wooden 是「木製的」，plastic 是「塑膠的」，cotton 是「棉製的」，都不是感測器能偵測到的動物狀態。
++ bark = 吠叫
++ ponds = 池塘
++ barn = 牛棚
++ behavior = 行為
++ sensors = 感測器
+= 幾百年來，人們一直流傳著動物在地震前行為怪異的故事。狗無緣無故地吠叫，貓躲起來，魚從池塘裡跳出來。有些農夫說，他們的乳牛會突然拒絕進牛棚。但是動物真的能在地面開始震動之前就知道嗎？科學家仍然不確定。有些人認為，動物能感覺到人類察覺不到的極輕微搖晃或空氣變化。另一些人則說，人們只在地震發生之後才記得那些奇怪的行為，卻忘了很多次之後什麼事也沒發生。在義大利的一項研究中，科學家在一座農場的乳牛、綿羊和狗身上裝了感測器。這些動物在某幾次地震前似乎比較焦躁不安。不過，要用動物來警告人們，還需要更多研究。
+
+## 跑得比高鐵還快的海嘯
+A tsunami is a series of huge waves. Most tsunamis start with a strong [[undersea|upstairs|homemade|indoor]] earthquake. When the ocean floor moves up or down, it pushes a large [[amount|address|fault|temple]] of water. In the deep ocean, a tsunami can travel at about 800 kilometers [[per|beside|toward|despite]] hour, as fast as a jet plane. But out at sea, the wave may be less than one meter high, so ships hardly notice it. When it reaches shallow water near the coast, it slows down and grows much taller. Sometimes the sea [[suddenly|honestly|neatly|kindly]] pulls back from the beach before the big wave arrives. That is a warning sign. If you are near the ocean and feel a strong [[earthquake|accident|elephant|airplane]], or see the water go out quickly, run to high ground at once. Do not wait for an official warning.
+> 1 a strong **undersea** earthquake（強烈的海底地震）。undersea 是「海底的」，後面說海床移動推動海水。upstairs 是「樓上的」，homemade 是「自製的」，indoor 是「室內的」，都不能形容會引起海嘯的地震。
+> 2 a large **amount** of water（大量的海水）。amount 是「數量」，接不可數名詞 water。address 是「地址」，fault 是「過錯」，temple 是「廟宇」，都不能放在 a large ___ of water 裡表示多少。
+> 3 800 kilometers **per** hour（每小時八百公里）。per 是「每…」，per hour 表示速度。beside 是「在旁邊」，toward 是「朝向」，despite 是「儘管」，都不能接 hour 表示速度。
+> 4 the sea **suddenly** pulls back（海水突然退去）。suddenly 是「突然地」，這是海嘯來前的警訊。honestly 是「誠實地」，neatly 是「整齊地」，kindly 是「親切地」，都不能形容海水退去。
+> 5 feel a strong **earthquake**（感覺到強烈的地震）。earthquake 是「地震」，地震可能引發海嘯，所以要往高處跑。accident 是「意外」，elephant 是「大象」，airplane 是「飛機」，都不是在海邊「感覺到」之後要逃往高處的原因。
++ tsunami = 海嘯
++ series = 一連串
++ jet plane = 噴射機
++ shallow = 淺的
++ official = 官方的
+= 海嘯是一連串巨大的波浪。大多數海嘯都是由強烈的海底地震引起的。海床向上或向下移動時，會推動大量的海水。在深海中，海嘯的速度可以達到每小時約八百公里，和噴射機一樣快。但在外海，浪高可能不到一公尺，所以船隻幾乎察覺不到。當它到達靠近海岸的淺水區時，速度會變慢，浪也會變得高很多。有時候，在大浪來臨之前，海水會突然從海灘退去，那就是警訊。如果你在海邊感覺到強烈的地震，或看到海水很快退去，要立刻跑到高處，不要等官方發布警報。
+
+## 深海的午夜帶
+Scientists divide the ocean into layers. The top layer gets plenty of sunlight, so most sea plants and many fish live there. About 1,000 meters [[beneath|toward|except|since]] the surface begins the "midnight [[zone|menu|ticket|recipe]]." No sunlight reaches it at all, and the water is very cold. The pressure there is about 100 times stronger than at the surface. You might think nothing can live in such a place, but you would be [[wrong|thirsty|crowded|rainy]]. Many animals there make their own light. The anglerfish has a glowing light on its head that helps it [[catch|borrow|waste|repair]] smaller fish. Other animals have no eyes at all. Scientists use [[undersea|upstairs|downstairs|indoor]] robots to study these deep waters, because humans cannot easily go there. Every year, they find new kinds of animals that no one has ever seen before.
+> 1 1,000 meters **beneath** the surface（海面下一千公尺）。beneath 是「在…下方」。toward 是「朝向」，except 是「除了」，since 是「自從」，都不能和 the surface 搭配說明深度。
+> 2 the midnight **zone**（午夜帶）。zone 是「地帶；區域」，深海中完全沒有陽光的那一層。menu 是「菜單」，ticket 是「票」，recipe 是「食譜」，都不是海洋的分層名稱。
+> 3 you would be **wrong**（你就錯了）。wrong 是「錯誤的」，前面說「你可能以為沒有東西能活」，後面說其實有很多動物。thirsty 是「口渴的」，crowded 是「擁擠的」，rainy 是「下雨的」，都不能用來反駁前面的想法。
+> 4 helps it **catch** smaller fish（幫助牠捕捉小魚）。catch 是「捕捉」。borrow 是「借」，waste 是「浪費」，repair 是「修理」，都不能和 smaller fish 搭配說明光的用途。
+> 5 **undersea** robots（海底機器人）。undersea 是「海底的；水下的」，用來研究人類難以到達的深海。upstairs 是「樓上的」，downstairs 是「樓下的」，indoor 是「室內的」，都不能說明機器人能到深海工作。
++ layers = 層
++ plenty of = 大量的
++ pressure = 壓力
++ anglerfish = 鮟鱇魚
++ glowing = 發光的
+= 科學家把海洋分成好幾層。最上層有充足的陽光，所以大部分海中植物和許多魚類都住在那裡。從海面下大約一千公尺開始是「午夜帶」，那裡完全照不到陽光，海水非常冰冷。那裡的壓力大約是海面的一百倍。你可能以為沒有東西能在這種地方生存，但那你就錯了。那裡有許多動物會自己發光。鮟鱇魚頭上有一盞發光的燈，幫助牠捕捉較小的魚。其他動物則完全沒有眼睛。科學家用海底機器人來研究這些深海，因為人類很難到達那裡。每年他們都會發現從來沒人見過的新種動物。
+
+## 鐘擺的秘密
+In 1583, a young Italian student named Galileo was sitting in a church in Pisa. He watched a lamp that hung from the ceiling. It was swinging [[back and forth|sooner or later|more or less|by and large]] in the wind. Galileo used his own heartbeat to time the swings. He noticed something surprising: the lamp took the same time for each swing, whether the swing was big or small. Later, scientists used this idea to build pendulum clocks. A pendulum keeps a [[constant|careful|patient|brave]] rhythm, so the clock can keep good time. For example, a pendulum about one meter long swings about 30 times [[per|through|among|behind]] minute. For almost 300 years, pendulum clocks were the [[best|thirstiest|sleepiest|laziest]] clocks in the world. Today, you can still [[see|bake|fold|wrap]] a big pendulum clock in many old train stations and schools.
+> 1 swinging **back and forth**（來回擺動）。back and forth 是「來回地」，吊燈就是一來一回地擺。sooner or later 是「遲早」，more or less 是「差不多」，by and large 是「大致上」，都不能描述擺動的方式。
+> 2 a **constant** rhythm（固定不變的節奏）。constant 是「不變的」，前面說每次擺動的時間都一樣。careful 是「小心的」，patient 是「有耐心的」，brave 是「勇敢的」，都是形容人的字，不能形容 rhythm。
+> 3 30 times **per** minute（每分鐘三十次）。per 是「每…」，per minute 是「每分鐘」。through 是「穿過」，among 是「在…之中」，behind 是「在…後面」，都不能接 minute 表示頻率。
+> 4 the **best** clocks（最好的時鐘）。best 是「最好的」，因為鐘擺節奏固定，時間很準。thirstiest 是「最口渴的」，sleepiest 是「最想睡的」，laziest 是「最懶惰的」，都是形容人或動物的字，不能形容時鐘。
+> 5 you can still **see** a big pendulum clock（你仍然可以看到大型擺鐘）。see 是「看見」。bake 是「烘烤」，fold 是「摺」，wrap 是「包裹」，在車站和學校都不會對大鐘做這些事。
++ ceiling = 天花板
++ heartbeat = 心跳
++ pendulum = 鐘擺
++ rhythm = 節奏
++ stations = 車站
+= 1583 年，一位名叫伽利略的年輕義大利學生坐在比薩的一座教堂裡。他看著一盞從天花板垂掛下來的燈，它在風中來回擺動。伽利略用自己的心跳來計算擺動的時間。他發現了一件令人驚訝的事：不論擺幅大或小，燈每次擺動所花的時間都一樣。後來，科學家利用這個概念做出了擺鐘。鐘擺保持固定不變的節奏，所以時鐘能準確計時。例如，大約一公尺長的鐘擺每分鐘擺動約三十次。將近三百年來，擺鐘都是世界上最精準的時鐘。今天，你仍然可以在許多老火車站和學校看到大型擺鐘。
+
+## 閃電從哪裡來
+Lightning is one of the most powerful forces in nature. It [[occurs|obeys|offers|orders]] when tiny pieces of ice inside storm clouds hit each other and build up electricity. When the electricity becomes too strong, it jumps to another cloud or down to the ground in a bright flash. Around the world, lightning strikes many times [[per|beside|toward|despite]] second. A single bolt can be hotter than the surface of the sun. Lightning can [[cause|cure|obey|borrow]] forest fires, damage houses, and hurt people. The sound we hear after the flash is thunder. Because light travels faster than sound, we see the flash first. To find out how far away a storm is, count the [[seconds|pillows|tickets|blankets]] between the flash and the thunder, and then divide by three. That gives you the distance in kilometers. If you hear thunder, go inside and stay away from tall trees and [[open|polite|honest|plastic]] fields.
+> 1 It **occurs** when…（它發生在…的時候）。occur 是「發生」，不接受詞。obeys 是「服從」，offers 是「提供」，orders 是「命令」，都需要受詞，閃電也不會做這些事。
+> 2 many times **per** second（每秒很多次）。per 是「每…」。beside 是「在旁邊」，toward 是「朝向」，despite 是「儘管」，都不能接 second 表示頻率。
+> 3 can **cause** forest fires（會引起森林大火）。cause 是「引起」，和 fires 搭配。cure 是「治療」，obey 是「服從」，borrow 是「借」，都不能和 forest fires 搭配。
+> 4 count the **seconds**（數秒數）。second 是「秒」，閃光和雷聲之間隔的是時間。pillows 是「枕頭」，tickets 是「票」，blankets 是「毯子」，都不能放在閃光和雷聲之間來數，也不能用來算距離。
+> 5 **open** fields（空曠的原野）。open 是「開闊的；空曠的」，打雷時不要待在空曠處。polite 是「有禮貌的」，honest 是「誠實的」，plastic 是「塑膠的」，都不能形容原野。
++ Lightning = 閃電
++ electricity = 電
++ flash = 閃光
++ bolt = 一道閃電
++ thunder = 雷聲
+= 閃電是大自然中最強大的力量之一。它發生在暴風雲裡的小冰粒互相碰撞、累積電力的時候。當電力變得太強，它就會跳到另一朵雲，或以一道明亮的閃光打到地面。在全世界，閃電每秒都會打下很多次。一道閃電可能比太陽表面還熱。閃電會引起森林大火、損壞房屋，也會傷人。我們在閃光之後聽到的聲音就是雷聲。因為光跑得比聲音快，所以我們會先看到閃光。想知道暴風雨有多遠，就數一數閃光和雷聲之間隔了幾秒，然後除以三，就是以公里計算的距離。如果你聽到雷聲，就要進到室內，遠離高大的樹木和空曠的原野。
+
+## 沙漠植物的生存術
+Deserts get very little rain. Some get less than 25 centimeters of rain [[per|through|among|until]] year. How do plants live there? Cactuses have thick stems that can store a large [[amount|address|hobby|fashion]] of water for months. Their sharp spines protect them from thirsty animals. Many desert plants also have long roots that reach deep [[beneath|toward|despite|until]] the ground to find water. Others have short roots that spread out wide just under the surface, so they can catch rain quickly before it dries up. Some desert flowers have a special plan. Their seeds wait in the dry sand for years. When a big rain finally comes, they [[grow|borrow|waste|copy]] very fast and bloom in just a few weeks. The desert becomes a sea of color for a short time. Then the plants make new seeds and wait again for the next rain. Life in the desert is hard, but these plants are [[clever|polite|honest|cotton]].
+> 1 25 centimeters of rain **per** year（每年二十五公分的雨量）。per 是「每…」，per year 是「每年」。through 是「穿過」，among 是「在…之中」，until 是「直到」，都不能接 year 表示一年的雨量。
+> 2 a large **amount** of water（大量的水）。amount 是「數量」，接不可數名詞 water。address 是「地址」，hobby 是「嗜好」，fashion 是「流行」，都不能放在 a large ___ of water 裡表示多少。
+> 3 deep **beneath** the ground（深入地底下）。beneath 是「在…下方」，長根伸到地底深處找水。toward 是「朝向」，despite 是「儘管」，until 是「直到」，都不能和 deep、the ground 搭配說明根的位置。
+> 4 they **grow** very fast（它們長得很快）。grow 是「生長」，後面說幾週內就開花。borrow 是「借」，waste 是「浪費」，copy 是「抄寫」，都不能說明種子遇到雨之後的變化。
+> 5 these plants are **clever**（這些植物很聰明）。clever 是「聰明的」，總結前面各種巧妙的生存方法。polite 是「有禮貌的」，honest 是「誠實的」，cotton 是「棉製的」，都不能用來稱讚這些植物的生存術。
++ Cactuses = 仙人掌
++ stems = 莖
++ spines = 刺
++ seeds = 種子
++ bloom = 開花
+= 沙漠的雨量非常少，有些地方每年的雨量不到二十五公分。植物要怎麼在那裡生存呢？仙人掌有粗大的莖，可以儲存大量的水好幾個月。它們尖銳的刺能保護自己不被口渴的動物吃掉。許多沙漠植物也有很長的根，能深入地底下去找水。另一些植物的根很短，但在地表下向四周廣布，這樣就能在雨水乾掉之前迅速接住雨水。有些沙漠花朵有特別的計畫。它們的種子在乾燥的沙子裡等待好幾年。當大雨終於來臨，它們長得非常快，短短幾週就開花。沙漠會在短時間內變成一片色彩繽紛的花海。接著植物結出新的種子，再次等待下一場雨。沙漠的生活很艱難，但這些植物非常聰明。
+
+## 被網住的萬獸之王
+One hot afternoon, a lion was sleeping [[comfortably|rudely|politely|unfairly]] under a big tree. A little mouse ran across his face and woke him up. The lion caught the mouse with his huge paw. The mouse began to [[quake|smile|sing|cheer]] with fear. "Please let me go," the mouse cried. "One day, I will help you." The lion laughed. How could a tiny mouse help the king of animals? But he let the mouse go. A few days later, the lion was [[unlucky|polite|wooden|plastic]]. He walked into a hunter's net and could not get out. He roared and roared, but no one came. Then the mouse heard him. She ran to the net and [[bit|baked|painted|folded]] through the ropes with her sharp teeth. Soon the lion was free. "You laughed at me," said the mouse, "but now you know that even a small friend can be a [[great|thirsty|hungry|empty]] help."
+> 1 sleeping **comfortably**（舒服地睡著）。comfortably 是「舒服地」，獅子在大樹下乘涼午睡。rudely 是「無禮地」，politely 是「有禮貌地」，unfairly 是「不公平地」，都不能形容在樹下午睡的樣子。
+> 2 began to **quake** with fear（嚇得發抖）。quake 是「顫抖」，quake with fear 是「因害怕而發抖」。smile 是「微笑」，sing 是「唱歌」，cheer 是「歡呼」，都不能和 with fear 搭配。
+> 3 the lion was **unlucky**（獅子運氣不好）。unlucky 是「倒楣的」，後面說他掉進獵人的網子。polite 是「有禮貌的」，wooden 是「木製的」，plastic 是「塑膠的」，都不能說明他為什麼會落入陷阱。
+> 4 **bit** through the ropes（咬斷繩子）。bite 的過去式 bit，bite through 是「咬穿」，老鼠用尖牙咬斷網子。baked 是「烘烤」，painted 是「油漆」，folded 是「摺」，都不能和 through the ropes、sharp teeth 搭配。
+> 5 a **great** help（很大的幫助）。great 是「很大的」，a great help 是「大大的幫助」。thirsty 是「口渴的」，hungry 是「飢餓的」，empty 是「空的」，都不能形容 help。
++ paw = 爪子
++ hunter = 獵人
++ net = 網子
++ roared = 吼叫
++ ropes = 繩子
+= 一個炎熱的下午，一頭獅子正舒服地睡在一棵大樹下。一隻小老鼠跑過他的臉，把他吵醒了。獅子用他巨大的爪子抓住了老鼠。老鼠嚇得開始發抖。「請放我走，」老鼠哭著說，「有一天我會幫你的。」獅子笑了。一隻小小的老鼠怎麼可能幫得了萬獸之王呢？但他還是放了老鼠。幾天後，獅子運氣不好，他走進了獵人的網子，出不來。他吼了又吼，卻沒有人來。這時老鼠聽到了他的聲音。她跑到網子旁，用尖利的牙齒咬斷了繩子。很快地，獅子就自由了。老鼠說：「你曾經笑我，但現在你知道，即使是小小的朋友也能幫上很大的忙。」
+
+## 芮氏規模的由來
+When we hear about an earthquake on the news, we often hear a number like 5.8 or 7.2. This idea came from Charles Richter, an American scientist. In the 1930s, he worked in California, which lies in a busy earthquake [[zone|menu|hobby|ticket]]. Back then, people described quakes only by how much damage they [[caused|obeyed|borrowed|cured]]. But a quake in an empty desert might do little damage, even if it was very strong. Richter wanted a fair way to compare quakes. In 1935, working with his friend Beno Gutenberg, he made a scale that measured the [[amount|address|hobby|temple]] of energy a quake gives off. Each step on the scale means a much bigger quake. Today, scientists use newer scales, but many people still say "the Richter scale." Richter was a [[quiet|thirsty|crowded|empty]] man who loved hiking, but his name became famous all over the world. His work [[helped|chewed|fried|poured]] people understand earthquakes better.
+> 1 a busy earthquake **zone**（地震頻繁的地帶）。zone 是「地帶」，加州常常發生地震。menu 是「菜單」，hobby 是「嗜好」，ticket 是「票」，都不能說加州位在其中。
+> 2 how much damage they **caused**（造成多少損害）。cause 是「造成」，和 damage 搭配。obeyed 是「服從」，borrowed 是「借」，cured 是「治療」，都不能和 damage 搭配。
+> 3 the **amount** of energy（能量的多少）。amount 是「數量」，接不可數名詞 energy。address 是「地址」，hobby 是「嗜好」，temple 是「廟宇」，都不能接 of energy 表示能量大小。
+> 4 a **quiet** man（一個安靜的人）。quiet 是「安靜的」，和後面「名字卻舉世聞名」形成對比。thirsty 是「口渴的」，crowded 是「擁擠的」，empty 是「空的」，都不能用來描述一個人的個性。
+> 5 His work **helped** people understand（他的研究幫助人們了解）。help + 人 + V 是「幫助某人做…」。chewed 是「咀嚼」，fried 是「油炸」，poured 是「倒」，都不能接 people understand。
++ damage = 損害
++ desert = 沙漠
++ compare = 比較
++ scale = 量表；規模
++ energy = 能量
+= 我們在新聞上聽到地震時，常會聽到像 5.8 或 7.2 這樣的數字。這個概念來自美國科學家查爾斯．芮克特。1930 年代，他在加州工作，那裡位在地震頻繁的地帶。當時，人們只用地震造成多少損害來描述地震。但是在空曠沙漠發生的地震，即使非常強烈，造成的損害也可能很小。芮克特想要一個公平的方法來比較地震。1935 年，他和朋友古騰堡合作，做出了一個測量地震釋放多少能量的量表。量表上每高一級，代表地震大得多。今天科學家使用較新的規模，但很多人還是說「芮氏規模」。芮克特是個喜歡健行的安靜男子，但他的名字卻聞名全世界。他的研究幫助人們更了解地震。
+
+## 畫出海底地圖的瑪麗
+Marie Tharp was an American scientist who was born in 1920. At that time, women were not allowed to work on research ships, so she stayed in the office. Her partner, Bruce Heezen, went to sea and collected data about the depth of the ocean. Marie used the numbers to draw the first detailed maps of the [[undersea|downstairs|homemade|indoor]] world. While she was drawing the Atlantic Ocean floor, she found a long valley in the middle of a huge mountain range [[beneath|toward|despite|since]] the water. She believed it was a place where the Earth's surface was pulling apart. At first, Heezen did not [[believe|borrow|repair|rent]] her and called it "girl talk." But later he agreed she was right. Her maps helped prove that the Earth's [[plates|pillows|tickets|wallets]] really move. Today, Marie Tharp is remembered as one of the most [[important|thirsty|hungry|rainy]] map makers in history.
+> 1 the **undersea** world（海底世界）。undersea 是「海底的」，她用海洋深度資料畫地圖。downstairs 是「樓下的」，homemade 是「自製的」，indoor 是「室內的」，都不能說明她畫的是海底。
+> 2 a huge mountain range **beneath** the water（水面下的巨大山脈）。beneath 是「在…下方」。toward 是「朝向」，despite 是「儘管」，since 是「自從」，都不能和 the water 搭配說明山脈的位置。
+> 3 did not **believe** her（不相信她）。believe 是「相信」，後面說他把她的發現說成「女孩子的閒聊」，之後才承認她對。borrow 是「借」，repair 是「修理」，rent 是「租」，都不能接 her 表示不相信。
+> 4 the Earth's **plates**（地球的板塊）。plate 是「板塊」，她的地圖證明板塊會移動。pillows 是「枕頭」，tickets 是「票」，wallets 是「錢包」，都不是地球表面的一部分。
+> 5 the most **important** map makers（最重要的地圖繪製者）。important 是「重要的」，她的地圖幫助證明板塊移動。thirsty 是「口渴的」，hungry 是「飢餓的」，rainy 是「下雨的」，都不是被歷史記得的理由。
++ research = 研究
++ depth = 深度
++ detailed = 詳細的
++ valley = 山谷
++ prove = 證明
+= 瑪麗．薩普是一位美國科學家，生於 1920 年。當時女性不被允許在研究船上工作，所以她留在辦公室裡。她的工作夥伴布魯斯．希森出海收集海洋深度的資料。瑪麗用這些數字畫出了第一份詳細的海底世界地圖。她在畫大西洋海床時，在水面下一條巨大山脈的中間發現了一道長長的山谷。她相信那是地球表面正在被拉開的地方。一開始，希森不相信她，還說那是「女孩子的閒聊」。但後來他承認她是對的。她的地圖幫助證明了地球的板塊真的會移動。今天，瑪麗．薩普被認為是歷史上最重要的地圖繪製者之一。
+
+## 看出大陸拼圖的韋格納
+Alfred Wegener was a German scientist who loved weather and maps. One day in 1910, he looked at a world map and noticed something strange. The east coast of South America and the west coast of Africa fit together like pieces of a puzzle. He also found the same kinds of old plants and animals in rocks on both sides of the ocean. In 1912, he said that all the land was once one big piece, which later broke apart and moved. Many scientists laughed at him because he could not explain what [[caused|obeyed|borrowed|rented]] the land to move. Sadly, Wegener was [[unlucky|polite|wooden|cotton]]. He died in Greenland in 1930, during a trip to study the weather there. About 30 years later, scientists learned that the Earth's surface is made of moving [[plates|pillows|tickets|rulers]]. They finally [[agreed|borrowed|wasted|copied]] that Wegener had been right. His idea is now an [[important|thirsty|empty|rainy]] part of science classes everywhere.
+> 1 what **caused** the land to move（是什麼讓陸地移動）。cause + 物 + to V 是「使…」。obeyed 是「服從」，borrowed 是「借」，rented 是「租」，都不能接 the land to move 說明原因。
+> 2 Wegener was **unlucky**（韋格納運氣不好）。unlucky 是「不幸的」，他在學說被證實之前就過世了。polite 是「有禮貌的」，wooden 是「木製的」，cotton 是「棉製的」，都和 Sadly 及他早逝的事實不合。
+> 3 moving **plates**（會移動的板塊）。plate 是「板塊」，地球表面由板塊組成。pillows 是「枕頭」，tickets 是「票」，rulers 是「尺」，都不是地球表面的組成部分。
+> 4 They finally **agreed**（他們終於同意）。agree that 是「同意…」，後面接 Wegener had been right。borrowed 是「借」，wasted 是「浪費」，copied 是「抄寫」，都不能接 that 子句表示承認他是對的。
+> 5 an **important** part of science classes（自然課的重要部分）。important 是「重要的」。thirsty 是「口渴的」，empty 是「空的」，rainy 是「下雨的」，都不能形容一個學說在課堂中的地位。
++ coast = 海岸
++ puzzle = 拼圖
++ explain = 解釋
++ Greenland = 格陵蘭
++ Sadly = 不幸地
+= 阿爾弗雷德．韋格納是一位熱愛天氣和地圖的德國科學家。1910 年的某一天，他看著世界地圖，注意到一件奇怪的事：南美洲的東岸和非洲的西岸可以像拼圖一樣拼在一起。他也在大洋兩岸的岩石中發現了同樣種類的古老植物和動物。1912 年，他提出所有陸地曾經是一大塊，後來才分裂並移動。許多科學家嘲笑他，因為他無法解釋是什麼讓陸地移動。不幸的是，韋格納運氣不好。1930 年，他在前往格陵蘭研究天氣的旅程中過世。大約三十年後，科學家發現地球表面是由會移動的板塊組成的。他們終於同意韋格納是對的。他的學說如今是世界各地自然課的重要部分。
+
+## 兔子和烏龜的第三場比賽
+Everyone knows the story of the race between the rabbit and the turtle. The fast rabbit ran far ahead, then lay down under a tree and slept [[comfortably|rudely|politely|bravely]]. The slow turtle kept walking at a [[constant|careful|generous|polite]] speed. When the rabbit [[suddenly|politely|neatly|warmly]] woke up, the turtle was already near the finish line. But here is a new ending. After losing, the rabbit felt [[upset|proud|lucky|thankful]]. He asked for a second race and ran all the way without stopping, and he won easily. Then the turtle asked for a third race on a new path that crossed a river. The rabbit ran fast but stopped at the river, because he could not swim. So the rabbit [[carried|baked|tasted|folded]] the turtle on his back to the river, and then the turtle swam across with the rabbit on his shell. They finished together. They learned that working as a team is better than winning alone.
+> 1 slept **comfortably**（舒服地睡覺）。comfortably 是「舒服地」，兔子以為贏定了，就在樹下躺著睡。rudely 是「無禮地」，politely 是「有禮貌地」，bravely 是「勇敢地」，都不能形容在樹下睡覺的樣子。
+> 2 a **constant** speed（固定的速度）。constant 是「不變的」，烏龜一直用同樣的速度前進。careful 是「小心的」，generous 是「慷慨的」，polite 是「有禮貌的」，都是形容人的字，不能和 speed 搭配。
+> 3 the rabbit **suddenly** woke up（兔子突然醒來）。suddenly 是「突然地」，醒來時才發現烏龜快到終點。politely 是「有禮貌地」，neatly 是「整齊地」，warmly 是「溫暖地」，都不能表現兔子驚醒的樣子。
+> 4 felt **upset**（覺得很不甘心）。upset 是「難過的；心煩的」，輸給烏龜心裡不舒服，所以要求再比一次。proud 是「驕傲的」，lucky 是「幸運的」，thankful 是「感激的」，剛輸掉比賽都不會有這些感覺。
+> 5 the rabbit **carried** the turtle on his back（兔子背著烏龜）。carry 是「背；搬運」，和 on his back 搭配。baked 是「烘烤」，tasted 是「嚐」，folded 是「摺」，都不能說明兩人合作前進的方式。
++ race = 賽跑
++ turtle = 烏龜
++ finish line = 終點線
++ path = 路徑
++ team = 團隊
+= 每個人都知道兔子和烏龜賽跑的故事。跑得快的兔子遠遠領先，接著在一棵樹下躺著舒服地睡覺。慢吞吞的烏龜一直用固定的速度前進。兔子突然醒來時，烏龜已經快到終點線了。不過這裡有一個新結局。輸了之後，兔子覺得很不甘心。他要求再比一次，一路不停地跑，輕鬆贏了。接著烏龜要求在一條會經過河流的新路線上比第三次。兔子跑得很快，但在河邊停了下來，因為他不會游泳。於是兔子背著烏龜跑到河邊，接著烏龜背著兔子游過河。他們一起抵達了終點。他們學到，團隊合作比自己一個人贏更好。
+
+## 閃電波特
+Usain Bolt from Jamaica is often called the fastest man in history. At the 2009 World Championships in Berlin, he ran 100 meters in just 9.58 seconds. That record still stands today. During that race, his top speed was about 44 kilometers [[per|through|among|until]] hour, faster than many cars on city streets. Bolt was very tall for a sprinter, so his steps were long. While he ran, his arms swung [[back and forth|sooner or later|more or less|all in all]] in a strong rhythm. But even Bolt had bad days. At the 2011 World Championships in Daegu, he was [[unlucky|polite|plastic|cotton]] in the 100-meter final. He started too early and was thrown out of the race. Bolt was sad, but he did not give up. He kept training and [[won|wasted|borrowed|copied]] the 100 meters at three Olympic Games in a row: 2008, 2012, and 2016. Fans loved his famous "lightning bolt" pose, and he always [[looked|tasted|baked|folded]] happy on the track.
+> 1 44 kilometers **per** hour（每小時四十四公里）。per 是「每…」，per hour 表示速度。through 是「穿過」，among 是「在…之中」，until 是「直到」，都不能接 hour 表示速度。
+> 2 his arms swung **back and forth**（雙臂前後擺動）。back and forth 是「來回地」，跑步時手臂前後擺。sooner or later 是「遲早」，more or less 是「差不多」，all in all 是「總而言之」，都不能描述手臂擺動的方式。
+> 3 he was **unlucky**（他運氣不好）。unlucky 是「不幸的；倒楣的」，後面說他起跑犯規被取消資格。polite 是「有禮貌的」，plastic 是「塑膠的」，cotton 是「棉製的」，都和 bad days 以及被判出局的情況不合。
+> 4 **won** the 100 meters（贏得一百公尺）。win 的過去式 won 是「贏得」，後面說連續三屆奧運。wasted 是「浪費」，borrowed 是「借」，copied 是「抄寫」，都不能和比賽項目搭配表示奪冠。
+> 5 he always **looked** happy（他看起來總是很開心）。look + 形容詞是「看起來…」。tasted 是「嚐起來」，不能用在人身上；baked 是「烘烤」，folded 是「摺」，都不能接 happy。
++ record = 紀錄
++ sprinter = 短跑選手
++ rhythm = 節奏
++ in a row = 連續
++ pose = 姿勢
+= 牙買加的尤塞恩．波特常被稱為史上跑得最快的人。在 2009 年柏林世界錦標賽，他只用 9.58 秒就跑完一百公尺，這項紀錄到今天仍然沒被打破。在那場比賽中，他的最高速度大約是每小時四十四公里，比許多在市區街道上行駛的汽車還快。以短跑選手來說，波特非常高，所以他的步伐很大。他跑步時，雙臂以強而有力的節奏前後擺動。但即使是波特也有不順的時候。在 2011 年大邱世界錦標賽的一百公尺決賽，他運氣不好，太早起跑而被判出局。波特很難過，但他沒有放棄。他持續訓練，在 2008、2012 和 2016 年連續三屆奧運贏得一百公尺金牌。球迷都愛他有名的「閃電」姿勢，而他在跑道上看起來總是很開心。
+
+## 北風與太陽
+One day, the North Wind and the Sun argued about who was stronger. They saw a man walking along a road in a warm coat. "Let's see who can make him take off his coat," said the Sun. The North Wind went first. He blew a cold, [[constant|careful|patient|generous]] wind at the man. But the harder he blew, the tighter the man held his coat. The cold wind even [[caused|obeyed|borrowed|hired]] the man to shiver, and his whole body began to [[quake|smile|sing|giggle]]. Finally, the North Wind gave up. Then the Sun came out from behind a cloud and shone gently. The air became warm. Soon the man felt hot, so he took off his coat and sat [[comfortably|rudely|angrily|wisely]] under a tree to rest. The Sun smiled. The lesson of this old story is that kindness often works better than [[force|honey|music|paper]].
+> 1 a cold, **constant** wind（又冷又不停的風）。constant 是「不斷的」，北風一直吹。careful 是「小心的」，patient 是「有耐心的」，generous 是「慷慨的」，都是形容人的字，不能形容 wind。
+> 2 **caused** the man to shiver（讓那個人發抖）。cause + 人 + to V 是「使某人…」。obeyed 是「服從」，borrowed 是「借」，hired 是「雇用」，冷風都不能做這些事。
+> 3 his whole body began to **quake**（他全身開始顫抖）。quake 是「顫抖」，和前面的 shiver 呼應。smile 是「微笑」，sing 是「唱歌」，giggle 是「咯咯笑」，都不是被冷風吹時身體的反應。
+> 4 sat **comfortably** under a tree（舒服地坐在樹下）。comfortably 是「舒服地」，天氣變暖、脫下外套休息。rudely 是「無禮地」，angrily 是「生氣地」，wisely 是「明智地」，都不能形容在樹下休息的樣子。
+> 5 better than **force**（比武力更有效）。force 是「力量；強迫」，指北風用力吹，和 kindness 相對。honey 是「蜂蜜」，music 是「音樂」，paper 是「紙」，都不是故事中和溫和相對的方法。
++ argued = 爭論
++ tighter = 更緊地
++ shiver = 發抖
++ gently = 溫和地
++ kindness = 溫和；仁慈
+= 有一天，北風和太陽爭論誰比較強。他們看到一個穿著溫暖外套的男人沿著路走。太陽說：「我們來看看誰能讓他脫掉外套。」北風先來。他對那個人吹出又冷又不停的風。但他吹得越用力，那個人就把外套抓得越緊。冷風甚至讓那個人打哆嗦，全身開始顫抖。最後，北風放棄了。接著太陽從雲後面出來，溫和地照耀著。空氣變暖了。很快那個人就覺得熱，於是脫下外套，舒服地坐在樹下休息。太陽笑了。這個古老故事的教訓是：溫和往往比強迫更有效。
+
+## 珍古德與黑猩猩
+In 1960, a young British woman named Jane Goodall went to Gombe in Tanzania to study chimpanzees. She had no university degree, but she had great patience. Every day, she sat quietly [[beneath|toward|until|since]] the trees and watched the chimps. At first, they ran away. After many months, they let her come close. Jane spent a huge [[amount|address|habit|fault]] of time with them and gave each chimp a name. She saw that chimps are very [[active|honest|wooden|plastic]] and social. They hug, kiss, and fight, just like people. One day, she saw a chimp she called David Greybeard [[use|fry|chew|pour]] a stick to catch insects. Before that, people believed only humans used tools. Her discovery [[surprised|boiled|chewed|poured]] scientists around the world. Later, Jane traveled the world to teach people to protect animals and nature.
+> 1 sat quietly **beneath** the trees（安靜地坐在樹下）。beneath 是「在…下方」。toward 是「朝向」，until 是「直到」，since 是「自從」，都不能和 the trees 搭配說明她坐的位置。
+> 2 a huge **amount** of time（大量的時間）。amount 是「數量」，接不可數名詞 time。address 是「地址」，habit 是「習慣」，fault 是「過錯」，都不能放在 a huge ___ of time 裡表示多少時間。
+> 3 very **active** and social（非常活躍又愛交際）。active 是「活躍的」，後面說牠們會擁抱、親吻、打架。honest 是「誠實的」，wooden 是「木製的」，plastic 是「塑膠的」，都和打架等行為不合，也不能說明牠們動作多。
+> 4 **use** a stick（使用一根樹枝）。use 是「使用」，後面說以前人們以為只有人類會用工具。fry 是「油炸」，chew 是「咀嚼」，pour 是「倒」，都不是用樹枝抓昆蟲的動作。
+> 5 **surprised** scientists（讓科學家驚訝）。surprise 是「使驚訝」，因為推翻了只有人類會用工具的想法。boiled 是「煮沸」，chewed 是「咀嚼」，poured 是「倒」，都不能用在 scientists 身上。
++ chimpanzees = 黑猩猩
++ degree = 學位
++ patience = 耐心
++ social = 愛交際的
++ insects = 昆蟲
+= 1960 年，一位名叫珍．古德的年輕英國女性前往坦尚尼亞的貢貝研究黑猩猩。她沒有大學學位，但有很大的耐心。每天她都安靜地坐在樹下觀察黑猩猩。一開始，牠們會跑走。經過好幾個月，牠們才讓她靠近。珍花了大量時間和牠們相處，還幫每隻黑猩猩取名字。她發現黑猩猩非常活躍又愛交際，牠們會擁抱、親吻和打架，就跟人一樣。有一天，她看到一隻她稱為「灰鬍子大衛」的黑猩猩用一根樹枝抓昆蟲。在那之前，人們相信只有人類會使用工具。她的發現讓全世界的科學家都很驚訝。後來，珍走遍世界，教導人們保護動物和大自然。
+
+## 中秋夜的烤肉和月餅
+The Mid-Autumn Festival comes on the fifteenth day of the eighth lunar month, when the moon is full and bright. In Taiwan, many families celebrate with a barbecue. Last year, my uncle set up a grill in front of our house, and we all sat [[comfortably|rudely|honestly|bravely]] on small chairs while the meat cooked. My aunt put a big [[plate|pillow|ticket|ruler]] of mooncakes and pomelo slices on the table. My little cousins put pomelo peels on their heads like hats and [[laughed|whispered|argued|slept]] at each other. Grandpa told us the story of Chang'e, the lady who flew to the moon. I ate four mooncakes, and that [[caused|obeyed|cured|rented]] me to have a stomachache later. My mom said mooncakes are very rich, so I should not eat so many at once. Still, it was a [[wonderful|thirsty|plastic|cotton]] night, and I will remember it for a long time.
+> 1 sat **comfortably**（舒服地坐著）。comfortably 是「舒服地」，大家坐在小椅子上等烤肉。rudely 是「無禮地」，honestly 是「誠實地」，bravely 是「勇敢地」，都不能形容家人放鬆聚會時坐著的樣子。
+> 2 a big **plate** of mooncakes（一大盤月餅）。plate 在這裡是「盤子」，a plate of 是「一盤…」。pillow 是「枕頭」，ticket 是「票」，ruler 是「尺」，都不能用來裝月餅和柚子。
+> 3 **laughed** at each other（互相取笑）。laugh at 是「嘲笑；對…笑」，戴柚子皮帽很好笑。whispered 是「低語」，argued 是「爭吵」，slept 是「睡覺」，都和戴柚子帽玩耍的開心氣氛不合。
+> 4 that **caused** me to have a stomachache（害我肚子痛）。cause + 人 + to V 是「使某人…」。obeyed 是「服從」，cured 是「治療」，rented 是「租」，吃太多月餅都不會做這些事。
+> 5 a **wonderful** night（美好的夜晚）。wonderful 是「美好的」，後面說會記得很久。thirsty 是「口渴的」，plastic 是「塑膠的」，cotton 是「棉製的」，都不能說明這個夜晚值得長久記得。
++ lunar = 農曆的
++ grill = 烤肉架
++ pomelo = 柚子
++ peels = 果皮
++ stomachache = 胃痛
+= 中秋節在農曆八月十五日，那天的月亮又圓又亮。在台灣，很多家庭會烤肉慶祝。去年，我叔叔在我們家門前架起烤肉架，我們都舒服地坐在小椅子上等肉烤熟。我阿姨在桌上放了一大盤月餅和柚子片。我的小表弟妹把柚子皮戴在頭上當帽子，互相取笑。爺爺講了嫦娥飛上月亮的故事給我們聽。我吃了四個月餅，結果後來害我肚子痛。媽媽說月餅很油膩，一次不應該吃那麼多。不過，那仍然是一個美好的夜晚，我會記得很久很久。
+
+## 日本的防災日
+Every year on September 1, Japan holds Disaster Prevention Day. The day reminds people of the Great Kanto [[Earthquake|Festival|Exhibition|Marathon]] of 1923. It hit the Tokyo area just before noon, when many families were cooking lunch over open fires. The shaking knocked over stoves, and the fires spread quickly. The fires [[caused|obeyed|invited|borrowed]] much of the damage, and more than 100,000 people died. Because Japan lies in an earthquake [[zone|menu|hobby|ticket]], people there take this day seriously. Schools and companies hold drills. Students practice getting under desks and walking to safe places. Many families [[check|taste|bake|fold]] their emergency bags and make sure they have water, food, and flashlights. Some children in Japan even keep a special padded hood at school to protect their heads. These habits help people stay [[calm|sleepy|crowded|empty]] when a real quake comes.
+> 1 the Great Kanto **Earthquake**（關東大地震）。earthquake 是「地震」，後面說搖晃打翻爐子。Festival 是「節慶」，Exhibition 是「展覽」，Marathon 是「馬拉松」，都不會造成搖晃和十萬多人死亡。
+> 2 The fires **caused** much of the damage（大火造成大部分的損害）。cause 是「造成」，和 damage 搭配。obeyed 是「服從」，invited 是「邀請」，borrowed 是「借」，都不能和 damage 搭配。
+> 3 an earthquake **zone**（地震帶）。zone 是「地帶」，日本位在地震頻繁的地區。menu 是「菜單」，hobby 是「嗜好」，ticket 是「票」，都不能說日本位在其中。
+> 4 **check** their emergency bags（檢查緊急避難包）。check 是「檢查」，確認裡面有水、食物和手電筒。taste 是「嚐」，bake 是「烘烤」，fold 是「摺」，都不是確認避難包內容的動作。
+> 5 stay **calm**（保持冷靜）。calm 是「冷靜的」，平時練習，地震來時才不會慌。sleepy 是「想睡的」，crowded 是「擁擠的」，empty 是「空的」，都不是防災練習想要達到的效果。
++ Prevention = 預防
++ stoves = 爐子
++ emergency = 緊急的
++ flashlights = 手電筒
++ padded hood = 防災頭巾
+= 每年 9 月 1 日，日本都會舉行防災日。這一天讓人們想起 1923 年的關東大地震。地震在中午前襲擊東京地區，當時許多家庭正在用明火煮午餐。搖晃打翻了爐子，大火很快就蔓延開來。大火造成了大部分的損害，超過十萬人喪生。因為日本位在地震帶上，那裡的人非常重視這一天。學校和公司都會舉行演習。學生練習躲到桌子底下，並走到安全的地方。許多家庭會檢查緊急避難包，確定裡面有水、食物和手電筒。日本有些孩子甚至在學校放一頂特別的防災頭巾來保護頭部。這些習慣幫助人們在真正的地震來臨時保持冷靜。
+
+## 九二一地震教育園區
+In the early morning of September 21, 1999, the ground in central Taiwan began to [[quake|smile|sing|yawn]] violently. The magnitude 7.3 Chi-Chi [[earthquake|picnic|concert|parade]] killed about 2,400 people and destroyed thousands of homes. Today, the 921 Earthquake Museum of Taiwan stands in Wufeng, Taichung, on the site of the old Guangfu Junior High School. A fault line ran right [[beneath|toward|during|except]] the school. During the quake, one side of the ground rose more than two meters, and the running track was bent like a wave. The broken classrooms were left as they were, so visitors can [[see|borrow|waste|copy]] the power of nature with their own eyes. Every year on September 21, Taiwan holds disaster drills to remember the victims. Many visitors leave the museum feeling [[thankful|thirsty|sleepy|crowded]] for their safe homes.
+> 1 began to **quake** violently（開始劇烈震動）。quake 是「震動」，和 violently 搭配描述地震。smile 是「微笑」，sing 是「唱歌」，yawn 是「打呵欠」，地面都不會做這些事。
+> 2 the Chi-Chi **earthquake**（集集大地震）。earthquake 是「地震」，有規模 7.3，又造成約兩千四百人死亡。picnic 是「野餐」，concert 是「音樂會」，parade 是「遊行」，都沒有規模，也不會摧毀房屋。
+> 3 ran right **beneath** the school（就在學校正下方經過）。beneath 是「在…下方」，斷層在地底下穿過學校。toward 是「朝向」，during 是「在…期間」，except 是「除了」，都不能和 the school 搭配說明斷層的位置。
+> 4 visitors can **see** the power of nature（遊客可以看到大自然的力量）。see 是「看見」，和 with their own eyes 搭配。borrow 是「借」，waste 是「浪費」，copy 是「抄寫」，都不能和 with their own eyes 搭配。
+> 5 feeling **thankful**（心存感激）。thankful 是「感激的」，看過災害後珍惜自己安全的家。thirsty 是「口渴的」，sleepy 是「想睡的」，crowded 是「擁擠的」，都不能接 for their safe homes。
++ violently = 劇烈地
++ magnitude = 規模
++ fault line = 斷層線
++ track = 跑道
++ victims = 罹難者
+= 1999 年 9 月 21 日清晨，台灣中部的地面開始劇烈震動。規模 7.3 的集集大地震造成約兩千四百人死亡，摧毀了數千戶房屋。今天，九二一地震教育園區就位在台中霧峰，舊光復國中的原址上。一條斷層線正好從學校正下方經過。地震時，一側的地面隆起超過兩公尺，跑道也像波浪一樣彎曲。倒塌的教室保留原狀，讓遊客可以親眼看到大自然的力量。每年 9 月 21 日，台灣都會舉行防災演習來紀念罹難者。許多遊客離開園區時，都對自己安全的家心存感激。
+
+## 端午節的龍舟賽
+The Dragon Boat Festival falls on the fifth day of the fifth lunar month. People remember Qu Yuan, a poet who lived more than 2,000 years ago. The most exciting part of the festival is the dragon boat race. Each long boat has a dragon head and about twenty paddlers. A drummer sits at the front and beats a [[constant|careful|patient|generous]] rhythm. The paddlers move their paddles [[back and forth|sooner or later|by and large|first of all]] together, following the drum. If one person is too slow, the whole boat slows down. A person at the end of the race grabs a flag to win. To get ready, team members must stay [[active|polite|honest|wooden]] all year and train together on weekends. Along the river, crowds [[cheer|whisper|sleep|argue]] loudly for their favorite teams. After the race, families go home and eat rice dumplings wrapped in bamboo leaves. Many people also [[hang|bake|taste|fold]] plants on their doors to keep bad luck away.
+> 1 beats a **constant** rhythm（打出穩定不變的節奏）。constant 是「不變的」，划手跟著固定的鼓聲一起划。careful 是「小心的」，patient 是「有耐心的」，generous 是「慷慨的」，都是形容人的字，不能和 rhythm 搭配。
+> 2 move their paddles **back and forth**（來回划動船槳）。back and forth 是「來回地」，划槳就是前後來回。sooner or later 是「遲早」，by and large 是「大致上」，first of all 是「首先」，都不能描述划槳的動作。
+> 3 stay **active**（保持活躍）。active 是「活躍的」，stay active 是「多活動、保持體能」，和一整年訓練相符。polite 是「有禮貌的」，honest 是「誠實的」，wooden 是「木製的」，都不是比賽前準備體能的方法。
+> 4 crowds **cheer** loudly（群眾大聲加油）。cheer 是「歡呼；加油」，和 loudly 及 for their favorite teams 搭配。whisper 是「低語」，和 loudly 矛盾；sleep 是「睡覺」，argue 是「爭吵」，都不能和 for their favorite teams 搭配表示支持。
+> 5 **hang** plants on their doors（在門上掛植物）。hang 是「掛」，端午節會在門上掛艾草和菖蒲。bake 是「烘烤」，taste 是「嚐」，fold 是「摺」，都不能和 on their doors 搭配。
++ poet = 詩人
++ paddlers = 划手
++ rhythm = 節奏
++ grabs = 抓取
++ rice dumplings = 粽子
+= 端午節在農曆五月五日。人們在這天紀念兩千多年前的詩人屈原。這個節日最刺激的部分是龍舟賽。每艘長長的船都有一個龍頭和大約二十名划手。一名鼓手坐在船頭，打出穩定不變的節奏。划手們跟著鼓聲，一起來回划動船槳。如果有一個人太慢，整艘船就會變慢。比賽最後，由一個人奪下旗子贏得勝利。為了做好準備，隊員們一整年都要保持活躍，週末還要一起訓練。河岸兩旁，群眾大聲為他們支持的隊伍加油。比賽結束後，家家戶戶回家吃用竹葉包的粽子。很多人也會在門上掛植物來驅除厄運。
+
+## 鑼鼓聲中的舞獅
+At Lunar New Year, you can often see lion dances in front of shops and temples in Taiwan. Two dancers work together inside one colorful lion costume. One person controls the head, and the other is the back legs. The lion shakes its big head [[back and forth|sooner or later|more or less|as a result]], blinks its eyes, and opens its mouth. The loud drums and gongs [[cause|cure|rent|hire]] the whole street to feel alive. Sometimes the noise is so strong that the windows of nearby shops seem to [[quake|smile|laugh|sing]]. People believe the lion and the loud music scare away bad luck. Shop owners often hang a red envelope and some green vegetables high above the door. The lion must [[jump|swallow|pour|boil]] up to reach them, and the crowd cheers when it does. Learning the lion dance takes years, because the dancers must be strong and [[move|boil|chew|swallow]] together perfectly.
+> 1 shakes its big head **back and forth**（來回搖動大頭）。back and forth 是「來回地」，舞獅會左右擺頭。sooner or later 是「遲早」，more or less 是「差不多」，as a result 是「結果」，都不能描述搖頭的方式。
+> 2 **cause** the whole street to feel alive（讓整條街熱鬧起來）。cause + 物 + to V 是「使…」。cure 是「治療」，rent 是「租」，hire 是「雇用」，都不能接 the whole street to feel alive。
+> 3 seem to **quake**（似乎在震動）。quake 是「震動」，鑼鼓聲大到窗戶好像在晃。smile 是「微笑」，laugh 是「大笑」，sing 是「唱歌」，窗戶都不會做這些事，也和噪音很強的原因無關。
+> 4 must **jump** up to reach them（必須跳起來才能拿到）。jump up 是「往上跳」，紅包和青菜掛得很高。swallow 是「吞下」，pour 是「倒」，boil 是「煮沸」，都不能和 up to reach them 搭配。
+> 5 **move** together perfectly（完美地一起移動）。move 是「移動」，兩名舞者必須動作一致。boil 是「煮沸」，chew 是「咀嚼」，swallow 是「吞下」，都不能和 together perfectly 搭配說明舞獅的配合。
++ costume = 戲服
++ blinks = 眨眼
++ gongs = 鑼
++ alive = 有活力的
++ envelope = 信封；紅包袋
+= 農曆新年時，在台灣的商店和廟宇前常常可以看到舞獅。兩名舞者一起在一套色彩鮮豔的獅子裝裡表演，一人控制獅頭，另一人當後腿。獅子來回搖動牠的大頭，眨眨眼睛，張開嘴巴。響亮的鑼鼓聲讓整條街都熱鬧起來。有時候聲音大到附近店家的窗戶好像都在震動。人們相信獅子和響亮的音樂能嚇走厄運。店家常在門口高處掛一個紅包和一些青菜。獅子必須跳起來才能拿到，牠拿到時，群眾都會歡呼。學舞獅要花好幾年，因為舞者必須很強壯，而且要完美地一起動作。
+
+## 四樓不見了
+In Taiwan, Japan, and other parts of East Asia, many people think the number four is [[unlucky|polite|honest|wooden]], because it sounds like the word for "death." Some hospitals and apartment buildings skip the fourth floor. In an elevator, you might see 3 and then 5, or "3A" instead of 4. In Western countries, the number 13 has a bad name. Some people believe that bad things [[occur|obey|offer|order]] on Friday the 13th, and some hotels have no room 13. Of course, a number cannot really [[cause|cure|rent|hire]] bad luck. Scientists have not found any proof that these days are more dangerous. Still, these beliefs are part of many [[cultures|pillows|tickets|rulers]]. On the other hand, some numbers are lucky. In Chinese culture, eight sounds like "getting rich," so many people want phone numbers with lots of eights. Some people even [[pay|chew|boil|fry]] extra money for them.
+> 1 the number four is **unlucky**（數字四不吉利）。unlucky 是「不吉利的」，因為發音像「死」。polite 是「有禮貌的」，honest 是「誠實的」，wooden 是「木製的」，都不能形容數字，也和「聽起來像死」無關。
+> 2 bad things **occur**（壞事發生）。occur 是「發生」，不接受詞。obey 是「服從」，offer 是「提供」，order 是「命令」，都需要受詞，也不能說壞事發生。
+> 3 **cause** bad luck（帶來厄運）。cause 是「引起；導致」。cure 是「治療」，rent 是「租」，hire 是「雇用」，都不能和 bad luck 搭配說數字會帶來厄運。
+> 4 part of many **cultures**（許多文化的一部分）。culture 是「文化」，迷信是文化的一部分。pillows 是「枕頭」，tickets 是「票」，rulers 是「尺」，信仰都不能是這些物品的一部分。
+> 5 **pay** extra money（多付錢）。pay 是「付錢」，和 extra money 搭配。chew 是「咀嚼」，boil 是「煮沸」，fry 是「油炸」，都不能說明為了好號碼多花錢。
++ death = 死亡
++ skip = 跳過
++ elevator = 電梯
++ proof = 證據
++ beliefs = 信仰
+= 在台灣、日本和東亞其他地方，許多人認為數字四不吉利，因為它聽起來像「死」。有些醫院和公寓大樓會跳過四樓。在電梯裡，你可能會看到 3 之後就是 5，或是用「3A」代替 4。在西方國家，數字 13 的名聲不好。有些人相信 13 號星期五會發生壞事，有些旅館也沒有 13 號房。當然，數字不可能真的帶來厄運。科學家沒有找到任何證據證明這些日子比較危險。不過，這些信仰是許多文化的一部分。另一方面，有些數字是吉利的。在華人文化中，八聽起來像「發」，所以很多人想要有很多八的電話號碼。有些人甚至會為此多付錢。
+
+## 地底下的大鯰魚
+Long ago, before people knew about plates, they told stories to explain earthquakes. In Japan, people believed that a giant catfish called Namazu lived deep [[beneath|toward|during|except]] the ground. Most of the time, a god named Kashima held the fish down with a heavy stone. But when the god was not paying attention, Namazu moved its tail, and that [[caused|obeyed|rented|hired]] the land to shake. People said that the whole country would [[quake|smile|laugh|sing]] when the fish was angry. After a big [[earthquake|picnic|concert|parade]] in Edo, now Tokyo, in 1855, people bought colorful pictures of Namazu. Some showed people beating the catfish to punish it. Today, scientists know that quakes come from moving rocks, not fish. But Namazu is still [[popular|thirsty|sleepy|crowded]] in Japan. A cartoon catfish even appears on some earthquake warning signs.
+> 1 deep **beneath** the ground（在地底深處）。beneath 是「在…下方」，傳說大鯰魚住在地底下。toward 是「朝向」，during 是「在…期間」，except 是「除了」，都不能和 deep、the ground 搭配說明住的地方。
+> 2 that **caused** the land to shake（使大地搖晃）。cause + 物 + to V 是「使…」。obeyed 是「服從」，rented 是「租」，hired 是「雇用」，都不能接 the land to shake。
+> 3 the whole country would **quake**（全國都會震動）。quake 是「震動」，鯰魚生氣時就會地震。smile 是「微笑」，laugh 是「大笑」，sing 是「唱歌」，都不是傳說中鯰魚生氣帶來的結果。
+> 4 a big **earthquake**（一場大地震）。earthquake 是「地震」，之後大家買鯰魚畫來「懲罰」牠。picnic 是「野餐」，concert 是「音樂會」，parade 是「遊行」，都不會讓人想去懲罰大鯰魚。
+> 5 still **popular**（仍然很受歡迎）。popular 是「受歡迎的」，後面說連地震警告標誌上都有卡通鯰魚。thirsty 是「口渴的」，sleepy 是「想睡的」，crowded 是「擁擠的」，都不能說明鯰魚到現在還常出現。
++ catfish = 鯰魚
++ giant = 巨大的
++ tail = 尾巴
++ punish = 懲罰
++ cartoon = 卡通
+= 很久以前，在人們知道板塊之前，他們用故事來解釋地震。在日本，人們相信有一條叫做「鯰」的巨大鯰魚住在地底深處。大部分時候，一位名叫鹿島的神用一塊沉重的石頭把魚壓住。但是當神不注意的時候，鯰魚就會擺動尾巴，使大地搖晃。人們說，鯰魚生氣時整個國家都會震動。1855 年江戶（現在的東京）發生大地震之後，人們買了色彩鮮豔的鯰魚畫。有些畫的是人們痛打鯰魚來懲罰牠。今天，科學家知道地震來自移動的岩石，不是魚。但是鯰魚在日本仍然很受歡迎，有些地震警告標誌上甚至會出現卡通鯰魚。
+
+## 潑水節的清涼祝福
+Songkran is the traditional New Year festival in Thailand. It takes place from April 13 to 15, during the hottest time of the year. Long ago, people gently poured a small [[amount|address|habit|fault]] of water over the hands of older family members to show respect and wish them good luck. Today, the festival is famous for huge water fights. In cities like Bangkok and Chiang Mai, some streets become water [[zones|menus|hobbies|tickets]] where everyone, young and old, can join the fun. People use buckets, water guns, and even hoses. If you walk there, you will get wet for sure. Visitors should put their phones in plastic bags and wear clothes that they can move in [[comfortably|rudely|honestly|bravely]]. Many people also go to temples to [[pray|bake|wrap|fold]] and give food to monks. For Thai people, the water [[washes|tastes|paints|copies]] away the bad luck of the old year.
+> 1 a small **amount** of water（少量的水）。amount 是「數量」，接不可數名詞 water，以前只是輕輕倒一點水。address 是「地址」，habit 是「習慣」，fault 是「過錯」，都不能放在 a small ___ of water 裡表示多少。
+> 2 water **zones**（潑水區）。zone 是「區域」，有些街道成了大家可以潑水的地方。menus 是「菜單」，hobbies 是「嗜好」，tickets 是「票」，街道都不能變成這些東西讓人加入。
+> 3 move in **comfortably**（穿著活動舒適）。comfortably 是「舒服地」，要穿方便活動、不怕濕的衣服。rudely 是「無禮地」，honestly 是「誠實地」，bravely 是「勇敢地」，都不能形容穿衣服活動的感覺。
+> 4 go to temples to **pray**（去寺廟祈禱）。pray 是「祈禱」，和 temples 搭配。bake 是「烘烤」，wrap 是「包裹」，fold 是「摺」，都不是到寺廟做的事。
+> 5 the water **washes** away the bad luck（水洗去厄運）。wash away 是「沖走；洗去」。tastes 是「嚐」，paints 是「油漆」，copies 是「抄寫」，都不能和 away the bad luck 搭配。
++ traditional = 傳統的
++ respect = 尊敬
++ buckets = 水桶
++ hoses = 水管
++ monks = 僧侶
+= 宋干節是泰國的傳統新年節日，在每年 4 月 13 日到 15 日，正值一年中最熱的時候。很久以前，人們會輕輕地把少量的水倒在家中長輩的手上，表示尊敬並祝他們好運。今天，這個節日以盛大的潑水大戰聞名。在曼谷和清邁等城市，有些街道會變成潑水區，男女老少都能加入。人們會用水桶、水槍，甚至水管。如果你走在那裡，一定會被潑濕。遊客應該把手機放進塑膠袋，並穿能舒服活動的衣服。許多人也會去寺廟祈禱，並供養食物給僧侶。對泰國人來說，水能洗去舊年的厄運。

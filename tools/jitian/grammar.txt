@@ -173,3 +173,385 @@
 50|painting|There are many famous ___ in the National Palace Museum.|paintings|painting=painting,painting's=painting,a painting=painting|故宮博物院有許多名畫。|複數
 50|army|The two ___ fought for three days near the river.|armies|army=army,army's=army,an army=army|兩支軍隊在河邊打了三天的仗。|複數
 50|pole|The workers put up three new telephone ___ on our street.|poles|pole=pole,pole's=pole,a pole=pole|工人在我們街上立了三根新的電線桿。|複數
+1|chef|There are three ___ in the hotel kitchen.|chefs|chef=chef,chef's=chef,a chef=chef|飯店的廚房裡有三位廚師。|複數
+1|cruise|We went on two ___ last year, one to Japan and one to Korea.|cruises|cruise=cruise,cruise's=cruise,a cruise=cruise|我們去年搭了兩次郵輪，一次去日本，一次去韓國。|複數
+1|culture|Our school has students from many different ___.|cultures|culture=culture,culture's=culture,a culture=culture|我們學校有來自許多不同文化的學生。|複數
+1|destination|Kyoto and Osaka are popular ___ for tourists.|destinations|destination=destination,destination's=destination,a destination=destination|京都和大阪是很受觀光客歡迎的旅遊地點。|複數
+1|entertain|The children were ___ by a funny clown at the party.|entertained|entertain=entertain,entertains=entertain,entertaining=entertain|派對上，孩子們被一個滑稽的小丑逗得很開心。|被動語態
+1|float|Yesterday we ___ on the lake in a small boat for an hour.|floated|float=float,floats=float,floating=float|昨天我們坐小船在湖上漂了一個小時。|過去式
+1|guide|Both of our tour ___ can speak English and Japanese.|guides|guide=guide,guide's=guide,a guide=guide|我們的兩位導遊都會說英文和日文。|複數
+1|information|Can you give me some ___ about the bus to the airport?|information|informations=information,an information=information,information's=information|你可以給我一些到機場的公車資訊嗎？|不可數名詞
+1|local|These vegetables were grown ___, not shipped from abroad.|locally|local=local,more local=local,most local=local|這些蔬菜是在本地種的，不是從國外運來的。|副詞
+1|luxury|Hot water was one of the few ___ we had while camping.|luxuries|luxury=luxury,luxury's=luxury,a luxury=luxury|露營的時候，熱水是我們少數的奢侈享受之一。|複數
+1|performer|All of the ___ bowed at the end of the show.|performers|performer=performer,performer's=performer,a performer=performer|表演結束時，所有表演者都鞠躬謝幕。|複數
+1|sail|Have you ever ___ on a boat across the sea?|sailed|sail=sail,sails=sail,sailing=sail|你曾經坐船橫渡大海嗎？|現在完成式
+1|schedule|My parents both have very busy ___ this month.|schedules|schedule=schedule,schedule's=schedule,a schedule=schedule|我爸媽這個月的行程都非常忙碌。|複數
+1|sight|We saw many beautiful ___ on our trip to Hualien.|sights|sight=sight,sight's=sight,a sight=sight|我們去花蓮旅行時看了許多美麗的景點。|複數
+2|bless|The new house was ___ by a monk before we moved in.|blessed|bless=bless,blesses=bless,blessing=bless|我們搬進去之前，新房子先由一位師父祈福過。|被動語態
+2|clumsy|My little brother is the ___ person in our family.|clumsiest|clumsy=clumsy,clumsier=clumsy,clumsily=clumsy|我弟弟是我們家最笨手笨腳的人。|最高級
+2|come off|Two buttons have already ___ my new coat.|come off|came off=come off,comes off=come off,coming off=come off|我的新外套已經掉了兩顆鈕扣。|現在完成式
+2|forgive|I have already ___ him for what he said.|forgiven|forgive=forgive,forgave=forgive,forgiving=forgive|我已經原諒他說過的話了。|現在完成式
+2|help out|Thank you for ___ at the school fair.|helping out|help out=help out,helps out=help out,helped out=help out|謝謝你來園遊會幫忙。|動名詞
+2|ketchup|Would you like some ___ on your hot dog?|ketchup|ketchups=ketchup,a ketchup=ketchup,ketchup's=ketchup|你的熱狗要加一些番茄醬嗎？|不可數名詞
+2|kitten|Our cat gave birth to four ___ last week.|kittens|kitten=kitten,kitten's=kitten,a kitten=kitten|我們家的貓上星期生了四隻小貓。|複數
+2|mad|Dad got even ___ when he saw the broken window.|madder|mad=mad,maddest=mad,madly=mad|爸爸看到破掉的窗戶時更生氣了。|比較級
+2|pinch|Please stop ___ my arm! It really hurts!|pinching|pinch=pinch,pinches=pinch,pinched=pinch|請不要再捏我的手臂了！真的很痛！|動名詞
+2|squirt|The baby elephant enjoys ___ water at its mother.|squirting|squirt=squirt,squirts=squirt,squirted=squirt|小象很喜歡朝媽媽噴水。|動名詞
+2|stain|There are two coffee ___ on the table.|stains|stain=stain,stain's=stain,a stain=stain|桌上有兩塊咖啡漬。|複數
+2|stem|These sunflowers in the garden have very long ___.|stems|stem=stem,stem's=stem,a stem=stem|花園裡的這些向日葵莖都非常長。|複數
+3|adopt|This dog was ___ from a shelter last year.|adopted|adopt=adopt,adopts=adopt,adopting=adopt|這隻狗是去年從收容所被領養的。|被動語態
+3|article|She has written three ___ for the school newspaper.|articles|article=article,article's=article,an article=article|她已經為校刊寫了三篇文章。|複數
+3|loving|My grandma is the ___ person I know.|most loving|loving=loving,more loving=loving,lovingly=loving|我奶奶是我認識最有愛心的人。|最高級
+3|offer|He has ___ to help us many times.|offered|offer=offer,offers=offer,offering=offer|他已經好幾次主動說要幫我們。|現在完成式
+3|owner|The ___ name is written on the dog's collar.|owner's|owner=owner,owners=owner,an owner=owner|飼主的名字寫在狗的項圈上。|所有格
+3|pet|How many ___ do you have at home?|pets|pet=pet,pet's=pet,a pet=pet|你家裡養了幾隻寵物？|複數
+3|puppy|The two ___ are sleeping in a basket.|puppies|puppy=puppy,puppy's=puppy,a puppy=puppy|那兩隻小狗正在籃子裡睡覺。|複數
+3|remind|Listen! Mom is ___ you to bring an umbrella.|reminding|remind=remind,reminds=remind,reminded=remind|你聽！媽媽正在提醒你帶傘。|現在分詞
+3|shelter|There are three animal ___ in our city.|shelters|shelter=shelter,shelter's=shelter,a shelter=shelter|我們市裡有三間動物收容所。|複數
+3|soft|This pillow is ___ than the one at my grandma's house.|softer|soft=soft,softest=soft,softly=soft|這個枕頭比奶奶家的那個還軟。|比較級
+4|ability|She has many ___, such as singing and painting.|abilities|ability=ability,ability's=ability,an ability=ability|她有很多才能，例如唱歌和畫畫。|複數
+4|activity|We did lots of fun ___ at summer camp.|activities|activity=activity,activity's=activity,an activity=activity|我們在夏令營做了很多好玩的活動。|複數
+4|beginner|All the ___ in this class are under twelve.|beginners|beginner=beginner,beginner's=beginner,a beginner=beginner|這班的初學者都不到十二歲。|複數
+4|brain|Humans have bigger ___ than most other animals do.|brains|brain=brain,brain's=brain,a brain=brain|人類的腦比大部分其他動物的還大。|複數
+4|coordination|You need good ___ to play tennis well.|coordination|coordinations=coordination,a coordination=coordination,coordination's=coordination|要打好網球，你需要良好的協調能力。|不可數名詞
+4|detail|The two pictures look the same, but there are five small ___ that are different.|details|detail=detail,detail's=detail,a detail=detail|這兩張圖看起來一樣，但有五個小細節不同。|複數
+4|develop|The idea was ___ by a group of students.|developed|develop=develop,develops=develop,developing=develop|這個點子是由一群學生發展出來的。|被動語態
+4|difficulty|We had many ___ when we first moved to a new city.|difficulties|difficulty=difficulty,difficulty's=difficulty,a difficulty=difficulty|我們剛搬到新城市時遇到很多困難。|複數
+4|joint|The human body has more than two hundred ___.|joints|joint=joint,joint's=joint,a joint=joint|人體有兩百多個關節。|複數
+4|message|I have ___ you three times, but you didn't answer.|messaged|message=message,messages=message,messaging=message|我已經傳了三次訊息給你，但你都沒回。|現在完成式
+4|muscle|There are more than six hundred ___ in the human body.|muscles|muscle=muscle,muscle's=muscle,a muscle=muscle|人體有六百多塊肌肉。|複數
+4|solve|The problem was finally ___ by the new manager.|solved|solve=solve,solves=solve,solving=solve|這個問題終於被新經理解決了。|被動語態
+4|sore|My legs feel even ___ today than they did yesterday.|sorer|sore=sore,sorest=sore,sorely=sore|我的腿今天比昨天還要痠。|比較級
+4|stressful|This is the ___ week of the whole school year.|most stressful|stressful=stressful,more stressful=stressful,stressfully=stressful|這是整個學年壓力最大的一週。|最高級
+5|advice|My teacher gave me some useful ___ about my future.|advice|advices=advice,an advice=advice,advice's=advice|老師給了我一些關於未來的實用建議。|不可數名詞
+5|behavior|Your ___ in class was very good today.|behavior|behaviors=behavior,a behavior=behavior,behavior's=behavior|你今天在課堂上的表現非常好。|不可數名詞
+5|curry|There is a lot of ___ left in the pot.|curry|curries=curry,a curry=curry,curry's=curry|鍋子裡還剩很多咖哩。|不可數名詞
+5|experience|I have never ___ such cold weather before.|experienced|experience=experience,experiences=experience,experiencing=experience|我以前從來沒經歷過這麼冷的天氣。|現在完成式
+5|instrument|How many different musical ___ can your brother play?|instruments|instrument=instrument,instrument's=instrument,an instrument=instrument|你哥哥會演奏幾種不同的樂器？|複數
+5|miserable|That was the ___ day of my life.|most miserable|miserable=miserable,more miserable=miserable,miserably=miserable|那是我人生中最悲慘的一天。|最高級
+5|regret|Think carefully. I don't want you to ___ your choice later.|regret|regrets=regret,regretted=regret,regretting=regret|仔細想想，我不希望你以後後悔自己的選擇。|不定詞
+5|seem|Lately my sister has ___ very tired after school.|seemed|seem=seem,seems=seem,seeming=seem|最近我姊姊放學後似乎都很累。|現在完成式
+5|soccer|Do you like playing ___ with your friends?|soccer|soccers=soccer,a soccer=soccer,soccer's=soccer|你喜歡和朋友一起踢足球嗎？|不可數名詞
+5|suit|The color blue ___ you better than red does.|suits|suit=suit,suited=suit,suiting=suit|藍色比紅色更適合你。|第三人稱單數
+5|waste|Stop ___ water while you brush your teeth!|wasting|waste=waste,wastes=waste,wasted=waste|刷牙的時候別再浪費水了！|動名詞
+6|story|My grandma knows many interesting ___ about the old days.|stories|story=story,story's=story,a story=story|我奶奶知道很多以前的有趣故事。|複數
+6|department|This big company has five different ___ in one building.|departments|department=department,department's=department,a department=department|這家大公司在同一棟大樓裡有五個不同的部門。|複數
+6|positive|She is the ___ person in our class.|most positive|positive=positive,more positive=positive,positively=positive|她是我們班上最樂觀的人。|最高級
+6|symptom|The doctor asked me about all my ___ before he checked my throat.|symptoms|symptom=symptom,symptom's=symptom,a symptom=symptom|醫生檢查我的喉嚨前，先問了我所有的症狀。|複數
+6|government|Many ___ around the world closed their borders during the pandemic.|governments|government=government,government's=government,a government=government|疫情期間，世界上許多政府都關閉了邊境。|複數
+6|notify|All students were ___ about the change by email.|notified|notify=notify,notifies=notify,notifying=notify|所有學生都收到了關於這項異動的電子郵件通知。|被動語態
+6|receive|I haven't ___ any letters from him yet.|received|receive=receive,receives=receive,receiving=receive|我還沒收到他寄來的任何信。|現在完成式
+6|keep an eye on|Thanks for ___ my little brother while I was busy.|keeping an eye on|keep an eye on=keep an eye on,keeps an eye on=keep an eye on,kept an eye on=keep an eye on|謝謝你在我忙的時候幫我看著弟弟。|動名詞
+6|building|There are many tall ___ in downtown Taipei.|buildings|building=building,building's=building,a building=building|台北市中心有很多高樓大廈。|複數
+6|source|We should check different ___ before we believe the news.|sources|source=source,source's=source,a source=source|在相信新聞之前，我們應該查證不同的來源。|複數
+6|infection|Washing your hands can prevent many kinds of ___.|infections|infection=infection,infection's=infection,an infection=infection|洗手可以預防許多種感染。|複數
+6|negative|He is ___ than his brother about the future.|more negative|negative=negative,most negative=negative,negatively=negative|他對未來的看法比他哥哥還要悲觀。|比較級
+6|virus|Doctors are studying several new ___ this year.|viruses|virus=virus,virus's=virus,a virus=virus|醫生們今年正在研究幾種新病毒。|複數
+7|studio apartment|There are ten ___ in this building near the university.|studio apartments|studio apartment=studio apartment,studio apartment's=studio apartment,a studio apartment=studio apartment|大學附近的這棟大樓裡有十間套房。|複數
+7|rent|The house has been ___ to a family from Japan.|rented|rent=rent,rents=rent,renting=rent|這間房子已經租給一個來自日本的家庭了。|被動語態
+7|closet|Our new house has three big ___ for clothes.|closets|closet=closet,closet's=closet,a closet=closet|我們的新家有三個放衣服的大衣櫥。|複數
+7|location|The bookstore now has two ___ in Taipei City.|locations|location=location,location's=location,a location=location|這家書店現在在台北市有兩個據點。|複數
+7|university|There are many good ___ in the north of Taiwan.|universities|university=university,university's=university,a university=university|台灣北部有很多好大學。|複數
+7|lively|The night market is ___ on weekends than on weekdays.|livelier|lively=lively,liveliest=lively,most lively=lively|夜市週末比平日還要熱鬧。|比較級
+7|café|There are three ___ on this short street.|cafés|café=café,café's=café,a café=café|這條短短的街上有三家咖啡廳。|複數
+7|electricity|How much ___ does this air conditioner use?|electricity|electricities=electricity,an electricity=electricity,electricity's=electricity|這台冷氣耗電量多少？|不可數名詞
+7|bill|We have to pay three ___ this week.|bills|bill=bill,bill's=bill,a bill=bill|我們這星期要繳三張帳單。|複數
+7|include|Are drinks ___ in the price of this set meal?|included|include=include,includes=include,including=include|這份套餐的價格有包含飲料嗎？|被動語態
+7|landlord|The ___ cat sleeps in the hallway every day.|landlord's|landlord=landlord,landlords=landlord,a landlord=landlord|房東的貓每天都睡在走廊上。|所有格
+7|look forward to|We are ___ the summer vacation.|looking forward to|look forward to=look forward to,looks forward to=look forward to,looked forward to=look forward to|我們正期待著暑假的到來。|現在分詞
+8|memory|This old photo brings back many happy ___.|memories|memory=memory,memory's=memory,a memory=memory|這張舊照片勾起了許多快樂的回憶。|複數
+8|pass away|Her grandfather ___ in the hospital two years ago.|passed away|pass away=pass away,passes away=pass away,passing away=pass away|她的爺爺兩年前在醫院過世了。|過去式
+8|survive|Nobody knows how the cat ___ the fall from the tenth floor last week.|survived|survive=survive,survives=survive,surviving=survive|沒有人知道那隻貓上週從十樓摔下來是怎麼活下來的。|過去式
+8|grandchild|Grandma loves all of her ___ very much.|grandchildren|grandchild=grandchild,grandchilds=grandchild,grandchild's=grandchild|奶奶非常愛她所有的孫子孫女。|複數
+8|adult|Tickets for ___ cost more than tickets for kids.|adults|adult=adult,adult's=adult,an adult=adult|成人票比兒童票貴。|複數
+8|natural|She sings very ___, as if it's easy for her.|naturally|natural=natural,more natural=natural,most natural=natural|她唱歌非常自然，好像對她來說很輕鬆。|副詞
+8|celebrate|We are going to ___ Grandpa's birthday this weekend.|celebrate|celebrates=celebrate,celebrated=celebrate,celebrating=celebrate|我們這個週末要幫爺爺慶生。|未來式
+8|take pleasure in|My mom ___ cooking for the whole family.|takes pleasure in|take pleasure in=take pleasure in,taking pleasure in=take pleasure in,taken pleasure in=take pleasure in|我媽媽很樂於為全家人煮飯。|第三人稱單數
+8|funeral|Two ___ were held at the temple last week.|funerals|funeral=funeral,funeral's=funeral,a funeral=funeral|上星期廟裡舉辦了兩場喪禮。|複數
+9|climb|Have you ever ___ Yushan, the highest mountain in Taiwan?|climbed|climb=climb,climbs=climb,climbing=climb|你爬過台灣最高的山——玉山嗎？|現在完成式
+9|step|Take three ___ forward and then turn left.|steps|step=step,step's=step,a step=step|往前走三步，然後左轉。|複數
+9|meter|My little brother can swim fifty ___ without stopping.|meters|meter=meter,meter's=meter,a meter=meter|我弟弟可以不停地游五十公尺。|複數
+9|struggle|He is ___ to finish his science project on time.|struggling|struggle=struggle,struggles=struggle,struggled=struggle|他正努力想準時完成自然科專題。|現在分詞
+9|spin|The top ___ for almost a minute before it fell over.|spun|spin=spin,spins=spin,spinning=spin|那個陀螺轉了將近一分鐘才倒下。|過去式
+9|stone|The kids threw small ___ into the river.|stones|stone=stone,stone's=stone,a stone=stone|孩子們把小石頭丟進河裡。|複數
+9|conquer|The city was ___ by the enemy in 1644.|conquered|conquer=conquer,conquers=conquer,conquering=conquer|這座城市在一六四四年被敵人攻陷。|被動語態
+9|wonder|I was ___ if you could help me with my homework.|wondering|wonder=wonder,wonders=wonder,wondered=wonder|我在想你能不能幫我寫功課。|過去進行式
+9|make it|Don't worry. I'm sure you'll ___ next time.|make it|makes it=make it,made it=make it,making it=make it|別擔心，我相信你下次一定會成功。|未來式
+9|summit|World leaders have held many ___ about climate change.|summits|summit=summit,summit's=summit,a summit=summit|世界各國領袖已經舉行過許多場關於氣候變遷的高峰會。|複數
+9|weather|The ___ was terrible during our trip to Japan.|weather|weathers=weather,a weather=weather,weather's=weather|我們去日本旅行的時候，天氣很糟。|不可數名詞
+10|form|Please fill in both ___ before you leave.|forms|form=form,form's=form,a form=form|離開前請填好這兩張表格。|複數
+10|weep|She has ___ for hours since she heard the bad news.|wept|weep=weep,weeps=weep,weeping=weep|自從聽到壞消息後，她已經哭了好幾個小時。|現在完成式
+10|scream|The kids were ___ with joy on the roller coaster.|screaming|scream=scream,screams=scream,screamed=scream|孩子們在雲霄飛車上開心地尖叫。|過去進行式
+10|portrait|The museum has many ___ of famous kings.|portraits|portrait=portrait,portrait's=portrait,a portrait=portrait|這間博物館有很多知名國王的肖像畫。|複數
+10|invent|The light bulb was ___ more than 140 years ago.|invented|invent=invent,invents=invent,inventing=invent|電燈泡是一百四十多年前發明的。|被動語態
+10|capture|The thief was ___ by the police last night.|captured|capture=capture,captures=capture,capturing=capture|小偷昨晚被警察抓到了。|被動語態
+10|image|This science book has beautiful ___ of birds.|images|image=image,image's=image,an image=image|這本自然科學書裡有很多漂亮的鳥類圖片。|複數
+10|artist|That young ___ paintings are very expensive now.|artist's|artist=artist,artists=artist,an artist=artist|那位年輕藝術家的畫現在非常昂貴。|所有格
+10|inspire|Many young people are ___ by her story.|inspired|inspire=inspire,inspires=inspire,inspiring=inspire|很多年輕人受到她的故事所啟發。|被動語態
+10|subject|How many ___ do you study at school?|subjects|subject=subject,subject's=subject,a subject=subject|你在學校學幾個科目？|複數
+10|personality|The two sisters look alike but have different ___.|personalities|personality=personality,personality's=personality,a personality=personality|這兩姊妹長得很像，個性卻不一樣。|複數
+11|silly|This is the ___ joke I've ever heard!|silliest|silly=silly,sillier=silly,sillily=silly|這是我聽過最蠢的笑話！|最高級
+11|principal|The ___ office is on the second floor.|principal's|principal=principal,principals=principal,a principal=principal|校長室在二樓。|所有格
+11|discover|A new kind of fish was ___ in the sea near Taiwan.|discovered|discover=discover,discovers=discover,discovering=discover|台灣附近的海域發現了一種新的魚。|被動語態
+11|feel at home|Our kind neighbors helped us ___ quickly.|feel at home|feels at home=feel at home,felt at home=feel at home,feeling at home=feel at home|親切的鄰居幫助我們很快就住得自在。|原形
+11|amazing|This is the ___ view I have ever seen!|most amazing|amazing=amazing,more amazing=amazing,amazingly=amazing|這是我看過最令人驚嘆的景色！|最高級
+11|hero|Firefighters and doctors are real-life ___ in our city.|heroes|hero=hero,heros=hero,hero's=hero|消防員和醫生是我們城市裡真實的英雄。|複數
+11|tough|This year's test was much ___ than last year's.|tougher|tough=tough,toughest=tough,toughly=tough|今年的考試比去年的難多了。|比較級
+11|quit|He has ___ his job three times this year.|quit|quits=quit,quited=quit,quitting=quit|他今年已經換了三次工作。|現在完成式
+11|explode|The old gas tank ___ last night, but no one was hurt.|exploded|explode=explode,explodes=explode,exploding=explode|那個舊瓦斯桶昨晚爆炸了，但沒有人受傷。|過去式
+11|experiment|We did three ___ in science class today.|experiments|experiment=experiment,experiment's=experiment,an experiment=experiment|我們今天在自然課做了三個實驗。|複數
+11|support|Our baseball team is ___ by many fans.|supported|support=support,supports=support,supporting=support|我們的棒球隊有很多球迷支持。|被動語態
+11|luck|I wish you good ___ on your trip!|luck|lucks=luck,a luck=luck,luck's=luck|祝你旅途好運！|不可數名詞
+12|creature|Dinosaurs were huge ___ that lived long ago.|creatures|creature=creature,creature's=creature,a creature=creature|恐龍是很久以前生活在地球上的巨大生物。|複數
+12|tiny|This is the ___ puppy I have ever seen.|tiniest|tiny=tiny,tinier=tiny,tinily=tiny|這是我看過最小的小狗。|最高級
+12|beetle|Some ___ can fly, but others can only walk.|beetles|beetle=beetle,beetle's=beetle,a beetle=beetle|有些甲蟲會飛，有些只會爬。|複數
+12|nest|There are two bird ___ in that tall tree.|nests|nest=nest,nest's=nest,a nest=nest|那棵高高的樹上有兩個鳥巢。|複數
+12|hole|My old jeans have three ___ in them.|holes|hole=hole,hole's=hole,a hole=hole|我的舊牛仔褲上有三個破洞。|複數
+12|lay|The hen has ___ five eggs this week.|laid|lay=lay,lays=lay,laying=lay|這隻母雞這星期已經下了五顆蛋。|現在完成式
+12|hatch|The baby birds in the nest ___ yesterday morning.|hatched|hatch=hatch,hatches=hatch,hatching=hatch|巢裡的小鳥昨天早上孵出來了。|過去式
+12|feed on|Most small birds enjoy ___ insects in the summer.|feeding on|feed on=feed on,feeds on=feed on,fed on=feed on|大部分的小鳥夏天都喜歡吃昆蟲。|動名詞
+12|disgusting|That was the ___ food I've ever eaten.|most disgusting|disgusting=disgusting,more disgusting=disgusting,disgustingly=disgusting|那是我吃過最噁心的食物。|最高級
+12|nutrient|Fruits have many ___ that our bodies need.|nutrients|nutrient=nutrient,nutrient's=nutrient,a nutrient=nutrient|水果有很多我們身體需要的營養素。|複數
+12|bury|The treasure was ___ under a big tree many years ago.|buried|bury=bury,buries=bury,burying=bury|寶藏在很多年前被埋在一棵大樹下。|被動語態
+12|nasty|This medicine tastes even ___ than the last one.|nastier|nasty=nasty,nastiest=nasty,nastily=nasty|這個藥比上一個還要難吃。|比較級
+12|spread|The fire has ___ to the next building.|spread|spreads=spread,spreaded=spread,spreading=spread|火勢已經蔓延到隔壁的大樓了。|現在完成式
+12|disease|Doctors have found cures for many ___ in the past hundred years.|diseases|disease=disease,disease's=disease,a disease=disease|過去一百年來，醫生們已經找到許多疾病的治療方法。|複數
+12|bother|Sorry to ___ you, but can you help me?|bother|bothers=bother,bothered=bother,bothering=bother|抱歉打擾你，可以幫我一下嗎？|不定詞
+13|blog|She writes two different ___ about food and travel.|blogs|blog=blog,blog's=blog,a blog=blog|她寫兩個不同的部落格，一個寫美食，一個寫旅遊。|複數
+13|dentist|The ___ office is right next to the bakery.|dentist's|dentist=dentist,dentists=dentist,a dentist=dentist|牙醫診所就在麵包店隔壁。|所有格
+13|careless|You are even ___ than your brother!|more careless|careless=careless,most careless=careless,carelessly=careless|你比你哥哥還要粗心！|比較級
+13|maintain|The old temple is well ___ by the local people.|maintained|maintain=maintain,maintains=maintain,maintaining=maintain|這座老廟被當地居民維護得很好。|被動語態
+13|colleague|My dad has five ___ in his office.|colleagues|colleague=colleague,colleague's=colleague,a colleague=colleague|我爸爸的辦公室裡有五位同事。|複數
+13|tradition|Taiwan has many interesting ___ during Chinese New Year.|traditions|tradition=tradition,tradition's=tradition,a tradition=tradition|台灣過年時有很多有趣的傳統。|複數
+13|result in|The car accident ___ three people getting hurt yesterday.|resulted in|result in=result in,results in=result in,resulting in=result in|昨天那場車禍造成三人受傷。|過去式
+13|suggest|Last week my teacher ___ that I join the English club.|suggested|suggest=suggest,suggests=suggest,suggesting=suggest|上星期老師建議我參加英文社。|過去式
+13|ruin|The typhoon has ___ all the crops in this area.|ruined|ruin=ruin,ruins=ruin,ruining=ruin|颱風毀了這一帶所有的農作物。|現在完成式
+13|intelligent|Dogs are ___ than many people think.|more intelligent|intelligent=intelligent,most intelligent=intelligent,intelligently=intelligent|狗比很多人以為的還要聰明。|比較級
+14|make up|They had a big fight, but they ___ the next day.|made up|make up=make up,makes up=make up,making up=make up|他們大吵了一架，但隔天就和好了。|過去式
+14|fall out|Ben and Tom have ___ again over a video game.|fallen out|fall out=fall out,fell out=fall out,falling out=fall out|班和湯姆又為了電玩鬧翻了。|現在完成式
+14|argue|Please stop ___! You two are always fighting.|arguing|argue=argue,argues=argue,argued=argue|拜託別吵了！你們兩個老是在吵架。|動名詞
+14|normal|My heart is beating ___ again after the race.|normally|normal=normal,more normal=normal,most normal=normal|賽跑之後，我的心跳又恢復正常了。|副詞
+14|friendship|She has many close ___ from her school days.|friendships|friendship=friendship,friendship's=friendship,a friendship=friendship|她有很多從學生時代就建立的深厚友誼。|複數
+14|overcome|She ___ many difficulties when she studied abroad last year.|overcame|overcome=overcome,overcomes=overcome,overcoming=overcome|她去年出國念書時克服了許多困難。|過去式
+14|conflict|There have been many ___ between the two countries.|conflicts|conflict=conflict,conflict's=conflict,a conflict=conflict|這兩國之間發生過許多次衝突。|複數
+14|suggestion|Thank you so much for all your great ___.|suggestions|suggestion=suggestion,suggestion's=suggestion,a suggestion=suggestion|非常謝謝你提供的所有好建議。|複數
+14|calm|The baby finally ___ down last night after drinking some milk.|calmed|calm=calm,calms=calm,calming=calm|寶寶昨晚喝了一些牛奶後終於安靜下來了。|過去式
+14|resolve|The problem was ___ in less than an hour.|resolved|resolve=resolve,resolves=resolve,resolving=resolve|這個問題不到一小時就解決了。|被動語態
+14|statement|Read the three ___ and choose the true one.|statements|statement=statement,statement's=statement,a statement=statement|閱讀這三個敘述，選出正確的那一個。|複數
+14|apologize|He has already ___ to his mother for lying.|apologized|apologize=apologize,apologizes=apologize,apologizing=apologize|他已經為了說謊向媽媽道歉了。|現在完成式
+14|blame|Don't worry. Nobody is ___ you for the mistake.|blaming|blame=blame,blames=blame,blamed=blame|別擔心，沒有人為了這個錯誤怪你。|現在分詞
+14|comfortable|This bed is ___ than the one in the hotel.|more comfortable|comfortable=comfortable,most comfortable=comfortable,comfortably=comfortable|這張床比飯店那張還要舒服。|比較級
+14|solution|We came up with two ___ to the problem.|solutions|solution=solution,solution's=solution,a solution=solution|我們想出了兩個解決問題的辦法。|複數
+15|coach|The ___ whistle is so loud that everyone stops running.|coach's|coach=coach,coaches=coach,a coach=coach|教練的哨子大聲到每個人都停下來。|所有格
+15|picture|I can't ___ him wearing a suit and tie.|picture|pictures=picture,pictured=picture,picturing=picture|我無法想像他穿西裝打領帶的樣子。|原形
+15|college|There are three ___ in this small city.|colleges|college=college,college's=college,a college=college|這座小城市裡有三所大學。|複數
+15|situation|Different ___ often need different kinds of solutions.|situations|situation=situation,situation's=situation,a situation=situation|不同的情況常常需要不同的解決辦法。|複數
+15|medal|She has won five ___ in her life.|medals|medal=medal,medal's=medal,a medal=medal|她這輩子已經贏得五面獎牌。|複數
+15|cut out|You should ___ fried food if you want to be healthy.|cut out|cuts out=cut out,cutted out=cut out,cutting out=cut out|如果你想要健康，就應該少吃油炸食物。|原形
+15|employ|More than 200 people are ___ by this factory.|employed|employ=employ,employs=employ,employing=employ|這間工廠僱用了兩百多人。|被動語態
+15|skillful|She is the ___ player on our team.|most skillful|skillful=skillful,more skillful=skillful,skillfully=skillful|她是我們隊上技術最好的球員。|最高級
+15|manager|The two ___ had a meeting this morning.|managers|manager=manager,manager's=manager,a manager=manager|兩位經理今天早上開了會。|複數
+15|ignore|I was ___ by everyone at the party.|ignored|ignore=ignore,ignores=ignore,ignoring=ignore|在派對上大家都不理我。|被動語態
+16|discussion|We had two long ___ about the class trip this week.|discussions|discussion=discussion,discussion's=discussion,a discussion=discussion|我們這週針對班遊討論了兩次，每次都很久。|複數
+16|aquarium|There are two big ___ in the south of Taiwan.|aquariums|aquarium=aquarium,aquarium's=aquarium,an aquarium=aquarium|台灣南部有兩座大型水族館。|複數
+16|colorful|Her painting of the night market is ___ than mine.|more colorful|colorful=colorful,most colorful=colorful,colorfully=colorful|她畫的夜市比我的更多采多姿。|比較級
+16|scientist|The famous ___ new book is about whales and dolphins.|scientist's|scientist=scientist,scientists=scientist,a scientist=scientist|那位知名科學家的新書是關於鯨魚和海豚的。|所有格
+16|ocean|There are five ___ on the Earth, and the Pacific is the biggest.|oceans|ocean=ocean,ocean's=ocean,an ocean=ocean|地球上有五大洋，其中太平洋最大。|複數
+16|cruel|That was the ___ thing anyone has ever said to me.|cruelest|cruel=cruel,crueler=cruel,cruelly=cruel|那是別人對我說過最殘忍的話。|最高級
+16|feeling|We all have different ___ about the new school rule.|feelings|feeling=feeling,feeling's=feeling,a feeling=feeling|我們每個人對新校規都有不同的感受。|複數
+16|dangerous|Swimming in the sea is ___ than swimming in a pool.|more dangerous|dangerous=dangerous,most dangerous=dangerous,dangerously=dangerous|在海裡游泳比在游泳池裡游泳更危險。|比較級
+16|belong|These books don't ___ to me; they're my sister's.|belong|belongs=belong,belonged=belong,belonging=belong|這些書不是我的，是我姊姊的。|原形
+16|vote|Most students ___ for Amy in the election yesterday.|voted|vote=vote,votes=vote,voting=vote|昨天的選舉中，大部分學生都投給艾咪。|過去式
+17|restaurant|There are many ___ near the night market.|restaurants|restaurant=restaurant,restaurant's=restaurant,a restaurant=restaurant|夜市附近有很多餐廳。|複數
+17|host|The 2024 Olympic Games were ___ by France.|hosted|host=host,hosts=host,hosting=host|二〇二四年奧運是由法國主辦的。|被動語態
+17|emergency|The doctors dealt with five ___ last night.|emergencies|emergency=emergency,emergency's=emergency,an emergency=emergency|醫生們昨晚處理了五個緊急狀況。|複數
+17|item|There are ten ___ on the list for the camping trip.|items|item=item,item's=item,an item=item|露營的清單上有十樣東西。|複數
+17|discuss|We are ___ the plan for the class trip now.|discussing|discuss=discuss,discusses=discuss,discussed=discuss|我們現在正在討論班遊的計畫。|現在分詞
+17|restrict|The number of visitors is ___ to 100 a day.|restricted|restrict=restrict,restricts=restrict,restricting=restrict|參觀人數限制每天一百人。|被動語態
+17|provide|Free drinks will be ___ at the sports day this Friday.|provided|provide=provide,provides=provide,providing=provide|這星期五的運動會將提供免費飲料。|被動語態
+17|pay|Have you ___ for the concert tickets yet?|paid|pay=pay,pays=pay,payed=pay|你付演唱會門票的錢了嗎？|現在完成式
+17|paperwork|I have a lot of ___ to do tonight.|paperwork|paperworks=paperwork,a paperwork=paperwork,paperwork's=paperwork|我今晚有很多文書工作要做。|不可數名詞
+17|apply|She has ___ for three jobs this month.|applied|apply=apply,applies=apply,applying=apply|她這個月已經應徵了三份工作。|現在完成式
+17|rearrange|The desks were ___ for the final exam.|rearranged|rearrange=rearrange,rearranges=rearrange,rearranging=rearrange|為了期末考，桌子都重新排過了。|被動語態
+18|go missing|Two of our chickens have ___ since last night.|gone missing|go missing=go missing,went missing=go missing,going missing=go missing|從昨晚開始，我們有兩隻雞不見了。|現在完成式
+18|forest|Taiwan has many beautiful ___ in the mountains.|forests|forest=forest,forest's=forest,a forest=forest|台灣的山區有很多美麗的森林。|複數
+18|collar|Both of my white shirts have dirty ___.|collars|collar=collar,collar's=collar,a collar=collar|我兩件白襯衫的領子都髒了。|複數
+18|spot|The leopard has many black ___ on its body.|spots|spot=spot,spot's=spot,a spot=spot|那隻花豹身上有很多黑色斑點。|複數
+18|weigh|My baby sister ___ only three kilograms when she was born.|weighed|weigh=weigh,weighs=weigh,weighing=weigh|我妹妹出生時只有三公斤重。|過去式
+18|kilogram|This big bag of rice weighs five ___.|kilograms|kilogram=kilogram,kilogram's=kilogram,a kilogram=kilogram|這一大袋米重五公斤。|複數
+18|centimeter|This new yellow pencil is fifteen ___ long.|centimeters|centimeter=centimeter,centimeter's=centimeter,a centimeter=centimeter|這枝新的黃色鉛筆長十五公分。|複數
+18|treat|We gave the dog some ___ for being good.|treats|treat=treat,treat's=treat,a treat=treat|因為狗狗很乖，我們給牠一些零食。|複數
+18|receive|The package was ___ by my neighbor yesterday.|received|receive=receive,receives=receive,receiving=receive|包裹昨天被我的鄰居代收了。|被動語態
+18|reward|Good behavior in class should always be ___.|rewarded|reward=reward,rewards=reward,rewarding=reward|課堂上的良好表現應該要得到獎勵。|被動語態
+18|account|She has three bank ___ in different cities.|accounts|account=account,account's=account,an account=account|她在不同城市有三個銀行帳戶。|複數
+19|step|Follow the five ___ on the box to make the noodles.|steps|step=step,step's=step,a step=step|照著盒子上的五個步驟煮麵。|複數
+19|ambulance|Two ___ arrived quickly after the car accident.|ambulances|ambulance=ambulance,ambulance's=ambulance,an ambulance=ambulance|車禍發生後，兩輛救護車很快就到了。|複數
+19|tap|Listen! Someone is ___ on the window outside!|tapping|tap=tap,taps=tap,tapped=tap|你聽！外面有人在敲窗戶！|現在分詞
+19|tilt|He ___ his head and smiled at me.|tilted|tilt=tilt,tilts=tilt,tilting=tilt|他歪著頭對我微笑。|過去式
+19|remove|All the trash was ___ from the beach.|removed|remove=remove,removes=remove,removing=remove|海灘上的垃圾全都被清走了。|被動語態
+19|breathe|It's hard to ___ in this smoky room.|breathe|breathes=breathe,breathed=breathe,breathing=breathe|在這個煙霧瀰漫的房間裡很難呼吸。|不定詞
+19|proceed|When you are ready, please ___ to the next step.|proceed|proceeds=proceed,proceeded=proceed,proceeding=proceed|準備好之後，請繼續進行下一步。|原形
+19|place|The vase was ___ on the table by my mom.|placed|place=place,places=place,placing=place|花瓶是我媽媽放在桌上的。|被動語態
+19|perform|The band is ___ on stage right now.|performing|perform=perform,performs=perform,performed=perform|樂團現在正在台上表演。|現在分詞
+19|press|I have ___ the button three times, but nothing happened.|pressed|press=press,presses=press,pressing=press|我已經按了三次按鈕，但什麼事都沒發生。|現在完成式
+19|repeat|The teacher ___ the question twice for us yesterday.|repeated|repeat=repeat,repeats=repeat,repeating=repeat|老師昨天為我們把問題重複了兩次。|過去式
+19|arrive|The train to Taipei has just ___ at the station.|arrived|arrive=arrive,arrives=arrive,arriving=arrive|開往台北的火車剛剛進站了。|現在完成式
+20|adventure|He has had many exciting ___ in his life.|adventures|adventure=adventure,adventure's=adventure,an adventure=adventure|他這輩子有過許多刺激的冒險。|複數
+20|frightening|That was the ___ movie I've ever seen.|most frightening|frightening=frightening,more frightening=frightening,frighteningly=frightening|那是我看過最恐怖的電影。|最高級
+20|brave|My little sister is ___ than her older brother.|braver|brave=brave,bravest=brave,bravely=brave|我妹妹比她哥哥還要勇敢。|比較級
+20|adapt|He has ___ well to his new school.|adapted|adapt=adapt,adapts=adapt,adapting=adapt|他已經很適應新學校了。|現在完成式
+20|custom|Every country in the world has many different ___.|customs|custom=custom,custom's=custom,a custom=custom|世界上每個國家都有許多不同的習俗。|複數
+20|get to|I ___ meet a famous singer at the concert last year.|got to|get to=get to,gets to=get to,getting to=get to|我去年在演唱會上有機會見到一位有名的歌手。|過去式
+20|niece|I have two ___ and one nephew on my mom's side.|nieces|niece=niece,niece's=niece,a niece=niece|我媽媽那邊有兩個外甥女和一個外甥。|複數
+20|promise|He has ___ to call me after dinner tonight.|promised|promise=promise,promises=promise,promising=promise|他答應今晚吃完飯後打電話給我。|現在完成式
+20|museum|There are many interesting ___ in Taipei for students.|museums|museum=museum,museum's=museum,a museum=museum|台北有很多適合學生參觀的有趣博物館。|複數
+20|address|Please write down both of your home ___.|addresses|address=address,address's=address,an address=address|請寫下你的兩個住家地址。|複數
+21|confuse|I was ___ by the teacher's difficult question.|confused|confuse=confuse,confuses=confuse,confusing=confuse|我被老師的難題搞糊塗了。|被動語態
+21|difficult|This English test is ___ than the last one.|more difficult|difficult=difficult,most difficult=difficult,difficultly=difficult|這次的英文考試比上次的難。|比較級
+21|date|My aunt and uncle started ___ in high school.|dating|date=date,dates=date,dated=date|我阿姨和姨丈是從高中開始交往的。|動名詞
+21|chat|My friends and I ___ about the new movie after school yesterday.|chatted|chat=chat,chats=chat,chating=chat|我和朋友們昨天放學後聊了那部新電影。|過去式
+21|pretend|Look! The cat is ___ to be asleep.|pretending|pretend=pretend,pretends=pretend,pretended=pretend|你看！那隻貓在裝睡。|現在分詞
+21|common|Chen is one of the ___ last names in Taiwan.|most common|common=common,more common=common,commonly=common|陳是台灣最常見的姓氏之一。|最高級
+21|focus on|She is ___ her homework right now, so don't bother her.|focusing on|focus on=focus on,focuses on=focus on,focused on=focus on|她現在正在專心寫功課，所以別打擾她。|現在分詞
+21|hobby|I have many ___, like hiking and drawing.|hobbies|hobby=hobby,hobby's=hobby,a hobby=hobby|我有很多嗜好，像是健行和畫畫。|複數
+21|honest|He is the ___ person I have ever met.|most honest|honest=honest,more honest=honest,honestly=honest|他是我見過最誠實的人。|最高級
+22|yoga|I take ___ classes twice a week at the gym.|yoga|yogas=yoga,a yoga=yoga,yoga's=yoga|我每週在健身房上兩次瑜伽課。|不可數名詞
+22|improve|My English has ___ a lot this year.|improved|improve=improve,improves=improve,improving=improve|我的英文今年進步了很多。|現在完成式
+22|memory|Grandpa has many ___ of his years in the army.|memories|memory=memory,memory's=memory,a memory=memory|爺爺有很多當兵那幾年的回憶。|複數
+22|exam (=examination)|We have three ___ next week, so I'm very busy.|exams|exam=exam (=examination),exam's=exam (=examination),an exam=exam (=examination)|我們下週有三場考試，所以我很忙。|複數
+22|boost|Her confidence was ___ by the good grade.|boosted|boost=boost,boosts=boost,boosting=boost|好成績增強了她的信心。|被動語態
+22|release|The new movie will be ___ next month.|released|release=release,releases=release,releasing=release|那部新電影將在下個月上映。|被動語態
+22|chemical|These ___ are dangerous to touch without gloves.|chemicals|chemical=chemical,chemical's=chemical,a chemical=chemical|這些化學物質不戴手套碰觸很危險。|複數
+22|recall|I'm sorry, but I can't ___ his name.|recall|recalls=recall,recalled=recall,recalling=recall|很抱歉，我想不起他的名字。|原形
+22|forearm|He has strong ___ from playing tennis every day.|forearms|forearm=forearm,forearm's=forearm,a forearm=forearm|他因為每天打網球而有一雙強壯的前臂。|複數
+22|lift|The box was too heavy to be ___ by one person.|lifted|lift=lift,lifts=lift,lifting=lift|這個箱子太重了，一個人搬不動。|被動語態
+22|mat|We need ten yoga ___ for the class.|mats|mat=mat,mat's=mat,a mat=mat|這堂課我們需要十張瑜伽墊。|複數
+22|kneel|She ___ down and prayed at the temple yesterday.|knelt|kneel=kneel,kneels=kneel,kneeling=kneel|她昨天在廟裡跪下來祈禱。|過去式
+23|exercise bike|The gym in our building has twenty ___.|exercise bikes|exercise bike=exercise bike,exercise bike's=exercise bike,an exercise bike=exercise bike|我們大樓的健身房有二十台健身腳踏車。|複數
+23|condition|Working ___ in this old factory are very bad.|conditions|condition=condition,condition's=condition,a condition=condition|這間老工廠的工作環境非常差。|複數
+23|deliver|The newspapers are ___ every morning before six.|delivered|deliver=deliver,delivers=deliver,delivering=deliver|報紙每天早上六點前送達。|被動語態
+23|offer|She got three job ___ right after college.|offers|offer=offer,offer's=offer,an offer=offer|她大學一畢業就得到三個工作機會。|複數
+23|neighbor|Our ___ dog barks all night long, so I can't sleep.|neighbor's|neighbor=neighbor,neighbors=neighbor,a neighbor=neighbor|我們鄰居的狗整晚都在叫，所以我睡不著。|所有格
+23|sensitive|My sister is ___ than I am to cold weather.|more sensitive|sensitive=sensitive,most sensitive=sensitive,sensitively=sensitive|我姊姊比我還怕冷。|比較級
+23|silent|The students walked ___ into the library one by one.|silently|silent=silent,more silent=silent,most silent=silent|學生們一個接一個安靜地走進圖書館。|副詞
+23|screen|This computer in the office has two ___.|screens|screen=screen,screen's=screen,a screen=screen|辦公室裡的這台電腦有兩個螢幕。|複數
+23|calorie|This small piece of chocolate cake has 500 ___.|calories|calorie=calorie,calorie's=calorie,a calorie=calorie|這一小塊巧克力蛋糕有五百卡的熱量。|複數
+24|regular|My dad goes to the gym ___ after work.|regularly|regular=regular,more regular=regular,most regular=regular|我爸爸下班後定期去健身房。|副詞
+24|habit|Good ___ help you live a healthy life.|habits|habit=habit,habit's=habit,a habit=habit|好習慣幫助你過健康的生活。|複數
+24|pack|Have you ___ your bag for the school trip yet?|packed|pack=pack,packs=pack,packing=pack|你校外教學的包包整理好了嗎？|現在完成式
+24|diary|She has kept three ___ since she was ten.|diaries|diary=diary,diary's=diary,a diary=diary|她從十歲開始已經寫完了三本日記。|複數
+24|opinion|People have different ___ about the new law.|opinions|opinion=opinion,opinion's=opinion,an opinion=opinion|人們對這條新法律有不同的意見。|複數
+24|keep up|She is ___ with her studies very well this term.|keeping up|keep up=keep up,keeps up=keep up,kept up=keep up|她這學期的課業跟得很好。|現在分詞
+24|community|Many ___ in Taiwan have their own temples.|communities|community=community,community's=community,a community=community|台灣很多社區都有自己的廟。|複數
+24|club|Our school has more than twenty different ___.|clubs|club=club,club's=club,a club=club|我們學校有二十多個不同的社團。|複數
+25|tough|The meat in this soup is ___ than I expected.|tougher|tough=tough,toughest=tough,toughly=tough|這碗湯裡的肉比我想像的還要硬。|比較級
+25|swallow|Yesterday the big snake ___ the egg whole.|swallowed|swallow=swallow,swallows=swallow,swallowing=swallow|昨天那條大蛇把蛋整顆吞下去了。|過去式
+25|shark|There are many ___ in this part of the ocean.|sharks|shark=shark,shark's=shark,a shark=shark|這片海域有很多鯊魚。|複數
+25|horrible|This is the ___ weather I've ever seen.|most horrible|horrible=horrible,more horrible=horrible,horribly=horrible|這是我見過最糟糕的天氣。|最高級
+25|squeeze|Fresh orange juice is ___ every morning at this shop.|squeezed|squeeze=squeeze,squeezes=squeeze,squeezing=squeeze|這家店每天早上現榨柳橙汁。|被動語態
+25|liquid|Water, milk, and orange juice are all ___.|liquids|liquid=liquid,liquid's=liquid,a liquid=liquid|水、牛奶和柳橙汁都是液體。|複數
+25|hang|Our family photo has ___ on the wall for ten years.|hung|hang=hang,hangs=hang,hanging=hang|我們的全家福已經在牆上掛了十年。|現在完成式
+25|dry|The clothes are ___ now than they were this morning.|drier|dry=dry,driest=dry,dryly=dry|衣服現在比早上乾了。|比較級
+25|connect|The two towns are ___ by a long bridge.|connected|connect=connect,connects=connect,connecting=connect|這兩個小鎮由一座長橋連接。|被動語態
+26|tent|We put up two big ___ by the lake.|tents|tent=tent,tent's=tent,a tent=tent|我們在湖邊搭了兩頂大帳篷。|複數
+26|explore|The cave was ___ by scientists last year.|explored|explore=explore,explores=explore,exploring=explore|那個洞穴去年被科學家探勘過。|被動語態
+26|bush|There are many small ___ around the house.|bushes|bush=bush,bushs=bush,a bush=bush|房子周圍有很多小灌木叢。|複數
+26|sound|I heard some strange ___ outside last night.|sounds|sound=sound,sound's=sound,a sound=sound|我昨晚聽到外面有一些奇怪的聲音。|複數
+26|creep|Last night, my little brother ___ into the kitchen to find snacks.|crept|creep=creep,creeps=creep,creeped=creep|昨晚我弟弟偷偷溜進廚房找零食。|過去式
+26|cough|My little brother has been ___ all night.|coughing|cough=cough,coughs=cough,coughed=cough|我弟弟整晚都在咳嗽。|現在分詞
+26|shoot|The rocket ___ into the sky last night.|shot|shoot=shoot,shoots=shoot,shooted=shoot|火箭昨晚衝上了天空。|過去式
+26|chase|The thief was ___ by two police officers.|chased|chase=chase,chases=chase,chasing=chase|小偷被兩名警察追捕。|被動語態
+26|flap|Look! The baby bird is ___ its wings.|flapping|flap=flap,flaps=flap,flaped=flap|你看！那隻小鳥正在拍動翅膀。|現在分詞
+26|wing|A bird has two ___ and two legs.|wings|wing=wing,wing's=wing,a wing=wing|鳥有兩隻翅膀和兩條腿。|複數
+26|research|She is doing ___ on honeybees at the university.|research|researches=research,a research=research,research's=research|她在大學裡研究蜜蜂。|不可數名詞
+26|aggressive|Male animals are often ___ than female ones.|more aggressive|aggressive=aggressive,most aggressive=aggressive,aggressively=aggressive|雄性動物常常比雌性動物更好鬥。|比較級
+27|field trip|We have two ___ to museums this semester.|field trips|field trip=field trip,field trip's=field trip,a field trip=field trip|我們這學期有兩次去博物館的校外教學。|複數
+27|valley|There are many deep ___ in these mountains.|valleys|valley=valley,valley's=valley,a valley=valley|這些山裡有許多很深的山谷。|複數
+27|gather|Everyone has ___ in the hall for the meeting.|gathered|gather=gather,gathers=gather,gathering=gather|大家都已經在大廳集合準備開會了。|現在完成式
+27|plant|These tall trees were ___ about ten years ago.|planted|plant=plant,plants=plant,planting=plant|這些高大的樹大約是十年前種的。|被動語態
+27|crop|Farmers in this valley grow many different ___.|crops|crop=crop,crop's=crop,a crop=crop|這個山谷的農夫種植許多不同的作物。|複數
+27|opportunity|She had many ___ to travel abroad when she was young.|opportunities|opportunity=opportunity,opportunity's=opportunity,an opportunity=opportunity|她年輕時有很多出國旅行的機會。|複數
+27|recommend|This book was ___ by my English teacher.|recommended|recommend=recommend,recommends=recommend,recommending=recommend|這本書是我的英文老師推薦的。|被動語態
+27|fill in|Have you ___ the form for the trip yet?|filled in|fill in=fill in,fills in=fill in,filling in=fill in|你已經填好旅行的表格了嗎？|現在完成式
+27|form|The teacher handed out three ___ for us to sign.|forms|form=form,form's=form,a form=form|老師發了三張表格讓我們簽名。|複數
+27|attach|The photo is ___ to the email I sent you.|attached|attach=attach,attaches=attach,attaching=attach|照片附在我寄給你的電子郵件裡。|被動語態
+27|return|She ___ the book to the library yesterday.|returned|return=return,returns=return,returning=return|她昨天把書還給圖書館了。|過去式
+28|teenager|Many ___ love playing video games after school.|teenagers|teenager=teenager,teenager's=teenager,a teenager=teenager|很多青少年放學後很愛打電動。|複數
+28|responsibility|Being a class leader comes with many ___.|responsibilities|responsibility=responsibility,responsibility's=responsibility,a responsibility=responsibility|當班長要承擔許多責任。|複數
+28|feed|The baby was ___ by her father this morning.|fed|feed=feed,feeds=feed,feeded=feed|寶寶今天早上是爸爸餵的。|被動語態
+28|clothe|The children were fed and ___ by the church.|clothed|clothe=clothe,clothes=clothe,clothing=clothe|這些孩子的吃穿都由教會提供。|被動語態
+28|go through|My family has ___ a lot this year.|gone through|go through=go through,went through=go through,going through=go through|我們家今年經歷了很多事。|現在完成式
+28|meaning|This short English word has three different ___.|meanings|meaning=meaning,meaning's=meaning,a meaning=meaning|這個簡短的英文字有三個不同的意思。|複數
+28|grocery|We bought some ___ at the supermarket after school.|groceries|grocery=grocery,grocerys=grocery,a grocery=grocery|我們放學後在超市買了一些食品雜貨。|複數
+28|prepare|All the food for the party was ___ by the students themselves.|prepared|prepare=prepare,prepares=prepare,preparing=prepare|派對上所有的食物都是學生們自己準備的。|被動語態
+28|confident|She is ___ than she was last year.|more confident|confident=confident,most confident=confident,confidently=confident|她比去年更有自信了。|比較級
+28|independent|My sister is the ___ person in our family.|most independent|independent=independent,more independent=independent,independently=independent|我姊姊是我們家最獨立的人。|最高級
+29|assist|The old man was ___ by a kind student.|assisted|assist=assist,assists=assist,assisting=assist|那位老先生得到一位好心學生的協助。|被動語態
+29|skill|He has many useful ___, like cooking and fixing bikes.|skills|skill=skill,skill's=skill,a skill=skill|他有很多實用的技能，像是煮飯和修腳踏車。|複數
+29|understand|I have never really ___ this math rule.|understood|understand=understand,understands=understand,understanding=understand|我從來沒真正搞懂這條數學規則。|現在完成式
+29|tricky|This question is ___ than the last one.|trickier|tricky=tricky,trickiest=tricky,trickily=tricky|這一題比上一題更棘手。|比較級
+29|swap|We ___ seats with each other last week.|swapped|swap=swap,swaps=swap,swaped=swap|我們上星期互換了座位。|過去式
+29|grade|She always gets very good ___ in math.|grades|grade=grade,grade's=grade,a grade=grade|她的數學成績總是非常好。|複數
+29|get rid of|Let's ___ these old boxes today.|get rid of|gets rid of=get rid of,got rid of=get rid of,getting rid of=get rid of|我們今天就把這些舊箱子處理掉吧。|原形
+29|website|There are many useful ___ for learning English.|websites|website=website,website's=website,a website=website|有很多學英文的實用網站。|複數
+29|bake|My mom has already ___ three cakes today.|baked|bake=bake,bakes=bake,baking=bake|我媽媽今天已經烤了三個蛋糕。|現在完成式
+30|phrase|Please learn these five ___ before the test.|phrases|phrase=phrase,phrase's=phrase,a phrase=phrase|考試前請學會這五個片語。|複數
+30|stay|We ___ at my grandma's house last weekend.|stayed|stay=stay,stays=stay,staying=stay|上週末我們住在奶奶家。|過去式
+30|honeybee|___ are very important for growing fruit and vegetables.|Honeybees|Honeybee=honeybee,Honeybee's=honeybee,A honeybee=honeybee|蜜蜂對蔬果的生長非常重要。|複數
+30|colony|There are three bee ___ on my uncle's farm.|colonies|colony=colony,colony's=colony,a colony=colony|我叔叔的農場上有三個蜂群。|複數
+30|hive|The farmer keeps ten ___ behind his house.|hives|hive=hive,hive's=hive,a hive=hive|那位農夫在他家後面養了十箱蜜蜂。|複數
+30|travel|Have you ever ___ to Japan with your family?|traveled|travel=travel,travels=travel,traveling=travel|你曾經和家人去日本旅行過嗎？|現在完成式
+30|forage|Look! The birds are ___ for food on the ground.|foraging|forage=forage,forages=forage,foraged=forage|你看！鳥兒們正在地上覓食。|現在分詞
+30|expose|The plants were ___ to cold air all night.|exposed|expose=expose,exposes=expose,exposing=expose|那些植物整晚都暴露在冷空氣中。|被動語態
+30|risk|There are many ___ in climbing high mountains.|risks|risk=risk,risk's=risk,a risk=risk|攀登高山有很多風險。|複數
+30|prize|This old watch is ___ by my grandpa.|prized|prize=prize,prizes=prize,prizing=prize|這支舊手錶是我爺爺的珍藏。|被動語態
+30|measure|The room was ___ by the workers before they painted it.|measured|measure=measure,measures=measure,measuring=measure|工人在粉刷之前先量了房間的尺寸。|被動語態
+30|survive|Only one old tree has ___ the fire.|survived|survive=survive,survives=survive,surviving=survive|只有一棵老樹在大火中倖存下來。|現在完成式
+31|celebrate|Christmas is ___ in many countries around the world.|celebrated|celebrate=celebrate,celebrates=celebrate,celebrating=celebrate|世界上許多國家都會慶祝聖誕節。|被動語態
+31|firework|We watched many beautiful ___ on New Year's Eve.|fireworks|firework=firework,firework's=firework,a firework=firework|除夕夜我們看了很多漂亮的煙火。|複數
+31|display|The old paintings are ___ in the museum on the second floor.|displayed|display=display,displays=display,displaying=display|那些古畫展示在博物館的二樓。|被動語態
+31|strike|The clock ___ twelve just as we got home last night.|struck|strike=strike,strikes=strike,striked=strike|昨晚我們一到家，時鐘就敲了十二下。|過去式
+31|street|There are many narrow ___ in the old part of town.|streets|street=street,street's=street,a street=street|鎮上的舊城區有很多狹窄的街道。|複數
+31|tower|This big city has three very tall ___.|towers|tower=tower,tower's=tower,a tower=tower|這座大城市有三座非常高的塔。|複數
+31|map|We bought two ___ of Taipei at the station.|maps|map=map,map's=map,a map=map|我們在車站買了兩張台北地圖。|複數
+31|rose|He bought ten red ___ for his mom on Mother's Day.|roses|rose=rose,rose's=rose,a rose=rose|母親節那天，他買了十朵紅玫瑰送給媽媽。|複數
+31|pear|Grandma gave each of us three sweet ___.|pears|pear=pear,pear's=pear,a pear=pear|奶奶給我們每人三顆甜甜的梨子。|複數
+31|peach|There are five ripe ___ in the basket on the table.|peaches|peach=peach,peachs=peach,a peach=peach|桌上的籃子裡有五顆熟透的桃子。|複數
+31|lily|She planted some white ___ in her garden last spring.|lilies|lily=lily,lilys=lily,a lily=lily|她去年春天在花園裡種了一些白百合。|複數
+32|exercise|Look! Grandpa is ___ in the park with his friends.|exercising|exercise=exercise,exercises=exercise,exercised=exercise|你看！爺爺正在公園裡和朋友一起運動。|現在分詞
+32|traffic|There is too much ___ on this road in the morning.|traffic|traffics=traffic,a traffic=traffic,traffic's=traffic|早上這條路的車流量太大了。|不可數名詞
+32|center|There are two big shopping ___ near my house.|centers|center=center,center's=center,a center=center|我家附近有兩間大型購物中心。|複數
+32|facility|Our school has many new sports ___ for students.|facilities|facility=facility,facility's=facility,a facility=facility|我們學校有很多給學生用的新運動設施。|複數
+32|hold|The meeting was ___ in the school library yesterday.|held|hold=hold,holds=hold,holded=hold|會議昨天在學校圖書館舉行。|被動語態
+32|take place|The school party ___ last Saturday in the gym.|took place|take place=take place,takes place=take place,taken place=take place|學校派對上星期六在體育館舉行。|過去式
+32|price|The ___ of vegetables are going up because of the typhoon.|prices|price=price,price's=price,a price=price|因為颱風，蔬菜的價格正在上漲。|複數
+32|limit|The number of people in the pool is ___ to twenty.|limited|limit=limit,limits=limit,limiting=limit|泳池裡的人數限制為二十人。|被動語態
+33|delivery|The driver made thirty ___ in one day.|deliveries|delivery=delivery,delivery's=delivery,a delivery=delivery|那位司機一天送了三十趟貨。|複數
+33|industry|Taiwan has many important ___, like tech and food.|industries|industry=industry,industry's=industry,an industry=industry|台灣有許多重要的產業，像是科技業和食品業。|複數
+33|turn to|He has always ___ his friends for help.|turned to|turn to=turn to,turns to=turn to,turning to=turn to|他一向都會向朋友求助。|現在完成式
+33|app (=application)|I have too many ___ on my phone.|apps|app=app (=application),app's=app (=application),an app=app (=application)|我的手機裡有太多應用程式了。|複數
+33|avoid|She is ___ me because she's still angry.|avoiding|avoid=avoid,avoids=avoid,avoided=avoid|她在躲我，因為她還在生氣。|現在分詞
+33|lower|The prices were ___ last week for the big sale.|lowered|lower=lower,lowers=lower,lowering=lower|為了大特賣，價格上星期降低了。|被動語態
+33|survey|We did three different ___ this school year.|surveys|survey=survey,survey's=survey,a survey=survey|我們這學年做了三份不同的調查。|複數
+33|user|This new learning app already has many ___.|users|user=user,user's=user,a user=user|這個新的學習應用程式已經有很多使用者了。|複數
+33|chart|The report has five colorful ___ in it.|charts|chart=chart,chart's=chart,a chart=chart|這份報告裡有五張彩色圖表。|複數
+33|slice|I ate two ___ of bread for breakfast.|slices|slice=slice,slice's=slice,a slice=slice|我早餐吃了兩片麵包。|複數
+33|half|Cut the apple into two ___ and share it.|halves|half=half,halfs=half,half's=half|把蘋果切成兩半一起分著吃。|複數
+33|order|I have already ___ a pizza for dinner.|ordered|order=order,orders=order,ordering=order|我已經訂了一個披薩當晚餐。|現在完成式
+33|increase|The price of milk has ___ by ten dollars.|increased|increase=increase,increases=increase,increasing=increase|牛奶的價格已經漲了十元。|現在完成式
+34|cost|This bike ___ me 5,000 dollars last year.|cost|costs=cost,costed=cost,costing=cost|這台腳踏車去年花了我五千元。|過去式
+34|clothing|You need some warm ___ for the trip to Japan.|clothing|clothings=clothing,a clothing=clothing,clothing's=clothing|去日本旅行你需要一些保暖的衣物。|不可數名詞
+34|bar|I ate two chocolate ___ on the way home.|bars|bar=bar,bar's=bar,a bar=bar|我在回家的路上吃了兩條巧克力棒。|複數
+34|graph|This math book has many ___ and charts.|graphs|graph=graph,graph's=graph,a graph=graph|這本數學課本裡有很多圖表。|複數
+34|compare|Your work was ___ with mine by the teacher.|compared|compare=compare,compares=compare,comparing=compare|老師把你的作品拿來和我的比較。|被動語態
+34|estimate|It is ___ that 2,000 people came to the concert.|estimated|estimate=estimate,estimates=estimate,estimating=estimate|據估計，有兩千人來參加這場演唱會。|被動語態
+34|expensive|This is the ___ restaurant in our town.|most expensive|expensive=expensive,more expensive=expensive,expensively=expensive|這是我們鎮上最貴的餐廳。|最高級
+35|visitor|We had three ___ from Japan at our school today.|visitors|visitor=visitor,visitor's=visitor,a visitor=visitor|今天我們學校有三位來自日本的訪客。|複數
+35|scenery|The ___ in the mountains is beautiful in autumn.|scenery|sceneries=scenery,a scenery=scenery,scenery's=scenery|秋天山上的景色很美。|不可數名詞
+35|friendly|My new classmate is ___ than my old one.|friendlier|friendly=friendly,friendliest=friendly,friendlily=friendly|我的新同學比以前的同學更友善。|比較級
+35|tourist|Many ___ come to the night market every evening.|tourists|tourist=tourist,tourist's=tourist,a tourist=tourist|每天晚上都有很多觀光客來逛夜市。|複數
+35|million|About two ___ people live in this big city.|million|millions=million,a million=million,million's=million|這座大城市住著大約兩百萬人。|單數
+35|flight|There are ten ___ from Taipei to Tokyo on Sundays.|flights|flight=flight,flight's=flight,a flight=flight|每個星期天從台北飛東京有十個航班。|複數
+35|join|She has just ___ the dance club at school.|joined|join=join,joins=join,joining=join|她剛加入學校的舞蹈社。|現在完成式
+35|shape|Please draw three different ___ on your paper.|shapes|shape=shape,shape's=shape,a shape=shape|請在你的紙上畫三種不同的形狀。|複數
+35|drop|The temperature ___ quickly after the sun went down last night.|dropped|drop=drop,drops=drop,droping=drop|昨晚太陽下山後氣溫驟降。|過去式

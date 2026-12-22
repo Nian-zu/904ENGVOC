@@ -1138,5 +1138,7505 @@
    "out of"
   ],
   "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jane: Ned hasn't talked to me for two days because I laughed at his hair color. What should I do? Lois: You should go and tell him that you're sorry. He's nice, and I'm sure he'll give you another ＿＿.",
+  "o": [
+   "chance",
+   "excuse",
+   "headache",
+   "lesson"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Bob: Why is the house full of ＿＿? Liz: Oh, no! Looks like it got on fire. I hope everyone in there has run out.",
+  "o": [
+   "joy",
+   "kids",
+   "mice",
+   "smoke"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jason: Dear, dinner's almost ＿＿. Are you hungry? Joyce: Yes! I can't wait to eat!",
+  "o": [
+   "full",
+   "good",
+   "ready",
+   "right"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Every night at 7: 00, the garbage truck appears on the streets to ＿＿ the garbage that people take out of their houses.",
+  "o": [
+   "collect",
+   "drop",
+   "hide",
+   "save"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Gary is the best teacher I've ever known. No one ＿＿ teaches so well.",
+  "o": [
+   "all",
+   "another",
+   "else",
+   "other"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Noah: I've had too many cookies. My throat is so dry. Quinn: What would you like to drink then? Noah: ＿＿ you can get. Just get it now!",
+  "o": [
+   "Something",
+   "Nothing",
+   "Everything",
+   "Anything"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "House prices are ＿＿, so you can buy a house at a lower price than before.",
+  "o": [
+   "moving",
+   "growing",
+   "dropping",
+   "climbing"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "All the dresses are pretty, but I think ＿＿ black one is the best for the party tomorrow.",
+  "o": [
+   "any",
+   "each",
+   "some",
+   "the"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Gina worked late and was worried she might not be able to catch the bus. ＿＿, she saw a bus coming just after she arrived at the bus station.",
+  "o": [
+   "Luckily",
+   "Quickly",
+   "Safely",
+   "Truly"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Bill never carries a bag or a wallet when shopping. Every time he has to pay, he takes out money from his ＿＿.",
+  "o": [
+   "blanket",
+   "drawer",
+   "mailbox",
+   "pocket"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I couldn't find a ＿＿ when I got on the bus because it was filled with people.",
+  "o": [
+   "driver",
+   "seat",
+   "sidewalk",
+   "ticket"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jean: Thanks for driving me to the station. You didn't have to. Sam: But I want to. It's my ＿＿. And I had a good time talking with you.",
+  "o": [
+   "bus",
+   "homework",
+   "pleasure",
+   "problem"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Henry: Don't you think fishing is ＿＿? You just sit by the water and wait all day long. Grace: No, I enjoy the quiet time of fishing.",
+  "o": [
+   "boring",
+   "cheap",
+   "easy",
+   "lazy"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jo likes summer the ＿＿ because she has serious problems sleeping in the summer heat.",
+  "o": [
+   "least",
+   "last",
+   "first",
+   "best"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My daughter is much ＿＿ now. The pants she wore last year are already too short for her.",
+  "o": [
+   "higher",
+   "longer",
+   "older",
+   "taller"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I have a big ＿＿ at home. I often fill it with hot water and enjoy a long bath.",
+  "o": [
+   "bathroom",
+   "pond",
+   "tub",
+   "washing machine"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "There is no ＿＿ near the theater, so let's take the bus there.",
+  "o": [
+   "bright light",
+   "great food",
+   "fresh air",
+   "parking space"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Every time Grandpa forgets where he puts his cellphone in the house, he always calls his own number with my cellphone to ＿＿ it.",
+  "o": [
+   "count",
+   "find",
+   "notice",
+   "pick"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The noise those boys are making is giving me a(n) ＿＿. Can you do anything about it?",
+  "o": [
+   "break",
+   "excuse",
+   "hand",
+   "headache"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "If you want to drink the water from the lake, ＿＿ it first, or you may get sick.",
+  "o": [
+   "boil",
+   "burn",
+   "carry",
+   "cook"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Derek: Oh, I missed the ball game on TV. Frank: You can watch it on the ＿＿. Derek: But I don't have a computer.",
+  "o": [
+   "blackboard",
+   "Internet",
+   "playground",
+   "tape"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "We know ＿＿ about the new boss except that she just came back from the US. We hope to know her better.",
+  "o": [
+   "everything",
+   "nothing",
+   "other things",
+   "something"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "There are two supermarkets near my house. The one on the corner sells bread, but ＿＿ doesn't.",
+  "o": [
+   "another",
+   "that",
+   "the next",
+   "the other"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Karen began collecting toy cars at the age of nine. Since then, she has spent lots of time and money on this ＿＿.",
+  "o": [
+   "example",
+   "festival",
+   "hobby",
+   "package"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Cindy: Do you want some bread? Allen: I need more than that. I'm so ＿＿!",
+  "o": [
+   "heavy",
+   "hungry",
+   "lucky",
+   "surprised"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It is ＿＿ for me to go to work by bus. My office is very near the bus stop.",
+  "o": [
+   "convenient",
+   "dangerous",
+   "difficult",
+   "special"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "This kind of animal is ＿＿ seen in everyday life because it lives 4,000m under the sea and is hard to find.",
+  "o": [
+   "commonly",
+   "possibly",
+   "seldom",
+   "still"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Most of the ＿＿ along this road were knocked down during the typhoon. So make sure no cars are coming when you cross the street.",
+  "o": [
+   "bus stops",
+   "motorcycles",
+   "public phones",
+   "traffic lights"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The turtle is the animal my sister is most ＿＿ of. She cries and runs away even when she sees a picture of one.",
+  "o": [
+   "sure",
+   "shy",
+   "proud",
+   "afraid"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Alice doesn't take medicine when she has a cold. She believes the body is able to ＿＿ the cold by itself.",
+  "o": [
+   "catch",
+   "fight",
+   "hunt",
+   "pass"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Joan: Which looks good on me? The black shirt or the red shirt? Betty: Both are ＿＿, but you look thinner in black.",
+  "o": [
+   "convenient",
+   "easy",
+   "great",
+   "welcome"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Reese likes to sleep with music on, so she usually turns on the ＿＿ before she goes to bed.",
+  "o": [
+   "coffee machine",
+   "lamp",
+   "radio",
+   "washing machine"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The traffic light turned red when I was going to cross the road. But I didn't ＿＿ and was almost hit by a motorcycle.",
+  "o": [
+   "fall",
+   "hide",
+   "stop",
+   "turn"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I planned to fly to Hong Kong today. But when I got to the ＿＿, I found it was closed because of the heavy rain.",
+  "o": [
+   "airport",
+   "bridge",
+   "bus stop",
+   "train station"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "(On the cell phone) Stacy: Where are you? I can't see you here at the theater. Greg: ＿＿. I'm just one block away.",
+  "o": [
+   "Nice talking to you",
+   "I'm coming",
+   "Hurry up",
+   "Hope to see you soon"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Allan: Want to try Uncle Joe's pumpkin pie? I heard it's quite good. Jamie: No, thank you. I think nobody ＿＿ my mom can make good pies.",
+  "o": [
+   "with",
+   "than",
+   "for",
+   "except"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Although the rich woman has everything, she still feels ＿＿ with her life and wants to try something new.",
+  "o": [
+   "bored",
+   "easy",
+   "lazy",
+   "strong"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I enjoy going swimming. It is my favorite ＿＿.",
+  "o": [
+   "group",
+   "sport",
+   "excuse",
+   "dream"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The boss called from the airport an hour ＿＿, so I guess he will arrive at the office soon.",
+  "o": [
+   "after",
+   "ago",
+   "before",
+   "later"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "John: What's wrong with Wendy? Jean: Her knees hurt. She was ＿＿ by a motorcycle this afternoon. John: Oh, that's too bad!",
+  "o": [
+   "caught",
+   "hit",
+   "killed",
+   "saved"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "This water is too hot to drink. Let's put some ＿＿ in it.",
+  "o": [
+   "ice",
+   "oil",
+   "salt",
+   "sugar"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Joseph was painting the wall when the phone rang. He quickly ＿＿ his brush and ran to answer it.",
+  "o": [
+   "gave up",
+   "handed in",
+   "put down",
+   "took away"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "To build a bridge over this big river is a very ＿＿ job. Most people do not believe it can be done.",
+  "o": [
+   "common",
+   "difficult",
+   "helpful",
+   "popular"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Su-fen was sick and had to ＿＿ medicine three times a day.",
+  "o": [
+   "collect",
+   "eat",
+   "take",
+   "taste"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "When I studied in England last summer, I ＿＿ Chinese food very much. So I often went to a Chinese restaurant.",
+  "o": [
+   "cooked",
+   "learned",
+   "missed",
+   "avoided"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Brian: How do you usually go back to Hualien? Peter: By ＿＿. There are many flights a day.",
+  "o": [
+   "bus",
+   "car",
+   "plane",
+   "train"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Marsha thought her friends would do something ＿＿ to celebrate her birthday, but they just gave her a birthday card.",
+  "o": [
+   "correct",
+   "honest",
+   "quick",
+   "special"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I like to go shopping in that department store because the ＿＿ there are very polite and nice.",
+  "o": [
+   "clerks",
+   "doctors",
+   "fans",
+   "passengers"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Life in the mountains ＿＿ quieter than life in big cities.",
+  "o": [
+   "are",
+   "is",
+   "to be",
+   "being"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The ＿＿ of the house is too high. My parents do not have enough money to buy it.",
+  "o": [
+   "price",
+   "size",
+   "space",
+   "wall"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mr. Lin usually ＿＿ his restaurant with lights and flowers before the New Year.",
+  "o": [
+   "celebrates",
+   "decorates",
+   "examines",
+   "notices"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Kelly was one of my ＿＿ in high school, but she is one year younger than I.",
+  "o": [
+   "cousins",
+   "vendors",
+   "daughters",
+   "classmates"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "People in this small town are quite ＿＿ to strangers; they always try to help out when strangers are in trouble.",
+  "o": [
+   "careful",
+   "friendly",
+   "honest",
+   "successful"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Many people in big cities go to work by subway. Millions of ＿＿ come in and out of the subway stations every day.",
+  "o": [
+   "passengers",
+   "systems",
+   "tunnels",
+   "waiters"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Henry does well at school and is always polite to his teachers. His friends like him, and his parents are ＿＿ him.",
+  "o": [
+   "good at",
+   "interesting to",
+   "proud of",
+   "worried about"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My sister told me to clean up our room. She did not want to see any ＿＿ on the floor.",
+  "o": [
+   "garbage",
+   "medicine",
+   "seat",
+   "space"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My younger sister likes ＿＿ best of all the animals.",
+  "o": [
+   "lions",
+   "oranges",
+   "spoons",
+   "tennis"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "You have been in front of the computer for more than five hours. It's time for you to ＿＿ and relax.",
+  "o": [
+   "get up early",
+   "show off",
+   "shut up",
+   "get some exercise"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jenny: What ＿＿ do you like? Larry: I love monkeys and rabbits.",
+  "o": [
+   "animals",
+   "festivals",
+   "sports",
+   "teams"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It was very ＿＿ this morning. My hat was blown away when I was walking on the street.",
+  "o": [
+   "cloudy",
+   "dry",
+   "warm",
+   "windy"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The old man is looking at his granddaughter ＿＿. He has not seen her for a long time.",
+  "o": [
+   "happy",
+   "happier",
+   "happily",
+   "the happiest"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "When it is going to rain, the ＿＿ gets dark.",
+  "o": [
+   "sky",
+   "day",
+   "wind",
+   "weather"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It's raining and cold. Put on your ＿＿.",
+  "o": [
+   "watch",
+   "weight",
+   "jacket",
+   "glasses"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jack likes to ＿＿. He always tells his friends that he has many beautiful girlfriends.",
+  "o": [
+   "get off",
+   "give up",
+   "shut up",
+   "show off"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Deborah put some sugar and cream in her coffee to make it ＿＿ better.",
+  "o": [
+   "taste",
+   "tasted",
+   "tasting",
+   "to taste"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It's ＿＿ me a lot of time to find out what I really want to do in the future.",
+  "o": [
+   "paying",
+   "spending",
+   "taking",
+   "using"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The test was very difficult. Only five students in my class ＿＿ it.",
+  "o": [
+   "crossed",
+   "passed",
+   "saved",
+   "shared"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Ms. Li: How much is this pencil? Albert: It's 15 dollars. Ms. Li: Sorry, but I don't have any ＿＿ now. Here's 1,000 dollars. Albert: That's all right.",
+  "o": [
+   "bill",
+   "change",
+   "money",
+   "wallet"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Andy is very fond of having parties, so he often ＿＿ his friends to his house on the weekend.",
+  "o": [
+   "follows",
+   "invites",
+   "remembers",
+   "visits"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Harry: Tomorrow is Mom's birthday. Let's buy some flowers for her. Cindy: Good idea. I know she likes ＿＿ best.",
+  "o": [
+   "chocolates",
+   "dresses",
+   "rings",
+   "roses"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Ted: Why didn't Andy do his homework? Joe: He said he lost his workbook last night. Ted: Do you believe him? I think it's just a(n) ＿＿.",
+  "o": [
+   "excuse",
+   "interest",
+   "program",
+   "question"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Math is ＿＿ for me. I never get good grades on tests.",
+  "o": [
+   "afraid",
+   "difficult",
+   "interesting",
+   "comfortable"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Judy: I'm thirsty. Can we get something to drink? Terry: Sure. There's a ＿＿ just one block away from here. Let's go there and buy some juice.",
+  "o": [
+   "supermarket",
+   "restroom",
+   "post office",
+   "fire station"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Fred has a ＿＿ for languages. He can speak Japanese, French and Russian.",
+  "o": [
+   "brand",
+   "joke",
+   "report",
+   "talent"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The poor family have only ＿＿ bread for today. Nothing is left for them to eat tomorrow.",
+  "o": [
+   "enough",
+   "few",
+   "much",
+   "other"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "If we want to win the ball game, we'll have to ＿＿ long hours every day.",
+  "o": [
+   "celebrate",
+   "follow",
+   "grow",
+   "practice"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The weather in May ＿＿ a lot. Sometimes it rains in the morning but becomes fine in the afternoon.",
+  "o": [
+   "produces",
+   "creates",
+   "changes",
+   "celebrates"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My dog hates to take a bath. It usually ＿＿ me one hour to make him clean.",
+  "o": [
+   "needs",
+   "spends",
+   "takes",
+   "uses"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The movie star does not like his family to ＿＿ in public places with him; he does not want people to know who they are.",
+  "o": [
+   "agree",
+   "appear",
+   "cheat",
+   "decide"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The ＿＿ today was very different from the one we had before, the teacher asked us to draw pictures as the answers.",
+  "o": [
+   "exam",
+   "color",
+   "dessert",
+   "housework"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Working all day on the computer makes my eyes really ＿＿.",
+  "o": [
+   "bored",
+   "hard",
+   "slow",
+   "tired"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My mother ＿＿ me send a letter yesterday.",
+  "o": [
+   "asked",
+   "had",
+   "told",
+   "wanted"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mr. Thomas gets a lot of cards and flowers from his students on Teacher's Day every year; he is really a ＿＿ teacher.",
+  "o": [
+   "careful",
+   "crazy",
+   "lonely",
+   "popular"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The ＿＿ at Linda's supermarket is very good, so she makes a lot of money.",
+  "o": [
+   "business",
+   "example",
+   "knowledge",
+   "menu"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "On cold days, my cats love to lie on the couch because it is warm and ＿＿.",
+  "o": [
+   "comfortable",
+   "friendly",
+   "modern",
+   "simple"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "John has finished his studies at music school. Now with his good ＿＿ of music, he can teach at school.",
+  "o": [
+   "future",
+   "habit",
+   "knowledge",
+   "language"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Next Monday is a holiday. We have ＿＿ to take a trip to Kenting National Park.",
+  "o": [
+   "decided",
+   "hurried",
+   "changed",
+   "followed"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jason: When's your ＿＿? Lydia: At two o'clock. Jason: Then you have to hurry! It's one thirty already. It takes about 25 minutes to get to the station!",
+  "o": [
+   "train",
+   "flight",
+   "lunch time",
+   "new semester"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Amy: You look worried. What's the matter? Ted: I can't find my bicycle; I forget where I ＿＿ it.",
+  "o": [
+   "followed",
+   "parked",
+   "showed",
+   "stopped"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Michael: Mom, I got the best grade on the English test today. Mrs. Lee: Good job, son. I'm ＿＿ of you.",
+  "o": [
+   "sure",
+   "sick",
+   "afraid",
+   "proud"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Tom: Jack, put the letter in the ＿＿ and send it to Mr. Wu, please. Jack: Sure.",
+  "o": [
+   "closet",
+   "envelope",
+   "tunnel",
+   "corner"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Yuki loves wearing strange hats because she wants people to ＿＿ her.",
+  "o": [
+   "believe",
+   "control",
+   "notice",
+   "visit"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The weather is nice and cool today. Let's go for a ＿＿ on the grass and enjoy some food and drinks.",
+  "o": [
+   "drive",
+   "picnic",
+   "swim",
+   "vacation"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "A traffic ＿＿ happened near our school yesterday. Two students were badly hurt.",
+  "o": [
+   "rule",
+   "light",
+   "problem",
+   "accident"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Victoria's little daughter has beautiful big eyes. Everyone says she is just like a pretty ＿＿.",
+  "o": [
+   "ball",
+   "doll",
+   "pair",
+   "poster"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It is ＿＿ to go out on a typhoon day. The sky is dark and the wind is strong.",
+  "o": [
+   "careful",
+   "fashionable",
+   "dangerous",
+   "convenient"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mark: We can't enter the house. I can't find my key! Billy: Is it possible that you ＿＿ it in the car?",
+  "o": [
+   "caught",
+   "changed",
+   "found",
+   "left"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My son has grown bigger and become too ＿＿ for me to carry on my back.",
+  "o": [
+   "long",
+   "heavy",
+   "handsome",
+   "serious"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "We don't have enough toys for each child, so they will have to ＿＿ them with each other.",
+  "o": [
+   "follow",
+   "prepare",
+   "repeat",
+   "share"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I'm sorry for breaking your window. It's all my ＿＿.",
+  "o": [
+   "fault",
+   "idea",
+   "joke",
+   "question"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My son's birthday is coming. I want to buy him a computer as a birthday ＿＿.",
+  "o": [
+   "place",
+   "party",
+   "poster",
+   "present"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Willy has changed a lot. He ＿＿ get up early to do exercise. But now he wakes up late and is late for school every day.",
+  "o": [
+   "forgot to",
+   "hated to",
+   "used to",
+   "volunteered to"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Sally got angry because her little brother ＿＿ the fan when she was still working on the computer.",
+  "o": [
+   "cheated",
+   "closed",
+   "got off",
+   "turned off"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "When I heard my baby girl say her first word, my heart was ＿＿ with joy.",
+  "o": [
+   "filled",
+   "marked",
+   "prepared",
+   "shown"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Ms. Cooper: Do you have this hat in a small size? Shopkeeper: I'm afraid not. It only comes in ＿＿.",
+  "o": [
+   "circles",
+   "dozens",
+   "medium",
+   "pink"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Yesterday I went to the beach with my brother. The sun was so ＿＿ that it hurt my eyes!",
+  "o": [
+   "big",
+   "bright",
+   "sunny",
+   "warm"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "When the teacher was not in the classroom, the students talked loudly and made a lot of ＿＿.",
+  "o": [
+   "excuses",
+   "heat",
+   "languages",
+   "noise"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Lucy: Does Aunt Tara enjoy ＿＿? Mark: Yes. She has three dogs, two rabbits, four birds, and some fish in her house.",
+  "o": [
+   "collecting dolls",
+   "keeping pets",
+   "visiting the zoo",
+   "working on the farm"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Cathy: I'm going out. How will the weather be this evening? Eddie: Well, it's fall already, you know. I think it will be ＿＿ to take a jacket.",
+  "o": [
+   "cooler",
+   "heavier",
+   "safer",
+   "stronger"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It is ＿＿ to sell fake CDs and watches. You will be caught by the police.",
+  "o": [
+   "illegal",
+   "important",
+   "convenient",
+   "comfortable"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I walked to school every day ＿＿ my dad bought me a bike last month. It's really fun and convenient to go to school by bike.",
+  "o": [
+   "after",
+   "because",
+   "if",
+   "until"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I want to buy a cell phone. Which ＿＿ is better?",
+  "o": [
+   "art",
+   "fake",
+   "light",
+   "brand"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "This sweater looks pretty, but I don't like its ＿＿. Do you have a black one?",
+  "o": [
+   "brand",
+   "color",
+   "price",
+   "size"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I don't have ＿＿ workers to finish painting the office in two days. Can you find some more to do the job?",
+  "o": [
+   "enough",
+   "few",
+   "most",
+   "total"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "＿＿ of the gift boxes are already put under the Christmas tree.",
+  "o": [
+   "One",
+   "Any",
+   "All",
+   "Much"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The doctor said the woman might become ＿＿ because her eyes were badly hurt.",
+  "o": [
+   "blind",
+   "proud",
+   "strong",
+   "stupid"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Sorry, but I didn't hear the question you asked. Could you please ＿＿ it?",
+  "o": [
+   "answer",
+   "repeat",
+   "say",
+   "understand"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Angela: Do you know Oscar? George: Of course. I know him very ＿＿.",
+  "o": [
+   "often",
+   "little",
+   "young",
+   "well"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The town looks very ＿＿ now. It has changed a lot.",
+  "o": [
+   "serious",
+   "worried",
+   "favorite",
+   "different"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "You should think ＿＿ before taking the job; don't do it just for fun.",
+  "o": [
+   "happily",
+   "proudly",
+   "quickly",
+   "seriously"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Peter: Could you walk ＿＿? We're going to be late! Jean: I'm trying, but my leg hurts.",
+  "o": [
+   "faster",
+   "better",
+   "sooner",
+   "earlier"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "John is an active language learner. He always takes a ＿＿ with him.",
+  "o": [
+   "story",
+   "sentence",
+   "dictionary",
+   "conversation"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I have no ＿＿ in cooking so I always ask my brother to cook for me.",
+  "o": [
+   "rule",
+   "point",
+   "example",
+   "interest"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It was a(n) ＿＿ game! Our class won, 56-55. We sang happily after the game was over.",
+  "o": [
+   "exciting",
+   "dangerous",
+   "fashionable",
+   "embarrassing"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Gary: When you go shopping, do you usually ＿＿ with your credit card? Tony: No, I don't have a credit card.",
+  "o": [
+   "use",
+   "pay",
+   "spend",
+   "waste"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Our dog always hides food under the ground. She ＿＿ it out when she needs it.",
+  "o": [
+   "digs",
+   "hands",
+   "knocks",
+   "packs"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Joe: Where was Mary last weekend? I ＿＿ her, but no one answered the phone. Tom: I don't know. Why not try again?",
+  "o": [
+   "asked",
+   "called",
+   "found",
+   "talked to"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Our teacher ＿＿ the old lessons before starting a new one.",
+  "o": [
+   "reviewed",
+   "noticed",
+   "previewed",
+   "remembered"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jim grew up with many animals at home and knows well how to ＿＿ pets.",
+  "o": [
+   "belong to",
+   "get away from",
+   "take care of",
+   "wake up"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Susan: It's getting cloudy. Jamie: I think it's going to rain. Susan: I'm glad we have an ＿＿ with us.",
+  "o": [
+   "airplane",
+   "eraser",
+   "example",
+   "umbrella"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Cindy newer got good grade on math tests before, but she did today. Her teacher and classmates were very ＿＿.",
+  "o": [
+   "scared",
+   "strange",
+   "surprised",
+   "strict"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The ＿＿ called the police after he caught the girl who took a pair of shoes out of his store without paying.",
+  "o": [
+   "cook",
+   "mailman",
+   "waiter",
+   "shopkeeper"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mr. and Mrs. Jones are crazy about dolls. In the past three years, they have ＿＿ more than one hundred dolls.",
+  "o": [
+   "collected",
+   "guessed",
+   "practiced",
+   "repeated"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Nancy: We want to invite everyone at school to the party, but there are so many cards to write. Jimmy: Why not put some ＿＿ on the walls of our school? Everyone will get the news very soon!",
+  "o": [
+   "clocks",
+   "e-mails",
+   "envelopes",
+   "posters"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Elsa: What does your cousin do? Paul: She is a ＿＿ and she works in her shoe store for twelve hours every day.",
+  "o": [
+   "mailman",
+   "nurse",
+   "shopkeeper",
+   "waiter"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I need a quiet place to study in, because I am going to ＿＿ tomorrow.",
+  "o": [
+   "take a test",
+   "take a seat",
+   "have a bath",
+   "have a dialogue"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The ＿＿ last week scared a lot of people. Its strong winds and heavy rains took fifty lives.",
+  "o": [
+   "air pollution",
+   "soccer game",
+   "system",
+   "typhoon"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The driving test is not very difficult, and most people are ＿＿ to pass it.",
+  "o": [
+   "able",
+   "afraid",
+   "correct",
+   "serious"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The poor man's wife was very sick. We did not know how to tell him the bad ＿＿.",
+  "o": [
+   "example",
+   "health",
+   "idea",
+   "news"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The teacher ＿＿ his students vacuum the floor of the classroom after the party.",
+  "o": [
+   "asked",
+   "wanted",
+   "found",
+   "had"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The pants I bought last year are too small now. I think I need a new ＿＿.",
+  "o": [
+   "belt",
+   "pair",
+   "shirt",
+   "space"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Soccer is a kind of ＿＿ sport. That means you cannot play it by yourself.",
+  "o": [
+   "team",
+   "popular",
+   "funny",
+   "boring"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Denny: I guess Alice likes you. Her face always turns red when you talk to her. David: ＿＿. She's just shy with boys.",
+  "o": [
+   "Why not?",
+   "I'm really surprised!",
+   "That's right!",
+   "I don't think so."
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "If you are not afraid of talking to strangers, you'll have more ＿＿ to make friends.",
+  "o": [
+   "languages",
+   "opportunities",
+   "prescriptions",
+   "problems"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The weather is going to be really ＿＿, so I don't think you should take a heavy coat on your trip.",
+  "o": [
+   "clear but windy",
+   "cold but dry",
+   "cool and wet",
+   "hot and sunny"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I put the fish in the ice box to keep it ＿＿.",
+  "o": [
+   "fresh",
+   "full",
+   "new",
+   "young"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My sister was very ＿＿ with me because I broke her new pencil box.",
+  "o": [
+   "popular",
+   "shy",
+   "honest",
+   "angry"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Daisy: Are you sure Mr. Johnson is home? He might still be in his office. Helen: Let's ring the ＿＿.",
+  "o": [
+   "voice",
+   "watch",
+   "doorbell",
+   "answer"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I can't believe you ate the ＿＿ piece of pizza and didn't even leave one bite for me.",
+  "o": [
+   "last",
+   "least",
+   "less",
+   "most"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mrs. Kao: Raymond, there was a phone call for you. Raymond: Oh? Who was it? Mrs. Kao: I don't know, but it was a girl's ＿＿.",
+  "o": [
+   "wish",
+   "voice",
+   "answer",
+   "number"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Can you help me ＿＿ those cups and dishes? I get a different number each time.",
+  "o": [
+   "carry",
+   "clean",
+   "collect",
+   "count"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The soup is not sweet enough. Can you put some ＿＿ in it?",
+  "o": [
+   "ice",
+   "oil",
+   "salt",
+   "sugar"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "March is the third month of the year. It comes ＿＿ February and April.",
+  "o": [
+   "about",
+   "before",
+   "during",
+   "between"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "David: Yesterday a woman bumped into Allen and after that, he couldn't find his ＿＿. Walter: Poor Allen! How much did he lose? David: Not much, but he's worried about the credit cards in it!",
+  "o": [
+   "computer",
+   "letter",
+   "ticket",
+   "wallet"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Johnny had been talking about going to England, but never got to go. This summer, he ＿＿ did it.",
+  "o": [
+   "also",
+   "even",
+   "finally",
+   "only"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I feel safe in Mr. Johnson's car. He always drives ＿＿.",
+  "o": [
+   "heavily",
+   "carefully",
+   "strangely",
+   "dangerously"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mr. Wang is a ＿＿. He sells food and drinks outside the park every day.",
+  "o": [
+   "PE teacher",
+   "police officer",
+   "street vendor",
+   "taxi driver"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "There is serious pollution here. I cannot ＿＿ that there were fish in the water before.",
+  "o": [
+   "imagine",
+   "examine",
+   "link",
+   "criticize"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Sam: Sorry, I'm late. Ben: Here you are! I waited for you for one hour and ＿＿ you wouldn't come.",
+  "o": [
+   "forgot",
+   "found",
+   "noticed",
+   "thought"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jessie felt sad because she was not ＿＿ to the party. She really wanted to go.",
+  "o": [
+   "invited",
+   "scared",
+   "followed",
+   "impressed"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Glen is a very ＿＿ TV star; even children know his name.",
+  "o": [
+   "famous",
+   "hungry",
+   "serious",
+   "weak"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "At the end of the baseball game, all the players ＿＿ the fans to thank them for coming to the game.",
+  "o": [
+   "agreed with",
+   "arrived with",
+   "bowed to",
+   "checked out"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Peter and his sister were asked to ＿＿ their parents if they have to go home late.",
+  "o": [
+   "believe",
+   "call",
+   "cheer",
+   "date"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "There's something wrong ＿＿ Gina and Greg. They haven't talked to each other for over one month.",
+  "o": [
+   "beside",
+   "between",
+   "during",
+   "under"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Students should always ＿＿ a new lesson before class so they can understand better in class.",
+  "o": [
+   "attend",
+   "create",
+   "preview",
+   "produce"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "David: Hey! This is a good place for playing ball. Here, ＿＿ it. Jack: Got it!",
+  "o": [
+   "finish",
+   "catch",
+   "create",
+   "read"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It is very dangerous to play ＿＿. The train may come at any time.",
+  "o": [
+   "in the airport",
+   "on the playground",
+   "on the railway",
+   "on the sidewalk"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Grace: Wow! Is your room always this ＿＿? Bianca: Well, I like to put everything in the right place.",
+  "o": [
+   "bright",
+   "quiet",
+   "tidy",
+   "warm"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Yi-fen: My ＿＿ doesn't feel very well. Maria: Maybe you ate too much for breakfast.",
+  "o": [
+   "computer",
+   "future",
+   "hobby",
+   "stomach"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I like to go ＿＿ in my free time because I can enjoy the fresh air on the sea.",
+  "o": [
+   "jogging",
+   "fishing",
+   "shopping",
+   "mopping"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I like summer most because it is the warmest ＿＿ of the year.",
+  "o": [
+   "number",
+   "season",
+   "village",
+   "example"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Good learners are not afraid of ＿＿. In fact, they learn more from looking for the answers.",
+  "o": [
+   "asking questions",
+   "avoiding problems",
+   "copying ideas",
+   "criticizing others"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Different kinds of bears have different colors, but most elephants are ＿＿.",
+  "o": [
+   "friendly",
+   "gray",
+   "heavy",
+   "large"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Andrew spends long hours studying every night, He is a(n) ＿＿ student.",
+  "o": [
+   "hard-working",
+   "honest",
+   "lucky",
+   "polite"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Nana: Come on, let's have dinner together. Alice: But I'm not ＿＿ yet. I think I'll eat later.",
+  "o": [
+   "thin",
+   "fine",
+   "hungry",
+   "bored"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Don't forget to ＿＿ your teeth before you go to bed. It's important to clean them every night.",
+  "o": [
+   "bite",
+   "brush",
+   "count",
+   "pull"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "She didn't finish her work today because she worked too ＿＿.",
+  "o": [
+   "quietly",
+   "clearly",
+   "slowly",
+   "politely"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Roy: Why didn't you eat your cake? Kay: I'm still full. Can I ＿＿ it for later? Roy: Sure.",
+  "o": [
+   "pass",
+   "save",
+   "share",
+   "stop"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Frank always thinks about too many things, so he cannot ＿＿ in class.",
+  "o": [
+   "concentrate",
+   "imagine",
+   "preview",
+   "remember"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Ally: What happened to your ＿＿? John: Nothing. It always looks terrible after I go swimming. Ally: Well, I think it will look better if you wear a hat.",
+  "o": [
+   "eye",
+   "hair",
+   "hand",
+   "leg"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "After a big party, it took me ＿＿ time to clean the apartment. I'm tired now.",
+  "o": [
+   "enough",
+   "every",
+   "little",
+   "some"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "How can you study in the living room when other people are watching TV? I think you need a ＿＿ place.",
+  "o": [
+   "cleaner",
+   "quieter",
+   "safer",
+   "smaller"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Bobby: Where's the food I ordered? I've waited for thirty minutes! Waiter: I'm really sorry, but the kitchen is very busy. You'll have it ＿＿.",
+  "o": [
+   "already",
+   "early",
+   "once",
+   "soon"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mrs. Li: I think you should take a jacket with you, A-fang. It will get ＿＿ this afternoon. A-fang: OK, Mom, but where's my jacket?",
+  "o": [
+   "cold",
+   "dark",
+   "dry",
+   "fine"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "To avoid accidents, we have to drive ＿＿ all the time.",
+  "o": [
+   "heavily",
+   "quickly",
+   "clearly",
+   "carefully"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Fred: That's a great song! Who ＿＿ it? Jean: Arnie did. He's my favorite singer.",
+  "o": [
+   "sang",
+   "heard",
+   "drew",
+   "reached"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Please speak ＿＿ to those children with hearing problems so that they can read your lips more easily and understand better.",
+  "o": [
+   "honestly",
+   "politely",
+   "quietly",
+   "slowly"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "In summer it is ＿＿ to stay in my parents' room because it is air-conditioned.",
+  "o": [
+   "comfortable",
+   "gentle",
+   "impossible",
+   "serious"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Larry, my American friend in Taiwan, has learned to use ＿＿ well and can eat beef noodles the way most Taiwanese people do.",
+  "o": [
+   "chopsticks",
+   "forks",
+   "knives",
+   "spoons"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mike: I always forget what I want to buy when I go to the market. Oscar: Well, you can make a ＿＿ of things you want to buy.",
+  "o": [
+   "habit",
+   "list",
+   "pack",
+   "wish"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Tony's biggest ＿＿ is to be a singer. He has always wanted to sing on TV since he was a child.",
+  "o": [
+   "dream",
+   "excuse",
+   "headache",
+   "present"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Joan loves reading but she does not have much money to buy books. She is happy that there is a public ＿＿ right next to her house.",
+  "o": [
+   "garden",
+   "library",
+   "playground",
+   "restroom"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Though Jack was poor and sick, he never ＿＿ any chance to write. That is why he finally became a successful writer.",
+  "o": [
+   "agreed to",
+   "gave up",
+   "looked for",
+   "thought of"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It is not safe to swim in the sea, so Susan's mother asked her to ＿＿ it.",
+  "o": [
+   "invite",
+   "draw",
+   "avoid",
+   "join"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jim is good at singing and doing magic, so he is very ＿＿ at his friends' parties.",
+  "o": [
+   "careful",
+   "honest",
+   "popular",
+   "surprised"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "There are several ＿＿ in your workbook. You should correct them before you go to bed.",
+  "o": [
+   "chance",
+   "erasers",
+   "groups",
+   "mistakes"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I'm very ＿＿. May I have some of the cheese cake you made this morning?",
+  "o": [
+   "bright",
+   "hungry",
+   "shy",
+   "thirsty"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "If you want to be strong, ＿＿ every day can help you.",
+  "o": [
+   "criticizing people",
+   "going swimming",
+   "preparing tests",
+   "playing video games"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Frank loves cooking, so he spends a lot of time in the ＿＿.",
+  "o": [
+   "bathroom",
+   "bedroom",
+   "kitchen",
+   "living room"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The Lins do not have a ＿＿ in their small apartment, so they always have meals in the living room.",
+  "o": [
+   "dining room",
+   "meeting room",
+   "bathroom",
+   "bedroom"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Melissa: I hate summer. It usually rains ＿＿ in the afternoon. William: But the rain stops in a short time and then everyone feels cooler.",
+  "o": [
+   "heavily",
+   "carefully",
+   "actively",
+   "clearly"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I saw a traffic ＿＿ on my way to school. Many people got hurt.",
+  "o": [
+   "accident",
+   "jam",
+   "light",
+   "rule"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Peter is a very nice boy. He always helps his parents with the housework. Last Sunday, he ＿＿ to mop the floor for his mother.",
+  "o": [
+   "criticized",
+   "imagined",
+   "produced",
+   "volunteered"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Tom: What ＿＿ does Mr. Wu like? Jane: He likes birds and cats.",
+  "o": [
+   "sports",
+   "colors",
+   "animals",
+   "subjects"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Yu-chen: Mom, I'm ＿＿. Can I have a coke? Mrs. Lee: Why not drink some water?",
+  "o": [
+   "thin",
+   "cool",
+   "thirsty",
+   "hungry"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Although Mrs. Brown told her son to hurry up, the little boy still walked ＿＿ behind her.",
+  "o": [
+   "finally",
+   "lately",
+   "really",
+   "slowly"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Rose: Who's that man wearing a white jacket? Lisa: He's Dr. Wu's son. Rose: Really? They look ＿＿ like brothers than father and son.",
+  "o": [
+   "as",
+   "less",
+   "more",
+   "not"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Doris: You look pretty in your school ＿＿. Lucy: Really? But I hate to wear the same clothes as everyone else to school every day.",
+  "o": [
+   "history",
+   "uniform",
+   "vacation",
+   "workbook"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "You can't ＿＿ Tasty Bakery's meat pie! It's so delicious that even some restaurants in town order it.",
+  "o": [
+   "cook",
+   "cut",
+   "hit",
+   "miss"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "This TV program helps us get some ＿＿ of other countries. I've learned a lot from it.",
+  "o": [
+   "exercise",
+   "knowledge",
+   "light",
+   "traffic"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mary had an accident and was badly hurt. The doctor says it is ＿＿ for her to go to school today.",
+  "o": [
+   "illegal",
+   "special",
+   "convenient",
+   "impossible"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mike: Oh, no! I ＿＿ my cell phone on the train. Alan: Let's call the station and ask if anyone has found it.",
+  "o": [
+   "broke",
+   "carried",
+   "left",
+   "used"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It is the bus driver's job to make sure that every ＿＿ is safe.",
+  "o": [
+   "motorcyclist",
+   "passenger",
+   "stranger",
+   "vendor"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "When I am hungry, any food looks ＿＿ to me.",
+  "o": [
+   "common",
+   "delicious",
+   "honest",
+   "simple"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Connie took off her ＿＿. She wanted to feel the grass with her feet.",
+  "o": [
+   "shoes and socks",
+   "shirt and pants",
+   "cap and gloves",
+   "sweater and jacket"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "When the floor is dirty, my brother is always the first one to ＿＿ it.",
+  "o": [
+   "finish",
+   "solve",
+   "change",
+   "mop"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mr. Su: Sorry, I don't have enough money now. Can I pay with my ＿＿? Waiter: Sure.",
+  "o": [
+   "birthday card",
+   "credit card",
+   "name card",
+   "phone card"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "If you want to be ＿＿ in this job, you need to work harder than other people.",
+  "o": [
+   "careful",
+   "honest",
+   "polite",
+   "successful"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Sandy: How was your vacation in America? Linda: It couldn't be worse! I don't ＿＿ want to talk about it!",
+  "o": [
+   "even",
+   "least",
+   "never",
+   "then"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I want to go camping in the mountains this afternoon, but a typhoon is coming. I'm not sure ＿＿ the road to the mountains will be closed.",
+  "o": [
+   "how",
+   "what",
+   "whether",
+   "why"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Louise: How does the dress look on me? Debbie: Well, not bad, but it's a little too long. Why don't you ＿＿ one in a smaller size?",
+  "o": [
+   "build",
+   "see",
+   "use",
+   "try"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mom: Lily, can you help me ＿＿? Lily: Sure. Where's the brush?",
+  "o": [
+   "mail the letters",
+   "move the boxes",
+   "paint the door",
+   "turn off the light"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Ted was still very weak when he left the hospital. But after a week's ＿＿, he felt much better and went back to work.",
+  "o": [
+   "rest",
+   "study",
+   "talk",
+   "trip"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "We enjoy working with Pauline because she always ＿＿ to help.",
+  "o": [
+   "begins",
+   "forgets",
+   "hates",
+   "volunteers"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My brother enjoys having cold drinks, so he always puts his Coke in the ＿＿ before he drinks it.",
+  "o": [
+   "basket",
+   "bottle",
+   "package",
+   "refrigerator"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "There are more and more cars in our city, so ＿＿ has become a serious problem.",
+  "o": [
+   "jumping",
+   "learning",
+   "parking",
+   "smoking"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It's ＿＿ enough here. I don't think we need a lamp.",
+  "o": [
+   "bright",
+   "clean",
+   "quiet",
+   "safe"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My son's shoes are too small. I am going to buy him a new ＿＿.",
+  "o": [
+   "mate",
+   "number",
+   "pair",
+   "price"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My mom asked me several times to send an e-mail to my cousin in England, but I always ＿＿ to do it.",
+  "o": [
+   "forget",
+   "learn",
+   "try",
+   "volunteer"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mr. Huang is a ＿＿; he sells a lot of things in his supermarket.",
+  "o": [
+   "driver",
+   "singer",
+   "police officer",
+   "businessman"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Gina has always been ＿＿ writing. In fact, she likes writing so much that she has decided to be a writer.",
+  "o": [
+   "embarrassed by",
+   "fond of",
+   "safe in",
+   "worried about"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "See the ruler on your right? Please ＿＿ it to me. I need to draw a line.",
+  "o": [
+   "check",
+   "collect",
+   "hand",
+   "turn"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "You've had the same food for breakfast for one week. Do you want something ＿＿ for a change?",
+  "o": [
+   "bright",
+   "different",
+   "helpful",
+   "round"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Maria is my ＿＿. She has one daughter and two sons. My father is her oldest son.",
+  "o": [
+   "sister",
+   "mother",
+   "teacher",
+   "grandmother"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "With the new bridge, life in this town will become more ＿＿.",
+  "o": [
+   "useful",
+   "boring",
+   "serious",
+   "convenient"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I like bread very much and I usually buy my breakfast at the ＿＿.",
+  "o": [
+   "bakery",
+   "bank",
+   "fire station",
+   "post office"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "You will become a good learner if you ＿＿ the tips your teachers talk about.",
+  "o": [
+   "do",
+   "ask",
+   "answer",
+   "follow"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "If we take the 2:00 train, we'll ＿＿ in Taichung at 4:30.",
+  "o": [
+   "arrive",
+   "belong",
+   "drop",
+   "park"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Ms. Smith is ＿＿ at telling stories, so all of her students enjoy story time in her class very much.",
+  "o": [
+   "convenient",
+   "excellent",
+   "lucky",
+   "ready"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "When I was a student, I liked to sit in the front of the classroom so that I could see the words better on the ＿＿.",
+  "o": [
+   "blackboard",
+   "desk",
+   "dictionary",
+   "postcard"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Liming: How do you like the weather in Taiwan? Wendy: Well, it's too hot. I just want to stay in an ＿＿ room all day.",
+  "o": [
+   "illegal",
+   "expensive",
+   "interesting",
+   "air-conditioned"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I feel it great to take ＿＿ in the hot springs in Yangmingshan.",
+  "o": [
+   "an interest",
+   "a bath",
+   "a trip",
+   "some medicine"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The baby birds were still hungry so their parents had to fly out to ＿＿ more food.",
+  "o": [
+   "get off",
+   "give up",
+   "look for",
+   "put on"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Young boys really grow fast. Both my sons are already ＿＿ than I am.",
+  "o": [
+   "tall",
+   "taller",
+   "tallest",
+   "the tallest"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Carl: Did you ＿＿ that Amy's been a little too quiet these days? Ray: Yes, She didn't even say a word this morning.",
+  "o": [
+   "imagine",
+   "notice",
+   "examine",
+   "review"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My three-year-old brother watched a magic show on TV last month. Since then he has always ＿＿ that rabbits may come out of hats.",
+  "o": [
+   "asked",
+   "believed",
+   "forgot",
+   "planned"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Everyone ＿＿ mistakes in his or her life. The important thing is not to repeat them.",
+  "o": [
+   "does",
+   "forgets",
+   "makes",
+   "takes"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Pete: I really like your bag. Is it ＿＿? Jane: I don't know how much it is. It's my brother's.",
+  "o": [
+   "expensive",
+   "heavy",
+   "strong",
+   "useful"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "The idea of this great movie comes from ＿＿ which has already been read and loved by many people.",
+  "o": [
+   "a brand",
+   "a novel",
+   "an answer",
+   "an experience"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Lisa: I hate washing these pants by hand. Jane: Perhaps we should get a ＿＿ to do it for us. Let's buy one tomorrow.",
+  "o": [
+   "factory",
+   "machine",
+   "supermarket",
+   "towel"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Frank plays basketball well. He's quick and makes good ＿＿.",
+  "o": [
+   "desserts",
+   "music",
+   "shoes",
+   "shots"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Cathy: Could you tell me the ＿＿ of your ticket? Kevin: It's B101.",
+  "o": [
+   "date",
+   "size",
+   "price",
+   "number"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "It is ＿＿ to use fake credit cards.",
+  "o": [
+   "boring",
+   "foreign",
+   "ideal",
+   "illegal"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "With e-mails and telephones, ＿＿ has become easier, and the world is getting smaller.",
+  "o": [
+   "experience",
+   "difference",
+   "communication",
+   "software"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "My grandpa is good at cooking and he always ＿＿ a big meal for us when we visit him.",
+  "o": [
+   "burns",
+   "collects",
+   "prepares",
+   "welcomes"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Cathy: What are these flowers for? Oscar: We're going to use them to ＿＿ the Christmas tree. Would you please help us put them in the tree?",
+  "o": [
+   "celebrate",
+   "create",
+   "decorate",
+   "produce"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Paul and his girlfriend always ＿＿ each other on the phone at night.",
+  "o": [
+   "find out",
+   "get married to",
+   "give up",
+   "talk to"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Christmas is coming. Jane and her brother are busy ＿＿ their house with a Christmas tree and some flowers.",
+  "o": [
+   "visiting",
+   "building",
+   "cleaning",
+   "decorating"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Billy: I've been fixing the computer for over three hours, but it still doesn't work. Nana: Why don't you take a rest and try ＿＿? Maybe you'll do better then.",
+  "o": [
+   "early",
+   "finally",
+   "later",
+   "once"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Your son was a thin little boy when I last saw him ten years ago, but now he is a tall ＿＿ man.",
+  "o": [
+   "careful",
+   "common",
+   "difficult",
+   "strong"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "When the kid was trying to pick up the plate, it ＿＿ from the table, hit the floor, and broke into pieces.",
+  "o": [
+   "arrived",
+   "jumped",
+   "hung",
+   "dropped"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I was not home when the ＿＿ brought the package, so I'll have to get it myself at the post office.",
+  "o": [
+   "bus driver",
+   "mail carrier",
+   "police officer",
+   "shopkeeper"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Be ＿＿ when you pick up the broken dishes. Don't cut yourself.",
+  "o": [
+   "careful",
+   "honest",
+   "polite",
+   "strong"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Mark: I've got a lot of exercise these days, but still can't lose weight. Doris: Exercise is not enough. You should also ＿＿. Eating the right foods is very important for weight control.",
+  "o": [
+   "quit eating",
+   "start an exercise class",
+   "take some medicine",
+   "go on a diet"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "In Taiwan, the first ＿＿ of a school year usually begins in September.",
+  "o": [
+   "example",
+   "rule",
+   "semester",
+   "system"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Jennifer Sosa is my favorite singer. I can sing all of her ＿＿.",
+  "o": [
+   "news",
+   "songs",
+   "tapes",
+   "words"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Vivian: I haven't seen Cathy for a long time. How's she? Bonnie: Oh, she got ＿＿ in June and moved to her husband's place.",
+  "o": [
+   "cute",
+   "hungry",
+   "married",
+   "comfortable"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "I let the meat cook too long, so it was ＿＿ black.",
+  "o": [
+   "burned",
+   "kept",
+   "prepared",
+   "tasted"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "基測",
+  "stem": "Tim: Aren't you hungry? Emi: No, I'm not. I'm still ＿＿ from lunch.",
+  "o": [
+   "full",
+   "strong",
+   "thirsty",
+   "tired"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "106",
+  "stem": "We are surprised that Sally and Ray decided to get married. No one knows ＿＿. They often fight with each other and are unhappy together.",
+  "o": [
+   "why",
+   "where",
+   "when",
+   "how"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "103",
+  "stem": "Oliver ＿＿ with joy when he saw his favorite band. He kept saying loudly, \"I love you guys!\"",
+  "o": [
+   "waited",
+   "shouted",
+   "listened",
+   "agreed"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "103",
+  "stem": "More and more cows on this farm are getting sick. The problem is so ＿＿ that the farm will be closed from tomorrow on.",
+  "o": [
+   "heavy",
+   "popular",
+   "serious",
+   "strong"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "106",
+  "stem": "I'm glad that my school has students wear ＿＿. I don't have to worry about what clothes to wear to school.",
+  "o": [
+   "belts",
+   "caps",
+   "gloves",
+   "uniforms"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Jim always forgets my birthday. He has asked me many times and still can't ＿＿ it.",
+  "o": [
+   "answer",
+   "celebrate",
+   "remember",
+   "understand"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "103",
+  "stem": "Some songs are forgotten very quickly. A really good song can pass the test of ＿＿ and be remembered for many, many years.",
+  "o": [
+   "knowledge",
+   "sound",
+   "time",
+   "weather"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "106",
+  "stem": "My sister wants to buy a car ＿＿ she doesn't have enough money.",
+  "o": [
+   "because",
+   "but",
+   "if",
+   "or"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Amy's father is very sick. The doctors can do nothing for him, so Amy went to the temple to ＿＿ for him.",
+  "o": [
+   "care",
+   "count",
+   "look",
+   "pray"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Chris: Which ＿＿ looks better on me? Penny: I think purple's better. You look great in purple.",
+  "o": [
+   "color",
+   "grade",
+   "shape",
+   "size"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "111",
+  "stem": "It was ＿＿ for us to answer the math question because we've done the same kind of questions many times.",
+  "o": [
+   "common",
+   "easy",
+   "safe",
+   "special"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Every time my family goes out, my brother is always the last one to ＿＿. We often have to wait for him for a long time.",
+  "o": [
+   "cheer up",
+   "get ready",
+   "give up",
+   "slow down"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "When Cindy ＿＿ cleaning her room, she looked around and felt proud of herself.",
+  "o": [
+   "finished",
+   "liked",
+   "minded",
+   "missed"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Mr. Lee has worked in the same store for ten years; he's never thought about ＿＿ his job.",
+  "o": [
+   "changing",
+   "finding",
+   "remembering",
+   "starting"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Lisa is happy that she got a good ＿＿ on her history test. She prepared for it for days.",
+  "o": [
+   "grade",
+   "idea",
+   "lesson",
+   "question"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "111",
+  "stem": "We won't see the sun even after the typhoon leaves, because the news said that heavier rain will soon ＿＿.",
+  "o": [
+   "catch",
+   "follow",
+   "move",
+   "stop"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Helen: Can you turn off the TV? I can't study with the ＿＿. Troy: You can just go back to your room so you won't hear it.",
+  "o": [
+   "noise",
+   "heat",
+   "power",
+   "light"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Fire fighters need to wear ＿＿ before going into a burning house, so smoke won't get into their nose and throat.",
+  "o": [
+   "belts",
+   "gloves",
+   "jackets",
+   "masks"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Although it's been ten years, it still hurts Ronald to talk about how he ＿＿ the chance to take a picture with his favorite baseball player.",
+  "o": [
+   "missed",
+   "failed",
+   "ended",
+   "broke"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "113",
+  "stem": "It's not a good idea to go mountain climbing in this bad ＿＿. We should wait until the typhoon goes away.",
+  "o": [
+   "chance",
+   "dream",
+   "habit",
+   "weather"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "113",
+  "stem": "My ＿＿ hurts so much that I cannot even turn my head.",
+  "o": [
+   "arm",
+   "knee",
+   "neck",
+   "stomach"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Mrs. Johnson can't hear very well. If you need to talk to her, you must ＿＿.",
+  "o": [
+   "explain",
+   "hurry",
+   "listen",
+   "shout"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Steven wants to be a ＿＿, because he loves to watch people enjoy the food he prepares.",
+  "o": [
+   "cook",
+   "doctor",
+   "driver",
+   "farmer"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Kyle's so ＿＿ that he always thinks he's right. That's why he never says sorry even when he does something wrong.",
+  "o": [
+   "lazy",
+   "proud",
+   "quiet",
+   "serious"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "106",
+  "stem": "In the past, people thought it was a ＿＿ idea to send e-mails and read news online, but now it is part of our everyday life.",
+  "o": [
+   "simple",
+   "popular",
+   "good",
+   "fresh"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "111",
+  "stem": "Don't let the children swim in the river. We don't know how ＿＿ it is. It could be dangerous.",
+  "o": [
+   "deep",
+   "far",
+   "long",
+   "thick"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "108",
+  "stem": "Tom's voice ＿＿ when he talks about his neighbors. He speaks faster, his face becomes redder and you can almost see fire in his eyes.",
+  "o": [
+   "appears",
+   "drops",
+   "grows",
+   "rises"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "I can't believe you ＿＿ started doing your homework. Didn't I tell you to do it right after you got home?",
+  "o": [
+   "also",
+   "even",
+   "just",
+   "still"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "109",
+  "stem": "My mom puts the ＿＿ on to keep her hands away from water when she washes the dishes.",
+  "o": [
+   "gloves",
+   "jacket",
+   "ring",
+   "socks"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "112",
+  "stem": "Dennis enjoys ＿＿ in public. He is proud of his beautiful voice.",
+  "o": [
+   "dancing",
+   "drawing",
+   "shopping",
+   "singing"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Dylan looks a lot younger than his ＿＿. Though he's already 30 now, many think he's still in high school when they first meet him.",
+  "o": [
+   "time",
+   "mind",
+   "face",
+   "age"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "109",
+  "stem": "The beach near our town is a very ＿＿ place. Every summer at least one kid dies there in the water.",
+  "o": [
+   "dangerous",
+   "exciting",
+   "lonely",
+   "popular"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Don't forget that Mom and Dad won't be home until next Wednesday. Until ＿＿, we have to prepare meals ourselves.",
+  "o": [
+   "late",
+   "now",
+   "then",
+   "today"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "111",
+  "stem": "Kevin has only enough money for the bag or the shoes. That is a hard ＿＿ to make because he likes them both.",
+  "o": [
+   "choice",
+   "gift",
+   "rule",
+   "trick"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Sorry, but Ms. Shih can't talk right now. Could you please call back ＿＿?",
+  "o": [
+   "finally",
+   "later",
+   "next",
+   "slowly"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "I used to ＿＿ this store, but I sold it when business started to go down.",
+  "o": [
+   "buy",
+   "own",
+   "pass",
+   "visit"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "During the race yesterday, Julie ＿＿ got to the finish line first. However, she fell at the last second and only came in third in the end.",
+  "o": [
+   "almost",
+   "already",
+   "finally",
+   "quickly"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Mark studies very hard and never ＿＿ classes. He goes to school even when he is sick.",
+  "o": [
+   "loses",
+   "misses",
+   "changes",
+   "forgets"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Dancing can be a ＿＿ for two strangers. They can understand each other when they dance together.",
+  "o": [
+   "good habit",
+   "new hobby",
+   "difficult job",
+   "common language"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "113",
+  "stem": "\"Bad traffic\" is perhaps the ＿＿ excuse for being late when your boss knows it only takes you five minutes to walk to work.",
+  "o": [
+   "easiest",
+   "oldest",
+   "smartest",
+   "worst"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "103",
+  "stem": "Ms. Lee is a(n) ＿＿ businesswoman. Just now in her shop, she gave me back the wallet I left on the table last week.",
+  "o": [
+   "famous",
+   "honest",
+   "important",
+   "smart"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "105",
+  "stem": "The paint on the wall is not as ＿＿ as it was ten years ago. It has changed from white to gray.",
+  "o": [
+   "bright",
+   "heavy",
+   "sure",
+   "young"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "104",
+  "stem": "The waiters are asked to be ＿＿; they should always smile and remember to say \"Welcome\" and \"Please.\"",
+  "o": [
+   "honest",
+   "polite",
+   "special",
+   "strong"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "113",
+  "stem": "The new guy at the help desk answers calls like a ＿＿. There are no ups and downs in his voice and you can't tell if he is happy or sad.",
+  "o": [
+   "father",
+   "foreigner",
+   "radio",
+   "robot"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "I did not do my homework, so my teacher said I ＿＿ stay after school to finish it.",
+  "o": [
+   "failed to",
+   "had to",
+   "hoped to",
+   "used to"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "107",
+  "stem": "With the new bus line, it is much more ＿＿ for Fanny to go to school. It saves her a lot of time now.",
+  "o": [
+   "useful",
+   "possible",
+   "interesting",
+   "convenient"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "107",
+  "stem": "The woman who lives next door to Ken is a ＿＿ to him. They have never met and he doesn't even know her name.",
+  "o": [
+   "daughter",
+   "friend",
+   "stranger",
+   "teacher"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "112",
+  "stem": "I didn't take the bus today because it was ＿＿. All the seats were taken and a lot of students were standing.",
+  "o": [
+   "dirty",
+   "fast",
+   "full",
+   "wrong"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "The ＿＿ snow last weekend stopped us from going out, so we just watched TV at home.",
+  "o": [
+   "common",
+   "enough",
+   "full",
+   "heavy"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "112",
+  "stem": "Jenny is already forty, doesn't have a job and often makes trouble for her parents. To them, she is really a(n) ＿＿.",
+  "o": [
+   "daughter",
+   "example",
+   "gift",
+   "headache"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "The ＿＿ of this shop was so bad; I never got any answer after I emailed them my questions.",
+  "o": [
+   "item",
+   "business",
+   "price",
+   "service"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Jill is ＿＿ that the city park is closed for the music festival because now she can't jog there.",
+  "o": [
+   "excited",
+   "proud",
+   "scared",
+   "unhappy"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "107",
+  "stem": "The factory has been throwing trash into the river for years. Now ＿＿ must be taken to stop this.",
+  "o": [
+   "action",
+   "chances",
+   "exercise",
+   "notes"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "You were ＿＿ not to lend Amy money. She never gives back what she borrows.",
+  "o": [
+   "crazy",
+   "helpful",
+   "wise",
+   "wrong"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "109",
+  "stem": "It's great that we can buy train tickets over the phone without going out. It ＿＿ us a lot of time.",
+  "o": [
+   "lends",
+   "prepares",
+   "saves",
+   "takes"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "113",
+  "stem": "Jasmine planned to spend her summer in the country, but right after she got there, she started to ＿＿ the noise in the city.",
+  "o": [
+   "enjoy",
+   "mind",
+   "miss",
+   "notice"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Jimmy tried to speak in a(n) ＿＿ voice, but we all heard every word he said.",
+  "o": [
+   "angry",
+   "clear",
+   "low",
+   "warm"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "110",
+  "stem": "Edward had worked as a computer engineer for ten years. This ＿＿ helped him a lot when he started his own computer shop.",
+  "o": [
+   "chance",
+   "experience",
+   "hobby",
+   "knowledge"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "112",
+  "stem": "It's not easy to see those islands clearly from here on sunny days, and it's even less ＿＿ to see them on cloudy days.",
+  "o": [
+   "difficult",
+   "lucky",
+   "possible",
+   "special"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Diane had a bad cold last week. She is still too ＿＿ to go mountain climbing with you.",
+  "o": [
+   "busy",
+   "short",
+   "weak",
+   "young"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Our school basketball team won the national game last night. We are so ＿＿ them.",
+  "o": [
+   "popular with",
+   "proud of",
+   "sorry for",
+   "worried about"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "103",
+  "stem": "Lexie ＿＿ reading maps. Even with a map, she still cannot find her way when she is in a foreign city.",
+  "o": [
+   "is careful about",
+   "is good at",
+   "has fun",
+   "has trouble"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "103",
+  "stem": "I think the road ends here; it won't go any ＿＿. Shouldn't we turn back?",
+  "o": [
+   "closer",
+   "farther",
+   "faster",
+   "longer"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "You need not only good luck but also hard work to become a ＿＿ baseball player.",
+  "o": [
+   "young",
+   "successful",
+   "happy",
+   "friendly"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Jogging is the only exercise I enjoy. I find ＿＿ other kinds of exercise boring.",
+  "o": [
+   "all",
+   "few",
+   "many",
+   "some"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Please send postcards to me when you are on your trip so I can ＿＿ the fun with you.",
+  "o": [
+   "bring",
+   "miss",
+   "share",
+   "show"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Carol sounded happy when we talked on the phone; I could feel joy in her ＿＿.",
+  "o": [
+   "eyes",
+   "mail",
+   "smile",
+   "voice"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Going to work has become a ＿＿ experience for me since the metro line near my house closed. It now takes me over two hours to get to the office.",
+  "o": [
+   "past",
+   "successful",
+   "terrible",
+   "useful"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "111",
+  "stem": "Peter is afraid of the dark. He even leaves the ＿＿ on when sleeping.",
+  "o": [
+   "computer",
+   "fans",
+   "lights",
+   "music"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "112",
+  "stem": "Frank Kane is so good in the movie that many people ＿＿ he will win the best actor prize.",
+  "o": [
+   "expect",
+   "forget",
+   "notice",
+   "plan"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "105",
+  "stem": "Mr. Jackson is a very ＿＿ writer; people of all ages enjoy his stories.",
+  "o": [
+   "polite",
+   "popular",
+   "handsome",
+   "honest"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "113",
+  "stem": "The knife doesn't cut very well. It's not as ＿＿ as before.",
+  "o": [
+   "bright",
+   "heavy",
+   "quick",
+   "sharp"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "112",
+  "stem": "I tried on these shoes in several different ＿＿, and I thought the white pair looked best on me.",
+  "o": [
+   "colors",
+   "prices",
+   "shapes",
+   "sizes"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Pam is a ＿＿ baseball player; she has more fans than any other player on her team.",
+  "o": [
+   "boring",
+   "heavy",
+   "popular",
+   "rich"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Tomorrow is Sam's last day in the office. Nobody knows why he decided to ＿＿.",
+  "o": [
+   "hide",
+   "leave",
+   "pack",
+   "walk"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Can you ＿＿ your feet a little off the floor? I want to see if my keys are under the sofa.",
+  "o": [
+   "check",
+   "kick",
+   "raise",
+   "show"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "113",
+  "stem": "After winning money in the card game, Jay decided to try again. He felt that he might also be ＿＿ a second time.",
+  "o": [
+   "famous",
+   "interested",
+   "lucky",
+   "ready"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "113",
+  "stem": "Your refrigerator shouldn't be making loud noises now, but if it ＿＿ does, just give me a call and I'll come check it again.",
+  "o": [
+   "already",
+   "even",
+   "finally",
+   "still"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Ben always uses his birthday as a(n) ＿＿ to ask Dad to buy him something expensive.",
+  "o": [
+   "action",
+   "excuse",
+   "prize",
+   "rule"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "108",
+  "stem": "Joyce tells her brother everything. She never ＿＿ anything from him.",
+  "o": [
+   "covers",
+   "believes",
+   "hides",
+   "takes"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "110",
+  "stem": "Duncan spent all his money trying to ＿＿ the bookstore his mom left him. Sadly, the business never got better, and he had to close it in the end.",
+  "o": [
+   "build",
+   "buy",
+   "save",
+   "start"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "107",
+  "stem": "The beach party tonight ＿＿ the end of our summer vacation. Tomorrow we are all going back home and get ready for school.",
+  "o": [
+   "changes",
+   "marks",
+   "passes",
+   "saves"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "105",
+  "stem": "The last five years have not been ＿＿ to Jennie. Her face is covered with lines and she looks much older than she is.",
+  "o": [
+   "kind",
+   "special",
+   "real",
+   "enough"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "108",
+  "stem": "Last night a garbage truck hit a tree and turned over. Now the street is ＿＿ with lots of garbage.",
+  "o": [
+   "dark",
+   "dirty",
+   "heavy",
+   "poor"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "When I was a teenager, I was very ＿＿. But now, it's easier for me to talk to people.",
+  "o": [
+   "happy",
+   "lazy",
+   "popular",
+   "shy"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "114",
+  "stem": "Lena doesn't want to go ＿＿ with John because she is afraid of water.",
+  "o": [
+   "dancing",
+   "hiking",
+   "sailing",
+   "shopping"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "114",
+  "stem": "Dad is busy cooking in the kitchen. Dinner will be ＿＿ in ten minutes.",
+  "o": [
+   "free",
+   "full",
+   "medium",
+   "ready"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "There are so many new ＿＿ in the office. It'll take me some time to remember who is who.",
+  "o": [
+   "faces",
+   "ideas",
+   "rules",
+   "tools"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "114",
+  "stem": "I feel like a ＿＿ . I was looking for my keys for hours but they have been in my pocket the whole time.",
+  "o": [
+   "fool",
+   "ghost",
+   "king",
+   "stranger"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "It is hard for trees to ＿＿ along this beach because of the strong winds from the sea.",
+  "o": [
+   "blow",
+   "build",
+   "follow",
+   "grow"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "114",
+  "stem": "You may have a long drive because of the terrible ＿＿ . There are usually a lot of cars and buses during this time.",
+  "o": [
+   "experience",
+   "machine",
+   "service",
+   "traffic"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "114",
+  "stem": "In the future, there will ＿＿ be greater basketball players than Stephen Curry, but now we believe he is the best!",
+  "o": [
+   "again",
+   "already",
+   "never",
+   "perhaps"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "114",
+  "stem": "There are online videos that teach you exercises you can do at home. They'll ＿＿ you a trip to the gym, and some money too.",
+  "o": [
+   "cost",
+   "give",
+   "keep",
+   "save"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "115",
+  "stem": "Rita ＿＿ her dogs many times a day. That's why they're too fat.",
+  "o": [
+   "feeds",
+   "kisses",
+   "walks",
+   "washes"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "You can ask Sophia anything about butterflies and bees. She has great ＿＿ of insects.",
+  "o": [
+   "chances",
+   "knowledge",
+   "news",
+   "power"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "字彙",
+  "tag": "115",
+  "stem": "Adam slept ＿＿ last night because he kept waking up from bad dreams.",
+  "o": [
+   "deeply",
+   "early",
+   "terribly",
+   "quickly"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "Tara enjoys being with all kinds of animals; she even ＿＿ a snake as a pet.",
+  "o": [
+   "drops",
+   "gives",
+   "keeps",
+   "makes"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "115",
+  "stem": "After four hours of mountain climbing, Rosa's legs got ＿＿, so she took a rest on the top of the mountain.",
+  "o": [
+   "dirty",
+   "sick",
+   "sore",
+   "strong"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "字彙",
+  "tag": "115",
+  "stem": "Joe is happy he is not at the ＿＿ of the class now. His grades are better than half of his classmates' this school year.",
+  "o": [
+   "side",
+   "front",
+   "center",
+   "bottom"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "115",
+  "stem": "Look! There is not a cloud in the sky. I think the chances of getting some rain today are really ＿＿.",
+  "o": [
+   "far",
+   "good",
+   "possible",
+   "small"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "字彙",
+  "tag": "會考",
+  "stem": "On windy days, the flowers in my garden ＿＿ like shy children with their heads down.",
+  "o": [
+   "bow",
+   "fall",
+   "rise",
+   "smell"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "The medicine I ＿＿ you this morning should be taken three times a day.",
+  "o": [
+   "to give",
+   "given",
+   "giving",
+   "gave"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "104",
+  "stem": "B&J Café ＿＿ known as the tallest building in town. However, O&G Restaurant became the tallest building in 2010.",
+  "o": [
+   "has been",
+   "had been",
+   "is",
+   "would be"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Nana: Did you mail the cards to your teachers? Annie: No, I want to check them again. I ＿＿ them after dinner.",
+  "o": [
+   "mailed",
+   "mail",
+   "have mailed",
+   "will mail"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Abby: Too bad you couldn't come to the beach with us. It was so much fun there! You must come next time. Bree: No, thanks. I don't think ＿＿ any fun. I can't swim.",
+  "o": [
+   "I was having",
+   "I've had",
+   "I have",
+   "I'll have"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Alex: Why are you still here? It's almost eight o'clock. Tom: Because I ＿＿ my work. Don't worry. It's almost done.",
+  "o": [
+   "wasn't finishing",
+   "wouldn't finish",
+   "haven't finished",
+   "won't finish"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Candy has decided to move to Taipei next year. When she studies in an art school there, she ＿＿ with her aunt for five months.",
+  "o": [
+   "lives",
+   "has lived",
+   "lived",
+   "will live"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Mom: What ＿＿ after school today? Ryan: Well, I just read some comic books.",
+  "o": [
+   "did you do",
+   "do you do",
+   "are you doing",
+   "will you do"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Tommy is looking for the watch his uncle ＿＿ him on his birthday.",
+  "o": [
+   "gives",
+   "gave",
+   "to give",
+   "has given"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Mom: Peter, be sure to finish your school report before you go to bed. Peter: OK, Mom, I ＿＿.",
+  "o": [
+   "am",
+   "do",
+   "have",
+   "will"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Betty ＿＿ fake watches when the police came.",
+  "o": [
+   "sells",
+   "is selling",
+   "was selling",
+   "has sold"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Lisa: What ＿＿ this morning? Tina: Well, it's Sunday. I think I'll go to church with my father.",
+  "o": [
+   "have you done",
+   "are you going to do",
+   "did you do",
+   "were you doing"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Betty ＿＿ TV when her little brother fell off the chair.",
+  "o": [
+   "watched",
+   "was watching",
+   "has watched",
+   "is going to watch"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Jack: There is going to ＿＿ a dance show on Saturday. Would you like to go with me? Nina: Sure, I can't wait for it.",
+  "o": [
+   "be",
+   "do",
+   "get",
+   "have"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "The fishermen knew little about the island when they ＿＿ there.",
+  "o": [
+   "arrived",
+   "would arrive",
+   "arrive",
+   "have arrived"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Mrs. Smith ＿＿ the movie very much. She has seen it three times.",
+  "o": [
+   "liked",
+   "likes",
+   "has liked",
+   "will like"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Ryan: Would you like to play tennis with me? Dara: No, thanks. ＿＿ it for three hours already. I'm tired now.",
+  "o": [
+   "I play",
+   "I'm playing",
+   "I've played",
+   "I'll play"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Tina ＿＿ hamburgers for lunch every day last week.",
+  "o": [
+   "has",
+   "had",
+   "has had",
+   "was having"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "We ＿＿ Aunt Polly for a long time, so we visited her last weekend.",
+  "o": [
+   "don't see",
+   "haven't seen",
+   "hadn't seen",
+   "wouldn't see"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Lily: When will Uncle Tom come to see me? Mom: He'll visit us this weekend. He ＿＿ me that by e-mail.",
+  "o": [
+   "told",
+   "tells",
+   "will tell",
+   "was going to tell"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "See? The strange man I saw yesterday ＿＿ around my house again. Should I call the police?",
+  "o": [
+   "walking",
+   "is walking",
+   "and walked",
+   "to walk"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Sam: ＿＿ you have a good time at Mr. Moore's house tonight? Tom: Yes. It was a wonderful party. I'm glad I went.",
+  "o": [
+   "Do",
+   "Did",
+   "Will",
+   "Would"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "104",
+  "stem": "No one thought James would appear at Katie's party. So when he ＿＿, everyone was surprised and could not believe their eyes.",
+  "o": [
+   "would",
+   "was",
+   "had",
+   "did"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Peter ＿＿ a trip to Yangmingshan and had a good time.",
+  "o": [
+   "takes",
+   "took",
+   "is taking",
+   "will take"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Tom ＿＿ ten pounds over the past two months. He looks much thinner now.",
+  "o": [
+   "loses",
+   "has lost",
+   "will lose",
+   "was losing"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "The woman you met in the library yesterday ＿＿ our school a lot of books.",
+  "o": [
+   "giving",
+   "given",
+   "to give",
+   "will give"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "John: Have you seen my comic books, Jean? Jean: ＿＿ on your desk yesterday, but Mom took them away this morning.",
+  "o": [
+   "They are",
+   "They had",
+   "They were",
+   "They've been"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Tom: Jean, ＿＿ to the movies with us tonight? Jean: Sorry, I can't. I have an important exam tomorrow.",
+  "o": [
+   "did you go",
+   "are you going",
+   "have you gone",
+   "do you go"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Christine: Dad, I'm hungry. Do we have anything to eat? Mr. Chen: You can have some bread I ＿＿ from the supermarket. It's on the table.",
+  "o": [
+   "am buying",
+   "to buy",
+   "bought",
+   "will buy"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Stella is a baseball fan. She ＿＿ more than one hundred pictures of famous baseball players.",
+  "o": [
+   "has",
+   "has been",
+   "is",
+   "is having"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Alice: Have you ever been to a baseball game? Jamie: No, never. ＿＿ Alice: Sure. Baseball is my favorite sport.",
+  "o": [
+   "Do you?",
+   "Have you?",
+   "Don't you",
+   "Haven't you?"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "She ＿＿ to the department store and bought two new sweaters for her husband.",
+  "o": [
+   "has gone",
+   "is going",
+   "went",
+   "goes"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Andy: Did Mary ＿＿ that square watch? Lucy: Yes, she just bought it.",
+  "o": [
+   "buy",
+   "buys",
+   "bought",
+   "has bought"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "My brother doesn't live with us. He ＿＿ out after he got married.",
+  "o": [
+   "has moved",
+   "will move",
+   "was moving",
+   "moved"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "107",
+  "stem": "When the baby cried, Mr. Wu ＿＿ in the kitchen and did not hear it.",
+  "o": [
+   "cooked",
+   "was cooking",
+   "has cooked",
+   "is going to cook"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "I ＿＿ swimming for several years before I went to this high school. I gave it up because of heavy schoolwork.",
+  "o": [
+   "have practiced",
+   "am practicing",
+   "practiced",
+   "would practice"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "時式",
+  "tag": "115",
+  "stem": "Mr. Olson went to the doctor when he found he ＿＿ his hair.",
+  "o": [
+   "was losing",
+   "is losing",
+   "will lose",
+   "has lost"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "時式",
+  "tag": "115",
+  "stem": "Do you know what Lindsey's first job was? Before becoming a movie star, she ＿＿ the floors at the supermarket.",
+  "o": [
+   "mops",
+   "is mopping",
+   "has mopped",
+   "mopped"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "時式",
+  "tag": "會考",
+  "stem": "Tom: Sam, could you help me in the kitchen now? Sam: No, I ＿＿ TV. It's the most important game of the season.",
+  "o": [
+   "watch",
+   "watched",
+   "have watched",
+   "am watching"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "＿＿ the dog that bites people yours? You should keep it home.",
+  "o": [
+   "Can",
+   "Does",
+   "Has",
+   "Is"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Ken's brothers like to watch tennis, but Ken ＿＿. He is crazy about baseball.",
+  "o": [
+   "is",
+   "isn't",
+   "does",
+   "doesn't"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Melody has a great interest in planting flowers, but her sister ＿＿. She can't even stay in the garden for one minute.",
+  "o": [
+   "can't",
+   "doesn't",
+   "isn't",
+   "won't"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Mom: Oh, no! Your sister forgot her sports shoes. When ＿＿ she have PE class? Can you take the shoes to her school? Peter: It's in the afternoon. Don't worry. I'll bring them to her.",
+  "o": [
+   "did",
+   "does",
+   "has",
+   "is"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Becky: Do you like watching cooking programs on TV? Diana: No, I don't, but my twin brother ＿＿. He's very fond of cooking.",
+  "o": [
+   "does",
+   "do",
+   "is",
+   "are"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Jane: Did you get up early this morning? Tina: No, I didn't, but my brother ＿＿. He gets up early every day.",
+  "o": [
+   "does",
+   "is",
+   "did",
+   "was"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Allen: ＿＿ you have twenty minutes right now? I need to talk to you. Bruce: Sure! Come on in.",
+  "o": [
+   "Are",
+   "Do",
+   "Have",
+   "Should"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "At first, my bookstore's business ＿＿ not very good. But now it is doing quiet well.",
+  "o": [
+   "is",
+   "does",
+   "was",
+   "did"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Jane always does well on English test, but her sisters ＿＿.",
+  "o": [
+   "doesn't",
+   "aren't",
+   "don't",
+   "didn't"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Frank read a comic book yesterday, but his brother ＿＿.",
+  "o": [
+   "does",
+   "doesn't",
+   "did",
+   "didn't"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Linda: Do you have to get up early in the morning? Peter: Yes, I ＿＿. I can't be late for school.",
+  "o": [
+   "do",
+   "can",
+   "have",
+   "am"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Betty goes jogging every day in the park, and Allen ＿＿, too.",
+  "o": [
+   "is",
+   "does",
+   "has",
+   "was"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Paul: ＿＿ Shelly's father a businessman? Carl: I don't think so. I remember he teaches English.",
+  "o": [
+   "Are",
+   "Is",
+   "Do",
+   "Does"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Ms. Wu: What animals ＿＿ your sister like? Herbert: She likes lions and tigers.",
+  "o": [
+   "do",
+   "does",
+   "are",
+   "is"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Simon: Why ＿＿ Jerry and Lisa play cards with us? Henry: Because they want to go to the movies.",
+  "o": [
+   "don't",
+   "isn't",
+   "aren't",
+   "doesn't"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "David: Have you seen John's sister? Kevin: Yes, I ＿＿. She's the most beautiful girl I've ever seen.",
+  "o": [
+   "have",
+   "had",
+   "did",
+   "saw"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "Many of my classmates have had the experience of taking an airplane, but I ＿＿.",
+  "o": [
+   "don't",
+   "wasn't",
+   "won't",
+   "haven't"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "be 動詞、助動詞",
+  "tag": "會考",
+  "stem": "He ＿＿ at home. He's in his office now.",
+  "o": [
+   "isn't",
+   "can't",
+   "hasn't",
+   "doesn't"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "被動式",
+  "tag": "會考",
+  "stem": "Mr. Chen has a loud voice. His voice can ＿＿ clearly even in that big classroom.",
+  "o": [
+   "hear",
+   "be heard",
+   "be hearing",
+   "have heard"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "被動式",
+  "tag": "會考",
+  "stem": "These pictures ＿＿ when we took a trip to Kenting National Park.",
+  "o": [
+   "took",
+   "will take",
+   "were taken",
+   "will be taken"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "被動式",
+  "tag": "會考",
+  "stem": "A new road is going to ＿＿ in town because traffic is getting busier and busier.",
+  "o": [
+   "build",
+   "building",
+   "be built",
+   "have built"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "被動式",
+  "tag": "會考",
+  "stem": "Alison doesn't like ＿＿ what to do. She only does things she wants to do.",
+  "o": [
+   "told",
+   "to tell",
+   "be told",
+   "to be told"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "被動式",
+  "tag": "會考",
+  "stem": "Most of Jeff's best books ＿＿ when he was sick and poor.",
+  "o": [
+   "have written",
+   "were written",
+   "would write",
+   "wrote"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "被動式",
+  "tag": "會考",
+  "stem": "Many famous people visit this restaurant. Popular singers like A-mei and Jay Chou ＿＿ here with their friends.",
+  "o": [
+   "to be often seen",
+   "often seen",
+   "are often seen",
+   "and are often seen"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "被動式",
+  "tag": "會考",
+  "stem": "Susan: Oh, no! The door and the window ＿＿! Victor: Who could have done this? Susan: Go in quickly and see if we've lost anything.",
+  "o": [
+   "are breaking",
+   "have broken",
+   "were broken",
+   "will break"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Tom: I need an eraser. Can I use yours? Judy: Sure. I'm not using ＿＿ now.",
+  "o": [
+   "another",
+   "each",
+   "it",
+   "yours"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "I think ＿＿ is more fun to go to the movies with my friends than with my family.",
+  "o": [
+   "that",
+   "there",
+   "one",
+   "it"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Mrs. Luo: Who put these socks in the refrigerator? Mr. Luo: I don't know. They're not ＿＿. Ask your son.",
+  "o": [
+   "me",
+   "mine",
+   "my",
+   "myself"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "＿＿ exercise after work is a good way for me to forget the troubles in the office.",
+  "o": [
+   "Playing",
+   "Making",
+   "Going",
+   "Doing"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Michelle Walden, ＿＿ of the best basketball players in our school history, was called \"Flying Walden\" because she could jump very high.",
+  "o": [
+   "any",
+   "each",
+   "one",
+   "who"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "＿＿ of my sisters are older than I am. I'm the youngest of the three children in my family.",
+  "o": [
+   "Both",
+   "Few",
+   "Most",
+   "Some"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Kate: Earl, is that tall boy your brother? Earl: Yes, ＿＿. Kate: But you two look so different!",
+  "o": [
+   "it is",
+   "he is",
+   "that is",
+   "you are"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "＿＿ of the books on the desk is about the famous writers of our country.",
+  "o": [
+   "A lot",
+   "A few",
+   "Both",
+   "One"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "John and Susan gave ＿＿ a nice jacket as a Christmas present.",
+  "o": [
+   "I",
+   "me",
+   "mine",
+   "myself"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Andy: What do you think of these postcards? Lucy: Oh, I love ＿＿. They're beautiful.",
+  "o": [
+   "they",
+   "them",
+   "their",
+   "theirs"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Yesterday was my daughter's birthday. We took ＿＿ to a restaurant and had a big dinner.",
+  "o": [
+   "me",
+   "him",
+   "her",
+   "you"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Sue: Your hat looks so comfortable! Ann: It's more than comfortable. If you wear a hat like ＿＿, you won't feel cold on a windy day.",
+  "o": [
+   "I",
+   "myself",
+   "one",
+   "this"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "There are many trees in the park. ＿＿ of them are over fifty years old.",
+  "o": [
+   "Both",
+   "Most",
+   "Much",
+   "One"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Elsa: Do you know anymore from Class A? Jeff: No, I don't know any of ＿＿.",
+  "o": [
+   "they",
+   "their",
+   "theirs",
+   "them"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Mrs. Wang has two sons. ＿＿ of them go to junior high school.",
+  "o": [
+   "One",
+   "Both",
+   "Some",
+   "Many"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Paula: Is that big toy store Mr. and Mrs. Chen's? Kelly: Yes, it's ＿＿. My daughter loves going there.",
+  "o": [
+   "his",
+   "hers",
+   "ours",
+   "theirs"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "This restaurant makes delicious chicken rice, so ＿＿ always full of people at mealtime.",
+  "o": [
+   "it is",
+   "they are",
+   "there is",
+   "there are"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "I was told to interview three guys at different times today. The first was on time. The second was late, and ＿＿ never came.",
+  "o": [
+   "the last",
+   "the only one",
+   "some",
+   "another"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "On the way to work, Natasha was surprised to find she was wearing a white earring on one ear and a gray earring on ＿＿.",
+  "o": [
+   "another",
+   "the next",
+   "the other",
+   "the second"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Tony: Will you go to Cindy's party tonight? Jane: No, I have to do my homework. Don't you have ＿＿? Tony: Well, I already finished it at school.",
+  "o": [
+   "you",
+   "your",
+   "yours",
+   "you're"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Mike: I heard there are many monkeys in this mountain. But I didn't see any of them last time when I was here. Carl: Hope we can see ＿＿ today.",
+  "o": [
+   "another",
+   "others",
+   "some",
+   "themselves"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Mary got two dolls from her grandfather on her birthday, and she liked ＿＿ very much.",
+  "o": [
+   "her",
+   "it",
+   "ones",
+   "them"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Tina: The bread looks delicious! You want to buy some? Carl: I'd love to, but I don't have ＿＿ money with me now.",
+  "o": [
+   "no",
+   "all",
+   "any",
+   "some"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Elise: I need a dress for tomorrow's party, but I don't have one. Fiona: Why don't you try on my red one? I bought ＿＿ last week.",
+  "o": [
+   "it",
+   "one",
+   "ones",
+   "them"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "I haven't been to the movies these days. Are there any good ＿＿ this week?",
+  "o": [
+   "ones",
+   "others",
+   "them",
+   "those"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Gary: I can't find my pen. Nina: Is the one on Jack's desk ＿＿? Gary: Yes, thank you.",
+  "o": [
+   "mine",
+   "ours",
+   "theirs",
+   "yours"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Alice: This cake is so delicious! Where did you buy it? Oscar: I didn't buy it. I made it ＿＿!",
+  "o": [
+   "for me",
+   "to me",
+   "mine",
+   "myself"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "My grandfather spends ＿＿ of his free time reading newspapers.",
+  "o": [
+   "one",
+   "both",
+   "most",
+   "many"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "106",
+  "stem": "Jenny's bag is very heavy because ＿＿ filled with toy cars.",
+  "o": [
+   "it is",
+   "they are",
+   "there is",
+   "there are"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Philip: Is that red car Miss Brown's? Walter: Yes, it's ＿＿. Beautiful, isn't it?",
+  "o": [
+   "hers",
+   "his",
+   "ours",
+   "theirs"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Cell phones are convenient; every person in my family has ＿＿.",
+  "o": [
+   "it",
+   "one",
+   "them",
+   "those"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Nana and Fred are good friends, and ＿＿ are baseball fans.",
+  "o": [
+   "all of them",
+   "both of them",
+   "some of them",
+   "one of them"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Spring is a wonderful season because ＿＿ is usually warm and sunny.",
+  "o": [
+   "which",
+   "this",
+   "one",
+   "it"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Beatrice loves to draw apples. You can see ＿＿ in her notebooks, on her letters, and even on her school bag!",
+  "o": [
+   "one",
+   "others",
+   "them",
+   "which"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "＿＿ of the students in my school do not have the experience of going to a foreign country. Only a few do.",
+  "o": [
+   "Any",
+   "Both",
+   "Most",
+   "One"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "114",
+  "stem": "Jane's parents are always happy to see their grandchildren, but mine ＿＿ less so when I visit them with my kids.",
+  "o": [
+   "is",
+   "are",
+   "do",
+   "does"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "You can't push that door open with only one hand. It's too heavy. You have to use ＿＿!",
+  "o": [
+   "all",
+   "another",
+   "both",
+   "one"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞、代名詞",
+  "tag": "會考",
+  "stem": "Ken is going abroad with a woman he met online, though he doesn't know ＿＿ well.",
+  "o": [
+   "her",
+   "each other",
+   "any",
+   "another"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "The pie at your party ＿＿ good. Where did you buy it?",
+  "o": [
+   "ate",
+   "bit",
+   "made",
+   "tasted"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "The students got ＿＿ when they saw their favorite movie star eating at the next table.",
+  "o": [
+   "excited",
+   "excitedly",
+   "exciting",
+   "excitingly"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "If I finish my homework before eight o'clock, my parents will let me ＿＿ TV for one hour.",
+  "o": [
+   "watch",
+   "watching",
+   "to watch",
+   "have watched"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "There's a subway station near my house. ＿＿ takes me only ten minutes to get to my office.",
+  "o": [
+   "It",
+   "There",
+   "The one",
+   "The station"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "Jenny plays the piano very well. Her mother makes her ＿＿ two hours every day.",
+  "o": [
+   "practice",
+   "practiced",
+   "practicing",
+   "to practice"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "Cindy cried out when she saw a motorcycle ＿＿ into her cat.",
+  "o": [
+   "bump",
+   "bumped",
+   "to bump",
+   "has bumped"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "Mrs. Wilson ＿＿ her son wash the dishes after dinner.",
+  "o": [
+   "had",
+   "told",
+   "wanted",
+   "invited"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "Bruce: When did Roger change his job? Laura: He hasn't changed his job. He still works in the same computer store. Bruce: But I saw him ＿＿ watches on the street corner.",
+  "o": [
+   "sold",
+   "to sell",
+   "have sold",
+   "selling"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "The teachers make us ＿＿ harder by giving us tests.",
+  "o": [
+   "study",
+   "studied",
+   "to study",
+   "studying"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "The little boy jumped up and down happily when he saw a bee ＿＿ into the house.",
+  "o": [
+   "flown",
+   "to fly",
+   "flying",
+   "has flown"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "Studying in a foreign country ＿＿ me a lot of money. That's why I had to sell my apartment.",
+  "o": [
+   "cost",
+   "lost",
+   "made",
+   "spent"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "When I was walking along the river, I saw some fish ＿＿ out of the water.",
+  "o": [
+   "jumped",
+   "to jump",
+   "jumping",
+   "are jumping"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "動詞",
+  "tag": "會考",
+  "stem": "Mike: When did Laura become a taxi driver? Jerry: She is NOT a taxi driver. She's a nurse. Mike: But I saw her ＿＿ a taxi yesterday! Jerry: Oh, maybe it was her younger sister!",
+  "o": [
+   "driving",
+   "drove",
+   "to drive",
+   "have driven"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "The most convenient way to get around this small town is ＿＿ a bike.",
+  "o": [
+   "to ride",
+   "to have ridden",
+   "rides",
+   "rode"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "＿＿ in the daytime is not good for you. You may not sleep well at night and feel tired the next day.",
+  "o": [
+   "Slept",
+   "Sleeps",
+   "Have slept",
+   "Sleeping"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "I usually carry a camera on my trips; taking pictures ＿＿ a good way for me to remember the experience.",
+  "o": [
+   "to be",
+   "is",
+   "being",
+   "are"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "Learning foreign languages ＿＿ me to know more about other countries.",
+  "o": [
+   "helps",
+   "helping",
+   "help",
+   "to help"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "Asking questions ＿＿ Henna learn more and better.",
+  "o": [
+   "help",
+   "helps",
+   "helping",
+   "to help"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "It was important for Kevin ＿＿ his homework quickly because he had to help his parents sell fruit in the night market.",
+  "o": [
+   "finish",
+   "to finish",
+   "finishes",
+   "finished"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "Playing in the water ＿＿ lots of fun on a hot summer day.",
+  "o": [
+   "is",
+   "are",
+   "has",
+   "have"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "Dad always tells me not ＿＿ only for tests. If that's all I'm doing, he says, I will soon lose interest in learning.",
+  "o": [
+   "study",
+   "studying",
+   "studied",
+   "to study"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "Mother makes me ＿＿ my homework every day before I can play video games.",
+  "o": [
+   "finish",
+   "finished",
+   "finishing",
+   "to finish"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "＿＿ the lesson before class gives me a better idea about what the teacher is going to teach.",
+  "o": [
+   "Preview",
+   "Previews",
+   "Previewed",
+   "Previewing"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "John always goes to bed late at night, so ＿＿ early is difficult for him.",
+  "o": [
+   "get up",
+   "got up",
+   "gets up",
+   "getting up"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "不定詞、動名詞、分詞、虛主詞 it",
+  "tag": "會考",
+  "stem": "Watching American movies ＿＿ one of the activities we enjoy most in our English class.",
+  "o": [
+   "is",
+   "are",
+   "to be",
+   "being"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "My sister thinks red hair is ＿＿ fashionable than black hair.",
+  "o": [
+   "very",
+   "much",
+   "more",
+   "the most"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "This restaurant sells the best steak in Taipei; you can't find ＿＿ steak in the city.",
+  "o": [
+   "delicious",
+   "more delicious",
+   "the most delicious",
+   "deliciously"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "The jacket is ＿＿ than the dress or the pants.",
+  "o": [
+   "expensive",
+   "very expensive",
+   "more expensive",
+   "the most expensive"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "Lucy looks ＿＿ in pants than in dress.",
+  "o": [
+   "pretty",
+   "prettily",
+   "prettier",
+   "the prettiest"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "The singer sings beautifully. I cannot think of anyone with a ＿＿ voice.",
+  "o": [
+   "best",
+   "better",
+   "more",
+   "most"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "There are five stories in this book. The one about a shy police officer is the most ＿＿ to me.",
+  "o": [
+   "interest",
+   "interested",
+   "interesting",
+   "interestingly"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "In this five-person game, the one who finds ＿＿ hidden balls will win the last free ticket for the movie A Born Player.",
+  "o": [
+   "many",
+   "some",
+   "the more",
+   "the most"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "When Sean came to Taiwan several years ago, ＿＿ people knew about him. But now he is a famous cook in Taiwan.",
+  "o": [
+   "any",
+   "few",
+   "little",
+   "most"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "Elsa: Did Eric buy any vegetables in the market? Bob: No, he didn't, but he bought ＿＿ fish.",
+  "o": [
+   "no",
+   "any",
+   "some",
+   "both"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "形容詞",
+  "tag": "會考",
+  "stem": "Business at Jane's shop has not been good these days. And the new supermarket across the street only makes things ＿＿.",
+  "o": [
+   "easier",
+   "worse",
+   "more boring",
+   "more convenient"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "＿＿ the map that Ryan had drawn for us, we were able to find this beautiful old church.",
+  "o": [
+   "About",
+   "Beside",
+   "Under",
+   "With"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "The temple sits alone in the mountains at a height of 3,000m ＿＿ sea level.",
+  "o": [
+   "above",
+   "at",
+   "below",
+   "in"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "介系詞",
+  "tag": "110",
+  "stem": "Beverly eats lots of snacks ＿＿ meals. That's why she is often too full to eat anything at mealtimes.",
+  "o": [
+   "after",
+   "between",
+   "during",
+   "from"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "My dog, Lucy, was lying on the sofa ＿＿ the fan on the wall. So when the fan fell, she was hit right on the head.",
+  "o": [
+   "under",
+   "off",
+   "from",
+   "down"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "Lucy and her boyfriend, Daniel, came to Taiwan ＿＿ July 10, 1999.",
+  "o": [
+   "at",
+   "in",
+   "with",
+   "on"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "I write down everything about work in my pink notebook; ＿＿ it, I'd forget the things I should do.",
+  "o": [
+   "before",
+   "except",
+   "outside",
+   "without"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "Everyone in the class enjoys playing chess ＿＿ Bill; he thinks the game is boring.",
+  "o": [
+   "except",
+   "for",
+   "like",
+   "of"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "I love sports and enjoy playing baseball with friends ＿＿ the school team.",
+  "o": [
+   "about",
+   "at",
+   "on",
+   "to"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "Mr. Yang has worked in this factory ＿＿ 1968.",
+  "o": [
+   "before",
+   "for",
+   "in",
+   "since"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "Tina is getting married to a man she has known only ＿＿ a month.",
+  "o": [
+   "for",
+   "in",
+   "on",
+   "since"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "Judy moved to France and has lived there ＿＿ two years. I miss her very much.",
+  "o": [
+   "before",
+   "for",
+   "in",
+   "since"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "介系詞",
+  "tag": "會考",
+  "stem": "Little Eric chose the doll ＿＿ big brown eyes because it was the cutest in the store.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "with"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "介系詞",
+  "tag": "115",
+  "stem": "Our dog Lassie hides under the bed every time the moon comes out. She has been ＿＿ for years, but we don't know why.",
+  "o": [
+   "it",
+   "like this",
+   "like us",
+   "that"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "Bill: Have you ever been to Hong Kong? Ted: Yes, ＿＿. It's really a fun place to go.",
+  "o": [
+   "five days",
+   "for three years",
+   "in one month",
+   "twice already"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "Joe: How often does your brother wash his car? Bob: ＿＿.",
+  "o": [
+   "Since yesterday.",
+   "Two days ago.",
+   "One hour.",
+   "Every day."
+  ],
+  "c": 3
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "Alice: How often do you wash your hair? Betty: ＿＿.",
+  "o": [
+   "One day",
+   "Twice a week",
+   "Since yesterday",
+   "Three days ago"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "Simon is an interesting person. He gets excited ＿＿.",
+  "o": [
+   "easy",
+   "easier",
+   "easily",
+   "easiest"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "George: ＿＿ do you practice playing the piano? Tommy: When my mom is at home, I have to practice EVERY DAY, but she's away on a business this week!",
+  "o": [
+   "How about",
+   "How long",
+   "How much",
+   "How often"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "All the packages are ＿＿ checked at the airport to keep everyone safe.",
+  "o": [
+   "careful",
+   "carefully",
+   "more careful",
+   "the most careful"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "Anyone who reads Loren's business plan will quickly see some serious problems in it, or ＿＿ feel something is not right.",
+  "o": [
+   "at least",
+   "even",
+   "in fact",
+   "still"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "Have you got anything for Joe ＿＿? He'd be happy to get your gift on his birthday.",
+  "o": [
+   "almost",
+   "either",
+   "soon",
+   "yet"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "Allen: George looks strong. Has he ever been sick? Doris: He's a superman! He ＿＿ goes to the doctor.",
+  "o": [
+   "already",
+   "even",
+   "often",
+   "seldom"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "Amy: Would you like some coffee? Bill: No, thanks. I ＿＿ drink coffee. Coffee hurts my stomach.",
+  "o": [
+   "almost",
+   "already",
+   "seldom",
+   "still"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "My sister does not like the jacket, and I don't, ＿＿.",
+  "o": [
+   "either",
+   "so",
+   "too",
+   "yet"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "副詞",
+  "tag": "會考",
+  "stem": "I sent Lucy two e-mails last week, but she has not answered me ＿＿.",
+  "o": [
+   "already",
+   "also",
+   "either",
+   "yet"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Ms. Lee: ＿＿ did you get this beautiful card? Mr. Wang: One of my students made it for me. She sends me a card every year.",
+  "o": [
+   "Who",
+   "Where",
+   "When",
+   "What"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Nancy: Did the teacher tell us ＿＿ to get to the station? Susan: Yes. She said we should meet there at ten.",
+  "o": [
+   "how",
+   "what",
+   "when",
+   "where"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Alice: Do you know ＿＿ Grandma is going to visit us? Willy: It's next week. She told me on the phone. And we'll take her to the national park.",
+  "o": [
+   "where",
+   "when",
+   "whether",
+   "why"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Carson: Bye, girls. See you tomorrow, Phoebe. Shirley: ＿＿ did Carson say he would see you tomorrow? Phoebe: We're going out for a picnic. Do you want to come?",
+  "o": [
+   "What",
+   "When",
+   "Where",
+   "Why"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Lucy: ＿＿ is Ted doing in the kitchen? Ryan: He's cooking dinner for us.",
+  "o": [
+   "What",
+   "Where",
+   "Who",
+   "Why"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Bob: When is Mr. Wang going to Japan? Tim: On ＿＿.",
+  "o": [
+   "June",
+   "June fourth",
+   "the year 2010",
+   "June, 2010"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Daisy: I went to Taitung to visit my uncle there. Grace: Really? ＿＿ were you there? Daisy: For two weeks.",
+  "o": [
+   "How long",
+   "How often",
+   "How soon",
+   "What time"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Carl: ＿＿? Tina: It's three thirty. Why? You look worried. Carl: I have a math test at four o'clock.",
+  "o": [
+   "How much money do you have",
+   "What day is today",
+   "When does your school begin",
+   "What time is it"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Kevin: ＿＿ sweater looks better on me, the red one or the blue one? Betty: The red one, I think.",
+  "o": [
+   "Which",
+   "How",
+   "Where",
+   "What"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Robert: Where are the boys playing? Barbie: ＿＿",
+  "o": [
+   "After school.",
+   "Under the tree.",
+   "On Sunday.",
+   "To the park."
+  ],
+  "c": 1
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Sarah: ＿＿ does your little sister get up? Willy: About six.",
+  "o": [
+   "How often",
+   "How old",
+   "What day",
+   "What time"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Susan: Do you know ＿＿ you have talked on the phone? Aren't you thirsty? Walter: Oh, come on! I've only talked for thirty minutes!",
+  "o": [
+   "how old",
+   "how often",
+   "how many",
+   "how long"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Kathy: ＿＿ your French class, Jerry? Jerry: I couldn't understand a word the first month, but it's getting better now.",
+  "o": [
+   "How's",
+   "What's",
+   "When is",
+   "Which is"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Mr. Wang: ＿＿ are the children? Ms. Chen: They're having fun in the playground.",
+  "o": [
+   "Who",
+   "What",
+   "When",
+   "Where"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Mrs. Wang: ＿＿ are your children? Mrs. Lin: Ted is five. Peter is eight.",
+  "o": [
+   "How",
+   "How old",
+   "How long",
+   "How much"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Emma: ＿＿ umbrella is it? Sherry: It's Ann's. She forgot to take it home.",
+  "o": [
+   "What",
+   "Where",
+   "Which",
+   "Whose"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Anita: I saw Nora in the teacher's office this morning. Do you know ＿＿ she was there? Brian: She cheated on tests.",
+  "o": [
+   "how",
+   "if",
+   "when",
+   "why"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Ken: ＿＿ is a boat ticket for children? Paul: How old is your child? It's free for kids under three years old.",
+  "o": [
+   "How long",
+   "How much",
+   "How often",
+   "How soon"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Lisa is new here, so she doesn't know ＿＿ the restaurant is.",
+  "o": [
+   "that",
+   "where",
+   "whether",
+   "which"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Son: Mom, ＿＿ are my glasses? Mom: Aren't they on the table in the living room?",
+  "o": [
+   "what",
+   "when",
+   "where",
+   "how"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Jill: Have you decided ＿＿ you will celebrate your 30^(th) birthday? Sue: Yeah, I'm going to have a big barbecue party.",
+  "o": [
+   "how",
+   "where",
+   "what",
+   "when"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "Wh- 疑問詞",
+  "tag": "會考",
+  "stem": "Teacher: Does anyone know ＿＿ the famous writer was born? Mei-ling: I know! In Taitung, right? Teacher: You got it!",
+  "o": [
+   "how",
+   "when",
+   "where",
+   "whether"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞子句、間接問句",
+  "tag": "會考",
+  "stem": "Willy found ＿＿ the novel he bought last week was under his bed.",
+  "o": [
+   "that",
+   "where",
+   "whether",
+   "which"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞子句、間接問句",
+  "tag": "會考",
+  "stem": "Jacky would like to bring that poor dog back home, but he isn't sure ＿＿ his mother likes dogs.",
+  "o": [
+   "how",
+   "what",
+   "whether",
+   "which"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "名詞子句、間接問句",
+  "tag": "會考",
+  "stem": "A- wei: This typhoon is so terrible! A- fen: Yes, I'm not sure ＿＿ we can still go fishing tomorrow.",
+  "o": [
+   "who",
+   "what",
+   "which",
+   "whether"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞子句、間接問句",
+  "tag": "會考",
+  "stem": "Alice learned from the TV news ＿＿ Nora Jones was coming to Taiwan the next day.",
+  "o": [
+   "that",
+   "where",
+   "which",
+   "whether"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞子句、間接問句",
+  "tag": "會考",
+  "stem": "My father told me last night ＿＿ we're going to the Food Festival this weekend. My brother and I felt very excited.",
+  "o": [
+   "whether",
+   "where",
+   "what",
+   "that"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "名詞子句、間接問句",
+  "tag": "會考",
+  "stem": "I was surprised to know from the newspaper yesterday ＿＿ flowers do not always smell sweet; some can smell like dead fish.",
+  "o": [
+   "that",
+   "when",
+   "where",
+   "which"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "名詞子句、間接問句",
+  "tag": "會考",
+  "stem": "Alan works hard in his new job, and he wants to know ＿＿ his boss feels about him.",
+  "o": [
+   "how",
+   "that",
+   "whether",
+   "why"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "I need someone ＿＿ his work to take out the garbage for me.",
+  "o": [
+   "finish",
+   "finished",
+   "has finished",
+   "who has finished"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "The movie is about a true story ＿＿ happened in Korea in 1945.",
+  "o": [
+   "it",
+   "that",
+   "what",
+   "when"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "\"Are you dating anyone special now?\" is a question that popular movie stars ＿＿ in an interview.",
+  "o": [
+   "to be often asked",
+   "are often asked",
+   "being often asked",
+   "who are often asked"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "Eva: What's your ideal mate like? Ada: Well, I want a husband who ＿＿ well. I enjoy eating, but I hate kitchens.",
+  "o": [
+   "cook",
+   "cooks",
+   "cooking",
+   "to cook"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "I like to read comic books ＿＿ me laugh.",
+  "o": [
+   "made",
+   "to have made",
+   "that make",
+   "which makes"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "Do you remember the girl ＿＿ looked worried at the train station yesterday?",
+  "o": [
+   "who",
+   "where",
+   "which",
+   "what"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "The boys ＿＿ are coming to my office tomorrow were my students five years ago.",
+  "o": [
+   "who",
+   "they",
+   "those",
+   "whose"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "會考",
+  "stem": "At dinner time, I often enjoy telling Mom everything ＿＿ at school.",
+  "o": [
+   "happened",
+   "was happening",
+   "that happened",
+   "which happening"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "關係代名詞",
+  "tag": "115",
+  "stem": "I thought the girl ＿＿ was Kate, but it was her sister, Candy. They sounded almost the same.",
+  "o": [
+   "answered the phone",
+   "she answered the phone",
+   "who answered the phone",
+   "and answered the phone"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "John: Will you be at Linda's party this Sunday? I'd like you to meet my girlfriend. Tony: Sure, if Linda ＿＿ me. But I haven't got any call yet.",
+  "o": [
+   "will invite",
+   "had invited",
+   "has invited",
+   "invites"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "The famous writer likes to write at this coffee shop. He comes in the early morning and stays here writing ＿＿ it is closed.",
+  "o": [
+   "after",
+   "because",
+   "until",
+   "when"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "I can't find my history book, ＿＿ I know it's somewhere in the living room.",
+  "o": [
+   "because",
+   "but",
+   "since",
+   "until"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Mr. Hu speaks good English ＿＿ he lived in the U.S. for many years.",
+  "o": [
+   "because",
+   "but",
+   "so",
+   "whether"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "＿＿ going shopping, Dad asked me if Mom would eat at home tonight. He wanted to know what he should buy for the dinner.",
+  "o": [
+   "Without",
+   "Until",
+   "By",
+   "Before"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "連接詞",
+  "tag": "104",
+  "stem": "Tonight I'll stay at an office until I ＿＿ the work.",
+  "o": [
+   "finish",
+   "am finishing",
+   "finished",
+   "will finish"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "If the weather is fine this weekend, my family ＿＿ to the beach for two days.",
+  "o": [
+   "go",
+   "went",
+   "have gone",
+   "will go"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Josh has planned to make a trip to New York and ＿＿ some of his friends there.",
+  "o": [
+   "visit",
+   "visits",
+   "visiting",
+   "visited"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "If Frank ＿＿ to the office tonight, give this package to him.",
+  "o": [
+   "came",
+   "comes",
+   "has come",
+   "will come"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Enya got up early this morning ＿＿ she did not want to be late for her trip.",
+  "o": [
+   "if",
+   "but",
+   "though",
+   "because"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "A-hong can speak two foreign languages, ＿＿ his brothers can't.",
+  "o": [
+   "but",
+   "or",
+   "so",
+   "then"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Elsa hates going shopping, ＿＿ she went last night when her grandpa asked her to buy some medicine for him.",
+  "o": [
+   "because",
+   "but",
+   "if",
+   "so"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Jane: I heard you went to Yangmingshan last spring vacation. Dick: We not only visited the park ＿＿ took a hot-spring bath. It was a great trip.",
+  "o": [
+   "by the way",
+   "but also",
+   "after",
+   "and"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Linda: Jenny, will you still be here this afternoon? Jenny: Yeah, I think I'll stay ＿＿ five. Then I'll leave for dinner.",
+  "o": [
+   "at",
+   "for",
+   "since",
+   "until"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "John felt much better ＿＿ he took the medicine the doctor gave him.",
+  "o": [
+   "if",
+   "so",
+   "than",
+   "after"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Mr. Green was very angry with his daughter ＿＿ she always put her dirty socks on the dinning table.",
+  "o": [
+   "although",
+   "because",
+   "but",
+   "until"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "I've wanted to read The Diary of a Young Girl for months, ＿＿ today I finally borrowed the book from the library.",
+  "o": [
+   "and",
+   "since",
+   "so",
+   "until"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "My grandmother believes that young children in big cities get sick easily ＿＿ the air is dirty.",
+  "o": [
+   "because",
+   "before",
+   "but",
+   "whether"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Dad: Are you going out? It's really late now. Mitch: I know, but it's the last day to buy tickets to the World Cup games, ＿＿ I must go.",
+  "o": [
+   "if",
+   "or",
+   "so",
+   "though"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "＿＿ Annie knows fast food is not good for her health, she still eats it.",
+  "o": [
+   "Although",
+   "Because",
+   "If",
+   "When"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Da-fa is cleaning the house ＿＿ some of his friends are coming for dinner.",
+  "o": [
+   "because",
+   "but",
+   "if",
+   "so"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "It was an exciting moment for Mr. and Mrs. Wang ＿＿ they learned that they were going to have a baby.",
+  "o": [
+   "what",
+   "when",
+   "whether",
+   "why"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "It was very hot when we got to Kenting National Park, ＿＿ we still had a good time there.",
+  "o": [
+   "or",
+   "so",
+   "but",
+   "because"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Sue is very sick and has to stop working for several weeks. But ＿＿ she feels better, she will get back to work.",
+  "o": [
+   "so far",
+   "since then",
+   "because",
+   "as soon as"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "＿＿ Joe looks strong, in fact he gets sick easily.",
+  "o": [
+   "Because",
+   "If",
+   "Though",
+   "When"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "If we play some interesting games in class, there ＿＿ more fun in learning English.",
+  "o": [
+   "are",
+   "has",
+   "will be",
+   "will have"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "連接詞",
+  "tag": "會考",
+  "stem": "Do you remember the CD I was looking for for months? I ＿＿ found it in a small shop. Look, here it is!",
+  "o": [
+   "almost",
+   "even",
+   "finally",
+   "still"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "連接詞",
+  "tag": "113",
+  "stem": "John will stay with his sister until he ＿＿ an apartment.",
+  "o": [
+   "will find",
+   "would find",
+   "finds",
+   "found"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Lora likes to eat bananas that are already a little brown on the outside, and so ＿＿ I.",
+  "o": [
+   "am",
+   "do",
+   "have",
+   "will"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "There ＿＿ more than twenty clubs in our school. Which one would you like to join?",
+  "o": [
+   "has",
+   "have",
+   "is",
+   "are"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Jenny: How many countries ＿＿ in Europe? Betty: I'm not sure.",
+  "o": [
+   "is it",
+   "is there",
+   "are they",
+   "are there"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Oscar: I'm going to the museum. Bus Number 286 goes there, ＿＿? David: Yes, but you can take a Number 287, too.",
+  "o": [
+   "does it",
+   "doesn't it",
+   "is it",
+   "isn't it"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Rose: It's time to go to bed. You have to get up early tomorrow, ＿＿? Nina: Yes, my class is going hiking tomorrow.",
+  "o": [
+   "can't you",
+   "don't you",
+   "aren't you",
+   "haven't you"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Playing video games is fun, ＿＿?",
+  "o": [
+   "do they",
+   "aren't they",
+   "does it",
+   "isn't it"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Judy: The ball game will be on TV tomorrow at six in the morning. Lucy: ＿＿ up early and you won't miss it.",
+  "o": [
+   "Get",
+   "To get",
+   "Getting",
+   "Gets"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Somewhere along the road, ＿＿ a shop which sells things from foreign countries.",
+  "o": [
+   "that is",
+   "it is",
+   "it has",
+   "there is"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Little Jenny was not sure if the strange old man was still following her, but she was just ＿＿.",
+  "o": [
+   "too angry to talk",
+   "too difficult to be with",
+   "too tired to follow",
+   "too scared to look back"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Wendy: Do you know where the library is? Simon: Just ＿＿ going for two more blocks and you'll see it.",
+  "o": [
+   "keep",
+   "to keep",
+   "keeping",
+   "keeps"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "My husband ＿＿ send me flowers every week before we got married. But now he never does.",
+  "o": [
+   "should",
+   "used to",
+   "was going to",
+   "was afraid to"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "＿＿ carefully before you buy a new house.",
+  "o": [
+   "Thinking",
+   "To think",
+   "Thinks",
+   "Think"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "A-ming: Dad, can I go dancing tomorrow? Mr. Wu: ＿＿ your homework and we'll talk about it.",
+  "o": [
+   "Finishes",
+   "Finishing",
+   "To finish",
+   "Finish"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "106",
+  "stem": "＿＿ a map with you when you go to a place for the first time.",
+  "o": [
+   "Have taken",
+   "Take",
+   "Taking",
+   "To take"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Paul: What did you find under his desk? Tom: Oh. ＿＿ all kinds of things: a basketball, pencils, a hat, and fries!",
+  "o": [
+   "there were",
+   "it was",
+   "it had",
+   "there was"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Grace: How many people ＿＿ in the office when the fire happened? Harry: Five. Luckily, nobody got hurt.",
+  "o": [
+   "did they",
+   "had they",
+   "were there",
+   "would there be"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "The tall man over there is our new English teacher, ＿＿?",
+  "o": [
+   "is he",
+   "is there",
+   "isn't he",
+   "isn't there"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Robert: Charles wanted to borrow $1,000 from me yesterday. Mandy: You didn't lend him the oney, ＿＿?",
+  "o": [
+   "would you",
+   "wouldn't you",
+   "did you",
+   "didn't you"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "＿＿ will be a welcome party next week for the new students. Will you come with me?",
+  "o": [
+   "It",
+   "There",
+   "They",
+   "We"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Lucy: Do you think Sally and Martin should get married? Rose: Why not? They love each other, ＿＿?",
+  "o": [
+   "will they",
+   "won't they",
+   "do they",
+   "don't they"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "When I entered the house for the first time, I found ＿＿ was a big round table in the living room.",
+  "o": [
+   "it",
+   "that",
+   "there",
+   "this"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Alice really likes having noodles for breakfast, ＿＿?",
+  "o": [
+   "doesn't she",
+   "is she",
+   "hasn't she",
+   "did she"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "(In the teachers' office) Miss Huang: Sue, ＿＿ students in the classroom? Miss Cheng: I don't think so. School's over. Miss Huang: But I hear people talking over there.",
+  "o": [
+   "are they",
+   "do they",
+   "is there",
+   "are there"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Now we have to take a taxi home because ＿＿ are no buses after eleven o'clock.",
+  "o": [
+   "here",
+   "there",
+   "they",
+   "we"
+  ],
+  "c": 1
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "She's going to Europe, ＿＿ she?",
+  "o": [
+   "doesn't",
+   "hasn't",
+   "isn't",
+   "won't"
+  ],
+  "c": 2
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Grace: How many pencils ＿＿ in your pencil box? Allen: Only one.",
+  "o": [
+   "are there",
+   "are they",
+   "is there",
+   "is it"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "You've studied English for a long time, ＿＿?",
+  "o": [
+   "did you",
+   "didn't you",
+   "have you",
+   "haven't you"
+  ],
+  "c": 3
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "會考",
+  "stem": "Jo won't be happy if you're late for his party tonight, so ＿＿ sure that you arrive on time.",
+  "o": [
+   "make",
+   "makes",
+   "to make",
+   "is making"
+  ],
+  "c": 0
+ },
+ {
+  "topic": "特殊句構（there is、祈使句、附加問句、used to等）",
+  "tag": "115",
+  "stem": "Having three cups of coffee a day can't be bad for our health, ＿＿?",
+  "o": [
+   "can it",
+   "can they",
+   "is it",
+   "are they"
+  ],
+  "c": 0
  }
 ]

@@ -663,5 +663,4380 @@
   "why": "後面說「走路上班」，表示住的地方離辦公室很近，所以用 near（在…附近）。",
   "no": "along 是「沿著」，後面要接道路或河流；between 是「在兩者之間」，要有兩個地點；out of 是「從…出來」，都和「住得近」對不上。",
   "tip": "near＋地點＝在某個地方附近，後面直接接名詞，不用加 to。"
+ },
+ {
+  "tag": "基測",
+  "zh": "珍：奈德已經兩天沒跟我說話了，因為我笑了他的髮色。我該怎麼辦？洛伊絲：你應該去跟他說對不起。他人很好，我相信他會再給你一次機會。",
+  "why": "珍做錯了事，洛伊絲覺得奈德人很好，會原諒她，「再給一次機會」就是 give someone another chance。",
+  "no": "excuse 是「藉口」，headache 是「頭痛」，lesson 是「教訓、課」，放進去都不是原諒別人的意思。",
+  "tip": "give someone another chance＝再給某人一次機會，原諒別人時常用。"
+ },
+ {
+  "tag": "基測",
+  "zh": "鮑伯：房子裡為什麼充滿了煙？莉茲：喔，不！看起來是失火了。希望裡面的人都已經跑出來了。",
+  "why": "莉茲說房子好像著火了，著火時房子裡會充滿的是煙，所以用 smoke。",
+  "no": "joy 是「快樂」，kids 是「小孩」，mice 是「老鼠」，都和失火的情境接不上。",
+  "tip": "先找出關鍵線索字（這題是 fire），再選和它最有關係的字。"
+ },
+ {
+  "tag": "基測",
+  "zh": "傑森：親愛的，晚餐快好了。你餓了嗎？喬伊絲：餓了！我等不及要吃了！",
+  "why": "喬伊絲說等不及要吃，表示晚餐「快準備好了」，用 ready（準備好的）。",
+  "no": "full 是「飽的、滿的」，good 是「好的」，right 是「對的」，都不能表達飯快煮好了。",
+  "tip": "東西或人「準備好了」用 be ready；Dinner is ready. 是「開飯了」的固定說法。"
+ },
+ {
+  "tag": "基測",
+  "zh": "每天晚上七點，垃圾車都會出現在街上，收走人們從家裡拿出來的垃圾。",
+  "why": "垃圾車的工作是把大家拿出來的垃圾「收集」起來，所以用 collect。",
+  "no": "drop 是「丟下、掉落」，hide 是「藏起來」，save 是「保存、拯救」，都不是垃圾車在做的事。",
+  "tip": "collect＝收集、收取，可用在垃圾、郵票、作業等；collect the garbage 是常見搭配。"
+ },
+ {
+  "tag": "基測",
+  "zh": "蓋瑞是我認識的老師中最好的。沒有其他人教得這麼好。",
+  "why": "no one、someone、anyone 這類字後面要表示「其他的」，要用 else 放在後面，no one else＝沒有別人。",
+  "no": "all 是「全部」，another 是「另一個」要接單數名詞，other 是形容詞要放在名詞前面，都不能直接放在 no one 後面。",
+  "tip": "nobody、someone、anything 等不定代名詞後面接 else 表示「其他的」，else 放在它們後面。"
+ },
+ {
+  "tag": "基測",
+  "zh": "諾亞：我吃了太多餅乾，喉嚨好乾。昆恩：那你想喝什麼？諾亞：你買得到的任何飲料都好。現在就去買！",
+  "why": "諾亞很渴，什麼飲料都可以，用 Anything（任何東西）表示不挑。",
+  "no": "Something 是「某樣東西」，語氣不夠「什麼都行」；Nothing 是「什麼都不要」，和他口渴矛盾；Everything 是「全部」，他不可能把所有飲料都喝掉。",
+  "tip": "anything＋肯定句＝「任何一個都可以」，表示不挑剔。"
+ },
+ {
+  "tag": "基測",
+  "zh": "房價正在下跌，所以你可以用比以前低的價錢買到房子。",
+  "why": "後半句說可以用比較低的價錢買房，表示房價在「下跌」，所以用 dropping。",
+  "no": "moving 是「移動」，growing 和 climbing 都是「上升、增加」，和價格變低相反。",
+  "tip": "價格上升用 rise、go up、climb；價格下跌用 drop、fall、go down。"
+ },
+ {
+  "tag": "基測",
+  "zh": "所有的洋裝都很漂亮，但我覺得那件黑色的最適合明天的派對。",
+  "why": "說話者指的是特定的那一件黑色洋裝，又和最高級 the best 一起用，要用定冠詞 the。",
+  "no": "any 是「任何一件」，each 是「每一件」，some 是「一些」，都不能用來指特定的那一件。",
+  "tip": "指「特定的那一個」時用 the，例如 the black one、the red one。"
+ },
+ {
+  "tag": "基測",
+  "zh": "吉娜工作到很晚，擔心自己可能趕不上公車。幸運的是，她一到公車站就看到一班公車開過來。",
+  "why": "她本來擔心趕不上，結果一到就有車來，是運氣好，所以用 Luckily（幸運地）。",
+  "no": "Quickly 是「快速地」，Safely 是「安全地」，Truly 是「真正地」，都不能表達事情意外順利。",
+  "tip": "前後句是「擔心→結果還好」時，常用 Luckily 或 Fortunately 開頭。"
+ },
+ {
+  "tag": "基測",
+  "zh": "比爾購物時從來不帶包包或錢包。每次要付錢時，他都從口袋裡拿出錢。",
+  "why": "沒帶包包也沒帶錢包，錢只能放在身上的「口袋」裡，所以用 pocket。",
+  "no": "blanket 是「毯子」，drawer 是「抽屜」，mailbox 是「信箱」，購物時都不會帶在身上。",
+  "tip": "題目給的「沒帶什麼」是線索，排除後答案就是能隨身帶的東西。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我上公車時找不到座位，因為車上擠滿了人。",
+  "why": "公車上擠滿了人，所以找不到的是「座位」，用 seat。",
+  "no": "driver 是「司機」，sidewalk 是「人行道」，ticket 是「車票」，都和人太多找不到有關係不大。",
+  "tip": "be filled with people（擠滿人）常和找不到 seat 一起出現。"
+ },
+ {
+  "tag": "基測",
+  "zh": "瓊：謝謝你開車送我去車站，你其實不用這樣做的。山姆：但我想這麼做。這是我的榮幸，而且和你聊天很愉快。",
+  "why": "別人道謝時，回答「這是我的榮幸」用 It's my pleasure.",
+  "no": "bus 是「公車」，homework 是「作業」，problem 是「問題」，It's my problem 也不是回應道謝的話。",
+  "tip": "回應 Thank you 的說法：My pleasure.、You're welcome.、No problem.（注意是 No problem，不是 my problem）。"
+ },
+ {
+  "tag": "基測",
+  "zh": "亨利：你不覺得釣魚很無聊嗎？你只是整天坐在水邊等。葛蕾絲：不會啊，我很享受釣魚時安靜的時光。",
+  "why": "亨利說釣魚只是坐著等一整天，他覺得釣魚「很無聊」，用 boring。",
+  "no": "cheap 是「便宜的」，easy 是「簡單的」，lazy 是「懶惰的」，lazy 用來形容人，不形容活動。",
+  "tip": "讓人覺得無聊的事物用 boring；人覺得無聊用 bored。"
+ },
+ {
+  "tag": "基測",
+  "zh": "喬最不喜歡夏天，因為在夏天的炎熱中她睡得很不好。",
+  "why": "夏天熱到她睡不著，表示她「最不喜歡」夏天，用 like…the least。",
+  "no": "last 是「最後的」，first 是「第一的」，best 會變成最喜歡，和睡不好矛盾。",
+  "tip": "like…the best＝最喜歡；like…the least＝最不喜歡，句子裡沒有 not 也能表達否定。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我女兒現在長高很多了。她去年穿的褲子對她來說已經太短了。",
+  "why": "褲子變短，是因為人「長高了」，人的身高用 tall 的比較級 taller。",
+  "no": "higher 用在物體或位置的高度，不形容人長高；longer 是「比較長」，不形容人；older 是「年紀比較大」，和褲子變短沒有直接關係。",
+  "tip": "人的身高用 tall／short；建築物、山、位置的高度才用 high。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我家有一個大浴缸。我常常裝滿熱水，好好泡個澡。",
+  "why": "可以裝熱水並泡澡的是「浴缸」，用 tub。",
+  "no": "bathroom 是「浴室」，不能把整間浴室裝滿水；pond 是「池塘」，家裡通常沒有，也不用熱水；washing machine 是「洗衣機」，不能泡澡。",
+  "tip": "fill A with B＝用 B 把 A 裝滿；能被裝滿的通常是容器。"
+ },
+ {
+  "tag": "基測",
+  "zh": "戲院附近沒有停車位，所以我們搭公車去吧。",
+  "why": "因為不方便停車才改搭公車，所以是沒有 parking space（停車位）。",
+  "no": "bright light 是「明亮的燈光」，great food 是「美食」，fresh air 是「新鮮空氣」，這些有沒有都和要不要搭公車無關。",
+  "tip": "「所以搭公車」是結果，往前找原因：通常是沒有停車位或開車不方便。"
+ },
+ {
+  "tag": "基測",
+  "zh": "每次爺爺忘了把手機放在家裡哪裡，他總是用我的手機打他自己的號碼來找到它。",
+  "why": "打自己的號碼讓手機響，是為了「找到」手機，用 find。",
+  "no": "count 是「數」，notice 是「注意到」，pick 單獨用是「挑選」，都不是打電話的目的。",
+  "tip": "to＋原形動詞可以表示目的：用 A 來做 B。"
+ },
+ {
+  "tag": "基測",
+  "zh": "那些男孩製造的噪音讓我頭痛。你可以想想辦法嗎？",
+  "why": "噪音讓人「頭痛」，give someone a headache 是固定說法，題目的 a(n) 也要接 headache。",
+  "no": "break 是「休息」，excuse 是「藉口」，hand 是「手、幫忙」，放進去都不合噪音的情境。",
+  "tip": "give someone a headache＝讓某人頭痛，也可以比喻某件事很令人煩。"
+ },
+ {
+  "tag": "基測",
+  "zh": "如果你想喝湖裡的水，先把它煮沸，不然你可能會生病。",
+  "why": "湖水要先「煮沸」才能安全喝，用 boil。",
+  "no": "burn 是「燒、燒焦」，carry 是「攜帶」，cook 是煮食物，煮水一般不說 cook。",
+  "tip": "把水煮開用 boil；煮菜做飯用 cook。"
+ },
+ {
+  "tag": "基測",
+  "zh": "德瑞克：喔，我錯過了電視上的球賽。法蘭克：你可以在網路上看。德瑞克：但是我沒有電腦。",
+  "why": "德瑞克回說沒有電腦，表示法蘭克建議的是在「網路」上看，用 Internet。",
+  "no": "blackboard 是「黑板」，playground 是「操場」，tape 是「錄影帶、膠帶」，都和電腦無關。",
+  "tip": "on the Internet＝在網路上；Internet 第一個字母常大寫。"
+ },
+ {
+  "tag": "基測",
+  "zh": "除了她剛從美國回來之外，我們對新老闆一無所知。我們希望能多了解她一點。",
+  "why": "後面說希望多了解她，表示現在幾乎「什麼都不知道」，用 nothing，也和 except 搭配。",
+  "no": "everything 會變成全都知道，就不用再了解；other things 和 something 與後面「希望更了解她」和 except 的語氣都接不順。",
+  "tip": "know nothing about…except…＝除了……之外，對……一無所知。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我家附近有兩家超市。轉角那家賣麵包，但另一家沒有。",
+  "why": "兩者之中，一個用 the one，另一個用 the other。",
+  "no": "another 用在三個以上的「再一個」；that 指那個，無法表示「兩者中的另一個」；the next 是「下一個」，也不對。",
+  "tip": "兩個東西：one…the other；三個以上：one…another…。"
+ },
+ {
+  "tag": "基測",
+  "zh": "凱倫九歲開始收集玩具車。從那時候起，她在這個嗜好上花了很多時間和金錢。",
+  "why": "收集玩具車是一種「嗜好」，用 hobby。",
+  "no": "example 是「例子」，festival 是「節日」，package 是「包裹」，都不能指收集玩具車這件事。",
+  "tip": "this＋名詞常用來代替前面提過的事，回頭看前句就知道要選哪個名詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "辛蒂：你要一些麵包嗎？艾倫：我需要的不只那些，我好餓！",
+  "why": "要很多食物才夠，表示他非常「餓」，用 hungry。",
+  "no": "heavy 是「重的」，lucky 是「幸運的」，surprised 是「驚訝的」，都不是想吃更多的原因。",
+  "tip": "I need more than that.＝那些不夠，前後要找出原因。"
+ },
+ {
+  "tag": "基測",
+  "zh": "對我來說，搭公車上班很方便。我的辦公室離公車站很近。",
+  "why": "辦公室就在公車站附近，搭公車上班很「方便」，用 convenient。",
+  "no": "dangerous 是「危險的」，difficult 是「困難的」，special 是「特別的」，都和離公車站近接不上。",
+  "tip": "It is＋形容詞＋for 人＋to 動詞：對某人來說做某事是……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這種動物在日常生活中很少被看到，因為牠住在海面下四千公尺，很難找到。",
+  "why": "住在很深的海裡又很難找，所以「很少」被看到，用 seldom。",
+  "no": "commonly 是「常見地」，possibly 是「可能地」，still 是「仍然」，都和很難找到矛盾。",
+  "tip": "seldom 本身就有否定的意思，等於 not often。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這條路上大部分的紅綠燈在颱風期間被吹倒了。所以過馬路時一定要確定沒有車子過來。",
+  "why": "過馬路要自己看車，是因為「紅綠燈」壞了，用 traffic lights。",
+  "no": "bus stops 是「公車站」，motorcycles 是「機車」，public phones 是「公用電話」，倒了都不會影響過馬路的安全。",
+  "tip": "從後一句的提醒推回前一句發生了什麼事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "烏龜是我妹妹最害怕的動物。她連看到烏龜的圖片都會哭著跑開。",
+  "why": "看到圖片就哭著逃跑，表示她很「怕」烏龜，be afraid of 是固定搭配。",
+  "no": "sure of 是「確定」，shy 是「害羞」，proud of 是「以…為榮」，都和哭著跑開不符。",
+  "tip": "be afraid of＝害怕；be proud of＝以…為榮；兩個都接 of。"
+ },
+ {
+  "tag": "基測",
+  "zh": "艾莉絲感冒時不吃藥。她相信身體能自己對抗感冒。",
+  "why": "不吃藥是因為相信身體能「對抗」病毒，用 fight。",
+  "no": "catch a cold 是「得到感冒」，和不吃藥的理由相反；hunt 是「打獵」，pass 是「通過、傳遞」，都不是身體對付感冒。",
+  "tip": "catch a cold＝感冒；fight a cold＝對抗感冒，動詞不同意思差很多。"
+ },
+ {
+  "tag": "基測",
+  "zh": "瓊：哪一件我穿比較好看？黑襯衫還是紅襯衫？貝蒂：兩件都很好看，但你穿黑色看起來比較瘦。",
+  "why": "稱讚兩件衣服都「很棒」用 great。",
+  "no": "convenient 是「方便的」，easy 是「簡單的」，welcome 是「受歡迎的、不客氣」，都不能稱讚衣服好看。",
+  "tip": "稱讚衣服可說 It looks great on you. 或 Both are great."
+ },
+ {
+  "tag": "基測",
+  "zh": "瑞絲喜歡開著音樂睡覺，所以她通常在睡前打開收音機。",
+  "why": "想聽音樂，要打開的是「收音機」，用 radio。",
+  "no": "coffee machine 是「咖啡機」，lamp 是「檯燈」，washing machine 是「洗衣機」，都不會放音樂。",
+  "tip": "turn on＝打開（電器）；turn off＝關掉。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我正要過馬路時紅綠燈變紅燈了。但我沒有停下來，差點被一台機車撞到。",
+  "why": "紅燈要停，他沒「停下來」才差點被撞，用 stop。",
+  "no": "fall 是「跌倒」，hide 是「躲藏」，turn 是「轉彎」，都和紅燈要做的事不符。",
+  "tip": "紅燈 stop、綠燈 go；句中的 But 表示做了相反的事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我原本計畫今天搭飛機去香港。但我到機場時，發現機場因為大雨關閉了。",
+  "why": "要搭飛機，要去的是「機場」，用 airport。",
+  "no": "bridge 是「橋」，bus stop 是「公車站」，train station 是「火車站」，都不是搭飛機的地方。",
+  "tip": "fly to＋地方＝搭飛機去某地，線索指向 airport。"
+ },
+ {
+  "tag": "基測",
+  "zh": "（電話中）史黛西：你在哪？我在戲院這裡看不到你。葛瑞格：我快到了。我只差一個街區。",
+  "why": "還差一個街區，回答「我來了、快到了」用 I'm coming。",
+  "no": "Nice talking to you 是道別時說的話；Hurry up 是叫對方快一點，但遲到的是自己；Hope to see you soon 是期待以後見面，不是快到了。",
+  "tip": "I'm coming.＝我馬上到，用進行式表示即將發生。"
+ },
+ {
+  "tag": "基測",
+  "zh": "艾倫：要不要吃吃看喬叔叔的南瓜派？我聽說很好吃。潔米：不用了，謝謝。我覺得除了我媽，沒有人會做好吃的派。",
+  "why": "nobody except my mom＝除了我媽以外沒有人，用 except。",
+  "no": "with 是「和」，than 要接在比較級後面，for 是「為了」，都不能表達「除了」。",
+  "tip": "nobody／everyone＋except＋人＝除了某人以外沒有人／每個人。"
+ },
+ {
+  "tag": "基測",
+  "zh": "雖然那個有錢的女人什麼都有，她仍然對生活感到厭倦，想嘗試一些新東西。",
+  "why": "什麼都有卻想試新東西，表示她覺得生活「無聊」，人覺得無聊用 bored。",
+  "no": "easy 是「簡單的」，lazy 是「懶惰的」，strong 是「強壯的」，都不會讓人想嘗試新事物。",
+  "tip": "Although 前後意思相反：擁有一切，卻感到 bored。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我喜歡去游泳。那是我最喜歡的運動。",
+  "why": "游泳是一種「運動」，用 sport。",
+  "no": "group 是「團體」，excuse 是「藉口」，dream 是「夢想」，都不能直接說游泳是這些東西。",
+  "tip": "代名詞 It 指前面的 swimming，選能形容它的名詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "老闆一個小時前從機場打電話來，所以我猜他快到辦公室了。",
+  "why": "「一段時間＋ago」表示從現在往回算的過去，用 an hour ago。",
+  "no": "after 和 before 後面要接時間點或事件；later 是「之後」，用在過去句子裡講不通，因為他還沒到。",
+  "tip": "時間長度＋ago＝多久以前，搭配過去式。"
+ },
+ {
+  "tag": "基測",
+  "zh": "約翰：溫蒂怎麼了？珍：她膝蓋痛。她今天下午被機車撞了。約翰：喔，真慘！",
+  "why": "膝蓋痛是因為被機車「撞到」，被動語態 was hit。",
+  "no": "caught 是「被抓到」，killed 是「被撞死」但她還活著，saved 是「被救」，都不合膝蓋痛的情境。",
+  "tip": "be hit by a car／motorcycle＝被車撞到。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這水太燙了不能喝。我們放一些冰塊進去吧。",
+  "why": "水太燙，放「冰塊」可以讓它變涼，用 ice。",
+  "no": "oil 是「油」，salt 是「鹽」，sugar 是「糖」，放進去都不會讓水變涼。",
+  "tip": "too＋形容詞＋to＋動詞＝太……而不能……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "約瑟夫在油漆牆壁時電話響了。他很快放下刷子，跑去接電話。",
+  "why": "要接電話得先把刷子「放下」，用 put down。",
+  "no": "gave up 是「放棄」，handed in 是「繳交」，took away 是「拿走」，都不是放下手上東西的意思。",
+  "tip": "put down＝放下；pick up＝拿起；兩個片語意思相反。"
+ },
+ {
+  "tag": "基測",
+  "zh": "在這條大河上建一座橋是非常困難的工作。大部分的人不相信能完成。",
+  "why": "大家都不相信能做到，表示工作很「困難」，用 difficult。",
+  "no": "common 是「常見的」，helpful 是「有幫助的」，popular 是「受歡迎的」，都和不相信能完成不符。",
+  "tip": "後一句的 not believe it can be done 是判斷形容詞的線索。"
+ },
+ {
+  "tag": "基測",
+  "zh": "淑芬生病了，一天要吃三次藥。",
+  "why": "「吃藥」英文用 take medicine，不用 eat。",
+  "no": "collect 是「收集」，eat 是吃食物，不用在藥上；taste 是「嚐味道」，都不是吃藥。",
+  "tip": "吃藥＝take medicine；一天三次＝three times a day。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我去年夏天在英國唸書時，很想念中國菜，所以我常去中國餐廳。",
+  "why": "因為很想吃所以常去中國餐廳，表示他「想念」中國菜，用 missed。",
+  "no": "cooked 是「煮」，learned 是「學」，avoided 是「避開」，都和常去中國餐廳的原因接不上。",
+  "tip": "miss 除了「錯過」，也有「想念」的意思。"
+ },
+ {
+  "tag": "基測",
+  "zh": "布萊恩：你通常怎麼回花蓮？彼得：搭飛機。一天有很多班。",
+  "why": "flights 是「班機」，所以交通工具是飛機，by plane。",
+  "no": "bus、car、train 都沒有 flights。",
+  "tip": "by＋交通工具（不加 a 或 the）＝搭乘某種交通工具。"
+ },
+ {
+  "tag": "基測",
+  "zh": "瑪莎以為朋友們會做些特別的事來慶祝她的生日，但他們只給了她一張生日卡片。",
+  "why": "but 後面說只給了卡片，前面原本期待的是「特別的」事，用 special。",
+  "no": "correct 是「正確的」，honest 是「誠實的」，quick 是「快速的」，都不是對生日慶祝的期待。",
+  "tip": "something＋形容詞，形容詞要放在後面，例如 something special。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我喜歡去那家百貨公司購物，因為那裡的店員很有禮貌又親切。",
+  "why": "百貨公司裡服務客人的是「店員」，用 clerks。",
+  "no": "doctors 是「醫生」，fans 是「粉絲」，passengers 是「乘客」，都不在百貨公司裡服務。",
+  "tip": "依地點想人物：百貨公司 clerk、醫院 doctor、公車 passenger。"
+ },
+ {
+  "tag": "基測",
+  "zh": "住在山上的生活比住在大城市的生活安靜。",
+  "why": "主詞是 Life（單數不可數名詞），動詞用 is。",
+  "no": "are 用在複數主詞；to be 和 being 不是句子的主要動詞，句子會缺動詞。",
+  "tip": "主詞後面有介系詞片語（in the mountains）時，動詞要跟最前面的主詞一致。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這間房子的價格太高了。我爸媽沒有足夠的錢買它。",
+  "why": "沒錢買是因為「價格」太高，用 price。",
+  "no": "size 是「大小」，space 是「空間」，wall 是「牆」，都和錢不夠沒有直接關係。",
+  "tip": "價格高低用 high／low，不用 expensive 形容 price。"
+ },
+ {
+  "tag": "基測",
+  "zh": "林先生通常在新年前用燈和花布置他的餐廳。",
+  "why": "用燈和花來「裝飾」餐廳，用 decorates。",
+  "no": "celebrates 是「慶祝」，examines 是「檢查」，notices 是「注意到」，都不能接 with lights and flowers。",
+  "tip": "decorate A with B＝用 B 裝飾 A。"
+ },
+ {
+  "tag": "基測",
+  "zh": "凱莉是我高中的同學之一，但她比我小一歲。",
+  "why": "高中時一起上學的人是「同學」，用 classmates。",
+  "no": "cousins 是「表兄弟姊妹」，vendors 是「小販」，daughters 是「女兒」，都和 in high school 不搭。",
+  "tip": "one of＋複數名詞＝……之一。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這個小鎮的人對陌生人很友善，陌生人遇到麻煩時，他們總是設法幫忙。",
+  "why": "願意幫助陌生人，表示他們很「友善」，be friendly to 是固定搭配。",
+  "no": "careful 是「小心的」，honest 是「誠實的」，successful 是「成功的」，都不能說明為什麼會幫助陌生人。",
+  "tip": "be friendly to 人＝對某人友善。"
+ },
+ {
+  "tag": "基測",
+  "zh": "大城市裡很多人搭捷運上班。每天有數百萬名乘客進出捷運站。",
+  "why": "進出捷運站的人是「乘客」，用 passengers。",
+  "no": "systems 是「系統」，tunnels 是「隧道」，都不會進出車站；waiters 是「服務生」，不是搭捷運的人。",
+  "tip": "搭交通工具的人叫 passenger。"
+ },
+ {
+  "tag": "基測",
+  "zh": "亨利在學校表現很好，對老師總是很有禮貌。他的朋友喜歡他，他的父母以他為榮。",
+  "why": "孩子表現好，父母會「以他為榮」，用 proud of。",
+  "no": "good at 是「擅長」，interesting to 是「對…有趣」，worried about 是「擔心」，都不符合前面講的優點。",
+  "tip": "be proud of＝以…為榮。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我姊姊叫我打掃我們的房間。她不想看到地板上有任何垃圾。",
+  "why": "打掃房間就是不想看到地上有「垃圾」，用 garbage。",
+  "no": "medicine 是「藥」，seat 是「座位」，space 是「空間」，都不是打掃時要清掉的東西。",
+  "tip": "garbage 是不可數名詞，any garbage 不加 s。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我妹妹在所有動物中最喜歡獅子。",
+  "why": "of all the animals 表示在動物裡選，所以是 lions。",
+  "no": "oranges 是「柳橙」，spoons 是「湯匙」，tennis 是「網球」，都不是動物。",
+  "tip": "like…best of all＋範圍＝在某範圍中最喜歡。"
+ },
+ {
+  "tag": "基測",
+  "zh": "你已經在電腦前坐了五個多小時了，該去運動一下放鬆了。",
+  "why": "坐太久需要活動身體，用 get some exercise。",
+  "no": "get up early 是「早起」，show off 是「炫耀」，shut up 是「閉嘴」，都不是坐太久之後該做的事。",
+  "tip": "It's time for 人＋to＋動詞＝某人該做某事了。"
+ },
+ {
+  "tag": "基測",
+  "zh": "珍妮：你喜歡什麼動物？賴瑞：我喜歡猴子和兔子。",
+  "why": "猴子和兔子是動物，所以問句是 What animals。",
+  "no": "festivals 是「節日」，sports 是「運動」，teams 是「隊伍」，都對不上回答的猴子和兔子。",
+  "tip": "先看答句回答了什麼，再回頭決定問句問什麼。"
+ },
+ {
+  "tag": "基測",
+  "zh": "今天早上風很大。我走在街上時帽子被吹走了。",
+  "why": "帽子被吹走，表示風很大，用 windy。",
+  "no": "cloudy 是「多雲的」，dry 是「乾燥的」，warm 是「溫暖的」，都不會把帽子吹走。",
+  "tip": "名詞＋y 變形容詞：wind→windy、cloud→cloudy、rain→rainy。"
+ },
+ {
+  "tag": "基測",
+  "zh": "老先生開心地看著他的孫女。他很久沒見到她了。",
+  "why": "修飾動詞 is looking 要用副詞 happily。",
+  "no": "happy 是形容詞，不能修飾動詞 look at；happier 和 the happiest 是比較級和最高級，句中沒有比較的對象。",
+  "tip": "look＋形容詞＝看起來；look at＋受詞＋副詞＝用某種方式看。"
+ },
+ {
+  "tag": "基測",
+  "zh": "快要下雨時，天空會變暗。",
+  "why": "會「變暗」的是天空，用 sky。",
+  "no": "day 是「白天」，wind 是「風」不會變暗，weather 是「天氣」，天氣會變壞但不說變暗。",
+  "tip": "get＋形容詞＝變得……，例如 get dark、get cold。"
+ },
+ {
+  "tag": "基測",
+  "zh": "正在下雨又很冷。穿上你的外套。",
+  "why": "天冷要穿「外套」，用 jacket。",
+  "no": "watch 是「手錶」，weight 是「重量」，glasses 是「眼鏡」，都不能保暖。",
+  "tip": "put on＋衣物＝穿上；動作是 put on，狀態是 wear。"
+ },
+ {
+  "tag": "基測",
+  "zh": "傑克喜歡炫耀。他總是跟朋友說他有很多漂亮的女朋友。",
+  "why": "到處跟人說自己有很多漂亮女友，就是在「炫耀」，用 show off。",
+  "no": "get off 是「下車」，give up 是「放棄」，shut up 是「閉嘴」，都和後面描述的行為不符。",
+  "tip": "show off＝炫耀、賣弄；後面一句通常會舉出炫耀的內容。"
+ },
+ {
+  "tag": "基測",
+  "zh": "黛博拉在咖啡裡加了一些糖和奶精，讓它喝起來更好。",
+  "why": "make＋受詞＋原形動詞，表示「使…」，所以 make it taste better。",
+  "no": "tasted、tasting、to taste 都不能放在使役動詞 make 的受詞後面。",
+  "tip": "使役動詞 make、let、have＋受詞＋原形動詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我花了很多時間才弄清楚自己將來真正想做什麼。",
+  "why": "句首 It 代替後面的不定詞片語，「事情花了某人時間」用 It takes 人 時間 to…，這裡是現在完成進行的 It's taking。",
+  "no": "paying 是付錢，spending 和 using 的主詞要是人，不能用 It 當主詞說花時間。",
+  "tip": "It takes＋人＋時間＋to＋動詞＝做某事花了某人多少時間；人當主詞才用 spend。"
+ },
+ {
+  "tag": "基測",
+  "zh": "考試很難。我們班只有五個學生及格。",
+  "why": "考試很難，所以只有少數人「通過」考試，用 passed。",
+  "no": "crossed 是「越過」，saved 是「拯救、存」，shared 是「分享」，都不能接 test 表示及格。",
+  "tip": "pass the test＝考試及格；fail the test＝考試不及格。"
+ },
+ {
+  "tag": "基測",
+  "zh": "李小姐：這枝鉛筆多少錢？艾伯特：十五元。李小姐：抱歉，我現在沒有零錢。這裡是一千元。艾伯特：沒關係。",
+  "why": "拿一千元付十五元的鉛筆，表示她沒有「零錢」，用 change。",
+  "no": "bill 是「紙鈔、帳單」，money 是「錢」，她明明有一千元；wallet 是「錢包」，她能拿錢出來表示有錢包。",
+  "tip": "change 當名詞可以是「零錢」或「找的錢」。"
+ },
+ {
+  "tag": "基測",
+  "zh": "安迪很喜歡辦派對，所以他週末常常邀請朋友來家裡。",
+  "why": "喜歡辦派對，所以會「邀請」朋友來家裡，用 invites。",
+  "no": "follows 是「跟隨」，remembers 是「記得」，visits 是「拜訪」，visit 不能接 to his house。",
+  "tip": "invite＋人＋to＋地方／活動＝邀請某人到某處。"
+ },
+ {
+  "tag": "基測",
+  "zh": "哈利：明天是媽媽的生日，我們買些花給她吧。辛蒂：好主意。我知道她最喜歡玫瑰。",
+  "why": "要買的是花，所以她最喜歡的是 roses（玫瑰）。",
+  "no": "chocolates 是「巧克力」，dresses 是「洋裝」，rings 是「戒指」，都不是花。",
+  "tip": "答案要和前面提到的類別（flowers）一致。"
+ },
+ {
+  "tag": "基測",
+  "zh": "泰德：安迪為什麼沒寫作業？喬：他說他昨晚把作業本弄丟了。泰德：你相信他嗎？我覺得那只是個藉口。",
+  "why": "不相信他的說法，認為只是「藉口」，用 excuse。",
+  "no": "interest 是「興趣」，program 是「節目」，question 是「問題」，都不是用來形容不可信的理由。",
+  "tip": "excuse＝藉口；Do you believe him? 是判斷的線索。"
+ },
+ {
+  "tag": "基測",
+  "zh": "數學對我來說很難。我考試從來沒有拿過好成績。",
+  "why": "從來沒考好，表示數學對他來說「很難」，用 difficult。",
+  "no": "afraid 用來形容人害怕，不能說 Math is afraid；interesting 是「有趣的」，comfortable 是「舒服的」，都和考不好不符。",
+  "tip": "事物＋is＋形容詞＋for 人：表示某事物對某人來說如何。"
+ },
+ {
+  "tag": "基測",
+  "zh": "茱蒂：我好渴，我們可以買點喝的嗎？泰瑞：當然。離這裡一條街就有一家超市，我們去那裡買果汁吧。",
+  "why": "要買果汁，要去的地方是「超市」，用 supermarket。",
+  "no": "restroom 是「洗手間」，post office 是「郵局」，fire station 是「消防局」，都不賣果汁。",
+  "tip": "依要做的事選地點：買東西去 supermarket、寄信去 post office。"
+ },
+ {
+  "tag": "基測",
+  "zh": "佛瑞德很有語言天分。他會說日文、法文和俄文。",
+  "why": "會說很多種語言，表示他有語言「天分」，用 talent。",
+  "no": "brand 是「品牌」，joke 是「笑話」，report 是「報告」，都不能接 for languages 表示能力。",
+  "tip": "have a talent for＋名詞＝在某方面有天分。"
+ },
+ {
+  "tag": "基測",
+  "zh": "那戶窮人家的麵包只夠今天吃，明天就沒有東西可以吃了。",
+  "why": "麵包只夠今天，表示「足夠」今天吃，用 enough。",
+  "no": "few 要接可數複數名詞，bread 不可數；much 雖然接不可數名詞，但「很多麵包」和明天沒得吃矛盾；other 是「其他的」，意思不通。",
+  "tip": "enough＋名詞＋for＋時間／人＝夠某段時間或某人用。"
+ },
+ {
+  "tag": "基測",
+  "zh": "如果我們想贏得球賽，每天就得長時間練習。",
+  "why": "想贏球就要「練習」，用 practice。",
+  "no": "celebrate 是「慶祝」，follow 是「跟隨」，grow 是「成長」，都不能表達為了贏球每天做的事。",
+  "tip": "practice＋時間＝練習多久；practice＋動名詞＝練習做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "五月的天氣變化很大。有時候早上下雨，下午就放晴了。",
+  "why": "早上下雨、下午放晴，表示天氣「改變」很多，用 changes。",
+  "no": "produces 是「生產」，creates 是「創造」，celebrates 是「慶祝」，都不能形容天氣變來變去。",
+  "tip": "後一句的 Sometimes…but… 在舉例說明前一句。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我的狗討厭洗澡。我通常要花一個小時才能把牠洗乾淨。",
+  "why": "It 當主詞，說做某事「花了某人時間」要用 takes。",
+  "no": "needs 雖有「需要」的意思，但不能用 It needs me 時間；spends 的主詞要是人；uses 是「使用」，不能這樣表達花時間。",
+  "tip": "It takes＋人＋時間＋to＋動詞；人＋spend＋時間＋動名詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "那位電影明星不喜歡家人和他一起在公共場合露面，他不想讓人知道他們是誰。",
+  "why": "不想讓人知道家人是誰，所以不讓他們「出現、露面」，用 appear。",
+  "no": "agree 是「同意」，cheat 是「欺騙」，decide 是「決定」，都和不想被人認出來接不上。",
+  "tip": "appear in public＝公開露面。"
+ },
+ {
+  "tag": "基測",
+  "zh": "今天的考試和以前很不一樣，老師要我們畫圖當作答案。",
+  "why": "有「答案」的東西是「考試」，用 exam。",
+  "no": "color 是「顏色」，dessert 是「甜點」，housework 是「家事」，都不會有答案。",
+  "tip": "找出句子裡和選項相關的字（answers），就能判斷名詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "整天在電腦前工作讓我的眼睛非常疲累。",
+  "why": "長時間看電腦，眼睛會「疲累」，用 tired。",
+  "no": "bored 是人「覺得無聊」，不形容眼睛；hard 是「硬的、困難的」，slow 是「慢的」，都不是眼睛的感覺。",
+  "tip": "make＋受詞＋形容詞＝使某人或某物變得……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我媽媽昨天叫我去寄一封信。",
+  "why": "空格後面是 me send（原形動詞），只有使役動詞 had 能這樣接。",
+  "no": "asked、told、wanted 後面都要接 to＋原形動詞，例如 asked me to send。",
+  "tip": "have／make／let＋人＋原形動詞；ask／tell／want＋人＋to＋原形動詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "湯瑪斯老師每年教師節都收到學生送的很多卡片和花，他真是一位受歡迎的老師。",
+  "why": "收到很多學生的禮物，表示他很「受歡迎」，用 popular。",
+  "no": "careful 是「小心的」，crazy 是「瘋狂的」，lonely 是「寂寞的」，都和收到很多卡片沒有因果關係。",
+  "tip": "popular with／among＋人＝受某些人歡迎。"
+ },
+ {
+  "tag": "基測",
+  "zh": "琳達的超市生意很好，所以她賺了很多錢。",
+  "why": "賺很多錢是因為「生意」好，用 business。",
+  "no": "example 是「例子」，knowledge 是「知識」，menu 是「菜單」，超市也沒有菜單。",
+  "tip": "business is good＝生意好。"
+ },
+ {
+  "tag": "基測",
+  "zh": "冷天的時候，我的貓喜歡躺在沙發上，因為那裡又暖和又舒服。",
+  "why": "和 warm 並列、形容沙發的感覺，用 comfortable（舒服的）。",
+  "no": "friendly 是「友善的」，形容人；modern 是「現代的」，simple 是「簡單的」，都不是貓喜歡躺在上面的理由。",
+  "tip": "and 連接的兩個形容詞，意思通常方向一致。"
+ },
+ {
+  "tag": "基測",
+  "zh": "約翰已經念完音樂學校。現在他有很好的音樂知識，可以在學校教書。",
+  "why": "念完音樂學校就有音樂方面的「知識」，用 knowledge。",
+  "no": "future 是「未來」，habit 是「習慣」，language 是「語言」，都不能說明他為什麼能教音樂。",
+  "tip": "knowledge of＋科目＝某方面的知識，是不可數名詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "下星期一放假。我們決定去墾丁國家公園旅行。",
+  "why": "「決定去做某事」用 decide to＋原形動詞，所以 have decided to take。",
+  "no": "hurried 是「趕快」，changed 是「改變」，followed 是「跟隨」，都不能接 to take a trip 表示計畫。",
+  "tip": "decide to＋原形動詞＝決定做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "傑森：你的火車是幾點？莉蒂亞：兩點。傑森：那你得快點！已經一點半了，到車站要花大約二十五分鐘！",
+  "why": "要去的是 station（車站），所以問的是火車班次，用 train。",
+  "no": "flight 要去機場，不是車站；lunch time 和 new semester 都不需要趕去車站。",
+  "tip": "最後一句提到的地點 station 是關鍵。"
+ },
+ {
+  "tag": "基測",
+  "zh": "艾美：你看起來很擔心，怎麼了？泰德：我找不到我的腳踏車，我忘了把它停在哪裡。",
+  "why": "腳踏車要「停放」，用 parked。",
+  "no": "followed 是「跟隨」，showed 是「展示」，stopped 是「停止」，stop 指動作停下來，不能表示把車停放在某處。",
+  "tip": "park＋車子＝停車，車子放在某處用 park，不用 stop。"
+ },
+ {
+  "tag": "基測",
+  "zh": "麥可：媽，我今天英文考試拿到最好的成績。李太太：做得好，兒子。我以你為榮。",
+  "why": "孩子考得好，媽媽會說 I'm proud of you。",
+  "no": "sure of 是「確定」，sick of 是「厭煩」，afraid of 是「害怕」，都不合稱讚的語氣。",
+  "tip": "be proud of＝以…為榮。"
+ },
+ {
+  "tag": "基測",
+  "zh": "湯姆：傑克，請把信放進信封裡，寄給吳先生。傑克：好的。",
+  "why": "信要放進「信封」裡再寄出，用 envelope。",
+  "no": "closet 是「衣櫥」，tunnel 是「隧道」，corner 是「角落」，都不是放信的地方。",
+  "tip": "寄信的相關字：letter、envelope、stamp、post office。"
+ },
+ {
+  "tag": "基測",
+  "zh": "由紀喜歡戴奇怪的帽子，因為她想要大家注意到她。",
+  "why": "戴奇怪的帽子是為了讓人「注意到」她，用 notice。",
+  "no": "believe 是「相信」，control 是「控制」，visit 是「拜訪」，都不是戴怪帽子的目的。",
+  "tip": "notice＝注意到；want 人 to＋原形動詞＝想要某人做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "今天天氣好又涼爽。我們去草地上野餐，享受一些食物和飲料吧。",
+  "why": "在草地上吃東西喝飲料是「野餐」，用 picnic。",
+  "no": "drive 是「開車兜風」，swim 是「游泳」，vacation 是「假期」，都不會在草地上吃東西。",
+  "tip": "go for a picnic／walk／swim＝去野餐／散步／游泳。"
+ },
+ {
+  "tag": "基測",
+  "zh": "昨天我們學校附近發生一場車禍。兩個學生受了重傷。",
+  "why": "有人受重傷，表示發生了交通「事故」，用 traffic accident。",
+  "no": "traffic rule 是「交通規則」，traffic light 是「紅綠燈」，traffic problem 是「交通問題」，都不會用 happened 再接人受傷。",
+  "tip": "traffic accident＝車禍；happen 表示發生。"
+ },
+ {
+  "tag": "基測",
+  "zh": "維多莉亞的小女兒有一雙漂亮的大眼睛。大家都說她就像一個漂亮的洋娃娃。",
+  "why": "大眼睛又漂亮的小女孩，常被形容像「洋娃娃」，用 doll。",
+  "no": "ball 是「球」，pair 是「一雙」，poster 是「海報」，都不會用來形容可愛的小孩。",
+  "tip": "be like＋名詞＝像……一樣。"
+ },
+ {
+  "tag": "基測",
+  "zh": "颱風天出門很危險。天空很暗，風又很強。",
+  "why": "天色暗、風又大，出門很「危險」，用 dangerous。",
+  "no": "careful 用在人身上，不能說出門這件事很小心；fashionable 是「時髦的」，convenient 是「方便的」，都和颱風天相反。",
+  "tip": "It is＋形容詞＋to＋動詞＝做某事是……的。"
+ },
+ {
+  "tag": "基測",
+  "zh": "馬克：我們進不了房子，我找不到鑰匙！比利：有沒有可能是你把它留在車上了？",
+  "why": "把東西「遺留」在某處用 leave，過去式 left。",
+  "no": "caught 是「抓住」，changed 是「改變」，found 是「找到」，找到就不會進不了門。",
+  "tip": "leave＋東西＋in／at＋地點＝把東西忘在某處。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我兒子長大了，重到我背不動了。",
+  "why": "背不動是因為他太「重」，用 heavy。",
+  "no": "long 是「長的」，handsome 是「英俊的」，serious 是「嚴肅的」，都不會讓人背不動。",
+  "tip": "too＋形容詞＋for 人＋to＋動詞＝太……以至於某人不能……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我們的玩具不夠每個小孩一人一個，所以他們得互相分享。",
+  "why": "玩具不夠，只好「分享」，用 share。",
+  "no": "follow 是「跟隨」，prepare 是「準備」，repeat 是「重複」，都不能解決玩具不夠的問題。",
+  "tip": "share A with B＝和 B 分享 A。"
+ },
+ {
+  "tag": "基測",
+  "zh": "對不起打破了你的窗戶，都是我的錯。",
+  "why": "道歉時說 It's all my fault.（都是我的錯）。",
+  "no": "idea 是「主意」，joke 是「笑話」，question 是「問題」，都不能承認自己犯錯。",
+  "tip": "fault＝過錯；It's my fault. 是承認錯誤的固定說法。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我兒子的生日快到了。我想買一台電腦給他當生日禮物。",
+  "why": "買給人的生日禮物是 birthday present。",
+  "no": "birthday place 不是慣用說法；birthday party 是「生日派對」，不能用買電腦當派對；birthday poster 是「生日海報」，也不合。",
+  "tip": "present 和 gift 都可以表示禮物。"
+ },
+ {
+  "tag": "基測",
+  "zh": "威利變了很多。他以前都早起運動，但現在他很晚才起床，每天上學都遲到。",
+  "why": "前面是以前的習慣，後面 But now 是現在不一樣，用 used to（以前常常）。",
+  "no": "forgot to 是「忘記去做」，hated to 是「討厭做」，volunteered to 是「自願做」，都不能和 But now 形成過去與現在的對比。",
+  "tip": "used to＋原形動詞＝過去常常（現在不再）。"
+ },
+ {
+  "tag": "基測",
+  "zh": "莎莉生氣了，因為她還在用電腦時，她弟弟把電扇關掉了。",
+  "why": "電扇是電器，「關掉」用 turned off。",
+  "no": "cheated 是「欺騙」，closed 是「關上」門窗，電器不用 close；got off 是「下車」。",
+  "tip": "電器開關用 turn on／turn off；門窗用 open／close。"
+ },
+ {
+  "tag": "基測",
+  "zh": "當我聽到我的女兒說出第一個字，我的心中充滿喜悅。",
+  "why": "be filled with＝充滿，心裡充滿喜悅用 filled。",
+  "no": "marked 是「標記」，prepared 是「準備」，shown 是「展示」，都不能和 with joy 搭配。",
+  "tip": "be filled with＝be full of＝充滿。"
+ },
+ {
+  "tag": "基測",
+  "zh": "庫柏小姐：這頂帽子有小尺寸的嗎？店員：恐怕沒有，它只有中號。",
+  "why": "問的是尺寸，回答也要是尺寸，medium 是「中號」。",
+  "no": "circles 是「圓形」，dozens 是「好幾打」，pink 是「粉紅色」，都不是尺寸。",
+  "tip": "衣物尺寸：small、medium、large。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我昨天和弟弟去海邊。陽光亮到讓我眼睛痛！",
+  "why": "太陽太「亮」才會刺眼，用 bright。",
+  "no": "big 是「大的」，太陽本來就大，不會因此刺眼；sunny 用來形容天氣，不形容太陽本身；warm 是「溫暖的」，不會讓眼睛痛。",
+  "tip": "天氣 sunny；太陽或光線 bright。"
+ },
+ {
+  "tag": "基測",
+  "zh": "老師不在教室時，學生們大聲說話，製造了很多噪音。",
+  "why": "大聲講話會製造「噪音」，make noise 是固定說法。",
+  "no": "excuses 是「藉口」，heat 是「熱」，languages 是「語言」，都不能和 make a lot of 及大聲說話搭配。",
+  "tip": "make noise＝製造噪音；noise 是不可數名詞，a lot of noise 不加 s。"
+ },
+ {
+  "tag": "基測",
+  "zh": "露西：泰拉阿姨喜歡養寵物嗎？馬克：喜歡。她家裡有三隻狗、兩隻兔子、四隻鳥和一些魚。",
+  "why": "家裡有很多動物，表示她喜歡「養寵物」，用 keeping pets。",
+  "no": "collecting dolls 是「收集娃娃」，visiting the zoo 是「去動物園」，working on the farm 是「在農場工作」，都和家裡養很多動物不符。",
+  "tip": "enjoy＋動名詞＝喜歡做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "凱西：我要出門了。今晚天氣會怎麼樣？艾迪：嗯，你知道已經是秋天了。我想帶件外套會比較保險。",
+  "why": "秋天晚上可能會冷，帶外套比較「保險、安全」，用 safer。",
+  "no": "cooler 是「比較涼」，heavier 是「比較重」，stronger 是「比較強」，It will be cooler to take a jacket 意思不通。",
+  "tip": "It is safer to…＝做…比較保險，用來給建議。"
+ },
+ {
+  "tag": "基測",
+  "zh": "賣假 CD 和假手錶是違法的。你會被警察抓。",
+  "why": "會被警察抓，表示這件事「違法」，用 illegal。",
+  "no": "important 是「重要的」，convenient 是「方便的」，comfortable 是「舒服的」，都不會被警察抓。",
+  "tip": "legal＝合法的；illegal＝違法的，字首 il- 表示否定。"
+ },
+ {
+  "tag": "基測",
+  "zh": "在我爸爸上個月買腳踏車給我之前，我每天都走路上學。騎腳踏車上學真的又好玩又方便。",
+  "why": "走路上學一直持續「直到」有了腳踏車，用 until。",
+  "no": "after 會變成有了腳踏車之後才走路；because 是「因為」，買腳踏車不是走路的原因；if 是「如果」，不能用在已發生的事。",
+  "tip": "until＝直到某時為止，前面的動作在那時停止。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我想買一支手機。哪一個牌子比較好？",
+  "why": "買手機時問「哪個品牌」比較好，用 brand。",
+  "no": "art 是「藝術」，fake 是「假貨」，light 是「燈、光」，都不是挑手機時比較的東西。",
+  "tip": "brand＝品牌，例如 Which brand do you like?"
+ },
+ {
+  "tag": "基測",
+  "zh": "這件毛衣看起來很漂亮，但我不喜歡它的顏色。你們有黑色的嗎？",
+  "why": "後面問有沒有黑色的，表示不喜歡的是「顏色」，用 color。",
+  "no": "brand 是「品牌」，price 是「價格」，size 是「尺寸」，換成黑色都解決不了這些問題。",
+  "tip": "後一句的要求（black one）透露前一句不滿意的地方。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我沒有足夠的工人在兩天內把辦公室油漆完。你可以再多找一些人來做這份工作嗎？",
+  "why": "要再多找人，表示工人「不夠」，not enough。",
+  "no": "few 前面不能放 don't have，意思重複又不通；most 是「大部分的」，total 是「總計的」，都不能說明人不夠。",
+  "tip": "not enough＋名詞＋to＋動詞＝沒有足夠的……去做……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "所有的禮物盒都已經放在聖誕樹下了。",
+  "why": "動詞是 are，主詞要是複數，All of the gift boxes＝所有的禮物盒。",
+  "no": "One of 要接單數動詞 is；Any of 用在肯定句意思不清；Much 接不可數名詞，boxes 是可數的。",
+  "tip": "All of the＋複數名詞＋複數動詞；One of the＋複數名詞＋單數動詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "醫生說那個女人可能會失明，因為她的眼睛傷得很重。",
+  "why": "眼睛受重傷可能會「失明」，用 blind。",
+  "no": "proud 是「驕傲的」，strong 是「強壯的」，stupid 是「笨的」，都和眼睛受傷無關。",
+  "tip": "blind＝看不見的；deaf＝聽不見的。"
+ },
+ {
+  "tag": "基測",
+  "zh": "抱歉，我沒聽到你問的問題。你可以再說一次嗎？",
+  "why": "沒聽到，請對方「重複」一次，用 repeat。",
+  "no": "answer 是「回答」，要聽到才能回答；say 雖然是「說」，但不能表示再說一次；understand 是「理解」，不是請對方做的動作。",
+  "tip": "Could you repeat that? 和 Pardon? 都是請人再說一遍。"
+ },
+ {
+  "tag": "基測",
+  "zh": "安琪拉：你認識奧斯卡嗎？喬治：當然。我跟他很熟。",
+  "why": "know 人 very well＝和某人很熟，用 well。",
+  "no": "often 是「常常」，不能修飾 know；little 會變成「不太認識」，和 Of course 矛盾；young 是形容詞，不能修飾動詞。",
+  "tip": "know＋人＋well＝很熟；know＋人＋a little＝有點認識。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這個鎮現在看起來很不一樣。它改變了很多。",
+  "why": "改變很多，所以看起來「不同」，用 different。",
+  "no": "serious 是「嚴肅的」，worried 是「擔心的」，都用來形容人；favorite 是「最喜歡的」，不能放在 look very 後面。",
+  "tip": "look＋形容詞＝看起來……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "接下這份工作之前你應該認真考慮，不要只是為了好玩而做。",
+  "why": "don't do it just for fun 表示要「認真地」想，用 seriously。",
+  "no": "happily 是「快樂地」，proudly 是「驕傲地」，quickly 是「快速地」，都和不要只為好玩的提醒相反或無關。",
+  "tip": "think seriously＝認真思考；副詞修飾動詞 think。"
+ },
+ {
+  "tag": "基測",
+  "zh": "彼得：你可以走快一點嗎？我們要遲到了！琴：我在努力，但我的腳很痛。",
+  "why": "快遲到了，要「走快一點」，用 faster。",
+  "no": "better 是「比較好」，sooner 和 earlier 是時間上比較早，不能形容走路的速度。",
+  "tip": "walk fast／faster 形容速度；soon／early 形容時間。"
+ },
+ {
+  "tag": "基測",
+  "zh": "約翰是一個積極的語言學習者。他總是隨身帶著一本字典。",
+  "why": "學語言的人隨身帶的工具是「字典」，用 dictionary。",
+  "no": "story 是「故事」，sentence 是「句子」，conversation 是「對話」，都不能隨身帶著。",
+  "tip": "take＋東西＋with＋人＝隨身攜帶某物。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我對煮飯沒有興趣，所以我總是請哥哥幫我煮。",
+  "why": "不想自己煮，是因為沒「興趣」，have no interest in。",
+  "no": "rule 是「規則」，point 是「重點」，example 是「例子」，都不能接 in cooking 表示喜好。",
+  "tip": "have (no) interest in＋名詞／動名詞＝對……（沒）有興趣。"
+ },
+ {
+  "tag": "基測",
+  "zh": "那是一場刺激的比賽！我們班以五十六比五十五獲勝。比賽結束後我們開心地唱歌。",
+  "why": "只差一分、贏了還開心唱歌，比賽很「刺激」，用 exciting。",
+  "no": "dangerous 是「危險的」，fashionable 是「時髦的」，embarrassing 是「令人尷尬的」，都不符合贏球的心情；題目的 a(n) 也配合 exciting 的母音開頭。",
+  "tip": "事物讓人興奮用 exciting；人感到興奮用 excited。"
+ },
+ {
+  "tag": "基測",
+  "zh": "蓋瑞：你購物時通常用信用卡付錢嗎？湯尼：沒有，我沒有信用卡。",
+  "why": "「用信用卡付款」是 pay with a credit card。",
+  "no": "use 後面直接接 the card，不加 with；spend 是「花費」，要接錢或時間；waste 是「浪費」，都不對。",
+  "tip": "pay with＋付款工具；pay for＋買的東西。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我們的狗總是把食物藏在地底下，需要的時候再把它挖出來。",
+  "why": "藏在地下的東西要「挖」出來，dig out 是固定說法。",
+  "no": "hands 是「傳遞」，knocks 是「敲」，packs 是「打包」，都不能把地下的食物拿出來。",
+  "tip": "dig out＝挖出來，dig 的過去式是 dug。"
+ },
+ {
+  "tag": "基測",
+  "zh": "喬：瑪麗上週末去哪了？我打電話給她，但沒人接。湯姆：我不知道。何不再打一次？",
+  "why": "後面說「沒人接電話」，表示他「打電話」給她，用 called。",
+  "no": "asked 是「問」，found 是「找到」，talked to 是「和…說話」，都和沒人接電話矛盾。",
+  "tip": "call＋人＝打電話給某人，不需要加 to。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我們老師在上新課之前會先複習舊的課程。",
+  "why": "對舊課程做的事是「複習」，用 reviewed。",
+  "no": "noticed 是「注意到」，previewed 是「預習」，是針對新課；remembered 是「記得」，不是老師帶著做的動作。",
+  "tip": "review＝複習（舊的）；preview＝預習（新的）。"
+ },
+ {
+  "tag": "基測",
+  "zh": "吉姆從小在家裡和很多動物一起長大，很懂得怎麼照顧寵物。",
+  "why": "和動物一起長大，所以懂得「照顧」寵物，用 take care of。",
+  "no": "belong to 是「屬於」，get away from 是「逃離」，wake up 是「醒來」，都不是和寵物相處的能力。",
+  "tip": "take care of＝look after＝照顧。"
+ },
+ {
+  "tag": "基測",
+  "zh": "蘇珊：天氣變陰了。潔咪：我想要下雨了。蘇珊：真高興我們有帶傘。",
+  "why": "快下雨了，慶幸身上有「傘」，用 umbrella；空格前的 an 也配合母音開頭。",
+  "no": "airplane 是「飛機」，不能隨身帶；eraser 是「橡皮擦」，example 是「例子」，都和下雨無關。",
+  "tip": "從天氣線索 rain 推出需要的東西。"
+ },
+ {
+  "tag": "基測",
+  "zh": "辛蒂以前數學考試從沒考好過，但她今天考好了。她的老師和同學都很驚訝。",
+  "why": "一直考不好的人突然考好，大家會「驚訝」，用 surprised。",
+  "no": "scared 是「害怕的」，strange 是「奇怪的」用來形容事物，strict 是「嚴格的」，都不是對好消息的反應。",
+  "tip": "人感到驚訝用 surprised；令人驚訝的事用 surprising。"
+ },
+ {
+  "tag": "基測",
+  "zh": "那位店主抓到一個沒付錢就把鞋子拿出店的女孩後，報了警。",
+  "why": "his store（他的店）表示他是「店主」，用 shopkeeper。",
+  "no": "cook 是「廚師」，mailman 是「郵差」，waiter 是「服務生」，都沒有自己的鞋店。",
+  "tip": "依工作地點判斷職業：store→shopkeeper。"
+ },
+ {
+  "tag": "基測",
+  "zh": "瓊斯夫婦對洋娃娃很著迷。過去三年，他們收集了一百多個洋娃娃。",
+  "why": "對洋娃娃著迷，擁有一百多個，是「收集」來的，用 collected。",
+  "no": "guessed 是「猜」，practiced 是「練習」，repeated 是「重複」，都不能接數量的洋娃娃。",
+  "tip": "be crazy about＝非常喜歡；喜歡的東西常會 collect。"
+ },
+ {
+  "tag": "基測",
+  "zh": "南西：我們想邀請全校的人來參加派對，但要寫的卡片太多了。吉米：何不在學校的牆上貼一些海報？大家很快就會知道消息了！",
+  "why": "貼在牆上讓大家都看到的是「海報」，用 posters。",
+  "no": "clocks 是「時鐘」，e-mails 是「電子郵件」不能貼在牆上，envelopes 是「信封」，都不能傳達派對消息。",
+  "tip": "Why not＋原形動詞？＝何不…？用來提建議。"
+ },
+ {
+  "tag": "基測",
+  "zh": "艾爾莎：你表姊做什麼工作？保羅：她是店主，每天在她的鞋店工作十二個小時。",
+  "why": "自己開鞋店的人是「店主」，用 shopkeeper。",
+  "no": "mailman 是「郵差」，nurse 是「護理師」，waiter 是「服務生」，都不會在自己的鞋店工作。",
+  "tip": "What does 人 do? 是問職業。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我需要一個安靜的地方讀書，因為我明天要考試。",
+  "why": "需要安靜讀書，是因為明天要「考試」，用 take a test。",
+  "no": "take a seat 是「坐下」，have a bath 是「洗澡」，have a dialogue 是「對話」，都不需要先找安靜地方讀書。",
+  "tip": "take a test＝參加考試。"
+ },
+ {
+  "tag": "基測",
+  "zh": "上週的颱風嚇壞了很多人。強風豪雨奪走了五十條人命。",
+  "why": "有強風和豪雨的是「颱風」，用 typhoon。",
+  "no": "air pollution 是「空氣汙染」，soccer game 是「足球比賽」，system 是「系統」，都沒有強風豪雨。",
+  "tip": "後一句的 Its 指前面的名詞，用 strong winds and heavy rains 判斷。"
+ },
+ {
+  "tag": "基測",
+  "zh": "駕照考試不太難，大部分的人都能通過。",
+  "why": "考試不難，所以大部分的人「能夠」通過，be able to。",
+  "no": "afraid 是「害怕的」，和不難矛盾；correct 是「正確的」，serious 是「嚴肅的」，都不能接 to pass。",
+  "tip": "be able to＋原形動詞＝能夠做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "那個可憐男人的太太病得很重。我們不知道怎麼告訴他這個壞消息。",
+  "why": "太太病重是要告訴他的「壞消息」，bad news。",
+  "no": "example 是「例子」，health 是「健康」，idea 是「主意」，都不能用 tell him the bad 接。",
+  "tip": "news 是不可數名詞，雖然有 s，動詞用單數。"
+ },
+ {
+  "tag": "基測",
+  "zh": "派對結束後，老師叫學生們用吸塵器打掃教室地板。",
+  "why": "空格後是 his students vacuum（原形動詞），要用使役動詞 had。",
+  "no": "asked 和 wanted 後面要接 to vacuum；found 是「發現」，意思不合，而且也不是叫學生做事。",
+  "tip": "have＋人＋原形動詞＝叫某人做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我去年買的褲子現在太小了。我想我需要一條新的。",
+  "why": "pants 要用 pair 來數，a new pair（of pants）就是一條新褲子。",
+  "no": "belt 是「皮帶」，shirt 是「襯衫」，買這些不能解決褲子太小；space 是「空間」，意思不通。",
+  "tip": "成對的東西用 a pair of：pants、shoes、glasses、scissors。"
+ },
+ {
+  "tag": "基測",
+  "zh": "足球是一種團隊運動，也就是說你不能一個人玩。",
+  "why": "不能一個人玩的運動是「團隊」運動，用 team sport。",
+  "no": "popular 是「受歡迎的」，funny 是「好笑的」，boring 是「無聊的」，都不能解釋為什麼不能一個人玩。",
+  "tip": "That means… 後面是在解釋前面的字，看解釋找答案。"
+ },
+ {
+  "tag": "基測",
+  "zh": "丹尼：我猜艾莉絲喜歡你。你跟她說話時她總是臉紅。大衛：我不這麼認為。她只是對男生比較害羞。",
+  "why": "大衛說她只是害羞，表示他「不同意」丹尼的猜測，用 I don't think so.",
+  "no": "Why not? 是「為什麼不」，I'm really surprised! 是「我很驚訝」，That's right! 是「沒錯」，都和後面的反駁接不上。",
+  "tip": "先看說話者後面的理由，再判斷他是同意還是反對。"
+ },
+ {
+  "tag": "基測",
+  "zh": "如果你不怕跟陌生人說話，你就會有更多交朋友的機會。",
+  "why": "不怕和陌生人說話，交朋友的「機會」就多，用 opportunities。",
+  "no": "languages 是「語言」，prescriptions 是「處方箋」，problems 是「問題」，問題變多不合句意。",
+  "tip": "have an opportunity／a chance to＋動詞＝有機會做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "天氣會非常炎熱晴朗，所以我覺得你旅行時不用帶厚外套。",
+  "why": "不需要帶厚外套，表示天氣很「熱」，用 hot and sunny。",
+  "no": "clear but windy、cold but dry、cool and wet 都可能會冷，需要外套。",
+  "tip": "so 前面是原因：天氣熱→不帶厚外套。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我把魚放進冰箱裡保持新鮮。",
+  "why": "放進冰箱是為了讓魚保持「新鮮」，用 fresh。",
+  "no": "full 是「飽的、滿的」，new 是「新的」用在物品，young 是「年輕的」，都不是冷藏食物的目的。",
+  "tip": "keep＋受詞＋形容詞＝使某物保持某種狀態。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我姊姊很生我的氣，因為我把她的新鉛筆盒弄壞了。",
+  "why": "東西被弄壞，姊姊會「生氣」，be angry with 人。",
+  "no": "popular 是「受歡迎的」，shy 是「害羞的」，honest 是「誠實的」，都不是東西被弄壞後的反應。",
+  "tip": "be angry with＋人；be angry about＋事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "黛西：你確定強森先生在家嗎？他可能還在辦公室。海倫：我們按門鈴吧。",
+  "why": "確認有沒有人在家，就「按門鈴」，ring the doorbell。",
+  "no": "voice 是「聲音」，watch 是「手錶」，answer 是「答案」，都不能用 ring 來確認有沒有人在家。",
+  "tip": "ring the doorbell＝按門鈴；ring 也可以當「電話響」。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我不敢相信你吃了最後一片披薩，連一口都沒留給我。",
+  "why": "沒留一口給我，表示他吃的是「最後一片」，用 last。",
+  "no": "least、less 是「最少、較少」，意思不通；most 是「最多」，不能形容一片披薩。",
+  "tip": "the last＋名詞＝最後一個。"
+ },
+ {
+  "tag": "基測",
+  "zh": "高太太：雷蒙，剛才有你的電話。雷蒙：喔？是誰？高太太：我不知道，但是個女生的聲音。",
+  "why": "不知道是誰，只知道聽起來是女生的「聲音」，用 voice。",
+  "no": "wish 是「願望」，answer 是「答案」，number 是「號碼」，從號碼聽不出男女。",
+  "tip": "電話裡聽得到的是 voice。"
+ },
+ {
+  "tag": "基測",
+  "zh": "你可以幫我數那些杯子和盤子嗎？我每次數出來的數字都不一樣。",
+  "why": "每次得到不同的「數字」，表示在「數」東西，用 count。",
+  "no": "carry 是「搬」，clean 是「清洗」，collect 是「收集」，都不會得到數字。",
+  "tip": "count＝數數；後一句的 number 是線索。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這湯不夠甜。你可以加一些糖嗎？",
+  "why": "不夠甜就加「糖」，用 sugar。",
+  "no": "ice 是「冰塊」，oil 是「油」，salt 是「鹽」，都不會讓湯變甜。",
+  "tip": "sweet→sugar；salty→salt；味道和調味料對應。"
+ },
+ {
+  "tag": "基測",
+  "zh": "三月是一年中的第三個月。它在二月和四月之間。",
+  "why": "兩者之間用 between…and…，所以 between February and April。",
+  "no": "about 是「關於」，before 是「在…之前」後面只能接一個，during 是「在…期間」，都不能和 and 一起連接兩個月份。",
+  "tip": "between A and B＝在 A 和 B 之間。"
+ },
+ {
+  "tag": "基測",
+  "zh": "大衛：昨天有個女人撞到艾倫，之後他就找不到他的皮夾了。華特：可憐的艾倫！他掉了多少錢？大衛：不多，但他擔心裡面的信用卡！",
+  "why": "裡面放錢和信用卡的是「皮夾」，用 wallet。",
+  "no": "computer 是「電腦」，letter 是「信」，ticket 是「票」，都不會裝錢和信用卡。",
+  "tip": "後面的 How much 和 credit cards in it 指出答案。"
+ },
+ {
+  "tag": "基測",
+  "zh": "強尼一直說要去英國，但從來沒去成。今年夏天他終於去了。",
+  "why": "之前一直沒去成，今年做到了，用 finally（終於）。",
+  "no": "also 是「也」，even 是「甚至」，only 是「只有」，都不能表達等了很久之後做到的意思。",
+  "tip": "finally＝at last＝終於，用在等待很久後發生的事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我坐強森先生的車覺得很安全。他總是小心地開車。",
+  "why": "覺得安全是因為他開車很「小心」，用 carefully。",
+  "no": "heavily 是「沉重地」，strangely 是「奇怪地」，dangerously 是「危險地」，都不會讓人感到安全。",
+  "tip": "副詞修飾動詞 drive；safe 的相反情況用 dangerously。"
+ },
+ {
+  "tag": "基測",
+  "zh": "王先生是個街頭小販。他每天在公園外面賣食物和飲料。",
+  "why": "在公園外賣東西的人是「街頭小販」，street vendor。",
+  "no": "PE teacher 是「體育老師」，police officer 是「警察」，taxi driver 是「計程車司機」，都不賣食物。",
+  "tip": "vendor＝小販，night market vendor＝夜市攤販。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這裡汙染很嚴重。我無法想像以前水裡有魚。",
+  "why": "汙染這麼嚴重，很難「想像」以前有魚，用 imagine。",
+  "no": "examine 是「檢查」，link 是「連結」，criticize 是「批評」，都不能接 that 子句表示難以相信。",
+  "tip": "can't imagine that…＝無法想像……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "山姆：抱歉，我遲到了。班：你終於來了！我等了你一個小時，還以為你不來了。",
+  "why": "等太久「以為」對方不會來，用 thought。",
+  "no": "forgot 是「忘記」，found 是「發現」，noticed 是「注意到」，對方其實有來，所以不能說發現或注意到他不會來。",
+  "tip": "thought＋子句＝原本以為（但事實不是）。"
+ },
+ {
+  "tag": "基測",
+  "zh": "潔西很難過，因為她沒有被邀請去派對。她真的很想去。",
+  "why": "想去卻難過，是因為沒被「邀請」，be invited to。",
+  "no": "scared 是「害怕」，followed 是「被跟隨」，impressed 是「印象深刻」，都不能接 to the party 表示沒受邀。",
+  "tip": "be invited to＋活動＝受邀參加。"
+ },
+ {
+  "tag": "基測",
+  "zh": "葛倫是一位很有名的電視明星，連小孩都知道他的名字。",
+  "why": "連小孩都知道名字，表示他很「有名」，用 famous。",
+  "no": "hungry 是「餓的」，serious 是「嚴肅的」，weak 是「虛弱的」，都和大家都認識他無關。",
+  "tip": "be famous for＋原因＝因為…而有名。"
+ },
+ {
+  "tag": "基測",
+  "zh": "棒球比賽結束時，所有球員向球迷鞠躬，感謝他們來看比賽。",
+  "why": "向人表達感謝的動作是「鞠躬」，bow to。",
+  "no": "agreed with 是「同意」，arrived with 是「和…一起抵達」，checked out 是「結帳離開、查看」，都不是感謝的動作。",
+  "tip": "bow to＋人＝向某人鞠躬。"
+ },
+ {
+  "tag": "基測",
+  "zh": "彼得和他妹妹被要求，如果必須晚回家就要打電話給父母。",
+  "why": "晚回家要先「打電話」告訴父母，用 call。",
+  "no": "believe 是「相信」，cheer 是「歡呼」，date 是「約會」，都不是晚歸時該做的事。",
+  "tip": "call＋人＝打電話給某人。"
+ },
+ {
+  "tag": "基測",
+  "zh": "吉娜和葛雷格之間有點不對勁。他們已經一個多月沒跟對方說話了。",
+  "why": "兩個人「之間」用 between。",
+  "no": "beside 是「在旁邊」，during 是「在…期間」，under 是「在下面」，都不能表示兩人之間的關係。",
+  "tip": "兩者之間 between；三者以上之間 among。"
+ },
+ {
+  "tag": "基測",
+  "zh": "學生應該在上課前預習新課，這樣上課時才能更了解。",
+  "why": "上課前看新課是「預習」，用 preview。",
+  "no": "attend 是「參加」，create 是「創造」，produce 是「生產」，都不能接 a new lesson 表示課前準備。",
+  "tip": "preview（預習）新課，review（複習）舊課。"
+ },
+ {
+  "tag": "基測",
+  "zh": "大衛：嘿！這裡很適合玩球。來，接住。傑克：接到了！",
+  "why": "傑克說 Got it!（接到了），表示大衛叫他「接」球，用 catch。",
+  "no": "finish 是「完成」，create 是「創造」，read 是「讀」，都不是丟球時說的話。",
+  "tip": "catch＝接住；throw＝丟。"
+ },
+ {
+  "tag": "基測",
+  "zh": "在鐵軌上玩很危險。火車隨時可能會來。",
+  "why": "火車會來的地方是「鐵軌」，on the railway。",
+  "no": "in the airport 是「在機場」，on the playground 是「在操場」，on the sidewalk 是「在人行道上」，都不會有火車。",
+  "tip": "後一句的 train 是判斷地點的線索。"
+ },
+ {
+  "tag": "基測",
+  "zh": "葛蕾絲：哇！你的房間總是這麼整齊嗎？碧安卡：嗯，我喜歡把每樣東西放在對的位置。",
+  "why": "東西都放在正確位置，房間就很「整齊」，用 tidy。",
+  "no": "bright 是「明亮的」，quiet 是「安靜的」，warm 是「溫暖的」，都和把東西放好無關。",
+  "tip": "tidy＝neat＝整齊的；messy＝凌亂的。"
+ },
+ {
+  "tag": "基測",
+  "zh": "怡芬：我的胃不太舒服。瑪麗亞：也許你早餐吃太多了。",
+  "why": "吃太多會讓「胃」不舒服，用 stomach。",
+  "no": "computer 是「電腦」，future 是「未來」，hobby 是「嗜好」，都不會因為吃太多而不舒服。",
+  "tip": "身體不舒服的部位要和原因對得上：吃太多→stomach。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我空閒時喜歡去釣魚，因為可以享受海上的新鮮空氣。",
+  "why": "在海上進行的活動是「釣魚」，go fishing。",
+  "no": "jogging 是「慢跑」，shopping 是「購物」，mopping 是「拖地」，都不在海上做。",
+  "tip": "go＋動名詞＝去從事某活動，例如 go fishing、go swimming。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我最喜歡夏天，因為它是一年中最溫暖的季節。",
+  "why": "夏天是一個「季節」，用 season。",
+  "no": "number 是「數字」，village 是「村莊」，example 是「例子」，都不能指夏天。",
+  "tip": "一年四季 four seasons：spring、summer、fall、winter。"
+ },
+ {
+  "tag": "基測",
+  "zh": "好的學習者不怕問問題。事實上，他們從找答案中學到更多。",
+  "why": "後面說從找「答案」中學習，前面是不怕「問問題」，用 asking questions。",
+  "no": "avoiding problems 是「逃避問題」，copying ideas 是「抄襲想法」，criticizing others 是「批評別人」，都和找答案無關。",
+  "tip": "be afraid of＋動名詞＝害怕做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "不同種類的熊有不同的顏色，但大部分的大象是灰色的。",
+  "why": "前面講熊的「顏色」，but 後面也要講顏色，用 gray。",
+  "no": "friendly 是「友善的」，heavy 是「重的」，large 是「大的」，都不是顏色。",
+  "tip": "but 前後比較的要是同一類東西。"
+ },
+ {
+  "tag": "基測",
+  "zh": "安德魯每晚花很長的時間讀書。他是一個勤奮的學生。",
+  "why": "每天花很多時間讀書，表示他很「勤奮」，用 hard-working。",
+  "no": "honest 是「誠實的」，lucky 是「幸運的」，polite 是「有禮貌的」，都和花很多時間讀書無關。",
+  "tip": "hard-working＝努力的、勤奮的。"
+ },
+ {
+  "tag": "基測",
+  "zh": "娜娜：來吧，我們一起吃晚餐。艾莉絲：但我還不餓，我想我晚點再吃。",
+  "why": "想晚點再吃，是因為還「不餓」，用 hungry。",
+  "no": "thin 是「瘦的」，fine 是「好的」，bored 是「無聊的」，都不是不想吃飯的理由。",
+  "tip": "not…yet＝還沒有。"
+ },
+ {
+  "tag": "基測",
+  "zh": "睡前別忘了刷牙。每天晚上把牙齒清乾淨很重要。",
+  "why": "清潔牙齒是「刷牙」，brush your teeth。",
+  "no": "bite 是「咬」，count 是「數」，pull 是「拉、拔」，都不是清潔牙齒。",
+  "tip": "brush one's teeth＝刷牙；teeth 是 tooth 的複數。"
+ },
+ {
+  "tag": "基測",
+  "zh": "她今天沒做完工作，因為她做得太慢了。",
+  "why": "沒做完是因為做得太「慢」，用 slowly。",
+  "no": "quietly 是「安靜地」，clearly 是「清楚地」，politely 是「有禮貌地」，都不會讓工作做不完。",
+  "tip": "副詞修飾動詞 worked；because 後面是原因。"
+ },
+ {
+  "tag": "基測",
+  "zh": "羅伊：你為什麼沒吃蛋糕？凱：我還很飽。我可以留到等一下吃嗎？羅伊：當然。",
+  "why": "還很飽，所以把蛋糕「留著」晚點吃，save…for later。",
+  "no": "pass 是「傳遞」，share 是「分享」，stop 是「停止」，都不能和 for later 表達留到以後。",
+  "tip": "save＋東西＋for later＝留到以後再用。"
+ },
+ {
+  "tag": "基測",
+  "zh": "法蘭克總是想太多事情，所以他上課時無法專心。",
+  "why": "想太多事，所以上課無法「專心」，用 concentrate。",
+  "no": "imagine 是「想像」，preview 是「預習」，remember 是「記得」，都不是想太多造成的問題。",
+  "tip": "concentrate on＝專心於。"
+ },
+ {
+  "tag": "基測",
+  "zh": "艾莉：你的頭髮怎麼了？約翰：沒事。我游完泳之後它總是看起來很糟。艾莉：嗯，我覺得你戴頂帽子會好看一點。",
+  "why": "游泳後看起來很糟、戴帽子可以遮住的是「頭髮」，用 hair。",
+  "no": "eye 是「眼睛」，hand 是「手」，leg 是「腿」，戴帽子都遮不住。",
+  "tip": "最後一句的 wear a hat 是判斷部位的關鍵。"
+ },
+ {
+  "tag": "基測",
+  "zh": "一場大派對之後，我花了一些時間打掃公寓。我現在很累。",
+  "why": "打掃完很累，表示花了「一些」時間，用 some。",
+  "no": "enough 是「足夠的」，句意不需要強調夠不夠；every 要接單數可數名詞；little 是「幾乎沒有」，和很累矛盾。",
+  "tip": "some＋不可數名詞（time）＝一些。"
+ },
+ {
+  "tag": "基測",
+  "zh": "別人在看電視時，你怎麼能在客廳讀書？我想你需要一個比較安靜的地方。",
+  "why": "有人在看電視很吵，需要「比較安靜」的地方，用 quieter。",
+  "no": "cleaner 是「比較乾淨」，safer 是「比較安全」，smaller 是「比較小」，都不能解決電視太吵的問題。",
+  "tip": "前一句的情境（watching TV）表示很吵。"
+ },
+ {
+  "tag": "基測",
+  "zh": "巴比：我點的餐呢？我已經等了三十分鐘了！服務生：真的很抱歉，廚房很忙。您的餐很快就來了。",
+  "why": "餐點還沒來，服務生說「很快」就會好，用 soon。",
+  "no": "already 是「已經」，但他還沒拿到；early 是「早」，once 是「一次、曾經」，都不能表示馬上就來。",
+  "tip": "soon＝不久、很快，用在未來的事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "李太太：阿芳，我覺得你應該帶件外套。今天下午會變冷。阿芳：好的，媽，但我的外套在哪裡？",
+  "why": "要帶外套，是因為會變「冷」，用 cold。",
+  "no": "dark 是「暗的」，dry 是「乾燥的」，fine 是「晴朗的」，都不需要外套。",
+  "tip": "get＋形容詞＝變得……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "為了避免意外，我們必須一直小心開車。",
+  "why": "要避免意外就要「小心地」開車，用 carefully。",
+  "no": "heavily 是「沉重地」，quickly 是「快速地」反而容易出事，clearly 是「清楚地」，不能形容開車。",
+  "tip": "To avoid…＝為了避免……，後面接要做的事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "佛瑞德：那首歌好好聽！是誰唱的？琴：是阿尼唱的。他是我最喜歡的歌手。",
+  "why": "歌是被「唱」出來的，又提到 singer，用 sang。",
+  "no": "heard 是「聽到」，drew 是「畫」，reached 是「到達」，都和 singer 接不上。",
+  "tip": "Who＋過去式動詞？＝是誰做的？回答用 人＋did。"
+ },
+ {
+  "tag": "基測",
+  "zh": "請對那些有聽力問題的孩子說話慢一點，這樣他們比較容易讀你的唇語，也更能理解。",
+  "why": "要讓他們容易讀唇語，說話要「慢」，用 slowly。",
+  "no": "honestly 是「誠實地」，politely 是「有禮貌地」，quietly 是「小聲地」，小聲對讀唇沒幫助。",
+  "tip": "so that 後面是目的，用目的推回前面的做法。"
+ },
+ {
+  "tag": "基測",
+  "zh": "夏天待在我爸媽的房間很舒服，因為裡面有冷氣。",
+  "why": "有冷氣，待起來很「舒服」，用 comfortable。",
+  "no": "gentle 是「溫和的」，形容人；impossible 是「不可能的」，serious 是「嚴重的、嚴肅的」，都和有冷氣接不上。",
+  "tip": "It is＋形容詞＋to＋動詞＝做某事是……的。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我在台灣的美國朋友賴瑞已經學會用筷子，能像大部分台灣人一樣吃牛肉麵。",
+  "why": "台灣人吃牛肉麵用「筷子」，用 chopsticks。",
+  "no": "forks 是「叉子」，knives 是「刀子」，spoons 是「湯匙」，都不是台灣人吃麵的主要工具。",
+  "tip": "the way…＝用……的方式。"
+ },
+ {
+  "tag": "基測",
+  "zh": "麥克：我去市場時總是忘了要買什麼。奧斯卡：嗯，你可以把想買的東西列一張清單。",
+  "why": "把要買的東西寫下來就是「列清單」，make a list。",
+  "no": "make a habit 是「養成習慣」，pack 是「包、一包」，make a wish 是「許願」，都不能解決忘記要買什麼。",
+  "tip": "make a list of＋東西＝把……列成清單。"
+ },
+ {
+  "tag": "基測",
+  "zh": "東尼最大的夢想是當歌手。他從小就一直想在電視上唱歌。",
+  "why": "從小一直想做的事是「夢想」，用 dream。",
+  "no": "excuse 是「藉口」，headache 是「頭痛」，present 是「禮物」，都不能表示想當歌手的願望。",
+  "tip": "one's dream is to＋動詞＝某人的夢想是……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "瓊很愛閱讀，但沒什麼錢買書。她很高興家旁邊就有一間公共圖書館。",
+  "why": "愛讀書卻沒錢買書，家旁邊有「圖書館」最開心，用 library。",
+  "no": "garden 是「花園」，playground 是「遊樂場」，restroom 是「廁所」，都不能借書。",
+  "tip": "public library＝公共圖書館。"
+ },
+ {
+  "tag": "基測",
+  "zh": "雖然傑克又窮又生病，他從沒放棄任何寫作的機會。這就是他最後成為成功作家的原因。",
+  "why": "雖然處境不好，但從不「放棄」，最後成功，用 gave up。",
+  "no": "agreed to 是「同意」，looked for 是「尋找」，thought of 是「想到」，never 加這些都和後面成功的原因接不上。",
+  "tip": "Though 前後語意相反：困境 vs. 不放棄。"
+ },
+ {
+  "tag": "基測",
+  "zh": "在海裡游泳不安全，所以蘇珊的媽媽要她避免這麼做。",
+  "why": "不安全的事要「避免」，用 avoid。",
+  "no": "invite 是「邀請」，draw 是「畫」，join 是「加入」，都和不安全的提醒相反。",
+  "tip": "avoid＋名詞／動名詞＝避免……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "吉姆擅長唱歌和變魔術，所以他在朋友的派對上很受歡迎。",
+  "why": "會唱歌又會變魔術，在派對上很「受歡迎」，用 popular。",
+  "no": "careful 是「小心的」，honest 是「誠實的」，surprised 是「驚訝的」，都不是因為才藝而有的結果。",
+  "tip": "be good at＋動名詞＝擅長做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "你的作業本裡有幾個錯誤。你應該在睡覺前改正它們。",
+  "why": "要「改正」的是「錯誤」，用 mistakes。",
+  "no": "chance 是單數又意思不通；erasers 是「橡皮擦」，groups 是「團體」，都不需要改正。",
+  "tip": "correct mistakes＝改正錯誤；make mistakes＝犯錯。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我好餓。我可以吃一些你今天早上做的起司蛋糕嗎？",
+  "why": "想吃蛋糕是因為「餓」，用 hungry。",
+  "no": "bright 是「明亮的、聰明的」，shy 是「害羞的」，thirsty 是「口渴的」，口渴應該要喝東西。",
+  "tip": "餓→吃東西用 hungry；渴→喝東西用 thirsty。"
+ },
+ {
+  "tag": "基測",
+  "zh": "如果你想變強壯，每天去游泳會有幫助。",
+  "why": "能讓身體強壯的是運動，用 going swimming。",
+  "no": "criticizing people 是「批評別人」，preparing tests 是「準備考試」，playing video games 是「打電動」，都不會讓身體強壯。",
+  "tip": "動名詞可以當主詞，動詞用單數。"
+ },
+ {
+  "tag": "基測",
+  "zh": "法蘭克愛煮菜，所以他花很多時間在廚房。",
+  "why": "煮菜的地方是「廚房」，用 kitchen。",
+  "no": "bathroom 是「浴室」，bedroom 是「臥室」，living room 是「客廳」，都不是煮菜的地方。",
+  "tip": "房間和用途對應：kitchen 煮飯、dining room 吃飯、bedroom 睡覺。"
+ },
+ {
+  "tag": "基測",
+  "zh": "林家的小公寓裡沒有飯廳，所以他們總是在客廳吃飯。",
+  "why": "沒有「飯廳」，只好在客廳吃，用 dining room。",
+  "no": "meeting room 是「會議室」，bathroom 是「浴室」，bedroom 是「臥室」，都不是平常吃飯的地方。",
+  "tip": "the Lins＝林家（一家人），用複數動詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "梅莉莎：我討厭夏天。下午通常下大雨。威廉：但雨很快就停了，之後大家都覺得涼快一點。",
+  "why": "形容雨下得很大用 heavily。",
+  "no": "carefully 是「小心地」，actively 是「積極地」，clearly 是「清楚地」，都不能形容下雨。",
+  "tip": "rain heavily＝下大雨；heavy rain＝大雨。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我上學途中看到一場車禍。很多人受傷了。",
+  "why": "很多人受傷，表示是「交通事故」，traffic accident。",
+  "no": "traffic jam 是「塞車」，traffic light 是「紅綠燈」，traffic rule 是「交通規則」，都不會讓很多人受傷。",
+  "tip": "traffic accident 車禍、traffic jam 塞車，要分清楚。"
+ },
+ {
+  "tag": "基測",
+  "zh": "彼得是個很好的孩子。他總是幫爸媽做家事。上星期天，他自願幫媽媽拖地。",
+  "why": "主動幫忙做家事就是「自願」，volunteer to 做某事，用 volunteered。",
+  "no": "criticized 是「批評」，imagined 是「想像」，produced 是「生產」，都不能接 to mop 表示主動幫忙。",
+  "tip": "volunteer to＋原形動詞＝自願做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "湯姆：吳先生喜歡什麼動物？珍：他喜歡鳥和貓。",
+  "why": "鳥和貓是動物，所以問 What animals。",
+  "no": "sports 是「運動」，colors 是「顏色」，subjects 是「科目」，都對不上回答的鳥和貓。",
+  "tip": "先看答句，再決定問句問的是什麼。"
+ },
+ {
+  "tag": "基測",
+  "zh": "宇辰：媽，我好渴。我可以喝可樂嗎？李太太：何不喝點水？",
+  "why": "想喝可樂是因為「口渴」，用 thirsty。",
+  "no": "thin 是「瘦的」，cool 是「涼快的」，hungry 是「餓的」，餓應該要吃東西。",
+  "tip": "渴→喝東西 thirsty；餓→吃東西 hungry。"
+ },
+ {
+  "tag": "基測",
+  "zh": "雖然布朗太太叫她兒子快一點，那個小男孩還是慢慢地走在她後面。",
+  "why": "Although 前後相反：叫他快一點，他還是走得「很慢」，用 slowly。",
+  "no": "finally 是「終於」，lately 是「最近」，really 是「真的」，都不能和 hurry up 形成對比。",
+  "tip": "Although 連接意思相反的兩件事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "蘿絲：那個穿白外套的男人是誰？麗莎：他是吳醫生的兒子。蘿絲：真的嗎？他們看起來比較像兄弟，不像父子。",
+  "why": "後面有 than，要用比較級 more like。",
+  "no": "as 要和 as 搭配，不能接 than；less 會變成比較不像兄弟，和 Really? 的驚訝不合；not 不能和 than 一起用。",
+  "tip": "more A than B＝與其說是 B，不如說是 A。"
+ },
+ {
+  "tag": "基測",
+  "zh": "朵莉絲：你穿學校制服很好看。露西：真的嗎？但我討厭每天跟大家穿一樣的衣服上學。",
+  "why": "每天和大家穿一樣的衣服，就是「制服」，school uniform。",
+  "no": "history 是「歷史」，vacation 是「假期」，workbook 是「作業本」，都不能穿。",
+  "tip": "school uniform＝學校制服。"
+ },
+ {
+  "tag": "基測",
+  "zh": "你一定不能錯過美味麵包店的肉派！它好吃到連鎮上一些餐廳都向他們訂。",
+  "why": "東西太好吃了，你「不能錯過」，You can't miss…。",
+  "no": "cook 是「煮」，cut 是「切」，hit 是「打」，You can't＋這些動詞都不是推薦的說法。",
+  "tip": "You can't miss it.＝一定不能錯過／一定找得到。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這個電視節目讓我們獲得一些其他國家的知識。我從中學到很多。",
+  "why": "學到很多，表示得到「知識」，用 knowledge。",
+  "no": "exercise 是「運動、練習」，light 是「光」，traffic 是「交通」，都不能和 of other countries 及學到很多搭配。",
+  "tip": "knowledge 是不可數名詞，some knowledge of＝一些……的知識。"
+ },
+ {
+  "tag": "基測",
+  "zh": "瑪麗出了意外，傷得很重。醫生說她今天不可能去上學。",
+  "why": "傷得很重，今天「不可能」上學，用 impossible。",
+  "no": "illegal 是「違法的」，special 是「特別的」，convenient 是「方便的」，都不合傷重的情況。",
+  "tip": "It is impossible for 人 to＋動詞＝某人不可能做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "麥克：喔，不！我把手機忘在火車上了。艾倫：我們打電話給車站，問有沒有人撿到。",
+  "why": "要問有沒有人撿到，表示手機被「遺留」在車上，用 left。",
+  "no": "broke 是「弄壞」，carried 是「攜帶」，used 是「使用」，都不需要問人有沒有撿到。",
+  "tip": "leave＋東西＋on／in＋地點＝把東西忘在某處。"
+ },
+ {
+  "tag": "基測",
+  "zh": "確保每一位乘客的安全是公車司機的工作。",
+  "why": "坐公車的人是「乘客」，用 passenger。",
+  "no": "motorcyclist 是「騎機車的人」，stranger 是「陌生人」，vendor 是「小販」，都不是公車司機要照顧的人。",
+  "tip": "make sure that＋子句＝確保……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我肚子餓的時候，任何食物看起來都很好吃。",
+  "why": "餓的時候，食物看起來都「好吃」，用 delicious。",
+  "no": "common 是「普通的」，honest 是「誠實的」，simple 是「簡單的」，都不能表達肚子餓時對食物的感覺。",
+  "tip": "look＋形容詞＝看起來……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "康妮脫掉她的鞋子和襪子。她想用腳感受草地。",
+  "why": "想用「腳」感受草地，要脫掉 shoes and socks。",
+  "no": "shirt and pants 是「上衣和褲子」，cap and gloves 是「帽子和手套」，sweater and jacket 是「毛衣和外套」，脫掉都不能讓腳碰到草。",
+  "tip": "take off＝脫掉；put on＝穿上。"
+ },
+ {
+  "tag": "基測",
+  "zh": "地板髒的時候，我弟弟總是第一個去拖地。",
+  "why": "地板髒了要「拖地」，用 mop。",
+  "no": "finish 是「完成」，solve 是「解決」問題，change 是「改變」，都不是清理地板的動作。",
+  "tip": "mop the floor＝拖地；sweep the floor＝掃地。"
+ },
+ {
+  "tag": "基測",
+  "zh": "蘇先生：抱歉，我現在錢不夠。我可以用信用卡付嗎？服務生：當然可以。",
+  "why": "錢不夠，可以用「信用卡」付款，credit card。",
+  "no": "birthday card 是「生日卡」，name card 是「名片」，phone card 是「電話卡」，都不能在餐廳付帳。",
+  "tip": "pay with a credit card＝用信用卡付款。"
+ },
+ {
+  "tag": "基測",
+  "zh": "如果你想在這份工作上成功，就要比別人更努力。",
+  "why": "更努力是為了「成功」，用 successful。",
+  "no": "careful 是「小心的」，honest 是「誠實的」，polite 是「有禮貌的」，努力工作不一定讓人變得這樣。",
+  "tip": "be successful in＋事情＝在……方面成功。"
+ },
+ {
+  "tag": "基測",
+  "zh": "珊蒂：你在美國的假期怎麼樣？琳達：糟透了！我甚至不想談它！",
+  "why": "假期糟到「甚至」不想談，用 even 加強語氣。",
+  "no": "least 是「最少」，never 已經是否定，和 don't 重複；then 是「然後、那時」，意思不通。",
+  "tip": "not even＝連……都不。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我今天下午想去山上露營，但颱風要來了。我不確定通往山上的路會不會封閉。",
+  "why": "不確定「是否」會封路，用 whether 引導名詞子句。",
+  "no": "how 是「如何」，what 是「什麼」，why 是「為什麼」，後面的子句是完整句子，問的是會不會，不是方法、內容或原因。",
+  "tip": "I'm not sure whether／if＋子句＝我不確定是否……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "露易絲：這件洋裝我穿起來怎麼樣？黛比：嗯，還不錯，但有點太長了。你何不試試小一號的？",
+  "why": "買衣服時「試穿」小一號，用 try。",
+  "no": "build 是「建造」，see 是「看」，use 是「使用」，都不是挑衣服時的動作。",
+  "tip": "try (on)＋衣物＝試穿。"
+ },
+ {
+  "tag": "基測",
+  "zh": "媽媽：莉莉，你可以幫我油漆門嗎？莉莉：好啊，刷子在哪裡？",
+  "why": "莉莉問刷子在哪，表示要做的是「油漆門」，paint the door。",
+  "no": "mail the letters 是「寄信」，move the boxes 是「搬箱子」，turn off the light 是「關燈」，都不需要刷子。",
+  "tip": "從回答裡的工具（brush）反推要做的事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "泰德出院時還很虛弱，但休息一週後，他感覺好多了，回去上班了。",
+  "why": "身體虛弱，經過一週的「休息」就好多了，用 rest。",
+  "no": "study 是「讀書」，talk 是「談話」，trip 是「旅行」，都不是病後恢復的方法。",
+  "tip": "a week's＋名詞＝一週的……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我們喜歡和寶琳一起工作，因為她總是自願幫忙。",
+  "why": "大家喜歡和她工作，因為她總是「自願」幫忙，用 volunteers。",
+  "no": "begins 是「開始」，forgets 是「忘記」，hates 是「討厭」，忘記或討厭幫忙都不會讓人喜歡和她一起工作。",
+  "tip": "volunteer to＋原形動詞＝自願做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我哥哥喜歡喝冰的，所以他喝可樂前總是先放進冰箱。",
+  "why": "要讓飲料變冰，就放進「冰箱」，用 refrigerator。",
+  "no": "basket 是「籃子」，bottle 是「瓶子」，package 是「包裹」，都不能讓飲料變冰。",
+  "tip": "refrigerator 也常簡稱 fridge。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我們城市的車越來越多，所以停車成了嚴重的問題。",
+  "why": "車子變多，「停車」就變得困難，用 parking。",
+  "no": "jumping 是「跳」，learning 是「學習」，smoking 是「吸菸」，都不是車子變多造成的問題。",
+  "tip": "so 前面是原因，後面是結果。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這裡夠亮了。我覺得我們不需要檯燈。",
+  "why": "不需要檯燈，表示這裡夠「亮」，用 bright。",
+  "no": "clean 是「乾淨的」，quiet 是「安靜的」，safe 是「安全的」，都和要不要開燈無關。",
+  "tip": "形容詞＋enough＝夠……；enough 放在形容詞後面。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我兒子的鞋子太小了。我要買一雙新的給他。",
+  "why": "鞋子要用 pair 來數，a new pair＝一雙新的。",
+  "no": "mate 是「伙伴」，number 是「號碼」，price 是「價格」，都不能代替鞋子。",
+  "tip": "a pair of shoes／socks／pants＝一雙／一條……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我媽媽叫我好幾次寄電子郵件給在英國的表哥，但我總是忘記做。",
+  "why": "媽媽說了好幾次，表示他一直「忘記」，用 forget。",
+  "no": "learn 是「學習」，try 是「嘗試」，volunteer 是「自願」，都和媽媽要叫好幾次的情況不合。",
+  "tip": "forget to＋動詞＝忘記去做；forget＋動名詞＝忘記做過。"
+ },
+ {
+  "tag": "基測",
+  "zh": "黃先生是個商人，他在他的超市裡賣很多東西。",
+  "why": "經營超市賣東西的人是「商人」，用 businessman。",
+  "no": "driver 是「司機」，singer 是「歌手」，police officer 是「警察」，都不賣東西。",
+  "tip": "分號後面的句子在解釋前面的職業。"
+ },
+ {
+  "tag": "基測",
+  "zh": "吉娜一直都很喜歡寫作。事實上，她喜歡到決定要當作家。",
+  "why": "後面說她非常喜歡寫作，所以是 fond of（喜歡）。",
+  "no": "embarrassed by 是「對…感到尷尬」，safe in 是「在…很安全」，worried about 是「擔心」，都和決定當作家不符。",
+  "tip": "be fond of＝喜歡，後面接名詞或動名詞。"
+ },
+ {
+  "tag": "基測",
+  "zh": "看到你右邊的尺了嗎？請把它遞給我，我需要畫一條線。",
+  "why": "把東西「遞給」別人用 hand。",
+  "no": "check 是「檢查」，collect 是「收集」，turn 是「轉」，都不能接 it to me 表示遞過來。",
+  "tip": "hand＋東西＋to＋人＝把某物遞給某人；hand 當動詞是「遞」。"
+ },
+ {
+  "tag": "基測",
+  "zh": "你已經連續一個星期早餐都吃一樣的東西了。要不要換點不一樣的？",
+  "why": "一直吃一樣的，想換點「不同的」，用 different。",
+  "no": "bright 是「明亮的」，helpful 是「有幫助的」，round 是「圓的」，都和換口味無關。",
+  "tip": "something＋形容詞；for a change＝換換口味。"
+ },
+ {
+  "tag": "基測",
+  "zh": "瑪莉亞是我的祖母。她有一個女兒和兩個兒子。我爸爸是她的大兒子。",
+  "why": "我爸爸是她的兒子，所以她是我的「祖母」，用 grandmother。",
+  "no": "sister、mother、teacher 都不符合「我爸爸是她兒子」的關係。",
+  "tip": "爸爸的媽媽是 grandmother；畫家族關係圖最好判斷。"
+ },
+ {
+  "tag": "基測",
+  "zh": "有了這座新橋，這個鎮的生活會變得更方便。",
+  "why": "蓋了橋，交通變好，生活更「方便」，用 convenient。",
+  "no": "useful 是「有用的」，一般不說生活變得有用；boring 是「無聊的」，serious 是「嚴重的」，都不是新橋帶來的好處。",
+  "tip": "With＋名詞＝有了……；more＋形容詞是比較級。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我非常喜歡麵包，我通常在麵包店買早餐。",
+  "why": "買麵包的地方是「麵包店」，用 bakery。",
+  "no": "bank 是「銀行」，fire station 是「消防局」，post office 是「郵局」，都不賣麵包。",
+  "tip": "bake（烘焙）→bakery（麵包店）。"
+ },
+ {
+  "tag": "基測",
+  "zh": "如果你遵照老師說的訣竅，你就會成為一個好的學習者。",
+  "why": "老師給的方法要「遵照」，follow the tips。",
+  "no": "do 不搭配 tips；ask 是「詢問」，answer 是「回答」，都不能表達照著做。",
+  "tip": "follow＋建議／規則／指示＝遵守、照著做。"
+ },
+ {
+  "tag": "基測",
+  "zh": "如果我們搭兩點的火車，我們會在四點半抵達台中。",
+  "why": "搭火車在某時「抵達」某地，用 arrive。",
+  "no": "belong 是「屬於」，drop 是「掉落」，park 是「停車」，都不能接 in Taichung 表示到達。",
+  "tip": "arrive in＋大地方；arrive at＋小地方。"
+ },
+ {
+  "tag": "基測",
+  "zh": "史密斯老師非常擅長說故事，所以她的學生都很喜歡她課上的故事時間。",
+  "why": "學生喜歡故事時間，表示她說故事「很棒」，be excellent at。",
+  "no": "convenient 是「方便的」，lucky 是「幸運的」，ready 是「準備好的」，都不能接 at telling stories 表示擅長。",
+  "tip": "be excellent at＋動名詞＝非常擅長做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我當學生時喜歡坐在教室前面，這樣比較看得清楚黑板上的字。",
+  "why": "坐前面為了看清楚「黑板」上的字，用 blackboard。",
+  "no": "desk 是「書桌」，dictionary 是「字典」，postcard 是「明信片」，坐前面不會讓這些字看得更清楚。",
+  "tip": "so that＋子句表示目的。"
+ },
+ {
+  "tag": "基測",
+  "zh": "立明：你覺得台灣的天氣怎麼樣？溫蒂：嗯，太熱了。我只想整天待在有冷氣的房間。",
+  "why": "天氣太熱，想待在「有冷氣的」房間，用 air-conditioned；前面的 an 也配合母音開頭。",
+  "no": "illegal 是「違法的」，expensive 是「昂貴的」，interesting 是「有趣的」，都不能解決太熱的問題。",
+  "tip": "air-conditioned＝有空調的。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我覺得在陽明山泡溫泉很棒。",
+  "why": "在溫泉裡做的事是「泡澡」，take a bath。",
+  "no": "take an interest 是「產生興趣」，take a trip 是「旅行」，不會在溫泉「裡面」；take some medicine 是「吃藥」。",
+  "tip": "take a bath＝泡澡、洗澡；hot spring＝溫泉。"
+ },
+ {
+  "tag": "基測",
+  "zh": "雛鳥還是很餓，所以鳥爸媽得飛出去找更多食物。",
+  "why": "小鳥還餓，父母要去「尋找」食物，用 look for。",
+  "no": "get off 是「下車」，give up 是「放棄」，put on 是「穿上」，都不能接 food 表示找食物。",
+  "tip": "look for＝尋找（過程）；find＝找到（結果）。"
+ },
+ {
+  "tag": "基測",
+  "zh": "小男孩真的長得很快。我的兩個兒子都已經比我高了。",
+  "why": "後面有 than，要用比較級 taller。",
+  "no": "tall 是原級，不能接 than；tallest 和 the tallest 是最高級，不能和 than 一起用。",
+  "tip": "比較級＋than；最高級前面加 the。"
+ },
+ {
+  "tag": "基測",
+  "zh": "卡爾：你有注意到艾美最近有點太安靜了嗎？雷：有，她今天早上連一句話都沒說。",
+  "why": "問對方有沒有「注意到」別人的變化，用 notice。",
+  "no": "imagine 是「想像」，examine 是「檢查」，review 是「複習」，都不合問句的意思。",
+  "tip": "notice that＋子句＝注意到……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我三歲的弟弟上個月在電視上看了一場魔術表演。從那時起，他一直相信兔子會從帽子裡跑出來。",
+  "why": "看了魔術後，小孩會「相信」兔子會從帽子跑出來，用 believed。",
+  "no": "asked 是「問」，forgot 是「忘記」，planned 是「計畫」，都不合看完魔術後的反應。",
+  "tip": "Since then＋現在完成式＝從那時起一直……。"
+ },
+ {
+  "tag": "基測",
+  "zh": "每個人一生中都會犯錯。重要的是不要重複犯錯。",
+  "why": "「犯錯」的固定說法是 make mistakes。",
+  "no": "does、forgets、takes 都不能和 mistakes 搭配表示犯錯。",
+  "tip": "make a mistake＝犯錯，不說 do a mistake。"
+ },
+ {
+  "tag": "基測",
+  "zh": "彼特：我很喜歡你的包包，它很貴嗎？珍：我不知道多少錢，那是我哥哥的。",
+  "why": "珍回答不知道價錢，所以問的是貴不貴，用 expensive。",
+  "no": "heavy 是「重的」，strong 是「堅固的」，useful 是「有用的」，回答都不會是不知道多少錢。",
+  "tip": "How much…? 和 expensive／cheap 都和價錢有關。"
+ },
+ {
+  "tag": "基測",
+  "zh": "這部很棒的電影的構想來自一本已經被很多人讀過且喜愛的小說。",
+  "why": "可以被「讀」的是小說，用 a novel。",
+  "no": "a brand 是「品牌」，an answer 是「答案」，an experience 是「經驗」，都不能說被很多人閱讀和喜愛。",
+  "tip": "關係代名詞 which 後面的 has been read 是判斷的線索。"
+ },
+ {
+  "tag": "基測",
+  "zh": "麗莎：我討厭用手洗這些褲子。珍：也許我們該買一台機器幫我們洗。明天去買一台吧。",
+  "why": "不想用手洗，要買一台「機器」來洗，用 machine。",
+  "no": "factory 是「工廠」，supermarket 是「超市」，都不可能買一台；towel 是「毛巾」，不會幫忙洗衣服。",
+  "tip": "washing machine＝洗衣機；buy one 指可以買的東西。"
+ },
+ {
+  "tag": "基測",
+  "zh": "法蘭克籃球打得很好。他動作快，投籃也很準。",
+  "why": "打籃球表現好，要 make good shots（投得好）。",
+  "no": "desserts 是「甜點」，music 是「音樂」，shoes 是「鞋子」，都和打籃球的表現無關。",
+  "tip": "shot 在籃球裡是「投籃、射門」。"
+ },
+ {
+  "tag": "基測",
+  "zh": "凱西：可以告訴我你的票號嗎？凱文：B101。",
+  "why": "B101 是一組編號，所以問的是票的「號碼」，用 number。",
+  "no": "date 是「日期」，size 是「尺寸」，price 是「價格」，回答都不會是 B101。",
+  "tip": "先看答句的形式（字母加數字），再決定問句問什麼。"
+ },
+ {
+  "tag": "基測",
+  "zh": "使用假的信用卡是違法的。",
+  "why": "使用假信用卡是犯法的事，用 illegal。",
+  "no": "boring 是「無聊的」，foreign 是「外國的」，ideal 是「理想的」，都不能形容用假卡這件事。",
+  "tip": "fake 東西相關的事情常和 illegal 一起出現。"
+ },
+ {
+  "tag": "基測",
+  "zh": "有了電子郵件和電話，溝通變得更容易，世界也變得越來越小。",
+  "why": "電子郵件和電話讓「溝通」更容易，用 communication。",
+  "no": "experience 是「經驗」，difference 是「差異」，software 是「軟體」，都不是電話和電子郵件讓它變容易的東西。",
+  "tip": "communicate（溝通）→communication（名詞）。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我爺爺很會做菜，我們去看他時，他總是為我們準備一頓大餐。",
+  "why": "很會做菜，所以會「準備」大餐，用 prepares。",
+  "no": "burns 是「燒焦」，collects 是「收集」，welcomes 是「歡迎」，都不能接 a big meal 表示做菜。",
+  "tip": "prepare a meal＝準備一頓飯。"
+ },
+ {
+  "tag": "基測",
+  "zh": "凱西：這些花要做什麼？奧斯卡：我們要用它們來裝飾聖誕樹。你可以幫我們把花放到樹上嗎？",
+  "why": "用花來「裝飾」聖誕樹，用 decorate。",
+  "no": "celebrate 是「慶祝」，要接節日；create 是「創造」，produce 是「生產」，都不能接 the Christmas tree 表示布置。",
+  "tip": "decorate＋地方／東西＝裝飾；celebrate＋節日＝慶祝。"
+ },
+ {
+  "tag": "基測",
+  "zh": "保羅和他女朋友每天晚上都會在電話上和對方聊天。",
+  "why": "「在電話上和人說話」用 talk to each other on the phone。",
+  "no": "find out 是「查出」，get married to 是「和…結婚」，give up 是「放棄」，都不能和 on the phone 每晚做。",
+  "tip": "talk to／with＋人＝和某人說話。"
+ },
+ {
+  "tag": "基測",
+  "zh": "聖誕節快到了。珍和她哥哥正忙著用聖誕樹和花布置房子。",
+  "why": "用聖誕樹和花「布置」房子，用 decorating。",
+  "no": "visiting 是「拜訪」，building 是「建造」，cleaning 是「打掃」，都不能接 with a Christmas tree。",
+  "tip": "be busy＋動名詞＝忙著做某事。"
+ },
+ {
+  "tag": "基測",
+  "zh": "比利：我已經修電腦修了三個多小時，但它還是不能用。娜娜：你何不先休息一下，晚點再試？也許到時候你會做得比較好。",
+  "why": "先休息再「晚點」試，用 later。",
+  "no": "early 是「早」，finally 是「最後」，once 是「一次、曾經」，都和休息之後再試的語意不合。",
+  "tip": "later＝稍後；then 指的是那個稍後的時間。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我十年前最後一次見到你兒子時，他還是個瘦小的男孩，但現在他是個高大強壯的男人。",
+  "why": "but 前後相反：thin（瘦）對比 strong（強壯）。",
+  "no": "careful 是「小心的」，common 是「普通的」，difficult 是「困難的」，都不能和 thin little 形成對比。",
+  "tip": "but 連接相反的描述，找出相對的字。"
+ },
+ {
+  "tag": "基測",
+  "zh": "那個小孩想拿起盤子時，盤子從桌上掉下來，撞到地板摔成碎片。",
+  "why": "盤子從桌上「掉落」，用 dropped。",
+  "no": "arrived 是「到達」，jumped 是「跳」，盤子不會自己跳；hung 是「懸掛」，都不能接 from the table, hit the floor。",
+  "tip": "drop＝掉落，過去式 dropped 要重複 p。"
+ },
+ {
+  "tag": "基測",
+  "zh": "郵差送包裹來的時候我不在家，所以我得自己去郵局拿。",
+  "why": "送包裹、和郵局有關的人是「郵差」，mail carrier。",
+  "no": "bus driver 是「公車司機」，police officer 是「警察」，shopkeeper 是「店主」，都不負責送包裹。",
+  "tip": "mail carrier＝mailman＝郵差。"
+ },
+ {
+  "tag": "基測",
+  "zh": "撿破碗盤的時候要小心，別割傷自己。",
+  "why": "別割傷自己，所以要「小心」，用 careful。",
+  "no": "honest 是「誠實的」，polite 是「有禮貌的」，strong 是「強壯的」，都和避免受傷無關。",
+  "tip": "Be careful＋when 子句＝做……時要小心。"
+ },
+ {
+  "tag": "基測",
+  "zh": "馬克：我最近運動很多，但還是瘦不下來。朵莉絲：只運動是不夠的，你也應該節食。吃對的食物對控制體重非常重要。",
+  "why": "後面說「吃對的食物」很重要，所以建議他「節食」，go on a diet。",
+  "no": "quit eating 是「不吃東西」，不健康也不是吃對的食物；start an exercise class 還是運動，他已經運動很多了；take some medicine 是「吃藥」，和吃對的食物無關。",
+  "tip": "go on a diet＝節食、控制飲食。"
+ },
+ {
+  "tag": "基測",
+  "zh": "在台灣，一個學年的第一學期通常在九月開始。",
+  "why": "一個學年分成兩個「學期」，用 semester。",
+  "no": "example 是「例子」，rule 是「規則」，system 是「系統」，都不能說在九月開始。",
+  "tip": "school year＝學年；semester＝學期。"
+ },
+ {
+  "tag": "基測",
+  "zh": "珍妮佛．索莎是我最喜歡的歌手。我會唱她所有的歌。",
+  "why": "歌手唱的是「歌」，sing all of her songs。",
+  "no": "news 是「新聞」，tapes 是「錄音帶」，words 是「字、話」，都不是會唱的東西。",
+  "tip": "sing＋songs 是自然的搭配。"
+ },
+ {
+  "tag": "基測",
+  "zh": "薇薇安：我很久沒見到凱西了。她好嗎？邦妮：喔，她六月結婚了，搬到她丈夫那裡住。",
+  "why": "後面提到她丈夫，表示她「結婚」了，get married。",
+  "no": "cute 是「可愛的」，hungry 是「餓的」，comfortable 是「舒服的」，都和搬到丈夫家無關。",
+  "tip": "get married＝結婚（動作）；be married＝已婚（狀態）。"
+ },
+ {
+  "tag": "基測",
+  "zh": "我把肉煮太久了，所以肉都燒焦變黑了。",
+  "why": "煮太久會「燒焦」，用 burned。",
+  "no": "kept 是「保存」，prepared 是「準備」，tasted 是「嚐」，都不能表示肉煮過頭變黑。",
+  "tip": "burn＝燒焦、燒傷；burned 也可寫成 burnt。"
+ },
+ {
+  "tag": "基測",
+  "zh": "提姆：你不餓嗎？艾米：不餓。我中午吃的還很飽。",
+  "why": "不餓是因為午餐還「很飽」，用 full。",
+  "no": "strong 是「強壯的」，thirsty 是「口渴的」，tired 是「累的」，都不能說明不餓的原因。",
+  "tip": "full＝吃飽的；hungry＝餓的。"
+ },
+ {
+  "tag": "106",
+  "zh": "我們很驚訝莎莉和雷決定結婚。沒人知道為什麼，他們常常吵架，在一起也不快樂。",
+  "why": "常吵架又不快樂卻要結婚，大家不知道「原因」，用 why。",
+  "no": "where 是「哪裡」，when 是「什麼時候」，how 是「如何」，後面描述的是不快樂，和地點、時間、方法無關。",
+  "tip": "驚訝＋後面列出相反事實，常是問 why。"
+ },
+ {
+  "tag": "103",
+  "zh": "奧利佛看到他最喜歡的樂團時開心得大叫。他一直大聲說：「我愛你們！」",
+  "why": "後面說他「大聲說」，表示他「大叫」，用 shouted。",
+  "no": "waited 是「等待」，listened 是「聽」，agreed 是「同意」，都和大聲說不符。",
+  "tip": "shout with joy＝高興得大叫。"
+ },
+ {
+  "tag": "103",
+  "zh": "這個農場越來越多牛生病了。問題嚴重到農場明天起要關閉。",
+  "why": "嚴重到要關閉農場，問題很「嚴重」，用 serious。",
+  "no": "heavy 是「重的」，popular 是「受歡迎的」，strong 是「強壯的」，都不能形容問題。",
+  "tip": "problem 搭配 serious／big，不用 heavy。"
+ },
+ {
+  "tag": "106",
+  "zh": "我很高興學校讓學生穿制服。我不用擔心要穿什麼衣服上學。",
+  "why": "不用煩惱穿什麼衣服，是因為要穿「制服」，用 uniforms。",
+  "no": "belts 是「皮帶」，caps 是「帽子」，gloves 是「手套」，都不能解決整套衣服穿什麼的問題。",
+  "tip": "have＋人＋原形動詞＝讓某人做某事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "吉姆總是忘記我的生日。他問過我很多次了，還是記不住。",
+  "why": "問了很多次還是「記不住」，用 remember。",
+  "no": "answer 是「回答」，celebrate 是「慶祝」，understand 是「理解」，都不能和前面的 forgets 呼應。",
+  "tip": "forget 和 remember 意思相反，常在前後句互相呼應。"
+ },
+ {
+  "tag": "103",
+  "zh": "有些歌很快就被遺忘了。一首真正的好歌能通過時間的考驗，被記住很多很多年。",
+  "why": "被記住很多年，表示通過了「時間」的考驗，用 the test of time。",
+  "no": "knowledge 是「知識」，sound 是「聲音」，weather 是「天氣」，都和被記住多年無關。",
+  "tip": "stand／pass the test of time＝經得起時間考驗。"
+ },
+ {
+  "tag": "106",
+  "zh": "我姊姊想買車，但她的錢不夠。",
+  "why": "想買車和錢不夠意思相反，用 but。",
+  "no": "because 是「因為」，錢不夠不是想買車的原因；if 是「如果」，or 是「或者」，都不能表達轉折。",
+  "tip": "but 連接意思相反的兩件事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾美的爸爸病得很重。醫生也無能為力，所以艾美去廟裡為他祈禱。",
+  "why": "去廟裡為生病的家人「祈禱」，用 pray。",
+  "no": "care 要接 for 或 about；count 是「數」，look 是「看」，都不是去廟裡做的事。",
+  "tip": "pray for＋人＝為某人祈禱。"
+ },
+ {
+  "tag": "會考",
+  "zh": "克里斯：哪個顏色我穿比較好看？潘妮：我覺得紫色比較好。你穿紫色很好看。",
+  "why": "回答是 purple（紫色），所以問的是「顏色」，用 color。",
+  "no": "grade 是「成績」，shape 是「形狀」，size 是「尺寸」，回答都不會是紫色。",
+  "tip": "look great in＋顏色＝穿某顏色很好看。"
+ },
+ {
+  "tag": "111",
+  "zh": "回答那道數學題對我們來說很簡單，因為我們已經做過很多次同類型的題目。",
+  "why": "做過很多次，所以很「簡單」，用 easy。",
+  "no": "common 是「常見的」，safe 是「安全的」，special 是「特別的」，都不能說明做題目的難度。",
+  "tip": "because 後面的原因能推出前面的形容詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "每次我們家出門，我弟弟總是最後一個準備好。我們常常得等他很久。",
+  "why": "大家要等他，表示他最晚「準備好」，用 get ready。",
+  "no": "cheer up 是「振作」，give up 是「放棄」，slow down 是「放慢」，都不是出門前要完成的事。",
+  "tip": "get ready＝準備好；the last one to＋動詞＝最後一個做……的人。"
+ },
+ {
+  "tag": "會考",
+  "zh": "辛蒂打掃完房間後，看看四周，為自己感到驕傲。",
+  "why": "感到驕傲是因為「做完」了，finish＋動名詞，用 finished。",
+  "no": "liked 是「喜歡」，minded 是「介意」，missed 是「錯過、想念」，都不能說明為什麼會為自己驕傲。",
+  "tip": "finish＋動名詞＝做完某事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "李先生在同一家店工作了十年，他從沒想過要換工作。",
+  "why": "在同一家店做十年，從沒想過「換」工作，用 changing。",
+  "no": "finding 是「找」，remembering 是「記得」，starting 是「開始」，都和在同一個地方待很久不構成合理的對照。",
+  "tip": "think about＋動名詞＝考慮做某事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "麗莎很高興她歷史考試拿到好成績。她準備了好幾天。",
+  "why": "考試拿到好「成績」，用 grade。",
+  "no": "idea 是「主意」，lesson 是「課」，question 是「問題」，都不是考試的結果。",
+  "tip": "get a good grade on＋考試＝考試拿到好成績。"
+ },
+ {
+  "tag": "111",
+  "zh": "颱風離開後我們還是看不到太陽，因為新聞說更大的雨很快就會接著來。",
+  "why": "颱風走了還有更大的雨「接著來」，用 follow。",
+  "no": "catch 是「抓住」，move 是「移動」，stop 是「停止」，雨停就看得到太陽，和前面矛盾。",
+  "tip": "follow＝跟在後面發生、接著來。"
+ },
+ {
+  "tag": "會考",
+  "zh": "海倫：你可以關掉電視嗎？有噪音我沒辦法讀書。特洛伊：你回房間就聽不到了。",
+  "why": "聽得到、會干擾讀書的是「噪音」，用 noise。",
+  "no": "heat 是「熱」，power 是「電力」，light 是「光」，都不是用聽的。",
+  "tip": "後面的 hear 是判斷的線索。"
+ },
+ {
+  "tag": "會考",
+  "zh": "消防員進入失火的房子前要戴面罩，這樣煙才不會跑進他們的鼻子和喉嚨。",
+  "why": "防止煙進入鼻子和喉嚨的是「面罩」，用 masks。",
+  "no": "belts 是「皮帶」，gloves 是「手套」，jackets 是「外套」，都擋不住煙。",
+  "tip": "so 後面是目的，用來判斷要穿戴什麼。"
+ },
+ {
+  "tag": "會考",
+  "zh": "雖然已經過了十年，羅納德談到他錯過和最喜歡的棒球員合照的機會時，仍然很難過。",
+  "why": "「錯過機會」用 miss the chance，用 missed。",
+  "no": "failed 後面要接 to＋動詞；ended 是「結束」，broke 是「打破」，都不能接 the chance。",
+  "tip": "miss the chance to＋動詞＝錯過做某事的機會。"
+ },
+ {
+  "tag": "113",
+  "zh": "在這麼糟的天氣去爬山不是個好主意。我們應該等颱風走了再去。",
+  "why": "颱風帶來壞「天氣」，bad weather。",
+  "no": "chance 是「機會」，dream 是「夢想」，habit 是「習慣」，都和颱風無關。",
+  "tip": "in bad weather＝在惡劣天氣中。"
+ },
+ {
+  "tag": "113",
+  "zh": "我的脖子痛到連頭都轉不了。",
+  "why": "轉頭要用到「脖子」，用 neck。",
+  "no": "arm 是「手臂」，knee 是「膝蓋」，stomach 是「胃」，痛起來都不會讓人無法轉頭。",
+  "tip": "so…that…＝太……以至於……，用結果推部位。"
+ },
+ {
+  "tag": "會考",
+  "zh": "強森太太聽力不太好。如果你需要和她說話，你必須大聲喊。",
+  "why": "對方聽不清楚，所以要「大聲說」，用 shout。",
+  "no": "explain 是「解釋」，hurry 是「趕快」，listen 是「聽」，都不能讓她聽得到。",
+  "tip": "can't hear well→要 speak loudly 或 shout。"
+ },
+ {
+  "tag": "會考",
+  "zh": "史蒂文想當廚師，因為他喜歡看別人享受他做的食物。",
+  "why": "做食物給別人吃的是「廚師」，用 cook。",
+  "no": "doctor 是「醫生」，driver 是「司機」，farmer 是「農夫」，都不是準備食物給人吃的人。",
+  "tip": "cook 當名詞是「廚師」，不是 cooker（鍋子）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "凱爾非常驕傲，總是覺得自己是對的。這就是為什麼他做錯事也從不道歉。",
+  "why": "總覺得自己對又不道歉，表示他很「驕傲」，用 proud。",
+  "no": "lazy 是「懶惰的」，quiet 是「安靜的」，serious 是「嚴肅的」，都不能說明不道歉的原因。",
+  "tip": "proud 可以是「自豪的」，也可以是「驕傲自大的」。"
+ },
+ {
+  "tag": "106",
+  "zh": "以前大家覺得寄電子郵件和在網路上看新聞是很新奇的想法，但現在它已經是日常生活的一部分了。",
+  "why": "In the past 和 but now 形成對比：以前是「新鮮、新奇」的，現在很普遍，用 fresh。",
+  "no": "simple 是「簡單的」，popular 是「普遍的」，good 是「好的」，都不能和「現在已成日常」形成對比。",
+  "tip": "fresh idea＝新的、新奇的想法。"
+ },
+ {
+  "tag": "111",
+  "zh": "別讓孩子們在河裡游泳。我們不知道河有多深，可能會有危險。",
+  "why": "河水會有危險是因為不知道有多「深」，用 deep。",
+  "no": "far 是「遠」，long 是「長」，thick 是「厚」，都不是游泳的危險來源。",
+  "tip": "How deep is…?＝……有多深？"
+ },
+ {
+  "tag": "108",
+  "zh": "湯姆談到他的鄰居時，聲音會提高。他講得更快，臉變得更紅，你幾乎可以看到他眼裡在冒火。",
+  "why": "生氣時「聲音提高」，用 rises。",
+  "no": "appears 是「出現」，drops 是「下降」，grows 是「成長」，都不能形容生氣時的聲音。",
+  "tip": "voice rises＝聲音提高；voice drops＝聲音變低。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我不敢相信你才剛開始寫作業。我不是叫你一回家就寫嗎？",
+  "why": "應該一回家就寫，結果他「才剛」開始，用 just。",
+  "no": "also 是「也」，even 是「甚至」，still 是「仍然」，都不能表達剛剛才開始。",
+  "tip": "just＋過去式／現在完成式＝剛剛才……。"
+ },
+ {
+  "tag": "109",
+  "zh": "我媽媽洗碗時會戴手套，讓手不碰到水。",
+  "why": "讓手不碰到水要戴「手套」，用 gloves。",
+  "no": "jacket 是「外套」，ring 是「戒指」，socks 是「襪子」，都不能保護手。",
+  "tip": "put on＝戴上、穿上；keep A away from B＝讓 A 遠離 B。"
+ },
+ {
+  "tag": "112",
+  "zh": "丹尼斯喜歡在公開場合唱歌。他對自己美妙的嗓音感到自豪。",
+  "why": "對嗓音自豪，喜歡在公開場合「唱歌」，用 singing。",
+  "no": "dancing 是「跳舞」，drawing 是「畫畫」，shopping 是「購物」，都和嗓音無關。",
+  "tip": "enjoy＋動名詞＝喜歡做某事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "迪倫看起來比他的實際年齡年輕很多。雖然他已經三十歲了，很多人第一次見到他都以為他還在念高中。",
+  "why": "看起來比實際「年齡」年輕，用 age。",
+  "no": "time 是「時間」，mind 是「頭腦」，face 是「臉」，都不能和 younger than 比較。",
+  "tip": "look younger than one's age＝看起來比實際年齡年輕。"
+ },
+ {
+  "tag": "109",
+  "zh": "我們鎮附近的海灘是個很危險的地方。每年夏天至少有一個小孩在那裡溺水。",
+  "why": "每年都有小孩溺水，表示海灘很「危險」，用 dangerous。",
+  "no": "exciting 是「刺激的」，lonely 是「寂寞的」，popular 是「受歡迎的」，都不能說明為什麼每年有人溺斃。",
+  "tip": "後一句的事實是判斷形容詞的根據。"
+ },
+ {
+  "tag": "會考",
+  "zh": "別忘了爸媽要到下週三才會回家。在那之前，我們得自己準備三餐。",
+  "why": "Until then＝直到那時（下週三）為止，用 then。",
+  "no": "late 是「晚」，now 是「現在」，today 是「今天」，都不能指前面說的下週三。",
+  "tip": "then 可以代替前面提過的時間點。"
+ },
+ {
+  "tag": "111",
+  "zh": "凱文的錢只夠買包包或鞋子其中一樣。那是個很難做的選擇，因為兩樣他都喜歡。",
+  "why": "只能買一樣又兩樣都喜歡，是很難的「選擇」，make a choice。",
+  "no": "gift 是「禮物」，rule 是「規則」，trick 是「把戲」，都不能和 make 表示二選一。",
+  "tip": "make a choice＝做選擇。"
+ },
+ {
+  "tag": "會考",
+  "zh": "抱歉，施小姐現在不方便講電話。可以請您晚點再打來嗎？",
+  "why": "現在不能講，請對方「晚點」再打，call back later。",
+  "no": "finally 是「最後」，next 單獨用不能表示晚一點，slowly 是「慢慢地」，都不合。",
+  "tip": "call back later＝稍後回電。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我以前擁有這家店，但生意開始變差時我把它賣掉了。",
+  "why": "能把店賣掉，表示以前「擁有」它，used to own。",
+  "no": "buy 是「買」，used to buy 是以前常在這裡買東西，不能賣店；pass 是「經過」，visit 是「拜訪」，都不能說明為什麼能賣掉店。",
+  "tip": "used to＋原形動詞＝以前曾經……（現在不再）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "昨天比賽時，茱莉差一點就第一個衝過終點線。但她在最後一秒跌倒，最後只拿到第三名。",
+  "why": "最後只拿第三名，表示她「差一點」就第一，用 almost。",
+  "no": "already 是「已經」，finally 是「最後終於」，quickly 是「很快地」，都表示她真的第一個到，和第三名矛盾。",
+  "tip": "almost＝幾乎、差一點，事情最後沒有發生。"
+ },
+ {
+  "tag": "會考",
+  "zh": "馬克很用功，從不缺課。他生病時也去上學。",
+  "why": "生病也去上學，表示從不「缺」課，用 misses。",
+  "no": "loses 是「遺失」，changes 是「改變」，forgets 是「忘記」，都不能接 classes 表示缺席。",
+  "tip": "miss a class＝缺課。"
+ },
+ {
+  "tag": "會考",
+  "zh": "跳舞可以是兩個陌生人之間的共同語言。他們一起跳舞時就能了解彼此。",
+  "why": "能讓陌生人互相了解的，就像「共同語言」，用 common language。",
+  "no": "good habit 是「好習慣」，new hobby 是「新嗜好」，difficult job 是「困難的工作」，都不能說明為什麼能互相了解。",
+  "tip": "後一句在解釋前一句的比喻。"
+ },
+ {
+  "tag": "113",
+  "zh": "如果老闆知道你走路上班只要五分鐘，「交通很塞」大概是遲到最糟糕的藉口。",
+  "why": "走路只要五分鐘，用塞車當理由最說不過去，是「最糟」的藉口，用 worst。",
+  "no": "easiest 是「最簡單的」，oldest 是「最老的」，smartest 是「最聰明的」，都和這個藉口說不通的情況不符。",
+  "tip": "bad 的最高級是 worst。"
+ },
+ {
+  "tag": "103",
+  "zh": "李小姐是個誠實的女商人。剛剛在她店裡，她把我上週留在桌上的皮夾還給我。",
+  "why": "把別人遺落的皮夾還回去，表示她很「誠實」，用 honest。",
+  "no": "famous 是「有名的」，important 是「重要的」，smart 是「聰明的」，都和還皮夾無關；題目的 a(n) 配合母音開頭 honest（h 不發音）。",
+  "tip": "honest 的 h 不發音，前面用 an。"
+ },
+ {
+  "tag": "105",
+  "zh": "牆上的油漆沒有十年前那麼亮了。它已經從白色變成灰色了。",
+  "why": "從白變灰，表示沒那麼「亮」了，用 bright。",
+  "no": "heavy 是「重的」，sure 是「確定的」，young 是「年輕的」，都不能形容顏色變暗。",
+  "tip": "not as＋形容詞＋as＝沒有……那麼……。"
+ },
+ {
+  "tag": "104",
+  "zh": "服務生被要求要有禮貌；他們應該總是微笑，並記得說「歡迎光臨」和「請」。",
+  "why": "保持微笑、說「歡迎光臨」和「請」，就是「有禮貌」，用 polite。",
+  "no": "honest 是「誠實的」，special 是「特別的」，strong 是「強壯的」，都和分號後面的說明不符。",
+  "tip": "分號後面的句子在具體說明前面的形容詞。"
+ },
+ {
+  "tag": "113",
+  "zh": "服務台新來的人接電話像個機器人。他的聲音沒有高低起伏，你聽不出他是高興還是難過。",
+  "why": "聲音沒有起伏又聽不出情緒，像「機器人」，用 robot。",
+  "no": "father 是「父親」，foreigner 是「外國人」，radio 是「收音機」，都不會被拿來形容沒有情緒的聲音。",
+  "tip": "like a＋名詞＝像……一樣。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我沒寫作業，所以老師說我必須放學後留下來寫完。",
+  "why": "沒寫作業，老師要求他「必須」留下，用 had to。",
+  "no": "failed to 是「沒能」，hoped to 是「希望」，used to 是「以前常常」，都不是老師的要求。",
+  "tip": "have to＝必須，過去式是 had to。"
+ },
+ {
+  "tag": "107",
+  "zh": "有了新的公車路線，芬妮上學方便多了。現在她省下很多時間。",
+  "why": "新公車路線讓她省時間，上學更「方便」，用 convenient。",
+  "no": "useful 是「有用的」，possible 是「可能的」，interesting 是「有趣的」，都不能直接說明省時間的好處。",
+  "tip": "convenient 常和交通、省時間的情境一起出現。"
+ },
+ {
+  "tag": "107",
+  "zh": "住在肯隔壁的女人對他來說是個陌生人。他們從沒見過面，他甚至不知道她的名字。",
+  "why": "沒見過面也不知道名字，是「陌生人」，用 stranger。",
+  "no": "daughter 是「女兒」，friend 是「朋友」，teacher 是「老師」，都一定認識對方。",
+  "tip": "stranger＝陌生人，不是「奇怪的人」。"
+ },
+ {
+  "tag": "112",
+  "zh": "我今天沒搭公車，因為車上客滿了。所有座位都有人坐，還有很多學生站著。",
+  "why": "座位都坐滿又有人站，公車「客滿」，用 full。",
+  "no": "dirty 是「髒的」，fast 是「快的」，wrong 是「錯的」，都和座位被坐滿無關。",
+  "tip": "full＝滿的；後一句在說明為什麼是 full。"
+ },
+ {
+  "tag": "會考",
+  "zh": "上週末的大雪讓我們無法出門，所以我們就待在家看電視。",
+  "why": "讓人不能出門的是「大」雪，heavy snow。",
+  "no": "common 是「普通的」，enough 是「足夠的」，full 是「滿的」，都不能形容雪下得很大。",
+  "tip": "雨雪很大用 heavy：heavy rain、heavy snow。"
+ },
+ {
+  "tag": "112",
+  "zh": "珍妮已經四十歲了，沒有工作，還常給父母惹麻煩。對他們來說，她真是個令人頭痛的人。",
+  "why": "常惹麻煩的人讓父母「頭痛」，用 headache。",
+  "no": "daughter 是「女兒」，她本來就是女兒，不用 really 強調；example 是「榜樣」，gift 是「禮物」，都和惹麻煩相反。",
+  "tip": "headache 也可以比喻「令人頭痛的人或事」。"
+ },
+ {
+  "tag": "會考",
+  "zh": "這家店的服務很差；我寄電子郵件問問題，從來沒得到任何回覆。",
+  "why": "問問題不回，表示「服務」很差，用 service。",
+  "no": "item 是「品項」，business 是「生意」，price 是「價格」，都和回覆客人問題無關。",
+  "tip": "service＝服務；customer service＝客服。"
+ },
+ {
+  "tag": "會考",
+  "zh": "吉兒很不高興城市公園因為音樂節而關閉，因為現在她不能在那裡慢跑了。",
+  "why": "不能去慢跑，所以她「不高興」，用 unhappy。",
+  "no": "excited 是「興奮的」，proud 是「驕傲的」，scared 是「害怕的」，都不是不能慢跑的心情。",
+  "tip": "because 後面的原因要和情緒對得上。"
+ },
+ {
+  "tag": "107",
+  "zh": "那家工廠多年來一直把垃圾丟進河裡。現在必須採取行動制止這件事。",
+  "why": "要制止這件事，就要「採取行動」，take action。",
+  "no": "chances 是「機會」，exercise 是「運動」，notes 是「筆記」，都不能和 be taken to stop 搭配。",
+  "tip": "take action＝採取行動，action 不可數。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你不借錢給艾美是明智的。她借了東西從來不還。",
+  "why": "她借了不還，不借她錢是「明智的」，用 wise。",
+  "no": "crazy 是「瘋狂的」，wrong 是「錯的」，都和後面的理由相反；helpful 是「有幫助的」，不借錢不算幫忙。",
+  "tip": "人＋be＋wise＋to＋動詞＝某人做某事是明智的。"
+ },
+ {
+  "tag": "109",
+  "zh": "不用出門就能用電話買火車票真好。它幫我們省下很多時間。",
+  "why": "不用出門就能買票，「節省」時間，用 saves。",
+  "no": "lends 是「借出」，prepares 是「準備」，takes 會變成花了很多時間，意思相反。",
+  "tip": "save＋人＋時間／錢＝幫某人節省時間或錢。"
+ },
+ {
+  "tag": "113",
+  "zh": "潔絲敏計畫在鄉下度過夏天，但她一到那裡，就開始想念城市的吵鬧。",
+  "why": "but 表示出乎意料：去了鄉下反而「想念」城市的吵鬧，用 miss。",
+  "no": "enjoy 是「享受」，鄉下沒有城市的吵鬧可以享受；mind 是「介意」，notice 是「注意到」，人不在城市也注意不到那裡的噪音。",
+  "tip": "miss 有「想念」的意思，常用在離開後才懷念的東西。"
+ },
+ {
+  "tag": "會考",
+  "zh": "吉米試著小聲說話，但我們都聽到了他說的每一個字。",
+  "why": "but 前後相反：他想「小聲」說，結果大家都聽到，用 low。",
+  "no": "angry 是「生氣的」，clear 是「清楚的」，warm 是「溫暖的」，都不能和大家都聽到形成對比；題目的 a(n) 兩者都可能，看意思判斷。",
+  "tip": "a low voice＝小聲；a loud voice＝大聲。"
+ },
+ {
+  "tag": "110",
+  "zh": "愛德華當了十年電腦工程師。這段經驗在他開自己的電腦店時幫了他很多。",
+  "why": "當了十年工程師，累積的是「經驗」，用 experience。",
+  "no": "chance 是「機會」，hobby 是「嗜好」，knowledge 是「知識」，雖然相關，但 This 指的是「做了十年的工作」，最貼切的是經驗。",
+  "tip": "This＋名詞常回指前一句的整件事。"
+ },
+ {
+  "tag": "112",
+  "zh": "晴天時從這裡要看清楚那些島已經不容易，陰天時就更不可能看到了。",
+  "why": "晴天都不容易看到，陰天更「不可能」，less possible。",
+  "no": "difficult 是「困難的」，less difficult 會變成更容易，意思相反；lucky 是「幸運的」，special 是「特別的」，都和看不看得到無關。",
+  "tip": "even less＋形容詞＝更不……，前後語意要一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "黛安上週得了重感冒。她還太虛弱，不能跟你去爬山。",
+  "why": "感冒剛好身體還很「虛弱」，用 weak。",
+  "no": "busy 是「忙的」，short 是「矮的」，young 是「年輕的」，都和感冒無關。",
+  "tip": "too＋形容詞＋to＋動詞＝太……而不能……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我們學校的籃球隊昨晚贏得全國比賽。我們非常以他們為榮。",
+  "why": "學校球隊贏得全國比賽，大家「以他們為榮」，proud of。",
+  "no": "popular with 是「受…歡迎」，sorry for 是「為…感到難過」，worried about 是「擔心」，都和贏球的心情不符。",
+  "tip": "be proud of＋人＝以某人為榮。"
+ },
+ {
+  "tag": "103",
+  "zh": "萊希很不會看地圖。即使有地圖，她在外國城市還是找不到路。",
+  "why": "有地圖也找不到路，表示她看地圖「有困難」，has trouble。",
+  "no": "is careful about 是「對…很小心」，is good at 是「擅長」，has fun 是「玩得開心」，都和找不到路矛盾。",
+  "tip": "have trouble＋動名詞＝做某事有困難。"
+ },
+ {
+  "tag": "103",
+  "zh": "我覺得路到這裡就結束了，它不會再往前延伸了。我們不是該回頭嗎？",
+  "why": "路到盡頭，不能再往「更遠」去，用 farther（表距離）。",
+  "no": "closer 是「更近」，faster 是「更快」，longer 是「更長」，路的盡頭講的是距離遠近，不是速度或長度。",
+  "tip": "表示距離更遠用 farther；not any farther＝不再更遠。"
+ },
+ {
+  "tag": "會考",
+  "zh": "要成為一個成功的棒球員，你不只需要好運，還需要努力。",
+  "why": "好運加努力，才能「成功」，用 successful。",
+  "no": "young 是「年輕的」，happy 是「快樂的」，friendly 是「友善的」，都不需要運氣和努力才能達成。",
+  "tip": "not only A but also B＝不只 A，還有 B。"
+ },
+ {
+  "tag": "會考",
+  "zh": "慢跑是我唯一喜歡的運動。我覺得其他所有的運動都很無聊。",
+  "why": "慢跑是「唯一」喜歡的，所以「其他全部」都覺得無聊，用 all。",
+  "no": "few 是「很少」，many 是「很多」，some 是「一些」，都不能和 the only 完全對應。",
+  "tip": "the only＋名詞→all other＋名詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你旅行時請寄明信片給我，這樣我就能和你分享樂趣。",
+  "why": "和人一起感受樂趣是「分享」，share the fun with you。",
+  "no": "bring 是「帶來」，miss 是「錯過」，show 是「展示」，都不能和 with you 表示一起享受。",
+  "tip": "share A with B＝和 B 分享 A。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我們講電話時卡蘿聽起來很開心；我能從她的聲音裡感覺到喜悅。",
+  "why": "講電話時只能聽到「聲音」，用 voice。",
+  "no": "eyes 是「眼睛」，mail 是「郵件」，smile 是「微笑」，講電話時都看不到。",
+  "tip": "talk on the phone 的線索指向能聽到的東西。"
+ },
+ {
+  "tag": "會考",
+  "zh": "自從我家附近的捷運線停駛後，上班對我來說變成很糟的經驗。現在我要花兩個多小時才能到辦公室。",
+  "why": "通勤要兩小時以上，是「很糟的」經驗，用 terrible。",
+  "no": "past 是「過去的」，successful 是「成功的」，useful 是「有用的」，都和通勤變得很辛苦不符。",
+  "tip": "since＋過去事件，主要子句用現在完成式。"
+ },
+ {
+  "tag": "111",
+  "zh": "彼得怕黑。他甚至睡覺時都開著燈。",
+  "why": "怕黑所以睡覺時開著「燈」，leave the lights on。",
+  "no": "computer 是「電腦」，fans 是「電扇」，music 是「音樂」，開著都不能解決怕黑。",
+  "tip": "leave＋東西＋on＝讓某物開著。"
+ },
+ {
+  "tag": "112",
+  "zh": "法蘭克．凱恩在電影裡的表現好到很多人預期他會贏得最佳男演員獎。",
+  "why": "表現很好，大家「預期」他會得獎，用 expect。",
+  "no": "forget 是「忘記」，notice 是「注意到」，plan 是「計畫」，都不能接 he will win 表示預料。",
+  "tip": "expect＋子句＝預期、認為會發生。"
+ },
+ {
+  "tag": "105",
+  "zh": "傑克森先生是個非常受歡迎的作家；各個年齡層的人都喜歡他的故事。",
+  "why": "大家都喜歡他的故事，表示他很「受歡迎」，用 popular。",
+  "no": "polite 是「有禮貌的」，handsome 是「英俊的」，honest 是「誠實的」，都和故事受喜愛無關。",
+  "tip": "分號後面在解釋前面的形容詞。"
+ },
+ {
+  "tag": "113",
+  "zh": "這把刀不太好切。它沒有以前那麼鋒利了。",
+  "why": "刀不好切，是因為不夠「鋒利」，用 sharp。",
+  "no": "bright 是「明亮的」，heavy 是「重的」，quick 是「快的」，都不是刀能不能切的原因。",
+  "tip": "sharp＝鋒利的；dull＝鈍的。"
+ },
+ {
+  "tag": "112",
+  "zh": "我試穿了好幾種不同顏色的這款鞋，我覺得白色那雙最適合我。",
+  "why": "後面說白色那雙最好看，所以試的是不同「顏色」，用 colors。",
+  "no": "prices 是「價格」，shapes 是「形狀」，sizes 是「尺寸」，選出來的結果都不會是 white。",
+  "tip": "後面的結果（white pair）會透露前面比較的是什麼。"
+ },
+ {
+  "tag": "會考",
+  "zh": "潘是一位很受歡迎的棒球選手；她的球迷比隊上任何其他球員都多。",
+  "why": "球迷最多，表示很「受歡迎」，用 popular。",
+  "no": "boring 是「無聊的」，heavy 是「重的」，rich 是「有錢的」，都不能說明為什麼球迷多。",
+  "tip": "比較級＋than any other＋單數名詞＝比其他任何一個都……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "明天是山姆在辦公室的最後一天。沒有人知道他為什麼決定離開。",
+  "why": "最後一天上班，表示他決定「離開」，用 leave。",
+  "no": "hide 是「躲藏」，pack 是「打包」，walk 是「走路」，都不能表示離職。",
+  "tip": "leave 可以指離開某地，也可以指辭職離開。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你可以把腳從地上抬起來一點嗎？我想看看我的鑰匙是不是在沙發底下。",
+  "why": "要看沙發下面，請對方把腳「抬起來」，用 raise。",
+  "no": "check 是「檢查」，kick 是「踢」，show 是「展示」，都不能接 off the floor 表示抬離地面。",
+  "tip": "raise＝舉起、抬起（及物動詞）；rise＝上升（不及物）。"
+ },
+ {
+  "tag": "113",
+  "zh": "在牌局中贏了錢之後，傑決定再試一次。他覺得自己可能會第二次也走運。",
+  "why": "剛贏了錢，覺得自己可能還會「幸運」，用 lucky。",
+  "no": "famous 是「有名的」，interested 是「感興趣的」，ready 是「準備好的」，都不是再賭一次的理由。",
+  "tip": "also＋lucky＝也一樣幸運，呼應前面贏錢。"
+ },
+ {
+  "tag": "113",
+  "zh": "你的冰箱現在應該不會再發出很大的聲音了，但如果它還是這樣，就打電話給我，我會再來檢查。",
+  "why": "修好了不該有聲音，如果「仍然」有，就再打來，用 still。",
+  "no": "already 是「已經」，even 是「甚至」，finally 是「最後」，都不能表示問題還在持續。",
+  "tip": "still＝仍然，強調狀態沒有改變。"
+ },
+ {
+  "tag": "會考",
+  "zh": "班總是拿他的生日當藉口，要爸爸買貴的東西給他。",
+  "why": "用生日當理由要東西，是「藉口」，用 excuse。",
+  "no": "action 是「行動」，prize 是「獎品」，rule 是「規則」，都不能 use…as…to ask。",
+  "tip": "use A as an excuse to＋動詞＝拿 A 當藉口做某事。"
+ },
+ {
+  "tag": "108",
+  "zh": "喬伊絲什麼都告訴她哥哥。她從來不對他隱瞞任何事。",
+  "why": "什麼都說，就是從不「隱瞞」，hide…from…。",
+  "no": "covers 是「覆蓋」，believes 是「相信」，takes 是「拿」，都不能和 from him 表示不讓他知道。",
+  "tip": "hide＋事＋from＋人＝對某人隱瞞某事。"
+ },
+ {
+  "tag": "110",
+  "zh": "鄧肯花光所有的錢，想要挽救媽媽留給他的書店。可惜生意一直沒有好轉，最後他還是得關店。",
+  "why": "書店是媽媽留下的，生意不好，他想「挽救」它，用 save。",
+  "no": "build 是「建造」，buy 是「買」，start 是「開始經營」，書店本來就是他的，不需要蓋、買或新開。",
+  "tip": "save＝拯救、挽救；最後 close it 表示沒救成。"
+ },
+ {
+  "tag": "107",
+  "zh": "今晚的海灘派對代表我們暑假的結束。明天我們都要回家準備開學了。",
+  "why": "派對是暑假結束的「標誌」，mark the end of。",
+  "no": "changes 是「改變」，passes 是「經過」，saves 是「拯救」，都不能和 the end of 表示象徵結束。",
+  "tip": "mark the end／beginning of＝標誌著……的結束／開始。"
+ },
+ {
+  "tag": "105",
+  "zh": "過去五年對珍妮不太友善。她臉上滿是皺紋，看起來比實際年齡老很多。",
+  "why": "變得很老，表示這幾年過得不好，用 not kind to（對她不友善）。",
+  "no": "special 是「特別的」，real 是「真實的」，enough 是「足夠的」，都不能和 to Jennie 表示歲月對人如何。",
+  "tip": "Time has not been kind to 人＝歲月對某人不留情。"
+ },
+ {
+  "tag": "108",
+  "zh": "昨晚一台垃圾車撞到樹翻覆了。現在街上到處都是垃圾，很髒。",
+  "why": "垃圾散落一地，街道很「髒」，dirty with garbage。",
+  "no": "dark 是「暗的」，heavy 是「重的」，poor 是「貧窮的」，都不能和 with garbage 形容街道。",
+  "tip": "be dirty with＋東西＝因為某物而髒。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我十幾歲的時候很害羞。但現在我比較容易和人說話了。",
+  "why": "現在比較敢跟人說話，以前很「害羞」，用 shy。",
+  "no": "happy 是「快樂的」，lazy 是「懶惰的」，popular 是「受歡迎的」，都不能和「現在比較容易說話」形成對比。",
+  "tip": "But now 和過去對比，找相反的特質。"
+ },
+ {
+  "tag": "114",
+  "zh": "琳娜不想和約翰去航行，因為她怕水。",
+  "why": "怕水，所以不想去海上「航行」，go sailing。",
+  "no": "dancing 是「跳舞」，hiking 是「健行」，shopping 是「購物」，都和水無關。",
+  "tip": "go＋動名詞＝去從事某活動。"
+ },
+ {
+  "tag": "114",
+  "zh": "爸爸正在廚房忙著煮飯。晚餐十分鐘後就好了。",
+  "why": "正在煮，十分鐘後就「準備好」了，用 ready。",
+  "no": "free 是「免費的、有空的」，full 是「滿的」，medium 是「中等的」，都不能形容晚餐快煮好。",
+  "tip": "Dinner is ready.＝開飯了。"
+ },
+ {
+  "tag": "會考",
+  "zh": "辦公室裡有好多新面孔。我要花點時間才能記住誰是誰。",
+  "why": "要記住誰是誰，表示有很多新的人，new faces（新面孔）。",
+  "no": "ideas 是「想法」，rules 是「規則」，tools 是「工具」，都和記住誰是誰無關。",
+  "tip": "new face＝新面孔、新來的人。"
+ },
+ {
+  "tag": "114",
+  "zh": "我覺得自己像個傻瓜。我找鑰匙找了好幾個小時，結果它一直都在我的口袋裡。",
+  "why": "鑰匙一直在身上卻找半天，覺得自己像「傻瓜」，用 fool。",
+  "no": "ghost 是「鬼」，king 是「國王」，stranger 是「陌生人」，都不是做了糊塗事的感覺。",
+  "tip": "feel like a fool＝覺得自己很蠢。"
+ },
+ {
+  "tag": "會考",
+  "zh": "因為海上的強風，樹木很難沿著這片海灘生長。",
+  "why": "強風讓樹很難「生長」，用 grow。",
+  "no": "blow 是「吹」，主詞應該是風；build 是「建造」，follow 是「跟隨」，都不是樹的動作。",
+  "tip": "It is hard for＋人／物＋to＋動詞＝某人或某物很難……。"
+ },
+ {
+  "tag": "114",
+  "zh": "因為交通很糟，你可能要開很久的車。這段時間通常有很多汽車和公車。",
+  "why": "車子很多，「交通」很糟，用 traffic。",
+  "no": "experience 是「經驗」，machine 是「機器」，service 是「服務」，都和車多無關。",
+  "tip": "terrible／heavy traffic＝交通很塞。"
+ },
+ {
+  "tag": "114",
+  "zh": "將來也許會有比史蒂芬．柯瑞更厲害的籃球員，但現在我們相信他是最棒的！",
+  "why": "未來的事不確定，用 perhaps（也許）。",
+  "no": "again 是「再次」，already 是「已經」，都不能用在未來的推測；never 會變成將來不會有，和 but 的轉折不符。",
+  "tip": "but 前後轉折：未來或許有人更強，但現在他最強。"
+ },
+ {
+  "tag": "114",
+  "zh": "網路上有教你在家運動的影片。它們能幫你省下去健身房的一趟路，也能省一些錢。",
+  "why": "不用去健身房，「省下」時間和錢，用 save。",
+  "no": "cost 是「花費」，意思相反；give 是「給」，keep 是「保持」，都不能接 a trip and some money 表示省下。",
+  "tip": "save＋人＋東西＝幫某人省下某物。"
+ },
+ {
+  "tag": "115",
+  "zh": "麗塔一天餵她的狗很多次。這就是牠們太胖的原因。",
+  "why": "狗太胖是因為「餵」太多次，用 feeds。",
+  "no": "kisses 是「親吻」，walks 是「遛」狗會讓狗變瘦，washes 是「洗」，都不會讓狗變胖。",
+  "tip": "feed＋動物＝餵食。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你可以問蘇菲亞任何關於蝴蝶和蜜蜂的事。她有很豐富的昆蟲知識。",
+  "why": "什麼都能問她，表示她有很多「知識」，用 knowledge。",
+  "no": "chances 是「機會」，news 是「新聞」，power 是「力量」，都不能說明她懂很多昆蟲。",
+  "tip": "knowledge of＋主題＝對某方面的知識。"
+ },
+ {
+  "tag": "115",
+  "zh": "亞當昨晚睡得很糟，因為他一直從惡夢中醒來。",
+  "why": "一直做惡夢醒來，睡得很「糟」，用 terribly。",
+  "no": "deeply 是「熟睡地」，early 是「早」，quickly 是「快速地」，都和一直醒來矛盾。",
+  "tip": "副詞修飾 slept；because 後面是原因。"
+ },
+ {
+  "tag": "會考",
+  "zh": "泰拉喜歡和各種動物在一起；她甚至養了一條蛇當寵物。",
+  "why": "養寵物用 keep，用 keeps。",
+  "no": "drops 是「掉落」，gives 是「給」，makes 是「製造」，都不能接 a snake as a pet 表示飼養。",
+  "tip": "keep＋動物＋as a pet＝把某動物當寵物養。"
+ },
+ {
+  "tag": "115",
+  "zh": "爬了四個小時的山之後，蘿莎的腳很痠，所以她在山頂休息。",
+  "why": "爬山很久腳會「痠痛」，用 sore。",
+  "no": "dirty 是「髒的」，sick 是「生病的」，strong 是「強壯的」，都不是需要休息的原因。",
+  "tip": "sore＝痠痛的，例如 sore legs、sore throat。"
+ },
+ {
+  "tag": "115",
+  "zh": "喬很高興他現在不是班上最後一名了。這學年他的成績比班上一半的同學好。",
+  "why": "成績比一半的人好，表示已經不在「底部」，用 bottom。",
+  "no": "side 是「旁邊」，front 是「前面」，center 是「中間」，都不能表示最後一名。",
+  "tip": "at the bottom of the class＝全班最後；at the top＝全班第一。"
+ },
+ {
+  "tag": "115",
+  "zh": "你看！天上一朵雲都沒有。我覺得今天下雨的機率真的很小。",
+  "why": "沒有雲，下雨機率很「小」，用 small。",
+  "no": "far 是「遠的」，good 是「高的、好的」，和沒雲相反；possible 是「可能的」，不能形容機率大小。",
+  "tip": "chance 的大小用 small／good／high／low。"
+ },
+ {
+  "tag": "會考",
+  "zh": "颳風的日子，我花園裡的花就像低著頭的害羞孩子一樣彎下腰。",
+  "why": "像低著頭的孩子，花「彎腰」，用 bow。",
+  "no": "fall 是「掉落」，rise 是「上升」，smell 是「聞起來」，都不能和 with their heads down 呼應。",
+  "tip": "bow＝鞠躬、彎腰。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我今天早上給你的藥應該一天吃三次。",
+  "why": "this morning 是過去的時間，給藥的動作已經發生，用過去式 gave。",
+  "no": "to give 和 giving 不能當子句的動詞；given 是過去分詞，要有 have 或 be 才能用。",
+  "tip": "關係子句（I gave you）也要有自己的主詞和動詞，時態看時間副詞。"
+ },
+ {
+  "tag": "104",
+  "zh": "B&J 咖啡廳原本被稱為鎮上最高的建築。但在 2010 年，O&G 餐廳成為最高的建築。",
+  "why": "在 2010 年這個過去時間點之前就已經是最高建築，用過去完成式 had been。",
+  "no": "has been 表示到現在仍然如此，和後面已經被超越矛盾；is 是現在式，也不對；would be 是推測或未來，不合。",
+  "tip": "比過去某時間點更早發生的事，用過去完成式 had＋過去分詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "娜娜：你把卡片寄給老師們了嗎？安妮：還沒，我想再檢查一次。我晚餐後會寄。",
+  "why": "after dinner 是還沒發生的事，用未來式 will mail。",
+  "no": "mailed 是過去式，mail 是現在式，have mailed 是現在完成式，都表示已經寄了或習慣，和 No 矛盾。",
+  "tip": "還沒做、之後才要做的事用未來式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾比：可惜你沒能跟我們去海邊，那裡好好玩！下次你一定要來。碧：不了，謝謝。我不覺得我會玩得開心，我不會游泳。",
+  "why": "說的是「下次」去海邊，是未來的事，用 I'll have。",
+  "no": "I was having 是過去進行式，I've had 是現在完成式，I have 是現在式，都不能表示下次的事。",
+  "tip": "回應未來的邀約，用未來式表達預測。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾力克斯：你怎麼還在這裡？快八點了。湯姆：因為我還沒做完工作。別擔心，快好了。",
+  "why": "到現在「還沒完成」，用現在完成式 haven't finished。",
+  "no": "wasn't finishing 是過去進行式，wouldn't finish 是過去的未來或意願，won't finish 是未來式，會變成不會做完，和 It's almost done 矛盾。",
+  "tip": "到目前為止還沒完成：have／has not＋過去分詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "坎蒂決定明年搬到台北。她在那裡念藝術學校時，會和阿姨同住五個月。",
+  "why": "搬家是明年的事，同住也是未來，用 will live。",
+  "no": "lives 是現在式，has lived 是現在完成式，lived 是過去式，都不能表示明年的事。",
+  "tip": "When 子句用現在式表示未來，主要子句用未來式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "媽媽：你今天放學後做了什麼？萊恩：嗯，我只看了一些漫畫書。",
+  "why": "回答用過去式 read（只看了），問的是今天放學後「已經做了」什麼，用 did you do。",
+  "no": "do you do 問習慣，are you doing 問現在正在做什麼，will you do 問之後要做什麼，都和過去式的回答對不上。",
+  "tip": "問句和答句的時態要一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "湯米在找他叔叔在他生日時送他的手錶。",
+  "why": "送手錶是生日那天已經發生的事，用過去式 gave。",
+  "no": "gives 是現在式，has given 是現在完成式，不能和過去的生日那天搭配；to give 不能當子句的動詞。",
+  "tip": "關係子句（his uncle gave him）的時態要看事情發生的時間。"
+ },
+ {
+  "tag": "會考",
+  "zh": "媽媽：彼得，睡覺前一定要把學校報告寫完。彼得：好的，媽，我會的。",
+  "why": "答應之後會做，用 I will.（省略 finish it）。",
+  "no": "am、do、have 都不能代替「之後會完成報告」這個未來的動作。",
+  "tip": "答應別人的要求常說 I will. 或 OK, I will."
+ },
+ {
+  "tag": "會考",
+  "zh": "警察來的時候，貝蒂正在賣假手錶。",
+  "why": "警察來（過去的時間點）時，她「正在」賣，用過去進行式 was selling。",
+  "no": "sells 是現在式，is selling 是現在進行式，has sold 是現在完成式，都不能和過去的 came 搭配。",
+  "tip": "過去某時刻正在進行的動作：was／were＋V-ing，常和 when＋過去式連用。"
+ },
+ {
+  "tag": "會考",
+  "zh": "麗莎：你今天早上要做什麼？蒂娜：嗯，今天是星期天。我想我會和爸爸去教堂。",
+  "why": "回答是 I think I'll go，表示還沒做，問的是「打算做什麼」，用 are you going to do。",
+  "no": "have you done 和 did you do 問已經做了什麼，were you doing 問過去正在做什麼，都和未來式的回答不合。",
+  "tip": "問句和答句的時態要對應：be going to 問、will 答都表示未來。"
+ },
+ {
+  "tag": "會考",
+  "zh": "貝蒂的弟弟從椅子上摔下來時，她正在看電視。",
+  "why": "弟弟摔下來的那一刻，她「正在看」電視，用過去進行式 was watching。",
+  "no": "watched 是單純過去式，表示看完了；has watched 是現在完成式，is going to watch 是未來，都不合。",
+  "tip": "when＋過去式（短動作），主要子句用過去進行式（長動作）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "傑克：星期六會有一場舞蹈表演。你要不要跟我去？妮娜：好啊，我等不及了。",
+  "why": "There is going to be…＝將會有……，用 be。",
+  "no": "do、get、have 都不能放在 There is going to 後面表示「有」。",
+  "tip": "There will be＝There is going to be＝將會有。"
+ },
+ {
+  "tag": "會考",
+  "zh": "漁夫們到達那座島時，對島上的事所知甚少。",
+  "why": "主要子句 knew 是過去式，到達的時間也是過去，用 arrived。",
+  "no": "would arrive 是過去的未來，arrive 是現在式，have arrived 是現在完成式，都和 knew 的時間不一致。",
+  "tip": "when 子句和主要子句說的是同一個過去時間，時態要一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "史密斯太太非常喜歡這部電影。她已經看了三次了。",
+  "why": "表示現在的喜好用現在式 likes；like 是狀態動詞，不用進行式或完成式描述現在。",
+  "no": "liked 是過去式，會變成以前喜歡；has liked 一般不這樣用；will like 是未來，但她已經看了三次。",
+  "tip": "like、love、know 等狀態動詞表示現在的感受，用現在式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "萊恩：你想跟我打網球嗎？達拉：不了，謝謝。我已經打了三個小時了，現在好累。",
+  "why": "for three hours already 表示從以前到現在，用現在完成式 I've played。",
+  "no": "I play 是習慣，I'm playing 是正在打，I'll play 是之後才打，都和已經打了三小時、現在很累不合。",
+  "tip": "already 和 for＋一段時間常搭配現在完成式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蒂娜上星期每天午餐都吃漢堡。",
+  "why": "every day last week 是過去的習慣，用過去式 had。",
+  "no": "has 是現在式，has had 是現在完成式，不能和 last week 連用；was having 是過去進行式，不用來描述反覆的習慣。",
+  "tip": "有明確的過去時間（last week），用過去式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我們很久沒見到波莉阿姨了，所以上週末去拜訪她。",
+  "why": "拜訪是上週末（過去），在那之前已經很久沒見，用過去完成式 hadn't seen。",
+  "no": "don't see 是現在式，haven't seen 是到現在為止，但他們上週末已經見了；wouldn't see 是過去的未來或不願意，都不對。",
+  "tip": "比另一個過去動作更早發生，用過去完成式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "莉莉：湯姆叔叔什麼時候會來看我？媽媽：他這個週末會來。他寫電子郵件告訴我了。",
+  "why": "媽媽已經知道時間，表示叔叔「已經告訴」她了，用過去式 told。",
+  "no": "tells 是現在式，will tell 和 was going to tell 都表示還沒說，媽媽就不會知道。",
+  "tip": "已經發生、結果現在知道的事，可用過去式交代。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你看到了嗎？我昨天看到的那個奇怪男人又在我家附近走來走去了。我該報警嗎？",
+  "why": "See? 表示現在正在發生，主詞 The strange man 後面要接動詞，用現在進行式 is walking。",
+  "no": "walking 和 to walk 不能當句子的動詞；and walked 前面沒有可以連接的動詞。",
+  "tip": "先找主詞和動詞：I saw yesterday 是形容主詞的子句，主要動詞還沒出現。"
+ },
+ {
+  "tag": "會考",
+  "zh": "山姆：你今晚在摩爾先生家玩得開心嗎？湯姆：開心。那是一場很棒的派對。我很高興我去了。",
+  "why": "回答用過去式 It was、I went，表示派對已經結束，用 Did。",
+  "no": "Do 問習慣，Will 問未來，Would 用在禮貌的請求或假設，都和已經結束的派對不合。",
+  "tip": "看答句的時態（was、went）決定問句的助動詞。"
+ },
+ {
+  "tag": "104",
+  "zh": "沒有人想到詹姆士會出現在凱蒂的派對。所以當他真的出現時，大家都很驚訝，不敢相信自己的眼睛。",
+  "why": "when he did＝when he appeared，用 did 代替前面的過去式動詞 appear。",
+  "no": "would 是助動詞但意思變成「會出現」；was 和 had 都不能代替一般動詞 appear。",
+  "tip": "為了避免重複，可以用 do／does／did 代替前面提過的一般動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "彼得去陽明山旅行，玩得很開心。",
+  "why": "後面是過去式 had，前面也要用過去式 took。",
+  "no": "takes 是現在式，is taking 是現在進行式，will take 是未來式，都和 had a good time 時態不一致。",
+  "tip": "and 連接的兩個動詞時態要一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "湯姆在過去兩個月瘦了十磅。他現在看起來瘦多了。",
+  "why": "over the past two months 是從過去到現在的一段時間，結果是現在變瘦，用現在完成式 has lost。",
+  "no": "loses 是現在式，will lose 是未來式，was losing 是過去進行式，都不能表示到現在的結果。",
+  "tip": "over／in the past＋時間，常用現在完成式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你昨天在圖書館遇到的那位女士將會送我們學校很多書。",
+  "why": "主詞 The woman 後面需要動詞，可以當動詞的只有 will give。",
+  "no": "giving 和 to give 不能當句子的主要動詞；given 是過去分詞，缺少 be 或 have。",
+  "tip": "you met in the library yesterday 是修飾主詞的子句，句子的主要動詞還在後面。"
+ },
+ {
+  "tag": "會考",
+  "zh": "約翰：珍，你有看到我的漫畫書嗎？珍：昨天在你書桌上，但媽媽今天早上把它們拿走了。",
+  "why": "yesterday 表示過去，用 They were（它們在）。",
+  "no": "They are 是現在式，但書已經被拿走；They had 是「它們擁有」，意思不通；They've been 是現在完成式，不能和 yesterday 連用。",
+  "tip": "有明確過去時間 yesterday，用過去式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "湯姆：珍，你今晚要跟我們去看電影嗎？珍：抱歉，不行。我明天有一個重要的考試。",
+  "why": "tonight 是還沒發生的事，現在進行式可以表示已經安排好的未來，用 are you going。",
+  "no": "did you go 和 have you gone 問已經發生的事；do you go 問習慣，都不能邀請今晚的活動。",
+  "tip": "現在進行式＋未來時間＝已經安排好的計畫。"
+ },
+ {
+  "tag": "會考",
+  "zh": "克莉絲汀：爸，我好餓。我們有什麼可以吃的嗎？陳先生：你可以吃我在超市買的一些麵包。在桌上。",
+  "why": "麵包已經放在桌上，表示是之前買的，用過去式 bought。",
+  "no": "am buying 是正在買，to buy 不能當子句的動詞，will buy 是還沒買，都和麵包已在桌上矛盾。",
+  "tip": "I bought from the supermarket 是修飾 bread 的關係子句，省略了 that。"
+ },
+ {
+  "tag": "會考",
+  "zh": "史黛拉是棒球迷。她有一百多張知名棒球員的照片。",
+  "why": "表示「擁有」照片用 has。",
+  "no": "has been 和 is 後面接名詞會變成「她是照片」；is having 不用來表示擁有。",
+  "tip": "have 表示擁有時是狀態動詞，不用進行式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾莉絲：你有去看過棒球比賽嗎？潔咪：沒有，從來沒有。你呢？艾莉絲：當然有。棒球是我最喜歡的運動。",
+  "why": "前面問的是 Have you ever been…，反問「你呢？」要用相同的助動詞 Have you?",
+  "no": "Do you? 的助動詞和前面不一致；Don't you 和 Haven't you? 是否定問句，在這裡語氣不對。",
+  "tip": "簡短反問要沿用前面句子的助動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "她去了百貨公司，替她丈夫買了兩件新毛衣。",
+  "why": "後面是過去式 bought，前面也要用過去式 went。",
+  "no": "has gone 是現在完成式，is going 是現在進行式，goes 是現在式，都和 bought 時態不一致。",
+  "tip": "and 連接的兩個動詞時態要一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "安迪：瑪莉買了那支方形手錶嗎？露西：是的，她剛買的。",
+  "why": "助動詞 Did 後面要接原形動詞 buy。",
+  "no": "buys、bought、has bought 都不能放在 Did 後面。",
+  "tip": "do／does／did 後面一律接原形動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我哥哥沒有和我們住在一起。他結婚後就搬出去了。",
+  "why": "after he got married 是過去的事，搬出去也是過去，用 moved。",
+  "no": "has moved 是現在完成式，不和 after＋過去式子句搭配；will move 是未來；was moving 是過去進行式，都不合。",
+  "tip": "有過去時間子句時，主要子句用過去式。"
+ },
+ {
+  "tag": "107",
+  "zh": "寶寶哭的時候，吳先生正在廚房煮飯，所以沒聽到。",
+  "why": "寶寶哭的那一刻他「正在」煮飯，用過去進行式 was cooking。",
+  "no": "cooked 是單純過去式，看不出正在進行；has cooked 是現在完成式，is going to cook 是未來，都不合。",
+  "tip": "when＋過去式，搭配過去進行式表示當時正在做的事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我上這所高中之前練了好幾年游泳。因為課業繁重我放棄了。",
+  "why": "描述過去一段時間的經驗，後面也用過去式 gave，用 practiced。",
+  "no": "have practiced 是到現在為止，但他已經放棄；am practicing 是現在正在練；would practice 是過去的習慣或假設，都不合。",
+  "tip": "已經結束的過去經驗用過去式。"
+ },
+ {
+  "tag": "115",
+  "zh": "奧爾森先生發現自己在掉頭髮時，去看了醫生。",
+  "why": "found 是過去式，發現當時頭髮「正在掉」，用過去進行式 was losing。",
+  "no": "is losing 是現在進行式，will lose 是未來式，has lost 是現在完成式，都和過去的 found 時態不一致。",
+  "tip": "主要子句是過去式，後面的子句時態也要配合過去。"
+ },
+ {
+  "tag": "115",
+  "zh": "你知道琳賽的第一份工作是什麼嗎？在成為電影明星之前，她在超市拖地。",
+  "why": "成為明星之前的工作是過去的事，用過去式 mopped。",
+  "no": "mops 是現在式，is mopping 是現在進行式，has mopped 是現在完成式，都不能描述過去的第一份工作。",
+  "tip": "Before＋過去的事件，主要子句用過去式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "湯姆：山姆，你現在可以來廚房幫我嗎？山姆：不行，我正在看電視。這是本季最重要的比賽。",
+  "why": "now 表示「現在正在」看電視，用現在進行式 am watching。",
+  "no": "watch 是習慣，watched 是過去式，have watched 是已經看完，都不能說明他現在走不開。",
+  "tip": "now 是現在進行式的典型線索。"
+ },
+ {
+  "tag": "會考",
+  "zh": "咬人的那隻狗是你的嗎？你應該把牠關在家裡。",
+  "why": "句子的主詞是 the dog，後面是 yours（名詞性的所有格代名詞），要用 be 動詞 Is。",
+  "no": "Can、Does、Has 後面要接動詞，但句子裡沒有其他主要動詞。",
+  "tip": "that bites people 是形容 the dog 的子句，主要動詞要用 be。"
+ },
+ {
+  "tag": "會考",
+  "zh": "肯的哥哥們喜歡看網球，但肯不喜歡。他很迷棒球。",
+  "why": "前面是一般動詞 like，後面否定要用助動詞 doesn't（Ken 是第三人稱單數）。",
+  "no": "is 和 isn't 是 be 動詞，不能代替 like；does 是肯定，和 but 的轉折不合。",
+  "tip": "代替一般動詞用 do／does／did，代替 be 動詞用 be。"
+ },
+ {
+  "tag": "會考",
+  "zh": "美樂蒂對種花很有興趣，但她妹妹沒有。她連在花園待一分鐘都不行。",
+  "why": "前面是一般動詞 has（a great interest），後面否定用 doesn't。",
+  "no": "can't 和 won't 是情態助動詞，前面沒有 can 或 will；isn't 是 be 動詞，不能代替 has。",
+  "tip": "前句動詞是一般動詞 has 時，簡答用 does／doesn't。"
+ },
+ {
+  "tag": "會考",
+  "zh": "媽媽：喔，不！你妹妹忘了帶運動鞋。她什麼時候上體育課？你可以把鞋子拿去學校給她嗎？彼得：在下午。別擔心，我會拿去給她。",
+  "why": "問今天的課表（現在的事實），主詞 she，後面是原形 have，用 does。",
+  "no": "did 問過去，has 和 is 後面不能接原形動詞 have。",
+  "tip": "疑問句中有一般動詞原形時，前面用 do／does／did。"
+ },
+ {
+  "tag": "會考",
+  "zh": "貝琪：你喜歡看電視上的烹飪節目嗎？黛安娜：不，我不喜歡，但我雙胞胎哥哥喜歡。他非常喜歡煮菜。",
+  "why": "代替 likes watching，主詞是第三人稱單數，用 does。",
+  "no": "do 用在複數主詞；is 和 are 是 be 動詞，不能代替一般動詞 like。",
+  "tip": "代替前面的一般動詞，單數主詞用 does。"
+ },
+ {
+  "tag": "會考",
+  "zh": "珍：你今天早上很早起床嗎？蒂娜：沒有，但我哥哥有。他每天都很早起。",
+  "why": "this morning 是過去，代替 got up 要用 did。",
+  "no": "does 是現在式，is 和 was 是 be 動詞，都不能代替過去的一般動詞 got up。",
+  "tip": "代替過去式的一般動詞用 did。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾倫：你現在有二十分鐘嗎？我需要跟你談談。布魯斯：當然！進來吧。",
+  "why": "句子有一般動詞 have，問句用助動詞 Do。",
+  "no": "Are 是 be 動詞，Have 單獨當助動詞要接過去分詞，Should 是「應該」，意思不對。",
+  "tip": "Do you have…? 是問「你有……嗎」的標準句型。"
+ },
+ {
+  "tag": "會考",
+  "zh": "一開始，我書店的生意不太好。但現在已經好很多了。",
+  "why": "At first 是過去，主詞 business 後面是形容詞 good，要用 be 動詞的過去式 was。",
+  "no": "is 是現在式，does 和 did 是助動詞，不能直接接形容詞。",
+  "tip": "be 動詞＋形容詞；At first 和 now 形成過去與現在的對比。"
+ },
+ {
+  "tag": "會考",
+  "zh": "珍英文考試總是考得很好，但她的姊妹們沒有。",
+  "why": "代替一般動詞 does well，主詞 her sisters 是複數、現在式，用 don't。",
+  "no": "doesn't 用在單數主詞；aren't 是 be 動詞，不能代替一般動詞；didn't 是過去式，和 always does 不合。",
+  "tip": "代替一般動詞要看主詞單複數和時態。"
+ },
+ {
+  "tag": "會考",
+  "zh": "法蘭克昨天看了一本漫畫書，但他弟弟沒有。",
+  "why": "yesterday 是過去，否定一般動詞 read 用 didn't。",
+  "no": "does 和 doesn't 是現在式；did 是肯定，和 but 的轉折不合。",
+  "tip": "but 前肯定，後面通常是否定。"
+ },
+ {
+  "tag": "會考",
+  "zh": "琳達：你早上一定要早起嗎？彼得：是的，我要。我上學不能遲到。",
+  "why": "問句用 Do you have to…?，簡答用 Yes, I do.",
+  "no": "can、have、am 都不能回答以 Do 開頭的問句。",
+  "tip": "用什麼助動詞問，就用什麼助動詞答。"
+ },
+ {
+  "tag": "會考",
+  "zh": "貝蒂每天在公園慢跑，艾倫也是。",
+  "why": "代替 goes jogging，主詞 Allen 是第三人稱單數、現在式，用 does。",
+  "no": "is、has、was 都不能代替一般動詞 goes。",
+  "tip": "肯定句的「也是」：主詞＋助動詞＋too。"
+ },
+ {
+  "tag": "會考",
+  "zh": "保羅：雪莉的爸爸是商人嗎？卡爾：我不這麼認為。我記得他是教英文的。",
+  "why": "主詞 Shelly's father 是單數，後面接名詞 a businessman，用 be 動詞 Is。",
+  "no": "Are 用在複數主詞；Do 和 Does 後面要接一般動詞，句子沒有其他動詞。",
+  "tip": "主詞＋be＋名詞，問句把 be 動詞移到前面。"
+ },
+ {
+  "tag": "會考",
+  "zh": "吳老師：你妹妹喜歡什麼動物？赫伯特：她喜歡獅子和老虎。",
+  "why": "主詞 your sister 是第三人稱單數，一般動詞 like 的問句用 does。",
+  "no": "do 用在複數或 I／you；are 和 is 是 be 動詞，不能接原形動詞 like。",
+  "tip": "疑問詞＋does＋第三人稱單數主詞＋原形動詞？"
+ },
+ {
+  "tag": "會考",
+  "zh": "賽門：傑瑞和麗莎為什麼不跟我們玩牌？亨利：因為他們想去看電影。",
+  "why": "主詞 Jerry and Lisa 是複數，一般動詞 play 的否定問句用 don't。",
+  "no": "isn't 和 aren't 是 be 動詞，不能接 play；doesn't 用在單數主詞。",
+  "tip": "兩個人當主詞是複數，用 do／don't。"
+ },
+ {
+  "tag": "會考",
+  "zh": "大衛：你見過約翰的妹妹嗎？凱文：見過。她是我見過最漂亮的女生。",
+  "why": "問句用 Have you seen…?，簡答用 Yes, I have.",
+  "no": "had 是過去完成，did 和 saw 是過去式，都和現在完成式的問句不一致。",
+  "tip": "現在完成式的問句，用 have／has 回答。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我很多同學都有搭飛機的經驗，但我沒有。",
+  "why": "前面是現在完成式 have had，後面否定用 haven't。",
+  "no": "don't、wasn't、won't 都和前面的時態不一致。",
+  "tip": "簡略的否定要沿用前面的時態和助動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "他不在家。他現在在辦公室。",
+  "why": "at home 前要用 be 動詞，否定用 isn't。",
+  "no": "can't 和 doesn't 後面要接原形動詞，hasn't 後面要接過去分詞，句子裡都沒有。",
+  "tip": "be 動詞＋地點＝在某處。"
+ },
+ {
+  "tag": "會考",
+  "zh": "陳老師的聲音很大。即使在那間大教室裡，他的聲音也能被聽得很清楚。",
+  "why": "聲音是「被聽到」的，can 後面接被動 be heard。",
+  "no": "hear 是主動，聲音不會去聽；be hearing 是進行式，have heard 是完成式，都不能表示被聽見。",
+  "tip": "主詞是被動作的一方，用 be＋過去分詞；助動詞後面接 be＋過去分詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "這些照片是我們去墾丁國家公園旅行時拍的。",
+  "why": "照片是「被拍」的，時間是過去，用被動過去式 were taken。",
+  "no": "took 是主動，照片不會拍東西；will take 和 will be taken 是未來，和 took a trip 的過去時間不合。",
+  "tip": "東西當主詞時常用被動：were taken、was made。"
+ },
+ {
+  "tag": "會考",
+  "zh": "因為交通越來越繁忙，鎮上將會蓋一條新路。",
+  "why": "路是「被建造」的，be going to 後面接 be built。",
+  "no": "build 是主動，路不會自己蓋；building 不能接在 to 後面；have built 是完成式主動，也不對。",
+  "tip": "be going to＋be＋過去分詞＝將會被……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾莉森不喜歡別人告訴她該做什麼。她只做她想做的事。",
+  "why": "她是「被告知」的一方，like 後面接不定詞，用被動 to be told。",
+  "no": "told 不能直接接在 like 後面；to tell 是主動，變成她去告訴別人；be told 缺少 to。",
+  "tip": "like to be＋過去分詞＝喜歡被……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "傑夫大部分最好的書都是在他生病又窮困的時候寫的。",
+  "why": "書是「被寫」的，又是過去的事，用被動過去式 were written。",
+  "no": "have written 是主動的完成式，書不會寫東西；would write 和 wrote 也是主動。",
+  "tip": "主詞是書、作品時，通常用被動語態。"
+ },
+ {
+  "tag": "會考",
+  "zh": "很多名人來這家餐廳。像阿妹和周杰倫這些當紅歌手常被看到和朋友在這裡。",
+  "why": "歌手是「被看到」的，主詞 Popular singers 需要動詞，用 are often seen。",
+  "no": "to be often seen 和 often seen 都缺少主要動詞；and are often seen 前面沒有可以連接的動詞。",
+  "tip": "頻率副詞放在 be 動詞後面：are often seen。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蘇珊：喔，不！門和窗戶被打破了！維克多：會是誰做的？蘇珊：快進去看看我們有沒有丟東西。",
+  "why": "門窗是「被打破」的，用被動 were broken。",
+  "no": "are breaking 和 will break 是主動，門窗不會自己去打破東西；have broken 也是主動，意思變成門窗打破了別的東西。",
+  "tip": "東西被破壞用被動語態：be broken、be stolen。"
+ },
+ {
+  "tag": "會考",
+  "zh": "湯姆：我需要一個橡皮擦，可以用你的嗎？茱蒂：當然，我現在沒在用它。",
+  "why": "指的是前面提過的那一個橡皮擦，用 it。",
+  "no": "another 是「另一個」，each 是「每一個」，yours 是「你的」，都不對；茱蒂說的是她自己的。",
+  "tip": "前面提過的同一樣東西，用 it 代替。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我覺得和朋友去看電影比和家人去有趣多了。",
+  "why": "it 當虛主詞，代替後面的不定詞 to go to the movies，用 it。",
+  "no": "that 不能當虛主詞；there 是「有」；one 是「一個」，都不能代替後面的不定詞。",
+  "tip": "It is＋形容詞＋to＋動詞：It 是虛主詞，真正的主詞在後面。"
+ },
+ {
+  "tag": "會考",
+  "zh": "羅太太：是誰把這些襪子放進冰箱的？羅先生：我不知道。它們不是我的。問你兒子吧。",
+  "why": "They're not ＿＿ 要接所有格代名詞 mine（我的東西）。",
+  "no": "me 是受格，my 後面要接名詞，myself 是反身代名詞，都不能表示「我的」。",
+  "tip": "所有格代名詞 mine、yours、his、hers 可以單獨使用，後面不接名詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "下班後做運動對我來說是忘掉公司煩惱的好方法。",
+  "why": "exercise 當名詞時，「做運動」用 do exercise，用 Doing。",
+  "no": "Playing 接球類運動，Making 和 Going 都不和 exercise 搭配。",
+  "tip": "do exercise／get exercise＝運動；play＋球類。"
+ },
+ {
+  "tag": "會考",
+  "zh": "米雪兒．沃爾登是我們學校史上最棒的籃球員之一，她因為跳得很高而被稱為「飛人沃爾登」。",
+  "why": "one of the best＋複數名詞＝最好的……之一，用 one。",
+  "no": "any 和 each 不和最高級連用表示「之一」；who 後面要接動詞，但後面直接接 of。",
+  "tip": "one of the＋最高級＋複數名詞＝最……之一。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我的兩個姊姊都比我大。我是家裡三個孩子中最小的。",
+  "why": "三個孩子扣掉自己是兩個姊姊，兩個都用 Both。",
+  "no": "Few 是「很少」，Most 是「大部分」，Some 是「一些」，都不能準確指兩個人全部。",
+  "tip": "兩者都用 both；三者以上全部用 all。"
+ },
+ {
+  "tag": "會考",
+  "zh": "凱特：厄爾，那個高個子男孩是你弟弟嗎？厄爾：是的，他是。凱特：但你們兩個看起來好不一樣！",
+  "why": "回答時要用人稱代名詞代替 that tall boy，男生用 he is。",
+  "no": "it is 和 that is 指東西或事情，回答人的身分時用 he／she；you are 對象錯了。",
+  "tip": "問 Is that…? 指人時，回答用 he／she。"
+ },
+ {
+  "tag": "會考",
+  "zh": "桌上那些書中有一本是關於我國知名作家的。",
+  "why": "動詞是單數 is，主詞要是單數，One of the books＝那些書中的一本。",
+  "no": "A lot of 和 A few of 接複數名詞時動詞要用 are；Both of 也要用複數動詞 are。",
+  "tip": "One of the＋複數名詞＋單數動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "約翰和蘇珊送我一件很好看的外套當聖誕禮物。",
+  "why": "gave 後面接人當受詞，要用受格 me。",
+  "no": "I 是主格，mine 是所有格代名詞，myself 是反身代名詞，主詞不是我，所以都不對。",
+  "tip": "動詞後面的人稱代名詞用受格：me、him、her、us、them。"
+ },
+ {
+  "tag": "會考",
+  "zh": "安迪：你覺得這些明信片怎麼樣？露西：喔，我很喜歡它們，它們很漂亮。",
+  "why": "love 後面要接受格，代替複數的 postcards，用 them。",
+  "no": "they 是主格，their 後面要接名詞，theirs 是「他們的東西」，都不能當 love 的受詞。",
+  "tip": "動詞後面用受格代名詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "昨天是我女兒的生日。我們帶她去一家餐廳吃了一頓大餐。",
+  "why": "代替 my daughter（女生）當受詞，用 her。",
+  "no": "me 是我，him 是男生，you 是你，都不是指女兒。",
+  "tip": "代名詞要和指的人性別、人稱一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蘇：你的帽子看起來好舒服！安：不只是舒服而已。如果你戴一頂像這樣的帽子，颳風的時候就不會覺得冷。",
+  "why": "like this＝像這樣的（指自己戴的這頂），用 this。",
+  "no": "I 是主格，不能放在介系詞 like 後面；myself 是反身代名詞，意思變成像我本人；one 前面要加形容詞或 a hat like this one 才完整。",
+  "tip": "like this／that＝像這樣／那樣的。"
+ },
+ {
+  "tag": "會考",
+  "zh": "公園裡有很多樹。其中大部分都超過五十歲了。",
+  "why": "many trees 中的「大部分」，用 Most of them。",
+  "no": "Both 只用在兩個；Much 用在不可數名詞；One 要接單數動詞 is，但這裡是 are。",
+  "tip": "Most of＋複數名詞＋複數動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾爾莎：你認識 A 班的任何人嗎？傑夫：不認識，他們我一個都不認識。",
+  "why": "of 是介系詞，後面要接受格 them。",
+  "no": "they 是主格，their 後面要接名詞，theirs 是所有格代名詞，都不能放在 of 後面當受詞。",
+  "tip": "介系詞後面接受格代名詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "王太太有兩個兒子。他們兩個都上國中。",
+  "why": "兩個兒子都上國中，用 Both，動詞 go 是複數也吻合。",
+  "no": "One 要接單數動詞 goes；Some 和 Many 用在三個以上。",
+  "tip": "兩個都用 both，三個以上都用 all。"
+ },
+ {
+  "tag": "會考",
+  "zh": "寶拉：那間大玩具店是陳先生和陳太太的嗎？凱莉：是的，是他們的。我女兒很喜歡去那裡。",
+  "why": "陳先生和陳太太是兩個人，「他們的」用 theirs。",
+  "no": "his 是他的，hers 是她的，都只指一個人；ours 是我們的，人稱不對。",
+  "tip": "所有格代名詞要和擁有者的人數和性別一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "這家餐廳的雞肉飯很好吃，所以用餐時間總是坐滿了人。",
+  "why": "代替前面單數的 This restaurant，用 it is。",
+  "no": "they are 是複數，和 restaurant 不一致；there is 和 there are 是「有」，後面不能接 full of people 當形容詞。",
+  "tip": "代替前面提過的單數名詞用 it。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我今天被要求在不同時間面試三個人。第一個準時，第二個遲到，最後一個始終沒來。",
+  "why": "三個人中的第三個，也就是「最後一個」，用 the last。",
+  "no": "the only one 是「唯一的一個」，和三個人矛盾；some 是「一些人」；another 是「另一個」，用在不特定的情況，這裡是特定的最後一位。",
+  "tip": "列舉三個時：the first…, the second…, the last／the third…。"
+ },
+ {
+  "tag": "會考",
+  "zh": "在上班路上，娜塔莎驚訝地發現她一隻耳朵戴白色耳環，另一隻戴灰色耳環。",
+  "why": "人有兩隻耳朵，「一隻…另一隻」用 one…the other。",
+  "no": "another 用在三個以上；the next 是「下一個」；the second 不用來表示兩者中的另一個。",
+  "tip": "兩者之中：one…the other…。"
+ },
+ {
+  "tag": "會考",
+  "zh": "東尼：你今晚會去辛蒂的派對嗎？珍：不會，我要寫作業。你沒有作業嗎？東尼：嗯，我在學校就寫完了。",
+  "why": "代替 your homework，用所有格代名詞 yours。",
+  "no": "you 是「你」，your 後面要接名詞，you're 是 you are，都不能代替你的作業。",
+  "tip": "所有格＋名詞＝所有格代名詞：your homework＝yours。"
+ },
+ {
+  "tag": "會考",
+  "zh": "麥克：我聽說這座山上有很多猴子。但我上次來的時候一隻都沒看到。卡爾：希望我們今天能看到一些。",
+  "why": "希望看到「一些」猴子，肯定句用 some。",
+  "no": "another 是「另一隻」，others 是「其他的」，themselves 是反身代名詞，都不是希望看到猴子的意思。",
+  "tip": "肯定句用 some，否定句和疑問句用 any。"
+ },
+ {
+  "tag": "會考",
+  "zh": "瑪莉生日時從爺爺那裡得到兩個洋娃娃，她非常喜歡它們。",
+  "why": "代替 two dolls（複數），當受詞用 them。",
+  "no": "her 指女生，it 是單數，ones 要和形容詞一起用，例如 the red ones。",
+  "tip": "代名詞要和指的名詞單複數一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蒂娜：麵包看起來好好吃！你要買一些嗎？卡爾：我很想，但我現在身上沒有錢。",
+  "why": "否定句 don't have 後面用 any。",
+  "no": "no 和 don't 一起用會變成雙重否定；all 和 some 不用在這樣的否定句中表示「一點也沒有」。",
+  "tip": "not＋any＝no，兩者不能同時使用。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾莉絲：我明天的派對需要一件洋裝，但我沒有。費歐娜：你何不試穿我那件紅色的？我上星期買的。",
+  "why": "指的是那件特定的紅洋裝，用 it。",
+  "no": "one 指不特定的「一件」，ones 是複數，them 也是複數，都不能指那一件紅洋裝。",
+  "tip": "特定的同一物用 it；同類但不特定的用 one。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我最近都沒去看電影。這星期有什麼好看的嗎？",
+  "why": "指同類的電影（不特定的），複數用 ones。",
+  "no": "others 不能放在形容詞 good 後面；them 和 those 是代名詞，不能接在 good 後面。",
+  "tip": "形容詞＋one／ones，用來代替前面提過的同類名詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蓋瑞：我找不到我的筆。妮娜：傑克桌上那枝是你的嗎？蓋瑞：是的，謝謝。",
+  "why": "問蓋瑞「是你的嗎」，用 yours。",
+  "no": "mine 是「我的」，ours 是「我們的」，theirs 是「他們的」，都不是在問蓋瑞。",
+  "tip": "代名詞要從說話者的角度判斷人稱。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾莉絲：這蛋糕好好吃！你在哪裡買的？奧斯卡：我沒有買，是我自己做的！",
+  "why": "強調「自己」做的，用反身代名詞 myself。",
+  "no": "for me 是「為我」，to me 是「對我」，mine 是「我的」，都不能強調是自己親手做的。",
+  "tip": "反身代名詞放在句尾，可以強調「自己親自」做。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我爺爺大部分的空閒時間都在看報紙。",
+  "why": "free time 是不可數名詞，「大部分的」用 most。",
+  "no": "one 是「一個」，both 是「兩個」，many 接可數複數名詞，都不能和 time 搭配。",
+  "tip": "most of＋可數或不可數名詞都可以。"
+ },
+ {
+  "tag": "106",
+  "zh": "珍妮的包包很重，因為裡面裝滿了玩具車。",
+  "why": "代替 Jenny's bag（單數），用 it is。",
+  "no": "they are 是複數；there is 和 there are 是「有」，後面不能直接接 filled with。",
+  "tip": "be filled with＝裝滿了。"
+ },
+ {
+  "tag": "會考",
+  "zh": "菲利普：那台紅色的車是布朗小姐的嗎？華特：是的，是她的。很漂亮，不是嗎？",
+  "why": "布朗小姐是女生，「她的」用 hers。",
+  "no": "his 是男生的，ours 是我們的，theirs 是他們的，都不是指布朗小姐。",
+  "tip": "Miss 是女性稱謂，所有格代名詞用 hers。"
+ },
+ {
+  "tag": "會考",
+  "zh": "手機很方便；我家裡每個人都有一支。",
+  "why": "每個人有「一支」（不特定的同類東西），用 one。",
+  "no": "it 指特定的那一支；them 和 those 是複數，和 every person 每人一支不合。",
+  "tip": "同類但不特定的東西用 one，特定的用 it。"
+ },
+ {
+  "tag": "會考",
+  "zh": "娜娜和佛瑞德是好朋友，他們兩個都是棒球迷。",
+  "why": "兩個人都是，用 both of them。",
+  "no": "all of them 用在三個以上；some of them 和 one of them 和兩個人都是球迷的語氣不合，而且 one of them 要用 is。",
+  "tip": "兩者都用 both，三者以上用 all。"
+ },
+ {
+  "tag": "會考",
+  "zh": "春天是個美好的季節，因為它通常溫暖晴朗。",
+  "why": "代替前面的 Spring，用 it。",
+  "no": "which 是疑問詞或關係代名詞，不能這樣開頭；this 指眼前的東西；one 是「一個」，都不能代替前面的 spring。",
+  "tip": "代替前面提過的單數名詞用 it。"
+ },
+ {
+  "tag": "會考",
+  "zh": "碧翠絲喜歡畫蘋果。你可以在她的筆記本上、信上，甚至書包上看到它們！",
+  "why": "代替 apples（複數），當受詞用 them。",
+  "no": "one 是「一個」，others 是「其他的」，which 是關係代名詞，都不能代替她畫的蘋果。",
+  "tip": "代替前面提過的複數名詞用 they／them。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我們學校大部分的學生都沒有出國的經驗。只有少數人有。",
+  "why": "後面說只有少數有，表示「大部分」沒有，用 Most。",
+  "no": "Any 不用在這樣的肯定敘述開頭；Both 只指兩個人；One 要接單數動詞 does。",
+  "tip": "Most of the＋複數名詞＋複數動詞。"
+ },
+ {
+  "tag": "114",
+  "zh": "珍的父母總是很高興看到孫子，但我帶孩子去看我爸媽時，他們就沒那麼高興。",
+  "why": "mine＝my parents（複數），後面接形容詞 less so（so 代替 happy），要用 be 動詞 are。",
+  "no": "is 用在單數；do 和 does 是助動詞，不能接形容詞片語。",
+  "tip": "所有格代名詞當主詞，單複數看它代替的名詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你沒辦法只用一隻手推開那扇門。它太重了。你必須用雙手！",
+  "why": "一隻手推不開，要用「兩隻手」，用 both。",
+  "no": "all 用在三個以上；another 是「另一隻」，還是一隻手；one 是「一隻」，和前面推不開矛盾。",
+  "tip": "兩者都用 both（both hands）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "肯要和一個網路上認識的女人出國，雖然他對她並不熟。",
+  "why": "代替 a woman，當 know 的受詞用 her。",
+  "no": "each other 是「彼此」，any 和 another 都不能指那位女人。",
+  "tip": "代替前面提過的女生，受格用 her。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你派對上的派很好吃。你在哪裡買的？",
+  "why": "食物「嚐起來」很好，用感官動詞 tasted＋形容詞 good。",
+  "no": "ate、bit、made 後面不能直接接形容詞 good 來形容派的味道。",
+  "tip": "感官動詞 taste、smell、look、sound、feel＋形容詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "學生們看到他們最喜歡的電影明星在隔壁桌吃飯時，都很興奮。",
+  "why": "人「感到興奮」用 excited，get＋形容詞。",
+  "no": "excitedly 是副詞，不能接在 got 後面；exciting 形容令人興奮的事物；excitingly 是副詞。",
+  "tip": "人的感受用 -ed（excited），引起感受的事物用 -ing（exciting）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "如果我在八點前寫完作業，我爸媽會讓我看一小時電視。",
+  "why": "使役動詞 let 後面接受詞＋原形動詞，用 watch。",
+  "no": "watching、to watch、have watched 都不能放在 let me 後面。",
+  "tip": "let＋人＋原形動詞＝讓某人做某事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我家附近有一個捷運站。我只要十分鐘就能到辦公室。",
+  "why": "It takes＋人＋時間＋to＋動詞，It 當虛主詞。",
+  "no": "There 後面要接 be 動詞；The one 和 The station 會變成車站本身花了時間，意思不對。",
+  "tip": "It takes 人 時間 to＋動詞＝做某事花某人多少時間。"
+ },
+ {
+  "tag": "會考",
+  "zh": "珍妮鋼琴彈得很好。她媽媽每天要她練習兩個小時。",
+  "why": "使役動詞 make 後面接受詞＋原形動詞，用 practice。",
+  "no": "practiced、practicing、to practice 都不能放在 makes her 後面。",
+  "tip": "make＋人＋原形動詞＝叫某人做某事（常有強迫的意思）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "辛蒂看到一台機車撞上她的貓時大叫了一聲。",
+  "why": "感官動詞 saw 後面接受詞＋原形動詞（看到整個過程），用 bump。",
+  "no": "bumped 是過去式，不能放在受詞後面；to bump 不能接在感官動詞後面；has bumped 是完成式，也不行。",
+  "tip": "感官動詞 see、hear、watch＋受詞＋原形動詞或 V-ing。"
+ },
+ {
+  "tag": "會考",
+  "zh": "威爾森太太晚餐後叫她兒子洗碗。",
+  "why": "後面是 her son wash（原形動詞），用使役動詞 had。",
+  "no": "told、wanted、invited 後面都要接 to＋原形動詞，例如 told her son to wash。",
+  "tip": "have＋人＋原形動詞；tell／want／invite＋人＋to＋原形動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "布魯斯：羅傑什麼時候換工作了？蘿拉：他沒換工作。他還在同一家電腦店上班。布魯斯：但我看到他在街角賣手錶。",
+  "why": "感官動詞 saw 後面接受詞＋V-ing，表示看到他「正在賣」，用 selling。",
+  "no": "sold 是過去式，to sell 不能接在感官動詞後面，have sold 是完成式，都不能放在 him 後面。",
+  "tip": "see＋人＋V-ing＝看到某人正在做某事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "老師們用考試讓我們更用功讀書。",
+  "why": "使役動詞 make 後面接受詞＋原形動詞，用 study。",
+  "no": "studied、to study、studying 都不能放在 make us 後面。",
+  "tip": "make＋人＋原形動詞＋比較級副詞（harder）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "那個小男孩看到一隻蜜蜂飛進屋子裡時，開心地跳上跳下。",
+  "why": "感官動詞 saw 後面接受詞＋V-ing，表示看到蜜蜂正在飛，用 flying。",
+  "no": "flown 是過去分詞，to fly 不能接在感官動詞後面，has flown 是完成式，都不能放在 a bee 後面。",
+  "tip": "感官動詞＋受詞＋原形動詞／V-ing。"
+ },
+ {
+  "tag": "會考",
+  "zh": "在國外念書花了我很多錢。這就是為什麼我必須賣掉我的公寓。",
+  "why": "事情當主詞，「花了某人錢」用 cost（過去式也是 cost）。",
+  "no": "lost 是「遺失」，made 會變成賺錢，意思相反；spent 的主詞要是人，不能用事情當主詞。",
+  "tip": "事物＋cost＋人＋錢；人＋spend＋錢＋on 事物。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我沿著河邊散步時，看到一些魚跳出水面。",
+  "why": "感官動詞 saw 後面接受詞＋V-ing，表示看到魚正在跳，用 jumping。",
+  "no": "jumped 是過去式，to jump 不能接在感官動詞後面，are jumping 是完整的句子動詞，都不能放在 some fish 後面。",
+  "tip": "see＋受詞＋V-ing＝看到……正在……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "麥克：蘿拉什麼時候當計程車司機了？傑瑞：她不是計程車司機，她是護理師。麥克：但我昨天看到她在開計程車！傑瑞：喔，那可能是她妹妹！",
+  "why": "感官動詞 saw 後面接受詞＋V-ing，用 driving。",
+  "no": "drove 是過去式，to drive 不能接在感官動詞後面，have driven 是完成式，都不能放在 her 後面。",
+  "tip": "see＋人＋V-ing＝看到某人正在做某事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "在這個小鎮四處走走最方便的方法是騎腳踏車。",
+  "why": "is 後面要接主詞補語，用不定詞 to ride。",
+  "no": "to have ridden 是完成式不定詞，用在過去的事；rides 和 rode 是動詞，不能放在 is 後面。",
+  "tip": "The way to do something is to＋原形動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "白天睡覺對你不好。你晚上可能會睡不好，隔天會覺得累。",
+  "why": "句子的動詞是 is，前面要有名詞性的主詞，用動名詞 Sleeping。",
+  "no": "Slept 是過去式，Sleeps 是第三人稱動詞，Have slept 是完成式，都不能當主詞。",
+  "tip": "動名詞（V-ing）可以當主詞，動詞用單數。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我旅行時通常會帶相機；拍照對我來說是記住這段經驗的好方法。",
+  "why": "動名詞 taking pictures 當主詞視為單數，句子還缺動詞，用 is。",
+  "no": "to be 和 being 不能當句子的主要動詞；are 是複數，和動名詞主詞不一致。",
+  "tip": "動名詞片語當主詞，動詞用單數。"
+ },
+ {
+  "tag": "會考",
+  "zh": "學外語幫助我更了解其他國家。",
+  "why": "動名詞 Learning foreign languages 當主詞視為單數，用 helps。",
+  "no": "helping 和 to help 不能當句子的動詞；help 是複數或原形，和單數主詞不一致。",
+  "tip": "動名詞主詞＋第三人稱單數動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "問問題幫助漢娜學得更多更好。",
+  "why": "動名詞 Asking questions 當主詞視為單數，用 helps。",
+  "no": "help 和複數主詞搭配；helping 和 to help 不能當句子的主要動詞。",
+  "tip": "不要被 questions 騙了，主詞是 Asking（動名詞），看作單數。"
+ },
+ {
+  "tag": "會考",
+  "zh": "凱文必須很快寫完作業，因為他得幫爸媽在夜市賣水果。",
+  "why": "It is＋形容詞＋for 人＋to＋動詞，用 to finish。",
+  "no": "finish 原形、finishes 和 finished 都不能接在 for Kevin 後面。",
+  "tip": "It is important for 人 to＋動詞＝某人做某事很重要。"
+ },
+ {
+  "tag": "會考",
+  "zh": "在炎熱的夏天玩水很好玩。",
+  "why": "動名詞 Playing in the water 當主詞視為單數，後面接名詞 lots of fun，用 is。",
+  "no": "are 是複數；has 和 have 是「有」，不能說「玩水有很多樂趣」來描述它本身是好玩的事。",
+  "tip": "動名詞主詞＋is＋fun＝做某事很好玩。"
+ },
+ {
+  "tag": "會考",
+  "zh": "爸爸總是告訴我不要只為了考試讀書。他說如果我只是這樣，很快就會對學習失去興趣。",
+  "why": "tell＋人＋not to＋原形動詞，用 to study。",
+  "no": "study、studying、studied 都不能放在 tells me not 後面。",
+  "tip": "tell 人 to do／not to do＝叫某人做／不要做某事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "媽媽要我每天先寫完作業才能玩電動。",
+  "why": "使役動詞 make 後面接受詞＋原形動詞，用 finish。",
+  "no": "finished、finishing、to finish 都不能放在 makes me 後面。",
+  "tip": "make＋人＋原形動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "課前預習讓我更清楚老師要教什麼。",
+  "why": "句子的動詞是 gives，前面要有主詞，用動名詞 Previewing。",
+  "no": "Preview 原形放句首會變成祈使句，後面又有 gives，句子不通；Previews 和 Previewed 是動詞，不能當主詞。",
+  "tip": "動名詞當主詞，動詞用單數（gives）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "約翰晚上總是很晚睡，所以早起對他來說很難。",
+  "why": "is 前面需要主詞，用動名詞 getting up。",
+  "no": "get up、got up、gets up 都是動詞形式，不能當主詞。",
+  "tip": "動名詞（V-ing）當主詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "看美國電影是我們英文課最喜歡的活動之一。",
+  "why": "動名詞 Watching American movies 當主詞視為單數，用 is。",
+  "no": "are 是複數；to be 和 being 不能當句子的主要動詞。",
+  "tip": "one of the＋複數名詞，但主詞是動名詞，所以用 is。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我姊姊覺得紅頭髮比黑頭髮時髦。",
+  "why": "後面有 than，要用比較級 more fashionable。",
+  "no": "very 是「非常」，much 不能直接加在形容詞原級前面，the most 是最高級，都不能和 than 一起用。",
+  "tip": "長的形容詞比較級用 more＋形容詞＋than。"
+ },
+ {
+  "tag": "會考",
+  "zh": "這家餐廳賣台北最好的牛排；你在這個城市裡找不到更好吃的牛排了。",
+  "why": "不可能找到「更好吃的」，用比較級 more delicious。",
+  "no": "delicious 是原級，can't find delicious steak 會變成找不到好吃的；the most delicious 是最高級，和前面說這家最好會矛盾；deliciously 是副詞，不能修飾名詞。",
+  "tip": "否定詞＋比較級＝沒有比這更……的，等於最高級。"
+ },
+ {
+  "tag": "會考",
+  "zh": "這件外套比洋裝或褲子都貴。",
+  "why": "後面有 than，要用比較級 more expensive。",
+  "no": "expensive 和 very expensive 是原級，不能接 than；the most expensive 是最高級，也不能接 than。",
+  "tip": "形容詞比較級＋than。"
+ },
+ {
+  "tag": "會考",
+  "zh": "露西穿褲子看起來比穿裙子漂亮。",
+  "why": "後面有 than，要用比較級 prettier。",
+  "no": "pretty 是原級，prettily 是副詞，the prettiest 是最高級，都不能和 than 一起用。",
+  "tip": "y 結尾的形容詞比較級：去 y 加 ier（pretty→prettier）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "那位歌手唱得很好聽。我想不出有誰的聲音比她更好。",
+  "why": "否定句中用比較級表示「沒有更好的」，用 better。",
+  "no": "best 前面要有 the；more 不能直接修飾 voice 表示更好聽；most 是「最多」，意思不對。",
+  "tip": "can't think of anyone with a better…＝想不出有誰更……（等於最好）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "這本書裡有五個故事。關於一個害羞警察的那篇對我來說最有趣。",
+  "why": "形容故事「有趣的」用 interesting，the most interesting 是最高級。",
+  "no": "interest 是名詞或動詞；interested 形容人感興趣；interestingly 是副詞，都不能放在 the most 後面形容故事。",
+  "tip": "事物有趣用 interesting，人感興趣用 interested。"
+ },
+ {
+  "tag": "會考",
+  "zh": "在這場五人遊戲中，找到最多藏起來的球的人，將贏得電影《天生玩家》的最後一張免費票。",
+  "why": "五個人比，找到「最多」的人贏，用最高級 the most。",
+  "no": "many 和 some 不能表示比較出來的贏家；the more 是兩者比較時的用法，這裡有五個人。",
+  "tip": "三者以上比較用最高級 the most。"
+ },
+ {
+  "tag": "會考",
+  "zh": "尚恩幾年前來台灣時，很少人認識他。但現在他是台灣有名的廚師。",
+  "why": "But now 他很有名，以前是「很少」人知道，people 可數，用 few。",
+  "no": "any 不用在肯定句開頭表示很少；little 接不可數名詞；most 是「大部分」，和現在才有名的對比矛盾。",
+  "tip": "few＋可數名詞＝很少；little＋不可數名詞＝很少。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾爾莎：艾瑞克在市場有買蔬菜嗎？鮑伯：沒有，但他買了一些魚。",
+  "why": "肯定句「買了一些」用 some。",
+  "no": "no 和 bought 一起會變成沒買；any 用在否定句和疑問句；both 是「兩個都」，不能接不特定數量的 fish。",
+  "tip": "肯定句用 some，否定句和疑問句用 any。"
+ },
+ {
+  "tag": "會考",
+  "zh": "珍的店最近生意不好。對街新開的超市只會讓情況更糟。",
+  "why": "生意本來就不好，新超市搶生意，讓情況「更糟」，用 worse。",
+  "no": "easier 是「更容易」，more boring 是「更無聊」，more convenient 是「更方便」，都不是對她的店的影響。",
+  "tip": "bad 的比較級是 worse；make things worse＝讓情況更糟。"
+ },
+ {
+  "tag": "會考",
+  "zh": "有了萊恩幫我們畫的地圖，我們才能找到這座美麗的老教堂。",
+  "why": "「有了」地圖用介系詞 With。",
+  "no": "About 是「關於」，Beside 是「在旁邊」，Under 是「在下面」，都不能表示憑藉地圖找到路。",
+  "tip": "With＋名詞＝有了……、靠著……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "那座廟孤零零地座落在海拔三千公尺的山上。",
+  "why": "海拔是「高於」海平面，above sea level。",
+  "no": "at 是「在某點」，below 是「低於」，in 是「在裡面」，山上的廟不會在海平面以下。",
+  "tip": "above sea level＝海拔、高於海平面。"
+ },
+ {
+  "tag": "110",
+  "zh": "貝芙莉在兩餐之間吃很多零食。這就是為什麼她吃飯時常常太飽吃不下。",
+  "why": "正餐時吃不下，表示零食是在兩餐「之間」吃的，用 between。",
+  "no": "after 和 during 都和吃不下正餐的原因不符，during meals 是在用餐時；from 後面要接 to 才完整。",
+  "tip": "between meals＝兩餐之間。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我的狗露西躺在牆上電扇下方的沙發上。所以電扇掉下來時，正好打到她的頭。",
+  "why": "電扇掉下來打到她，表示她在電扇「下面」，用 under。",
+  "no": "off 是「離開」，from 是「從」，down 是「向下」，都不能表示在電扇正下方的位置。",
+  "tip": "under＝在……正下方。"
+ },
+ {
+  "tag": "會考",
+  "zh": "露西和她男朋友丹尼爾在 1999 年 7 月 10 日來到台灣。",
+  "why": "有具體的日期，介系詞用 on。",
+  "no": "at 用在時刻，in 用在月份或年份，with 是「和」，都不能接完整日期。",
+  "tip": "at＋時刻、on＋日期／星期、in＋月份／年份。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我把工作上的事都寫在粉紅色筆記本裡；沒有它的話，我會忘記該做的事。",
+  "why": "沒有筆記本就會忘記，用 without。",
+  "no": "before 是「在…之前」，except 是「除了」，outside 是「在外面」，都不能表示「如果沒有它」。",
+  "tip": "without＋名詞＝沒有……的話。"
+ },
+ {
+  "tag": "會考",
+  "zh": "班上每個人都喜歡下棋，除了比爾；他覺得下棋很無聊。",
+  "why": "比爾覺得無聊，是例外，用 except。",
+  "no": "for 是「為了」，like 是「像」，of 是「…的」，都不能表示除了某人之外。",
+  "tip": "Everyone…except＋人＝除了某人之外每個人。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我熱愛運動，喜歡和校隊的朋友一起打棒球。",
+  "why": "在某個隊「裡」用 on the team。",
+  "no": "about 是「關於」，at 是「在某點」，to 是「往」，都不是說隊員身分的介系詞。",
+  "tip": "be on the team＝是隊上的一員。"
+ },
+ {
+  "tag": "會考",
+  "zh": "楊先生從 1968 年起就在這家工廠工作。",
+  "why": "since＋過去的時間點，搭配現在完成式。",
+  "no": "before 是「在…之前」，for 要接一段時間，in 搭配過去式指那一年，都和 has worked 不合。",
+  "tip": "since＋時間點；for＋一段時間。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蒂娜要嫁給一個她才認識一個月的男人。",
+  "why": "a month 是一段時間，用 for。",
+  "no": "in 是「在…之內」，on 用在日期，since 要接時間點，都不能接 a month 和現在完成式搭配。",
+  "tip": "has known＋for＋一段時間。"
+ },
+ {
+  "tag": "會考",
+  "zh": "茱蒂搬到法國，已經在那裡住了兩年。我很想念她。",
+  "why": "two years 是一段時間，搭配現在完成式用 for。",
+  "no": "before 是「在…之前」，in 是「在…之內」，since 要接時間點，例如 since 2020。",
+  "tip": "for two years 和 since two years ago 意思相同。"
+ },
+ {
+  "tag": "會考",
+  "zh": "小艾瑞克選了那個有棕色大眼睛的洋娃娃，因為它是店裡最可愛的。",
+  "why": "表示「有」某種外表特徵用 with。",
+  "no": "at 是「在某點」，in 是「在裡面」，on 是「在上面」，都不能表示帶有大眼睛。",
+  "tip": "名詞＋with＋特徵＝有……的（例如 a girl with long hair）。"
+ },
+ {
+  "tag": "115",
+  "zh": "我們的狗拉西每次月亮出來都會躲到床底下。她這樣已經好幾年了，但我們不知道為什麼。",
+  "why": "「像這樣」用 like this，指前面描述的行為。",
+  "no": "it 和 that 單獨放在 been 後面意思不清楚；like us 是「像我們」，意思不對。",
+  "tip": "be like this＝一直是這個樣子。"
+ },
+ {
+  "tag": "會考",
+  "zh": "比爾：你去過香港嗎？泰德：去過，已經兩次了。那裡真的很好玩。",
+  "why": "Have you ever been…? 問經驗，回答次數用 twice already。",
+  "no": "five days 和 for three years 是時間長度，in one month 是「一個月內」，都不是回答「有沒有去過」的經驗次數。",
+  "tip": "現在完成式問經驗，可用次數回答：once、twice、three times。"
+ },
+ {
+  "tag": "會考",
+  "zh": "喬：你哥哥多久洗一次車？鮑伯：每天。",
+  "why": "How often 問頻率，回答用 Every day。",
+  "no": "Since yesterday 是「從昨天起」，Two days ago 是「兩天前」，One hour 是「一小時」，都不是頻率。",
+  "tip": "How often＝多久一次，回答 every day、once a week 等。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾莉絲：你多久洗一次頭？貝蒂：一週兩次。",
+  "why": "How often 問頻率，回答 Twice a week。",
+  "no": "One day 是「某一天」，Since yesterday 是「從昨天起」，Three days ago 是「三天前」，都不是頻率。",
+  "tip": "次數＋a／per＋時間＝頻率（twice a week）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "賽門是個有趣的人。他很容易興奮。",
+  "why": "修飾形容詞 excited（get excited）要用副詞 easily。",
+  "no": "easy 是形容詞，easier 和 easiest 是比較級和最高級，都不能修飾 gets excited。",
+  "tip": "副詞修飾動詞或形容詞；形容詞修飾名詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "喬治：你多久練一次鋼琴？湯米：我媽在家的時候，我每天都得練，但她這週出差了！",
+  "why": "回答「每天」，是頻率，用 How often。",
+  "no": "How about 是「…怎麼樣」，How long 問多久時間，How much 問多少錢或多少量，都和 every day 對不上。",
+  "tip": "回答 every day、twice a week 的問句是 How often。"
+ },
+ {
+  "tag": "會考",
+  "zh": "為了大家的安全，機場的所有包裹都會被仔細檢查。",
+  "why": "修飾動詞 checked 要用副詞 carefully。",
+  "no": "careful 是形容詞，more careful 和 the most careful 是比較級和最高級，都不能修飾動詞。",
+  "tip": "be 動詞＋副詞＋過去分詞（are carefully checked）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "任何讀了羅倫商業計畫的人，很快就會看出裡面有一些嚴重的問題，或者至少會覺得有些不對勁。",
+  "why": "or 後面是比較弱的情況：看不出問題，「至少」也會覺得怪怪的，用 at least。",
+  "no": "even 是「甚至」，語氣更強；in fact 是「事實上」；still 是「仍然」，都不能表示退一步的說法。",
+  "tip": "at least＝至少，表示最低限度。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你準備好要給喬的東西了嗎？他生日收到你的禮物會很開心。",
+  "why": "現在完成式的疑問句，句尾用 yet 問「已經…了嗎」。",
+  "no": "almost 是「幾乎」，either 是否定句的「也」，soon 是「很快」，都不能放在完成式問句尾問是否完成。",
+  "tip": "yet 用在疑問句和否定句；already 用在肯定句。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾倫：喬治看起來很強壯。他生過病嗎？朵莉絲：他是超人！他很少去看醫生。",
+  "why": "說他是超人，表示很「少」看醫生，用 seldom。",
+  "no": "already 是「已經」，even 是「甚至」，often 是「常常」，常看醫生和超人相反。",
+  "tip": "seldom＝很少，本身帶否定意味。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾美：你要喝點咖啡嗎？比爾：不了，謝謝。我很少喝咖啡，咖啡會讓我胃痛。",
+  "why": "咖啡讓他胃痛，所以「很少」喝，用 seldom。",
+  "no": "almost 要接 never 或 every 等字，單獨用不通；already 是「已經」，still 是「仍然」，都和胃痛的理由矛盾。",
+  "tip": "seldom＝not often，意思是「很少、不常」。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我姊姊不喜歡那件外套，我也不喜歡。",
+  "why": "否定句的「也不」用 either。",
+  "no": "so 要放在句首（so do I）且用在肯定句；too 用在肯定句；yet 是「還沒」，意思不對。",
+  "tip": "肯定句的「也」用 too；否定句的「也不」用 either。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我上星期寄了兩封電子郵件給露西，但她還沒回我。",
+  "why": "現在完成式否定句，句尾用 yet 表示「還沒」。",
+  "no": "already 用在肯定句；also 是「也」，不放在否定句尾；either 是「也不」，但前面沒有別人沒回的情況。",
+  "tip": "have not＋過去分詞＋yet＝還沒……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "李老師：你從哪裡拿到這張漂亮的卡片？王老師：我的一個學生做給我的。她每年都會寄卡片給我。",
+  "why": "回答的是卡片的「來源」，用 Where。",
+  "no": "Who 後面接 did you get 意思是「你拿到誰」；When 問時間，What 問內容，都和學生做的這個回答不合。",
+  "tip": "Where did you get…?＝你從哪裡弄到……？"
+ },
+ {
+  "tag": "會考",
+  "zh": "南西：老師有告訴我們什麼時候到車站嗎？蘇珊：有，她說我們應該十點在那裡集合。",
+  "why": "回答是 at ten（時間），所以問「什麼時候」，用 when。",
+  "no": "how 問方法，what 問內容，where 問地點，回答都不會是十點。",
+  "tip": "疑問詞＋to＋原形動詞＝該……（when to get＝什麼時候該到）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾莉絲：你知道奶奶什麼時候要來看我們嗎？威利：下星期。她在電話裡跟我說的。我們會帶她去國家公園。",
+  "why": "回答「下星期」是時間，用 when。",
+  "no": "where 問地點，whether 問是否，why 問原因，都和 next week 對不上。",
+  "tip": "間接問句：Do you know＋疑問詞＋主詞＋動詞？"
+ },
+ {
+  "tag": "會考",
+  "zh": "卡森：再見，女孩們。明天見，菲比。雪莉：卡森為什麼說他明天會見到你？菲比：我們要去野餐。你要一起來嗎？",
+  "why": "菲比回答的是原因（要去野餐），用 Why。",
+  "no": "What 問內容，When 問時間，Where 問地點，都和說明原因的回答不合。",
+  "tip": "回答在說明理由，問句通常是 Why。"
+ },
+ {
+  "tag": "會考",
+  "zh": "露西：泰德在廚房做什麼？萊恩：他在幫我們煮晚餐。",
+  "why": "問「做什麼」，用 What。",
+  "no": "Where 問地點，但已經說了在廚房；Who 問人，Why 問原因，都和回答「在煮晚餐」不合。",
+  "tip": "What is 人 doing?＝某人正在做什麼？"
+ },
+ {
+  "tag": "會考",
+  "zh": "鮑伯：王先生什麼時候要去日本？提姆：六月四日。",
+  "why": "介系詞 On 後面要接日期，用 June fourth。",
+  "no": "June 只有月份要用 in；the year 2010 和 June, 2010 也要用 in。",
+  "tip": "on＋日期；in＋月份或年份。"
+ },
+ {
+  "tag": "會考",
+  "zh": "黛西：我去台東看我叔叔。葛蕾絲：真的嗎？你在那裡待了多久？黛西：兩個星期。",
+  "why": "回答 For two weeks 是時間長度，用 How long。",
+  "no": "How often 問頻率，How soon 問多快，What time 問幾點，都和兩個星期對不上。",
+  "tip": "How long＝多久（時間長度）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "卡爾：現在幾點？蒂娜：三點半。怎麼了？你看起來很擔心。卡爾：我四點有數學考試。",
+  "why": "回答 It's three thirty 是時間，問句用 What time is it。",
+  "no": "How much money do you have 問錢，What day is today 問星期幾，When does your school begin 問學校何時開始，回答都不會是三點半。",
+  "tip": "What time is it?＝現在幾點？"
+ },
+ {
+  "tag": "會考",
+  "zh": "凱文：哪件毛衣我穿比較好看，紅色的還是藍色的？貝蒂：我覺得紅色的。",
+  "why": "在特定選項中挑一個用 Which。",
+  "no": "How 和 Where 不能接名詞 sweater；What 用在沒有限定範圍的選擇。",
+  "tip": "Which＋名詞，A or B?＝A 和 B 哪一個？"
+ },
+ {
+  "tag": "會考",
+  "zh": "羅伯特：男孩們在哪裡玩？芭比：在樹下。",
+  "why": "Where 問地點，回答 Under the tree。",
+  "no": "After school 和 On Sunday 是時間；To the park 是方向，不能回答在哪裡玩。",
+  "tip": "Where 問地點，回答用介系詞片語表示位置。"
+ },
+ {
+  "tag": "會考",
+  "zh": "莎拉：你妹妹幾點起床？威利：大約六點。",
+  "why": "回答 About six 是時刻，用 What time。",
+  "no": "How often 問頻率，How old 問年紀，What day 問星期幾，都和六點對不上。",
+  "tip": "What time＋does＋主詞＋動詞？＝幾點……？"
+ },
+ {
+  "tag": "會考",
+  "zh": "蘇珊：你知道你講電話講了多久嗎？你不口渴嗎？華特：拜託！我才講了三十分鐘而已！",
+  "why": "回答 thirty minutes 是時間長度，用 how long。",
+  "no": "how old 問年紀，how often 問頻率，how many 問數量，都和三十分鐘對不上。",
+  "tip": "how long＝多久，回答時間長度。"
+ },
+ {
+  "tag": "會考",
+  "zh": "凱西：傑瑞，你的法文課怎麼樣？傑瑞：第一個月我一個字都聽不懂，但現在越來越好了。",
+  "why": "問感覺和情況，用 How's（How is）。",
+  "no": "What's 問是什麼，When is 問時間，Which is 問哪一個，回答都不會是上課的情況。",
+  "tip": "How is／How's＋事物？＝……怎麼樣？"
+ },
+ {
+  "tag": "會考",
+  "zh": "王先生：孩子們在哪裡？陳小姐：他們在遊樂場玩得很開心。",
+  "why": "回答 in the playground 是地點，用 Where。",
+  "no": "Who 問人，What 問東西，When 問時間，回答都不會是地點。",
+  "tip": "Where are＋人？＝某人在哪裡？"
+ },
+ {
+  "tag": "會考",
+  "zh": "王太太：你的孩子幾歲？林太太：泰德五歲，彼得八歲。",
+  "why": "回答年紀，用 How old。",
+  "no": "How 單獨用問情況，How long 問多久，How much 問多少錢，都對不上年紀。",
+  "tip": "How old is／are＋人？＝某人幾歲？"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾瑪：這是誰的雨傘？雪莉：是安的。她忘了帶回家。",
+  "why": "回答 It's Ann's 是所有者，用 Whose。",
+  "no": "What 問東西，Where 問地點，Which 問哪一個，都和「是安的」不合。",
+  "tip": "Whose＋名詞？＝誰的……？"
+ },
+ {
+  "tag": "會考",
+  "zh": "安妮塔：我今天早上看到諾拉在老師辦公室。你知道她為什麼在那裡嗎？布萊恩：她考試作弊。",
+  "why": "回答是原因（作弊），用 why。",
+  "no": "how 問方法，if 問是否，when 問時間，回答都不是原因。",
+  "tip": "間接問句的疑問詞要和回答的內容對應。"
+ },
+ {
+  "tag": "會考",
+  "zh": "肯：兒童的船票多少錢？保羅：你的孩子幾歲？三歲以下的孩子免費。",
+  "why": "問票價，用 How much。",
+  "no": "How long 問多久，How often 問頻率，How soon 問多快，都和票價無關。",
+  "tip": "How much is＋東西？＝……多少錢？"
+ },
+ {
+  "tag": "會考",
+  "zh": "麗莎是新來的，所以她不知道那家餐廳在哪裡。",
+  "why": "不知道「在哪裡」，用 where 引導間接問句。",
+  "no": "that 後面的子句要是完整的事實陳述，這裡缺地點；whether 是「是否」，which 是「哪一個」，都不合句意。",
+  "tip": "間接問句：know＋疑問詞＋主詞＋動詞（where the restaurant is）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "兒子：媽，我的眼鏡在哪裡？媽媽：不是在客廳的桌上嗎？",
+  "why": "回答是地點（桌上），用 where。",
+  "no": "what 問東西，when 問時間，how 問方法或狀況，回答都不會是在桌上。",
+  "tip": "Where are＋複數名詞？"
+ },
+ {
+  "tag": "會考",
+  "zh": "吉兒：你決定要怎麼慶祝三十歲生日了嗎？蘇：決定了，我要辦一個大型烤肉派對。",
+  "why": "回答辦烤肉派對是慶祝的方式，用 how。",
+  "no": "where 問地點，what 不能接 you will celebrate your birthday 這個完整的句子，when 問時間，都和辦派對的回答不合。",
+  "tip": "間接問句的疑問詞要和答案內容一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "老師：有人知道那位知名作家在哪裡出生嗎？美玲：我知道！在台東，對嗎？老師：答對了！",
+  "why": "回答 In Taitung 是地點，用 where。",
+  "no": "how 問方法，when 問時間，whether 問是否，都和台東對不上。",
+  "tip": "be born in＋地點＝在某地出生。"
+ },
+ {
+  "tag": "會考",
+  "zh": "威利發現他上星期買的小說在他的床底下。",
+  "why": "found 後面接一個完整的事實陳述，用 that 引導名詞子句。",
+  "no": "where 和 whether 會把子句變成問題，但後面是確定的事實；which 不能引導完整的受詞子句。",
+  "tip": "found／knew／said＋that＋完整句子。"
+ },
+ {
+  "tag": "會考",
+  "zh": "傑奇想把那隻可憐的狗帶回家，但他不確定他媽媽是否喜歡狗。",
+  "why": "不確定「是否」，用 whether。",
+  "no": "how 問方法，what 和 which 後面的子句會缺少名詞，但 his mother likes dogs 是完整句子。",
+  "tip": "be not sure whether／if＋子句＝不確定是否……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "阿偉：這個颱風好可怕！阿芬：對啊，我不確定我們明天還能不能去釣魚。",
+  "why": "不確定「是否」還能去，用 whether。",
+  "no": "who、what、which 都要接缺少名詞的子句，但 we can still go fishing 是完整句子。",
+  "tip": "whether＋完整子句＝是否……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾莉絲從電視新聞得知諾拉．瓊斯隔天要來台灣。",
+  "why": "learned 後面接一個完整的事實，用 that。",
+  "no": "where 和 which 會讓子句缺少地點或名詞；whether 是「是否」，但新聞說的是確定的事。",
+  "tip": "learn／know／hear that＋事實。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我爸爸昨晚告訴我，我們這週末要去美食節。我和我弟弟都很興奮。",
+  "why": "told me 後面接一個確定的事實，用 that。",
+  "no": "whether 是「是否」，但已經確定要去；where 和 what 後面的子句會缺少地點或名詞。",
+  "tip": "tell＋人＋that＋子句＝告訴某人……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我昨天從報紙上得知，花不一定都聞起來香香的；有些聞起來像死魚。",
+  "why": "know 後面接完整的事實，用 that。",
+  "no": "when 和 where 會變成問時間地點；which 不能引導完整的受詞子句。",
+  "tip": "子句意思完整、不缺任何成分時，用 that 引導。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾倫在新工作上很努力，他想知道老闆覺得他如何。",
+  "why": "想知道老闆對他的感覺「如何」，用 how。",
+  "no": "that 引導事實，不能接在 want to know 後面表示問題；whether 需要「是不是」的選擇，how feels 才完整；why 問原因，意思不符。",
+  "tip": "feel about＋人，問感覺要用 how。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我需要一個做完工作的人幫我倒垃圾。",
+  "why": "someone 後面要用關係子句修飾，主詞是人，用 who has finished。",
+  "no": "finish、finished、has finished 單獨放在 someone 後面都缺少關係代名詞，句子不完整。",
+  "tip": "人＋who＋動詞，用關係子句修飾前面的人。"
+ },
+ {
+  "tag": "會考",
+  "zh": "這部電影講的是 1945 年發生在韓國的一個真實故事。",
+  "why": "先行詞 a true story 是事物，關係代名詞用 that 當子句主詞。",
+  "no": "it 不能連接兩個子句；what 本身已經包含先行詞，不能接在 story 後面；when 用在時間，但後面缺主詞。",
+  "tip": "事物＋that／which＋動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "「你現在有在和特別的人約會嗎？」是當紅電影明星在訪問中常被問到的問題。",
+  "why": "that 子句裡 popular movie stars 是主詞，需要動詞，明星是被問的人，用被動 are often asked。",
+  "no": "to be often asked 和 being often asked 不能當子句的動詞；who are often asked 會讓子句缺少主要動詞。",
+  "tip": "關係子句也要有完整的主詞和動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾娃：你理想的伴侶是什麼樣子？艾達：嗯，我想要一個很會煮菜的老公。我喜歡吃，但我討厭廚房。",
+  "why": "who 指 a husband（單數），子句動詞用第三人稱單數 cooks。",
+  "no": "cook 是原形或複數；cooking 和 to cook 不能當子句的動詞。",
+  "tip": "關係代名詞後面的動詞，要和先行詞的單複數一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我喜歡看能讓我笑的漫畫書。",
+  "why": "comic books 是複數事物，關係子句用 that make（複數動詞）。",
+  "no": "made 單獨用會變成過去分詞「被製作的」；to have made 是完成式不定詞，意思不對；which makes 的動詞是單數，和 books 不一致。",
+  "tip": "關係代名詞後的動詞要和先行詞單複數一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你記得昨天在火車站看起來很擔心的那個女孩嗎？",
+  "why": "先行詞 the girl 是人，關係代名詞用 who。",
+  "no": "where 用在地點，which 用在事物，what 不能接在名詞後面當關係代名詞。",
+  "tip": "人用 who，事物用 which，兩者都可以用 that。"
+ },
+ {
+  "tag": "會考",
+  "zh": "明天要來我辦公室的那些男孩是我五年前的學生。",
+  "why": "先行詞 The boys 是人，在關係子句中當主詞，用 who。",
+  "no": "they 不能連接兩個子句，句子會有兩個動詞；those 是「那些」，也不能連接子句；whose 是所有格，後面要接名詞。",
+  "tip": "人當先行詞、子句缺主詞時用 who。"
+ },
+ {
+  "tag": "會考",
+  "zh": "晚餐時，我常喜歡把在學校發生的每件事都告訴媽媽。",
+  "why": "everything 後面用關係子句修飾，happened 需要關係代名詞當主詞，用 that happened。",
+  "no": "happened 和 was happening 直接接在 everything 後面，句子會變成有兩個動詞；which happening 的動詞形式錯誤。",
+  "tip": "everything、anything、all 後面的關係代名詞常用 that。"
+ },
+ {
+  "tag": "115",
+  "zh": "我以為接電話的女孩是凱特，但其實是她妹妹坎蒂。她們的聲音幾乎一模一樣。",
+  "why": "the girl 後面要用關係子句修飾，主要動詞是 was，用 who answered the phone。",
+  "no": "answered the phone 直接接會變成兩個動詞；she answered the phone 多了一個主詞；and answered the phone 前面沒有可以連接的動詞。",
+  "tip": "名詞＋who＋動詞，可以修飾前面的人。"
+ },
+ {
+  "tag": "會考",
+  "zh": "約翰：你這星期天會去琳達的派對嗎？我想讓你見見我女朋友。湯尼：當然，如果琳達邀請我的話。但我還沒接到任何電話。",
+  "why": "if 引導的條件子句用現在式表示未來，用 invites。",
+  "no": "will invite 不能用在 if 條件子句；had invited 是過去完成式，has invited 是現在完成式，都和還沒接到電話矛盾。",
+  "tip": "if／when／until 子句用現在式表示未來。"
+ },
+ {
+  "tag": "會考",
+  "zh": "那位知名作家喜歡在這家咖啡店寫作。他一大早就來，在這裡寫到打烊。",
+  "why": "一直寫「直到」打烊為止，用 until。",
+  "no": "after 是「在…之後」，because 是「因為」，when 是「當」，都不能表示一直持續到某個時間。",
+  "tip": "until＝直到……為止。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我找不到我的歷史課本，但我知道它在客廳的某個地方。",
+  "why": "找不到和知道在客廳，前後轉折，用 but。",
+  "no": "because 是「因為」，since 也是「因為、自從」，until 是「直到」，都不能表示語意轉折。",
+  "tip": "but 連接意思相反或出乎意料的兩件事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "胡先生英文說得很好，因為他在美國住了很多年。",
+  "why": "住在美國很多年是英文好的「原因」，用 because。",
+  "no": "but 是轉折，so 會變成結果放錯位置，whether 是「是否」，都不合因果關係。",
+  "tip": "because＋原因；so＋結果。"
+ },
+ {
+  "tag": "會考",
+  "zh": "去購物之前，爸爸問我媽媽今晚會不會在家吃飯。他想知道晚餐該買什麼。",
+  "why": "要知道買什麼，是在出門購物「之前」問的，用 Before。",
+  "no": "Without 是「沒有」，Until 是「直到」，By 是「藉由」，都不合句意。",
+  "tip": "Before＋動名詞＝在做某事之前。"
+ },
+ {
+  "tag": "104",
+  "zh": "今晚我會待在辦公室直到做完工作。",
+  "why": "until 引導的時間子句用現在式表示未來，用 finish。",
+  "no": "am finishing 是進行式，finished 是過去式，will finish 是未來式，都不能放在 until 子句中。",
+  "tip": "時間子句（until、when、before、after）用現在式代替未來式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "如果這週末天氣好，我們家會去海邊兩天。",
+  "why": "if 子句用現在式，主要子句用未來式 will go。",
+  "no": "go 是現在式，went 是過去式，have gone 是現在完成式，都不能表示這週末才會發生的事。",
+  "tip": "if＋現在式，主要子句＋will＋原形動詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "喬許計畫去紐約旅行，並拜訪他在那裡的一些朋友。",
+  "why": "and 連接兩個不定詞 to make 和 (to) visit，to 可省略，用原形 visit。",
+  "no": "visits、visiting、visited 都和前面的 to make 形式不一致。",
+  "tip": "and 前後連接的東西形式要一致（平行結構）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "如果法蘭克今晚來辦公室，就把這個包裹交給他。",
+  "why": "if 條件子句用現在式表示未來，用 comes。",
+  "no": "came 是過去式，has come 是現在完成式，will come 不能放在 if 條件子句中。",
+  "tip": "if＋現在式，主要子句可以是祈使句。"
+ },
+ {
+  "tag": "會考",
+  "zh": "恩雅今天早上很早起床，因為她不想在旅行時遲到。",
+  "why": "不想遲到是早起的「原因」，用 because。",
+  "no": "if 是「如果」，but 是轉折，though 是「雖然」，都不能表示原因。",
+  "tip": "because 後面接原因。"
+ },
+ {
+  "tag": "會考",
+  "zh": "阿宏會說兩種外語，但他的哥哥們不會。",
+  "why": "會說和不會說相反，用 but。",
+  "no": "or 是「或者」，so 是「所以」，then 是「然後」，都不能連接相反的兩件事。",
+  "tip": "前肯定後否定，常用 but 連接。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾爾莎討厭逛街，但昨晚爺爺請她買藥時，她還是去了。",
+  "why": "討厭逛街卻去了，前後相反，用 but。",
+  "no": "because 是「因為」，if 是「如果」，so 是「所以」，都不能表示轉折。",
+  "tip": "but 連接和預期相反的事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "珍：我聽說你上次春假去陽明山。迪克：我們不但去了公園，還泡了溫泉。那是很棒的一趟旅行。",
+  "why": "not only A but also B＝不但 A 而且 B，用 but also。",
+  "no": "by the way 是「順便一提」，after 是「在…之後」，and 都不能和 not only 搭配。",
+  "tip": "not only…but also…是固定搭配。"
+ },
+ {
+  "tag": "會考",
+  "zh": "琳達：珍妮，你今天下午還會在這裡嗎？珍妮：會啊，我想我會待到五點，然後去吃晚餐。",
+  "why": "待「到」五點為止，用 until。",
+  "no": "at five 是「五點時」，for 要接一段時間，since 要搭配完成式，都不能表示待到五點才離開。",
+  "tip": "stay until＋時間＝待到某時為止。"
+ },
+ {
+  "tag": "會考",
+  "zh": "約翰吃了醫生給的藥之後覺得好多了。",
+  "why": "先吃藥，「之後」覺得好多了，用 after。",
+  "no": "if 是「如果」，so 是「所以」，than 是比較用的，都不能表示時間先後。",
+  "tip": "after＋先發生的事。"
+ },
+ {
+  "tag": "會考",
+  "zh": "格林先生非常生他女兒的氣，因為她總是把髒襪子放在餐桌上。",
+  "why": "把髒襪子放在餐桌上是生氣的「原因」，用 because。",
+  "no": "although 是「雖然」，but 是轉折，until 是「直到」，都不能說明生氣的原因。",
+  "tip": "be angry with 人 because＋原因。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我想讀《安妮日記》已經好幾個月了，而今天我終於從圖書館借到這本書。",
+  "why": "前後是順序的發展，用 and 連接。",
+  "no": "since 是「因為、自從」，so 會變成因為想看所以今天借到，因果關係不合理；until 是「直到」，和 finally 的語意重複又不通順。",
+  "tip": "finally 常和 and 一起表示等了很久之後的結果。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我奶奶認為大城市的小孩容易生病，是因為空氣很髒。",
+  "why": "空氣髒是生病的「原因」，用 because。",
+  "no": "before 是「在…之前」，but 是轉折，whether 是「是否」，都不能表示原因。",
+  "tip": "because＋原因子句。"
+ },
+ {
+  "tag": "會考",
+  "zh": "爸爸：你要出門嗎？現在很晚了。米契：我知道，但今天是買世界盃門票的最後一天，所以我一定要去。",
+  "why": "最後一天是原因，必須去是結果，用 so。",
+  "no": "if 是「如果」，or 是「否則、或者」，though 是「雖然」，都不能連接原因和結果。",
+  "tip": "原因＋so＋結果。"
+ },
+ {
+  "tag": "會考",
+  "zh": "雖然安妮知道速食對健康不好，她還是吃。",
+  "why": "知道不好卻還是吃，前後相反，用 Although。",
+  "no": "Because 是「因為」，If 是「如果」，When 是「當」，都和後面的 still 接不上。",
+  "tip": "Although 引導讓步子句，主要子句常有 still，但不能再加 but。"
+ },
+ {
+  "tag": "會考",
+  "zh": "大發正在打掃房子，因為他有一些朋友要來吃晚餐。",
+  "why": "朋友要來是打掃的「原因」，用 because。",
+  "no": "but 是轉折，if 是「如果」，so 會把因果放反，都不合。",
+  "tip": "because 後面接原因。"
+ },
+ {
+  "tag": "會考",
+  "zh": "王先生和王太太得知他們要有寶寶的時候，是很令人興奮的時刻。",
+  "why": "表示「在…的時候」，用 when。",
+  "no": "what 不能引導時間子句；whether 是「是否」，why 是「為什麼」，都不能和 moment 搭配表示時間。",
+  "tip": "It was＋名詞＋when＋子句＝……的時候是……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我們到墾丁國家公園時天氣很熱，但我們還是玩得很開心。",
+  "why": "天氣熱卻玩得開心，前後相反，用 but。",
+  "no": "or 是「或者」，so 是「所以」，because 是「因為」，都和 still 的轉折不合。",
+  "tip": "but 和 still 常一起表示「儘管如此」。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蘇病得很重，必須停工好幾個星期。但她一好轉就會回去工作。",
+  "why": "「一…就…」用 as soon as。",
+  "no": "so far 是「到目前為止」，since then 是「從那時起」，because 是「因為」，都不能表示一好轉就回去。",
+  "tip": "as soon as＋現在式＝一……就……（表示未來）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "雖然喬看起來很強壯，事實上他很容易生病。",
+  "why": "看起來強壯卻容易生病，前後相反，用 Though。",
+  "no": "Because 是「因為」，If 是「如果」，When 是「當」，都和 in fact 的轉折不合。",
+  "tip": "Though／Although＋子句，主要子句不再加 but。"
+ },
+ {
+  "tag": "會考",
+  "zh": "如果我們在課堂上玩一些有趣的遊戲，學英文就會有更多樂趣。",
+  "why": "if 子句用現在式，主要子句用未來式，There will be＝將會有，用 will be。",
+  "no": "are 是現在式，和 if 的條件結果不合；has 和 will have 不能接在 there 後面表示「有」。",
+  "tip": "There will be＝將會有，不說 there will have。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你記得我找了好幾個月的那張 CD 嗎？我終於在一家小店找到了。你看，就在這裡！",
+  "why": "找了好幾個月，「終於」找到，用 finally。",
+  "no": "almost 是「差一點」，但他真的找到了；even 是「甚至」，still 是「仍然」，都不能表示等待後的結果。",
+  "tip": "finally＝at last＝終於。"
+ },
+ {
+  "tag": "113",
+  "zh": "約翰會和他姊姊住在一起，直到他找到公寓。",
+  "why": "until 子句用現在式表示未來，用 finds。",
+  "no": "will find 和 would find 不能用在 until 時間子句中；found 是過去式，和 will stay 不合。",
+  "tip": "時間子句用現在式代替未來式。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蘿拉喜歡吃外皮已經有點變褐色的香蕉，我也是。",
+  "why": "前句動詞是一般動詞現在式 likes，so＋助動詞＋I，用 do。",
+  "no": "am 用在 be 動詞的句子；have 用在完成式；will 用在未來式，都和前句不一致。",
+  "tip": "肯定附和：so＋助動詞／be＋主詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我們學校有二十多個社團。你想加入哪一個？",
+  "why": "There＋be＝有，後面主詞 more than twenty clubs 是複數，用 are。",
+  "no": "has 和 have 不能和 There 搭配表示「有」；is 用在單數主詞。",
+  "tip": "There is＋單數；There are＋複數。"
+ },
+ {
+  "tag": "會考",
+  "zh": "珍妮：歐洲有多少個國家？貝蒂：我不確定。",
+  "why": "How many countries 問數量，問「有多少」用 are there。",
+  "no": "is it 和 is there 用在單數；are they 是「它們是」，不能表示存在。",
+  "tip": "How many＋複數名詞＋are there＋地點？"
+ },
+ {
+  "tag": "會考",
+  "zh": "奧斯卡：我要去博物館。286 號公車有到那裡，對吧？大衛：對，但你也可以搭 287 號。",
+  "why": "前句是肯定的一般動詞現在式 goes，附加問句用否定 doesn't it。",
+  "no": "does it 是肯定，和肯定句不搭；is it 和 isn't it 是 be 動詞，和 goes 不一致。",
+  "tip": "肯定句配否定附加問句，助動詞要和前句動詞一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "蘿絲：該睡覺了。你明天要早起，不是嗎？妮娜：對，我們班明天要去健行。",
+  "why": "前句 You have to get up 是一般動詞 have to 的肯定句，附加問句用 don't you。",
+  "no": "can't you 用在 can 的句子；aren't you 用在 be 動詞；haven't you 用在完成式。",
+  "tip": "have to 的附加問句用 do／does／did。"
+ },
+ {
+  "tag": "會考",
+  "zh": "打電動很好玩，不是嗎？",
+  "why": "主詞是動名詞 Playing video games（單數），動詞是 is，附加問句用 isn't it。",
+  "no": "do they 和 aren't they 是複數；does it 是一般動詞而且是肯定，都不對。",
+  "tip": "動名詞主詞用 it 代替；前肯定後否定。"
+ },
+ {
+  "tag": "會考",
+  "zh": "茱蒂：球賽明天早上六點會在電視上轉播。露西：早點起床，你就不會錯過了。",
+  "why": "祈使句＋and＋結果，用原形動詞 Get。",
+  "no": "To get、Getting、Gets 開頭的句子後面接 and you won't 會缺少主要動詞或文法錯誤。",
+  "tip": "祈使句＋and＝……，就……；祈使句＋or＝……，否則……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "在這條路上的某處，有一家賣外國商品的店。",
+  "why": "表示「有」一家店，用 there is。",
+  "no": "that is 和 it is 會變成「它是一家店」，意思不同；it has 是「它擁有」，都不能表示存在。",
+  "tip": "地方副詞放句首，後面仍用 there is／are 表示存在。"
+ },
+ {
+  "tag": "會考",
+  "zh": "小珍妮不確定那個奇怪的老人是不是還在跟蹤她，但她害怕到不敢回頭看。",
+  "why": "不確定有沒有被跟蹤，是因為太害怕不敢「回頭看」，用 too scared to look back。",
+  "no": "too angry to talk 是「氣到說不出話」，too difficult to be with 是「太難相處」，too tired to follow 是「累到跟不上」，都不能解釋為什麼不確定有沒有被跟。",
+  "tip": "too＋形容詞＋to＋原形動詞＝太……而不能……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "溫蒂：你知道圖書館在哪裡嗎？賽門：只要繼續再走兩個街區，你就會看到了。",
+  "why": "祈使句＋and＋結果，用原形動詞 keep。",
+  "no": "to keep、keeping、keeps 都不能當祈使句的開頭。",
+  "tip": "keep＋V-ing＝持續做某事；祈使句用原形動詞開頭。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我先生在我們結婚前以前每週都會送我花。但現在他從來不送了。",
+  "why": "以前常做、現在不做了，用 used to。",
+  "no": "should 是「應該」，was going to 是「本來打算」，was afraid to 是「不敢」，都不能和 But now he never does 形成過去習慣和現在的對比。",
+  "tip": "used to＋原形動詞＝過去常常（現在不再）。"
+ },
+ {
+  "tag": "會考",
+  "zh": "買新房子之前要仔細考慮。",
+  "why": "祈使句用原形動詞開頭，用 Think。",
+  "no": "Thinking、To think、Thinks 開頭都不能形成完整的祈使句。",
+  "tip": "給建議或命令的祈使句，省略主詞 you，用原形動詞開頭。"
+ },
+ {
+  "tag": "會考",
+  "zh": "阿明：爸，我明天可以去跳舞嗎？吳先生：先寫完你的作業，我們再來談。",
+  "why": "祈使句＋and＋結果，用原形動詞 Finish。",
+  "no": "Finishes、Finishing、To finish 都不能當祈使句的開頭。",
+  "tip": "祈使句＋and＋句子＝先……，然後……。"
+ },
+ {
+  "tag": "106",
+  "zh": "第一次去一個地方時，帶一張地圖在身上。",
+  "why": "主要子句缺主詞和動詞，是省略 you 的祈使句，用原形 Take。",
+  "no": "Have taken 是完成式，Taking 和 To take 不能當祈使句的開頭。",
+  "tip": "when 子句前後要有一個完整的主要子句；祈使句可以省略主詞。"
+ },
+ {
+  "tag": "會考",
+  "zh": "保羅：你在他桌子底下找到什麼？湯姆：喔，有各式各樣的東西：一顆籃球、鉛筆、一頂帽子，還有薯條！",
+  "why": "表示「有」很多東西，過去式複數用 there were。",
+  "no": "it was 和 it had 是「它是、它有」，不能表示存在；there was 用在單數。",
+  "tip": "There was＋單數；There were＋複數。"
+ },
+ {
+  "tag": "會考",
+  "zh": "葛蕾絲：火災發生時辦公室裡有多少人？哈利：五個人。幸好沒有人受傷。",
+  "why": "How many people 問「有多少人」，過去式用 were there。",
+  "no": "did they 和 had they 是「他們做了、他們有」，不能表示存在；would there be 是假設或未來，和已發生的火災不合。",
+  "tip": "How many＋複數名詞＋were there＋地點？"
+ },
+ {
+  "tag": "會考",
+  "zh": "那邊那個高個子男人是我們的新英文老師，不是嗎？",
+  "why": "前句是 be 動詞 is 的肯定句，主詞是男人，附加問句用 isn't he。",
+  "no": "is he 是肯定，和肯定句不搭；is there 和 isn't there 用在 there is 的句子。",
+  "tip": "附加問句的代名詞要代替主詞：man→he。"
+ },
+ {
+  "tag": "會考",
+  "zh": "羅伯特：查爾斯昨天想跟我借一千元。曼蒂：你沒有借他錢吧？",
+  "why": "前句是否定的過去式 didn't lend，附加問句用肯定 did you。",
+  "no": "would you 和 wouldn't you 的助動詞和前句不一致；didn't you 是否定，和否定句不搭。",
+  "tip": "否定句配肯定附加問句。"
+ },
+ {
+  "tag": "會考",
+  "zh": "下週會有一場新生歡迎派對。你要跟我一起去嗎？",
+  "why": "表示「將會有」用 There will be，用 There。",
+  "no": "It、They、We 加 will be a welcome party，意思會變成「它／他們／我們將是派對」，不通。",
+  "tip": "There will be＋名詞＝將會有……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "露西：你覺得莎莉和馬丁應該結婚嗎？蘿絲：為什麼不？他們相愛，不是嗎？",
+  "why": "前句是一般動詞現在式 love 的肯定句，主詞是 They，附加問句用 don't they。",
+  "no": "will they 和 won't they 是未來式，和 love 不一致；do they 是肯定，和肯定句不搭。",
+  "tip": "肯定句配否定附加問句，時態和助動詞要一致。"
+ },
+ {
+  "tag": "會考",
+  "zh": "我第一次走進那間房子時，發現客廳裡有一張大圓桌。",
+  "why": "found 後面的子句表示「有」一張桌子，用 there was。",
+  "no": "it was 是「它是」，that was 和 this was 指特定的東西，都不能表示存在。",
+  "tip": "表示存在一律用 there＋be。"
+ },
+ {
+  "tag": "會考",
+  "zh": "艾莉絲真的很喜歡早餐吃麵，不是嗎？",
+  "why": "前句是一般動詞現在式 likes 的肯定句，附加問句用 doesn't she。",
+  "no": "is she 是 be 動詞；hasn't she 用在完成式；did she 是過去式而且是肯定，都不對。",
+  "tip": "likes→doesn't；肯定句配否定附加問句。"
+ },
+ {
+  "tag": "會考",
+  "zh": "（在教師辦公室）黃老師：蘇，教室裡還有學生嗎？鄭老師：我想沒有了，已經放學了。黃老師：但我聽到那邊有人在說話。",
+  "why": "問「有沒有」學生，複數用 are there。",
+  "no": "are they 是「他們是」，不能問存在；do they 是一般動詞助動詞，後面缺動詞；is there 用在單數。",
+  "tip": "Are there any＋複數名詞？＝有任何……嗎？"
+ },
+ {
+  "tag": "會考",
+  "zh": "現在我們得搭計程車回家，因為十一點以後就沒有公車了。",
+  "why": "表示「沒有」公車，用 there are no。",
+  "no": "here 是「這裡」，they 和 we 加 are no buses 都不能表示公車不存在。",
+  "tip": "There are no＋複數名詞＝沒有……。"
+ },
+ {
+  "tag": "會考",
+  "zh": "她要去歐洲，不是嗎？",
+  "why": "She's going＝She is going，be 動詞 is 的肯定句，附加問句用 isn't she。",
+  "no": "doesn't 用在一般動詞；hasn't 用在完成式；won't 用在 will 的句子。",
+  "tip": "She's 可能是 She is 或 She has，看後面接什麼判斷。"
+ },
+ {
+  "tag": "會考",
+  "zh": "葛蕾絲：你的鉛筆盒裡有幾枝鉛筆？艾倫：只有一枝。",
+  "why": "How many pencils 問數量，用 are there。",
+  "no": "are they 是「它們是」，不能表示存在；is there 和 is it 用在單數，和 pencils 不一致。",
+  "tip": "How many 後面用複數，即使答案只有一個。"
+ },
+ {
+  "tag": "會考",
+  "zh": "你已經學英文學很久了，不是嗎？",
+  "why": "You've studied＝You have studied，完成式的肯定句，附加問句用 haven't you。",
+  "no": "did you 和 didn't you 用在過去式；have you 是肯定，和肯定句不搭。",
+  "tip": "完成式用 have／has 做附加問句。"
+ },
+ {
+  "tag": "會考",
+  "zh": "如果你今晚參加喬的派對遲到，他會不高興，所以一定要準時到。",
+  "why": "so 後面是給對方的提醒，用祈使句，原形動詞 make。",
+  "no": "makes 是第三人稱單數，to make 和 is making 都不能當祈使句的動詞。",
+  "tip": "make sure that＋子句＝確定、務必……。"
+ },
+ {
+  "tag": "115",
+  "zh": "一天喝三杯咖啡不可能對我們的健康有害吧？",
+  "why": "主詞是動名詞片語（單數），動詞是 can't be，附加問句用 can it。",
+  "no": "can they 是複數；is it 和 are they 的助動詞和 can 不一致。",
+  "tip": "否定句配肯定附加問句，助動詞要相同（can't→can）。"
  }
 ]

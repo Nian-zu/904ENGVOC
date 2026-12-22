@@ -96,6 +96,16 @@ def filled_check(q, tag):
     for _m in re.finditer(r"\b([A-Za-z']+)\s+\1\b", _s, re.I):
         if _m.group(1).lower() in ('lang',) or _m.group(1).lower() in _NUMWORD: continue
         if ',' in _m.group(0): continue
+        # 介系詞疊兩次、而且第二個後面接時間長度，是正確英文：
+        #   the CD I was looking for for months（look for 的 for 被關係子句留在句尾，
+        #   後面才是表時間的 for months）
+        # 2026-12-22 併入的會考真題裡真的有這句，而且**原始試卷就是這樣寫的**
+        # （用 soffice 轉出原檔核對過），不是解析程式弄重複的。改題目等於改考古題。
+        if _m.group(1).lower() in ('for', 'in', 'on', 'at', 'to', 'about', 'with') and \
+           re.match(r"\s+(?:a\s+(?:while|moment|day)|\d+|an?\s+)?\s*"
+                    r"(?:second|minute|hour|day|week|month|year|time)s?\b",
+                    _s[_m.end():], re.I):
+            continue
         E(f'{tag} 題幹加答案組起來有重複的字「{_m.group(1)}」：{_s.strip()}')
 
 # ---- 講義題（一字多義／片語／會考文法，tools/build_extra.py 產生；答案在 answer-key-extra.json）

@@ -1,0 +1,699 @@
+## 八億人每週打字問 AI
+In October 2025, OpenAI's leader Sam Altman said that ChatGPT had 800 million weekly users. People use it in many ways. Some [[type|tape|tame|tear]] questions on their computers, while others talk to it like a voice assistant on their [[cellphones|candles|carpets|cushions]]. Students can [[upload|unload|unlock|undo]] a photo of a math problem and ask for help. Office workers ask it to read a long [[file|film|fire|fork]] and write a short summary. But experts warn that chatbots sometimes make an [[error|arrow|area|order]], so users should always check important facts. Teachers also worry that students may stop thinking for themselves. Still, many people say these tools save time when they are used wisely. Some schools now hold classes that teach students how to ask good questions and how to check whether an answer is true.
+> 1 Some **type** questions on their computers（有些人在電腦上打字提問）。type 是「打字」，和後面「像語音助理一樣說話」對比。tape 是「用膠帶黏」；tame 是「馴服」；tear 是「撕」，放進句中都不合語意。
+> 2 on their **cellphones**（在他們的手機上）。cellphone 是「手機」，語音助理通常在手機上。candles 是「蠟燭」，carpets 是「地毯」，cushions 是「坐墊」，都不能和 AI 說話。
+> 3 **upload** a photo（上傳一張照片）。upload 是「上傳」，把數學題的照片傳給 AI。unload 是「卸貨」，unlock 是「解鎖」，undo 是「復原」，都不能把照片傳上去。
+> 4 read a long **file**（讀一份很長的檔案）。file 是「檔案」，辦公室工作者請它寫摘要。film 是「電影」，fire 是「火」，fork 是「叉子」，都不能「讀」完再寫摘要。
+> 5 make an **error**（犯錯）。make an error 是「出錯」，所以要檢查重要的事實。arrow 是「箭」，area 是「區域」，order 是「命令；順序」，make an order 不是「出錯」的意思。
++ weekly = 每週的
++ summary = 摘要
++ chatbots = 聊天機器人
++ facts = 事實
++ wisely = 明智地
+= 2025 年 10 月，OpenAI 的負責人山姆．奧特曼表示，ChatGPT 每週有八億名使用者。人們用它的方式很多：有些人在電腦上打字提問，也有人在手機上像跟語音助理一樣和它說話。學生可以上傳一張數學題的照片請它幫忙，上班族會請它讀一份很長的檔案，再寫出簡短的摘要。不過專家提醒，聊天機器人有時會出錯，所以使用者一定要檢查重要的事實。老師們也擔心學生可能會不再自己思考。儘管如此，許多人說只要聰明地使用，這些工具能節省很多時間。現在有些學校開課，教學生怎麼問出好問題，以及怎麼查證答案是否正確。
+
+## 進校門就把手機收起來
+A UNESCO report in 2026 found that 114 countries now have rules that limit phone use in schools. In some schools, students must put their [[cellphones|candles|carpets|cushions]] in a box as soon as they walk through the school [[gate|gift|goal|grade]]. Teachers [[collect|connect|correct|control]] the phones in the morning and give them back after school. Supporters say students now look at people instead of a [[screen|scene|scheme|scream]]. Some schools have even seen test and [[quiz|quilt|quest|queen]] scores go up. But not everyone agrees. Some parents want to call their children during the day. UNESCO says the rules should be clear, and schools should also teach students how to use technology in a healthy way. Some students say they missed their phones at first, but now they enjoy talking and playing with friends during breaks.
+> 1 put their **cellphones** in a box（把手機放進盒子裡）。cellphone 是「手機」，這篇講學校的手機規定。candles 是「蠟燭」，carpets 是「地毯」，cushions 是「坐墊」，都不是學校要收走的東西。
+> 2 walk through the school **gate**（走進校門）。gate 是「大門」，walk through the gate 是「走進大門」。gift 是「禮物」，goal 是「目標；球門」，grade 是「年級；成績」，都不能 walk through 表示進學校。
+> 3 Teachers **collect** the phones（老師收手機）。collect 是「收集」，早上收、放學還。connect 是「連接」，correct 是「改正」，control 是「控制」，都不能和 give them back 對應。
+> 4 instead of a **screen**（而不是螢幕）。screen 是「螢幕」，學生現在看人而不是看手機螢幕。scene 是「場景」，scheme 是「計畫」，scream 是「尖叫」，都不能和 look at people 形成對比。
+> 5 test and **quiz** scores（考試和小考的成績）。quiz 是「小考」，和 test 並列。quilt 是「被子」，quest 是「尋求」，queen 是「女王」，都不能有分數。
++ UNESCO = 聯合國教科文組織
++ limit = 限制
++ supporters = 支持者
++ technology = 科技
++ healthy = 健康的
+= 聯合國教科文組織 2026 年的一份報告發現，現在有 114 個國家訂有限制學生在校使用手機的規定。在一些學校，學生一走進校門就必須把手機放進盒子裡。老師早上收手機，放學後再還給學生。支持者說，學生現在會看著人，而不是盯著螢幕。有些學校的考試和小考成績甚至進步了。但並不是每個人都同意，有些家長希望白天能打電話給孩子。教科文組織說，規定應該清楚，學校也應該教學生用健康的方式使用科技。有些學生說一開始很想念手機，但現在很享受下課時和朋友聊天、玩耍。
+
+## 澳洲青少年不能再用社群帳號
+Since December 10, 2025, Australians under 16 can [[not|ever|yet|quite]] have accounts on ten big social media platforms [[anymore|anyway|anywhere|anyhow]]. Companies like TikTok and Instagram must check users' ages. Some apps ask users to [[enter|enjoy|equal|exist]] their birthday or take a selfie so the system can guess their age. But the system sometimes makes an [[error|arrow|area|order]], so some adults have been blocked by mistake, and some teens have gotten through. Many parents think the rule will help their children spend less time staring at a [[screen|scream|stream|street]]. Other people worry that teens will find new ways to break the rule. The world is watching to see what happens. Some teens say they feel lost without their apps, while others say they now have more time for sports and sleep.
+> 1 can **not** have accounts（不能擁有帳號）。這一格和後面的 anymore 組成 not… anymore「不再…」。ever 是「曾經」，不能用在這種肯定句表示否定；yet 是「還；已經」，要放在句尾；quite 是「相當」，放進句中都不合語意。
+> 2 ... **anymore**（不再）。not… anymore 是「不再…」，禁令上路之後就不能再有帳號。anyway 是「無論如何」，anywhere 是「任何地方」，anyhow 是「不管怎樣」，都不能表示「從此不再」。
+> 3 **enter** their birthday（輸入生日）。enter 是「輸入」。enjoy 是「享受」，equal 是「等於」，exist 是「存在」，都不能接 birthday 表示填資料。
+> 4 makes an **error**（出錯）。error 是「錯誤」，後面說有些大人被誤擋。arrow 是「箭」，area 是「區域」，order 是「訂單」，都不能說明系統出錯。
+> 5 staring at a **screen**（盯著螢幕）。screen 是「螢幕」。scream 是「尖叫」；stream 是「小溪」；street 是「街道」，放進句中都不合語意。
++ accounts = 帳號
++ platforms = 平台
++ selfie = 自拍照
++ blocked = 被封鎖
++ by mistake = 錯誤地
+= 從 2025 年 12 月 10 日起，澳洲未滿十六歲的人不能再在十個大型社群平台上擁有帳號。TikTok 和 Instagram 等公司必須查核使用者的年齡。有些 app 會請使用者輸入生日，或拍一張自拍照，讓系統猜測年齡。但系統有時會出錯，所以有些成年人被誤擋，也有些青少年過關了。許多家長認為這項規定能幫助孩子少花時間盯著螢幕；也有人擔心青少年會找到新方法違反規定。全世界都在觀察後續發展。有些青少年說沒有 app 讓他們很失落，也有人說現在有更多時間運動和睡覺。
+
+## 野火逼近時的撤離清單
+In January 2025, strong winds and dry weather caused huge wildfires in Los Angeles. As the [[heat|hat|hate|hut]] and smoke grew, many families had only minutes to leave their homes. Firefighters told people to keep a [[list|lift|lid|lip]] of important things ready, such as medicine, documents, and phone chargers. Some people grabbed their car [[keys|kites|kings|kicks]] and drove away without anything else. Smoke made the air dangerous to breathe, and pollution levels [[rose|rode|robbed|rolled]] across the city. Scientists said the fires released harmful chemicals into the air. Many people lost photos and papers, but those who had [[saved|served|sailed|sewed]] copies online did not lose everything. Experts say every family should have an emergency plan. Thousands of buildings were destroyed, and it will take years for the neighborhoods to be rebuilt.
+> 1 As the **heat** and smoke grew（隨著熱氣和煙霧增加）。heat 是「熱」，和 smoke 一樣是火災帶來的東西。hat 是「帽子」，hate 是「仇恨」，hut 是「小屋」，都不會隨著火勢增加。
+> 2 keep a **list** of important things（準備一份重要物品清單）。list 是「清單」，後面列出藥品、文件等。lift 是「電梯；搭便車」，lid 是「蓋子」，lip 是「嘴唇」，都不能列出物品。
+> 3 car **keys**（車鑰匙）。key 是「鑰匙」，拿了才能開車離開。kites 是「風箏」，kings 是「國王」，kicks 是「踢」，都不能開車。
+> 4 pollution levels **rose**（汙染程度上升）。rise 的過去式是 rose，表示「上升」。rode 是「騎（過去式）」，robbed 是「搶劫」，rolled 是「滾動」，都不能形容數值升高。
+> 5 had **saved** copies online（在網路上存了備份）。save 是「儲存」。served 是「服務」，sailed 是「航行」，sewed 是「縫」，都不能接 copies online 表示備份。
++ wildfires = 野火
++ documents = 文件
++ chargers = 充電器
++ pollution = 汙染
++ emergency = 緊急
+= 2025 年 1 月，強風和乾燥的天氣在洛杉磯引發了大規模野火。隨著熱氣和煙霧增加，許多家庭只有幾分鐘的時間離開家。消防員提醒大家準備好一份重要物品清單，例如藥品、證件和手機充電器。有些人抓起車鑰匙就開車離開，其他什麼都沒帶。濃煙讓空氣變得危險，全市的汙染程度上升。科學家說，大火把有害的化學物質釋放到空氣中。很多人失去了照片和文件，但在網路上存了備份的人並沒有失去一切。專家說，每個家庭都應該有一份緊急應變計畫。數千棟建築被燒毀，這些社區需要好幾年才能重建。
+
+## 志工排班表上的名字
+After the barrier lake on Mataian Creek overflowed in September 2025, thousands of volunteers wanted to help clean Guangfu Township in Hualien. To keep things organized, local officials made an online form. Volunteers could [[enter|enjoy|equal|exist]] their names and phone numbers, and the system made a [[list|lesson|lake|loaf]] of who would work each day. At the train station, workers [[pointed|printed|planted|painted]] the way to the busiest streets. Some volunteers [[collected|connected|corrected|controlled]] donations like water, gloves, and boots. Others [[placed|played|prayed|paid]] sandbags in front of homes. Thanks to good planning and many kind hands, the town slowly became clean again. Many volunteers came from far away, and some even took the night train after work to join the cleanup the next morning. Local people were deeply moved by their kindness.
+> 1 Volunteers could **enter** their names（志工可以輸入姓名）。enter 是「輸入」，在線上表單填資料。enjoy 是「享受」，equal 是「等於」，exist 是「存在」，都不能接 names and phone numbers。
+> 2 made a **list** of who would work each day（列出每天由誰值班的名單）。list 是「清單；名單」。lesson 是「課」；lake 是「湖」；loaf 是「一條（麵包）」，放進句中都不合語意。
+> 3 workers **pointed** the way（工作人員指路）。point the way 是「指路」，告訴志工往最忙的街道走。printed 是「列印」，planted 是「種植」，painted 是「畫」，都不能和 the way 搭配表示指路。
+> 4 **collected** donations（收集捐贈物資）。collect 是「收集」。connected 是「連接」，corrected 是「改正」，controlled 是「控制」，都不能接 donations 表示募集物資。
+> 5 **placed** sandbags in front of homes（在家門前放沙包）。place 當動詞是「放置」。played 是「玩」，prayed 是「祈禱」，paid 是「付錢」，都不能接 sandbags 表示擺放。
++ barrier lake = 堰塞湖
++ organized = 有條理的
++ form = 表格
++ donations = 捐贈物
++ sandbags = 沙包
+= 2025 年 9 月馬太鞍溪堰塞湖溢流後，成千上萬的志工想去幫忙清理花蓮光復鄉。為了讓一切有條理，當地官員做了一份線上表單。志工可以輸入自己的姓名和電話，系統就會列出每天值班的名單。在火車站，工作人員替大家指路，告訴他們最需要幫忙的街道在哪裡。有些志工收集水、手套和雨鞋等捐贈物資，也有人在住家前面放置沙包。多虧了良好的規劃和許多善心的雙手，小鎮慢慢地恢復了乾淨。許多志工從很遠的地方來，有些人甚至下班後搭夜車，隔天一早就加入清理。當地人深深被他們的善意感動。
+
+## 種子庫的大門再次打開
+In October 2025, the heavy steel [[gate|gift|goal|grade]] of the Svalbard Global Seed Vault in Norway opened again. Workers [[placed|pleased|praised|punished]] about 18,000 new seed samples on shelves deep inside the mountain. Seed banks around the world [[collect|connect|correct|control]] seeds from farms and forests, then send copies to Svalbard for safe keeping. Every box has a code, and every sample is recorded in a computer [[file|film|fire|fork]], so scientists always know where it is. The vault stays very cold even without power, because the [[heat|hobby|hint|hall]] from outside cannot get deep into the frozen rock. If a disaster destroys a seed bank, its seeds can be returned from the vault. Today, the vault holds more than one million seed samples from almost every country in the world.
+> 1 the heavy steel **gate**（沉重的鋼鐵大門）。gate 是「大門」，種子庫的門打開了。gift 是「禮物」，goal 是「目標」，grade 是「等級」，都不能用鋼鐵做成、然後被打開。
+> 2 Workers **placed** about 18,000 new seed samples on shelves（工作人員把一萬八千份新樣本放上架子）。place 是「放置」。pleased 是「使高興」；praised 是「稱讚」；punished 是「處罰」，放進句中都不合語意。
+> 3 Seed banks ... **collect** seeds（種子銀行收集種子）。collect 是「收集」，從農場和森林收集。connect 是「連接」，correct 是「改正」，control 是「控制」，都不能接 seeds from farms。
+> 4 recorded in a computer **file**（記錄在電腦檔案裡）。file 是「檔案」。film 是「影片」，fire 是「火」，fork 是「叉子」，都不能用來記錄樣本資料。
+> 5 the **heat** from outside（外面的熱氣）。heat 是「熱」，進不了冰凍的岩石。hobby 是「嗜好」；hint 是「提示」；hall 是「大廳」，放進句中都不合語意。
++ steel = 鋼鐵
++ vault = 地下庫房
++ samples = 樣本
++ shelves = 架子
++ disaster = 災難
+= 2025 年 10 月，挪威斯瓦巴全球種子庫那扇沉重的鋼鐵大門再次打開。工作人員把大約一萬八千份新的種子樣本放上山體深處的架子。世界各地的種子銀行從農場和森林收集種子，再把備份送到斯瓦巴保存。每個箱子都有編號，每份樣本都記錄在電腦檔案裡，所以科學家永遠知道它在哪裡。就算停電，種子庫也非常冷，因為外面的熱氣進不到冰凍岩石的深處。如果某個種子銀行被災難摧毀，它的種子可以從種子庫送回去。現在種子庫保存了來自世界上幾乎每個國家、超過一百萬份的種子樣本。
+
+## 用大螢幕看世界盃
+The 2026 FIFA World Cup will be held in Canada, Mexico, and the United States from June 11 to July 19. With 48 teams and 104 matches, it is the biggest World Cup ever. Many fans cannot afford to travel, so they will watch on a big [[screen|seed|shell|scarf]] at home or in public places. Some fans have already made a [[list|lift|lid|lip]] of every game they want to see. Others use apps on their [[cellphones|candles|carpets|cushions]] to get news and scores. Experts say interest in soccer is [[rising|riding|robbing|rolling]] quickly in North America. Before big games, fans often ask [[whether|although|unless|because]] their favorite players will be healthy enough to play. Restaurants and parks are also planning special events so that fans can cheer together.
+> 1 watch on a big **screen**（在大螢幕上看）。screen 是「螢幕」。seed 是「種子」；shell 是「貝殼」；scarf 是「圍巾」，放進句中都不合語意。
+> 2 made a **list** of every game（列出每一場比賽）。list 是「清單」。lift 是「電梯」，lid 是「蓋子」，lip 是「嘴唇」，都不能列出比賽。
+> 3 apps on their **cellphones**（手機上的 app）。cellphone 是「手機」。candles 是「蠟燭」，carpets 是「地毯」，cushions 是「坐墊」，都不能裝 app。
+> 4 interest in soccer is **rising**（對足球的興趣正在上升）。rise 是「上升」。riding 是「騎」，robbing 是「搶劫」，rolling 是「滾動」，都不能形容興趣增加。
+> 5 ask **whether** their favorite players will be healthy（問最喜歡的球員是否夠健康）。whether 是「是否」，引導問句。although 是「雖然」；unless 是「除非」；because 是「因為」，放進句中都不合語意。
++ matches = 比賽
++ afford = 負擔得起
++ public = 公共的
++ scores = 比分
++ healthy = 健康的
+= 2026 年國際足總世界盃將在 6 月 11 日到 7 月 19 日於加拿大、墨西哥和美國舉行。共有 48 支隊伍、104 場比賽，是史上規模最大的世界盃。許多球迷沒辦法負擔旅費，所以會在家裡或公共場所的大螢幕上觀看。有些球迷已經列出每一場想看的比賽，也有人用手機上的 app 掌握新聞和比分。專家說，北美洲對足球的興趣正在快速上升。大賽前，球迷常會問自己最喜歡的球員是否健康到能夠上場。餐廳和公園也在規劃特別活動，讓球迷可以一起加油。
+
+## 東京警察局的鑰匙抽屜
+In 2024, people in Tokyo turned in a record 4.49 billion yen in lost cash to the police. Police also receive many other lost things, like umbrellas, phones, and [[keys|kites|kings|kicks]]. Each item is [[placed|played|prayed|paid]] in a bag with a number. Workers [[enter|enjoy|equal|exist]] information about each item into a computer system, including where and when it was found. If you lose something, you can call the police and ask [[if|than|unless|nor]] it has been found. The system can quickly search the [[list|lesson|lake|loaf]] of items. Many tourists are surprised by how often lost things are returned in Japan. Some say this is because children learn from a young age to return things that are not theirs, and many people believe honesty is important.
+> 1 phones, and **keys**（手機和鑰匙）。key 是「鑰匙」，和雨傘、手機都是常見遺失物。kites 是「風箏」，kings 是「國王」，kicks 是「踢」，國王不會被撿到交給警察。
+> 2 Each item is **placed** in a bag（每件物品都被放進袋子裡）。place 是「放置」。played 是「玩」，prayed 是「祈禱」，paid 是「付錢」，都不能和 in a bag 表示裝袋。
+> 3 Workers **enter** information ... into a computer system（工作人員把資訊輸入電腦系統）。enter A into B 是「把 A 輸入 B」。enjoy 是「享受」，equal 是「等於」，exist 是「存在」，都不能和 into a computer 搭配。
+> 4 ask **if** it has been found（問是否已經被找到）。if 在這裡是「是否」。than 是「比」，要用在比較句；unless 是「除非」；nor 要接在否定句之後，放進句中都不合語意。
+> 5 the **list** of items（物品清單）。list 是「清單」。lesson 是「課」；lake 是「湖」；loaf 是「一條（麵包）」，放進句中都不合語意。
++ record = 創紀錄的
++ umbrellas = 雨傘
++ item = 物品
++ system = 系統
++ tourists = 觀光客
+= 2024 年，東京的民眾把創紀錄的四十四億九千萬日圓遺失現金交給警方。警察也會收到許多其他遺失物，像是雨傘、手機和鑰匙。每件物品都會被放進編號的袋子裡。工作人員把每件物品的資訊輸入電腦系統，包括在哪裡、什麼時候被撿到。如果你掉了東西，可以打電話問警察東西是否已經被找到，系統能很快地搜尋物品清單。許多觀光客都很驚訝，在日本遺失的東西竟然常常能找回來。有人說這是因為孩子從小就學會歸還不屬於自己的東西，而且很多人相信誠實很重要。
+
+## 透過手機也能減少寂寞
+In June 2025, the World Health Organization released a report saying that about one in six people around the world feel lonely. Loneliness is linked to about 871,000 deaths each year. The report says that staying in touch [[through|among|except|against]] video calls and messages can help, especially for people who live far from family. However, spending too much time alone with a [[screen|scene|scheme|scream]] can make loneliness worse. The WHO wants governments to [[collect|connect|correct|control]] better data about loneliness, so they can find out [[whether|although|because|unless]] new programs are working. It also says that simple actions, like pressing the call [[button|bottom|butter|bottle]] to talk to a grandparent, can make a big difference. Joining a club or helping neighbors can also help people feel less alone.
+> 1 staying in touch **through** video calls（透過視訊保持聯絡）。through 是「透過」。among 是「在…之中」；except 是「除了」；against 是「反對；倚靠」，放進句中都不合語意。
+> 2 alone with a **screen**（獨自面對螢幕）。screen 是「螢幕」。scene 是「場景」，scheme 是「計畫」，scream 是「尖叫」，都不能說明花太多時間在什麼上面。
+> 3 **collect** better data（收集更好的資料）。collect 是「收集」。connect 是「連接」，correct 是「改正」，control 是「控制」，都不能和 data 搭配表示蒐集資料。
+> 4 find out **whether** new programs are working（了解新計畫是否有效）。whether 是「是否」。although 是「雖然」；because 是「因為」；unless 是「除非」，放進句中都不合語意。
+> 5 the call **button**（通話按鈕）。button 是「按鈕」，按下去就能打電話。bottom 是「底部」，butter 是「奶油」，bottle 是「瓶子」，都不能「按」來打電話。
++ loneliness = 寂寞
++ linked = 有關聯的
++ video calls = 視訊通話
++ data = 資料
++ programs = 計畫
+= 2025 年 6 月，世界衛生組織發表報告指出，全世界大約每六個人就有一人感到寂寞。寂寞每年和大約八十七萬一千人的死亡有關。報告說，透過視訊和訊息保持聯絡會有幫助，特別是對住得離家人很遠的人。不過，花太多時間獨自盯著螢幕，可能會讓寂寞更嚴重。世衛希望各國政府收集更好的寂寞相關資料，以了解新的計畫是否有效。報告也說，簡單的行動，像是按下通話按鈕和爺爺奶奶說說話，就能帶來很大的改變。參加社團或幫助鄰居，也能讓人覺得比較不孤單。
+
+## 長輩的語音助理
+At the end of 2025, more than 20 percent of Taiwan's people were 65 or older, making Taiwan a super-aged society. Many seniors live alone, and technology is starting to help them. Some families buy a [[voice assistant|voice actor|vacuum cleaner|video game]] for their grandparents. When a senior says the [[wake word|warm water|wet paint|wide world]], the device starts listening. Then the senior can ask for the weather or call family members without typing. For seniors who have trouble seeing small letters on a [[screen|scream|stream|street]], this is very helpful. Some devices also have a large red [[button|bucket|budget|bullet]] to press in an emergency. Experts say technology cannot replace visits from family, but it can help seniors feel safer [[through|except|among|against]] the day. Some community centers also offer free classes to teach seniors how to use these new tools.
+> 1 a **voice assistant**（語音助理）。voice assistant 是「語音助理」，後面說用說的就能問天氣。voice actor 是「配音員」，vacuum cleaner 是「吸塵器」，video game 是「電玩」，都不能聽指令打電話。
+> 2 says the **wake word**（說出喚醒詞）。wake word 是「喚醒字詞」，說了裝置才開始聽。warm water 是「溫水」，wet paint 是「未乾的油漆」，wide world 是「廣大的世界」，都不能讓裝置啟動。
+> 3 small letters on a **screen**（螢幕上的小字）。screen 是「螢幕」。scream 是「尖叫」；stream 是「小溪」；street 是「街道」，放進句中都不合語意。
+> 4 a large red **button**（一個大的紅色按鈕）。button 是「按鈕」，緊急時按下去。bucket 是「水桶」；budget 是「預算」；bullet 是「子彈」，放進句中都不合語意。
+> 5 feel safer **through** the day（一整天都更有安全感）。through the day 是「一整天」。except 是「除了」；among 是「在…之中」；against 是「反對；倚靠」，放進句中都不合語意。
++ super-aged society = 超高齡社會
++ seniors = 長者
++ device = 裝置
++ emergency = 緊急情況
++ replace = 取代
+= 2025 年底，台灣六十五歲以上的人口超過百分之二十，成為超高齡社會。許多長輩獨居，而科技開始幫上忙。有些家庭會買語音助理給爺爺奶奶。長輩說出喚醒詞，裝置就會開始聆聽，接著長輩不用打字，就能問天氣或打電話給家人。對看不清楚螢幕上小字的長輩來說，這非常有幫助。有些裝置還有一個大大的紅色按鈕，緊急時可以按。專家說，科技不能取代家人的探望，但能讓長輩一整天都覺得比較安心。有些社區中心也提供免費課程，教長輩使用這些新工具。
+
+## 黑板上消失的粉筆字
+Mr. Lin is an old-fashioned math teacher. While other teachers use smart screens, he still writes on the [[blackboard|backyard|bathroom|bookcase]] every day. He says that writing with [[chalk|cheek|chain|chess]] helps him slow down, so students have time to think. One morning, he wrote a hard problem and asked [[whether|although|unless|because]] anyone could solve it. Amy raised her hand, walked to the front, and wrote her answer. Mr. Lin looked at it carefully and smiled. "Your answer is [[correct|careful|curious|cheerful]], but can you explain each step?" Amy explained slowly, and the class clapped. At the end of the lesson, Mr. Lin told everyone to get ready for a [[quiz|quilt|quest|queen]] on Friday. The students groaned, but they were not really worried. They knew he always explained things clearly, and they felt ready for anything he wrote on the board.
+> 1 writes on the **blackboard**（在黑板上寫字）。blackboard 是「黑板」，和 smart screens 對比。backyard 是「後院」，bathroom 是「浴室」，bookcase 是「書櫃」，老師不會在這些上面寫數學題。
+> 2 writing with **chalk**（用粉筆寫）。chalk 是「粉筆」，寫黑板要用粉筆。cheek 是「臉頰」，chain 是「鏈子」，chess 是「西洋棋」，都不能拿來寫字。
+> 3 asked **whether** anyone could solve it（問有沒有人能解）。whether 是「是否」，引導 asked 後面的問句。although 是「雖然」；unless 是「除非」；because 是「因為」，放進句中都不合語意。
+> 4 Your answer is **correct**（你的答案是對的）。correct 當形容詞是「正確的」，後面 but 要她再解釋步驟。careful 是「小心的」，curious 是「好奇的」，cheerful 是「開心的」，都不能用來形容答案對不對。
+> 5 get ready for a **quiz**（準備一個小考）。quiz 是「小考」。quilt 是「被子」，quest 是「尋求」，queen 是「女王」，都不會讓學生哀號說要準備。
++ old-fashioned = 老派的
++ solve = 解決
++ explain = 解釋
++ clapped = 拍手
++ groaned = 哀號
+= 林老師是一位老派的數學老師。其他老師用智慧螢幕的時候，他每天仍然在黑板上寫字。他說用粉筆寫字能讓他放慢速度，讓學生有時間思考。有一天早上，他寫了一道難題，問有沒有人能解出來。艾美舉手走到前面，寫下她的答案。林老師仔細看了看，笑著說：「你的答案是對的，但你能說明每一個步驟嗎？」艾美慢慢說明，全班都拍手。下課前，林老師要大家準備星期五的小考。學生們哀號了一聲，但其實並不擔心。他們知道老師總是講得很清楚，不管他在黑板上寫什麼，他們都覺得準備好了。
+
+## 一打雞蛋的早餐
+On Sunday morning, Dad decided to make breakfast for the whole family. He opened the [[refrigerator|radio|restaurant|raincoat]] and took out a [[dozen|dollar|donkey|doorway]] eggs. "Twelve eggs for five people?" Mom laughed. Dad said he wanted to try a new recipe. First, he put a pot of water on the stove and waited for it to [[boil|melt|burn|freeze]]. Then he cooked six eggs for exactly seven minutes. While the eggs were cooking, he made toast and spread [[honey|hobby|hockey|highway]] on each piece. My little sister helped by setting the table. When everything was ready, Dad [[placed|pleased|praised|punished]] the plates on the table and called everyone. The eggs were soft inside, and the toast was sweet. "This is the best breakfast ever," my sister said. Dad smiled and said that we would use the other six eggs to make a cake in the afternoon.
+> 1 opened the **refrigerator**（打開冰箱）。refrigerator 是「冰箱」，雞蛋放在冰箱裡。radio 是「收音機」，restaurant 是「餐廳」，raincoat 是「雨衣」，都不能打開拿出雞蛋。
+> 2 a **dozen** eggs（一打雞蛋）。dozen 是「一打（十二個）」，後面媽媽說 Twelve eggs。dollar 是「元」，donkey 是「驢子」，doorway 是「門口」，都不能用來數雞蛋。
+> 3 waited for it to **boil**（等水煮滾）。boil 是「沸騰」。melt 是「融化」；burn 是「燃燒」；freeze 是「結冰」，放進句中都不合語意。
+> 4 spread **honey** on each piece（在每片吐司上抹蜂蜜）。honey 是「蜂蜜」，後面說吐司是甜的。hobby 是「嗜好」；hockey 是「曲棍球」；highway 是「公路」，放進句中都不合語意。
+> 5 Dad **placed** the plates on the table（爸爸把盤子放到桌上）。place 是「放置」。pleased 是「使高興」；praised 是「稱讚」；punished 是「處罰」，放進句中都不合語意。
++ recipe = 食譜
++ stove = 爐子
++ exactly = 正好
++ toast = 吐司
++ spread = 塗抹
+= 星期天早上，爸爸決定幫全家人做早餐。他打開冰箱，拿出一打雞蛋。媽媽笑著說：「五個人吃十二顆蛋？」爸爸說他想試一個新食譜。他先把一鍋水放在爐子上，等水煮滾，再把六顆蛋煮剛好七分鐘。煮蛋的時候，他烤了吐司，在每一片上面抹蜂蜜。妹妹幫忙擺餐具。一切準備好後，爸爸把盤子放到桌上，叫大家來吃。蛋裡面是軟的，吐司甜甜的。妹妹說：「這是有史以來最棒的早餐。」爸爸笑著說，下午我們會用另外六顆蛋做蛋糕。
+
+## 弟弟把作業存在雲端
+My brother Leo used to save his homework on a small USB drive, but he lost it twice last year. Now he does [[not|yet|ever|quite]] use the drive [[anymore|anyway|anywhere|anyhow]]. Instead, he saves his work in [[the cloud|the crowd|the clown|the clock]]. After he finishes a report, he [[uploads|unloads|unlocks|undoes]] it to an online folder. That way, he can open the [[file|film|fire|fork]] from any computer, even at the library or at Grandma's house. Last week, our home computer suddenly stopped working the night before his report was due. Leo did not panic. He borrowed my laptop, signed in to his account, and found his report right away. He printed it and went to bed early. The next day, his teacher praised the report. Leo told me that losing his USB drive was the best lesson he ever learned.
+> 1 does **not** use the drive（不再用隨身碟）。not 和後面的 anymore 組成 not… anymore「不再」。yet 是「還；已經」，要放在句尾；ever 是「曾經」，不能用在這種肯定句表示否定；quite 是「相當」，放進句中都不合語意。
+> 2 ... **anymore**（不再）。not… anymore 是「不再」，因為弄丟兩次。anyway 是「無論如何」，anywhere 是「任何地方」，anyhow 是「不管怎樣」，都不能表示「從此不再」。
+> 3 saves his work in **the cloud**（把作業存在雲端）。the cloud 是「雲端」。the crowd 是「人群」，the clown 是「小丑」，the clock 是「時鐘」，都不能存檔案。
+> 4 he **uploads** it to an online folder（他把它上傳到線上資料夾）。upload 是「上傳」。unloads 是「卸貨」，unlocks 是「解鎖」，undoes 是「復原」，都不能和 to an online folder 表示傳檔。
+> 5 open the **file**（打開檔案）。file 是「檔案」，指他的報告。film 是「電影」，fire 是「火」，fork 是「叉子」，都不是他存的報告。
++ USB drive = 隨身碟
++ folder = 資料夾
++ due = 到期的
++ panic = 驚慌
++ praised = 稱讚
+= 我弟弟里歐以前把作業存在一個小隨身碟裡，可是去年他弄丟了兩次。現在他不再用隨身碟了，而是把作業存在雲端。寫完一份報告後，他會把它上傳到線上資料夾。這樣一來，他在任何一台電腦都能打開檔案，就算在圖書館或奶奶家也可以。上星期，報告要交的前一晚，我們家的電腦突然壞了。里歐沒有慌張，他借了我的筆電，登入帳號，馬上就找到報告。他印出來之後就早早上床睡覺。隔天，老師稱讚了他的報告。里歐告訴我，弄丟隨身碟是他學過最好的一課。
+
+## 奶奶跟語音助理說話
+Last month, we gave Grandma a [[voice assistant|voice actor|vacuum cleaner|video game]] for her birthday. At first, she did not know how to use it. She kept looking for a [[button|bottom|butter|bottle]] to press. I explained that she only needed to say the [[wake word|warm water|wet paint|wide world]] and then ask a question. She tried it, but she spoke too quietly, and the machine did not answer. The second time, she spoke loudly and clearly. A blue light [[appeared|applied|arrived|argued]] on the top, and the machine told her the weather for the day. Grandma laughed like a child. Now she uses it every day. She asks it to play old songs, set alarms, and tell her [[if|than|unless|nor]] it will rain. Sometimes she even says "thank you" to it. Grandma says it is like having a friendly helper in the house.
+> 1 a **voice assistant**（語音助理）。voice assistant 是「語音助理」，說話就能問天氣、放歌。voice actor 是「配音員」，vacuum cleaner 是「吸塵器」，video game 是「電玩」，都不能回答天氣。
+> 2 looking for a **button** to press（找按鈕來按）。button 是「按鈕」。bottom 是「底部」，butter 是「奶油」，bottle 是「瓶子」，都不能 press 來操作機器。
+> 3 say the **wake word**（說喚醒詞）。wake word 是「喚醒字詞」，說了機器才會聽。warm water 是「溫水」，wet paint 是「未乾的油漆」，wide world 是「廣大的世界」，都不能用「說」的方式啟動機器。
+> 4 A blue light **appeared**（出現一道藍光）。appear 是「出現」。applied 是「申請；應用」，arrived 是「抵達」，argued 是「爭吵」，燈光不會抵達或爭吵。
+> 5 tell her **if** it will rain（告訴她會不會下雨）。if 在這裡是「是否」。than 是「比」，要用在比較句；unless 是「除非」；nor 要接在否定句之後，放進句中都不合語意。
++ quietly = 小聲地
++ clearly = 清楚地
++ alarms = 鬧鐘
++ friendly = 友善的
++ helper = 幫手
+= 上個月，我們送奶奶一台語音助理當生日禮物。一開始她不知道怎麼用，一直在找按鈕要按。我解釋說，她只要說出喚醒詞，再問問題就好了。她試了一下，但說得太小聲，機器沒有回答。第二次，她說得又大聲又清楚。機器頂端出現一道藍光，告訴她當天的天氣。奶奶笑得像個孩子。現在她每天都用，請它播老歌、設鬧鐘、告訴她會不會下雨。有時候她還會對它說「謝謝」。奶奶說這就像家裡多了一個友善的幫手。
+
+## 沙發底下的遙控器
+Every evening, my family fights over the TV remote. Last night, it disappeared again. Dad looked on the [[couch|coach|coast|cough]], but it was not there. Mom checked the kitchen and even looked inside the [[refrigerator|rainbow|reporter|rocket]], because once she had left it there by mistake. My sister turned on the [[lamp|lamb|lump|limb]] next to the sofa to see better. Finally, I put my hand under the cushions and found the remote, along with three coins, a pen, and a lost [[key|kite|king|kick]] to the back door. Everyone cheered. Dad said we should make a rule: the remote must always be [[placed|played|prayed|paid]] on the table after use. We all agreed, but I am not sure whether we will really follow it. In our house, rules are easy to make but hard to keep.
+> 1 looked on the **couch**（在沙發上找）。couch 是「沙發」。coach 是「教練」，coast 是「海岸」，cough 是「咳嗽」，都不能在客廳上面找遙控器。
+> 2 looked inside the **refrigerator**（往冰箱裡看）。refrigerator 是「冰箱」，媽媽在廚房找，曾經不小心放進冰箱。rainbow 是「彩虹」；reporter 是「記者」；rocket 是「火箭」，放進句中都不合語意。
+> 3 turned on the **lamp**（打開檯燈）。lamp 是「燈」，打開才看得清楚。lamb 是「小羊」，lump 是「腫塊」，limb 是「四肢」，都不能 turn on 照亮。
+> 4 a lost **key** to the back door（一把後門鑰匙）。key to the door 是「門的鑰匙」。kite 是「風箏」，king 是「國王」，kick 是「踢」，都不能開門。
+> 5 must always be **placed** on the table（一定要放在桌上）。place 是「放置」。played 是「玩」，prayed 是「祈禱」，paid 是「付錢」，被動式放在這裡都不能表示把遙控器放好。
++ remote = 遙控器
++ by mistake = 不小心
++ cushions = 坐墊
++ coins = 硬幣
++ cheered = 歡呼
+= 每天晚上，我們家都會搶電視遙控器。昨晚，遙控器又不見了。爸爸在沙發上找，但不在那裡。媽媽去廚房找，甚至往冰箱裡看，因為她有一次不小心把它放在那裡。妹妹打開沙發旁邊的檯燈，好看得更清楚。最後，我把手伸到坐墊底下，找到了遙控器，還有三枚硬幣、一支筆和一把遺失的後門鑰匙。大家都歡呼起來。爸爸說我們應該定一條規則：用完遙控器一定要放在桌上。我們都同意了，但我不確定大家是否真的會遵守。在我們家，規則很容易訂，卻很難守。
+
+## 打錯字的電子郵件
+Last Friday, I wrote an [[e-mail|engine|enemy|eagle]] to my English teacher to ask about our project. I was in a hurry, so I [[typed|tied|toured|tamed]] very fast and did not read it again. A few minutes later, I saw a big [[error|arrow|area|order]] in the first line. Instead of "Dear Ms. Chen," I had written "Dead Ms. Chen"! My face turned red. I quickly wrote another message to say sorry. Ms. Chen replied the next morning. She said she laughed when she saw it and was not angry at all. She even [[pointed|printed|planted|painted]] out two more small mistakes in my message, so I could [[correct|collect|connect|control]] them next time. Now I always check my messages twice before I press "Send." One small letter can change everything, and I have learned to slow down when I write to my teachers.
+> 1 wrote an **e-mail**（寫了一封電子郵件）。e-mail 是「電子郵件」，後面說 message、press Send。engine 是「引擎」，enemy 是「敵人」，eagle 是「老鷹」，都不能寫給老師。
+> 2 I **typed** very fast（我打字打得很快）。type 是「打字」。tied 是「綁」；toured 是「遊覽」；tamed 是「馴服」，放進句中都不合語意。
+> 3 a big **error**（一個大錯誤）。error 是「錯誤」，Dear 打成 Dead。arrow 是「箭」，area 是「區域」，order 是「順序」，都不能指打錯的字。
+> 4 She ... **pointed** out two more small mistakes（她還指出兩個小錯）。point out 是「指出」。printed 是「列印」，planted 是「種植」，painted 是「畫」，都不能和 out 組成「指出」。
+> 5 so I could **correct** them（讓我可以改正）。correct 當動詞是「改正」。collect 是「收集」，connect 是「連接」，control 是「控制」，都不能接 mistakes 表示修改錯誤。
++ project = 專題
++ in a hurry = 匆忙
++ replied = 回覆
++ mistakes = 錯誤
++ twice = 兩次
+= 上星期五，我寫了一封電子郵件給英文老師，問我們專題的事。我很匆忙，所以打字打得很快，也沒有再讀一遍。幾分鐘後，我在第一行看到一個大錯誤：我沒寫「親愛的陳老師」，而是寫成「死掉的陳老師」！我的臉都紅了，趕快再寫一封信道歉。陳老師隔天早上回信了。她說看到時笑了出來，一點也不生氣。她還指出我信裡另外兩個小錯，讓我下次可以改正。現在我按下「傳送」前都會檢查兩遍。一個小字母就能改變一切，我學會了寫信給老師時要放慢速度。
+
+## 早上七點的鬧鐘
+My alarm rings at seven o'clock every morning, but I usually stay in bed for ten more minutes. Yesterday, I pressed the wrong [[button|bucket|budget|bullet]] and turned the alarm off completely. When I finally woke up, the sun had already [[risen|ridden|robbed|rolled]] high in the sky. It was seven forty! I jumped out of bed, put on my uniform, and grabbed a piece of bread. I ran all the way to school, but when I arrived, the school [[gate|gift|goal|grade]] was already closed. The guard let me in, but he wrote my name on a [[list|lift|lid|lip]] of late students. In class, I could not focus at all, and I did badly on the math [[quiz|quilt|quest|queen]]. That evening, I moved my alarm clock across the room, so I would have to get out of bed to turn it off.
+> 1 pressed the wrong **button**（按錯按鈕）。button 是「按鈕」。bucket 是「水桶」；budget 是「預算」；bullet 是「子彈」，放進句中都不合語意。
+> 2 the sun had already **risen** high（太陽已經升得很高）。rise 的過去分詞是 risen，「升起」。ridden 是「騎」，robbed 是「搶劫」，rolled 是「滾動」，都不能形容太陽升起。
+> 3 the school **gate** was already closed（校門已經關了）。gate 是「大門」。gift 是「禮物」，goal 是「目標」，grade 是「成績」，都不能被關上擋住遲到的學生。
+> 4 wrote my name on a **list** of late students（把我的名字寫在遲到名單上）。list 是「名單」。lift 是「電梯」，lid 是「蓋子」，lip 是「嘴唇」，都不能寫上遲到學生的名字。
+> 5 did badly on the math **quiz**（數學小考考不好）。quiz 是「小考」。quilt 是「被子」，quest 是「尋求」，queen 是「女王」，都不能「考不好」。
++ alarm = 鬧鐘
++ completely = 完全地
++ uniform = 制服
++ guard = 警衛
++ focus = 專心
+= 我的鬧鐘每天早上七點響，但我通常會再賴床十分鐘。昨天，我迷迷糊糊地按錯了按鈕，結果把鬧鐘完全關掉了。等我終於醒來時，太陽已經高高升起，七點四十分了！我跳下床，穿上制服，抓了一片麵包，一路跑到學校，但到的時候校門已經關了。警衛讓我進去，但把我的名字寫在遲到名單上。上課時我完全無法專心，數學小考也考得很差。那天晚上，我把鬧鐘移到房間另一頭，這樣我就得下床才能把它關掉。
+
+## 檯燈下的讀書時間
+My older sister is preparing for a big exam. Every night, she sits at her desk under a bright [[lamp|lamb|lump|limb]] and studies for three hours. She keeps a [[list|lesson|lake|loaf]] of new words on the wall and reads it before bed. She does not watch videos on her phone [[anymore|anyway|anywhere|anyhow]], except for one short video after dinner as a reward. Mom makes her a cup of hot milk with [[honey|hockey|hobby|highway]] at nine o'clock. When she gets tired, she lies on the [[couch|coach|coast|cough]] for ten minutes and then goes back to work. On weekends, she sometimes plays basketball with me to relax. I used to think she was boring, but now I admire her. She knows what she wants, and she works hard for it every single day.
+> 1 under a bright **lamp**（在明亮的檯燈下）。lamp 是「燈」。lamb 是「小羊」，lump 是「腫塊」，limb 是「四肢」，都不會是 bright 照著書桌。
+> 2 keeps a **list** of new words（列一張新單字清單）。list 是「清單」。lesson 是「課」；lake 是「湖」；loaf 是「一條（麵包）」，放進句中都不合語意。
+> 3 does not watch videos ... **anymore**（不再看影片）。not… anymore 是「不再」。anyway 是「無論如何」，anywhere 是「任何地方」，anyhow 是「不管怎樣」，都不能表示她已改掉習慣。
+> 4 hot milk with **honey**（加蜂蜜的熱牛奶）。honey 是「蜂蜜」。hockey 是「曲棍球」；hobby 是「嗜好」；highway 是「公路」，放進句中都不合語意。
+> 5 lies on the **couch**（躺在沙發上）。couch 是「沙發」。coach 是「教練」，coast 是「海岸」，cough 是「咳嗽」，都不能躺在上面休息。
++ exam = 考試
++ reward = 獎勵
++ boring = 無聊的
++ admire = 欽佩
++ single = 單一的
+= 我姊姊正在準備一場大考。每天晚上，她坐在書桌前明亮的檯燈下讀三個小時的書。她把新單字列成清單貼在牆上，睡前讀一遍。她不再用手機看影片了，只有晚餐後會看一支短片當作獎勵。媽媽九點會幫她泡一杯加蜂蜜的熱牛奶。累的時候，她會在沙發上躺十分鐘，然後再回去讀書。週末時，她有時會和我打籃球放鬆一下。我以前覺得她很無聊，但現在我很欽佩她。她知道自己要什麼，而且每一天都為此努力。
+
+## 爸爸的減重計畫
+After his yearly health check, Dad found out that he had too much body [[fat|fan|fog|fox]]. The doctor told him to eat less sugar and exercise more. That night, Dad bought a running [[machine|magnet|market|medal]] and put it in the living room. He also [[typed|toured|tied|tamed]] a plan on his computer and printed it out. Every morning, he runs for twenty minutes before work. He does not drink soda [[anymore|anyway|anywhere|anyhow]], and he eats more vegetables. At first, it was hard. He often sat on the [[couch|coach|coast|cough]] and stared at the cake in the kitchen. But we all cheered him on. After three months, he lost six kilograms. The doctor was very happy with the results. Now Dad says he feels younger and stronger, and he even plans to join a fun run in the spring.
+> 1 too much body **fat**（體脂肪太多）。fat 是「脂肪」，醫生要他少吃糖多運動。fan 是「電扇；粉絲」，fog 是「霧」，fox 是「狐狸」，都不是身體裡太多的東西。
+> 2 a running **machine**（一台跑步機）。machine 是「機器」，running machine 就是跑步機。magnet 是「磁鐵」，market 是「市場」，medal 是「獎牌」，都不能放在客廳讓他每天跑步。
+> 3 **typed** a plan on his computer（在電腦上打了一份計畫）。type 是「打字」。toured 是「遊覽」；tied 是「綁」；tamed 是「馴服」，放進句中都不合語意。
+> 4 does not drink soda **anymore**（不再喝汽水）。not… anymore 是「不再」。anyway 是「無論如何」，anywhere 是「任何地方」，anyhow 是「不管怎樣」，都不能表示戒掉習慣。
+> 5 sat on the **couch**（坐在沙發上）。couch 是「沙發」。coach 是「教練」，coast 是「海岸」，cough 是「咳嗽」，都不能坐在客廳看著蛋糕。
++ yearly = 每年的
++ exercise = 運動
++ vegetables = 蔬菜
++ kilograms = 公斤
++ results = 結果
+= 爸爸做完年度健康檢查後，發現自己體脂肪太多。醫生要他少吃糖、多運動。那天晚上，爸爸買了一台跑步機放在客廳。他也在電腦上打了一份計畫並印出來。每天早上上班前，他都跑二十分鐘。他不再喝汽水了，而且吃更多蔬菜。一開始很辛苦，他常坐在沙發上，盯著廚房裡的蛋糕。但我們全家都替他加油。三個月後，他瘦了六公斤，醫生對結果非常滿意。現在爸爸說他覺得自己更年輕、更強壯，甚至打算春天去參加一場趣味路跑。
+
+## 班上的線上作業平台
+This year, our school started using an online homework system. Every evening, our teachers [[upload|unload|unlock|undo]] the homework, and we do it on our computers or [[cellphones|candles|carpets|cushions]]. When we finish, we press the "Submit" [[button|bottom|butter|bottle]]. The system checks some answers right away and tells us [[whether|although|because|unless]] they are right or wrong. If an answer is wrong, a short hint [[appears|applies|arrives|argues]] on the screen. I like this because I can learn from my mistakes immediately. However, some of my classmates miss paper homework. They say staring at a screen for too long hurts their eyes. Our teacher listened to us and made a new rule: we can choose to do the homework online or on paper. Now everyone is happier, and our grades have improved too.
+> 1 teachers **upload** the homework（老師上傳作業）。upload 是「上傳」。unload 是「卸貨」，unlock 是「解鎖」，undo 是「復原」，都不能表示把作業放上系統。
+> 2 on our computers or **cellphones**（在電腦或手機上）。cellphone 是「手機」，和電腦並列。candles 是「蠟燭」，carpets 是「地毯」，cushions 是「坐墊」，都不能寫線上作業。
+> 3 press the "Submit" **button**（按下「送出」按鈕）。button 是「按鈕」。bottom 是「底部」，butter 是「奶油」，bottle 是「瓶子」，都不能 press 來送出作業。
+> 4 tells us **whether** they are right or wrong（告訴我們答案是對是錯）。whether... or 是「是…還是…」。although 是「雖然」；because 是「因為」；unless 是「除非」，放進句中都不合語意。
+> 5 a short hint **appears**（出現一個簡短提示）。appear 是「出現」。applies 是「申請」，arrives 是「抵達」，argues 是「爭吵」，提示不會抵達或爭吵。
++ system = 系統
++ submit = 提交
++ hint = 提示
++ immediately = 立刻
++ improved = 進步
+= 今年，我們學校開始使用線上作業系統。每天晚上，老師會上傳作業，我們用電腦或手機寫。寫完後按下「送出」按鈕，系統會馬上批改部分答案，告訴我們是對是錯。如果答錯了，螢幕上會出現一個簡短的提示。我喜歡這樣，因為我能立刻從錯誤中學習。不過有些同學懷念紙本作業，他們說盯著螢幕太久眼睛會痛。老師聽了我們的意見，訂了新規則：我們可以選擇在線上寫或寫在紙上。現在大家都比較開心，成績也進步了。
+
+## 教室裡壞掉的投影機
+During our science class, the projector suddenly stopped working. The [[screen|seed|shell|scarf]] went black, and nobody knew why. Our teacher, Mr. Wu, tried to restart the [[machine|magnet|market|medal]] three times, but nothing happened. Some students started to talk and laugh. Mr. Wu did not get angry. Instead, he picked up a piece of [[chalk|cheek|chain|chess]] and started drawing on the [[blackboard|backyard|bathroom|bookcase]]. He drew the heart and explained how blood moves [[through|among|except|against]] our bodies. His drawing was so good that the whole class became quiet. At the end of class, someone asked if he had studied art. Mr. Wu laughed and said he had just practiced a lot. That day, I learned that a good teacher does not need fancy technology to teach well.
+> 1 The **screen** went black（螢幕變黑）。screen 是「螢幕」，投影機壞了。seed 是「種子」；shell 是「貝殼」；scarf 是「圍巾」，放進句中都不合語意。
+> 2 restart the **machine**（重新啟動機器）。machine 是「機器」，指投影機。magnet 是「磁鐵」，market 是「市場」，medal 是「獎牌」，都不能 restart。
+> 3 a piece of **chalk**（一支粉筆）。chalk 是「粉筆」，拿來在黑板上畫。cheek 是「臉頰」，chain 是「鏈子」，chess 是「西洋棋」，都不能 a piece of 拿起來畫圖。
+> 4 drawing on the **blackboard**（在黑板上畫）。blackboard 是「黑板」。backyard 是「後院」，bathroom 是「浴室」，bookcase 是「書櫃」，老師不會在上面畫心臟給全班看。
+> 5 blood moves **through** our bodies（血液在我們身體裡流動）。through 是「穿過」。among 是「在…之中」；except 是「除了」；against 是「反對；倚靠」，放進句中都不合語意。
++ projector = 投影機
++ restart = 重新啟動
++ blood = 血液
++ practiced = 練習
++ fancy = 花俏的
+= 自然課時，投影機突然壞了。螢幕變黑，沒有人知道為什麼。吳老師試了三次重新啟動機器，但都沒反應。有些同學開始聊天、笑鬧。吳老師沒有生氣，反而拿起一支粉筆，開始在黑板上畫圖。他畫了心臟，解釋血液如何在我們身體裡流動。他畫得太好了，全班都安靜下來。下課時，有人問他是不是學過美術。吳老師笑著說他只是練習了很多。那天我學到，好老師不需要花俏的科技也能教得很好。
+
+## 媽媽的冰箱清單
+My mom has a smart way to keep track of food at home. On the door of the [[refrigerator|radio|restaurant|raincoat]], she keeps a small whiteboard. Whenever someone finishes something, like milk or eggs, they must write it on the [[list|lift|lid|lip]]. Last week, my little brother drank the last of the juice but forgot to write it down. The next morning, Mom wanted to make pancakes and found that we had no milk, no butter, and only half a [[dozen|dollar|donkey|doorway]] eggs. She was not happy. Now she also uses an app on her phone. Before she goes shopping, she checks [[whether|although|unless|because]] anyone has added new items. My brother learned his lesson. He now writes on the board even if he only takes one cookie. Mom says he does not need to do that, but she [[appears|agrees|admires|allows]] secretly pleased.
+> 1 the door of the **refrigerator**（冰箱門上）。refrigerator 是「冰箱」，用來記錄家裡的食物。radio 是「收音機」，restaurant 是「餐廳」，raincoat 是「雨衣」，都沒有可以貼白板的門來記錄牛奶雞蛋。
+> 2 write it on the **list**（寫在清單上）。list 是「清單」。lift 是「電梯」，lid 是「蓋子」，lip 是「嘴唇」，都不能寫上用完的東西。
+> 3 half a **dozen** eggs（半打雞蛋）。half a dozen 是「半打（六個）」。dollar 是「元」，donkey 是「驢子」，doorway 是「門口」，都不能用來數雞蛋。
+> 4 checks **whether** anyone has added new items（看有沒有人加了新項目）。whether 是「是否」。although 是「雖然」；unless 是「除非」；because 是「因為」，放進句中都不合語意。
+> 5 she **appears** secretly pleased（她看起來暗自高興）。appear 也有「看起來」的意思，後面接形容詞。agrees 是「同意」；admires 是「欽佩」；allows 是「允許」，放進句中都不合語意。
++ keep track of = 記錄掌握
++ whiteboard = 白板
++ pancakes = 鬆餅
++ items = 項目
++ secretly = 暗自
+= 我媽媽有個掌握家裡食物的聰明辦法。她在冰箱門上放了一塊小白板，只要有人吃完某樣東西，像是牛奶或雞蛋，就一定要寫在清單上。上星期，我弟弟喝完最後的果汁卻忘了寫。隔天早上，媽媽想做鬆餅，才發現沒有牛奶、沒有奶油，雞蛋也只剩半打。她很不高興。現在她也用手機上的 app，去買東西之前會先看看有沒有人加了新項目。弟弟學到教訓了，現在就算只拿一片餅乾也會寫在白板上。媽媽說他不必這樣，但她看起來暗自高興。
+
+## 畢業影片的最後一晚
+Our class wanted to make a video for our teacher before graduation. Everyone recorded a short message, and Kevin, the best at computers, put them together. The night before graduation, he had to [[upload|unload|unlock|undo]] the video so we could show it in class. But the file was too large, and the internet was slow. He tried to send it by [[e-mail|engine|enemy|eagle]], but it did not work. Finally, he saved it in [[the cloud|the crowd|the clown|the clock]] and shared the link with our class leader. It was two in the morning when he finished. The next day, we played the video on the big [[screen|scene|scheme|scream]] in the classroom. When our teacher saw it, tears [[appeared|agreed|admired|allowed]] in her eyes. She hugged each of us and said she would never forget us.
+> 1 he had to **upload** the video（他得上傳影片）。upload 是「上傳」。unload 是「卸貨」，unlock 是「解鎖」，undo 是「復原」，都不能把影片放上網路。
+> 2 send it by **e-mail**（用電子郵件寄）。by e-mail 是「用電子郵件」。engine 是「引擎」，enemy 是「敵人」，eagle 是「老鷹」，都不是寄送檔案的方式。
+> 3 saved it in **the cloud**（存到雲端）。the cloud 是「雲端」，可以分享連結。the crowd 是「人群」，the clown 是「小丑」，the clock 是「時鐘」，都不能存檔分享。
+> 4 on the big **screen**（在大螢幕上）。screen 是「螢幕」。scene 是「場景」，scheme 是「計畫」，scream 是「尖叫」，都不能播放影片。
+> 5 tears **appeared** in her eyes（她眼中泛出淚水）。appear 是「出現」。agreed 是「同意」；admired 是「欽佩」；allowed 是「允許」，放進句中都不合語意。
++ graduation = 畢業
++ recorded = 錄製
++ internet = 網路
++ link = 連結
++ hugged = 擁抱
+= 畢業前，我們班想為老師做一支影片。每個人都錄了一段簡短的話，再由最會用電腦的凱文剪在一起。畢業前一晚，他必須上傳影片，讓我們能在課堂上播放。但檔案太大，網路又慢。他試著用電子郵件寄，也不行。最後，他把影片存到雲端，把連結分享給班長。他弄完時已經凌晨兩點了。隔天，我們在教室的大螢幕上播放影片。老師看到時，眼中泛起淚水。她擁抱了我們每一個人，說她永遠不會忘記我們。
+
+## 舊沙發的新主人
+Our old [[couch|coach|coast|cough]] was too big for our new apartment, so my parents decided to give it away. Dad took a photo of it and [[uploaded|unloaded|unlocked|undid]] it to a community website. Within an hour, more than a [[dozen|dollar|donkey|doorway]] people sent messages. Dad chose a young couple who had just moved to the city and had almost no furniture. When they came to pick it up, they had to carry it [[through|except|among|against]] the narrow hallway. It took four people and thirty minutes! Before they left, the woman asked [[if|than|unless|nor]] they could send us a photo of the couch in their new home. A week later, we received a picture. The couch looked happy in its new living room, and so did the young couple. Giving things away, I realized, can make two families happy.
+> 1 Our old **couch**（我們的舊沙發）。couch 是「沙發」，後面說要搬走、放客廳。coach 是「教練」，coast 是「海岸」，cough 是「咳嗽」，都不能送給別人放在家裡。
+> 2 Dad ... **uploaded** it to a community website（爸爸把照片上傳到社區網站）。upload 是「上傳」。unloaded 是「卸貨」，unlocked 是「解鎖」，undid 是「復原」，都不能把照片放上網站。
+> 3 more than a **dozen** people（十幾個人）。more than a dozen 是「超過一打」。dollar 是「元」，donkey 是「驢子」，doorway 是「門口」，都不能用來說人數。
+> 4 carry it **through** the narrow hallway（把它搬過狹窄的走廊）。through 是「穿過」。except 是「除了」；among 是「在…之中」；against 是「反對；倚靠」，放進句中都不合語意。
+> 5 asked **if** they could send us a photo（問能不能寄照片給我們）。if 是「是否」。than 是「比」，要用在比較句；unless 是「除非」；nor 要接在否定句之後，放進句中都不合語意。
++ apartment = 公寓
++ community = 社區
++ furniture = 家具
++ narrow = 狹窄的
++ hallway = 走廊
+= 我們的舊沙發對新公寓來說太大了，所以爸媽決定把它送人。爸爸拍了張照片，上傳到社區網站。不到一小時，就有十幾個人傳訊息來。爸爸選了一對剛搬到城市、幾乎沒有家具的年輕夫妻。他們來載沙發時，得把它搬過狹窄的走廊，花了四個人、三十分鐘！離開前，那位太太問能不能寄一張沙發在他們新家的照片給我們。一週後，我們收到照片。沙發在新客廳裡看起來很開心，那對年輕夫妻也是。我發現，把東西送出去能讓兩個家庭都快樂。
+
+## 為什麼水在山上比較快滾
+At sea level, water begins to [[boil|melt|freeze|shake]] at 100°C. But if you climb a high mountain, you will find something strange. Water boils at a lower temperature there. On the top of a 3,000-meter mountain, it boils at about 90°C. Why? The air is thinner, so there is less pressure pushing down on the water. As the water gets hot, bubbles [[appear|apply|arrive|argue]] more easily. This sounds like good news, but it is not. Because the water is not as hot, food takes longer to cook. Hikers often find that their noodles are still hard after ten minutes. Some bring special pots that keep the [[heat|hat|hate|hut]] inside. Scientists use this idea in the kitchen too. A pressure cooker does the opposite: it makes the temperature [[rise|ride|rob|roll]] above 100°C, so food cooks faster. So next time you go camping, ask yourself [[whether|although|because|unless]] you need extra time for dinner.
+> 1 water begins to **boil**（水開始沸騰）。boil 是「沸騰」。melt 是「融化」；freeze 是「結冰」；shake 是「搖晃」，放進句中都不合語意。
+> 2 bubbles **appear** more easily（氣泡更容易出現）。appear 是「出現」。apply 是「申請」，arrive 是「抵達」，argue 是「爭吵」，都不能形容氣泡冒出來。
+> 3 keep the **heat** inside（把熱留在裡面）。heat 是「熱」，特殊的鍋子能保溫。hat 是「帽子」，hate 是「仇恨」，hut 是「小屋」，都不能被鍋子留住來煮東西。
+> 4 makes the temperature **rise**（讓溫度上升）。rise 是「上升」。ride 是「騎」，rob 是「搶劫」，roll 是「滾動」，都不能和 temperature 表示升高。
+> 5 ask yourself **whether** you need extra time（問問自己是否需要多一點時間）。whether 是「是否」。although 是「雖然」；because 是「因為」；unless 是「除非」，放進句中都不合語意。
++ sea level = 海平面
++ temperature = 溫度
++ pressure = 壓力
++ bubbles = 氣泡
++ hikers = 登山客
+= 在海平面，水在攝氏一百度開始沸騰。但如果你爬上高山，會發現一件奇怪的事：水在那裡的沸點比較低。在三千公尺的山頂上，水大約九十度就滾了。為什麼？因為空氣比較稀薄，壓在水面上的壓力比較小。水變熱時，氣泡更容易出現。這聽起來是好消息，其實不然。因為水沒有那麼燙，食物要煮比較久。登山客常發現麵煮了十分鐘還是硬的，有些人會帶能保溫的特殊鍋子。科學家也把這個原理用在廚房裡。壓力鍋的作用正好相反：它讓溫度上升到一百度以上，食物就煮得比較快。所以下次去露營時，問問自己晚餐是否需要多一點時間吧。
+
+## 永遠不會壞的蜂蜜
+Scientists have found pots of [[honey|hobby|hockey|highway]] in ancient Egyptian tombs that are about 3,000 years old. Surprisingly, the honey was still safe to eat. How is this possible? First, honey has very little water, so tiny living things cannot grow in it. Second, bees add a special substance to honey that makes it slightly acidic. Together, these things help honey stay fresh for a very long time. You do not need to keep honey in the [[refrigerator|rainbow|reporter|rocket]]. In fact, cold makes it hard and cloudy. If this happens, you can [[place|plate|plane|plant]] the jar in warm water, and the honey will become smooth again. But do not let the water [[boil|melt|burn|freeze]], because too much [[heat|hobby|hint|hall]] can change its taste. With a little care, a jar of honey can last almost forever.
+> 1 pots of **honey**（一罐罐蜂蜜）。honey 是「蜂蜜」，全篇主題。hobby 是「嗜好」；hockey 是「曲棍球」；highway 是「公路」，放進句中都不合語意。
+> 2 keep honey in the **refrigerator**（把蜂蜜放冰箱）。refrigerator 是「冰箱」，後面說冷會讓它變硬。rainbow 是「彩虹」；reporter 是「記者」；rocket 是「火箭」，放進句中都不合語意。
+> 3 **place** the jar in warm water（把罐子放進溫水裡）。place 是「放置」。plate 是「盤子」，plane 是「飛機」，plant 是「種植」，都不能接 the jar in warm water 表示放進去。
+> 4 do not let the water **boil**（不要讓水滾）。boil 是「沸騰」。melt 是「融化」；burn 是「燃燒」；freeze 是「結冰」，放進句中都不合語意。
+> 5 too much **heat**（太多熱）。heat 是「熱」，會改變味道。hobby 是「嗜好」；hint 是「提示」；hall 是「大廳」，放進句中都不合語意。
++ ancient = 古代的
++ tombs = 墳墓
++ substance = 物質
++ acidic = 酸性的
++ jar = 罐子
+= 科學家在古埃及的墳墓裡發現了大約三千年前的蜂蜜罐，令人驚訝的是，那些蜂蜜竟然還能安全食用。這怎麼可能呢？首先，蜂蜜的水分很少，微小的生物無法在裡面生長。第二，蜜蜂會在蜂蜜裡加入一種特殊物質，讓它帶點酸性。這些因素一起讓蜂蜜能保鮮很久。蜂蜜不需要放冰箱，事實上，冷會讓它變硬又混濁。如果發生這種情況，可以把罐子放進溫水裡，蜂蜜就會再變得滑順。但別讓水滾，因為太熱會改變它的味道。只要稍加照顧，一罐蜂蜜幾乎可以永遠保存。
+
+## 語音助理怎麼聽到喚醒詞
+Have you ever wondered how a [[voice assistant|voice actor|vacuum cleaner|video game]] knows when you are talking to it? The secret is the [[wake word|warm water|wet paint|wide world]], such as "Hey Siri" or "OK Google." The device has a small chip that listens all the time, but only for that one word. It does [[not|ever|yet|quite]] send everything you say to the internet. When the chip hears the wake word, a light [[appears|applies|arrives|argues]], and the device starts recording. Your question is then sent [[through|among|except|against]] the internet to powerful computers far away. These computers turn your voice into text, find an answer, and send it back in less than a second. Sometimes the device makes mistakes and wakes up when it hears a similar word on TV. That is why some people turn off the microphone when they want privacy.
+> 1 a **voice assistant**（語音助理）。voice assistant 是「語音助理」，會聽你說話。voice actor 是「配音員」，vacuum cleaner 是「吸塵器」，video game 是「電玩」，都不會等你叫它。
+> 2 the **wake word**（喚醒詞）。wake word 是「喚醒字詞」，例如 Hey Siri。warm water 是「溫水」，wet paint 是「未乾的油漆」，wide world 是「廣大的世界」，都不能讓裝置知道你在跟它說話。
+> 3 It does **not** send everything（它不會把每句話都傳出去）。not 表示否定。ever 是「曾經」，不能用在這種肯定句表示否定；yet 是「還；已經」，要放在句尾；quite 是「相當」，放進句中都不合語意。
+> 4 a light **appears**（亮起一盞燈）。appear 是「出現」。applies 是「申請」，arrives 是「抵達」，argues 是「爭吵」，都不能形容燈亮起來。
+> 5 sent **through** the internet（透過網路傳送）。through 是「透過」。among 是「在…之中」；except 是「除了」；against 是「反對；倚靠」，放進句中都不合語意。
++ device = 裝置
++ chip = 晶片
++ recording = 錄音
++ microphone = 麥克風
++ privacy = 隱私
+= 你有沒有想過，語音助理怎麼知道你在跟它說話？秘密就是喚醒詞，例如「嘿 Siri」或「OK Google」。裝置裡有一個小晶片一直在聽，但只聽那一個詞。它不會把你說的每句話都傳到網路上。晶片聽到喚醒詞時，會亮起一盞燈，裝置就開始錄音。接著你的問題會透過網路傳到遠方強大的電腦。這些電腦把你的聲音轉成文字，找到答案，再在不到一秒內傳回來。有時裝置會出錯，聽到電視裡相似的詞就醒過來。這就是為什麼有些人想要隱私時會把麥克風關掉。
+
+## 雲端其實在地上
+When you save a photo in [[the cloud|the crowd|the clown|the clock]], where does it really go? It is not in the sky. It goes to a huge building called a data center. Inside, there are thousands of computers working day and night. Every time you [[upload|unload|unlock|undo]] a picture, it is stored on several of these computers, so it will not be lost if one breaks. These machines produce a lot of [[heat|hat|hate|hut]], so data centers need powerful cooling systems. Some companies build their data centers in cold places like Finland, or even [[place|plate|plane|plant]] them near lakes so they can use cold water. Data centers use a huge amount of electricity. As more people use AI, this number keeps [[rising|riding|robbing|rolling]]. Scientists are now looking for cleaner ways to power them, such as wind and solar energy.
+> 1 save a photo in **the cloud**（把照片存在雲端）。the cloud 是「雲端」，後面說其實在資料中心。the crowd 是「人群」，the clown 是「小丑」，the clock 是「時鐘」，都不能存照片。
+> 2 Every time you **upload** a picture（每次你上傳照片）。upload 是「上傳」。unload 是「卸貨」，unlock 是「解鎖」，undo 是「復原」，都不能把照片存到遠方電腦。
+> 3 produce a lot of **heat**（產生很多熱）。heat 是「熱」，所以需要冷卻系統。hat 是「帽子」，hate 是「仇恨」，hut 是「小屋」，電腦不會產生這些。
+> 4 **place** them near lakes（把它們設在湖邊）。place 是「放置；設置」。plate 是「盤子」，plane 是「飛機」，plant 雖然是動詞「種植」，但不能種資料中心。
+> 5 this number keeps **rising**（這個數字持續上升）。rise 是「上升」。riding 是「騎」，robbing 是「搶劫」，rolling 是「滾動」，都不能形容用電量增加。
++ data center = 資料中心
++ stored = 儲存
++ cooling = 冷卻
++ electricity = 電力
++ solar = 太陽能的
+= 你把照片存在雲端時，它真正去了哪裡？不是天空，而是一棟叫做資料中心的巨大建築。裡面有數千台電腦日夜運轉。每次你上傳一張照片，它會被存在其中好幾台電腦上，所以就算一台壞了也不會遺失。這些機器會產生很多熱，所以資料中心需要強大的冷卻系統。有些公司把資料中心蓋在芬蘭這類寒冷的地方，甚至設在湖邊，好利用冷水。資料中心使用大量電力，隨著越來越多人使用 AI，這個數字持續上升。科學家正在尋找更乾淨的供電方式，例如風力和太陽能。
+
+## 粉筆是古代海洋生物做的
+The [[chalk|cheek|chain|chess]] that teachers use today often has a long history. Natural chalk is made of the tiny shells of sea creatures that lived millions of years ago. When they died, their shells fell to the bottom of the sea. Over time, layers of shells were pressed together into soft white rock. Later, the sea floor [[rose|rode|robbed|rolled]], and the rock became land. The famous white cliffs of Dover in England are made of this rock. If you look at natural chalk [[through|except|among|against]] a strong microscope, you can still see the shapes of the tiny shells. Today, many classroom chalks are made in factories from other materials, but people still use the old name. So the next time you write on the [[blackboard|backyard|bathroom|bookcase]], remember that real chalk began as life in the ocean. Isn't it amazing that tiny creatures can [[appear|agree|admire|allow]] in our classrooms millions of years later?
+> 1 The **chalk** that teachers use（老師用的粉筆）。chalk 是「粉筆」，全篇主題。cheek 是「臉頰」，chain 是「鏈子」，chess 是「西洋棋」，都不是老師上課用來寫字的東西。
+> 2 the sea floor **rose**（海底升起）。rise 的過去式 rose，「上升」，岩石才變成陸地。rode 是「騎」，robbed 是「搶劫」，rolled 是「滾動」，都不能形容海底抬升。
+> 3 look at natural chalk **through** a strong microscope（透過顯微鏡看粉筆）。through 是「透過」。except 是「除了」；among 是「在…之中」；against 是「反對；倚靠」，放進句中都不合語意。
+> 4 write on the **blackboard**（在黑板上寫字）。blackboard 是「黑板」。backyard 是「後院」，bathroom 是「浴室」，bookcase 是「書櫃」，都不是用粉筆寫字的地方。
+> 5 tiny creatures can **appear** in our classrooms（微小生物出現在教室裡）。appear 是「出現」。agree 是「同意」；admire 是「欽佩」；allow 是「允許」，放進句中都不合語意。
++ creatures = 生物
++ layers = 層
++ cliffs = 懸崖
++ microscope = 顯微鏡
++ materials = 材料
+= 老師現在用的粉筆，往往有很長的歷史。天然的粉筆是由數百萬年前海洋生物的微小外殼組成的。牠們死後，殼沉到海底，經過很長的時間，一層層的殼被壓成柔軟的白色岩石。後來海底升起，岩石變成了陸地。英國著名的多佛白色懸崖就是這種岩石。如果用高倍顯微鏡看天然粉筆，還能看到小殼的形狀。今天很多教室用的粉筆是在工廠用其他材料做的，但人們仍然沿用舊名稱。所以下次你在黑板上寫字時，記得真正的粉筆起源於海洋中的生命。微小的生物在數百萬年後出現在我們的教室裡，是不是很神奇？
+
+## 熊靠脂肪過冬
+Before winter comes, brown bears eat almost all day. In autumn, a bear can eat as much as 40 kilograms of food a day, including berries, nuts, and fish. All this food turns into body [[fat|fan|fog|fox]]. During winter, there is little food, so bears go into their dens and sleep for months. They do [[not|yet|ever|quite]] eat, drink, or go to the bathroom during this time. Their bodies slowly use the stored fat for energy and to keep warm. A bear's heart rate drops from about 50 beats a minute to fewer than 20. When spring comes and the temperature [[rises|rides|robs|rolls]], the bears wake up. They may have lost a third of their weight. Scientists [[collect|connect|correct|control]] information about sleeping bears to learn [[whether|although|unless|because]] their secrets could help sick people who must stay in bed for a long time.
+> 1 body **fat**（體脂肪）。fat 是「脂肪」，冬天靠它提供能量。fan 是「電扇」，fog 是「霧」，fox 是「狐狸」，食物不會變成這些。
+> 2 They do **not** eat（牠們不吃東西）。not 表否定。yet 是「還；已經」，要放在句尾；ever 是「曾經」，不能用在這種肯定句表示否定；quite 是「相當」，放進句中都不合語意。
+> 3 the temperature **rises**（氣溫上升）。rise 是「上升」。rides 是「騎」，robs 是「搶劫」，rolls 是「滾動」，都不能形容氣溫。
+> 4 Scientists **collect** information（科學家收集資料）。collect 是「收集」。connect 是「連接」，correct 是「改正」，control 是「控制」，都不能接 information about sleeping bears 表示研究蒐集。
+> 5 learn **whether** their secrets could help（了解牠們的秘密是否能幫助）。whether 是「是否」。although 是「雖然」；unless 是「除非」；because 是「因為」，放進句中都不合語意。
++ berries = 莓果
++ dens = 獸穴
++ stored = 儲存的
++ energy = 能量
++ heart rate = 心跳速率
+= 冬天來臨前，棕熊幾乎整天都在吃。秋天時，一隻熊一天能吃下多達四十公斤的食物，包括莓果、堅果和魚。這些食物都會變成體脂肪。冬天食物很少，熊就躲進洞穴裡睡上好幾個月。這段期間牠們不吃、不喝，也不上廁所，身體會慢慢用儲存的脂肪來提供能量和保暖。熊的心跳會從每分鐘大約五十下降到不到二十下。春天來臨、氣溫上升時，熊就醒了，牠們可能已經瘦掉三分之一的體重。科學家收集冬眠熊的資料，想了解牠們的秘密是否能幫助必須長期臥床的病人。
+
+## 冰箱怎麼把熱搬走
+A [[refrigerator|radio|restaurant|raincoat]] does not really make cold. Instead, it moves [[heat|hobby|hint|hall]] from the inside to the outside. A special liquid flows [[through|among|except|against]] thin pipes inside the walls of the fridge. When this liquid turns into gas, it takes heat away from the food. Then a [[machine|magnet|market|medal]] called a compressor squeezes the gas and pushes the heat out through the coils on the back. That is why the back of a fridge feels warm. Before refrigerators were invented, people kept food cold with ice. They cut big blocks of ice from frozen lakes in winter and stored them in special houses. Today, it is hard to imagine life without a fridge. Experts say we should [[not|ever|yet|quite]] leave the door open for a long time, because the machine must work harder and use more electricity.
+> 1 A **refrigerator**（冰箱）。refrigerator 是「冰箱」，全篇主題。radio 是「收音機」，restaurant 是「餐廳」，raincoat 是「雨衣」，都不會把熱從裡面搬到外面。
+> 2 moves **heat**（搬走熱）。heat 是「熱」。hobby 是「嗜好」；hint 是「提示」；hall 是「大廳」，放進句中都不合語意。
+> 3 flows **through** thin pipes（流過細管）。through 是「穿過」。among 是「在…之中」；except 是「除了」；against 是「反對；倚靠」，放進句中都不合語意。
+> 4 a **machine** called a compressor（一台叫壓縮機的機器）。machine 是「機器」。magnet 是「磁鐵」，market 是「市場」，medal 是「獎牌」，都不能擠壓氣體。
+> 5 we should **not** leave the door open（不應該讓門開著）。not 表否定。ever 是「曾經」，不能用在這種肯定句表示否定；yet 是「還；已經」，要放在句尾；quite 是「相當」，放進句中都不合語意。
++ liquid = 液體
++ pipes = 管子
++ compressor = 壓縮機
++ squeezes = 擠壓
++ coils = 線圈
+= 冰箱其實不會製造冷，而是把熱從裡面搬到外面。一種特殊的液體會流過冰箱牆壁裡的細管，當這種液體變成氣體時，會把食物的熱帶走。接著，一台叫做壓縮機的機器會擠壓氣體，把熱從背面的線圈推出去。這就是為什麼冰箱背面摸起來是溫的。在冰箱發明以前，人們用冰來保存食物。他們冬天從結冰的湖面切下大冰塊，存放在特別的屋子裡。今天，很難想像沒有冰箱的生活。專家說，我們不應該讓冰箱門開著太久，因為機器必須更賣力運轉，也會用更多電。
+
+## 盯著螢幕為什麼眼睛累
+Many students spend hours each day looking at a [[screen|scream|stream|street]]. After a while, their eyes feel dry and tired. Why does this happen? When we read on a [[cellphone|candle|carpet|cushion]] or computer, we blink much less than usual. Normally, people blink about 15 times a minute, but when looking at screens, this number can drop by half. Without enough blinking, the eyes become dry. Eye doctors suggest the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds. It is also important to have good light. Reading in a dark room with only the screen on is bad for your eyes, so turn on a [[lamp|lamb|lump|limb]]. Some phones now show a message that [[appears|agrees|admires|allows]] when you have been using them too long. Doctors also say to check [[whether|although|because|unless]] your screen is too bright or too close to your face.
+> 1 looking at a **screen**（看螢幕）。screen 是「螢幕」，全篇主題。scream 是「尖叫」，stream 是「小溪」，street 是「街道」，都不會讓眼睛盯著好幾個小時。
+> 2 read on a **cellphone** or computer（在手機或電腦上閱讀）。cellphone 是「手機」。candle 是「蠟燭」，carpet 是「地毯」，cushion 是「坐墊」，都不能閱讀文字。
+> 3 turn on a **lamp**（打開一盞燈）。lamp 是「燈」，在暗房裡要開燈。lamb 是「小羊」，lump 是「腫塊」，limb 是「四肢」，都不能 turn on。
+> 4 a message that **appears**（跳出來的訊息）。appear 是「出現」。agrees 是「同意」；admires 是「欽佩」；allows 是「允許」，放進句中都不合語意。
+> 5 check **whether** your screen is too bright（檢查螢幕是否太亮）。whether 是「是否」。although 是「雖然」；because 是「因為」；unless 是「除非」，放進句中都不合語意。
++ blink = 眨眼
++ normally = 通常
++ suggest = 建議
++ seconds = 秒
++ bright = 明亮的
+= 很多學生每天花好幾個小時看螢幕，過一陣子眼睛就覺得又乾又累。為什麼會這樣？我們在手機或電腦上閱讀時，眨眼的次數比平常少很多。一般人每分鐘大約眨眼十五次，但看螢幕時這個數字可能減少一半。眨眼不夠，眼睛就會變乾。眼科醫師建議「20-20-20 法則」：每二十分鐘，看二十英尺外的東西二十秒。良好的光線也很重要，在只有螢幕亮著的暗房裡閱讀對眼睛不好，所以要打開一盞燈。有些手機現在會在你用太久時跳出提醒訊息。醫生也說要檢查螢幕是否太亮，或離臉太近。
+
+## 熱氣球為什麼會升空
+Have you ever seen a hot-air balloon floating in the sky? The idea behind it is simple: hot air [[rises|rides|robs|rolls]]. When air is heated, it spreads out and becomes lighter than the cool air around it. A burner under the balloon creates strong [[heat|hat|hate|hut]], which fills the balloon with hot air. When the pilot wants to go higher, he turns up the burner. When he wants to come down, he lets the air cool. Pilots cannot really steer a balloon. Instead, they check [[whether|although|unless|because]] the wind at different heights is blowing in the direction they want. The first hot-air balloon flight with people took place in France in 1783. Today, balloon festivals are held around the world. In Taiwan, many visitors go to Taitung every summer to watch colorful balloons [[appear|apply|arrive|argue]] over the green fields. If you ride in one, you can [[point|paint|print|plant]] at the tiny houses far below.
+> 1 hot air **rises**（熱空氣上升）。rise 是「上升」。rides 是「騎」，robs 是「搶劫」，rolls 是「滾動」，都不能說明熱氣球升空的原理。
+> 2 creates strong **heat**（產生強烈的熱）。heat 是「熱」，把氣球充滿熱空氣。hat 是「帽子」，hate 是「仇恨」，hut 是「小屋」，燃燒器不會產生這些。
+> 3 check **whether** the wind ... is blowing（看風是否往想去的方向吹）。whether 是「是否」。although 是「雖然」；unless 是「除非」；because 是「因為」，放進句中都不合語意。
+> 4 watch colorful balloons **appear**（看彩色氣球出現）。appear 是「出現」。apply 是「申請」，arrive 是「抵達」，argue 是「爭吵」，都不能形容氣球出現在空中。
+> 5 **point** at the tiny houses（指著小小的房子）。point at 是「指著」。paint 是「畫」，print 是「列印」，plant 是「種植」，都不能和 at 搭配表示用手指。
++ floating = 漂浮
++ burner = 燃燒器
++ pilot = 駕駛員
++ steer = 操控方向
++ festivals = 節慶
+= 你看過熱氣球飄在天空中嗎？背後的原理很簡單：熱空氣會上升。空氣被加熱時會膨脹，變得比周圍的冷空氣輕。氣球下方的燃燒器產生強烈的熱，讓氣球充滿熱空氣。駕駛員想飛高一點時，就把火開大；想下降時，就讓空氣冷卻。駕駛員其實無法真正操控氣球的方向，而是查看不同高度的風是否往他們想去的方向吹。第一次載人的熱氣球飛行在 1783 年的法國。現在，世界各地都會舉辦熱氣球節。在台灣，每年夏天都有很多遊客到台東，看彩色的熱氣球出現在綠色田野上空。如果你搭上一個，就可以指著遠遠底下的小房子。
+
+## 夕陽為什麼是紅色的
+At noon, the sun looks bright white, but when it [[rises|rides|robs|rolls]] in the morning or sets in the evening, it often looks orange or red. Why does its color change? Sunlight is made of many colors. When the sun is low in the sky, its light must travel [[through|except|among|against]] much more air to reach our eyes. Along the way, blue light is scattered in all directions, while red and orange light can still pass. So the sun [[appears|applies|arrives|argues]] red. Dust and smoke in the air can make the colors even stronger. After big wildfires or volcanoes, sunsets around the world are sometimes very colorful. Photographers love this time of day. Many of them check an app on their [[cellphones|candles|carpets|cushions]] to find the exact time of sunset. But remember: never look directly at the sun, even [[if|than|unless|nor]] it seems weak, because it can hurt your eyes.
+> 1 when it **rises** in the morning（早上升起時）。rise 是「升起」，和 sets 相對。rides 是「騎」，robs 是「搶劫」，rolls 是「滾動」，都不能和日落對比。
+> 2 travel **through** much more air（穿過更多空氣）。through 是「穿過」。except 是「除了」；among 是「在…之中」；against 是「反對；倚靠」，放進句中都不合語意。
+> 3 the sun **appears** red（太陽看起來是紅的）。appear 接形容詞表示「看起來」。applies 是「申請」，arrives 是「抵達」，argues 是「爭吵」，都不能接 red 表示外觀。
+> 4 an app on their **cellphones**（他們手機上的 app）。cellphone 是「手機」。candles 是「蠟燭」，carpets 是「地毯」，cushions 是「坐墊」，都不能裝 app。
+> 5 even **if** it seems weak（即使它看起來很弱）。even if 是「即使」。than 是「比」，要用在比較句；unless 是「除非」；nor 要接在否定句之後，放進句中都不合語意。
++ noon = 中午
++ scattered = 散射
++ directions = 方向
++ volcanoes = 火山
++ photographers = 攝影師
+= 中午時太陽看起來是亮白色的，但早上升起或傍晚落下時，常常看起來是橘色或紅色。為什麼顏色會改變？陽光是由許多顏色組成的。太陽低垂在天邊時，光線必須穿過更多空氣才能到達我們的眼睛。一路上，藍光被散射到各個方向，紅光和橘光卻還能通過，所以太陽看起來是紅的。空氣中的灰塵和煙會讓顏色更濃。大型野火或火山爆發之後，世界各地的夕陽有時會特別絢麗。攝影師很喜歡這個時刻，很多人會用手機上的 app 查日落的確切時間。但要記住：永遠不要直視太陽，即使它看起來很弱，因為它會傷害你的眼睛。
+
+## 第一封電子郵件的發明者
+In 1971, an American engineer named Ray Tomlinson sent the first [[e-mail|engine|enemy|eagle]] between two computers on a network. The two machines were sitting side by side in the same room. He [[typed|tied|toured|tamed]] a short test message, but he later said he could not remember what it was. It was probably something like "QWERTYUIOP," the letters on the top row of the keyboard. Tomlinson needed a way to show who the message was for and which computer it should go to. He looked at the keyboard and chose the "@" [[key|kite|king|kick]], because it was rarely used and its meaning, "at," made sense. At first, he did [[not|yet|ever|quite]] think his idea was important. He even told a coworker not to tell anyone, because it was not part of his real job. Today, billions of people send e-mails every day, and the "@" sign [[appears|agrees|admires|allows]] in every e-mail address in the world.
+> 1 the first **e-mail**（第一封電子郵件）。e-mail 是「電子郵件」，在兩台電腦間傳送。engine 是「引擎」，enemy 是「敵人」，eagle 是「老鷹」，都不能「寄送」到另一台電腦。
+> 2 He **typed** a short test message（他打了一則簡短的測試訊息）。type 是「打字」。tied 是「綁」；toured 是「遊覽」；tamed 是「馴服」，放進句中都不合語意。
+> 3 chose the "@" **key**（選了「@」這個鍵）。key 在這裡是「鍵盤上的鍵」。kite 是「風箏」，king 是「國王」，kick 是「踢」，都不在鍵盤上。
+> 4 he did **not** think his idea was important（他不認為這個點子很重要）。not 表否定。yet 是「還；已經」，要放在句尾；ever 是「曾經」，不能用在這種肯定句表示否定；quite 是「相當」，放進句中都不合語意。
+> 5 the "@" sign **appears** in every e-mail address（@ 出現在每個電子郵件地址中）。appear 是「出現」。agrees 是「同意」；admires 是「欽佩」；allows 是「允許」，放進句中都不合語意。
++ engineer = 工程師
++ network = 網路
++ keyboard = 鍵盤
++ rarely = 很少
++ coworker = 同事
+= 1971 年，一位名叫雷．湯姆林森的美國工程師，在網路上的兩台電腦之間寄出了第一封電子郵件。這兩台機器就並排放在同一個房間裡。他打了一則簡短的測試訊息，但他後來說記不得內容是什麼了，大概是像「QWERTYUIOP」這樣鍵盤最上排的字母。湯姆林森需要一個方法標示訊息要給誰、要送到哪台電腦。他看著鍵盤，選了「@」鍵，因為它很少被使用，而它的意思「在」也說得通。一開始，他不認為這個點子很重要，甚至告訴一位同事不要跟別人說，因為這不是他真正的工作。今天，每天有數十億人寄電子郵件，而「@」出現在世界上每一個電子郵件地址裡。
+
+## 打字機與 QWERTY 鍵盤
+Why are the letters on a keyboard in such a strange order? The answer goes back to Christopher Latham Sholes, an American who helped invent the typewriter in the 1860s. His early [[machine|magnet|market|medal]] had a problem. When people [[typed|toured|tied|tamed]] too fast, the metal arms that hit the paper often got stuck together. Sholes tried many different orders for the letters. He [[placed|pleased|praised|punished]] some common letter pairs, like "th," farther apart. After years of testing, he chose the order we now call QWERTY, named after the first six letters on the top row. Typists made fewer mistakes, and when an [[error|arrow|area|order]] did happen, it was easier to [[correct|collect|connect|control]]. Today, computers do not have metal arms, but we still use Sholes's keyboard. Some people have tried to design better layouts, but most of us are too used to QWERTY to change.
+> 1 His early **machine**（他早期的機器）。machine 是「機器」，指打字機。magnet 是「磁鐵」，market 是「市場」，medal 是「獎牌」，都不會有打字卡住的問題。
+> 2 When people **typed** too fast（人們打字太快時）。type 是「打字」。toured 是「遊覽」；tied 是「綁」；tamed 是「馴服」，放進句中都不合語意。
+> 3 He **placed** some common letter pairs ... farther apart（他把常見的字母組合放得遠一點）。place 是「放置」。pleased 是「使高興」；praised 是「稱讚」；punished 是「處罰」，放進句中都不合語意。
+> 4 when an **error** did happen（真的出錯時）。error 是「錯誤」。arrow 是「箭」，area 是「區域」，order 是「順序」，雖然 order 前面也提過，但這裡要的是「打錯」，用 error 才對。
+> 5 easier to **correct**（比較容易改正）。correct 是「改正」。collect 是「收集」，connect 是「連接」，control 是「控制」，都不能表示修正錯字。
++ typewriter = 打字機
++ metal = 金屬
++ stuck = 卡住
++ typists = 打字員
++ layouts = 配置
+= 為什麼鍵盤上的字母排列順序這麼奇怪？答案要回到克里斯多福．萊瑟姆．肖爾斯，他是一位在 1860 年代協助發明打字機的美國人。他早期的機器有個問題：人們打字太快時，敲打紙張的金屬桿常常卡在一起。肖爾斯試了很多不同的字母順序，他把一些常見的字母組合，像是「th」，放得遠一點。經過多年測試，他選了現在稱為 QWERTY 的排列，名稱來自最上排的前六個字母。打字員犯的錯變少了，真的出錯時也比較容易改正。今天的電腦沒有金屬桿，但我們仍然使用肖爾斯的鍵盤。有些人試著設計更好的配置，但大多數人已經太習慣 QWERTY 而不想改了。
+
+## 電腦裡的第一隻蟲
+Grace Hopper was an American computer scientist and a US Navy officer. In 1947, she was working with a team on a huge [[machine|magnet|market|medal]] called the Harvard Mark II. One day, the computer kept making an [[error|arrow|area|order]], and nobody knew why. The team searched inside the computer and finally found a moth stuck in one of its parts. They removed the insect and taped it into their notebook, writing that it was the "first actual case of bug being found." The story became famous, and people still say "debugging" when they [[correct|collect|connect|control]] problems in computer programs. Hopper did much more than this. She believed computers should understand words, [[not|ever|yet|quite]] just numbers. Her work helped create programming languages that look more like English. Many young programmers today see her as a hero. She once said that the most dangerous phrase is "We've always done it this way." Her ideas still [[appear|agree|admire|allow]] in the tools that programmers use every day.
+> 1 a huge **machine** called the Harvard Mark II（一台叫哈佛馬克二號的巨大機器）。machine 是「機器」。magnet 是「磁鐵」，market 是「市場」，medal 是「獎牌」，都不能是一台電腦。
+> 2 kept making an **error**（一直出錯）。error 是「錯誤」。arrow 是「箭」，area 是「區域」，order 是「命令；順序」，make an order 不表示出錯。
+> 3 **correct** problems in computer programs（修正程式的問題）。correct 是「改正」。collect 是「收集」，connect 是「連接」，control 是「控制」，都不能表示除錯。
+> 4 words, **not** just numbers（文字，而不只是數字）。not just 是「不只是」。ever 是「曾經」，不能用在這種肯定句表示否定；yet 是「還；已經」，要放在句尾；quite 是「相當」，放進句中都不合語意。
+> 5 Her ideas still **appear** in the tools（她的想法仍出現在工具中）。appear 是「出現」。agree 是「同意」；admire 是「欽佩」；allow 是「允許」，放進句中都不合語意。
++ officer = 軍官
++ moth = 蛾
++ insect = 昆蟲
++ programming languages = 程式語言
++ phrase = 片語
+= 葛麗絲．霍普是一位美國電腦科學家，也是美國海軍軍官。1947 年，她和團隊一起操作一台叫做哈佛馬克二號的巨大機器。有一天，電腦一直出錯，沒有人知道為什麼。團隊在電腦裡搜尋，最後在一個零件裡發現一隻卡住的蛾。他們把蟲取出來，用膠帶貼在筆記本上，寫下這是「第一個真正找到蟲的案例」。這個故事變得很有名，人們現在修正電腦程式的問題時仍說「除錯」。霍普做的遠不只這些。她相信電腦應該能理解文字，而不只是數字。她的研究幫助創造了看起來更像英文的程式語言。今天許多年輕的程式設計師把她視為英雄。她曾說，最危險的一句話是「我們一直都是這樣做的」。她的想法至今仍出現在程式設計師每天使用的工具裡。
+
+## 老鎖匠的最後一把鑰匙
+Mr. Huang has been a locksmith in our town for forty years. His tiny shop is next to the old school [[gate|gift|goal|grade]], and almost everyone knows him. When people lose their house [[keys|kites|kings|kicks]], they come to him first. On the wall behind him, he keeps a long [[list|lesson|lake|loaf]] of every lock he has fixed. Last winter, a little girl came in crying. She had lost the key to her bicycle lock, and it was getting dark. Mr. Huang did [[not|yet|ever|quite]] ask for money. He took out his tools, opened the lock in two minutes, and made her a new key. The girl's mother later sent him a jar of [[honey|hockey|hobby|highway]] to say thanks. Next year, Mr. Huang will close his shop because his hands are getting weak. The whole town is sad, but everyone says they will remember his kindness.
+> 1 next to the old school **gate**（在老校門旁邊）。gate 是「大門」。gift 是「禮物」，goal 是「目標」，grade 是「年級」，都不能當成店舖旁邊的位置。
+> 2 lose their house **keys**（弄丟家裡的鑰匙）。key 是「鑰匙」，鎖匠的工作。kites 是「風箏」，kings 是「國王」，kicks 是「踢」，都不會找鎖匠。
+> 3 keeps a long **list**（保留一份長長的清單）。list 是「清單」。lesson 是「課」；lake 是「湖」；loaf 是「一條（麵包）」，放進句中都不合語意。
+> 4 did **not** ask for money（沒有收錢）。not 表否定。yet 是「還；已經」，要放在句尾；ever 是「曾經」，不能用在這種肯定句表示否定；quite 是「相當」，放進句中都不合語意。
+> 5 a jar of **honey**（一罐蜂蜜）。honey 是「蜂蜜」。hockey 是「曲棍球」；hobby 是「嗜好」；highway 是「公路」，放進句中都不合語意。
++ locksmith = 鎖匠
++ tiny = 小小的
++ fixed = 修理
++ tools = 工具
++ kindness = 善良
+= 黃先生在我們鎮上當了四十年的鎖匠。他小小的店就在老校門旁邊，幾乎每個人都認識他。大家弄丟家裡的鑰匙時，第一個就會來找他。在他身後的牆上，有一份長長的清單，記錄他修過的每一把鎖。去年冬天，一個小女孩哭著走進來，她弄丟了腳踏車鎖的鑰匙，天又快黑了。黃先生沒有收錢，他拿出工具，兩分鐘就把鎖打開，還幫她做了一把新鑰匙。女孩的媽媽後來送了一罐蜂蜜向他道謝。明年，黃先生的手越來越沒力，他將要關店了。全鎮的人都很難過，但大家都說會記得他的善良。
+
+## 幫阿公把照片存起來
+My grandfather was a photographer for fifty years. His house is full of old photos, and he keeps them in boxes under the [[couch|coach|coast|cough]] and on every shelf. Last summer, a pipe broke, and water damaged some of the boxes. Grandpa was heartbroken. So my cousin and I decided to help him [[save|serve|sail|sew]] his photos. Every weekend, we scanned about two [[dozen|dollar|donkey|doorway]] pictures and [[uploaded|unloaded|unlocked|undid]] them to an online album. Grandpa sat next to us and told us the story behind each one. We [[typed|tied|toured|tamed]] his stories under the photos, so we would never forget them. After six months, we had more than a thousand pictures online. On his eightieth birthday, we showed the album to the whole family on the TV. Grandpa smiled and said it was the best gift he had ever received.
+> 1 boxes under the **couch**（沙發底下的箱子）。couch 是「沙發」。coach 是「教練」，coast 是「海岸」，cough 是「咳嗽」，都不能把箱子放在底下。
+> 2 help him **save** his photos（幫他保存照片）。save 是「保存；拯救」。serve 是「服務」，sail 是「航行」，sew 是「縫」，都不能接 photos 表示保留下來。
+> 3 about two **dozen** pictures（大約兩打照片）。dozen 是「一打」，two dozen 就是二十四張。dollar 是「元」，donkey 是「驢子」，doorway 是「門口」，都不能用來數照片。
+> 4 **uploaded** them to an online album（把它們上傳到線上相簿）。upload 是「上傳」。unloaded 是「卸貨」，unlocked 是「解鎖」，undid 是「復原」，都不能把照片放上網路。
+> 5 We **typed** his stories（我們把他的故事打成文字）。type 是「打字」。tied 是「綁」；toured 是「遊覽」；tamed 是「馴服」，放進句中都不合語意。
++ photographer = 攝影師
++ damaged = 損壞
++ heartbroken = 心碎的
++ scanned = 掃描
++ album = 相簿
+= 我爺爺當了五十年的攝影師。他家裡堆滿了老照片，裝在沙發底下的箱子和每一層架子上。去年夏天，一根水管破了，水弄壞了一些箱子，爺爺非常傷心。所以我和表哥決定幫他保存照片。每個週末，我們掃描大約兩打照片，再上傳到線上相簿。爺爺坐在我們旁邊，講每張照片背後的故事，我們把他的故事打在照片下面，這樣就永遠不會忘記。六個月後，網路上已經有一千多張照片。在他八十歲生日那天，我們用電視把相簿播給全家人看。爺爺笑著說，這是他收過最好的禮物。
+
+## 夜市炸雞攤的阿姨
+Every night at the market near my school, there is a long line in front of Auntie Mei's fried chicken stand. She has been selling chicken there for twenty years. Before the market opens, she cuts the chicken and lets the oil [[heat|hobby|hint|hall]] up in a big pot. She says the secret is to use clean oil and not too much [[fat|fan|fog|fox]], so the chicken is crispy but not greasy. Students often buy a [[dozen|dollar|donkey|doorway]] chicken wings to share after cram school. Auntie Mei always remembers what her regular customers like. When she sees me, she asks [[if|than|unless|nor]] I want extra pepper. Last year, she started taking orders [[through|among|except|against]] an app, so people do not have to wait as long. But she still likes talking to people face to face. She says that a friendly smile is the best seasoning.
+> 1 lets the oil **heat** up（讓油熱起來）。heat up 是「加熱」。hobby 是「嗜好」；hint 是「提示」；hall 是「大廳」，放進句中都不合語意。
+> 2 not too much **fat**（不要太多油脂）。fat 是「脂肪；油脂」。fan 是「電扇」，fog 是「霧」，fox 是「狐狸」，炸雞裡不會有這些。
+> 3 a **dozen** chicken wings（一打雞翅）。dozen 是「一打」。dollar 是「元」，donkey 是「驢子」，doorway 是「門口」，都不能用來數雞翅。
+> 4 asks **if** I want extra pepper（問我要不要多加胡椒）。if 是「是否」。than 是「比」，要用在比較句；unless 是「除非」；nor 要接在否定句之後，放進句中都不合語意。
+> 5 taking orders **through** an app（透過 app 接單）。through 是「透過」。among 是「在…之中」；except 是「除了」；against 是「反對；倚靠」，放進句中都不合語意。
++ stand = 攤子
++ crispy = 酥脆的
++ greasy = 油膩的
++ regular customers = 常客
++ seasoning = 調味料
+= 每天晚上，在我學校附近的夜市，梅阿姨的炸雞攤前都排著長長的隊伍。她在那裡賣炸雞已經二十年了。夜市開始前，她先切雞肉，讓大鍋裡的油熱起來。她說祕訣是用乾淨的油，油脂不要太多，這樣炸雞才會酥脆又不油膩。學生下了補習班常買一打雞翅一起分著吃。梅阿姨總是記得常客喜歡什麼，看到我時，她會問我要不要多加胡椒。去年，她開始透過 app 接單，讓大家不用等那麼久。但她還是喜歡和人面對面聊天。她說，友善的笑容是最好的調味料。
+
+## 改作文的老師
+Ms. Kao teaches English at a junior high school in the mountains. Many of her students do not have computers at home, so she lets them write in notebooks. Every weekend, she reads more than a hundred essays and [[corrects|collects|connects|controls]] every mistake with a green pen, not a red one. She says red makes students feel afraid. When she finds a big [[error|arrow|area|order]], she writes a kind note to explain it. Sometimes she sends parents an [[e-mail|engine|enemy|eagle]] to tell them how well their child is doing. Last year, one of her students won a writing contest in Taipei. When the girl [[appeared|applied|arrived|argued]] on the stage, she thanked Ms. Kao first. Ms. Kao cried in the audience. She told reporters that she does [[not|ever|yet|quite]] want her students to be perfect. She only wants them to never stop trying.
+> 1 **corrects** every mistake（改正每個錯誤）。correct 是「改正」。collects 是「收集」，connects 是「連接」，controls 是「控制」，都不能接 mistake 表示批改。
+> 2 a big **error**（一個大錯誤）。error 是「錯誤」。arrow 是「箭」，area 是「區域」，order 是「順序」，都不是作文裡要解釋的錯。
+> 3 sends parents an **e-mail**（寄電子郵件給家長）。e-mail 是「電子郵件」。engine 是「引擎」，enemy 是「敵人」，eagle 是「老鷹」，都不能寄給家長。
+> 4 the girl **appeared** on the stage（女孩出現在台上）。appear 是「出現；登場」。applied 是「申請」，arrived 是「抵達」，argued 是「爭吵」，都不能和 on the stage 表示上台。
+> 5 does **not** want her students to be perfect（不要求學生完美）。not 表否定。ever 是「曾經」，不能用在這種肯定句表示否定；yet 是「還；已經」，要放在句尾；quite 是「相當」，放進句中都不合語意。
++ essays = 作文
++ explain = 解釋
++ contest = 比賽
++ audience = 觀眾
++ perfect = 完美的
+= 高老師在山區的一所國中教英文。她的許多學生家裡沒有電腦，所以她讓他們寫在筆記本上。每個週末，她要讀一百多篇作文，用綠筆而不是紅筆改正每個錯誤。她說紅色會讓學生害怕。發現大錯誤時，她會寫一段溫和的註解來說明。有時她會寄電子郵件告訴家長孩子表現得多好。去年，她的一個學生在台北贏得寫作比賽。女孩上台時，第一個感謝的就是高老師。高老師在台下哭了。她告訴記者，她不要求學生完美，只希望他們永遠不放棄嘗試。
+
+## 不會打字的總經理
+My uncle runs a small company that makes parts for bicycles. He is a great boss, but he is not good with computers. For many years, he could not [[type|tape|tame|tear]] with more than two fingers. His secretary had to answer every [[e-mail|engine|enemy|eagle]] for him. Last year, his secretary moved to another city, and my uncle had to learn. He bought a [[voice assistant|voice actor|vacuum cleaner|video game]] and began to speak his messages instead. At first, it made many mistakes. Once, he said "send the price list," but the [[screen|seed|shell|scarf]] showed "sand the rice list"! My uncle laughed so hard that he almost fell off his chair. Slowly, he learned to speak clearly. Now he also takes a free typing class on weekends. He says it is never too late to learn, and he wants to [[save|serve|sail|sew]] enough time to visit his factory more often.
+> 1 could not **type**（不會打字）。type 是「打字」。tape 是「用膠帶黏」；tame 是「馴服」；tear 是「撕」，放進句中都不合語意。
+> 2 answer every **e-mail**（回每封電子郵件）。e-mail 是「電子郵件」。engine 是「引擎」，enemy 是「敵人」，eagle 是「老鷹」，都不能「回覆」。
+> 3 bought a **voice assistant**（買了一個語音助理）。voice assistant 是「語音助理」，用說的就能輸入訊息。voice actor 是「配音員」，不能用買的；vacuum cleaner 是「吸塵器」，video game 是「電玩」，都不能幫他打字。
+> 4 the **screen** showed（螢幕顯示）。screen 是「螢幕」。seed 是「種子」；shell 是「貝殼」；scarf 是「圍巾」，放進句中都不合語意。
+> 5 **save** enough time（省下足夠的時間）。save 也有「節省」的意思。serve 是「服務」，sail 是「航行」，sew 是「縫」，都不能接 time 表示省時間。
++ company = 公司
++ secretary = 秘書
++ clearly = 清楚地
++ typing = 打字
++ factory = 工廠
+= 我舅舅經營一家生產腳踏車零件的小公司。他是個很棒的老闆，但不太會用電腦。很多年來，他打字只會用兩根手指，秘書得幫他回每一封電子郵件。去年秘書搬到別的城市，舅舅只好自己學。他買了一台語音助理，改用說的來傳訊息。一開始它錯得很多。有一次，他說「寄價目表」，螢幕卻顯示「用砂紙磨米清單」！舅舅笑到差點從椅子上摔下來。慢慢地，他學會說得清楚一點。現在他週末還去上免費的打字課。他說學習永遠不嫌晚，他想省下足夠的時間，多去工廠看看。
+
+## 元宵節的燈籠
+The Lantern Festival is held on the fifteenth day of the first month of the lunar calendar. It marks the end of the Lunar New Year holidays. On this night, families go out to see beautiful lanterns. In the past, children carried small paper lanterns with a candle inside. Today, many lanterns use electric lights, like a small [[lamp|lamb|lump|limb]] in the shape of an animal. Big cities hold light shows, and huge lanterns [[appear|apply|arrive|argue]] in parks and along rivers. Another custom is guessing riddles. People write riddles on paper and hang them under the lanterns. If you guess the [[correct|careful|curious|cheerful]] answer, you may win a small prize. Families also eat sweet rice balls, called tangyuan. Some are filled with sesame or peanut paste, and some people add [[honey|hobby|hockey|highway]] to the soup. Many families take photos and share them on their [[cellphones|candles|carpets|cushions]] with relatives far away.
+> 1 a small **lamp** in the shape of an animal（動物造型的小燈）。lamp 是「燈」，和 electric lights 對應。lamb 是「小羊」，lump 是「腫塊」，limb 是「四肢」，都不會發光。
+> 2 huge lanterns **appear** in parks（巨大的燈籠出現在公園裡）。appear 是「出現」。apply 是「申請」，arrive 是「抵達」，argue 是「爭吵」，都不能形容燈籠出現。
+> 3 guess the **correct** answer（猜出正確答案）。correct 當形容詞是「正確的」。careful 是「小心的」，curious 是「好奇的」，cheerful 是「開心的」，都不能形容謎語的答案。
+> 4 add **honey** to the soup（在湯裡加蜂蜜）。honey 是「蜂蜜」，讓湯更甜。hobby 是「嗜好」；hockey 是「曲棍球」；highway 是「公路」，放進句中都不合語意。
+> 5 share them on their **cellphones**（用手機分享）。cellphone 是「手機」。candles 是「蠟燭」，carpets 是「地毯」，cushions 是「坐墊」，都不能分享照片。
++ lunar calendar = 農曆
++ lanterns = 燈籠
++ riddles = 謎語
++ sesame = 芝麻
++ relatives = 親戚
+= 元宵節在農曆正月十五日舉行，象徵農曆新年假期的結束。這天晚上，家人會一起出門賞燈。從前，小孩提著裡面點著蠟燭的小紙燈籠；現在很多燈籠用電燈，像是動物造型的小燈。大城市會舉辦燈光秀，巨大的燈籠出現在公園和河岸邊。另一個習俗是猜燈謎，人們把謎語寫在紙上，掛在燈籠下面。如果猜出正確答案，可能會贏得小獎品。家人也會吃甜甜的湯圓，有些包芝麻或花生餡，有些人還會在湯裡加蜂蜜。很多家庭會拍照，用手機分享給遠方的親戚。
+
+## 除夕夜的一打水餃
+On Lunar New Year's Eve, my whole family gathers at Grandma's house. In the afternoon, we sit around the big table and make dumplings together. Grandma can make a [[dozen|dollar|donkey|doorway]] dumplings in five minutes, while I need twenty. She always hides a coin in one of them. Whoever finds it will have good luck all year. When the water starts to [[boil|melt|freeze|shake]], Grandma drops the dumplings into the pot. In the evening, my uncle [[places|plays|prays|pays]] red paper with lucky words on both sides of the front [[gate|gift|goal|grade]]. After dinner, the children receive red envelopes. My cousins and I stay up late and watch the New Year show on TV. At midnight, we hear fireworks outside. This year, my aunt in Canada could not come home, so we called her [[through|except|among|against]] a video app. We all shouted "Happy New Year!" together.
+> 1 a **dozen** dumplings（一打水餃）。dozen 是「一打」。dollar 是「元」，donkey 是「驢子」，doorway 是「門口」，都不能用來數水餃。
+> 2 the water starts to **boil**（水開始滾）。boil 是「沸騰」。melt 是「融化」；freeze 是「結冰」；shake 是「搖晃」，放進句中都不合語意。
+> 3 my uncle **places** red paper（舅舅貼上紅紙）。place 是「放置；貼上」。plays 是「玩」，prays 是「祈禱」，pays 是「付錢」，都不能接 red paper on both sides 表示張貼春聯。
+> 4 the front **gate**（前門）。gate 是「大門」，春聯貼在大門兩側。gift 是「禮物」，goal 是「目標」，grade 是「年級」，都沒有「兩側」可以貼春聯。
+> 5 called her **through** a video app（透過視訊 app 打給她）。through 是「透過」。except 是「除了」；among 是「在…之中」；against 是「反對；倚靠」，放進句中都不合語意。
++ gathers = 聚集
++ dumplings = 水餃
++ envelopes = 信封
++ midnight = 午夜
++ fireworks = 煙火
+= 除夕夜，我們全家人都會到奶奶家團聚。下午，大家圍著大桌子一起包水餃。奶奶五分鐘就能包一打水餃，我卻要二十分鐘。她總會在其中一顆藏一枚硬幣，吃到的人一整年都會有好運。水開始滾的時候，奶奶把水餃丟進鍋裡。傍晚，舅舅在大門兩側貼上寫著吉祥話的紅紙。晚餐後，小孩會拿到紅包。我和表兄弟姊妹熬夜看電視上的跨年節目，午夜時聽到外面放煙火。今年，住在加拿大的阿姨不能回家，所以我們透過視訊 app 打給她，大家一起大喊「新年快樂！」。
+
+## 中秋節的烤肉
+The Mid-Autumn Festival falls on the fifteenth day of the eighth lunar month, when the moon is usually at its fullest. In Taiwan, people have a special way to celebrate: barbecue! In the evening, families set up grills in front of their houses or along the street. As the full moon [[rises|rides|robs|rolls]] in the sky, the smell of grilled meat fills the air. Some people complain that barbecued meat has too much [[fat|fan|fog|fox]], so they grill corn, mushrooms, and tofu too. After eating, families share mooncakes and pomelos. Children often wear pomelo peels on their heads like hats. Some grandparents tell the story of Chang'e, who flew to the moon. Others [[point|paint|print|plant]] at the dark spots on the moon and say they look like a rabbit. Before going to bed, many people [[upload|unload|unlock|undo]] photos of the moon to social media. It is a night for family, food, and the beautiful moon. Many people do [[not|yet|ever|quite]] want the night to end.
+> 1 As the full moon **rises**（滿月升起時）。rise 是「升起」。rides 是「騎」，robs 是「搶劫」，rolls 是「滾動」，都不能形容月亮升上天空。
+> 2 too much **fat**（太多油脂）。fat 是「脂肪」，所以有人改烤蔬菜。fan 是「電扇」，fog 是「霧」，fox 是「狐狸」，烤肉不會含有這些。
+> 3 **point** at the dark spots（指著陰影）。point at 是「指著」。paint 是「畫」，print 是「列印」，plant 是「種植」，都不能和 at 搭配表示用手指。
+> 4 **upload** photos ... to social media（上傳照片到社群媒體）。upload 是「上傳」。unload 是「卸貨」，unlock 是「解鎖」，undo 是「復原」，都不能把照片放上網路。
+> 5 do **not** want the night to end（不希望夜晚結束）。not 表否定。yet 是「還；已經」，要放在句尾；ever 是「曾經」，不能用在這種肯定句表示否定；quite 是「相當」，放進句中都不合語意。
++ grills = 烤肉架
++ mushrooms = 香菇
++ pomelos = 柚子
++ peels = 皮
++ social media = 社群媒體
+= 中秋節在農曆八月十五日，這天的月亮通常最圓。在台灣，人們有個特別的慶祝方式：烤肉！傍晚，家家戶戶在門口或沿著街道架起烤肉架。滿月升上天空時，烤肉的香味瀰漫在空氣中。有些人抱怨烤肉油脂太多，所以也烤玉米、香菇和豆腐。吃完後，家人一起分享月餅和柚子，小孩常把柚子皮戴在頭上當帽子。有些爺爺奶奶會講嫦娥飛上月亮的故事，也有人指著月亮上的陰影，說它們看起來像一隻兔子。睡前，很多人會把月亮的照片上傳到社群媒體。這是屬於家人、美食和美麗月亮的夜晚，很多人都不希望這一夜結束。
+
+## 教師節寫在黑板上的話
+In Taiwan, Teachers' Day is celebrated on September 28, the birthday of Confucius, one of the greatest teachers in Chinese history. On this day, many students find creative ways to thank their teachers. In my class, we came to school early and wrote messages on the [[blackboard|backyard|bathroom|bookcase]] with colorful [[chalk|cheek|chain|chess]]. Some drew pictures of our teacher, and some wrote "Thank you for your patience!" We also [[collected|connected|corrected|controlled]] money to buy her a small cake. When she [[entered|enjoyed|equaled|existed]] the classroom and saw everything, she covered her mouth in surprise. Then she laughed and said, "I guess this means there will be no [[quiz|quilt|quest|queen]] today." We all cheered. In the morning, there is also a big ceremony at the Confucius Temple in Taipei. Dancers perform old dances, and people pull hairs from the oxen there because they believe it brings wisdom.
+> 1 wrote messages on the **blackboard**（在黑板上寫字）。blackboard 是「黑板」。backyard 是「後院」，bathroom 是「浴室」，bookcase 是「書櫃」，都不是教室裡寫給老師看的地方。
+> 2 with colorful **chalk**（用彩色粉筆）。chalk 是「粉筆」。cheek 是「臉頰」，chain 是「鏈子」，chess 是「西洋棋」，都不能在黑板上寫字。
+> 3 We also **collected** money（我們也湊了錢）。collect money 是「收錢；募款」。connected 是「連接」，corrected 是「改正」，controlled 是「控制」，都不能接 money to buy a cake。
+> 4 When she **entered** the classroom（她走進教室時）。enter 是「進入」。enjoyed 是「享受」，equaled 是「等於」，existed 是「存在」，都不能接 the classroom 表示走進來。
+> 5 no **quiz** today（今天沒有小考）。quiz 是「小考」。quilt 是「被子」，quest 是「尋求」，queen 是「女王」，都不會讓學生歡呼取消。
++ Confucius = 孔子
++ creative = 有創意的
++ patience = 耐心
++ ceremony = 典禮
++ wisdom = 智慧
+= 在台灣，教師節在九月二十八日，也就是中國歷史上最偉大的老師之一孔子的生日。這天，很多學生會用有創意的方式感謝老師。我們班提早到校，用彩色粉筆在黑板上寫字。有人畫了老師的圖像，有人寫「謝謝您的耐心！」我們也湊錢幫她買了一個小蛋糕。她走進教室看到這一切，驚訝地摀住嘴巴，然後笑著說：「我猜這表示今天不用小考了。」我們全都歡呼起來。早上在台北孔廟也有盛大的典禮，舞者會跳古老的舞蹈，人們還會拔那裡牛隻的毛，因為相信這能帶來智慧。
+
+## 用電子卡片寄聖誕祝福
+In many Western countries, people used to send paper Christmas cards to friends and family. Today, more and more people send cards by [[e-mail|engine|enemy|eagle]] instead. It is faster, cheaper, and better for the environment. My English teacher showed us how to make one. First, we chose a picture, or we could [[upload|unload|unlock|undo]] our own drawing. Then we [[typed|toured|tied|tamed]] a message, like "Merry Christmas and Happy New Year!" Finally, we [[entered|enjoyed|equaled|existed]] the e-mail address of the person and pressed "Send." I made one for my pen pal in England. Two days later, she sent me a card with a video of snow falling in her garden. Some people still prefer paper cards because they can hold them and keep them. My grandma, for example, keeps every card she has ever received in a big [[file|film|fire|fork]] box in her bedroom.
+> 1 send cards by **e-mail**（用電子郵件寄卡片）。by e-mail 是「用電子郵件」，和紙本卡片對比。engine 是「引擎」，enemy 是「敵人」，eagle 是「老鷹」，都不是寄卡片的方式。
+> 2 **upload** our own drawing（上傳自己的畫）。upload 是「上傳」。unload 是「卸貨」，unlock 是「解鎖」，undo 是「復原」，都不能把畫放進電子卡片。
+> 3 we **typed** a message（我們打了一段訊息）。type 是「打字」。toured 是「遊覽」；tied 是「綁」；tamed 是「馴服」，放進句中都不合語意。
+> 4 we **entered** the e-mail address（我們輸入電子郵件地址）。enter 是「輸入」。enjoyed 是「享受」，equaled 是「等於」，existed 是「存在」，都不能接 address 表示填寫。
+> 5 a big **file** box（一個大的檔案盒）。file 是「檔案；資料夾」，file box 是收納文件的盒子。film 是「底片」，fire 是「火」，fork 是「叉子」，都不能拿來收卡片。
++ Western = 西方的
++ environment = 環境
++ pen pal = 筆友
++ prefer = 比較喜歡
++ received = 收到
+= 在許多西方國家，人們過去會寄紙本聖誕卡給親朋好友。現在，越來越多人改用電子郵件寄卡片，又快又便宜，對環境也比較好。我的英文老師教我們怎麼做一張：首先選一張圖，也可以上傳自己的畫；接著打一段訊息，像是「聖誕快樂，新年快樂！」；最後輸入對方的電子郵件地址，按下「傳送」。我做了一張給英國的筆友。兩天後，她寄給我一張卡片，附上她家花園下雪的影片。有些人還是比較喜歡紙本卡片，因為可以拿在手上收藏。例如我奶奶，就把收到的每一張卡片都放在臥室裡一個大大的檔案盒裡。
+
+## 感恩節的火雞大餐
+Thanksgiving is one of the most important holidays in the United States. It is celebrated on the fourth Thursday of November. Families travel long distances to eat a big dinner together. The main dish is usually a roast turkey. Cooking a turkey takes many hours, so some families put it in the oven early in the morning. Before cooking, people often take it out of the [[refrigerator|rainbow|reporter|rocket]] to warm up a little. Some cooks rub butter on the skin, while others remove extra [[fat|fan|fog|fox]] to make it healthier. Today, some people even ask a [[voice assistant|voice actor|vacuum cleaner|video game]] how long to cook the turkey. Besides turkey, there are mashed potatoes, corn, and pumpkin pie. Before eating, many families go around the table and each person says one thing they are thankful for. After dinner, some people sit on the [[couch|coach|coast|cough]] and watch football on TV. The next day, many stores have big sales, and people [[rise|ride|rob|roll]] early to go shopping.
+> 1 take it out of the **refrigerator**（從冰箱拿出來）。refrigerator 是「冰箱」，火雞冰在裡面，要先回溫。rainbow 是「彩虹」；reporter 是「記者」；rocket 是「火箭」，放進句中都不合語意。
+> 2 remove extra **fat**（去掉多餘的脂肪）。fat 是「脂肪」，去掉比較健康。fan 是「電扇」，fog 是「霧」，fox 是「狐狸」，都不在火雞身上。
+> 3 ask a **voice assistant**（問語音助理）。voice assistant 是「語音助理」，可以回答烹調時間。voice actor 是「配音員」，vacuum cleaner 是「吸塵器」，video game 是「電玩」，都不會回答問題。
+> 4 sit on the **couch**（坐在沙發上）。couch 是「沙發」。coach 是「教練」，coast 是「海岸」，cough 是「咳嗽」，都不能坐在上面看電視。
+> 5 people **rise** early（人們早起）。rise 也有「起床」的意思。ride 是「騎」，rob 是「搶劫」，roll 是「滾動」，都不能和 early 表示早起去購物。
++ distances = 距離
++ roast = 烤的
++ oven = 烤箱
++ mashed potatoes = 馬鈴薯泥
++ thankful = 感謝的
+= 感恩節是美國最重要的節日之一，在十一月的第四個星期四。家人會長途跋涉，聚在一起吃一頓大餐。主菜通常是烤火雞。烤火雞要花好幾個小時，所以有些家庭一大早就把它放進烤箱。烤之前，人們常把火雞從冰箱拿出來稍微回溫。有些廚師會在皮上抹奶油，也有人會去掉多餘的脂肪讓它更健康。現在有些人甚至會問語音助理火雞要烤多久。除了火雞，還有馬鈴薯泥、玉米和南瓜派。開動前，很多家庭會輪流讓每個人說一件感謝的事。晚餐後，有些人坐在沙發上看電視轉播的美式足球。隔天，很多商店有大拍賣，人們會早起去購物。
+
+## 端午節的龍舟比賽
+The Dragon Boat Festival takes place on the fifth day of the fifth lunar month. It honors Qu Yuan, a poet who lived more than 2,000 years ago. According to the story, when he jumped into a river, local people raced out in boats to [[save|serve|sail|sew]] him. They also threw rice into the water so the fish would not eat his body. Today, people eat zongzi, rice dumplings wrapped in bamboo leaves. Before cooking, the zongzi are tied with string and [[placed|played|prayed|paid]] in a big pot. Then the water must [[boil|melt|burn|freeze]] for at least an hour. The most exciting event is the dragon boat race. Each boat has a drummer at the front who keeps the rhythm. When a team makes an [[error|arrow|area|order]] in timing, the boat slows down. At the finish line, a team member must grab a flag. Fans cheer loudly and [[point|paint|print|plant]] at the boat that wins.
+> 1 raced out in boats to **save** him（划船出去救他）。save 是「拯救」。serve 是「服務」，sail 雖然和船有關，但是「航行」，不能接 him；sew 是「縫」，都不能表示救人。
+> 2 **placed** in a big pot（放進大鍋裡）。place 是「放置」。played 是「玩」，prayed 是「祈禱」，paid 是「付錢」，被動式都不能表示把粽子放進鍋裡。
+> 3 the water must **boil**（水要滾）。boil 是「沸騰」。melt 是「融化」；burn 是「燃燒」；freeze 是「結冰」，放進句中都不合語意。
+> 4 makes an **error** in timing（節奏出錯）。error 是「錯誤」。arrow 是「箭」，area 是「區域」，order 是「順序」，都不能和 in timing 表示划槳不齊。
+> 5 **point** at the boat that wins（指著獲勝的船）。point at 是「指著」。paint 是「畫」，print 是「列印」，plant 是「種植」，都不能和 at 組成「指著」。
++ honors = 紀念
++ poet = 詩人
++ bamboo = 竹子
++ drummer = 鼓手
++ rhythm = 節奏
+= 端午節在農曆五月五日，紀念兩千多年前的詩人屈原。根據故事，他跳進河裡時，當地人划船出去救他，還把米丟進水裡，讓魚不要吃他的身體。現在人們會吃粽子，也就是用竹葉包的米食。烹煮前，粽子用繩子綁好放進大鍋，水至少要滾一個小時。最刺激的活動是龍舟比賽，每艘船的前面都有一位鼓手負責掌握大家划槳的節奏。如果隊伍划槳的節奏出錯，船就會變慢。到了終點，一位隊員必須伸手奪下旗子才算完成比賽。觀眾大聲歡呼，指著獲勝的那艘船。
+
+## 日本新年的初詣
+In Japan, the New Year is the most important holiday of the year. On the first days of January, millions of people visit shrines and temples to pray for good luck. This custom is called hatsumode. At popular shrines, people wait in long lines to pass [[through|among|except|against]] the big red gate, called a torii. When they reach the front, they throw a coin into a box, bow, and clap their hands. Many people buy a small paper fortune. If the fortune is bad, they tie it to a tree and leave it there. On New Year's Eve, temple bells ring 108 times at midnight. Families also send New Year cards, and the post office makes sure they [[arrive|appear|apply|argue]] on January 1. Today, some young people send greetings by [[e-mail|engine|enemy|eagle]] instead. Some families still [[collect|connect|correct|control]] the cards they receive and keep them in a [[file|film|fire|fork]] to look at later. Everyone hopes for a peaceful year.
+> 1 pass **through** the big red gate（穿過紅色的大門）。through 是「穿過」。among 是「在…之中」；except 是「除了」；against 是「反對；倚靠」，放進句中都不合語意。
+> 2 make sure they **arrive** on January 1（確保卡片一月一日送達）。arrive 是「抵達」。appear 是「出現」，卡片寄送要用「送達」，不說出現；apply 是「申請」，argue 是「爭吵」，都不合語意。
+> 3 send greetings by **e-mail**（用電子郵件寄祝福）。by e-mail 是「用電子郵件」。engine 是「引擎」，enemy 是「敵人」，eagle 是「老鷹」，都不是寄送方式。
+> 4 **collect** the cards they receive（收集收到的卡片）。collect 是「收集」。connect 是「連接」，correct 是「改正」，control 是「控制」，都不能接 cards 表示收藏。
+> 5 keep them in a **file**（放在資料夾裡）。file 是「檔案夾」。film 是「底片」，fire 是「火」，fork 是「叉子」，都不能收藏卡片。
++ shrines = 神社
++ temples = 寺廟
++ bow = 鞠躬
++ fortune = 籤
++ peaceful = 平安的
+= 在日本，新年是一年中最重要的節日。一月的頭幾天，數百萬人會到神社和寺廟祈求好運，這個習俗叫做「初詣」。在熱門的神社，人們要排很長的隊才能穿過叫做鳥居的紅色大門。走到前面時，他們會把硬幣丟進箱子，鞠躬、拍手。很多人會買一張小小的紙籤，如果抽到壞籤，就把它綁在樹上留在那裡。除夕夜午夜，寺廟的鐘會敲一百零八下。家人也會寄賀年卡，郵局會確保卡片在一月一日送達。現在有些年輕人改用電子郵件寄祝福，但有些家庭仍會收集收到的卡片，放在資料夾裡以後再看。每個人都希望有平安的一年。
