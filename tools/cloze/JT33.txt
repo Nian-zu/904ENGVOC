@@ -100,9 +100,9 @@ In South Korea, delivery apps like Baemin and Coupang Eats are part of everyday 
 In April 2026, Starship Technologies, a robot company started in Estonia, announced that its robots had completed more than 10 million [[deliveries|blankets|closets|ladders]]. The company has more than 3,000 small, six-wheeled robots working in eight countries, including the UK, Germany, Finland, and the United States. In the US, the robots are especially popular on college campuses, where students use an [[app|alarm|eraser|umbrella]] to order meals and snacks. The robots drive on sidewalks and [[cross|comb|tickle|knit]] more than 125,000 roads every day. Together, they have traveled over 22 million kilometers. They can [[avoid|bake|boil|fry]] people and obstacles by using cameras and sensors. In Europe, they also bring groceries to people's homes. The company says robot [[delivery|faucet|menu|pillow]] is moving from small tests to everyday use. It hopes to bring its robots to even more cities in the future.
 > 1 10 million **deliveries**（一千萬次送貨）。deliveries 是「遞送」。blankets 是「毯子」；closets 是「衣櫥」；ladders 是「梯子」，放進句中都不合語意。
 > 2 use an **app**（使用應用程式）。app 是「應用程式」。alarm 是「鬧鐘；警報」；eraser 是「橡皮擦」；umbrella 是「雨傘」，放進句中都不合語意。
-> 3 **avoid** people and obstacles（避開行人和障礙物）。cross 是「穿越」。comb 是「梳」；tickle 是「搔癢」；knit 是「編織」，放進句中都不合語意。
-> 4 robot **delivery**（機器人送貨）。avoid 是「避免」。bake 是「烘烤」；boil 是「煮沸」；fry 是「油炸」，放進句中都不合語意。
-> 5 **cross** roads（穿越馬路）。delivery 是「外送；遞送」。faucet 是「水龍頭」；menu 是「菜單」；pillow 是「枕頭」，放進句中都不合語意。
+> 3 **cross** roads（穿越馬路）。cross 是「穿越」。comb 是「梳」；tickle 是「搔癢」；knit 是「編織」，放進句中都不合語意。
+> 4 **avoid** people and obstacles（避開行人和障礙物）。avoid 是「避免」。bake 是「烘烤」；boil 是「煮沸」；fry 是「油炸」，放進句中都不合語意。
+> 5 robot **delivery**（機器人送貨）。delivery 是「外送；遞送」。faucet 是「水龍頭」；menu 是「菜單」；pillow 是「枕頭」，放進句中都不合語意。
 + Estonia = 愛沙尼亞
 + campuses = 校園
 + sidewalks = 人行道

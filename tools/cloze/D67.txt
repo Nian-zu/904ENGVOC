@@ -3,8 +3,8 @@ Matsu is a group of small islands with about fourteen thousand people, and almos
 > 1 almost all of its Internet arrives through two cables「幾乎全部的網路都靠兩條電纜送來」。computer、email、message 都不能用 all of its 這樣整體地說。
 > 2 send an email「寄一封電子郵件」。envelope、calendar、chore 都不是「寄」出去的電子東西。
 > 3 a computer was useful but slow「電腦有用但很慢」。calendar、towel、fever 都不會因為網路慢而變慢。
-> 4 check a cellphone and see nothing new「看手機，發現沒有新東西」。calendar、candle、chore 都不是會跳出新訊息的東西。
-> 5 sent a short message instead of a photo「傳一句簡短的訊息，而不是照片」。towel、chore、candle 都不是用網路傳出去的東西。
+> 4 sent a short message instead of a photo「傳一句簡短的訊息，而不是照片」。towel、chore、candle 都不是用網路傳出去的東西。
+> 5 check a cellphone and see nothing new「看手機，發現沒有新東西」。calendar、candle、chore 都不是會跳出新訊息的東西。
 + fibre = 纖維
 + ageing = 老化
 + bandwidth = 頻寬
@@ -44,9 +44,9 @@ On December 10, 2025, Australia became the first country in the world to stop an
 Nobody asks a child for a passport before letting them open an account, so the Australian platforms had to guess ages instead. Some of them point the front camera at your face and let software estimate how old you look. Within days of the ban starting, children were telling reporters that they had drawn facial hair on themselves and got through. Others borrowed an older cousin's details. A system that guesses can be wrong in two directions: it lets some thirteen-year-olds in, and it locks out adults who happen to look young, who then have to prove themselves to a [[computer|calendar|towel|candle]] with a document. Age checking is the hard part of every law of this kind. If you ask for identity cards, you build a list of everybody on the [[Internet|email|message|chore]] with their real names attached, which is exactly what privacy groups fear. If you guess from a face, you get the drawn-on moustache. If you ask parents to confirm, you get the parents who click yes on a [[screen|towel|candle|chore]] without reading. The honest summary is that no [[cellphone|calendar|candle|towel]] can tell how old its owner is. It can only tell what the owner has typed, which is why the first week of the ban produced more [[message|chore|towel|candle]] threads about eyeliner than about safety.
 > 1 prove themselves to a computer「向一台電腦證明自己」。calendar、towel、candle 都不會要求你證明身分。
 > 2 everybody on the Internet with their real names「網路上每個人都掛著真名」。email、message、chore 都不是人「在上面」的空間。
-> 3 no cellphone can tell how old its owner is「沒有手機分辨得出主人幾歲」。calendar、candle、towel 都不會辨認使用者。
-> 4 more message threads about eyeliner「更多關於眼線的訊息討論」。chore、towel、candle 都不會形成討論串。
-> 5 click yes on a screen without reading「在螢幕上沒看內容就按同意」。towel、candle、chore 都不會顯示要你同意的東西。
+> 3 click yes on a screen without reading「在螢幕上沒看內容就按同意」。towel、candle、chore 都不會顯示要你同意的東西。
+> 4 no cellphone can tell how old its owner is「沒有手機分辨得出主人幾歲」。calendar、candle、towel 都不會辨認使用者。
+> 5 more message threads about eyeliner「更多關於眼線的訊息討論」。chore、towel、candle 都不會形成討論串。
 + estimate = 估計
 + facial hair = 臉上的毛髮
 + document = 證件
