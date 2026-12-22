@@ -39,9 +39,9 @@ header.top .today b{color:var(--chalk);font-size:1.15rem;font-variant-numeric:ta
 .wrap{max-width:760px;margin:0 auto}
 main{padding:18px 16px 40px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:18px}
-.panel>*{min-width:0}   /* 不然姓名欄會把整個面板撐得比手機螢幕還寬 */
+.panel{grid-template-columns:minmax(0,1fr)}   /* 不然姓名欄會把整個面板撐得比手機螢幕還寬 */
 #sname,#spin{max-width:100%}
-.field{display:grid;gap:8px}
+.field{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
 .label{font-weight:700;font-size:.95rem}
 .hint{color:var(--muted);font-size:.85rem}
 .seg{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:3px;background:var(--paper);flex-wrap:wrap}
