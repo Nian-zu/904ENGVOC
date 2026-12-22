@@ -3041,7 +3041,7 @@ function playOf_(seat, rows) {
   const at = function (w) { return mine.filter(function (p) { return p.w === w; })[0] || null; };
   const did = pledgeVal_('d5', wk);
   return { streak: s, done: !!days[today],
-    play: { rest: { left: s.left, save: s.save, kept: s.kept.slice(-3) },
+    play: { rest: { cur: s.cur, left: s.left, save: s.save, kept: s.kept.filter(function (d) { return d >= shift_(today, -6); }) },   // 最近一週用券保住的日子
       pledge: { cur: at(W), last: at(prevWeek_(W)), val: { d5: did, d7: did, fix30: pledgeVal_('fix30', wk), new60: pledgeVal_('new60', wk) }, today10: pledgeVal_('d5', wk.filter(function (r) { return r.d === today; })) },
       flame: flameOf_(mine, W),
       asks: asks_().filter(function (a) { return a.seat === seat; }).slice(-5).reverse().map(function (a) { return { w: a.w, s: a.s, st: a.st || '審稿中', note: a.note, d: a.d }; }) } };

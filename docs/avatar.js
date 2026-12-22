@@ -259,6 +259,7 @@
       case 'pegasus': return `<path d="M26 58 Q-2 44 3 16 Q13 30 22 29 Q17 40 30 47 Q20 50 26 58Z M74 58 Q102 44 97 16 Q87 30 78 29 Q83 40 70 47 Q80 50 74 58Z" fill="#fff" stroke="#cfd8ef" stroke-width="1.6"/><path d="M8 26 Q16 36 24 38 M92 26 Q84 36 76 38" stroke="#cfd8ef" stroke-width="1.4" fill="none"/><path d="M44 26 L50 0 L56 26Z" fill="#f7d35c"/><path d="M46 17 L54 13 M45 22 L55 18" stroke="#e8a92c" stroke-width="1.3"/><circle cx="50" cy="60" r="30" fill="#fff" stroke="#e5dfe8" stroke-width="1.5"/><path d="M26 46 Q28 26 50 26 Q70 26 76 40 Q64 32 52 34 Q36 36 26 46Z" fill="#f29dc4"/><path d="M76 40 Q86 52 80 70 Q76 56 70 50Z" fill="#8fc8f2"/><path d="M50 26 Q62 26 72 32 Q60 30 50 31Z" fill="#c9a6f2"/>${eye(39, 58)}${eye(61, 58)}<ellipse cx="50" cy="77" rx="13" ry="8" fill="#f6dce9"/><circle cx="46" cy="77" r="1.5" fill="#b07aa0"/><circle cx="54" cy="77" r="1.5" fill="#b07aa0"/>`;
       case 'kitsune': return `<g fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5">${[-64, -32, 0, 32, 64].map(a => `<ellipse cx="50" cy="26" rx="9" ry="26" transform="rotate(${a} 50 66)"/>`).join('')}</g>${[-64, -32, 0, 32, 64].map(a => `<circle cx="50" cy="4" r="5" fill="#f29d4c" transform="rotate(${a} 50 66)"/>`).join('')}<path d="M20 48 L24 14 L44 34Z M80 48 L76 14 L56 34Z" fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5"/><path d="M25 40 L27 22 L38 34Z M75 40 L73 22 L62 34Z" fill="#f3b7c6"/><path d="M16 50 Q18 86 50 94 Q82 86 84 50 Q70 34 50 34 Q30 34 16 50Z" fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5"/>${eye(38, 60)}${eye(62, 60)}<path d="M46 42 Q50 48 54 42 M32 52 L40 54 M68 52 L60 54" stroke="#e2445f" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="80" rx="4" ry="3" fill="#2b2523"/>`;
       case 'golddragon': return `<path d="M10 54 Q0 30 20 22 Q18 40 30 46Z M90 54 Q100 30 80 22 Q82 40 70 46Z" fill="#e8553b"/><path d="M34 26 L25 3 L44 22Z M66 26 L75 3 L56 22Z" fill="#c98a12"/><ellipse cx="50" cy="58" rx="33" ry="32" fill="#f2c230"/><path d="M40 28 L44 20 L48 28 L52 20 L56 28 L60 20 L62 30Z" fill="#e8553b"/><ellipse cx="50" cy="72" rx="20" ry="14" fill="#fbe7a0"/>${eye(38, 50)}${eye(62, 50)}<circle cx="45" cy="68" r="2" fill="#8a5a10"/><circle cx="55" cy="68" r="2" fill="#8a5a10"/><path d="M32 70 Q14 72 6 90 M68 70 Q86 72 94 90" stroke="#c98a12" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="50" cy="94" r="6" fill="#bfe7ff" stroke="#7fb8e6" stroke-width="1.5"/>`;
+      case 'bst904': case 'bst915': case 'bst916': return `<g transform="translate(-10 -16) scale(.6)">${BST(id.slice(3), 2)}</g>`;   // 班級聖獸的小分身
       default: return '';
     }
   }
@@ -342,7 +343,7 @@
   const PETC = {cat: '#f2a93b', dog: '#c8915a', rabbit: '#f3b7c6', panda: '#2b2523', fox: '#e8742c', owl: '#a0764e', dragon: '#d93b3b', penguin: '#2f3a8f',
     unicorn: '#c9a6f2', phoenix: '#e2445f', whale: '#3b78c4', turtle: '#3fa66b', chihuahua: '#e0b27a', corgi: '#e8913a', slime: '#6fd38f', ghost: '#9aa4ae',
     wingdragon: '#7c5cc4', pegasus: '#8fc8f2', kitsune: '#f29d4c', golddragon: '#f2c230', scholarowl: '#a0764e', galaxydragon: '#2f3a8f',
-    crownslime: '#6fd38f', golem: '#8d959c', shadowcat: '#7b4fc8', icedragon: '#7fc8f2', imp: '#e8553b'};
+    crownslime: '#6fd38f', golem: '#8d959c', shadowcat: '#7b4fc8', icedragon: '#7fc8f2', imp: '#e8553b', bst904: '#4a8ad4', bst915: '#57b07a', bst916: '#e8603f'};
   function egg(id, cracked) {
     const c = PETC[id] || '#f29d4c';
     return `<ellipse cx="50" cy="58" rx="30" ry="38" fill="#fffaf0" stroke="#d9cbb0" stroke-width="2.5"/>` +
@@ -368,6 +369,138 @@
       default: return '';
     }
   }
+  // ---------- 班級聖獸：904 蒼龍、915 翠鹿、916 焰鳳。st 0 蛋、1 破殼、2 幼獸、3 成獸、4 聖獸、5 神獸，畫在 200×200 的格子裡
+  const BST = (function () {
+    const C = {
+      '904': {m: '#4a8ad4', d: '#2a5a9e', l: '#a9cff5', b: '#eaf4ff', a: '#f2c230', ad: '#b98a12', s: '#8fc1f0', g: '#dcecff'},
+      '915': {m: '#57b07a', d: '#2f7a4c', l: '#b4e2c1', b: '#f6fbef', a: '#b9814a', ad: '#8a5a2c', s: '#8fd1a6', g: '#def5e4'},
+      '916': {m: '#e8603f', d: '#a93a24', l: '#f9b27c', b: '#ffedc9', a: '#f2c230', ad: '#c98a12', s: '#f58f5c', g: '#ffe6d6'}
+    };
+    const eye = (x, y, r) => `<ellipse cx="${x}" cy="${y}" rx="${r * .86}" ry="${r}" fill="#2b2523"/><circle cx="${x + r * .28}" cy="${y - r * .36}" r="${r * .34}" fill="#fff"/><circle cx="${x - r * .24}" cy="${y + r * .38}" r="${r * .17}" fill="#fff" opacity=".8"/>`;
+    const blush = (x, y, r) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * .6}" fill="#f39bb0" opacity=".55"/>`;
+    const star = (x, y, k, c) => `<path transform="translate(${x} ${y}) scale(${k})" d="M0 -10 L2.4 -2.4 L10 0 L2.4 2.4 L0 10 L-2.4 2.4 L-10 0 L-2.4 -2.4Z" fill="${c || '#f7d35c'}"/>`;
+    const shadow = (w) => `<ellipse cx="100" cy="188" rx="${w}" ry="7" fill="#000" opacity=".1"/>`;
+    const flame = (x, y, k, c1, c2) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M0 14 C-12 12 -13 0 -6 -8 C-5 -2 -2 -2 -2 -6 C-2 -13 2 -18 6 -22 C5 -14 13 -8 12 2 C11 10 6 14 0 14Z" fill="${c1}"/><path d="M1 13 C-5 12 -6 5 -2 0 C0 3 2 1 3 -4 C8 1 8 11 1 13Z" fill="${c2}"/></g>`;
+    const cloud = (x, y, k, c) => `<path transform="translate(${x} ${y}) scale(${k})" d="M-24 8 Q-32 8 -32 0 Q-32 -8 -23 -8 Q-20 -18 -9 -16 Q-2 -24 8 -17 Q18 -20 20 -9 Q31 -9 31 0 Q31 8 22 8Z" fill="${c}"/>`;
+    const leaf = (x, y, r, k, c) => `<path transform="translate(${x} ${y}) rotate(${r}) scale(${k})" d="M0 0 Q-7 -8 0 -18 Q7 -8 0 0Z M0 -2 L0 -14" fill="${c}" stroke="rgba(0,0,0,.12)" stroke-width="1"/>`;
+    const flower = (x, y, k, c) => `<g transform="translate(${x} ${y}) scale(${k})">${[0, 72, 144, 216, 288].map(a => `<circle cx="0" cy="-5" r="4.4" fill="${c}" transform="rotate(${a})"/>`).join('')}<circle r="3.2" fill="#f7d35c"/></g>`;
+    // 背後的光：聖獸是一圈柔光，神獸是金色日輪
+    function aura(st, c) {
+      if (st < 4) return '';
+      if (st === 4) return `<circle cx="100" cy="92" r="84" fill="${c.g}"/><circle cx="100" cy="92" r="66" fill="#fff" opacity=".5"/>`;
+      return `<g>${Array.from({length: 16}, (_, i) => `<path d="M100 4 L105 22 L95 22Z" fill="#f7d35c" transform="rotate(${i * 22.5} 100 92)"/>`).join('')}<circle cx="100" cy="92" r="72" fill="#fff3c4"/><circle cx="100" cy="92" r="72" fill="none" stroke="#f2c230" stroke-width="4"/><circle cx="100" cy="92" r="60" fill="none" stroke="#f7d35c" stroke-width="1.6" stroke-dasharray="3 6"/></g>`;
+    }
+    const spark = (st, c) => st < 4 ? '' : (st === 5 ? [[22, 40, 1.1], [178, 46, 1], [30, 150, .8], [172, 148, .9], [100, 10, .9]] : [[26, 48, .9], [174, 54, .8], [168, 146, .7]]).map(([x, y, k]) => star(x, y, k, st === 5 ? '#f2b705' : c.s)).join('');
+
+    // ---------- 蛋：花紋跟班級有關
+    function mark(cls, c) {
+      if (cls === '904') return `<path d="M58 118 q10 -12 20 0 q10 -12 20 0 q10 -12 20 0 q10 -12 20 0" fill="none" stroke="${c.m}" stroke-width="6" stroke-linecap="round"/><path d="M66 140 q9 -11 18 0 q9 -11 18 0 q9 -11 18 0" fill="none" stroke="${c.l}" stroke-width="6" stroke-linecap="round"/>${star(82, 84, 1, c.a)}${star(122, 92, .8, c.a)}`;
+      if (cls === '915') return leaf(78, 112, -30, 1.5, c.m) + leaf(96, 104, 10, 1.4, c.s) + leaf(124, 128, 40, 1.5, c.m) + leaf(86, 152, -60, 1.2, c.s) + flower(120, 86, 1.3, '#f7a6c8') + flower(74, 136, 1, '#f7a6c8');
+      return flame(82, 106, 1.1, c.m, c.a) + flame(122, 122, 1.3, c.m, c.a) + flame(88, 148, .8, c.s, c.a) + flame(108, 78, .7, c.s, c.a);
+    }
+    function egg(cls, c) {
+      return shadow(50) + `<path d="M46 176 Q100 196 154 176 L146 188 Q100 200 54 188Z" fill="${c.ad}" opacity=".55"/>` +
+        `<path d="M100 40 C134 40 152 88 152 124 C152 160 130 182 100 182 C70 182 48 160 48 124 C48 88 66 40 100 40Z" fill="${c.b}" stroke="${c.s}" stroke-width="4"/>` + mark(cls, c) +
+        `<ellipse cx="74" cy="78" rx="9" ry="19" fill="#fff" opacity=".75" transform="rotate(18 74 78)"/>` +
+        `<path d="M40 178 q14 -14 30 -4 q14 -12 30 0 q16 -12 30 0 q18 -10 30 4 q-12 14 -60 14 q-48 0 -60 -14Z" fill="#c9a06a"/><path d="M48 182 l18 -8 M80 186 l14 -10 M112 186 l16 -10 M140 184 l12 -8" stroke="#8a6d4a" stroke-width="3" stroke-linecap="round"/>`;
+    }
+
+    // ---------- 蒼龍
+    function dragonHead(c, x, y, k, st) {   // 正面的頭，原點在臉中央
+      const horn = st >= 3 ? `<path d="M-20 -30 C-30 -48 -26 -62 -40 -74 C-22 -70 -16 -58 -14 -48 C-10 -54 -10 -60 -14 -66 C-4 -58 -6 -42 -8 -32Z M20 -30 C30 -48 26 -62 40 -74 C22 -70 16 -58 14 -48 C10 -54 10 -60 14 -66 C4 -58 6 -42 8 -32Z" fill="${c.a}" stroke="${c.ad}" stroke-width="1.6"/>`
+        : `<path d="M-20 -32 Q-26 -48 -18 -56 Q-10 -48 -8 -34Z M20 -32 Q26 -48 18 -56 Q10 -48 8 -34Z" fill="${c.a}" stroke="${c.ad}" stroke-width="1.4"/>`;
+      const ear = `<path d="M-38 -10 Q-62 -28 -64 -4 Q-54 -2 -56 10 Q-46 6 -38 10Z M38 -10 Q62 -28 64 -4 Q54 -2 56 10 Q46 6 38 10Z" fill="${c.d}"/>`;
+      const mane = st >= 3 ? `<path d="M-40 6 Q-60 18 -54 34 Q-46 28 -42 34 Q-44 44 -34 46 Q-34 36 -26 34Z M40 6 Q60 18 54 34 Q46 28 42 34 Q44 44 34 46 Q34 36 26 34Z" fill="${c.l}"/>` : '';
+      const wh = `<path d="M-22 18 Q-48 14 -62 ${st >= 3 ? 32 : 26} M22 18 Q48 14 62 ${st >= 3 ? 32 : 26}" stroke="${c.a}" stroke-width="${st >= 3 ? 3.4 : 2.8}" fill="none" stroke-linecap="round"/>`;
+      return `<g transform="translate(${x} ${y}) scale(${k})">${ear}${mane}${horn}<path d="M0 -40 C28 -40 44 -22 44 0 C44 24 26 38 0 38 C-26 38 -44 24 -44 0 C-44 -22 -28 -40 0 -40Z" fill="${c.m}"/>` +
+        `<path d="M-10 -40 L-4 -52 L0 -41 L5 -54 L11 -40Z" fill="${c.l}"/><ellipse cx="0" cy="18" rx="27" ry="17" fill="${c.b}"/><circle cx="-8" cy="11" r="2.4" fill="${c.d}"/><circle cx="8" cy="11" r="2.4" fill="${c.d}"/><path d="M-12 23 Q0 32 12 23" stroke="#2b2523" stroke-width="2.6" fill="none" stroke-linecap="round"/>` +
+        eye(-20, -6, 8.4) + eye(20, -6, 8.4) + blush(-32, 10, 6) + blush(32, 10, 6) + wh + (st >= 4 ? `<path d="M0 -30 L5 -22 L0 -14 L-5 -22Z" fill="${st === 5 ? '#f2b705' : c.a}"/>` : '') + '</g>';
+    }
+    function dragon(c, st) {
+      if (st === 2) return shadow(46) + `<path d="M128 160 Q168 168 164 132 Q160 120 150 124 Q154 144 126 142Z" fill="${c.m}"/><path d="M164 134 Q178 122 168 108 Q164 118 154 116 Q148 126 164 134Z" fill="${c.l}"/>` +
+        `<ellipse cx="100" cy="152" rx="36" ry="34" fill="${c.m}"/><ellipse cx="100" cy="158" rx="23" ry="26" fill="${c.b}"/><path d="M80 150 h40 M79 162 h42 M83 174 h34" stroke="${c.s}" stroke-width="2.4" stroke-linecap="round"/>` +
+        `<ellipse cx="74" cy="182" rx="15" ry="8" fill="${c.d}"/><ellipse cx="126" cy="182" rx="15" ry="8" fill="${c.d}"/><ellipse cx="66" cy="144" rx="8" ry="14" fill="${c.d}" transform="rotate(28 66 144)"/><ellipse cx="134" cy="144" rx="8" ry="14" fill="${c.d}" transform="rotate(-28 134 144)"/>` + dragonHead(c, 100, 92, 1.12, 2);
+      // 成獸以上：盤成一圈的身體
+      const gold = st === 5, body = 'M150 172 C186 166 184 120 146 122 C108 124 60 120 46 142 C34 164 66 180 104 176';
+      const spikes = [[168, 124], [146, 110], [120, 110], [92, 112], [64, 118], [38, 136]].map(([x, y], i) => `<path d="M${x - 8} ${y + 7} L${x - 2} ${y - 11} L${x + 8} ${y + 5}Z" fill="${gold ? '#f2c230' : c.l}"/>`).join('');
+      return shadow(74) + (st >= 4 ? cloud(38, 178, 1, '#fff') + cloud(164, 182, .95, '#fff') : '') + spikes +
+        `<path d="${body}" fill="none" stroke="${c.d}" stroke-width="42" stroke-linecap="round"/><path d="${body}" fill="none" stroke="${c.m}" stroke-width="35" stroke-linecap="round"/><path d="${body}" fill="none" stroke="${c.b}" stroke-width="13" stroke-linecap="round" stroke-dasharray="1 15" opacity=".95"/>` +
+        `<path d="M96 176 Q78 196 60 184 Q70 182 72 174 Q60 176 56 164 Q76 162 96 170Z" fill="${gold ? '#f2c230' : c.l}"/>` +
+        `<path d="M84 134 Q80 108 100 96 Q122 108 118 136 Q102 150 84 134Z" fill="${c.m}"/><path d="M92 138 Q90 118 100 108 Q112 118 110 140 Q100 146 92 138Z" fill="${c.b}"/>` +
+        (st >= 4 ? `<circle cx="158" cy="150" r="17" fill="${gold ? '#ffe680' : '#fff'}" stroke="${gold ? '#f2b705' : c.s}" stroke-width="3"/><circle cx="152" cy="144" r="5" fill="#fff"/><path d="M142 164 q-6 -10 2 -14 M174 164 q6 -10 -2 -14 M158 170 q0 -8 0 -4" stroke="${c.d}" stroke-width="5" fill="none" stroke-linecap="round"/>` : '') +
+        dragonHead(c, 100, 78, st >= 4 ? 1.08 : 1, st);
+    }
+
+    // ---------- 翠鹿
+    function antler(c, st) {   // 左邊一支，右邊鏡像
+      const col = st === 5 ? '#f2c230' : c.a, w = st >= 4 ? 6.4 : 5.4;
+      const p = st === 2 ? 'M-15 -36 Q-18 -48 -24 -52 M-18 -45 Q-12 -50 -12 -56' : st === 3 ? 'M-15 -34 C-18 -54 -38 -56 -40 -78 M-22 -48 C-14 -56 -16 -66 -20 -74 M-33 -60 C-44 -60 -50 -64 -54 -72'
+        : 'M-15 -34 C-18 -56 -42 -58 -46 -86 M-22 -50 C-12 -60 -16 -74 -22 -84 M-36 -63 C-50 -62 -58 -68 -62 -80 M-44 -76 C-54 -80 -58 -88 -58 -96 M-18 -66 C-10 -70 -6 -78 -8 -86';
+      const one = `<path d="${p}" stroke="${col}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+      const deco = st === 2 ? '' : st === 3 ? leaf(-40, -76, -20, .9, c.m) + leaf(-54, -70, -60, .8, c.s) + leaf(-20, -72, 10, .8, c.s)
+        : flower(-46, -88, 1.15, st === 5 ? '#fff' : '#f7a6c8') + flower(-62, -82, .95, '#f7a6c8') + flower(-22, -86, 1, st === 5 ? '#fff' : '#f7a6c8') + leaf(-54, -74, -70, .9, c.s) + leaf(-30, -56, -30, .9, c.m) + leaf(-10, -84, 20, .8, c.s);
+      return one + deco + `<g transform="scale(-1 1)">${one}${deco}</g>`;
+    }
+    function deerHead(c, x, y, k, st) {
+      return `<g transform="translate(${x} ${y}) scale(${k})">${antler(c, st)}<path d="M-34 -18 Q-66 -34 -70 -10 Q-56 6 -34 -4Z M34 -18 Q66 -34 70 -10 Q56 6 34 -4Z" fill="${c.m}"/><path d="M-40 -14 Q-58 -22 -62 -10 Q-52 -2 -40 -7Z M40 -14 Q58 -22 62 -10 Q52 -2 40 -7Z" fill="#f7c9d4"/>` +
+        `<path d="M0 -40 C26 -40 40 -24 38 -4 C36 14 26 22 22 30 C16 42 -16 42 -22 30 C-26 22 -36 14 -38 -4 C-40 -24 -26 -40 0 -40Z" fill="${c.m}"/><path d="M0 -38 C10 -26 8 -8 14 8 C24 16 22 38 0 39 C-22 38 -24 16 -14 8 C-8 -8 -10 -26 0 -38Z" fill="${c.b}"/>` +
+        `<ellipse cx="0" cy="20" rx="8" ry="5.6" fill="#5a3a2a"/><ellipse cx="-2.4" cy="18.4" rx="2.4" ry="1.4" fill="#fff" opacity=".7"/><path d="M0 26 L0 30 Q-6 35 -11 31 M0 30 Q6 35 11 31" stroke="#5a3a2a" stroke-width="2.2" fill="none" stroke-linecap="round"/>` +
+        eye(-22, -4, 8) + eye(22, -4, 8) + blush(-28, 12, 6) + blush(28, 12, 6) + (st >= 4 ? leaf(0, -20, 0, .95, st === 5 ? '#f2b705' : c.d) : `<circle cx="-6" cy="-28" r="2.4" fill="#fff" opacity=".9"/><circle cx="7" cy="-26" r="2" fill="#fff" opacity=".9"/>`) + '</g>';
+    }
+    function deer(c, st) {
+      const spots = a => a.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity=".85"/>`).join('');
+      if (st === 2) return shadow(48) + `<ellipse cx="136" cy="150" rx="8" ry="11" fill="${c.b}" transform="rotate(30 136 150)"/><path d="M62 178 Q56 128 100 126 Q144 128 138 178 Q100 192 62 178Z" fill="${c.m}"/><path d="M84 182 Q82 146 100 142 Q118 146 116 182Z" fill="${c.b}"/>` +
+        `<ellipse cx="76" cy="182" rx="15" ry="7.6" fill="${c.d}"/><ellipse cx="124" cy="182" rx="15" ry="7.6" fill="${c.d}"/>` + spots([[70, 150, 4], [76, 164, 3], [130, 152, 4], [124, 166, 3], [68, 164, 2.4]]) + deerHead(c, 100, 98, 1.14, 2);
+      const gold = st === 5;
+      return shadow(66) + (st >= 4 ? [[34, 184], [52, 190], [150, 190], [168, 184]].map(([x, y], i) => leaf(x, y, (i - 1.5) * 24, 1.3, c.s)).join('') + flower(42, 186, 1.2, '#f7a6c8') + flower(160, 187, 1.1, '#f7a6c8') : '') +
+        `<path d="M146 146 Q166 136 168 154 Q160 166 146 162Z" fill="${c.b}"/><path d="M50 180 Q38 118 100 112 Q162 118 150 180 Q100 194 50 180Z" fill="${c.m}"/><path d="M50 180 Q44 156 58 140 Q66 168 78 184Z M150 180 Q156 156 142 140 Q134 168 122 184Z" fill="${c.d}" opacity=".55"/>` +
+        `<path d="M74 122 Q100 108 126 122 Q132 146 118 156 Q112 150 108 160 Q100 152 92 160 Q88 150 82 156 Q68 146 74 122Z" fill="${c.b}"/>` + (st >= 4 ? `<path d="M76 128 Q100 146 124 128" stroke="${gold ? '#f2b705' : c.d}" stroke-width="4" fill="none" stroke-linecap="round"/>${flower(100, 139, 1.3, gold ? '#fff' : '#f7a6c8')}` : '') +
+        `<rect x="78" y="154" width="17" height="32" rx="8" fill="${c.m}"/><rect x="105" y="154" width="17" height="32" rx="8" fill="${c.m}"/><path d="M78 180 h17 v2 q0 6 -8 6 q-9 0 -9 -6Z M105 180 h17 v2 q0 6 -9 6 q-8 0 -8 -6Z" fill="${c.d}"/>` +
+        spots([[60, 146, 4], [66, 160, 3.4], [58, 168, 3], [140, 146, 4], [134, 160, 3.4], [142, 168, 3]]) + deerHead(c, 100, st >= 4 ? 94 : 90, st >= 4 ? .92 : .96, st);
+    }
+
+    // ---------- 焰鳳
+    function crest(c, st) {
+      const f = (r, h, col) => `<path d="M0 0 Q${-h * .22} ${-h * .55} 0 ${-h} Q${h * .22} ${-h * .55} 0 0Z" fill="${col}" transform="rotate(${r})"/>`;
+      return `<g transform="translate(0 -30)">${st === 2 ? f(-24, 20, c.a) + f(0, 26, c.s) + f(24, 20, c.a) : f(-46, 30, c.a) + f(46, 30, c.a) + f(-24, st >= 4 ? 46 : 38, c.s) + f(24, st >= 4 ? 46 : 38, c.s) + f(0, st >= 4 ? 56 : 46, st === 5 ? '#f2b705' : c.a)}</g>`;
+    }
+    function birdHead(c, x, y, k, st) {
+      return `<g transform="translate(${x} ${y}) scale(${k})">${crest(c, st)}<circle r="36" fill="${c.m}"/><path d="M-30 6 Q-26 -14 -8 -8 Q0 -4 8 -8 Q26 -14 30 6 Q26 30 0 33 Q-26 30 -30 6Z" fill="${c.b}"/>${eye(-15, 2, 7.6)}${eye(15, 2, 7.6)}` +
+        `<path d="M-8 11 Q0 6 8 11 Q5 22 0 24 Q-5 22 -8 11Z" fill="${c.a}" stroke="${c.ad}" stroke-width="1.4"/><path d="M-6 14 Q0 17 6 14" stroke="${c.ad}" stroke-width="1.4" fill="none"/>${blush(-24, 14, 5.4)}${blush(24, 14, 5.4)}` + (st >= 4 ? flame(0, -17, .5, st === 5 ? '#f2b705' : c.d, c.a) : '') + '</g>';
+    }
+    function wing(c, st) {   // 右翼，左邊鏡像；原點在肩膀
+      if (st === 2) return `<path d="M0 -8 Q24 -22 34 -4 Q26 -2 30 8 Q20 8 20 18 Q6 18 -4 10Z" fill="${c.s}"/><path d="M2 -2 Q16 -10 22 0 Q14 2 14 10 Q6 10 0 6Z" fill="${c.a}"/>`;
+      const L = st >= 4 ? 1 : .86;
+      return `<g transform="scale(${L})"><path d="M-6 0 C14 -44 44 -58 78 -66 C70 -54 74 -48 82 -46 C68 -40 68 -34 76 -28 C62 -26 60 -20 66 -12 C52 -12 48 -6 50 4 C38 0 32 6 32 16 C18 16 4 20 -8 14Z" fill="${c.d}"/><path d="M-4 2 C14 -34 38 -46 62 -52 C56 -42 58 -38 64 -34 C54 -30 52 -26 56 -20 C46 -18 42 -14 44 -6 C34 -8 28 -2 28 8 C16 8 6 14 -4 12Z" fill="${c.s}"/><path d="M-2 4 C10 -18 26 -28 42 -34 C36 -24 38 -20 40 -16 C30 -14 26 -8 26 -2 C16 -2 8 4 0 10Z" fill="${c.a}"/></g>`;
+    }
+    const tailF = (r, h, c, st) => `<g transform="translate(${100 - r * .14} 154) rotate(${r})"><path d="M-5 0 Q-15 ${h * .6} 0 ${h} Q15 ${h * .6} 5 0Z" fill="${c.d}"/><path d="M-2.6 0 Q-9 ${h * .55} 0 ${h * .9} Q9 ${h * .55} 2.6 0Z" fill="${c.s}"/><circle cx="0" cy="${h * .7}" r="5.6" fill="${st === 5 ? '#fff3c4' : c.a}"/><circle cx="0" cy="${h * .7}" r="2.6" fill="${c.d}"/></g>`;
+    function phoenix(c, st) {
+      if (st === 2) return shadow(42) + `<path d="M84 176 l-8 10 M84 176 l0 11 M84 176 l8 9 M116 176 l-8 9 M116 176 l0 11 M116 176 l8 10" stroke="${c.ad}" stroke-width="4" stroke-linecap="round"/><g transform="translate(66 142) scale(-1 1)">${wing(c, 2)}</g><g transform="translate(134 142)">${wing(c, 2)}</g><path d="M100 178 q-10 12 -4 16 q4 -4 4 -4 q0 0 4 4 q6 -4 -4 -16Z" fill="${c.a}"/>` +
+        `<ellipse cx="100" cy="144" rx="38" ry="36" fill="${c.m}"/><path d="M72 150 Q100 122 128 150 Q124 178 100 179 Q76 178 72 150Z" fill="${c.b}"/><path d="M84 152 q5 6 10 0 M106 152 q5 6 10 0 M95 163 q5 6 10 0" stroke="${c.l}" stroke-width="2.6" fill="none" stroke-linecap="round"/>` + birdHead(c, 100, 92, 1.22, 2);
+      const tail = st === 3 ? [[-58, 52], [58, 52], [-32, 38], [32, 38]] : [[-88, 74], [88, 74], [-66, 66], [66, 66], [-40, 46], [40, 46]];
+      return shadow(st >= 4 ? 70 : 56) + (st >= 4 ? [[30, 172, .9], [170, 172, .9], [46, 186, .6], [154, 186, .6]].map(([x, y, k]) => flame(x, y, k, c.m, c.a)).join('') : '') +
+        `<g transform="translate(74 118) scale(-1 1)">${wing(c, st)}</g><g transform="translate(126 118)">${wing(c, st)}</g>` + tail.map(([a, h]) => tailF(a, h, c, st)).join('') +
+        `<path d="M88 170 l-7 14 M88 170 l1 16 M88 170 l8 13 M112 170 l-8 13 M112 170 l-1 16 M112 170 l7 14" stroke="${c.ad}" stroke-width="4" stroke-linecap="round"/><path d="M100 92 C128 92 140 118 136 142 C132 164 116 174 100 174 C84 174 68 164 64 142 C60 118 72 92 100 92Z" fill="${c.m}"/><path d="M100 106 C118 108 124 126 122 142 C120 158 110 166 100 166 C90 166 80 158 78 142 C76 126 82 108 100 106Z" fill="${c.b}"/>` +
+        `<path d="M86 128 q5 6 9 0 q5 6 10 0 q5 6 9 0 M88 141 q4 6 8 0 q4 6 8 0 q4 6 8 0 M93 154 q3 5 7 0 q4 5 7 0" stroke="${c.l}" stroke-width="2.6" fill="none" stroke-linecap="round"/>` + birdHead(c, 100, st >= 4 ? 80 : 76, st >= 4 ? .96 : 1, st);
+    }
+    const FORM = {'904': dragon, '915': deer, '916': phoenix}, HEAD = {'904': dragonHead, '915': deerHead, '916': birdHead};
+    // 破殼：蛋的下半＋探出來的頭＋頂在頭上的蛋殼
+    function hatch(cls, c) {
+      const zig = 'M50 128 L62 116 L74 130 L87 114 L100 130 L113 114 L126 130 L138 116 L150 128';
+      return shadow(50) + HEAD[cls](c, 100, 104, cls === '916' ? 1.06 : 1, 2) +
+        `<path d="${zig} C152 162 130 184 100 184 C70 184 48 162 50 128Z" fill="${c.b}" stroke="${c.s}" stroke-width="4" stroke-linejoin="round"/>` + (cls === '904' ? `<path d="M64 150 q9 -11 18 0 q9 -11 18 0 q9 -11 18 0 q9 -11 18 0" fill="none" stroke="${c.m}" stroke-width="5" stroke-linecap="round"/>` : cls === '915' ? leaf(78, 162, -30, 1.2, c.m) + leaf(122, 160, 30, 1.2, c.s) + flower(100, 158, 1.1, '#f7a6c8') : flame(80, 156, .8, c.m, c.a) + flame(120, 156, .8, c.m, c.a)) +
+        `<path d="M40 180 q14 -12 30 -2 q14 -10 30 0 q16 -10 30 0 q18 -10 30 2 q-12 13 -60 13 q-48 0 -60 -13Z" fill="#c9a06a"/><path d="M50 184 l16 -7 M82 188 l12 -9 M112 188 l14 -9 M140 185 l10 -7" stroke="#8a6d4a" stroke-width="3" stroke-linecap="round"/>` +
+        `<path transform="translate(0 ${cls === '916' ? 5 : 0})" d="M78 64 L84 72 L92 64 L100 73 L108 64 L116 72 L122 64 C120 46 112 38 100 38 C88 38 80 46 78 64Z" fill="${c.b}" stroke="${c.s}" stroke-width="3" stroke-linejoin="round"/>`;
+    }
+    function draw(cls, st) {
+      const c = C[cls]; if (!c) return '';
+      if (st <= 0) return egg(cls, c);
+      if (st === 1) return hatch(cls, c);
+      return aura(st, c) + FORM[cls](c, Math.min(5, st)) + spark(st, c);
+    }
+    return draw;
+  })();
+  AV.beast = (cls, st, size, label) => `<svg class="beast" viewBox="-10 -18 220 218" width="${size}" height="${size}" role="img" aria-label="${label || '班級聖獸'}">${BST(String(cls), +st || 0)}</svg>`;
   // 只畫一個部件的小縮圖（造型編輯器用）
   AV.thumb = function (cfg, key, itemId, size) {
     const c = Object.assign({}, cfg, {[key]: itemId});

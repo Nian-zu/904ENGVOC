@@ -370,7 +370,8 @@ svg.avatar{border-radius:50%;display:block;flex:none}
 .mybox b b,.mybox div b{color:var(--chalk)}
 .mybox small{color:var(--muted)}
 tr.gap td{text-align:center;color:var(--muted);padding:0}
-@media (max-width:520px){#boardBody .tcol{display:none}#boardBody .nmav span{white-space:nowrap}}
+@media (max-width:520px){#boardBody .tcol{display:none}#boardBody .nmav span{white-space:nowrap}#boardBody th,#boardBody td{padding-left:4px;padding-right:4px}}
+#boardBody{overflow-x:auto}   /* 名字長、徽章多的時候，表格自己捲，不要把整頁撐寬 */
 .gfbody{padding:10px 16px 16px;overflow-y:auto;display:grid;gap:8px}
 .gflab{font-weight:800;font-size:.9rem;margin-top:4px}
 .gfbody select{font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--paper)}
@@ -426,6 +427,62 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
 .actions .quitbtn{margin-right:auto;font-size:.85rem;padding:6px 12px;opacity:.75}
 .actions .quitbtn.armed{opacity:1;background:#fdeaea;border-color:#e2445f;color:#c8333f;font-weight:800}
 #qProg.hurry{color:#c8333f;font-weight:800}
+/* 押自己做到的火焰外框：.fl 包在頭像外面，顏色看押多少（s100–s500）或七天全勤（d7） */
+.fl{--w:-4px;position:relative;display:inline-block;border-radius:50%;line-height:0;isolation:isolate;flex:none}
+.fl::before{content:'';position:absolute;inset:var(--w);border-radius:50%;z-index:-1;background:conic-gradient(var(--f1),var(--f2),var(--f3),var(--f2),var(--f1),var(--f3),var(--f2),var(--f1));box-shadow:0 0 9px var(--f2)}
+.fl.s100{--f1:#fbe08a;--f2:#f29d4c;--f3:#e8742c}.fl.s200{--f1:#ffc2b0;--f2:#ef4f5f;--f3:#b3203c}.fl.s300{--f1:#c9ecff;--f2:#3b9be8;--f3:#2f5fd0}
+.fl.s500{--f1:#ffe27a;--f2:#a565ea;--f3:#5b2fb8}.fl.d7{--f1:#fffbe0;--f2:#2fd39a;--f3:#1f8fd6}
+.fl i{position:absolute;right:-7px;bottom:-5px;min-width:17px;height:17px;border-radius:99px;background:var(--f3);color:#fff;font:900 .64rem/17px var(--font-body);text-align:center;padding:0 3px;box-shadow:0 0 0 1.5px #fff}
+.fl.big{--w:-8px}.fl.big::after{content:'🔥';position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:1.15rem;line-height:1}
+@media (prefers-reduced-motion: no-preference){.fl::before{animation:flspin 5s linear infinite}.fl.big::after{animation:flick 1.4s ease-in-out infinite}}
+@keyframes flspin{to{transform:rotate(360deg)}}
+@keyframes flick{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.14) rotate(4deg)}}
+/* 押自己 */
+.plcard{border-color:#e8742c}
+.plcard .plrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.plcard .plrow>div:first-child{flex:1 1 220px;min-width:0;line-height:1.55}
+.plcard .qbar{margin:6px 0 2px}.plcard .qbar i{background:linear-gradient(90deg,#f2c94c,#e8742c)}
+.plgoals{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.plgoals button,.plstakes button{font:inherit;text-align:left;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:10px 12px;cursor:pointer;min-height:44px}
+.plgoals button b{display:block}.plgoals button small{color:var(--muted);line-height:1.4;display:block}
+.plgoals button[aria-checked="true"],.plstakes button[aria-checked="true"]{border-color:#e8742c;box-shadow:inset 0 0 0 1px #e8742c}
+.plgoals button:disabled,.plstakes button:disabled{opacity:.5;cursor:not-allowed}
+.plstakes{display:flex;flex-wrap:wrap;gap:8px}.plstakes button{display:flex;align-items:center;gap:8px;font-weight:700}
+.plstakes .dot{width:16px;height:16px;border-radius:50%;background:conic-gradient(var(--f1),var(--f2),var(--f3),var(--f1))}
+#plPrev{padding:14px 10px 6px}#plPrev svg.avatar{width:64px;height:64px}
+/* 休息券 */
+.restline{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px}
+.savebox{margin-top:8px;padding:10px 12px;border-radius:12px;background:#fdeae6;border:1px solid #f0b3a4;color:#1c2321;line-height:1.6}
+.minibtn{font:inherit;font-size:.88rem;font-weight:700;border:1px solid #c9a227;border-radius:99px;background:#fff3c4;color:#5a4300;padding:5px 14px;min-height:36px;cursor:pointer}
+.minibtn:disabled{opacity:.5;cursor:not-allowed}
+/* 班級聖獸 */
+#quiz:not(.hidden)~#beastBox{display:none}
+.bstmain{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 18px;align-items:center}
+.bstmain .pic{text-align:center;position:relative}.bstmain .pic svg{width:100%;max-width:200px;height:auto}
+.bstmain h2{margin:0 0 4px}.bstbar{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin:8px 0 4px}
+.bstbar i{display:block;height:100%;border-radius:7px;transition:width .8s}
+.bstbar i.c904{background:linear-gradient(90deg,#8fc1f0,#3b6fd1)}.bstbar i.c915{background:linear-gradient(90deg,#a9dfba,#3fa66b)}.bstbar i.c916{background:linear-gradient(90deg,#f7b07c,#e2445f)}
+.bstfeed{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.bsttop{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.92rem}
+.bstmini{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;border-top:1px dashed var(--line);padding-top:12px}
+.bstmini>div{display:flex;gap:8px;align-items:center;font-size:.9rem;min-width:0}.bstmini svg{width:58px;height:58px;flex:none}.bstmini .bstbar{height:8px;margin:4px 0 2px}.bstmini span{flex:1;min-width:0}
+.bsteat{position:absolute;left:50%;top:18%;font-weight:900;color:#c98a12;pointer-events:none;transform:translateX(-50%)}
+@media (prefers-reduced-motion: no-preference){.bstmain .pic svg{animation:bstidle 3.6s ease-in-out infinite}.bstmain .pic.yum svg{animation:bstyum .5s ease-in-out 2}.bsteat{animation:bstup 1.3s ease-out forwards}}
+@keyframes bstidle{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes bstyum{0%,100%{transform:scale(1)}40%{transform:scale(1.08,.94)}70%{transform:scale(.96,1.06)}}
+@keyframes bstup{from{opacity:1;top:22%}to{opacity:0;top:-6%}}
+@media (max-width:560px){.bstmain{grid-template-columns:minmax(0,1fr)}.bstmain .pic svg{max-width:170px}}
+/* 出題 */
+.gfbody input[type=text]{width:100%;min-width:0;min-height:42px}
+.askchips{display:flex;flex-wrap:wrap;gap:6px}.askchips button{font:inherit;font-family:var(--font-en);border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:5px 9px;min-height:36px;cursor:pointer}
+.askchips button[aria-pressed="true"]{background:var(--board);border-color:var(--chalk);color:#fff}
+.askprev{padding:10px 12px;border-radius:12px;background:var(--paper);border:1px dashed var(--line);font-family:var(--font-en);line-height:1.7}
+.asklist li{padding:6px 0;border-top:1px dashed var(--line);line-height:1.5}.asklist{list-style:none;margin:4px 0 0;padding:0}
+.byline{font-size:.92rem;font-weight:700;color:var(--ink)}
+/* 接關 */
+.contbox{margin-top:8px;padding:10px 12px;border-radius:12px;background:#fff3c4;border:2px dashed #e0a81a;color:#1c2321;line-height:1.6}
+.contbox button{margin:2px 10px 2px 0}
+
 /* 這些區塊的底色寫死成淺色，深色模式的字也是淺色，疊在一起會看不到（2026-12-22 量到對比只有 1.1）。
    所以在這些區塊裡，字一律用淺色模式的深色字。新增淺底色的區塊時要加進來。 */
 .trapnote,.carenote,.chcard,.taskban,.tbpw,.badge,.bk,.bkhead .goal.ok,.owerow,.clap,.dupick button,.bsrow .drops span,.tts button.on,#ttsBtn[aria-pressed="true"],#sndBtn[aria-pressed="true"]{--ink:#1c2321;--muted:#5f6b67;--line:#dde3df;--paper:#fbfaf6;--card:#ffffff;--ok:#1f8a4c;--bad:#c2412d;color:#1c2321}
@@ -461,7 +518,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
       <div class="xpbar" aria-hidden="true"><span id="meXpBar"></span></div>
       <div class="xptxt" id="meXp"></div>
     </div>
-    <div class="mebtns"><button type="button" class="ghostbtn" id="meEdit">🎨 換造型</button><button type="button" class="ghostbtn" id="meTr">🎁 寶物</button><button type="button" class="ghostbtn" id="meShop">🛒 商店</button><button type="button" class="ghostbtn" id="meGift">💝 送禮物</button><button type="button" class="ghostbtn" id="meDuel">🤺 單字對戰</button><button type="button" class="ghostbtn" id="meBoss">👹 BOSS 戰</button></div>
+    <div class="mebtns"><button type="button" class="ghostbtn" id="meEdit">🎨 換造型</button><button type="button" class="ghostbtn" id="meTr">🎁 寶物</button><button type="button" class="ghostbtn" id="meShop">🛒 商店</button><button type="button" class="ghostbtn" id="meGift">💝 送禮物</button><button type="button" class="ghostbtn hidden" id="meAsk">✍️ 出題</button><button type="button" class="ghostbtn" id="meDuel">🤺 單字對戰</button><button type="button" class="ghostbtn" id="meBoss">👹 BOSS 戰</button></div>
       <div class="petbox hidden" id="petBox"></div>
   </div>
   <div class="taskban hidden" id="taskBan">
@@ -474,6 +531,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     <div class="tb-text"><b>📌 補做任務</b><span id="oweRule"></span></div>
     <div id="oweList" class="owelist"></div>
   </div>
+  <div class="chcard plcard hidden" id="plCard" aria-live="polite"></div>
   <div class="chcard hidden" id="chCard" aria-live="polite"></div>
   <div class="chcard excard hidden" id="exCard"></div>
   <div class="field">
@@ -594,6 +652,35 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     <div class="gfbody"><div class="duelhead" id="bsHead">載入中…</div><div id="bsList"></div></div>
   </div>
 </div>
+<div class="avmodal hidden" id="plModal" role="dialog" aria-modal="true" aria-label="押自己">
+  <div class="avbox">
+    <div class="avtop"><div id="plPrev"></div><div><b>🔥 這週，押自己做得到</b><div class="hint">選一個目標，押上代幣。週日前做到：代幣全部還你，頭像外面還會有一圈火焰，亮到下週日。沒做到：代幣變成班級聖獸的飼料。</div></div><button type="button" class="avx" data-close="plModal" aria-label="關閉">✕</button></div>
+    <div class="gfbody">
+      <div class="gflab">目標</div><div id="plGoals" class="plgoals" role="radiogroup" aria-label="這週的目標"></div>
+      <div class="gflab">押多少（押得越多，火焰顏色越特別）</div><div id="plStakes" class="plstakes" role="radiogroup" aria-label="要押的代幣"></div>
+      <div class="gfsend"><button type="button" class="primary" id="plGo" disabled>選好目標和代幣</button><span class="hint" id="plMsg" aria-live="polite"></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="avmodal hidden" id="askModal" role="dialog" aria-modal="true" aria-label="我要出題">
+  <div class="avbox">
+    <div class="avtop"><div style="font-size:2rem">✍️</div><div><b>我要出題</b><div class="hint" id="askHint"></div></div><button type="button" class="avx" data-close="askModal" aria-label="關閉">✕</button></div>
+    <div class="gfbody">
+      <label class="gflab" for="askW">1. 選一個學過的單字</label>
+      <input type="text" id="askW" list="askWords" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="打字找，例如 brush"><datalist id="askWords"></datalist><span class="hint" id="askGl"></span>
+      <label class="gflab" for="askS">2. 用它寫一個英文句子（5 到 20 個字）</label>
+      <input type="text" id="askS" maxlength="160" autocomplete="off" placeholder="例如 I always brush my teeth before I go to bed.">
+      <div id="askChips" class="askchips" role="group" aria-label="點一下要考的字"></div>
+      <label class="gflab" for="askZ">3. 這句話的中文意思</label>
+      <input type="text" id="askZ" maxlength="100" autocomplete="off" placeholder="例如 我睡覺前都會刷牙。">
+      <div id="askPrev" class="askprev hidden"></div>
+      <div class="gfsend"><button type="button" class="primary" id="askGo" disabled>送出審稿</button><span class="hint" id="askMsg" aria-live="polite"></span></div>
+      <div id="askList"></div>
+    </div>
+  </div>
+</div>
+
 <div class="avmodal hidden" id="giftModal" role="dialog" aria-modal="true" aria-label="送禮物">
   <div class="avbox">
     <div class="avtop"><div style="font-size:2rem">💝</div><div><b>送禮物給同學</b><div class="hint" id="gfHint"></div></div><button type="button" class="avx" id="gfClose" aria-label="關閉">✕</button></div>
@@ -655,6 +742,8 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     <button class="primary" id="againBtn">同範圍再測一次</button>
   </div>
 </section>
+
+<section id="beastBox" class="panel hidden" aria-label="班級聖獸"></section>
 
 <section id="newsBox" class="panel hidden" aria-label="全校光榮榜">
   <div class="row" style="justify-content:space-between"><h2>📣 全校光榮榜</h2><span class="hint">最近 3 天的稀有寶物、BOSS 掉寶、金／鑽石徽章和升級</span></div>
@@ -1343,7 +1432,7 @@ function answer(oi, ev){
   const q0 = DATA.bank[s.items[s.i]];
   if (q0.cn != null) return answerCn(q0, oi);
   const now = s.items[s.i];
-  setTimeout(() => { if (session === s && s.answered && s.items[s.i] === now) repMount($('qFb'), now, oi); }, 0);   // 等下面把詳解畫好
+  setTimeout(() => { if (session === s && s.answered && s.items[s.i] === now) { byLine($('qFb'), now); repMount($('qFb'), now, oi); } }, 0);   // 等下面把詳解畫好
   const q = DATA.bank[s.items[s.i]], ok = oi === q.c;
   if (ok) s.right++; else s.wrong.push({st: s.items[s.i], qi: s.items[s.i], pick: oi});
   s.log.push([q.r ?? s.items[s.i], oi, oi < 0 ? '（超時）' : q.o[oi], q.k]);
@@ -1388,7 +1477,21 @@ function survAfter(){
   $('qProg').textContent = progText(s);
   const B = s.surv.boss;
   if (B && B.hp <= 0) { $('nextBtn').textContent = '領取戰利品'; $('qFb').insertAdjacentHTML('afterbegin', `<b class="survend" style="color:#2a8a4a">⚔️ 你打倒了${esc(B.name)}！</b>`); }
-  else if (s.surv.lives <= 0) { $('nextBtn').textContent = '看成績'; const fb = $('qFb'); fb.insertAdjacentHTML('afterbegin', B ? `<b class="survend">💀 心用完了！${esc(B.name)}還剩 ${B.hp} 滴血</b>` : `<b class="survend">💀 三條命用完了！這次撐過 ${s.right} 題</b>`); }
+  else if (s.surv.lives <= 0) { $('nextBtn').textContent = '看成績'; const fb = $('qFb'); fb.insertAdjacentHTML('afterbegin', B ? `<b class="survend">💀 心用完了！${esc(B.name)}還剩 ${B.hp} 滴血</b>` : `<b class="survend">💀 ${s.surv.cont ? '命又用完了' : '三條命用完了'}！這次撐過 ${s.right} 題</b>`); if (!B) contOffer(s); }
+}
+// 接關：花代幣補 1 條命、從下一題繼續。第 1 次 30，之後加倍；交卷時才由伺服器一起扣，所以答題中不用等。
+function contOffer(s){
+  const p = PLAY(), n = s.surv.cont || 0, cost = p && p.rules.cont * 2 ** n;
+  if (!p || !ME || ME.coin == null || s.duel) return;
+  const box = document.createElement('div'); box.className = 'contbox';
+  if (ME.coin < cost) { if (!n) return; box.textContent = `再接關要 ${cost} 枚，你只剩 ${ME.coin} 枚了。`; }
+  else {
+    box.innerHTML = `<button type="button" class="primary">花 ${cost} 🪙 接關</button>補 1 條命，從下一題繼續。你有 ${ME.coin} 枚。<br><small>最佳紀錄只算「一命到底」的 ${s.surv.solo ?? s.right} 題；接關後答對的題一樣有代幣和經驗值。</small>`;
+    box.querySelector('button').onclick = () => {
+      s.surv.solo = s.surv.solo ?? s.right; s.surv.cont = n + 1; s.surv.lives = 1; ME.coin -= cost; drawMe(); next();
+    };
+  }
+  $('qFb').querySelector('.survend').after(box);
 }
 function next(){
   const s = session; if (!s.answered) return;
@@ -1406,7 +1509,7 @@ function finish(){
   const pct = Math.round(s.right / total * 100);
   countUp($('rScore'), pct);
   $('rDetail').textContent = s.surv && s.surv.boss ? `${s.surv.boss.icon} BOSS 戰：答對 ${s.right} 題、答錯 ${s.log.length - s.right} 題`
-    : s.surv ? `💀 生存挑戰：撐過 ${s.right} 題` + (CH && s.right > (CH.survBest || 0) ? '・🎉 刷新個人最佳！' : '')
+    : s.surv ? `💀 生存挑戰：撐過 ${s.right} 題` + (s.surv.cont ? `（接關 ${s.surv.cont} 次，一命到底 ${s.surv.solo} 題）` : '') + (CH && (s.surv.solo ?? s.right) > (CH.survBest || 0) ? '・🎉 刷新個人最佳！' : '')
     : (pct === 100 ? '🏆 ' : pct >= 90 ? '🎉 ' : pct >= 60 ? '💪 ' : '📚 ') + `答對 ${s.right} 題，共 ${total} 題`;
   if (pct === 100 && total >= 5) confetti();
   SND.win(pct === 100);
@@ -1444,11 +1547,11 @@ function finish(){
       ttsBar(q) + `<div class="a">${lab(q.d)}・你選 <s>${esc(q.o[w.pick] ?? '（超時）')}</s>${gloss(q, w.pick) ? '（' + esc(gloss(q, w.pick)) + '）' : ''}，正確是 <b>${esc(q.o[q.c])}</b>${gloss(q, q.c) ? '（' + esc(gloss(q, q.c)) + '）' : ''}</div>`;
     ul.appendChild(li);
   });
-  s.wrong.forEach((w, i) => repMount(ul.children[i], w.st, w.pick));
+  s.wrong.forEach((w, i) => { byLine(ul.children[i], w.st); repMount(ul.children[i], w.st, w.pick); });
   session.last = s.items;
   if (s.log.length) upload(); else { $('rUpload').className = 'upload'; $('rUpload').textContent = '沒有作答，不上傳成績。'; }
   $('rBadgesBox').classList.add('hidden'); $('rNew').textContent = ''; $('rCh').textContent = '';
-  if (s.log.length) { setTimeout(renderBadges, 2200); setTimeout(loadTodayTask, 2600); setTimeout(loadChallenge, 3000); }   // 等成績寫進試算表後再抓徽章、任務狀態
+  if (s.log.length) { setTimeout(renderBadges, 2200); setTimeout(loadTodayTask, 2600); setTimeout(() => loadChallenge(null, true), 3000); }   // 等成績寫進試算表後再抓徽章、任務狀態
 }
 function rangeText(){
   if (book === 'jt') { const [a, b] = jtRange(); return '寂天 U' + a + (a !== b ? '–U' + b : ''); }
@@ -1628,11 +1731,11 @@ async function renderBadges(){
 
 // 今日挑戰：每天 3 項（全班同一組）＋連續交卷獎勵＋全班週目標＋生存挑戰
 let CH = null;
-async function loadChallenge(pre){
+async function loadChallenge(pre, fresh){   // fresh：剛交卷，要最新的進度
   const seat = $('seat').value;
   if (!SHEET_URL || !seat) { $('chCard').classList.add('hidden'); return; }
   try {
-    const j = pre || await fetch(SHEET_URL + '?action=daily&seat=' + seat + '&_=' + Date.now()).then(r => r.json());
+    const j = pre || await fetch(SHEET_URL + '?action=daily&seat=' + seat + (fresh ? '&fresh=1' : '') + '&_=' + Date.now()).then(r => r.json());
     if (!j.ok || !j.quests || seat !== $('seat').value) return;
     const before = CH && CH.seat === seat ? CH : null;
     CH = Object.assign(j, {seat});
@@ -1658,13 +1761,16 @@ function drawChallenge(before){
   const w = j.week, wp = Math.min(100, Math.round(w.total / w.goal * 100));
   const top = (j.survTop || []).slice(0, 3).map((x, i) => `${['🥇', '🥈', '🥉'][i]}${esc(x.given)} ${x.best}`).join('　');
   $('chCard').innerHTML = `<h3>🎯 今日挑戰 <small>${all ? '🎉 全部完成！已領 +' + j.clear + ' 🪙' : `完成 ${done}/3・三項全完成再 +${j.clear} 🪙`}</small></h3>${rows}` +
-    `<div class="chline">🔥 連續交卷 <b>${j.streak}</b> 天・${j.doneToday ? `今天已領連續獎勵 +${j.streakCoin} 🪙` : `今天交卷可得 +${j.streakCoin} 🪙`}<small class="hint">（連續越多天越多，最多每天 +20）</small></div>` +
+    `<div class="chline">🔥 連續交卷 <b>${j.streak}</b> 天・${j.doneToday ? `今天已領連續獎勵 +${j.streakCoin} 🪙` : `今天交卷可得 +${j.streakCoin} 🪙`}<small class="hint">（連續越多天越多，最多每天 +20）</small>${restHTML(j)}</div>` +
     `<div class="chline">🏫 ${esc(w.cls || '')} 班本週目標：答對 <b>${w.total}</b> / ${w.goal} 題${w.total >= w.goal ? ' 🎉 達成！' : ''}<div class="qbar"><i style="width:${wp}%"></i></div>` +
     `<small class="hint">你本週作答 ${w.mine} 題${w.mine >= 50 ? '（✓ 有出力）' : '，作答 50 題才算有出力'}・達成時有出力的人各得 +50 🪙（目前 ${w.people} 人有出力）</small></div>` +
     battleHTML(j) +
     `<div class="survbox"><button type="button" class="survbtn" id="survBtn">💀 生存挑戰</button><small>寂天段考範圍 U${JT_EXAM[0]}–U${JT_EXAM[1]}，3 條命。越撐越快：每題從 15 秒一路縮到 6 秒，後面還會出中翻英、例句和舊單元！<br>個人最佳 <b>${j.survBest}</b> 題・本週最佳 ${j.survWeek} 題${top ? '<br>本週前三：' + top : ''}</small><span class="hint" id="chMsg"></span></div>`;
   $('chCard').classList.remove('hidden');
   $('survBtn').onclick = startSurv;
+  if ($('restBuy')) $('restBuy').onclick = () => restDo('buy');
+  if ($('restSave')) $('restSave').onclick = () => restDo('save');
+  drawPledge(); drawBeast(); $('meAsk').classList.toggle('hidden', !j.play);
   if (before) {   // 剛交卷：新完成的挑戰給個慶祝
     const fresh = j.quests.filter((q, i) => q.val >= q.need && !(before.quests[i] && before.quests[i].val >= before.quests[i].need));
     if (fresh.length && !$('result').classList.contains('hidden')) {
@@ -1672,6 +1778,156 @@ function drawChallenge(before){
       burst(t); confetti();
     }
   }
+}
+
+// ===== 花代幣的新玩法：休息券、押自己、班級聖獸、出題權（規則和價錢都由伺服器給，見 Code.gs「花代幣的新玩法」）=====
+// 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
+const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
+const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
+function playHide(){ ['plCard', 'beastBox', 'meAsk', 'plModal', 'askModal'].forEach(id => $(id).classList.add('hidden')); }
+document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
+['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
+async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
+  if (!PIN_OK) { msg.textContent = '請先填座號和密碼'; return null; }
+  msg.textContent = '處理中…';
+  const j = await postJ(body);
+  if (!j.ok) {
+    msg.textContent = '⚠️ ' + (j.error || '沒有成功');
+    if (j.coin == null) { loadProfile(true); loadChallenge(null, true); }   // 可能是網路斷在一半：重新抓，看到底有沒有扣到
+    return null;
+  }
+  msg.textContent = '';
+  if (ME) { ME.coin = j.coin; drawMe(); }
+  if (CH) { CH.play = j.play; if (j.play.rest.cur != null) CH.streak = j.play.rest.cur; drawChallenge(); }
+  return j;
+}
+// ---- 火焰外框
+const flWrap = (svg, fl, big) => fl && svg ? `<span class="fl ${esc(fl.c)}${big ? ' big' : ''}" title="說到做到：連續 ${fl.n} 週">${svg}${fl.n > 1 ? `<i>${fl.n}</i>` : ''}</span>` : svg;
+// ---- 休息券
+function restHTML(j){
+  const p = j.play; if (!p) return '';
+  const R = p.rules.rest, s = p.rest.save, k = p.rest.kept || [];
+  return (s ? `<div class="savebox">💔 你連續 <b>${s.run}</b> 天的紀錄斷在 ${s.from === s.to ? md(s.from) : md(s.from) + '–' + md(s.to)}。回來的 3 天內可以救：<button type="button" class="minibtn" id="restSave" ${ME && ME.coin < s.cost ? 'disabled' : ''}>花 ${s.cost} 🪙 救回來</button></div>` : '') +
+    `<div class="restline"><span>🎫 休息券 <b>${p.rest.left}</b> 張</span>${p.rest.left < R.max ? `<button type="button" class="minibtn" id="restBuy">買一張 ${R.cost} 🪙</button>` : ''}` +
+    `<small class="hint">${k.length ? `${k.map(md).join('、')} 沒交卷，已經自動用券保住。` : ''}哪天沒交卷就自動用一張，連續天數不會斷（連續 ${R.keep} 天以上才會用，最多放 ${R.max} 張）。</small><span class="hint" id="restMsg" aria-live="polite"></span></div>`;
+}
+async function restDo(act){
+  const b = $(act === 'save' ? 'restSave' : 'restBuy'); b.disabled = true;
+  const j = await spend({type: 'rest', act}, $('restMsg'));
+  if (!j) { b.disabled = false; return; }
+  $('restMsg').textContent = act === 'save' ? `🔥 救回來了！連續 ${CH.streak} 天` : '✓ 買到了';
+  if (act === 'save') confetti();
+}
+// ---- 押自己
+const beastOf = p => { const b = p.fed && p.beasts.find(x => x.cls === p.fed.cls); return b ? b.name : '聖獸'; };
+function drawPledge(){
+  const c = $('plCard'), p = PLAY();
+  const cur = p && p.pledge.cur, last = p && p.pledge.last;
+  if (!p || (!cur && !p.rules.open)) { c.classList.add('hidden'); return; }
+  const note = last && last.st === 'lost' ? `上週押的 ${last.stake} 枚沒做到，變成${beastOf(p)}的飼料了。這週再來！` : last && last.st === 'won' ? '上週說到做到，火焰外框會亮到這週日。' : '';
+  if (cur) {
+    const g = p.rules.pledges.find(x => x.id === cur.g), won = cur.st === 'won';
+    c.innerHTML = `<div class="plrow"><div><b>🔥 ${won ? `說到做到！${cur.stake} 枚已經還你` : `押了 ${cur.stake} 枚：${esc(g.t)}`}</b>` +
+      (won ? `<br>火焰外框會亮到下週日${p.flame && p.flame.n > 1 ? `，你已經連續 <b>${p.flame.n}</b> 週做到` : ''}。` : `<div class="qbar"><i style="width:${Math.min(100, Math.round(cur.val / cur.need * 100))}%"></i></div><small class="hint">目前 ${cur.val} / ${cur.need} ${g.unit}（${esc(g.hint)}）。週日前做到就全部還你，加上火焰外框。</small>`) + '</div></div>';
+  } else {
+    c.innerHTML = `<div class="plrow"><div><b>🔥 這週要不要押自己？</b><br><small class="hint">${note ? esc(note) + '<br>' : ''}選一個目標、押上代幣。做到了全部還你，頭像還會有一圈火焰。週三前可以押。</small></div><button type="button" class="primary" id="plOpen">選目標</button></div>`;
+    $('plOpen').onclick = openPledge;
+  }
+  c.classList.remove('hidden');
+}
+let PLG = '', PLS = 0;
+function openPledge(){ PLG = ''; PLS = 0; $('plMsg').textContent = ''; drawPl(); $('plModal').classList.remove('hidden'); }
+function drawPl(){
+  const p = PLAY(); if (!p) return;
+  const R = p.rules, V = p.pledge.val, left = 8 - R.u - (p.pledge.today10 ? 1 : 0);   // 這週還有幾天可以交卷（含今天）
+  $('plGoals').innerHTML = R.pledges.map(g => {
+    const v = V[g.id] || 0, no = v >= g.need ? '這週已經做到了' : g.unit === '天' && v + left < g.need ? '這週剩下的天數不夠了' : '';
+    return `<button type="button" role="radio" data-g="${g.id}" aria-checked="${PLG === g.id}" ${no ? 'disabled' : ''}><b>${esc(g.t)}</b><small>${no || `目前 ${v} / ${g.need} ${g.unit}・${esc(g.hint)}`}</small></button>`;
+  }).join('');
+  $('plStakes').innerHTML = R.stakes.map(n => `<button type="button" role="radio" class="fl-${n}" data-n="${n}" aria-checked="${PLS === n}" ${ME && ME.coin < n ? 'disabled' : ''}><span class="dot fl s${n}" aria-hidden="true"></span>${n} 🪙</button>`).join('');
+  $('plPrev').innerHTML = flWrap(window.AV && AV.items && ME ? AV.svg(ME.a, {size: 64, petLv: ME.petLv}) : '', {c: PLG === 'd7' ? 'd7' : 's' + (PLS || 100), n: 1}, true);
+  $('plGoals').querySelectorAll('button').forEach(b => b.onclick = () => { PLG = b.dataset.g; drawPl(); });
+  $('plStakes').querySelectorAll('button').forEach(b => b.onclick = () => { PLS = +b.dataset.n; drawPl(); });
+  const go = $('plGo'); go.disabled = !(PLG && PLS); go.textContent = PLG && PLS ? `押 ${PLS} 枚` : '選好目標和代幣';
+}
+$('plGo').onclick = async () => {
+  $('plGo').disabled = true;
+  const j = await spend({type: 'pledge', g: PLG, stake: PLS}, $('plMsg'));
+  if (!j) { $('plGo').disabled = false; return; }
+  $('plModal').classList.add('hidden'); burst($('plCard')); $('plCard').scrollIntoView({block: 'nearest', behavior: 'smooth'});
+};
+// ---- 班級聖獸
+function bstBar(b, small){
+  const pct = Math.max(2, Math.min(100, Math.round((b.total - b.from) / (b.next - b.from) * 100)));
+  return `<div class="bstbar"><i class="c${b.cls}" style="width:${pct}%"></i></div>` + (small ? '' : '');
+}
+function drawBeast(eat){
+  const box = $('beastBox'), p = PLAY();
+  if (!p || !p.beasts || !window.AV || !AV.beast) { box.classList.add('hidden'); return; }
+  const F = p.rules.beast, my = p.fed, B = p.beasts.find(b => my && b.cls === my.cls) || p.beasts[0], rest = p.beasts.filter(b => b !== B);
+  const nm = b => `${b.name}・${b.form}${b.star ? ' ' + '⭐'.repeat(Math.min(5, b.star)) : ''}`, left = my ? F.day - my.today : 0;
+  const goal = b => b.stage < F.form.length - 1 ? `進化成「${F.form[b.stage + 1]}」` : '多一顆 ⭐';
+  box.innerHTML = `<div class="bstmain"><div class="pic${eat ? ' yum' : ''}">${AV.beast(B.cls, B.stage, 200, B.cls + ' 的聖獸：' + nm(B))}${eat ? `<span class="bsteat">+${eat} 🍖</span>` : ''}</div><div>` +
+    `<h2>${B.cls} 的聖獸：${nm(B)}</h2>${bstBar(B)}<div>全班一共餵了 <b>${B.total}</b> 枚，再 <b>${B.next - B.total}</b> 枚就${goal(B)}</div>` +
+    (my ? `<div class="bstfeed">${F.give.map(n => `<button type="button" class="minibtn" data-eat="${n}" ${n > left || (ME && ME.coin < n) ? 'disabled' : ''}>餵 ${n} 🪙</button>`).join('')}</div>` +
+      `<div class="hint" id="bstMsg" aria-live="polite">${left > 0 ? `你一共餵過 ${my.all} 枚，今天還可以餵 ${left} 枚（每人每天最多 ${F.day}）。` : '你今天餵飽牠了，明天再來！'}</div>` : '') + '</div></div>' +
+    (B.top.length ? `<div class="bsttop"><b>🍖 貢獻榜</b>${B.top.map((x, i) => `<span>${['🥇', '🥈', '🥉'][i] || i + 1 + '.'} ${esc(x.given)} ${x.n}</span>`).join('')}</div>` : '') +
+    `<div class="bstmini">${rest.map(b => `<div>${AV.beast(b.cls, b.stage, 58, b.cls + ' 的聖獸：' + nm(b))}<span><b>${b.cls}</b> ${nm(b)}${bstBar(b, true)}<small class="hint">${b.total} / ${b.next}</small></span></div>`).join('')}</div>` +
+    `<div class="hint">每隻需要的量按各班人數算，人少的班不吃虧。「押自己」沒做到的代幣也會變成飼料${B.lost ? `（目前 ${B.lost} 枚）` : ''}。養到「${F.form[3]}」，全班都能帶「小${B.name}」當寵物。</div>`;
+  box.classList.remove('hidden');
+  box.querySelectorAll('[data-eat]').forEach(b => b.onclick = async () => {
+    const n = +b.dataset.eat; box.querySelectorAll('[data-eat]').forEach(x => x.disabled = true);
+    const j = await spend({type: 'beast', n}, $('bstMsg'));
+    if (!j) { const m = $('bstMsg').textContent; if (CH && CH.play === p) { drawBeast(); $('bstMsg').textContent = m; } return; }
+    drawBeast(n); try { SND.ok(1); } catch (e) {}
+    if (j.evolved) { confetti(); tip(`🎉 你餵下關鍵的一口，${B.cls} 的${B.name}進化成「${esc(j.evolved)}」了！`); }
+  });
+}
+// ---- 出題權
+let ASKH = '';
+const askTok = s => s.match(/[A-Za-z][A-Za-z'’-]*/g) || [];
+function askGuess(w, s){   // 猜學生句子裡哪個字是這個單字（含變化形）；猜不到就讓他自己點
+  const T = askTok(s), lw = w.toLowerCase();
+  if (lw.includes(' ')) { const m = s.match(new RegExp(lw.split(' ').map((x, i) => i ? x : x.slice(0, 3) + "[a-z]*").join(' '), 'i')); return m ? m[0] : ''; }
+  const stem = lw.length > 4 ? lw.slice(0, -1) : lw;
+  return T.find(x => x.toLowerCase() === lw) || T.find(x => x.toLowerCase().startsWith(lw)) || T.find(x => x.toLowerCase().startsWith(stem)) || '';
+}
+function askWordOk(){ const w = $('askW').value.trim().toLowerCase(); return ASKW.find(x => x.toLowerCase() === w) || ''; }
+let ASKW = [];
+function openAsk(){
+  const p = PLAY(); if (!p) return;
+  ASKW = [...new Set(DATA.words.slice(0, todayIdx() + 1).flat())].sort((a, b) => a.localeCompare(b));
+  $('askWords').innerHTML = ASKW.map(w => `<option value="${esc(w)}">${esc(GL[w] || '')}</option>`).join('');
+  $('askHint').textContent = `一題 ${p.rules.ask.cost} 枚。審稿通過後會放進全班的題庫，同學考到就會看到「出題人」是你。沒通過會告訴你原因，代幣全部退回。`;
+  $('askMsg').textContent = ''; ASKH = ''; drawAsk(); $('askModal').classList.remove('hidden');
+}
+function drawAsk(){
+  const p = PLAY(); if (!p) return;
+  const w = askWordOk(), s = $('askS').value.replace(/\s+/g, ' ').trim(), z = $('askZ').value.trim(), n = s ? s.split(' ').length : 0;
+  $('askGl').textContent = w ? (GL[w] || '') : $('askW').value.trim() ? '清單裡沒有這個字，請選已經教到的單字' : '';
+  if (!ASKH || !new RegExp('(^|[^A-Za-z])' + ASKH.replace(/[^A-Za-z' ’-]/g, '') + '($|[^A-Za-z])', 'i').test(s)) ASKH = w ? askGuess(w, s) : '';
+  $('askChips').innerHTML = s && w ? '<span class="hint" style="flex-basis:100%">要考的字（點一下可以改）：</span>' + [...new Set(askTok(s))].map(x => `<button type="button" data-h="${esc(x)}" aria-pressed="${ASKH === x || (ASKH.includes(' ') && ASKH.split(' ').includes(x))}">${esc(x)}</button>`).join('') : '';
+  $('askChips').querySelectorAll('button').forEach(b => b.onclick = () => { ASKH = b.dataset.h; drawAsk(); });
+  const ok = w && ASKH && n >= 5 && n <= 20 && /[\u4e00-\u9fff]{3}/.test(z), i = ASKH ? s.search(new RegExp('(^|[^A-Za-z])' + ASKH, 'i')) : -1;
+  $('askPrev').classList.toggle('hidden', !(w && ASKH));
+  if (w && ASKH) { const at = i + (/[A-Za-z]/.test(s[i]) ? 0 : 1); $('askPrev').innerHTML = `同學會看到：<br>${esc(s.slice(0, at))}＿＿＿${esc(s.slice(at + ASKH.length))}<br><small class="hint">答案：<b>${esc(ASKH)}</b>${n < 5 || n > 20 ? `　⚠️ 句子要 5 到 20 個字，現在 ${n} 個` : ''}</small>`; }
+  const wait = p.asks.filter(a => a.st === '審稿中').length, full = wait >= p.rules.ask.open, poor = ME && ME.coin < p.rules.ask.cost;
+  $('askGo').disabled = !ok || full || poor;
+  $('askGo').textContent = full ? `已經有 ${wait} 題在審稿` : poor ? `代幣不夠（要 ${p.rules.ask.cost} 枚）` : `花 ${p.rules.ask.cost} 🪙 送出審稿`;
+  $('askList').innerHTML = p.asks.length ? `<div class="gflab">我出過的題</div><ul class="asklist">${p.asks.map(a => `<li>${a.st === '採用' ? '✅ 採用' : a.st === '退回' ? '↩️ 退回（代幣已還）' : '⏳ 審稿中'}　<b>${esc(a.w)}</b>　${esc(a.s)}${a.note ? `<br><small class="hint">${esc(a.note)}</small>` : ''}</li>`).join('')}</ul>` : '';
+}
+['askW', 'askS', 'askZ'].forEach(id => $(id).oninput = () => { if (id === 'askW') ASKH = ''; drawAsk(); });
+$('meAsk').onclick = openAsk;
+$('askGo').onclick = async () => {
+  $('askGo').disabled = true;
+  const j = await spend({type: 'ask', w: askWordOk(), s: $('askS').value.trim(), h: ASKH, z: $('askZ').value.trim()}, $('askMsg'));
+  if (!j) { const m = $('askMsg').textContent; drawAsk(); $('askMsg').textContent = m; return; }
+  ['askW', 'askS', 'askZ'].forEach(id => $(id).value = ''); ASKH = ''; drawAsk(); $('askMsg').textContent = '✓ 收到了！審稿結果會出現在下面。';
+};
+// 考到同學出的題：答完顯示出題人（名字由伺服器給，題庫檔裡沒有）
+function byLine(host, st){
+  const p = PLAY(), id = typeof st === 'object' ? clozeOf(st).blanks[st.b].id : (DATA.bank[st].r ?? st), who = p && p.authors && p.authors[id];
+  if (who && host) host.insertAdjacentHTML('beforeend', `<span class="byline">✍️ 出題人：${esc(who)}</span>`);
 }
 
 // ===== 🧭 未踏地探險：只抽這個人從來沒做過的題 =====
@@ -2168,7 +2424,7 @@ async function loadProfile(after, pre){
 function drawMe(){
   if (!ME) return;
   $('meCard').classList.remove('hidden');
-  $('meAv').innerHTML = AV.svg(ME.a, {size: 76, label: '我的頭像', petLv: ME.petLv, petXp: ME.petXp});
+  $('meAv').innerHTML = flWrap(AV.svg(ME.a, {size: 76, label: '我的頭像', petLv: ME.petLv, petXp: ME.petXp}), (PLAY() || ME).flame || ME.fl, true);
   $('qAv').innerHTML = AV.svg(ME.a, {size: 34, petLv: ME.petLv});
   drawPet();
   $('meName').textContent = TEACHERS[ME.seat] || $('sname').value || (seatNo(ME.seat) + ' 號');
@@ -2195,6 +2451,7 @@ const PET_NEED_C = [0, 20, 60, 120, 200, 300, 450, 650, 900, 1200];
 const petLvOf = id => { const xp = ((ME && ME.pets) || {})[id] || 0, N = (ME && ME.petNeed) || PET_NEED_C; let lv = 1; for (let i = 1; i < N.length; i++) if (xp >= N[i]) lv = i + 1; return lv; };
 // 寵物配件看「正在選的寵物」養到幾級；其他照舊（寶物看成就、一般看等級或有沒有買）
 const owned = (it, key) => it.pl != null ? !!(AVSEL && AVSEL.pet && AVSEL.pet !== 'none' && petLvOf(AVSEL.pet) >= it.pl)
+  : it.bst ? !!(ME.bst && ME.bst[0] === it.bst[0] && ME.bst[1] >= it.bst[1])   // 班級聖獸的小分身
   : it.t ? (ME.tr || []).includes(it.t) : (it.lv != null && it.lv <= ME.lv) || ((it.s != null || it.b) && (ME.own || []).includes(key + ':' + it.id));
 const shopList = () => AV.items ? AV.items.cats.flatMap(c => c.items.filter(it => it.s != null).map(it => Object.assign({cat: c.key}, it))) : [];
 let SHOP_SURE = '';
@@ -2455,7 +2712,7 @@ $('meBoss').onclick = openBoss;
 
 // ===================== 全校光榮榜 =====================
 let NEWS = [], NEWS_ALL = false;
-const NEWS_ICON = {drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', lv: '⬆️'};
+const NEWS_ICON = {beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', lv: '⬆️'};
 // 沒登入也看得到（唯讀、不能拍手）；登入後改用 POST，才會檢查自己的新成就、知道自己拍過哪些
 async function loadNewsPublic(pre){
   if (PIN_OK) return;
@@ -2862,7 +3119,7 @@ $('spin').oninput = () => { PIN_OK = false; lastTried = ''; update(); pinMsg($('
 $('spin').onchange = tryPin;
 $('spin').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); tryPin(); } };
 $('pinBtn').onclick = () => { lastTried = ''; tryPin(); };
-$('logoutBtn').onclick = () => { exHide(); ME = null; $('meCard').classList.add('hidden'); $('qAv').innerHTML = ''; $('seat').value = ''; $('sname').value = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); try { localStorage.removeItem('student'); } catch (e) {} $('taskBan').classList.add('hidden'); update(); if (typeof drawBoard === 'function') drawBoard(); };
+$('logoutBtn').onclick = () => { exHide(); playHide(); ME = null; CH = null; ['meCard', 'chCard', 'oweBan'].forEach(id => $(id).classList.add('hidden')); $('qAv').innerHTML = ''; $('seat').value = ''; $('sname').value = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); try { localStorage.removeItem('student'); } catch (e) {} $('taskBan').classList.add('hidden'); update(); if (typeof drawBoard === 'function') drawBoard(); };
 // 選座號就從「名單」帶入名字；名單上沒有的座號（30 號測試）才自己輸入
 async function fillName(){
   const seat = $('seat').value;
@@ -2877,7 +3134,7 @@ async function fillName(){
   $('sname').placeholder = $('sname').readOnly ? '選座號後自動帶入' : '請輸入姓名';
   saveStudent(); update();
 }
-$('seat').onchange = () => { exHide(); ME = null; $('meCard').classList.add('hidden'); $('qAv').innerHTML = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); fillName(); setTimeout(loadTodayTask, 0); CH = null; $('chCard').classList.add('hidden'); setTimeout(loadChallenge, 0); saveStudent(); update(); if (typeof drawBoard === 'function') drawBoard(); };
+$('seat').onchange = () => { exHide(); playHide(); ME = null; $('meCard').classList.add('hidden'); $('qAv').innerHTML = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); fillName(); setTimeout(loadTodayTask, 0); CH = null; $('chCard').classList.add('hidden'); setTimeout(loadChallenge, 0); saveStudent(); update(); if (typeof drawBoard === 'function') drawBoard(); };
 $('sname').oninput = () => { saveStudent(); update(); };
 
 // Google Apps Script 網頁應用程式網址（部署後貼在這裡）
@@ -2949,7 +3206,7 @@ async function upload(){
   const body = JSON.stringify({ tok: s.tok || '',
     seat: $('seat').value, name: $('sname').value.trim(), pin: $('spin').value.trim(), range: s.rangeText, kind: s.quiz ? 'all' : (s.kind || kindCode()),
     total: s.planned, seconds: Math.round((Date.now() - s.t0) / 1000), answers: s.log, quiz: s.quiz || '', makeup: s.makeup || '',
-    tm: (s.tm || []).slice(0, 300), ut: s.ut || 0, ev: s.ev || 0, cn: s.cnAns ? [s.cnAns] : []
+    tm: (s.tm || []).slice(0, 300), ut: s.ut || 0, ev: s.ev || 0, cn: s.cnAns ? [s.cnAns] : [], cont: (s.surv && s.surv.cont) || 0
   });
   const okMsg = sc => `✓ 成績已上傳（${TEACHERS[$('seat').value] ? '' : clsOf($('seat').value) + ' 班 ' + seatNo($('seat').value) + ' 號 '}${$('sname').value.trim()}${sc != null ? '，' + sc + ' 分' : ''}）`;
   try {
@@ -2960,6 +3217,7 @@ async function upload(){
     else if (j.retry) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但這次沒有寫完全部題目，不算每日小考，只算練習。'; }
     else { box.className = 'upload ok'; box.textContent = okMsg(j.score) + (j.counted != null && j.counted < j.right ? `・其中 ${j.right - j.counted} 題今天已經答對過，不重複計分` : '') + (j.quiz ? '・📝 已記錄為每日小考' : j.makeup ? `・📌 已記錄為補做 ${j.makeup.slice(5).replace('-', '/')} 的任務` : ''); }
     if (j.fresh) box.insertAdjacentHTML('beforeend', `<br>🧭 第一次踏到就答對 ${j.fresh} 題，多拿 +${j.fresh} 🪙`);
+    if (j.cont) box.insertAdjacentHTML('beforeend', `<br>🪙 接關 ${j.cont.n} 次，一共花了 ${j.cont.cost} 枚`);
     exDone(s);
     if (j.ungraded) box.insertAdjacentHTML('beforeend', `<br>⚠️ 有 ${j.ungraded} 題剛剛新增、答案檔還在更新，這次沒有列入計分（分數已經按實際計分的題數算，不會被扣分）。`);
     if (j.cn) box.insertAdjacentHTML('beforeend', `<br>🔒 盲測題：${j.cn.ok ? '答對了！' : '答錯了'}正確答案是「${esc(j.cn.ans)}」`);
@@ -3059,13 +3317,13 @@ function drawBoard(){
     up: [`<th class="n">進步</th><th class="n">${PREV_ZH[boardPeriod] || '上期'}</th><th class="n">${PERIOD_ZH[boardPeriod]}</th>`, x => `<td class="n up">+${x.up}</td><td class="n">${pct(x.prevRate)}</td><td class="n">${pct(x.rate)}</td>`]
   }[boardSort];
   const empty = {right: '這段期間還沒有人交卷，搶第一名吧！', rate: `還沒有人作答滿 ${j.min ? j.min.rate : ''} 題，多做幾回就能上榜！`, up: `還沒有人比${PREV_ZH[boardPeriod] || '上期'}進步（兩段都要作答滿 ${j.min && j.min.up || ''} 題才算）。`}[boardSort];
-  const AVM = j.av || {}, avOf = seat => (window.AV && AV.items) ? AV.svg((AVM[seat] || {}).a, {size: 28, petLv: (AVM[seat] || {}).petLv}) : '';
+  const AVM = j.av || {}, avOf = seat => (window.AV && AV.items) ? flWrap(AV.svg((AVM[seat] || {}).a, {size: 28, petLv: (AVM[seat] || {}).petLv}), (AVM[seat] || {}).fl) : '';
   const lvOf = seat => AVM[seat] ? `<span class="lvs">Lv.${AVM[seat].lv}</span>` : '';
   const top3 = list.filter(x => x.rank <= 3).slice(0, 3);
-  const podium = top3.length && window.AV && AV.items ? `<div class="podium">${[top3[1], top3[0], top3[2]].filter(Boolean).map(x => `<div class="pd p${x.rank}"><span class="medal">${['🥇', '🥈', '🥉'][x.rank - 1]}</span>${AV.svg((AVM[x.seat] || {}).a, {size: x.rank === 1 ? 86 : 64, petLv: (AVM[x.seat] || {}).petLv})}<b>${nm(x)}</b><small>${AVM[x.seat] ? 'Lv.' + AVM[x.seat].lv + '・' : ''}${boardSort === 'right' ? '答對 ' + x.right + (x.answered != null ? '／' + x.answered + ' 題' : ' 題') : boardSort === 'rate' ? pct(x.rate) : '+' + x.up}</small></div>`).join('')}</div>` : '';
+  const podium = top3.length && window.AV && AV.items ? `<div class="podium">${[top3[1], top3[0], top3[2]].filter(Boolean).map(x => `<div class="pd p${x.rank}"><span class="medal">${['🥇', '🥈', '🥉'][x.rank - 1]}</span>${flWrap(AV.svg((AVM[x.seat] || {}).a, {size: x.rank === 1 ? 86 : 64, petLv: (AVM[x.seat] || {}).petLv}), (AVM[x.seat] || {}).fl, true)}<b>${nm(x)}</b><small>${AVM[x.seat] ? 'Lv.' + AVM[x.seat].lv + '・' : ''}${boardSort === 'right' ? '答對 ' + x.right + (x.answered != null ? '／' + x.answered + ' 題' : ' 題') : boardSort === 'rate' ? pct(x.rate) : '+' + x.up}</small></div>`).join('')}</div>` : '';
   // 我自己的這段期間成績（沒上榜也看得到）
   const M = j.me && j.me.seat === me ? j.me : null;
-  const myBox = M ? `<div class="mybox">${window.AV && AV.items ? AV.svg((AVM[me] || {}).a, {size: 40}) : ''}<div><b>我${PERIOD_ZH[boardPeriod] ? '（' + PERIOD_ZH[boardPeriod] + (tz ? '・' + tz : '') + '）' : ''}</b><div>作答 <b>${M.answered}</b> 題・答對 <b>${M.right}</b> 題・答對率 ${pct(M.rate)}・交卷 ${M.tests} 次</div><small>${M.rank ? `答對題數排第 ${M.rank} 名（共 ${M.total} 人）` : '這段期間還沒交卷，做一回就能上榜！'}</small></div></div>` : '';
+  const myBox = M ? `<div class="mybox">${window.AV && AV.items ? flWrap(AV.svg((AVM[me] || {}).a, {size: 40}), (AVM[me] || {}).fl) : ''}<div><b>我${PERIOD_ZH[boardPeriod] ? '（' + PERIOD_ZH[boardPeriod] + (tz ? '・' + tz : '') + '）' : ''}</b><div>作答 <b>${M.answered}</b> 題・答對 <b>${M.right}</b> 題・答對率 ${pct(M.rate)}・交卷 ${M.tests} 次</div><small>${M.rank ? `答對題數排第 ${M.rank} 名（共 ${M.total} 人）` : '這段期間還沒交卷，做一回就能上榜！'}</small></div></div>` : '';
   const inList = list.some(x => x.seat === me);
   body.className = '';
   body.innerHTML = (titles ? `<div class="titles">${titles}</div>` : '') + myBox + podium + (list.length
