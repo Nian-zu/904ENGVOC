@@ -383,6 +383,16 @@ for _id, _nm, _it in _boss + _raid:
     if not _re.search(r'^      %s\(o\) \{' % _id, _bos, _re.M): errs.append('BOSS %s：avatar.js 沒有圖' % _nm)
     for _k in _re.findall(r"'([^']+)'", _it):
         if _items.get(_k, {}).get('b') != _id: errs.append('BOSS %s：掉落物 %s 不在 avatar-items.json，或 b 不是 %s' % (_nm, _k, _id))
+# 造型、寵物、聖獸衣櫥：清單和圖對不對得上（要有 node；沒有就跳過，只提醒）
+import shutil as _sh, subprocess as _sp
+if _sh.which('node'):
+    _r = _sp.run(['node', os.path.join(ROOT, 'tools', 'check_art.js')], capture_output=True, text=True)
+    if _r.returncode: errs.append('tools/check_art.js 跑不起來：' + _r.stderr.strip()[:200])
+    else:
+        _j = json.loads(_r.stdout)
+        errs.extend('造型：' + x for x in _j['bad'])
+        if not _j['bad']: print(_j['note'])
+else: warns.append('沒有 node，這次沒有檢查造型的圖（tools/check_art.js）')
 # 圖和網頁要一起換：index.html 用 avatar.js?v=指紋 載入，改了圖卻沒換指紋，學生的瀏覽器會拿舊圖配新網頁
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from split_bank import stamp as _stamp

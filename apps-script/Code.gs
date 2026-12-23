@@ -44,10 +44,10 @@ function doPost(e) {
     if (body.type === 'inbox') return out_(inbox_(seat));
     if (body.type === 'giftact') return out_(giftAct_(seat, body.id, body.act));
     if (body.type === 'giftpref') return out_(giftPref_(seat, !!body.block));
-    if (body.type === 'feed') return out_(feedPet_(seat));
+    if (body.type === 'feed') return out_(feedPet_(seat, !!body.big));
     if (body.type === 'duelnew') return out_(duelNew_(seat, body));
     if (body.type === 'duelplay') return out_(duelPlay_(seat, body));
-    if (body.type === 'duels') return out_(duels_(seat));
+    if (body.type === 'duels') { try { beastSettle_(); } catch (e) {} return out_(duels_(seat)); }   // 登入都會走這裡，順便結算聖獸昨天吃飽了沒
     if (body.type === 'dueldecline') return out_(duelDecline_(seat, body.id));
     if (body.type === 'bossinfo') return out_(bossInfo_(seat, body));
     if (body.type === 'bossmine') return out_(bossMine_(seat));     // 遺忘幽靈：這個人還沒會的字
@@ -58,7 +58,7 @@ function doPost(e) {
     if (body.type === 'report') return out_(report_(seat, body));
     if (body.type === 'pledge') return out_(pledge_(seat, body));   // 押自己
     if (body.type === 'rest') return out_(rest_(seat, body));       // 休息券、救回連續天數
-    if (body.type === 'beast') return out_(feedBeast_(seat, body)); // 餵班級聖獸
+    if (body.type === 'beast') { beastSettle_(); return out_(beast_(seat, body)); }   // 班級聖獸：餵、出擊、送裝飾、換裝
     if (body.type === 'ask') return out_(ask_(seat, body));         // 出題權
     if (body.type === 'clap') return out_(clap_(seat, parseInt(body.id, 10)));
     // 名單上有這個座號就用名單的姓名（學生打錯字也會自動更正）
@@ -361,9 +361,9 @@ function daily_() {
     .sort(function (a, b) { return b.best - a.best; }).slice(0, 10);
   return { ok: true, today: today, quests: qs.map(function (q) { return { id: q.id, t: q.t, need: q.need, coin: q.coin, tier: q.tier }; }), clear: QUEST_CLEAR,
     week: CLASSES.reduce(function (o, c) { const cw = c + '|' + thisW; o[c] = { from: thisW, total: wk[cw] || 0, goal: goalOf(cw), mine: wkSeat[cw] || {} }; return o; }, {}),
-    survTop: survTop, battle: battle, per: per, beasts: beastsPub_(), fed: (function () { const B = beasts_(), o = {}; CLASSES.forEach(function (c) { o[c] = { by: B[c].by, day: B[c].day }; }); return o; })(), authors: authors_() };
+    survTop: survTop, battle: battle, per: per, beasts: beastsPub_(), fed: (function () { const B = beasts_(), o = {}; CLASSES.forEach(function (c) { o[c] = { ever: B[c].ever, day: B[c].day }; }); return o; })(), hits: beasts_().hits, authors: authors_() };
 }
-function dailyC_(fresh) { return cachedSoft_('daily3|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, fresh ? 0 : 120, daily_); }
+function dailyC_(fresh) { return cachedSoft_('daily4|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, fresh ? 0 : 120, daily_); }
 function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進度，不沿用兩分鐘內的舊資料
   const D = dailyC_(fresh), s = parseInt(seat, 10), p = D.per[s] || { today: [0, 0, 0], streak: 0, survBest: 0, survWeek: 0 };
   return { ok: true, today: D.today, quests: D.quests.map(function (q, i) { return Object.assign({ val: (p.today || [])[i] || 0 }, q); }), clear: D.clear,
@@ -371,8 +371,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     week: (function () { const W = D.week[classOf_(s) || '904'] || {}, M = W.mine || {};
       return { cls: classOf_(s) || '904', from: W.from, total: W.total || 0, goal: W.goal || 2000, mine: M[s] || 0, people: Object.keys(M).filter(function (k) { return M[k] >= 50; }).length }; })(),
     battle: D.battle || null, wins: p.wins || 0, mvp: p.mvp || 0,
-    play: Object.assign({}, p.play || playOf_(s, []).play, { beasts: D.beasts, authors: D.authors, rules: playRules_(),
-      fed: BEASTS[classOf_(s)] ? { cls: classOf_(s), all: (D.fed[classOf_(s)].by || {})[s] || 0, today: (D.fed[classOf_(s)].day || {})[s] || 0 } : null }),
+    play: Object.assign({}, p.play || playOf_(s, []).play, { beasts: beastLive_(D.beasts), authors: D.authors, rules: playRules_(), hunger: beastHunger_(), fed: beastFed_(s, Object.assign({ hits: D.hits }, D.fed)) }),
     boss: bossToday_(),   // 今日懸賞；網頁看到這個才顯示首頁的 BOSS 卡片
     coins: { quest: p.qcoin || 0, streak: p.scoin || 0, goal: p.gcoin || 0, battle: p.bcoin || 0 }, clearDays: p.clear || 0 };
 }
@@ -1046,7 +1045,14 @@ const BADGE_DEFS = [
   { id: 'duelwin10', icon: '🥊', name: '對戰常勝', desc: '單字對戰贏 10 場' },
   { id: 'duel30', icon: '🏟️', name: '對戰老手', desc: '完成 30 場單字對戰' },
   { id: 'pet5', icon: '🐾', name: '寵物達人', desc: '把一隻寵物養到 Lv.5' },
-  { id: 'pet10', icon: '🐲', name: '神寵飼主', desc: '把一隻寵物養到 Lv.10' }
+  { id: 'pet10', icon: '🐲', name: '神寵飼主', desc: '把一隻寵物養到 Lv.10' },
+  { id: 'pet20', icon: '🌌', name: '星靈飼主', desc: '把一隻寵物養到 Lv.20' },
+  { id: 'pet30', icon: '🌈', name: '守護神飼主', desc: '把一隻寵物養到 Lv.30' },
+  { id: 'feed1', icon: '🥕', name: '聖獸保母', desc: '第一次餵班級聖獸' },
+  { id: 'feed20', icon: '🍱', name: '聖獸管家', desc: '有 20 天餵過班級聖獸' },
+  { id: 'feed60', icon: '🍖', name: '聖獸大廚', desc: '有 60 天餵過班級聖獸' },
+  { id: 'strike1', icon: '🏹', name: '初次出擊', desc: '第一次帶班級聖獸出擊' },
+  { id: 'strike20', icon: '🛡️', name: '守護戰士', desc: '帶班級聖獸出擊 20 次' }
 ];
 // 徽章分類與等級（1 銅、2 銀、3 金、4 鑽石）：同一系列越後面越難
 const BADGE_SERIES = [
@@ -1058,10 +1064,10 @@ const BADGE_SERIES = [
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
   ['探索', '🗺️', [['cover50', 'cover100', 'cover183']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
-  ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month']]],
+  ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20']]],
   ['收藏', '🛍️', [['shop5', 'shop15']]],
   ['友誼', '🎁', [['gift1', 'gift10'], ['friends5']]],
-  ['對戰與寵物', '🤺', [['duel1', 'duel30'], ['duelwin10'], ['pet5', 'pet10']]]
+  ['對戰與寵物', '🤺', [['duel1', 'duel30'], ['duelwin10'], ['pet5', 'pet10', 'pet20', 'pet30']]]
 ];
 (function () {
   const meta = {};
@@ -1074,6 +1080,7 @@ const BADGE_SERIES = [
       });
     });
   });
+  meta.pet10.tier = 3;   // 系列變長了，已經拿到的人不要從金牌變銀牌
   BADGE_DEFS.forEach(function (d) { Object.assign(d, meta[d.id] || { cat: '其他', tier: 2 }); });
 })();
 const BADGE_CATS = BADGE_SERIES.map(function (g) { return { name: g[0], icon: g[1] }; });
@@ -1192,7 +1199,8 @@ function badges_() {
   } catch (e) {}
   let dper = {};
   try { dper = dailyC_().per || {}; } catch (e) {}
-  let GT = {}, DTb = {}, PAb = {};
+  let GT = {}, DTb = {}, PAb = {}, BSb = {};
+  try { BSb = beastCount_(); } catch (e) {}
   try { GT = giftTotals_(); } catch (e) {}
   try { DTb = duelTotals_(); } catch (e) {}
   try { PAb = petAll_(); } catch (e) {}
@@ -1278,7 +1286,10 @@ function badges_() {
     if (dt.n >= 30) ids.push('duel30');
     if (dt.win >= 10) ids.push('duelwin10');
     if (pxs.some(function (l) { return l >= 5; })) ids.push('pet5');
-    if (pxs.some(function (l) { return l >= 10; })) ids.push('pet10');
+    [10, 20, 30].forEach(function (n) { if (pxs.some(function (l) { return l >= n; })) ids.push('pet' + n); });
+    const bs = BSb[seat] || { d: 0, h: 0 };
+    [1, 20, 60].forEach(function (n) { if (bs.d >= n) ids.push('feed' + n); });
+    [1, 20].forEach(function (n) { if (bs.h >= n) ids.push('strike' + n); });
     const gt = GT[seat] || { sent: 0, from: {} };
     if (gt.sent >= 1) ids.push('gift1');
     if (gt.sent >= 10) ids.push('gift10');
@@ -1879,7 +1890,7 @@ function profiles_() {
     res[k] = { xp: xp, lv: lv, right: o.right, quiz: o.quiz, days: days, a: av[k] || null, tr: tr,
       own: owned, earn: earn, spent: spent[k] || 0, giftIn: g.recv, giftOut: g.cost,
       coin: Math.max(0, earn + g.recv - g.cost - (spent[k] || 0) + ((DT[k] || {}).coin || 0) + bt.coin + (LT[k] || 0)),   // LT：代幣帳，花掉的是負的
-      fl: flameOf_(PL[k], W0), bst: (BS[classOf_(k)] || {}).stage || 0,
+      fl: flameOf_(PL[k], W0), bst: (BS[classOf_(k)] || {}).max || 0,
       duel: DT[k] || { coin: 0, win: 0, n: 0 },
       pets: PA[k] || {}, petXp: ((PA[k] || {})[(av[k] || {}).pet] || 0), petLv: petLv_((PA[k] || {})[(av[k] || {}).pet] || 0),
       away: last[k] ? Math.round((new Date(today0 + 'T12:00:00+08:00') - new Date(last[k] + 'T12:00:00+08:00')) / 864e5) : 99,
@@ -1906,7 +1917,7 @@ function profile_(seat, fresh) {
   return { ok: true, seat: s, xp: p.xp, lv: p.lv, title: avTitle_(p.lv, L.titles), cur: avNeed_(p.lv, L.base), next: p.lv >= 50 ? null : avNeed_(p.lv + 1, L.base),
     right: p.right, quiz: p.quiz, days: p.days, a: p.a, xpRule: L.xp, tr: p.tr || [],
     coin: p.coin || 0, earn: p.earn || 0, own: p.own || [], show: p.show || [], fl: p.fl || null, bst: [classOf_(s), p.bst || 0],
-    pets: p.pets || {}, petXp: p.petXp || 0, petLv: p.petLv || 1, petNeed: PET_NEED, away: p.away == null ? 99 : p.away, duel: p.duel || { coin: 0, win: 0, n: 0 }, coinRule: L.coin || { right: 1, quiz: 20, badge: 20 } };
+    pets: p.pets || {}, petXp: p.petXp || 0, petLv: p.petLv || 1, petNeed: PET_NEED, petBig: PET_BIG, away: p.away == null ? 99 : p.away, duel: p.duel || { coin: 0, win: 0, n: 0 }, coinRule: L.coin || { right: 1, quiz: 20, badge: 20 } };
 }
 // 存造型：每個部件都要存在、而且等級夠才能用，否則換回預設
 function saveAvatar_(seat, a) {
@@ -2077,24 +2088,29 @@ function inbox_(seat) {
 }
 
 // ===================== 寵物養成 =====================
-// 「寵物」分頁：座號 | 寵物 | 經驗 | 最後餵食日 | 當天餵食次數
+// 「寵物」分頁：座號 | 寵物 | 經驗 | 最後餵食日 | 當天餵食次數 | 最後大餐日
 // 帶著的寵物（造型裡的 pet）會跟著你答對的題數長經驗；也可以花 10 代幣餵食（+15 經驗，每天 3 次）。
 // 寵物心情看你最近有沒有交卷：今天或昨天有交卷 😊，兩三天沒來 😐，四天以上 😢
 const PET_NAME = '寵物';
-const PET_NEED = [0, 20, 60, 120, 200, 300, 450, 650, 900, 1200];   // Lv1–Lv10 需要的累積經驗
+// 2026-12-23 從 10 等加到 30 等：那時候已經有 15 個學生、26 隻寵物滿等（最高的 4,153 經驗），老師說十等就到頂很無趣。
+// 10 等以前一個字都沒動，養好的不會掉級。12 等以後每兩等一個新配件（avatar-items.json 的 pacc，pl＝幾等）、15／20／25／30 等換光環（avatar.js 的 petAura）、
+// 滿等之後網頁每 1,000 經驗多畫一顆星。要再加等級，這裡加數字就好，網頁會照這個陣列的長度走
+const PET_NEED = [0, 20, 60, 120, 200, 300, 450, 650, 900, 1200, 1500, 1850, 2250, 2700, 3200, 3700, 4250, 4800, 5400, 6000, 6600, 7200, 7800, 8400, 9000, 9600, 10200, 10800, 11400, 12000];   // Lv1–Lv30 需要的累積經驗
+const PET_BIG = { lv: 10, cost: 50, xp: 80 };   // 大餐：養到 10 等才吃得下，每隻每天一次
 function petLv_(xp) { let lv = 1; for (let i = 1; i < PET_NEED.length; i++) if (xp >= PET_NEED[i]) lv = i + 1; return lv; }
 function petSheet_() {
   const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
   let sh = ss.getSheetByName(PET_NAME);
   if (!sh) { sh = ss.insertSheet(PET_NAME); sh.getRange(1, 1, 1, 5).setValues([['座號', '寵物', '經驗', '最後餵食日', '當天餵食次數']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+  if (sh.getMaxColumns() < 6) sh.insertColumnsAfter(sh.getMaxColumns(), 6 - sh.getMaxColumns());
   return sh;
 }
 function petRows_() {
   const sh = petSheet_(), n = sh.getLastRow() - 1;
   if (n <= 0) return [];
-  return sh.getRange(2, 1, n, 5).getValues().map(function (r, i) {
+  return sh.getRange(2, 1, n, 6).getValues().map(function (r, i) {
     return { row: i + 2, seat: parseInt(r[0], 10), pet: String(r[1]), xp: Number(r[2]) || 0,
-      fedDay: r[3] instanceof Date ? Utilities.formatDate(r[3], 'Asia/Taipei', 'yyyy-MM-dd') : String(r[3]).replace(/^'/, ''), fedN: Number(r[4]) || 0 };
+      fedDay: dstr_(r[3]).slice(0, 10), fedN: Number(r[4]) || 0, bigDay: dstr_(r[5]).slice(0, 10) };
   });
 }
 function petAll_() {   // {座號: {寵物: 經驗}}
@@ -2126,7 +2142,7 @@ function petGain_(seat, right) {
   const pet = myPet_(seat);
   if (pet && pet !== 'none') petAdd_(seat, pet, right, false);
 }
-function feedPet_(seat) {
+function feedPet_(seat, big) {   // big：大餐
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
@@ -2134,18 +2150,26 @@ function feedPet_(seat) {
     if (!pet || pet === 'none') return { ok: false, error: '你還沒有帶寵物，先到「換造型」選一隻寵物吧！' };
     const today = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd');
     const r = petRows_().filter(function (x) { return x.seat === seat && x.pet === pet; })[0];
-    if (r && r.fedDay === today && r.fedN >= 3) return { ok: false, error: '今天已經餵了 3 次，寵物吃飽了，明天再來！' };
+    const cost = big ? PET_BIG.cost : 10, gain = big ? PET_BIG.xp : 15;
+    if (big && petLv_(r ? r.xp : 0) < PET_BIG.lv) return { ok: false, error: '養到 Lv.' + PET_BIG.lv + ' 才吃得下大餐' };
+    if (big && r.bigDay === today) return { ok: false, error: '今天吃過大餐了，明天再來！' };
+    if (!big && r && r.fedDay === today && r.fedN >= 3) return { ok: false, error: '今天已經餵了 3 次，寵物吃飽了，明天再來！' };
     bump_();
     const p = profiles_()[seat] || { coin: 0 };
-    if ((p.coin || 0) < 10) return { ok: false, error: '代幣不夠（餵一次要 10 枚）' };
+    if ((p.coin || 0) < cost) return { ok: false, error: big ? '代幣不夠（大餐要 ' + cost + ' 枚）' : '代幣不夠（餵一次要 10 枚）' };
     // 花掉的代幣記在「造型」分頁的已花代幣
     const sh = avSheet_(), n = sh.getLastRow() - 1;
     let row = 0;
     if (n > 0) sh.getRange(2, 1, n, 1).getValues().forEach(function (x, i) { if (parseInt(x[0], 10) === seat) row = i + 2; });
-    if (row) sh.getRange(row, 5).setValue((p.spent || 0) + 10);
-    const xp = petAdd_(seat, pet, 15, true);
+    if (row) sh.getRange(row, 5).setValue((p.spent || 0) + cost);
+    const xp = petAdd_(seat, pet, gain, !big);
+    if (big) {
+      const ps = petSheet_();
+      if (ps.getRange(1, 6).getValue() !== '最後大餐日') ps.getRange(1, 6).setValue('最後大餐日').setFontWeight('bold');
+      ps.getRange(r.row, 6).setValue("'" + today);
+    }
     bump_();
-    return { ok: true, pet: pet, xp: xp, lv: petLv_(xp), coin: (p.coin || 0) - 10, fedLeft: Math.max(0, 2 - (r && r.fedDay === today ? r.fedN : 0)) };
+    return { ok: true, pet: pet, xp: xp, gain: gain, lv: petLv_(xp), coin: (p.coin || 0) - cost, fedLeft: Math.max(0, (big ? 3 : 2) - (r && r.fedDay === today ? r.fedN : 0)) };
   } finally { lock.releaseLock(); }
 }
 
@@ -2326,6 +2350,12 @@ const BOSSES = [
 // BOSS-RULES-START
 // 每隻 BOSS 的規則。docs/index.html 和 apps-script/Code.gs 各有一份，一個字都不能不同（check_bank.py 會比對）：
 // 網頁打到一半就要知道輸贏，伺服器收到作答再從頭算一次；兩邊算法不同就會變成「網頁說贏、伺服器說輸」。
+// 平日但不上課的日子（國定假日、寒假），起訖都算，週六日不用列。OFFX 是老師在「設定」分頁另外填的「停課日」
+const OFFDAYS = ['2026-12-25', '2027-01-01', '2027-01-21~2027-02-10', '2027-03-01', '2027-04-05~2027-04-06', '2027-04-30', '2027-06-09'], OFFX = [];
+function offDay(d) {
+  const w = new Date(d + 'T00:00:00Z').getUTCDay();
+  return w === 0 || w === 6 || OFFDAYS.concat(OFFX).some(function (x) { const a = x.split('~'); return d >= a[0] && d <= (a[1] || a[0]); });
+}
 // bossNew 開局；bossStep 每答一題叫一次，h＝{ok 答對, ms 花了幾毫秒, q 題號, w 單字, x 各隻自己的用途}。S.over 變成 win／lose 就結束。
 function bossNew(B) {
   const S = { hp: B.hp, max: B.hp, life: B.life || 0, right: 0, wrong: 0, slip: 0, n: 0, run: 0, part: 0, lv: 0, t: B.clock || 0, m: {}, heads: (B.heads || []).slice(), k: 0, sub: null, over: '', ev: {} };
@@ -2371,16 +2401,21 @@ function bossStep(B, S, h) {
     else if (B.job === 'bow') { ev.quick = h.ms <= B.quick * 1000 ? 1 : 0; hit(ev.quick ? 2 : 1); }   // 射手：quick 秒內答對打 2 滴
     else if (++S.part >= 3) { S.part = 0; ev.crash = 1; hit(B.big); } else hit(1);             // 軍師：每答對 3 題（不用連續）放一次大招
     if (S.n >= B.n) S.over = 'end';
+  } else if (r === 'duel') {      // 聖獸出擊：x＝用第幾招，每招的傷害不一樣；連對 3 題起每一下多 1 點。打滿 n 題就收兵
+    S.m[h.x] = (S.m[h.x] || 0) + 1;
+    if (h.ok) { ev.hot = S.run >= 3 ? 1 : 0; hit(B.mv[h.x].d + ev.hot); } else hurt();
+    if (S.n >= B.n) S.over = 'end';
   } else if (h.ok) hit(1); else hurt();   // 一般：答對 1 滴，答錯 1 顆心
   if (!S.over) { if (S.hp <= 0) S.over = 'win'; else if (B.life && S.life <= 0) S.over = 'lose'; }
   return S;
 }
 function bossStar(S) { return S.slip === 0 ? 3 : S.slip <= 2 ? 2 : 1; }
+function duelHit(B, S, stage, mul) { const d = B.hp - S.hp; return d ? Math.round(d * mul) + stage : 0; }   // 一次出擊算多少攻勢：打到的 × 還手加成，聖獸每高一階再多 1 點
 // ---------- 三人團 ----------
 // 一次出戰走 bossStep 的 raid，傷害＝B.hp－S.hp。整隻還剩多少血每次都從頭算：log＝[{s 座號, j 位置, d 傷害, day 日期}]，照先後順序。
-function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日（週一到週五）
+function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日
   let n = 0;
-  for (let t = Date.parse(a + 'T00:00:00Z') + 864e5; t <= Date.parse(b + 'T00:00:00Z'); t += 864e5) { const w = new Date(t).getUTCDay(); if (w > 0 && w < 6) n++; }
+  for (let t = Date.parse(a + 'T00:00:00Z') + 864e5; t <= Date.parse(b + 'T00:00:00Z'); t += 864e5) if (!offDay(new Date(t).toISOString().slice(0, 10))) n++;
   return n;
 }
 // 回傳 {left 剩幾滴, part 巨人的三個零件, who 出過手的座號, hit 每次出戰實際扣幾滴, extra 其中多少是合體技, grow 樹精一共長回幾滴, over 倒了沒}
@@ -2570,7 +2605,7 @@ function bossFight_(seat, b) {
 // 拿到的代幣和寶物記在「BOSS戰」分頁（備註寫團號），所以等級、造型、代幣不用另外算。
 const TEAM_NAME = '三人團', TEAM_HEAD = ['團號', '建立時間', 'BOSS', '狀態', '團長', '前鋒', '射手', '軍師', '邀請中', '這次不行', '開放加入', '開打日', '截止日', '戰況', '紀錄（系統用，請勿修改）', '結束時間', '看過結果'];
 const TEAM_JOBS = ['front', 'bow', 'sage'];
-const TEAM_DAYS = 3;     // 幾個上課日內要打倒（開打那天算第一天，週六日不算）
+const TEAM_DAYS = 3;     // 幾個上課日內要打倒（開打那天算第一天，週末和放假日不算）
 const TEAM_ASK = 4;      // 同時最多等幾個人回覆
 const TEAM_NEW = 5;      // 每人每天最多開幾團
 const TEAM_HELP = 15;    // 這週已經領過這隻的獎勵、還來幫忙的人拿的代幣
@@ -2592,7 +2627,7 @@ const RAIDS = [
 const TEAM_WAIT = '招募', TEAM_ON = '開打', TEAM_WON = '打倒', TEAM_LOST = '時間到', TEAM_OFF = '解散', TEAM_OLD = '沒湊滿';
 function raidOf_(x) { return RAIDS.filter(function (b) { return b.id === x || b.name === x; })[0]; }
 function teamB_(job) { const o = Object.assign({}, TEAM_RULE, TEAM_RULE.jobs[job], { job: job }); delete o.jobs; return o; }
-function teamEnd_(d, n) { let k = 0; for (;;) { if (weekday_(d) < 6 && ++k >= n) return d; d = shift_(d, 1); } }   // 從 d 起算第 n 個上課日
+function teamEnd_(d, n) { let k = 0; offLoad_(); for (;;) { if (!offDay(d) && ++k >= n) return d; d = shift_(d, 1); } }   // 從 d 起算第 n 個上課日
 function teamSeats_(t) { return TEAM_JOBS.map(function (j) { return t.slot[j]; }).filter(Boolean); }
 function teamJob_(t, seat) { return TEAM_JOBS.filter(function (j) { return t.slot[j] === seat; })[0] || ''; }
 function teamLive_(t) { return t.st === TEAM_WAIT || t.st === TEAM_ON; }
@@ -2604,6 +2639,7 @@ function teamSheet_(make) {
   return sh;
 }
 function teamRows_() {
+  offLoad_();
   const sh = teamSheet_(), n = sh ? sh.getLastRow() - 1 : 0, today = fmt_(new Date(), 'yyyy-MM-dd');
   if (n <= 0) return [];
   const list = function (v) { return dstr_(v).split('、').map(function (x) { return parseInt(x, 10); }).filter(Boolean); };   // 每格寫「座號 名字」，老師看得懂，程式只讀座號
@@ -2676,7 +2712,7 @@ function teamInfo_(seat) {
   }
   const my = teamWins_(seat, bossRows_(), fmt_(new Date(), 'yyyy-MM-dd')), kills = {};
   rows.forEach(function (t) { if (t.st === TEAM_WON) kills[t.B.id] = (kills[t.B.id] || 0) + 1; });
-  return { ok: true, v: 1, rule: TEAM_RULE, days: TEAM_DAYS, ask: TEAM_ASK, help: TEAM_HELP, pityN: TEAM_PITY,
+  return { ok: true, v: 1, off: OFFX.slice(), rule: TEAM_RULE, days: TEAM_DAYS, ask: TEAM_ASK, help: TEAM_HELP, pityN: TEAM_PITY,
     bosses: RAIDS.map(function (b) { const w = my[b.id]; return Object.assign({ rule: 'raid' }, b, { items: b.items.map(function (k) { return { key: k, got: my.drops.indexOf(k) >= 0 }; }), beat: w.beat, best: w.best, week: w.week, dry: w.dry, kills: kills[b.id] || 0 }); }),
     team: mine ? pub(mine) : null, inv: inv.map(pub), open: open.map(pub), fresh: fresh.map(pub) };
 }
@@ -2932,10 +2968,11 @@ function news_(seat, check) {
     if (lock.tryLock(8000)) { try { newsCheck_(seat); } catch (e) {} finally { lock.releaseLock(); } }
   }
   const since = Date.now() - NEWS_DAYS * 864e5, ro = roster_(), av = avMap_();
-  const list = newsRows_().filter(function (r) { return !r.hidden && r.t >= since && ro[r.seat]; }).slice(-30).reverse().map(function (r) {
+  const list = newsRows_().filter(function (r) { return !r.hidden && r.t >= since && (ro[r.seat] || (r.seat === 0 && r.type === 'beast')); }).slice(-30).reverse().map(function (r) {
     const raid = r.type === 'team' && r.pic.indexOf('raid:') === 0 ? r.pic.split(':') : null;   // raid:BOSS:隊友座號
-    return { id: r.id, at: Utilities.formatDate(new Date(r.t), 'Asia/Taipei', 'MM/dd HH:mm'), t: r.t, seat: r.seat, given: givenName(ro[r.seat]),
-      cls: isStaff_(r.seat) ? '老師' : classOf_(r.seat), type: r.type, text: r.text, pic: raid ? raid[0] + ':' + raid[1] : r.pic, a: (av[r.seat] || {}).a || null,
+    const own = r.seat ? '' : (r.pic.split(':')[1] || '');   // 聖獸自己的消息：第二段是班級
+    return { id: r.id, at: Utilities.formatDate(new Date(r.t), 'Asia/Taipei', 'MM/dd HH:mm'), t: r.t, seat: r.seat, given: own ? (BEASTS[own] || {}).name || '聖獸' : givenName(ro[r.seat]),
+      cls: own || (isStaff_(r.seat) ? '老師' : classOf_(r.seat)), type: r.type, text: r.text, pic: raid ? raid[0] + ':' + raid[1] : r.pic, a: (av[r.seat] || {}).a || null,
       mates: raid ? raid[2].split(',').map(function (s) { return (av[s] || {}).a || null; }) : undefined,
       claps: r.claps.length, iClap: r.claps.indexOf(seat) >= 0 };
   });
@@ -3173,7 +3210,7 @@ function invRules_() {
   } catch (e) {}
   return INV_RULES_;
 }
-function invReset_() { INV_RULES_ = null; INV_STAMPS_ = null; DETAIL_VALUES_ = null; DIGEST_ = null; GRADE_VALUES_ = null; ROWS_ = null; LEDGER_ = TICKETS_ = PLEDGED_ = ASKS_ = null; }   // 測試用
+function invReset_() { INV_RULES_ = null; INV_STAMPS_ = null; DETAIL_VALUES_ = null; DIGEST_ = null; GRADE_VALUES_ = null; ROWS_ = null; LEDGER_ = TICKETS_ = PLEDGED_ = ASKS_ = BEAST_S = null; }   // 測試用
 function invMatch_(seat, range, d) {
   const R = invRules_(); if (!R.length) return false;
   range = String(range || '');
@@ -3242,7 +3279,7 @@ function ledgerAdd_(seat, item, cost, ref) {   // 呼叫的人要先拿到鎖
   const L = ledger_();
   append_(sh, [["'" + stamp, seat, "'" + (roster_()[seat] || ''), item, -cost, "'" + ref]]);
   L.push({ d: stamp.slice(0, 10), seat: seat, item: item, n: -cost, ref: String(ref) });
-  TICKETS_ = PLEDGED_ = null;
+  TICKETS_ = PLEDGED_ = BEAST_S = null;
 }
 // 每個人在新玩法花掉的淨額（負的）
 function ledgerTotals_() {
@@ -3399,56 +3436,318 @@ function daysOf_(seat) {
 }
 
 // ---------- 班級聖獸 ----------
-// n：最近四週真的有在寫的人數（2026-12-22 量的）。需要的量按人數算，小班才追得上；人數變很多時要跟著改。
-const BEASTS = { '904': { name: '蒼龍', n: 28 }, '915': { name: '翠鹿', n: 6 }, '916': { name: '焰鳳', n: 5 } };
+// 老師 2026-12-23 定的：不養會餓死，餓死就從蛋重新養；班級之間可以用聖獸互相攻擊；可以花代幣打扮牠。
+//   · 每個上課日要有幾個「不同的人」餵才會飽（beastEat_，越大隻吃越多）。吃飽補一顆心，沒吃飽掉一顆，掉光就餓死。
+//   · 整天過完才結算，寫進「聖獸日記」。結算過的不再重算，所以以後改規則，過去的不會跟著變。
+//     老師想救活牠：把日記最後那一列的「心」改成 3、「紀事」清掉就好。
+//   · 週末、國定假日、寒假（OFFDAYS）和「設定」分頁的「停課日」牠都在睡覺，不會餓，也不能打。
+//   · 出擊：答 10 題累積攻勢，滿了對方掉一顆心（最少留一顆，攻擊打不死）、自己的聖獸搶到一頓飯。要多少攻勢看自己班的人數，人少的班不吃虧。
+//   · 衣櫥全班共用，餓死也留著。有哪些東西、多少錢寫在 docs/avatar-items.json 的 beast，改那裡不用重新部署。
+// n：平常上課日真的會來的人數（2026-12-23 量的：904 平均 23 人、915 兩個人、916 一個人左右）。成長、食量、攻勢都照它算，人數變很多時要跟著改。
+const BEASTS = { '904': { name: '蒼龍', n: 28 }, '915': { name: '翠鹿', n: 3 }, '916': { name: '焰鳳', n: 2 } };
 const BEAST_FORM = ['蛋', '破殼', '幼獸', '成獸', '聖獸', '神獸'];
 const BEAST_STEP = [0, 40, 150, 450, 1000, 2000];   // 平均每人餵到多少會進化；滿級之後每人再 500 多一顆星
 const BEAST_GIVE = [20, 50, 100, 200], BEAST_DAY = 200;   // 每人每天最多餵 200，才會每天回來
-function beasts_() {
-  const today = fmt_(new Date(), 'yyyy-MM-dd'), out = {};
-  CLASSES.forEach(function (c) { out[c] = { total: 0, lost: 0, by: {}, day: {} }; });
+const BEAST_OPEN = '2026-12-28', BEAST_HEART = 3;         // 最早從哪天開始會餓；實際是這天和「部署後的下一個上課日」比較晚的那天（beastFrom_）
+const BEAST_EAT = [0, .17, .23, .28, .35, .42];           // 每個階段一天要幾成的人餵（904＝5、7、8、10、12 人）
+const BEAST_ROUND = 3, BEAST_REV = 1.5;                   // 每人每天最多出擊幾次；剛被打破防線的班，還手的傷害倍數
+const BEAST_RULE = { rule: 'duel', hp: 1000000, n: 10, life: 3, u: [1, 30], mv: [{ j: 'e', d: 1, pp: 5, sec: 12 }, { j: 'c', d: 2, pp: 4, sec: 15 }, { j: 's', d: 3, pp: 3, sec: 25 }] };   // 三招：英翻中、中翻英、例句；pp 一場最多用幾次
+const BEAST_WILD = ['mimic', 'slime', 'echobat', 'tumbler', 'golem', 'bookworm', 'hydra'];   // 來偷飼料的野怪：打跑一隻換下一隻，沒有別班可以打的時候也有對手
+const DIARY_NAME = '聖獸日記', DIARY_HEAD = ['日期', '班級', '第幾代', '階段', '心', '要幾個人餵', '幾個人餵', '怎麼吃飽的', '被誰打破防線', '累積代幣', '紀事'];
+const WAR_NAME = '聖獸戰', WAR_HEAD = ['時間', '座號', '姓名', '班級', '打誰', '答對', '答錯', '傷害', '結果', '編號'], WAR_WIN = '打破防線';
+let BEAST_S = null, DIARY_ = null, WAR_ = null, OFF_ = null, CAT_ = null, FROM_ = '';   // 只活在同一次請求裡
+const BEAST_DEF = [40, 5.5];                              // 打破一次防線要多少攻勢：40＋人數×5.5（904＝194、915＝57、916＝51）。一場大約打 22 點，人少的班也至少要兩場
+const beastDef_ = function (c) { return Math.round(BEAST_DEF[0] + BEAST_DEF[1] * BEASTS[c].n); };
+const beastEat_ = function (c, st) { return st ? Math.max(1, Math.ceil(BEAST_EAT[st] * BEASTS[c].n)) : 0; };
+function offLoad_() {   // 「設定」分頁的「停課日」：2027-03-12，或 2027-03-12~2027-03-14，用逗號隔開
+  if (OFF_) return;
+  OFF_ = 1; OFFX.length = 0;
+  const v = setting_('停課日'), day = function (t) { const m = String(t).match(/(\d{4})\D(\d{1,2})\D(\d{1,2})/); return m ? m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : ''; };
+  (v instanceof Date ? fmt_(v, 'yyyy-MM-dd') : String(v || '')).split(/[,，、;；\s]+/).forEach(function (x) { const a = x.split(/[~～至]/).map(day); if (a[0]) OFFX.push(a[1] ? a[0] + '~' + a[1] : a[0]); });
+}
+function beastFrom_() {   // 從哪天開始會餓：記在指令碼屬性。晚部署的話就往後延，才不會一部署牠就已經餓死了
+  if (FROM_) return FROM_;
+  const P = PropertiesService.getScriptProperties();
+  let d = P.getProperty('BEAST_FROM');
+  if (!d) {
+    offLoad_();
+    d = shift_(fmt_(new Date(), 'yyyy-MM-dd'), 1);
+    if (d < BEAST_OPEN) d = BEAST_OPEN;
+    while (offDay(d)) d = shift_(d, 1);
+    P.setProperty('BEAST_FROM', d);
+  }
+  return (FROM_ = d);
+}
+function beastRows_(name, w) {
+  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(name), n = sh ? sh.getLastRow() - 1 : 0;
+  return n > 0 ? sh.getRange(2, 1, n, w).getValues() : [];
+}
+function beastAdd_(name, head, rows) {   // 呼叫的人要先拿到鎖
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  let sh = ss.getSheetByName(name);
+  if (!sh) { sh = ss.insertSheet(name); sh.getRange(1, 1, 1, head.length).setValues([head]).setFontWeight('bold'); sh.setFrozenRows(1); }
+  append_(sh, rows);
+  BEAST_S = DIARY_ = WAR_ = null;
+}
+function diary_() {
+  if (!DIARY_) DIARY_ = beastRows_(DIARY_NAME, DIARY_HEAD.length).map(function (r) {
+    return { d: dstr_(r[0]).slice(0, 10), c: String(r[1]), st: Math.max(0, BEAST_FORM.indexOf(String(r[3]))), h: Math.max(0, Math.min(BEAST_HEART, parseInt(r[4], 10) || 0)), need: +r[5] || 0, k: +r[6] || 0, how: String(r[7]), hit: String(r[8]), total: +r[9] || 0, ev: String(r[10]).trim() };
+  }).filter(function (x) { return /^\d{4}-\d\d-\d\d$/.test(x.d) && BEASTS[x.c]; }).sort(function (a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : 0; });
+  return DIARY_;
+}
+function war_() {
+  if (!WAR_) WAR_ = beastRows_(WAR_NAME, WAR_HEAD.length).map(function (r) {
+    return { d: dstr_(r[0]).slice(0, 10), seat: parseInt(r[1], 10), c: String(r[3]), to: String(r[4]), r: +r[5] || 0, w: +r[6] || 0, dmg: +r[7] || 0, win: String(r[8]) === WAR_WIN, id: String(r[9]) };
+  }).filter(function (x) { return BEASTS[x.c] && x.seat; });
+  return WAR_;
+}
+function beastFood_() {   // {班: {by: {日期: {座號: 枚}}, add: {日期: 一共多少}}}，「押自己」沒做到的算在隔週一
+  const F = {};
+  CLASSES.forEach(function (c) { F[c] = { by: {}, add: {}, lost: [] }; });
   ledger_().forEach(function (x) {
-    const o = x.item === '餵聖獸' && out[x.ref]; if (!o) return;
-    o.total -= x.n; o.by[x.seat] = (o.by[x.seat] || 0) - x.n;
-    if (x.d === today) o.day[x.seat] = (o.day[x.seat] || 0) - x.n;
+    const o = x.item === '餵聖獸' && F[x.ref]; if (!o) return;
+    const d = o.by[x.d] = o.by[x.d] || {};
+    d[x.seat] = (d[x.seat] || 0) - x.n; o.add[x.d] = (o.add[x.d] || 0) - x.n;
   });
   const P = pledges_();
-  Object.keys(P).forEach(function (s) { const o = out[classOf_(+s)]; if (o) P[s].forEach(function (p) { if (p.st === 'lost') { o.total += p.stake; o.lost += p.stake; } }); });
-  CLASSES.forEach(function (c) { Object.assign(out[c], beastStage_(c, out[c].total)); });
-  return out;
+  Object.keys(P).forEach(function (s) { const o = F[classOf_(+s)]; if (o) P[s].forEach(function (p) { if (p.st === 'lost') { const d = shift_(p.w, 7); o.add[d] = (o.add[d] || 0) + p.stake; o.lost.push([d, p.stake]); } }); });
+  return F;
 }
+function beastCount_() {   // 徽章用：{座號: {d: 餵過幾天, h: 出擊幾次}}
+  const o = {}, T = function (s) { return o[s] = o[s] || { d: 0, h: 0 }; }, F = beastFood_();
+  CLASSES.forEach(function (c) { Object.keys(F[c].by).forEach(function (d) { Object.keys(F[c].by[d]).forEach(function (s) { T(s).d++; }); }); });
+  war_().forEach(function (x) { T(x.seat).h++; });
+  return o;
+}
+function beastSum_(o, after, before) { let t = 0; Object.keys(o.add).forEach(function (d) { if (d > after && d < before) t += o.add[d]; }); return t; }
 function beastStage_(c, total) {
   const n = BEASTS[c].n, top = BEAST_STEP.length - 1;
   let i = 0; while (i < top && total >= BEAST_STEP[i + 1] * n) i++;
   const over = i === top ? Math.floor((total - BEAST_STEP[top] * n) / (500 * n)) : 0;
   return { stage: i, star: over, from: i === top ? (BEAST_STEP[top] + over * 500) * n : BEAST_STEP[i] * n, next: i === top ? (BEAST_STEP[top] + (over + 1) * 500) * n : BEAST_STEP[i + 1] * n };
 }
+// 結算一天。s＝前一天為止的樣子。早上還是蛋的那天不會餓，也打不到
+function beastDay_(c, d, s, F, W) {
+  const g0 = beastSum_(F[c], s.dead, d), g1 = g0 + (F[c].add[d] || 0), st0 = beastStage_(c, g0).stage, st1 = beastStage_(c, g1).stage, k = Object.keys(F[c].by[d] || {}).length;
+  if (!st0) return st1 ? { d: d, c: c, gen: s.gen, st: st1, h: BEAST_HEART, need: 0, k: k, how: '', hit: '', total: g1, ev: '破殼' } : null;
+  const need = beastEat_(c, st0), win = W.some(function (x) { return x.c === c && x.d === d && x.win; }), hit = W.filter(function (x) { return x.to === c && x.d === d && x.win; })[0];
+  const h1 = hit ? Math.max(1, s.h - 1) : s.h, h = k >= need || win ? Math.min(BEAST_HEART, h1 + 1) : h1 - 1;
+  return { d: d, c: c, gen: s.gen, st: st1, h: h, need: need, k: k, how: k >= need ? '大家餵飽' : win ? '打贏搶到一頓' : '沒吃飽', hit: hit ? hit.c : '', total: g1, ev: h <= 0 ? '餓死' : st1 > st0 ? '進化' : '' };
+}
+function beastNext_(s, x) {
+  s.last = x.d;
+  s.hist.push({ d: x.d, k: x.ev === '餓死' ? 'dead' : x.how === '沒吃飽' ? 'hungry' : x.hit ? 'hit' : 'ok', gen: s.gen, st: x.st, h: x.h, need: x.need, n: x.k, by: x.hit });
+  if (x.ev === '餓死') { s.tombs.push({ gen: s.gen, to: x.d, st: x.st, total: x.total, days: s.days, from: s.dead }); s.gen++; s.h = BEAST_HEART; s.dead = x.d; s.days = 0; }
+  else { s.h = x.h || BEAST_HEART; if (x.ev !== '破殼') s.days++; }
+}
+// 三隻聖獸現在的樣子。pend＝整天過完了、還沒寫進日記的列
+function beasts_() {
+  if (BEAST_S) return BEAST_S;
+  offLoad_();
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), from = beastFrom_(), F = beastFood_(), W = war_(), S = {}, pend = [];
+  CLASSES.forEach(function (c) { S[c] = { gen: 1, h: BEAST_HEART, dead: '', last: '', days: 0, tombs: [], hist: [] }; });
+  diary_().forEach(function (x) { if (x.d < today) beastNext_(S[x.c], x); });
+  for (let d = from; d < today; d = shift_(d, 1)) {
+    if (offDay(d)) continue;
+    CLASSES.map(function (c) { return S[c].last >= d ? null : beastDay_(c, d, S[c], F, W); }).forEach(function (x) { if (x) { pend.push(x); beastNext_(S[x.c], x); } });
+  }
+  const on = today >= from && !offDay(today);
+  let prev = shift_(today, -1); while (prev > from && offDay(prev)) prev = shift_(prev, -1);
+  CLASSES.forEach(function (c) {
+    const s = S[c], total = beastSum_(F[c], s.dead, '9'), g = beastStage_(c, total), st0 = beastStage_(c, beastSum_(F[c], s.dead, today)).stage, eat = F[c].by[today] || {}, by = {}, ever = {};
+    const mine = W.filter(function (x) { return x.c === c; }), hit = W.filter(function (x) { return x.to === c && x.d === today && x.win; })[0];
+    Object.keys(F[c].by).forEach(function (d) { Object.keys(F[c].by[d]).forEach(function (k) { ever[k] = (ever[k] || 0) + F[c].by[d][k]; if (d > s.dead) by[k] = (by[k] || 0) + F[c].by[d][k]; }); });
+    const wins = mine.filter(function (x) { return x.win; }), wild = BEAST_WILD[wins.filter(function (x) { return !BEASTS[x.to]; }).length % BEAST_WILD.length], acc = {}, need = on ? beastEat_(c, st0) : 0, k = Object.keys(eat).length, won = wins.some(function (x) { return x.d === today; });
+    mine.forEach(function (x) { if (BEASTS[x.to] && x.d <= S[x.to].dead) return; acc[x.to] = x.win ? 0 : (acc[x.to] || 0) + x.dmg; });
+    Object.assign(s, g, { on: on, total: total, st0: st0, by: by, ever: ever, day: eat, need: need, k: k, ate: !need ? '' : k >= need ? 'feed' : won ? 'win' : '', now: on && hit ? Math.max(1, s.h - 1) : s.h, hit: hit ? hit.c : '', wild: wild, acc: acc, wins: wins.length,
+      wonWild: wins.some(function (x) { return x.d === today && !BEASTS[x.to]; }), rev: CLASSES.filter(function (t) { return W.some(function (x) { return x.c === t && x.to === c && x.win && x.d >= prev; }); }),
+      lost: F[c].lost.reduce(function (a, x) { return a + (x[0] > s.dead ? x[1] : 0); }, 0), best: s.tombs.reduce(function (a, x) { return Math.max(a, x.days); }, s.days), max: s.tombs.reduce(function (a, x) { return Math.max(a, x.st); }, g.stage) });
+  });
+  S.today = today; S.from = from; S.on = on; S.pend = pend;
+  S.hits = {}; W.forEach(function (x) { if (x.d === today) S.hits[x.seat] = (S.hits[x.seat] || 0) + 1; });
+  BEAST_S = S;
+  return S;
+}
+// 把過完的日子寫進日記。登入、餵食、出擊的時候順便做，一天只有第一個人會真的寫到
+function beastSettle_() {
+  if (!beasts_().pend.length) return;
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(8000)) return;   // 有人正在存就下次再寫，畫面上的狀態本來就算好了
+  try {
+    BEAST_S = DIARY_ = WAR_ = LEDGER_ = PLEDGED_ = null;
+    const P = beasts_().pend;
+    if (!P.length) return;
+    beastAdd_(DIARY_NAME, DIARY_HEAD, P.map(function (x) { return ["'" + x.d, "'" + x.c, x.gen, BEAST_FORM[x.st], Math.max(0, x.h), x.need, x.k, x.how, "'" + x.hit, x.total, x.ev]; }));
+    P.forEach(function (x) {
+      if (x.ev !== '餓死') return;
+      const t = beasts_()[x.c].tombs.filter(function (y) { return y.to === x.d; })[0] || { days: 0, gen: x.gen };
+      try { newsAdd_(0, 'beast', 'dead-' + x.c + '-' + t.gen, '餓死了……牠撐了 ' + t.days + ' 個上課日，養到「' + BEAST_FORM[x.st] + '」。' + x.c + ' 班要從蛋重新養起。', 'tomb:' + x.c + ':' + t.gen); } catch (e) {}
+    });
+    SpreadsheetApp.flush();
+    bump_();
+  } finally { lock.releaseLock(); }
+}
+// 為什麼現在不能打 t（空的＝可以打）。t＝班級，或 wild
+function beastWhy_(c, t) {
+  const S = beasts_(), a = S[c], b = S[t];
+  if (!S.on) return S.today < S.from ? md_(S.from) + '開始才能出擊' : '放假日聖獸都在睡覺';
+  if (!a.st0) return a.stage ? '剛孵出來，下一個上課日才會打' : '要先把蛋孵出來';
+  if (t === 'wild') return a.wonWild ? '今天的已經打跑了，明天會來新的' : '';
+  if (!b || t === c) return '沒有這個對手';
+  if (!b.st0) return b.stage ? '剛孵出來，今天先放過牠' : '還是一顆蛋';
+  if (b.hit) return '今天已經被打破防線，讓牠喘口氣';
+  if (b.rev.length) return '剛被打破過防線，今天讓牠休息';   // 不然人多的班可以天天打同一隻，小班的學生再認真也養不起來
+  return b.now < 2 ? '只剩一顆心，不能再打了' : '';
+}
+const md_ = function (d) { return +d.slice(5, 7) + '/' + +d.slice(8, 10) + '（' + '一二三四五六日'[weekday_(d) - 1] + '）'; };
+
+// ---------- 衣櫥 ----------
+function beastCat_() { return CAT_ || (CAT_ = avItems_().beast || { slots: [], items: [] }); }   // 剛推上去的十分鐘內可能還拿到舊的目錄
+function beastOwn_(c) {   // {物品: 誰送的}
+  const o = {}, ro = roster_();
+  ledger_().forEach(function (x) { const a = x.item === '聖獸裝飾' ? x.ref.split('|') : []; if (a[0] === c && a[1] && !o[a[1]]) o[a[1]] = givenName(ro[x.seat] || ''); });
+  return o;
+}
+function beastHas_(it, own, s) { return it.need ? (it.need.win ? s.wins >= it.need.win : s.best >= it.need.age) : !!own[it.id]; }   // s：這一班的 wins（打贏幾次）、best（活最久幾個上課日）
+function beastLook_() { try { return JSON.parse(PropertiesService.getScriptProperties().getProperty('BEAST_LOOK') || '{}'); } catch (e) { return {}; } }   // {班: {o: {位置: 代號}, by: 誰搭配的, d: 日期, did: {今天換過的人: 1}}}
+function beastPut_(c, seat, o, count) {   // 呼叫的人要先拿到鎖
+  const L = beastLook_(), today = fmt_(new Date(), 'yyyy-MM-dd'), was = L[c] || {}, did = was.d === today ? was.did || {} : {};
+  if (count) did[seat] = 1;
+  L[c] = { o: o, by: seat, d: today, did: did };
+  PropertiesService.getScriptProperties().setProperty('BEAST_LOOK', JSON.stringify(L));
+}
+function beastWear_(c, L, own, s) {   // 現在穿的；目錄拿掉的、還沒有的就不穿
+  const o = {}, w = (L[c] || {}).o || {};
+  beastCat_().items.forEach(function (it) { const a = it.id.split(':'); if (w[a[0]] === a[1] && beastHas_(it, own, s)) o[a[0]] = a[1]; });
+  return o;
+}
+function buyBeast_(seat, b) {
+  const c = classOf_(seat), it = beastCat_().items.filter(function (x) { return x.id === b.id; })[0];
+  if (!BEASTS[c]) return { ok: false, error: '只有班上的同學可以送' };
+  if (!it || !it.s) return { ok: false, error: '找不到這件' };
+  const res = spend_(seat, '聖獸裝飾', function () {
+    if (beastOwn_(c)[it.id]) return { error: '班上已經有這件了' };
+    return { cost: it.s, ref: c + '|' + it.id, done: function () { const a = it.id.split(':'), o = Object.assign({}, (beastLook_()[c] || {}).o); o[a[0]] = a[1]; beastPut_(c, seat, o, false); } };   // 送的人馬上看到牠穿上，不算今天換裝的次數
+  });
+  if (res.ok) try { newsAdd_(seat, 'beast', 'wear-' + c + '-' + it.id, '送給 ' + c + ' 的' + BEASTS[c].name + '「' + it.name + '」！', 'bwear:' + c + ':' + it.id); } catch (e) {}
+  return res;
+}
+function dressBeast_(seat, b) {
+  const c = classOf_(seat), o = {}, w = b.o && typeof b.o === 'object' ? b.o : {};
+  if (!BEASTS[c]) return { ok: false, error: '只有班上的同學可以換' };
+  const own = beastOwn_(c), bad = [];
+  beastCat_().items.forEach(function (it) { const a = it.id.split(':'); if (String(w[a[0]] || '') === a[1]) { if (beastHas_(it, own, beasts_()[c])) o[a[0]] = a[1]; else bad.push(it.name); } });
+  if (bad.length) return { ok: false, error: '還沒有「' + bad[0] + '」' };
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const L = beastLook_()[c] || {};
+    if (L.d === fmt_(new Date(), 'yyyy-MM-dd') && (L.did || {})[seat]) return { ok: false, error: '你今天已經幫牠換過了，明天再來' };
+    beastPut_(c, seat, o, true);
+  } finally { lock.releaseLock(); }
+  return { ok: true, beast: beastPart_(seat) };
+}
+
+// ---------- 給網頁的資料 ----------
 function beastsPub_() {
-  const B = beasts_(), ro = roster_();
+  const S = beasts_(), ro = roster_(), nm = function (s) { return givenName(ro[s] || ''); }, L = beastLook_();
   return CLASSES.map(function (c) {
-    const o = B[c];
+    const o = S[c], own = beastOwn_(c), rank = function (m, n) { return Object.keys(m).sort(function (a, b) { return m[b] - m[a]; }).slice(0, n); }, war = {};
+    CLASSES.filter(function (t) { return t !== c; }).concat('wild').forEach(function (t) { war[t] = { acc: o.acc[t === 'wild' ? o.wild : t] || 0, why: beastWhy_(c, t), rev: o.rev.indexOf(t) >= 0 }; });
     return { cls: c, name: BEASTS[c].name, form: BEAST_FORM[o.stage], stage: o.stage, star: o.star, total: o.total, from: o.from, next: o.next, lost: o.lost, people: Object.keys(o.by).length,
-      top: Object.keys(o.by).sort(function (a, b) { return o.by[b] - o.by[a]; }).slice(0, 8).map(function (s) { return { seat: +s, given: givenName(ro[s] || ''), n: o.by[s] }; }) };
+      top: rank(o.by, 8).map(function (s) { return { seat: +s, given: nm(s), n: o.by[s] }; }),
+      gen: o.gen, h: o.now, st0: o.st0, need: o.need, k: o.k, ate: o.ate, who: Object.keys(o.day).map(nm), days: o.days, best: o.best, max: o.max, wins: o.wins, hit: o.hit, wild: o.wild, wildName: (BOSSES.filter(function (x) { return x.id === o.wild; })[0] || {}).name || '野怪', war: war, def: beastDef_(c), eat: BEAST_EAT.map(function (x, i) { return beastEat_(c, i); }),
+      wear: beastWear_(c, L, own, o), by: L[c] ? nm(L[c].by) : '', own: own,
+      tombs: o.tombs.map(function (t) { const m = {}; const F = beastFood_()[c].by; Object.keys(F).forEach(function (d) { if (d > t.from && d <= t.to) Object.keys(F[d]).forEach(function (s) { m[s] = (m[s] || 0) + F[d][s]; }); }); return { gen: t.gen, to: t.to, form: BEAST_FORM[t.st], days: t.days, total: t.total, top: rank(m, 3).map(nm) }; }),
+      log: o.hist.slice(-8).concat(war_().filter(function (x) { return x.c === c && x.win && x.d >= shift_(S.today, -14); }).slice(-6).map(function (x) { return { d: x.d, k: 'win', to: x.to, who: nm(x.seat) }; }), o.hit ? [{ d: S.today, k: 'hit', by: o.hit, h: o.now }] : []) };
   });
 }
+function beastFed_(seat, S) { const c = classOf_(seat), o = S[c]; return BEASTS[c] ? { cls: c, all: (o.ever || {})[seat] || 0, today: (o.day || {})[seat] || 0, hits: S.hits[seat] || 0 } : null; }
+function beastHunger_() {   // 今天牠醒著嗎；還沒開始的話從哪天開始
+  offLoad_();
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), from = beastFrom_(); let next = shift_(today, 1);
+  while (offDay(next) || next < from) next = shift_(next, 1);
+  return { from: from, soon: today < from, on: today >= from && !offDay(today), next: next, off: OFFX.slice() };
+}
+function beastLive_(list) {   // 換裝不會讓大家的快取失效，所以穿什麼每次都看最新的
+  const L = beastLook_(), ro = roster_();
+  return (list || []).map(function (b) { return L[b.cls] ? Object.assign({}, b, { wear: beastWear_(b.cls, L, b.own || {}, b), by: givenName(ro[L[b.cls].by] || ''), did: Object.keys(L[b.cls].d === fmt_(new Date(), 'yyyy-MM-dd') ? L[b.cls].did || {} : {}).map(Number) }) : b; });
+}
+function beastPart_(seat) { return { beasts: beastLive_(beastsPub_()), fed: beastFed_(seat, beasts_()), hunger: beastHunger_() }; }
+
 function feedBeast_(seat, b) {
   const n = parseInt(b.n, 10), c = classOf_(seat);
   if (!BEASTS[c]) return { ok: false, error: '只有班上的同學可以餵' };
   if (BEAST_GIVE.indexOf(n) < 0) return { ok: false, error: '請選要餵多少' };
-  const was = beasts_()[c].stage;
+  const was = beasts_()[c].stage, ate = beasts_()[c].ate;
   const res = spend_(seat, '餵聖獸', function () {
     const did = beasts_()[c].day[seat] || 0;
     if (did + n > BEAST_DAY) return { error: did >= BEAST_DAY ? '你今天餵滿 ' + BEAST_DAY + ' 枚了，明天再來！' : '每人每天最多餵 ' + BEAST_DAY + ' 枚，你今天還可以餵 ' + (BEAST_DAY - did) + ' 枚' };
     return { cost: n, ref: c };
   });
   if (res.ok) {
-    const now = beasts_()[c].stage;
+    const s = beasts_()[c], now = s.stage;
+    if (s.need && !ate && s.ate) res.full = 1;   // 剛好是餵飽牠的那一口
     if (now > was) {
       res.evolved = BEAST_FORM[now];
-      try { newsAdd_(seat, 'beast', c + '-' + now, '餵下關鍵的一口，' + c + ' 的' + BEASTS[c].name + '進化成「' + BEAST_FORM[now] + '」了！', ''); } catch (e) {}
+      try { newsAdd_(seat, 'beast', c + '-' + s.gen + '-' + now, '餵下關鍵的一口，' + c + ' 的' + BEASTS[c].name + (now === 1 ? '破殼出生了！' : '進化成「' + BEAST_FORM[now] + '」了！'), 'beast:' + c + ':' + now); } catch (e) {}
     }
   }
   return res;
+}
+
+// ---------- 出擊 ----------
+function beast_(seat, b) {
+  const act = String(b.act || 'feed'), c = classOf_(seat);
+  if (act === 'feed') return feedBeast_(seat, b);
+  if (act === 'buy') return buyBeast_(seat, b);
+  if (act === 'dress') return dressBeast_(seat, b);
+  if (act === 'hit') return hitBeast_(seat, b);
+  if (act === 'go') {
+    const why = !BEASTS[c] ? '只有班上的同學可以出擊' : beastWhy_(c, String(b.to)) || ((beasts_().hits[seat] || 0) >= BEAST_ROUND ? '你今天出擊 ' + BEAST_ROUND + ' 次了，換同學上場' : '');
+    return why ? { ok: false, error: why, beast: beastPart_(seat) } : { ok: true, beast: beastPart_(seat) };
+  }
+  return { ok: true, beast: beastPart_(seat) };
+}
+function hitBeast_(seat, b) {
+  const c = classOf_(seat), t = String(b.to), log = (Array.isArray(b.log) ? b.log : []).slice(0, 30), rid = String(b.rid || '').replace(/[^\w-]/g, '').slice(0, 24), id = function (a) { return parseInt(a[0], 10); };
+  if (!BEASTS[c] || !log.length || !rid) return { ok: false, error: '沒有作答資料' };
+  if (t === c || (!BEASTS[t] && t !== 'wild')) return { ok: false, error: '沒有這個對手' };
+  let key = loadKey_();
+  if (log.some(function (a) { return !key[id(a)]; })) key = loadKey_(true);
+  const lock = LockService.getScriptLock();
+  let hit = null;
+  lock.waitLock(20000);
+  try {
+    BEAST_S = WAR_ = DIARY_ = null;
+    const old = war_().filter(function (x) { return x.id === rid && x.seat === seat; })[0];
+    if (old) hit = { d: old.dmg, r: old.r, w: old.w, win: old.win ? 1 : 0, to: old.to };
+    else {
+      const S = beasts_(), s = S[c];
+      if ((S.hits[seat] || 0) >= BEAST_ROUND) return { ok: false, error: '你今天出擊 ' + BEAST_ROUND + ' 次了，這次不算', gone: 1, beast: beastPart_(seat) };
+      const B = BEAST_RULE, G = bossNew(B), done = {}, use = {};
+      let ms = 0;
+      for (let i = 0; i < log.length && !G.over; i++) {
+        const q = id(log[i]), e = key[q], u = e && parseInt(String(e[2] || '').replace(/^U/, ''), 10), x = Math.max(0, Math.min(2, parseInt(log[i][3], 10) || 0)), m = Math.max(0, Math.min(600000, parseInt(log[i][2], 10) || 0));
+        if (!e || q < 50000 || q >= 60000 || !(u >= B.u[0] && u <= B.u[1])) return { ok: false, error: '題目不在範圍內' };
+        if (done[q] || (use[x] = (use[x] || 0) + 1) > B.mv[x].pp) return { ok: false, error: '題目重複' };
+        done[q] = 1; ms += m;
+        bossStep(B, G, { ok: e[0] === parseInt(log[i][1], 10), ms: m, q: q, w: String(e[1]), x: x });
+      }
+      const raw = Math.max(1, parseInt(b.secs, 10) || 0), now = new Date();
+      if (raw < G.right * 1.5 || ms > raw * 1000 + 5000) return { ok: false, error: '作答時間不合理' };
+      const why = beastWhy_(c, t), to = t === 'wild' ? s.wild : t, rev = s.rev.indexOf(t) >= 0;
+      const d = duelHit(B, G, s.stage, rev ? BEAST_REV : 1), sum = (s.acc[to] || 0) + d, win = !why && sum >= beastDef_(c);
+      beastAdd_(WAR_NAME, WAR_HEAD, [["'" + fmt_(now, 'yyyy-MM-dd HH:mm:ss'), seat, "'" + (roster_()[seat] || ''), "'" + c, "'" + to, G.right, G.wrong, d, win ? WAR_WIN : why ? '先累積（' + why + '）' : '', rid]]);
+      hit = { d: d, r: G.right, w: G.wrong, win: win ? 1 : 0, to: to, late: why, rev: rev ? 1 : 0, acc: win ? beastDef_(c) : sum, ate: win && s.need && !s.ate ? 1 : 0 };
+      if (win) {
+        try { newsAdd_(seat, 'beast', 'war-' + rid, BEASTS[t] ? '打出關鍵一擊，' + c + ' 的' + BEASTS[c].name + '打破了 ' + t + BEASTS[t].name + '的防線！' : '打出關鍵一擊，' + c + ' 的' + BEASTS[c].name + '把來偷飼料的野怪打跑了！', 'beast:' + c + ':' + s.stage); } catch (e) {}
+      }
+      bump_();
+      SpreadsheetApp.flush();
+    }
+  } finally { lock.releaseLock(); }
+  return { ok: true, hit: hit, beast: beastPart_(seat) };
 }
 
 // ---------- 出題權 ----------
@@ -3511,12 +3810,10 @@ function playOf_(seat, rows) {
 // 規則和價錢由伺服器給，網頁不要自己寫死一份
 function playRules_() {
   const u = weekday_(fmt_(new Date(), 'yyyy-MM-dd'));
-  return { u: u, open: u <= PLEDGE_BY, pledges: PLEDGES, stakes: PLEDGE_STAKES, rest: { cost: REST_COST, late: REST_LATE, max: REST_MAX, keep: REST_KEEP }, beast: { give: BEAST_GIVE, day: BEAST_DAY, form: BEAST_FORM }, ask: { cost: ASK_COST, open: ASK_OPEN }, cont: CONT_COST };
+  return { u: u, open: u <= PLEDGE_BY, pledges: PLEDGES, stakes: PLEDGE_STAKES, rest: { cost: REST_COST, late: REST_LATE, max: REST_MAX, keep: REST_KEEP }, beast: { give: BEAST_GIVE, day: BEAST_DAY, form: BEAST_FORM, heart: BEAST_HEART, round: BEAST_ROUND, rev: BEAST_REV, duel: BEAST_RULE }, ask: { cost: ASK_COST, open: ASK_OPEN }, cont: CONT_COST };
 }
 function playFull_(seat) {
-  const b = beasts_()[classOf_(seat)];
-  return Object.assign(playOf_(seat, readRows_().filter(function (r) { return r.seat === seat; })).play,
-    { beasts: beastsPub_(), fed: b ? { cls: classOf_(seat), all: b.by[seat] || 0, today: b.day[seat] || 0 } : null, authors: authors_(), rules: playRules_() });
+  return Object.assign(playOf_(seat, readRows_().filter(function (r) { return r.seat === seat; })).play, beastPart_(seat), { authors: authors_(), rules: playRules_() });
 }
 
 // ---------- 接關（生存挑戰） ----------
@@ -3717,11 +4014,16 @@ function dailyAnomalyMail() {
   const name = { bot: '非真人點擊', canary: '盲測題露餡', even: '每題秒數太平均', blocked: '交卷被擋下', same: '秒數一模一樣', burst: '交卷太密', fast: '快到不合理', quiz: '小考一直重開', jump: '成績突然暴增', random: '接近亂猜' };
   const esc = function (t) { return String(t).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); };
   const subject = '【每日背英單】' + today.slice(5).replace('-', '/') + (L.length ? ' 可疑作答 ' + L.length + ' 筆' : ' 今天沒有可疑作答');
+  let pets = '';
+  try {
+    const S = beasts_();
+    pets = CLASSES.filter(function (c) { return S[c].stage; }).map(function (c) { const o = S[c]; return c + ' ' + BEASTS[c].name + '（' + BEAST_FORM[o.stage] + '）' + '❤️'.repeat(o.now) + '🤍'.repeat(BEAST_HEART - o.now) + (o.need ? '，今天 ' + o.k + ' 個人餵，' + (o.ate ? '吃飽了' : '還差 ' + (o.need - o.k) + ' 個人') : ''); }).join('<br>');
+  } catch (e) {}
   const html = '<div style="font-family:sans-serif;font-size:15px;line-height:1.6">' +
     '<p>' + today + ' 自動檢查結果：' + (L.length ? '<b>' + L.length + ' 筆</b>需要看一下。' : '沒有發現異常 👍') + '</p>' +
     (L.length ? '<table cellpadding="6" style="border-collapse:collapse;border:1px solid #ddd">' + L.map(function (x) {
       return '<tr style="border-top:1px solid #ddd"><td>' + icon[x.type] + ' ' + name[x.type] + '</td><td><b>' + esc(x.cls) + ' ' + esc(x.name) + '</b>（' + x.seat + '）</td><td>' + esc(x.ev) + '</td></tr>';
     }).join('') + '</table>' : '') +
-    '<p>這只是提醒，不代表一定作弊。到<a href="' + TEACHER_PAGE + '">老師儀表板</a>的「⚠️ 可疑作答」可以標成無效或按「沒問題」。</p></div>';
+    '<p>這只是提醒，不代表一定作弊。到<a href="' + TEACHER_PAGE + '">老師儀表板</a>的「⚠️ 可疑作答」可以標成無效或按「沒問題」。</p>' + (pets ? '<p><b>班級聖獸</b><br>' + pets + '</p>' : '') + '</div>';
   MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: subject, htmlBody: html });
 }

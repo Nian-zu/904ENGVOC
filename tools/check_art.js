@@ -1,0 +1,38 @@
+// 造型、寵物、聖獸衣櫥：清單（docs/avatar-items.json）和圖（docs/avatar.js）有沒有對上。check_bank.py 會呼叫它。
+// 清單有、圖沒有 → 學生花了代幣買到一片空白；圖有、清單沒有 → 畫了但買不到。單獨跑：node tools/check_art.js
+const fs = require('fs'), path = require('path'), vm = require('vm'), R = path.join(__dirname, '..');
+const read = (...p) => fs.readFileSync(path.join(R, ...p), 'utf8'), J = JSON.parse(read('docs', 'avatar-items.json')), gs = read('apps-script', 'Code.gs'), web = read('docs', 'index.html');
+const ctx = {window: {}, console}; vm.createContext(ctx); vm.runInContext(read('docs', 'avatar.js'), ctx);
+const AV = ctx.window.AV, A = AV.art, bad = [], num = (t, re) => (t.match(re) || [])[1], say = (c, m) => { if (!c) bad.push(m); };
+const cat = k => J.cats.find(c => c.key === k).items, need = JSON.parse(num(gs, /const PET_NEED = (\[[\d, ]+\]);/) || '[]');
+AV.items = J; J.cats.forEach(c => { AV.map[c.key] = {}; c.items.forEach(i => { AV.map[c.key][i.id] = i; }); });
+// 1) 清單上的都有圖；bg 可以只有顏色，不檢查
+for (const k of ['top', 'acc', 'deco', 'hold', 'pet', 'pacc']) for (const i of cat(k)) {
+  if (i.id === 'none' || i.id === J.default[k] || (k === 'top' && i.id === 'tee')) continue;   // T 恤就是「其他都不是」的那一種
+  const g = k === 'top' ? A.top(i.id, '#c8473a', '#f1c27d') : A[k](i.id);
+  say(g && g !== (k === 'top' ? A.top('?', '#c8473a', '#f1c27d') : A[k]('?')), `${k}:${i.id}「${i.name}」沒有圖`);
+  say(!/undefined|NaN/.test(g), `${k}:${i.id}「${i.name}」的圖裡有 undefined 或 NaN`);
+}
+for (const i of cat('pet')) say(i.id === 'none' || A.petc[i.id], `寵物 ${i.id}「${i.name}」沒有蛋的顏色（PETC）`);
+// 2) 後來加的圖都有上架
+for (const k of Object.keys(A.more)) for (const id of A.more[k]) { const i = AV.map[k][id]; say(i, `${k}:${id} 有圖，清單裡沒有`); if (k === 'bg' && i) say(!/undefined|NaN/.test(A.bg(id, i.c)), `bg:${id} 的圖裡有 undefined 或 NaN`); }
+// 3) 商店的價錢、英文、上架日期；同一類代號不能重複
+for (const c of J.cats) {
+  say(new Set(c.items.map(i => i.id)).size === c.items.length, `${c.key} 有重複的代號`);
+  for (const i of c.items) if (i.s != null) { say(Number.isInteger(i.s) && i.s > 0, `${c.key}:${i.id} 的價錢怪怪的：${i.s}`); say(i.en, `商店 ${c.key}:${i.id}「${i.name}」沒有英文名字（en）`); say(!i.n || /^\d{4}-\d\d-\d\d$/.test(i.n), `${c.key}:${i.id} 的上架日期要寫成 2026-12-23`); }
+}
+// 4) 寵物等級：配件不能比最高等級還高；光環換樣子的等級和升級說明要一樣
+say(need.length >= 10 && need.every((x, i) => !i || x > need[i - 1]), 'PET_NEED 要越來越大');
+for (const i of cat('pacc')) say(!(i.pl > need.length), `寵物配件「${i.name}」要 ${i.pl} 等，可是最高只有 ${need.length} 等`);
+const au = new Set(), src = num(read('docs', 'avatar.js'), /function petAura\(lv\) \{([\s\S]*?)\n  \}/) || '', lk = num(web, /const PET_LOOK = \{(.*?)\};/) || '';
+for (const m of src.matchAll(/lv < (\d+)/g)) au.add(+m[1]);
+say([...au].sort((a, b) => a - b).join() === [...lk.matchAll(/(\d+): '/g)].map(m => +m[1]).join(), `光環（petAura）換樣子的等級 ${[...au].sort((a, b) => a - b)} 和 index.html 的 PET_LOOK 不一樣`);
+// 5) 聖獸衣櫥：兩邊的代號一樣；野怪都是真的 BOSS；階段數一樣多
+const W = J.beast ? J.beast.items : [], ids = new Set(W.map(i => i.id));
+for (const i of W) { const [s, id] = i.id.split(':'); say(AV.wear[s] && id in AV.wear[s], `聖獸衣櫥 ${i.id}「${i.name}」沒有圖`); say(i.en && (i.s > 0 || i.need), `聖獸衣櫥 ${i.id} 少了英文名字或價錢`); }
+for (const s in AV.wear) for (const id in AV.wear[s]) say(ids.has(s + ':' + id), `聖獸衣櫥 ${s}:${id} 有圖，清單裡沒有`);
+const arr = k => (num(gs, new RegExp('const ' + k + ' = \\[([^\\]]*)\\]')) || '').split(',').map(x => x.trim().replace(/'/g, '')).filter(Boolean);
+const form = (num(gs, /BEAST_FORM = \[([^\]]*)\]/) || '').split(',').length; for (const k of ['BEAST_STEP', 'BEAST_EAT']) say(arr(k).length === form, `${k} 要有 ${form} 個，跟 BEAST_FORM 一樣多`);
+const B = gs.slice(gs.indexOf('const BOSSES = ['), gs.indexOf('// BOSS-RULES-START')); for (const id of arr('BEAST_WILD')) say(B.includes(`{ id: '${id}'`), `BEAST_WILD 的 ${id} 不是 BOSS`);
+for (const c of Object.keys(vm.runInNewContext('(' + num(gs, /const BEASTS = (\{.*\});/) + ')'))) for (let st = 0; st < form; st++) say(!/undefined|NaN/.test(AV.beast(c, st, 80)) && AV.beast(c, st, 80).length > 600, `聖獸 ${c} 第 ${st} 階段的圖怪怪的`);
+console.log(JSON.stringify({bad, note: `造型 ${J.cats.reduce((a, c) => a + c.items.length, 0)} 件（商店 ${J.cats.reduce((a, c) => a + c.items.filter(i => i.s != null).length, 0)} 件）、寵物最高 ${need.length} 等、聖獸衣櫥 ${W.length} 件，圖都對得上`}));

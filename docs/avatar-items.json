@@ -227,7 +227,8 @@
     {
      "id": "afro",
      "name": "爆炸頭",
-     "s": 150
+     "s": 150,
+     "en": "afro"
     }
    ]
   },
@@ -323,13 +324,15 @@
      "id": "mint",
      "name": "薄荷綠",
      "s": 60,
-     "c": "#5fc9a8"
+     "c": "#5fc9a8",
+     "en": "mint green"
     },
     {
      "id": "galaxy",
      "name": "銀河漸層",
      "s": 300,
-     "c": "#4a3a8c"
+     "c": "#4a3a8c",
+     "en": "galaxy hair"
     }
    ]
   },
@@ -696,12 +699,14 @@
     {
      "id": "chef",
      "name": "廚師服",
-     "s": 200
+     "s": 200,
+     "en": "chef's uniform"
     },
     {
      "id": "hero",
      "name": "英雄裝",
-     "s": 350
+     "s": 350,
+     "en": "superhero suit"
     },
     {
      "id": "general",
@@ -709,6 +714,69 @@
      "lv": 1,
      "t": "b20",
      "how": "收集 20 個徽章"
+    },
+    {
+     "id": "apron",
+     "name": "圍裙",
+     "en": "apron",
+     "s": 120,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "raincoat",
+     "name": "黃色雨衣",
+     "en": "raincoat",
+     "s": 150,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "xmas",
+     "name": "聖誕毛衣",
+     "en": "Christmas sweater",
+     "s": 200,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "varsity",
+     "name": "棒球外套",
+     "en": "baseball jacket",
+     "s": 250,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "kimono",
+     "name": "浴衣",
+     "en": "yukata",
+     "s": 300,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "hanfu",
+     "name": "漢服",
+     "en": "hanfu",
+     "s": 300,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "dress",
+     "name": "星空禮服",
+     "en": "evening dress",
+     "s": 350,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "ninja",
+     "name": "忍者裝",
+     "en": "ninja suit",
+     "s": 350,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "dinosuit",
+     "name": "恐龍裝",
+     "en": "dinosaur costume",
+     "s": 400,
+     "n": "2026-12-23"
     }
    ]
   },
@@ -826,13 +894,15 @@
      "id": "wizard",
      "name": "巫師帽",
      "lv": 19,
-     "s": 300
+     "s": 300,
+     "en": "wizard hat"
     },
     {
      "id": "crown",
      "name": "皇冠",
      "lv": 30,
-     "s": 600
+     "s": 600,
+     "en": "crown"
     },
     {
      "id": "halo",
@@ -879,22 +949,26 @@
     {
      "id": "starclip",
      "name": "星星髮夾",
-     "s": 60
+     "s": 60,
+     "en": "star hair clip"
     },
     {
      "id": "catears",
      "name": "貓耳朵",
-     "s": 80
+     "s": 80,
+     "en": "cat ears"
     },
     {
      "id": "bunnyears",
      "name": "兔耳朵",
-     "s": 80
+     "s": 80,
+     "en": "bunny ears"
     },
     {
      "id": "devil",
      "name": "小惡魔角",
-     "s": 150
+     "s": 150,
+     "en": "devil horns"
     },
     {
      "id": "starcrown",
@@ -938,6 +1012,83 @@
      "name": "齒輪護目鏡",
      "b": "gear",
      "how": "三人團打倒「齒輪巨人」掉落"
+    },
+    {
+     "id": "strawhat",
+     "name": "草帽",
+     "en": "straw hat",
+     "s": 80,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "beret",
+     "name": "貝雷帽",
+     "en": "beret",
+     "s": 100,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "ribbon",
+     "name": "大蝴蝶結",
+     "en": "ribbon",
+     "s": 100,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "santa",
+     "name": "聖誕帽",
+     "en": "Santa hat",
+     "s": 100,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "bucket",
+     "name": "漁夫帽",
+     "en": "bucket hat",
+     "s": 100,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "reindeer",
+     "name": "麋鹿角",
+     "en": "reindeer antlers",
+     "s": 120,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "propeller",
+     "name": "螺旋槳帽",
+     "en": "propeller hat",
+     "s": 120,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "chefhat",
+     "name": "廚師帽",
+     "en": "chef's hat",
+     "s": 120,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "wreath",
+     "name": "花冠",
+     "en": "flower crown",
+     "s": 150,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "frog",
+     "name": "青蛙帽",
+     "en": "frog hat",
+     "s": 200,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "shark",
+     "name": "鯊魚帽",
+     "en": "shark hat",
+     "s": 250,
+     "n": "2026-12-23"
     }
    ]
   },
@@ -993,32 +1144,87 @@
     {
      "id": "gum",
      "name": "泡泡糖",
-     "s": 60
+     "s": 60,
+     "en": "bubble gum"
     },
     {
      "id": "lollipop",
      "name": "棒棒糖",
-     "s": 60
+     "s": 60,
+     "en": "lollipop"
     },
     {
      "id": "mustache",
      "name": "八字鬍",
-     "s": 80
+     "s": 80,
+     "en": "moustache"
     },
     {
      "id": "beard",
      "name": "大鬍子",
-     "s": 120
+     "s": 120,
+     "en": "beard"
     },
     {
      "id": "headset",
      "name": "直播耳麥",
-     "s": 150
+     "s": 150,
+     "en": "headset"
     },
     {
      "id": "sparkle",
      "name": "閃亮亮",
-     "s": 200
+     "s": 200,
+     "en": "sparkles"
+    },
+    {
+     "id": "rednose",
+     "name": "紅鼻子",
+     "en": "red nose",
+     "s": 30,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "toast",
+     "name": "咬著吐司",
+     "en": "toast",
+     "s": 60,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "rose",
+     "name": "咬著玫瑰",
+     "en": "rose",
+     "s": 80,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "notes",
+     "name": "音符",
+     "en": "music notes",
+     "s": 120,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "hearts",
+     "name": "愛心",
+     "en": "hearts",
+     "s": 150,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "snowfx",
+     "name": "雪花",
+     "en": "snowflakes",
+     "s": 150,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "fire",
+     "name": "熱血火焰",
+     "en": "flames",
+     "s": 250,
+     "n": "2026-12-23"
     }
    ]
   },
@@ -1049,32 +1255,38 @@
     {
      "id": "balloon",
      "name": "氣球",
-     "s": 60
+     "s": 60,
+     "en": "balloon"
     },
     {
      "id": "icecream",
      "name": "冰淇淋",
-     "s": 60
+     "s": 60,
+     "en": "ice cream"
     },
     {
      "id": "boba",
      "name": "珍珠奶茶",
-     "s": 80
+     "s": 80,
+     "en": "bubble tea"
     },
     {
      "id": "mic",
      "name": "麥克風",
-     "s": 120
+     "s": 120,
+     "en": "microphone"
     },
     {
      "id": "wand",
      "name": "魔法棒",
-     "s": 250
+     "s": 250,
+     "en": "magic wand"
     },
     {
      "id": "trophy",
      "name": "獎盃",
-     "s": 400
+     "s": 400,
+     "en": "trophy"
     },
     {
      "id": "jtbook",
@@ -1118,6 +1330,125 @@
      "name": "船長望遠鏡",
      "b": "kraken",
      "how": "三人團打倒「章魚船長」掉落"
+    },
+    {
+     "id": "card",
+     "name": "感謝小卡",
+     "en": "thank-you card",
+     "s": 30,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "coffee",
+     "name": "熱可可",
+     "en": "hot chocolate",
+     "s": 40,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "melon",
+     "name": "西瓜",
+     "en": "watermelon",
+     "s": 40,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "pizza",
+     "name": "披薩",
+     "en": "pizza",
+     "s": 50,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "candycane",
+     "name": "拐杖糖",
+     "en": "candy cane",
+     "s": 50,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "ramen",
+     "name": "拉麵",
+     "en": "noodles",
+     "s": 60,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "choco",
+     "name": "愛心巧克力",
+     "en": "chocolates",
+     "s": 60,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "giftbox",
+     "name": "禮物盒",
+     "en": "present",
+     "s": 80,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "umbrella",
+     "name": "雨傘",
+     "en": "umbrella",
+     "s": 80,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "cake",
+     "name": "生日蛋糕",
+     "en": "birthday cake",
+     "s": 100,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "racket",
+     "name": "羽球拍",
+     "en": "badminton racket",
+     "s": 100,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "bouquet",
+     "name": "花束",
+     "en": "flowers",
+     "s": 120,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "lightstick",
+     "name": "應援手燈",
+     "en": "light stick",
+     "s": 150,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "teddy",
+     "name": "泰迪熊",
+     "en": "teddy bear",
+     "s": 180,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "gamepad",
+     "name": "遊戲手把",
+     "en": "game controller",
+     "s": 200,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "camera",
+     "name": "相機",
+     "en": "camera",
+     "s": 250,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "guitar",
+     "name": "吉他",
+     "en": "guitar",
+     "s": 350,
+     "n": "2026-12-23"
     }
    ]
   },
@@ -1174,7 +1505,8 @@
      "id": "dragon",
      "name": "小龍",
      "lv": 30,
-     "s": 800
+     "s": 800,
+     "en": "little dragon"
     },
     {
      "id": "phoenix",
@@ -1221,42 +1553,50 @@
     {
      "id": "chihuahua",
      "name": "吉娃娃",
-     "s": 100
+     "s": 100,
+     "en": "Chihuahua"
     },
     {
      "id": "corgi",
      "name": "柯基",
-     "s": 150
+     "s": 150,
+     "en": "corgi"
     },
     {
      "id": "slime",
      "name": "史萊姆",
-     "s": 150
+     "s": 150,
+     "en": "slime"
     },
     {
      "id": "ghost",
      "name": "小幽靈",
-     "s": 200
+     "s": 200,
+     "en": "ghost"
     },
     {
      "id": "wingdragon",
      "name": "紫色飛龍",
-     "s": 400
+     "s": 400,
+     "en": "purple dragon"
     },
     {
      "id": "pegasus",
      "name": "飛天獨角獸",
-     "s": 500
+     "s": 500,
+     "en": "winged unicorn"
     },
     {
      "id": "kitsune",
      "name": "九尾狐",
-     "s": 600
+     "s": 600,
+     "en": "nine-tailed fox"
     },
     {
      "id": "golddragon",
      "name": "金龍",
-     "s": 1000
+     "s": 1000,
+     "en": "golden dragon"
     },
     {
      "id": "scholarowl",
@@ -1382,6 +1722,76 @@
       3
      ],
      "how": "916 的聖獸「焰鳳」養到成獸，全班解鎖"
+    },
+    {
+     "id": "bee",
+     "name": "小蜜蜂",
+     "en": "bee",
+     "s": 150,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "hedgehog",
+     "name": "刺蝟",
+     "en": "hedgehog",
+     "s": 200,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "parrot",
+     "name": "鸚鵡",
+     "en": "parrot",
+     "s": 200,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "octopus",
+     "name": "小章魚",
+     "en": "octopus",
+     "s": 200,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "axolotl",
+     "name": "六角恐龍",
+     "en": "axolotl",
+     "s": 300,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "capybara",
+     "name": "水豚",
+     "en": "capybara",
+     "s": 350,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "leopardcat",
+     "name": "石虎",
+     "en": "leopard cat",
+     "s": 400,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "magpie",
+     "name": "台灣藍鵲",
+     "en": "Taiwan blue magpie",
+     "s": 400,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "blackbear",
+     "name": "台灣黑熊",
+     "en": "Formosan black bear",
+     "s": 500,
+     "n": "2026-12-23"
+    },
+    {
+     "id": "robodog",
+     "name": "機器狗",
+     "en": "robot dog",
+     "s": 900,
+     "n": "2026-12-23"
     }
    ]
   },
@@ -1447,6 +1857,76 @@
      "name": "寵物王冠",
      "lv": 1,
      "pl": 10
+    },
+    {
+     "id": "wings",
+     "name": "天使翅膀",
+     "en": "wings",
+     "lv": 1,
+     "pl": 12
+    },
+    {
+     "id": "helmet",
+     "name": "騎士頭盔",
+     "en": "helmet",
+     "lv": 1,
+     "pl": 14
+    },
+    {
+     "id": "flame",
+     "name": "火焰光環",
+     "en": "flames",
+     "lv": 1,
+     "pl": 16
+    },
+    {
+     "id": "skate",
+     "name": "滑板",
+     "en": "skateboard",
+     "lv": 1,
+     "pl": 18
+    },
+    {
+     "id": "cloud",
+     "name": "筋斗雲",
+     "en": "magic cloud",
+     "lv": 1,
+     "pl": 20
+    },
+    {
+     "id": "astro",
+     "name": "太空頭盔",
+     "en": "space helmet",
+     "lv": 1,
+     "pl": 22
+    },
+    {
+     "id": "sword",
+     "name": "星光劍",
+     "en": "star sword",
+     "lv": 1,
+     "pl": 24
+    },
+    {
+     "id": "magehat",
+     "name": "大魔導師帽",
+     "en": "wizard hat",
+     "lv": 1,
+     "pl": 26
+    },
+    {
+     "id": "royal",
+     "name": "國王披風",
+     "en": "royal cape",
+     "lv": 1,
+     "pl": 28
+    },
+    {
+     "id": "divine",
+     "name": "守護光輪",
+     "en": "golden halo",
+     "lv": 1,
+     "pl": 30
     }
    ]
   },
@@ -1507,7 +1987,8 @@
      "name": "金色",
      "lv": 26,
      "c": "#f2c94c",
-     "s": 300
+     "s": 300,
+     "en": "gold"
     },
     {
      "id": "library",
@@ -1553,19 +2034,22 @@
      "id": "ocean",
      "name": "海底世界",
      "s": 120,
-     "c": "#5fb3e6"
+     "c": "#5fb3e6",
+     "en": "under the sea"
     },
     {
      "id": "sakura",
      "name": "櫻花",
      "s": 150,
-     "c": "#fbe0ea"
+     "c": "#fbe0ea",
+     "en": "cherry blossoms"
     },
     {
      "id": "aurora",
      "name": "極光",
      "s": 250,
-     "c": "#0f1d3a"
+     "c": "#0f1d3a",
+     "en": "northern lights"
     },
     {
      "id": "badgewall",
@@ -1588,6 +2072,86 @@
      "b": "hydra",
      "how": "BOSS 戰打倒「三頭蛇」掉落",
      "c": "#4b6a5c"
+    },
+    {
+     "id": "forest",
+     "name": "森林",
+     "en": "forest",
+     "s": 120,
+     "n": "2026-12-23",
+     "c": "#a9d69a"
+    },
+    {
+     "id": "bamboo",
+     "name": "竹林",
+     "en": "bamboo forest",
+     "s": 120,
+     "n": "2026-12-23",
+     "c": "#c4e3b0"
+    },
+    {
+     "id": "beach",
+     "name": "沙灘",
+     "en": "beach",
+     "s": 150,
+     "n": "2026-12-23",
+     "c": "#8fd8f5"
+    },
+    {
+     "id": "snowy",
+     "name": "雪景",
+     "en": "snowy hill",
+     "s": 150,
+     "n": "2026-12-23",
+     "c": "#cfe3f4"
+    },
+    {
+     "id": "park",
+     "name": "遊樂園",
+     "en": "amusement park",
+     "s": 200,
+     "n": "2026-12-23",
+     "c": "#ffe1ef"
+    },
+    {
+     "id": "market",
+     "name": "夜市",
+     "en": "night market",
+     "s": 200,
+     "n": "2026-12-23",
+     "c": "#4a2b5c"
+    },
+    {
+     "id": "xmasnight",
+     "name": "聖誕夜",
+     "en": "Christmas Eve",
+     "s": 250,
+     "n": "2026-12-23",
+     "c": "#1f3460"
+    },
+    {
+     "id": "castle",
+     "name": "童話城堡",
+     "en": "castle",
+     "s": 300,
+     "n": "2026-12-23",
+     "c": "#b9c0f2"
+    },
+    {
+     "id": "gaming",
+     "name": "電競房",
+     "en": "gaming room",
+     "s": 300,
+     "n": "2026-12-23",
+     "c": "#2a1a48"
+    },
+    {
+     "id": "citynight",
+     "name": "城市夜景",
+     "en": "city at night",
+     "s": 400,
+     "n": "2026-12-23",
+     "c": "#2b2560"
     }
    ]
   }
@@ -1830,5 +2394,237 @@
    "t": "b40",
    "how": "收集全部 40 個徽章"
   }
- ]
+ ],
+ "beast": {
+  "slots": [
+   {
+    "key": "hat",
+    "name": "頭上"
+   },
+   {
+    "key": "face",
+    "name": "臉上"
+   },
+   {
+    "key": "neck",
+    "name": "脖子"
+   },
+   {
+    "key": "bg",
+    "name": "背景"
+   },
+   {
+    "key": "fx",
+    "name": "特效"
+   }
+  ],
+  "items": [
+   {
+    "id": "hat:party",
+    "name": "派對帽",
+    "en": "party hat",
+    "s": 80
+   },
+   {
+    "id": "hat:straw",
+    "name": "草帽",
+    "en": "straw hat",
+    "s": 150
+   },
+   {
+    "id": "hat:chef",
+    "name": "廚師帽",
+    "en": "chef's hat",
+    "s": 200
+   },
+   {
+    "id": "hat:wreath",
+    "name": "花圈",
+    "en": "flower crown",
+    "s": 200
+   },
+   {
+    "id": "hat:santa",
+    "name": "聖誕帽",
+    "en": "Santa hat",
+    "s": 300
+   },
+   {
+    "id": "hat:top",
+    "name": "紳士帽",
+    "en": "top hat",
+    "s": 500
+   },
+   {
+    "id": "hat:crown",
+    "name": "皇冠",
+    "en": "crown",
+    "s": 2000
+   },
+   {
+    "id": "hat:laurel",
+    "name": "桂冠",
+    "en": "laurel wreath",
+    "need": {
+     "win": 1
+    }
+   },
+   {
+    "id": "face:stache",
+    "name": "翹鬍子",
+    "en": "moustache",
+    "s": 80
+   },
+   {
+    "id": "face:glasses",
+    "name": "圓框眼鏡",
+    "en": "glasses",
+    "s": 120
+   },
+   {
+    "id": "face:patch",
+    "name": "海盜眼罩",
+    "en": "eye patch",
+    "s": 150
+   },
+   {
+    "id": "face:shades",
+    "name": "墨鏡",
+    "en": "sunglasses",
+    "s": 300
+   },
+   {
+    "id": "face:hero",
+    "name": "英雄面具",
+    "en": "superhero mask",
+    "s": 600
+   },
+   {
+    "id": "neck:bow",
+    "name": "領結",
+    "en": "bow tie",
+    "s": 100
+   },
+   {
+    "id": "neck:bell",
+    "name": "鈴鐺",
+    "en": "bell",
+    "s": 150
+   },
+   {
+    "id": "neck:scarf",
+    "name": "圍巾",
+    "en": "scarf",
+    "s": 200
+   },
+   {
+    "id": "neck:lei",
+    "name": "花環",
+    "en": "flower necklace",
+    "s": 300
+   },
+   {
+    "id": "neck:medal",
+    "name": "長壽獎牌",
+    "en": "medal",
+    "need": {
+     "age": 10
+    }
+   },
+   {
+    "id": "neck:cape",
+    "name": "勝利披風",
+    "en": "cape",
+    "need": {
+     "win": 5
+    }
+   },
+   {
+    "id": "bg:room",
+    "name": "教室",
+    "en": "classroom",
+    "s": 200
+   },
+   {
+    "id": "bg:snow",
+    "name": "雪地",
+    "en": "snowy field",
+    "s": 400
+   },
+   {
+    "id": "bg:sakura",
+    "name": "櫻花樹下",
+    "en": "cherry blossoms",
+    "s": 400
+   },
+   {
+    "id": "bg:sea",
+    "name": "海底",
+    "en": "under the sea",
+    "s": 500
+   },
+   {
+    "id": "bg:volcano",
+    "name": "火山",
+    "en": "volcano",
+    "s": 800
+   },
+   {
+    "id": "bg:space",
+    "name": "外太空",
+    "en": "outer space",
+    "s": 1200
+   },
+   {
+    "id": "bg:castle",
+    "name": "城堡",
+    "en": "castle",
+    "s": 1500
+   },
+   {
+    "id": "fx:bubble",
+    "name": "泡泡",
+    "en": "bubbles",
+    "s": 120
+   },
+   {
+    "id": "fx:heart",
+    "name": "愛心",
+    "en": "hearts",
+    "s": 150
+   },
+   {
+    "id": "fx:note",
+    "name": "音符",
+    "en": "music notes",
+    "s": 150
+   },
+   {
+    "id": "fx:flake",
+    "name": "雪花",
+    "en": "snowflakes",
+    "s": 200
+   },
+   {
+    "id": "fx:bolt",
+    "name": "閃電",
+    "en": "lightning",
+    "s": 500
+   },
+   {
+    "id": "fx:rainbow",
+    "name": "彩虹",
+    "en": "rainbow",
+    "s": 1000
+   },
+   {
+    "id": "fx:glow",
+    "name": "金色光芒",
+    "en": "golden light",
+    "need": {
+     "age": 30
+    }
+   }
+  ]
+ }
 }

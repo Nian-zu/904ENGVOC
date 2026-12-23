@@ -579,6 +579,77 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 @keyframes bstyum{0%,100%{transform:scale(1)}40%{transform:scale(1.08,.94)}70%{transform:scale(.96,1.06)}}
 @keyframes bstup{from{opacity:1;top:22%}to{opacity:0;top:-6%}}
 @media (max-width:560px){.bstmain{grid-template-columns:minmax(0,1fr)}.bstmain .pic svg{max-width:170px}}
+/* 班級聖獸：首頁小卡片、視窗、出擊、衣櫥、日記 */
+.hearts{letter-spacing:1px;font-size:.95rem;white-space:nowrap}
+.bstcard{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 14px;align-items:center;border-color:#7fa9e0;background:linear-gradient(180deg,#eef5ff,#fbfaf6)}
+.bstcard.hungry{border-color:#e59a2e;background:linear-gradient(180deg,#fff1d6,#fbfaf6)}.bstcard.last{border-color:#d9363e;background:linear-gradient(180deg,#ffe3e0,#fbfaf6)}
+.bstcard .pic{border:0;background:none;padding:0;cursor:pointer;line-height:0;border-radius:16px}.bstcard .in{display:grid;gap:5px;min-width:0;line-height:1.5}.bstcard h3{margin:0}
+.bstcard .alarm{color:#b3261e;display:block}
+.eatpips{display:flex;flex-wrap:wrap;gap:2px}.eatpips i{font-style:normal;font-size:1.05rem;line-height:1.3;filter:grayscale(1);opacity:.35}.eatpips i.on{filter:none;opacity:1}
+.bstact{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}.bstact .ghostbtn{min-height:40px}.bstact .minibtn.big{min-height:40px;padding:6px 18px;font-size:.98rem}.bstact .did{font-weight:700;color:#1f6b45}
+.bststate{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center;margin:2px 0 4px}
+.bstsay{margin:4px 0 0;line-height:1.35}.bstsay span{display:block;font-family:var(--font-en);font-weight:700}.bstsay small{color:var(--muted);font-size:.85rem}
+#bstModal .avtop>div:first-child{line-height:0}
+.bsttabs,.wslots{display:flex;gap:6px}.bsttabs{padding:10px 16px 0}.bsttabs button,.wslots button{flex:1 1 0;font:inherit;font-weight:700;border:1px solid var(--line);border-radius:12px;background:transparent;color:inherit;min-height:44px;padding:4px 6px;cursor:pointer}
+.wslots button{flex:1 1 auto;border-radius:99px;min-height:40px;font-size:.92rem}.bsttabs button[aria-selected="true"],.wslots button[aria-selected="true"]{background:var(--board);border-color:var(--chalk);color:#fff}
+#bstBody{display:grid;gap:12px;align-content:start}#bstBody h4{margin:6px 0 -4px}#bstBody .bshow{margin:0}
+.bstshut{padding:12px 14px;border-radius:12px;background:var(--paper);border:1px dashed var(--line);font-weight:700}
+.foes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.foe{font:inherit;border:3px solid transparent;border-radius:16px;color:#fff;cursor:pointer;padding:10px 6px;display:grid;justify-items:center;align-content:start;gap:3px;text-align:center;line-height:1.35;background:radial-gradient(120% 90% at 50% 20%,var(--b),var(--a) 82%)}
+.foe[aria-pressed="true"]{border-color:#ffd75e}.foe:disabled{cursor:not-allowed}.foe.off svg{filter:grayscale(.8) brightness(.75)}.foe small{font-size:.82rem;color:rgba(255,255,255,.94)}.foe:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}
+.atk{display:block;width:100%;height:9px;border-radius:99px;background:rgba(0,0,0,.42);overflow:hidden}.atk i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ffd75e,#ff7a45)}
+.atk.big{height:26px;position:relative;background:#4b5551}.atk.big span{position:absolute;inset:0;display:grid;place-items:center;font-weight:700;color:#fff;font-size:.9rem;text-shadow:0 1px 3px rgba(0,0,0,.75)}
+.mvask{font-weight:700}
+.moves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 10px}
+.moves button{font:inherit;border:0;border-radius:14px;background:var(--c);color:#fff;padding:9px 6px;min-height:74px;cursor:pointer;display:grid;gap:1px;align-content:center;text-align:center;line-height:1.35}.moves button>b{font-size:1rem}.moves button span{font-family:var(--font-en);font-size:.88rem}.moves button small{font-size:.8rem}.moves button:disabled{background:#6b7370;cursor:not-allowed}.moves button:focus-visible{outline:3px solid #ffd75e;outline-offset:2px}
+.arena.vs{display:block;padding:8px 10px 10px}.arena.vs.hidden{display:none}
+.duel{display:grid;grid-template-columns:104px minmax(0,1fr) 112px;gap:4px 8px;align-items:center}.duel .side{display:grid;justify-items:center;gap:2px;text-align:center;line-height:1.3}.duel .side>b{font-size:.95rem}.duel .side .hp{width:100%;margin:2px 0 0}.duel .mid{text-align:center;display:grid;gap:6px;align-self:center}#arDl{font-size:.78rem;color:rgba(255,255,255,.92)}#arSum b{font-size:1.4rem;color:#ffd75e}
+.duel .pic svg{width:100px;height:100px}#arMe svg{width:92px;height:92px}
+.mvnow{border-radius:99px;background:var(--c);padding:2px 12px;font-weight:700}.mvnow span{font-family:var(--font-en);font-weight:500}
+.wtop{display:grid;grid-template-columns:168px minmax(0,1fr);gap:6px 16px;align-items:center;line-height:1.55}.wpic{line-height:0}.wgo{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}.wgo .did{font-weight:700}.wslots{flex-wrap:wrap}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.wcard{font:inherit;color:inherit;border:2px solid var(--line);border-radius:14px;background:var(--paper);padding:8px 4px;cursor:pointer;display:grid;justify-items:center;gap:0;text-align:center;line-height:1.35}.wcard b{font-size:.92rem}.wcard span{font-family:var(--font-en);font-size:.8rem;color:var(--muted)}.wcard small{font-size:.8rem;font-weight:700;color:#9a6a00}.wcard.own{border-color:#7fc49a}.wcard.own small{color:#1f6b45}.wcard.lock svg{filter:grayscale(1) opacity(.6)}.wcard.lock small{color:var(--muted)}.wcard[aria-pressed="true"]{border-color:#e0a81a;box-shadow:0 0 0 2px #e0a81a}
+.bstlog{list-style:none;margin:0;padding:0;display:grid;gap:4px}.bstlog li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;line-height:1.5;border-top:1px dashed var(--line);padding-top:4px}
+.tombs{display:grid;gap:10px}.tombs>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;line-height:1.55}
+.lastw{font-family:var(--font-en);font-style:italic}
+#chestPic svg.beast{width:170px;height:170px}
+@media (max-width:520px){.bstcard{grid-template-columns:86px minmax(0,1fr);gap:4px 10px}.bstcard .pic svg{width:86px;height:86px}.foes{gap:6px}.foe{padding:8px 3px}.foe>svg{width:70px;height:70px}.foe>b{font-size:.9rem}.wtop{grid-template-columns:104px minmax(0,1fr);gap:4px 10px;position:sticky;top:-14px;z-index:2;background:var(--card);padding:6px 0;margin-top:-8px}.wpic svg{width:104px;height:104px}.duel{grid-template-columns:80px minmax(0,1fr) 88px;gap:2px 6px}.duel .pic{height:82px}.duel .pic svg{width:82px;height:82px}#arMe svg{width:74px;height:74px}.duel .say span{font-size:.86rem}.moves{gap:6px}.moves button{padding:8px 3px}.moves button>b{font-size:.92rem}.moves button span{font-size:.76rem}.moves button small{font-size:.74rem}.bsttabs{padding:8px 10px 0}.wgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (prefers-reduced-motion: no-preference){.beast .zz{animation:bstz 2.4s ease-in-out infinite}.beast .fx{animation:bstfx 3.2s ease-in-out infinite}.arena .pic.dash svg{animation:bstdash .5s}.arena .pic.dashl svg{animation:bstdashl .5s}.bstcard.last .pic svg{animation:bstshake 1.6s ease-in-out infinite}}
+@keyframes bstz{0%,100%{opacity:.35;transform:translateY(4px)}50%{opacity:1;transform:translateY(-3px)}}
+@keyframes bstfx{0%,100%{transform:translateY(2px)}50%{transform:translateY(-4px)}}
+@keyframes bstdash{40%{transform:translateX(26px) rotate(8deg)}}
+@keyframes bstdashl{40%{transform:translateX(-26px) rotate(-8deg)}}
+@keyframes bstshake{0%,86%,100%{transform:none}90%{transform:rotate(-5deg)}95%{transform:rotate(5deg)}}
+:root[data-theme="dark"] .wcard small,:root[data-theme="dark"] .wcard.lock small{color:#ffd98a}:root[data-theme="dark"] .wcard.own small{color:#8fd8ac}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .wcard small{color:#ffd98a}:root:not([data-theme="light"]) .wcard.own small{color:#8fd8ac}}
+/* 視窗的標題、分頁、按鈕不可以被長長的清單壓扁（商品變多才發現分頁只剩一條線） */
+.avbox>.avtop,.avbox>.avtabs,.avbox>.avact,.avbox>.bsttabs{flex:none}.avbox>#avGrid,.avbox>.gfbody{flex:1 1 auto;min-height:0}.shopgrid{grid-auto-rows:max-content}#gfItems{height:min(46vh,380px)}
+.avact .ghostbtn,.avact .primary{white-space:nowrap}.earn{margin-top:2px}.earn summary{cursor:pointer}
+/* 商店：篩選列、英文名字、新上架 */
+.shopbar{grid-column:1/-1;display:flex;gap:6px;overflow-x:auto;min-height:56px;box-sizing:border-box;align-items:center;position:sticky;top:-10px;z-index:3;background:var(--card);margin:-10px -12px 0;padding:10px 12px 8px;scrollbar-width:thin}
+#gfItems{padding:10px 4px}#gfItems .shopbar{margin:-10px -4px 0;padding:8px 4px}
+.shopbar button{flex:0 0 auto;font:inherit;font-size:.88rem;font-weight:700;border:1px solid var(--line);border-radius:99px;background:var(--paper);color:inherit;min-height:38px;padding:4px 13px;cursor:pointer;white-space:nowrap}.shopbar button small{font-weight:500;color:var(--muted)}
+.shopbar button[aria-pressed="true"]{background:var(--board);border-color:var(--chalk);color:#fff}.shopbar button[aria-pressed="true"] small{color:#fff}
+.shopcard{position:relative}.shopcard .have{color:var(--ok)}.shopcard .en{font-family:var(--font-en);font-size:.78rem;color:var(--muted);line-height:1.2;margin-top:-3px}.shopcard .newt{position:absolute;top:4px;left:5px;font-size:.68rem;font-weight:800;background:#e2445f;color:#fff;border-radius:6px;padding:1px 5px;line-height:1.4}
+.shopnone{grid-column:1/-1;margin:12px 0;text-align:center;color:var(--muted)}
+/* 寵物：點一下會表演 */
+.petbox.has{grid-template-columns:auto minmax(0,1fr) auto}.petbox .petbtn{padding:0;background:none;border-radius:14px;line-height:0;align-self:center}.petbox .petbtn:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}
+.petpic{overflow:visible}.petacts{display:grid;gap:6px}.petacts button{min-height:36px}.petacts .bigm{background:#ff9a5c}
+.petbox .petsay{grid-column:1/-1;margin:0}.petbox .petsay:empty{display:none}
+.petpic .p,.petpic .au{transform-box:fill-box;transform-origin:50% 60%}
+@media (max-width:460px){.petbox.has{grid-template-columns:auto minmax(0,1fr)}.petacts{grid-column:1/-1;display:flex;flex-wrap:wrap}}
+@media (prefers-reduced-motion: no-preference){
+.petpic.t-hop .p{animation:ptHop .9s ease-in-out}.petpic.t-wig .p{animation:ptWig 1s ease-in-out}.petpic.t-spin .p{animation:ptSpin 1s linear}.petpic.t-flip .p{animation:ptFlip 1s cubic-bezier(.4,0,.3,1)}.petpic.t-fly .p{animation:ptFly 1.3s ease-in-out}
+.petpic.t-twin .c1{animation:ptTw1 1.3s ease-in-out both}.petpic.t-twin .c2{animation:ptTw2 1.3s ease-in-out both}.petpic.t-guard .au{animation:ptGuard 1.3s ease-in-out}.petpic.t-guard .p{animation:ptHop 1.1s ease-in-out}
+@keyframes ptHop{0%,45%,100%{transform:none}22%{transform:translateY(-24px) scale(.96,1.06)}50%{transform:scale(1.08,.9)}72%{transform:translateY(-12px)}}
+@keyframes ptWig{0%,100%{transform:none}15%,55%{transform:rotate(-13deg) translateX(-5px)}35%,75%{transform:rotate(13deg) translateX(5px)}}
+@keyframes ptSpin{0%,100%{transform:none}25%{transform:scaleX(-1)}50%{transform:scaleX(1)}75%{transform:scaleX(-1)}}
+@keyframes ptFlip{0%{transform:none}50%{transform:translateY(-30px) rotate(180deg)}100%{transform:rotate(360deg)}}
+@keyframes ptFly{0%,100%{transform:none}25%{transform:translate(-16px,-30px) rotate(-12deg)}60%{transform:translate(16px,-36px) rotate(12deg)}}
+@keyframes ptTw1{0%,100%{transform:none;opacity:0}30%,70%{transform:translateX(-52px) scale(.86);opacity:.75}}
+@keyframes ptTw2{0%,100%{transform:none;opacity:0}30%,70%{transform:translateX(52px) scale(.86);opacity:.75}}
+@keyframes ptGuard{0%{transform:none}60%{transform:rotate(200deg) scale(1.25)}100%{transform:rotate(360deg)}}
+}
 /* 出題 */
 .gfbody input[type=text]{width:100%;min-width:0;min-height:42px}
 .askchips{display:flex;flex-wrap:wrap;gap:6px}.askchips button{font:inherit;font-family:var(--font-en);border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:5px 9px;min-height:36px;cursor:pointer}
@@ -639,6 +710,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <div id="oweList" class="owelist"></div>
   </div>
   <div class="chcard tmcard hidden" id="tmCard" aria-live="polite"></div>
+  <div class="chcard bstcard hidden" id="bstCard"></div>
   <div class="chcard plcard hidden" id="plCard" aria-live="polite"></div>
   <div class="chcard hidden" id="chCard" aria-live="polite"></div>
   <div class="chcard bscardbox hidden" id="bsCard"></div>
@@ -759,6 +831,13 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem">👹</div><div><b>BOSS 戰</b><div class="hint">每一隻的打法都不一樣，點一隻看看要怎麼打。</div></div><button type="button" class="avx" id="bsClose" aria-label="關閉">✕</button></div>
     <div class="gfbody"><div id="bsHead">載入中…</div><div id="bsList"></div></div>
+  </div>
+</div>
+<div class="avmodal hidden" id="bstModal" role="dialog" aria-modal="true" aria-label="班級聖獸">
+  <div class="avbox bsbox">
+    <div class="avtop"><div id="bstIcon"></div><div><b id="bstTitle">班級聖獸</b><div class="hint" id="bstSub"></div></div><button type="button" class="avx" data-close="bstModal" aria-label="關閉">✕</button></div>
+    <div class="bsttabs" role="tablist"><button type="button" role="tab" data-tab="war">⚔️ 出擊</button><button type="button" role="tab" data-tab="wear">👒 衣櫥</button><button type="button" role="tab" data-tab="diary">📖 日記</button></div>
+    <div class="gfbody" id="bstBody"></div>
   </div>
 </div>
 <div class="avmodal hidden" id="plModal" role="dialog" aria-modal="true" aria-label="押自己">
@@ -900,7 +979,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=0212966e"></script>
+<script src="avatar.js?v=1c3d6fee"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -1615,7 +1694,7 @@ function finish(){
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
   if (s.duel && s.log.length) setTimeout(() => finishDuel(s), 300);
-  $('rBoss').classList.add('hidden'); document.querySelector('#result .score').classList.toggle('hidden', !!s.bs); $('againBtn').textContent = s.bs ? s.bs.tm ? '回到三人團' : '回到 BOSS 圖鑑' : '同範圍再測一次';
+  $('rBoss').classList.add('hidden'); document.querySelector('#result .score').classList.toggle('hidden', !!s.bs); $('againBtn').textContent = s.bs ? s.bs.tm ? '回到三人團' : s.bs.bt ? '回到聖獸' : '回到 BOSS 圖鑑' : '同範圍再測一次';
   if (s.bs) {
     bossStop(s); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length;
     s.wrong = s.wrong.filter((w, i) => s.wrong.findIndex(x => x.st === w.st) === i);   // 彈回來又錯的題只列一次
@@ -1856,6 +1935,7 @@ async function loadChallenge(pre, fresh){   // fresh：剛交卷，要最新的�
     if (!j.ok || !j.quests || seat !== $('seat').value) return;
     const before = CH && CH.seat === seat ? CH : null;
     CH = Object.assign(j, {seat});
+    if (j.play && j.play.hunger) setOff(j.play.hunger.off);
     drawChallenge(before);
   } catch (e) {}
 }
@@ -1901,7 +1981,7 @@ function drawChallenge(before){
 // 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
 const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
 const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
-function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['tmCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal'].forEach(id => $(id).classList.add('hidden')); }
+function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
 document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
 ['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
 async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
@@ -1973,32 +2053,299 @@ $('plGo').onclick = async () => {
   if (!j) { $('plGo').disabled = false; return; }
   $('plModal').classList.add('hidden'); burst($('plCard')); $('plCard').scrollIntoView({block: 'nearest', behavior: 'smooth'});
 };
-// ---- 班級聖獸
-function bstBar(b, small){
+// ---- 班級聖獸：不餵會餓死、可以和別班互打、可以打扮
+// 吃飽沒、剩幾顆心、攻勢多少都由伺服器算（Code.gs「班級聖獸」），這裡只負責畫。伺服器還是舊版（沒有 hunger）就只有原本的餵食。
+const BSTX = {   // 每一隻的台詞［英文, 中文］和三招的名字
+  '904': {c: ['#16305c', '#3b6fd1'], hi: ['You dare wake a dragon?', '你敢吵醒一條龍？'], hit: ['My scales! That stings!', '我的鱗片！好痛！'], miss: ['Is that a tickle?', '你在幫我抓癢嗎？'], bye: ['I will be back tomorrow!', '我明天會回來的！'], mv: [['🐾', '龍爪', 'Claw Slash'], ['🌊', '龍息', 'Dragon Breath'], ['⚡', '雷霆萬鈞', 'Thunderstorm']]},
+  '915': {c: ['#1b4a30', '#3fa66b'], hi: ['Stay out of my forest!', '不准進我的森林！'], hit: ['Watch my antlers!', '小心我的鹿角！'], miss: ['Too slow for a deer!', '對一隻鹿來說太慢了！'], bye: ['The forest will remember this.', '森林會記住這件事的。'], mv: [['🦌', '鹿角衝撞', 'Antler Rush'], ['🍃', '落葉飛刀', 'Leaf Blade'], ['🌸', '森林之怒', 'Forest Fury']]},
+  '916': {c: ['#6b1f14', '#e2445f'], hi: ['Careful. I am hot today.', '小心，我今天很燙。'], hit: ['Hey! Not my feathers!', '喂！不要拔我的羽毛！'], miss: ['You missed me!', '沒打到我！'], bye: ['A phoenix always rises again.', '鳳凰一定會再飛起來。'], mv: [['🪶', '羽刃', 'Feather Cut'], ['🔥', '烈焰', 'Flame Burst'], ['☀️', '日輪俯衝', 'Solar Dive']]}
+};
+const BSTSAY = {egg: ['Knock, knock! Let me out!', '叩叩！放我出去！'], soon: ['I will be hungry soon.', '我快要開始會肚子餓了。'], sleep: ['Zzz… No school today.', 'Zzz……今天不用上學。'], full: ['Yum! I am so full!', '好好吃！我好飽！'], ok: ['Is it lunchtime yet?', '可以吃飯了嗎？'], sad: ['My stomach is growling…', '我的肚子咕嚕咕嚕叫……'], weak: ['Please… just one bite…', '拜託……給我一口就好……']};
+const MVK = {e: '英翻中', c: '中翻英', s: '例句填空'}, MVC = ['#2f8f5b', '#3b6fd1', '#b8323f'];
+const bstOf = c => { const p = PLAY(); return (p && p.beasts && p.beasts.find(b => b.cls === c)) || null; };
+const bstMine = () => { const p = PLAY(); return p && p.fed ? bstOf(p.fed.cls) : null; };
+const bstNew = () => { const p = PLAY(); return !!(p && p.hunger && AV.wear); };
+const bstName = b => `${b.name}・${b.form}${b.star ? ' ' + '⭐'.repeat(Math.min(5, b.star)) : ''}`;
+const bstFeel = b => { const h = PLAY().hunger; return !b.stage ? 'egg' : h.soon ? 'soon' : !h.on ? 'sleep' : b.ate ? 'full' : b.h <= 1 ? 'weak' : b.h === 2 ? 'sad' : 'ok'; };
+const bstMood = b => ({sleep: 'sleep', full: 'happy', sad: 'sad', weak: 'weak'})[bstNew() ? bstFeel(b) : ''] || '';
+const bstPic = (b, size, o) => AV.beast(b.cls, b.stage, size, `${b.cls} 的聖獸：${bstName(b)}`, Object.assign({m: bstMood(b), w: b.wear || {}}, o));
+const bstHearts = b => b.stage ? `<span class="hearts" role="img" aria-label="剩 ${b.h} 顆心">${'❤️'.repeat(b.h)}${'🤍'.repeat(Math.max(0, 3 - b.h))}</span>` : '';
+const bstHas = (it, b) => it.need ? (it.need.win ? b.wins >= it.need.win : b.best >= it.need.age) : !!b.own[it.id];
+const bstVar = c => `--a:${BSTX[c].c[0]};--b:${BSTX[c].c[1]}`;
+function bstBar(b){
   const pct = Math.max(2, Math.min(100, Math.round((b.total - b.from) / (b.next - b.from) * 100)));
-  return `<div class="bstbar"><i class="c${b.cls}" style="width:${pct}%"></i></div>` + (small ? '' : '');
+  return `<div class="bstbar"><i class="c${b.cls}" style="width:${pct}%"></i></div>`;
 }
+function bstEat(b){   // 今天吃飽了沒，一句話
+  const h = PLAY().hunger;
+  if (!b.stage) return `還是一顆蛋，再 <b>${b.next - b.total}</b> 枚就孵出來`;
+  if (h.soon) return `<b>${tmDay(h.from)}</b>起會肚子餓：每個上課日要有 <b>${b.eat[b.stage]}</b> 個人餵`;
+  if (!h.on) return `放假日在睡覺，不會餓。${tmDay(h.next)}要吃飯`;
+  if (!b.need) return `今天剛孵出來，${tmDay(h.next)}開始要吃飯`;
+  if (b.ate === 'feed') return `今天有 <b>${b.k}</b> 個人餵，吃飽了！`;
+  if (b.ate === 'win') return '今天打贏，搶到一頓飯，吃飽了！';
+  return `今天 ${b.need} 個人餵才會飽，還差 <b>${b.need - b.k}</b> 個人`;
+}
+const bstFew = x => x.n ? `只有 ${x.n} 個人餵（要 ${x.need} 個）` : `沒有人餵（要 ${x.need} 個）`;
+const bstPips = b => b.need && !b.ate ? `<span class="eatpips" aria-hidden="true">${Array.from({length: b.need}, (_, i) => `<i class="${i < b.k ? 'on' : ''}">🍖</i>`).join('')}</span>` : '';
+
+// 首頁上面的小卡片：今天要不要餵，一眼看得到
+function drawBstCard(){
+  const el = $('bstCard'), p = PLAY(), B = bstMine();
+  if (!B || !bstNew()) { el.classList.add('hidden'); return; }
+  const low = B.need && !B.ate, did = p.fed.today > 0, poor = ME && ME.coin < 20;
+  el.className = 'chcard bstcard' + (low && B.h <= 1 ? ' last' : low ? ' hungry' : '');
+  el.innerHTML = `<button type="button" class="pic" data-bst="wear" aria-label="看${B.name}的衣櫥">${bstPic(B, 96)}</button><div class="in"><h3>${B.name}${bstHearts(B)}<small>${B.cls} 的聖獸・${B.form}${B.gen > 1 ? `・第 ${B.gen} 代` : ''}</small></h3>` +
+    `<div>${low && B.h <= 1 ? '<b class="alarm">今天沒吃飽就會餓死！</b>' : ''}${bstEat(B)}</div>${bstPips(B)}` +
+    `<div class="bstact">${did && !B.ate && B.need ? '<span class="did">✓ 你餵過了，找同學一起</span>' : did ? '<span class="did">✓ 你今天餵過了</span>' : `<button type="button" class="minibtn big" data-eat1 ${poor ? 'disabled' : ''}>餵 20 🪙</button>`}` +
+    `<button type="button" class="ghostbtn" data-bst="war">⚔️ 出擊</button><button type="button" class="ghostbtn" data-bst="wear">👒 打扮</button></div><div class="hint" id="bstMsg1" aria-live="polite"></div></div>`;
+  bstBind(el);
+  const f = el.querySelector('[data-eat1]'); if (f) f.onclick = () => { f.disabled = true; bstFeed(20, $('bstMsg1')); };
+}
+function bstBind(el){ el.querySelectorAll('[data-bst]').forEach(x => x.onclick = () => openBst(x.dataset.bst)); }
+async function bstFeed(n, msg){
+  const id = msg.id, j = await spend({type: 'beast', n}, msg), B = bstMine();
+  if (!j) { const m = msg.textContent; drawBeast(); if ($(id)) $(id).textContent = m; return; }
+  drawBeast(n); try { SND.ok(1); } catch (e) {}
+  if (j.evolved) { confetti(); tip(`🎉 你餵下關鍵的一口，${B.cls} 的${B.name}${B.stage === 1 ? '破殼出生了！' : `進化成「${esc(j.evolved)}」了！`}`); }
+  else if (j.full) { confetti(); tip(`🍖 你就是第 ${B.need} 個人！${B.name}今天吃飽了。`); }
+}
+
+// 頁面下面的大面板
 function drawBeast(eat){
   const box = $('beastBox'), p = PLAY();
-  if (!p || !p.beasts || !window.AV || !AV.beast) { box.classList.add('hidden'); return; }
-  const F = p.rules.beast, my = p.fed, B = p.beasts.find(b => my && b.cls === my.cls) || p.beasts[0], rest = p.beasts.filter(b => b !== B);
-  const nm = b => `${b.name}・${b.form}${b.star ? ' ' + '⭐'.repeat(Math.min(5, b.star)) : ''}`, left = my ? F.day - my.today : 0;
-  const goal = b => b.stage < F.form.length - 1 ? `進化成「${F.form[b.stage + 1]}」` : '多一顆 ⭐';
-  box.innerHTML = `<div class="bstmain"><div class="pic${eat ? ' yum' : ''}">${AV.beast(B.cls, B.stage, 200, B.cls + ' 的聖獸：' + nm(B))}${eat ? `<span class="bsteat">+${eat} 🍖</span>` : ''}</div><div>` +
-    `<h2>${B.cls} 的聖獸：${nm(B)}</h2>${bstBar(B)}<div>全班一共餵了 <b>${B.total}</b> 枚，再 <b>${B.next - B.total}</b> 枚就${goal(B)}</div>` +
+  if (!p || !p.beasts || !window.AV || !AV.beast) { box.classList.add('hidden'); $('bstCard').classList.add('hidden'); return; }
+  const v2 = bstNew(), F = p.rules.beast, my = p.fed, B = bstMine() || p.beasts[0], rest = p.beasts.filter(b => b !== B), left = my ? F.day - my.today : 0, say = v2 && BSTSAY[bstFeel(B)];
+  const goal = b => b.stage < F.form.length - 1 ? b.stage ? `進化成「${F.form[b.stage + 1]}」` : '孵出來' : '多一顆 ⭐';
+  box.innerHTML = `<div class="bstmain"><div class="pic${eat ? ' yum' : ''}">${bstPic(B, 200)}${eat ? `<span class="bsteat">+${eat} 🍖</span>` : ''}${say ? `<p class="bstsay"><span lang="en">${esc(say[0])}</span><small>${esc(say[1])}</small></p>` : ''}</div><div>` +
+    `<h2>${B.cls} 的聖獸：${bstName(B)}</h2>${v2 ? `<div class="bststate">${bstHearts(B)}<span>${bstEat(B)}</span></div>${bstPips(B)}` : ''}${bstBar(B)}<div>全班一共餵了 <b>${B.total}</b> 枚，再 <b>${B.next - B.total}</b> 枚就${goal(B)}</div>` +
     (my ? `<div class="bstfeed">${F.give.map(n => `<button type="button" class="minibtn" data-eat="${n}" ${n > left || (ME && ME.coin < n) ? 'disabled' : ''}>餵 ${n} 🪙</button>`).join('')}</div>` +
-      `<div class="hint" id="bstMsg" aria-live="polite">${left > 0 ? `你一共餵過 ${my.all} 枚，今天還可以餵 ${left} 枚（每人每天最多 ${F.day}）。` : '你今天餵飽牠了，明天再來！'}</div>` : '') + '</div></div>' +
-    (B.top.length ? `<div class="bsttop"><b>🍖 貢獻榜</b>${B.top.map((x, i) => `<span>${['🥇', '🥈', '🥉'][i] || i + 1 + '.'} ${esc(x.given)} ${x.n}</span>`).join('')}</div>` : '') +
-    `<div class="bstmini">${rest.map(b => `<div>${AV.beast(b.cls, b.stage, 58, b.cls + ' 的聖獸：' + nm(b))}<span><b>${b.cls}</b> ${nm(b)}${bstBar(b, true)}<small class="hint">${b.total} / ${b.next}</small></span></div>`).join('')}</div>` +
-    `<div class="hint">每隻需要的量按各班人數算，人少的班不吃虧。「押自己」沒做到的代幣也會變成飼料${B.lost ? `（目前 ${B.lost} 枚）` : ''}。養到「${F.form[3]}」，全班都能帶「小${B.name}」當寵物。</div>`;
-  box.classList.remove('hidden');
-  box.querySelectorAll('[data-eat]').forEach(b => b.onclick = async () => {
-    const n = +b.dataset.eat; box.querySelectorAll('[data-eat]').forEach(x => x.disabled = true);
-    const j = await spend({type: 'beast', n}, $('bstMsg'));
-    if (!j) { const m = $('bstMsg').textContent; if (CH && CH.play === p) { drawBeast(); $('bstMsg').textContent = m; } return; }
-    drawBeast(n); try { SND.ok(1); } catch (e) {}
-    if (j.evolved) { confetti(); tip(`🎉 你餵下關鍵的一口，${B.cls} 的${B.name}進化成「${esc(j.evolved)}」了！`); }
-  });
+      `<div class="hint" id="bstMsg" aria-live="polite">${left > 0 ? `你一共餵過 ${my.all} 枚，今天還可以餵 ${left} 枚（每人每天最多 ${F.day}）。${v2 && B.need && !my.today ? '餵多少都算一個人。' : ''}` : '你今天餵到上限了，明天再來！'}</div>` : '') +
+    (v2 ? `<div class="bstact"><button type="button" class="ghostbtn" data-bst="war">⚔️ 出擊</button><button type="button" class="ghostbtn" data-bst="wear">👒 衣櫥</button><button type="button" class="ghostbtn" data-bst="diary">📖 日記${B.tombs.length ? '和紀念碑' : ''}</button></div>` : '') + '</div></div>' +
+    (B.top.length ? `<div class="bsttop"><b>🍖 ${B.gen > 1 ? '這一代的' : ''}貢獻榜</b>${B.top.map((x, i) => `<span>${['🥇', '🥈', '🥉'][i] || i + 1 + '.'} ${esc(x.given)} ${x.n}</span>`).join('')}</div>` : '') +
+    `<div class="bstmini">${rest.map(b => `<div>${bstPic(b, 64)}<span><b>${b.cls}</b> ${bstName(b)}${v2 ? bstHearts(b) : ''}${bstBar(b)}<small class="hint">${b.total} / ${b.next}${v2 && b.gen > 1 ? `・第 ${b.gen} 代` : ''}</small></span></div>`).join('')}</div>` +
+    `<div class="hint">${v2 ? '每個上課日要有夠多人餵，連續沒吃飽就會<b>餓死，要從蛋重新養</b>。' : ''}需要的量按各班人數算，人少的班不吃虧。「押自己」沒做到的代幣也會變成飼料${B.lost ? `（目前 ${B.lost} 枚）` : ''}。養到「${F.form[3]}」，全班都能帶「小${B.name}」當寵物。</div>`;
+  box.classList.remove('hidden'); bstBind(box);
+  box.querySelectorAll('[data-eat]').forEach(b => b.onclick = () => { box.querySelectorAll('[data-eat]').forEach(x => x.disabled = true); bstFeed(+b.dataset.eat, $('bstMsg')); });
+  drawBstCard();
+  if (v2 && !$('bstModal').classList.contains('hidden')) drawBst();
+  if (v2) setTimeout(bstNews, 1700);
+}
+function bstTake(j){   // 伺服器回了新的狀態
+  if (!j || !j.beast || !CH || !CH.play) return;
+  Object.assign(CH.play, j.beast); drawBeast();
+}
+
+// ---------- 視窗：出擊／衣櫥／日記
+let BSTAB = 'war', BSTO = '', BW = null, BWS = 'hat', bstBusy = false;   // BSTO 選了打誰；BW 正在試穿的一套；BWS 衣櫥開到哪一格
+function openBst(tab){
+  if (!bstNew()) return;
+  BSTAB = tab || 'war'; BSTO = ''; BW = null;
+  $('bstModal').classList.remove('hidden'); drawBst(); $('bstBody').scrollTop = 0;
+}
+$('bstModal').addEventListener('click', e => { if (e.target === $('bstModal')) $('bstModal').classList.add('hidden'); });
+document.querySelectorAll('#bstModal [data-tab]').forEach(b => b.onclick = () => { BSTAB = b.dataset.tab; BW = null; drawBst(); $('bstBody').scrollTop = 0; });
+const bstDemo = () => !bstMine();   // 老師帳號沒有班級：可以試打，不留紀錄
+const bstMe = () => bstMine() || PLAY().beasts[0];
+function drawBst(){
+  const B = bstMe();
+  $('bstIcon').innerHTML = bstPic(B, 56); $('bstTitle').textContent = `${B.cls} 的${B.name}`; $('bstSub').innerHTML = `${B.form}${B.gen > 1 ? `・第 ${B.gen} 代` : ''} ${bstHearts(B)}`;
+  document.querySelectorAll('#bstModal [data-tab]').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === BSTAB));
+  ({war: bstWarTab, wear: bstWearTab, diary: bstDiaryTab})[BSTAB](B);
+}
+const bstFoe = (B, t) => t === 'wild' ? {name: B.wildName, npc: B.wild} : bstOf(t);   // npc：來偷飼料的野怪，借用 BOSS 的圖和台詞
+const bstFoePic = (f, size, m) => f.npc ? AV.boss(f.npc, size, {m: m === 'hit' ? 1 : m === 'ko' ? 2 : 0, label: f.name}) : bstPic(f, size, m ? {m: m === 'ko' ? 'weak' : m} : {});
+function bstMoves(cls, left, hot){
+  const mv = PLAY().rules.beast.duel.mv;
+  return `<div class="moves">${mv.map((m, i) => { const x = BSTX[cls].mv[i]; return `<button type="button" data-mv="${i}" ${left(i) > 0 ? '' : 'disabled'} style="--c:${MVC[i]}"><b>${x[0]} ${x[1]}</b><span lang="en">${x[2]}</span><small>${MVK[m.j]}・<b>${m.d + (hot ? 1 : 0)}</b> 點・${left(i) > 0 ? `剩 ${left(i)} 次` : '用完了'}</small></button>`; }).join('')}</div>`;
+}
+function bstWarTab(B){
+  const p = PLAY(), F = p.rules.beast, demo = bstDemo(), hits = demo ? 0 : p.fed.hits, T = p.beasts.filter(b => b !== B).map(b => b.cls).concat('wild'), why = t => demo ? '' : B.war[t].why, shut = T.every(why) ? why('wild') : '';
+  if (BSTO && why(BSTO)) BSTO = '';
+  const card = t => { const f = bstFoe(B, t), w = B.war[t], pc = Math.min(100, Math.round(w.acc / B.def * 100)), off = why(t);
+    return `<button type="button" class="foe${off ? ' off' : ''}" data-to="${t}" aria-pressed="${BSTO === t}" ${off ? 'disabled' : ''} style="${t === 'wild' ? bossVar(f.npc) : bstVar(t)}">${bstFoePic(f, 84)}<b>${t === 'wild' ? '偷飼料的' + esc(f.name) : `${t} ${f.name}`}</b>${t === 'wild' ? '<small>打跑牠，搶回一頓飯</small>' : bstHearts(f) || '<small>蛋</small>'}` +
+      `<span class="atk"><i style="width:${pc}%"></i></span><small>${off ? esc(off) : `攻勢 ${w.acc} / ${B.def}${w.rev ? '・<b>還手 ×' + F.rev + '</b>' : ''}`}</small></button>`; };
+  $('bstBody').innerHTML = (shut ? `<div class="bstshut">${esc(shut)}</div>` : `<div class="bsthint">${demo ? '老師試打：不會留下紀錄。' : hits >= F.round ? `你今天出擊 ${F.round} 次了，換同學上場。` : `你今天還可以出擊 <b>${F.round - hits}</b> 次。`}全班的攻勢會加在一起，加滿就打破對方的防線。</div>`) +
+    `<div class="foes">${T.map(card).join('')}</div>` + (BSTO ? `<div class="mvask">先出哪一招？</div>${bstMoves(B.cls, i => F.duel.mv[i].pp)}` : '') + '<div class="hint" id="bstWarMsg" aria-live="polite"></div>' +
+    `<div class="bshow"><b>怎麼打</b><ul class="tmhow"><li>一次 ${F.duel.n} 題，每一題自己選要出哪一招：越難的題型打得越痛。答錯會被反擊，${F.duel.life} 面護盾用完就收兵。連對 3 題起，每一招多 1 點。</li><li>打破防線：對方掉一顆心，<b>我們的聖獸搶到一頓飯</b>，今天就算吃飽。</li><li><b>攻擊打不死</b>：只剩一顆心的不能打，剛被打破過的隔天也要休息。會餓死，只有一個原因：沒人餵。</li><li>被打破防線的班，隔天還手的攻勢 ×${F.rev}。</li><li>要多少攻勢是看自己班的人數，人少的班不吃虧。聖獸每高一階，每次出擊多 1 點。</li></ul></div>`;
+  if (hits >= F.round && !shut) $('bstBody').querySelectorAll('.foe').forEach(x => x.disabled = true);
+  $('bstBody').querySelectorAll('[data-to]').forEach(x => x.onclick = () => { BSTO = x.dataset.to; drawBst(); const m = $('bstBody').querySelector('.moves'); if (m) m.scrollIntoView({block: 'nearest', behavior: 'smooth'}); });
+  $('bstBody').querySelectorAll('[data-mv]').forEach(x => x.onclick = () => bstFight(BSTO, +x.dataset.mv));
+}
+function bstWearTab(B){
+  const cat = AV.items && AV.items.beast, demo = bstDemo(), did = !demo && (B.did || []).includes(+$('seat').value);
+  if (!cat) { $('bstBody').innerHTML = '<div class="bstshut">衣櫥還沒載入，請重新整理頁面。</div>'; return; }
+  if (!BW) BW = Object.assign({}, B.wear);
+  const has = it => bstHas(it, B), find = k => cat.items.find(x => x.id === k), pick = BW[BWS] && find(BWS + ':' + BW[BWS]), buy = Object.keys(BW).map(s => find(s + ':' + BW[s])).filter(it => it && !has(it));
+  const same = cat.slots.every(s => (BW[s.key] || '') === (B.wear[s.key] || '')), it = pick && !has(pick) ? pick : buy[0];
+  const state = x => has(x) ? x.need ? '🏅 戰利品' : `${esc(B.own[x.id])} 送的` : x.need ? `🔒 ${x.need.win ? `打贏 ${x.need.win} 次（${B.wins}）` : `活過 ${x.need.age} 個上課日（${B.best}）`}` : `${x.s} 🪙`;
+  $('bstBody').innerHTML = `<div class="wtop"><div class="wpic">${bstPic(B, 168, {w: BW, m: ''})}</div><div><div>${B.by ? `現在這一套是 <b>${esc(B.by)}</b> 搭配的。` : '還沒有人幫牠打扮過。'}</div>` +
+    `<div class="wgo">${it ? it.need ? `<span class="did">「${esc(it.name)}」還沒解鎖：${state(it)}</span>` : `<button type="button" class="primary" id="wBuy" ${demo || (ME && ME.coin < it.s) ? 'disabled' : ''}>送牠「${esc(it.name)}」 ${it.s} 🪙</button>${ME && ME.coin < it.s ? `<span class="hint">你有 ${ME.coin} 枚</span>` : ''}` : same ? '<span class="did">穿著這一套</span>' : `<button type="button" class="primary" id="wPut" ${demo || did ? 'disabled' : ''}>${did ? '你今天換過了' : '幫牠換上'}</button>`}${same ? '' : '<button type="button" class="ghostbtn" id="wBack">換回來</button>'}</div><div class="hint" id="wMsg" aria-live="polite"></div></div></div>` +
+    `<div class="wslots" role="tablist">${cat.slots.map(s => `<button type="button" role="tab" data-slot="${s.key}" aria-selected="${s.key === BWS}">${esc(s.name)}</button>`).join('')}</div>` +
+    `<div class="wgrid">${cat.items.filter(x => x.id.startsWith(BWS + ':')).sort((a, b) => (has(b) - has(a)) || (!!a.need - !!b.need) || (a.s || 0) - (b.s || 0)).map(x => { const id = x.id.split(':')[1]; return `<button type="button" class="wcard${has(x) ? ' own' : x.need ? ' lock' : ''}" data-w="${id}" aria-pressed="${BW[BWS] === id}">${AV.beast(B.cls, Math.max(1, B.stage), 84, x.name, {w: {[BWS]: id}})}<b>${esc(x.name)}</b><span lang="en">${esc(x.en)}</span><small>${state(x)}</small></button>`; }).join('')}</div><div class="hint">衣櫥是全班共用的，餓死重養也會留著。送牠一件會寫上你的名字；換裝每人每天一次。</div>`;
+  const redraw = () => { const y = $('bstBody').scrollTop; bstWearTab(B); $('bstBody').scrollTop = y; };
+  $('bstBody').querySelectorAll('[data-slot]').forEach(x => x.onclick = () => { BWS = x.dataset.slot; redraw(); });
+  $('bstBody').querySelectorAll('[data-w]').forEach(x => x.onclick = () => { if (BW[BWS] === x.dataset.w) delete BW[BWS]; else { buy.forEach(z => { const a = z.id.split(':'); if (a[0] !== BWS) { if (B.wear[a[0]]) BW[a[0]] = B.wear[a[0]]; else delete BW[a[0]]; } }); BW[BWS] = x.dataset.w; } redraw(); });   // 一次只試一件還沒有的，不然不知道要送哪件
+  if ($('wBack')) $('wBack').onclick = () => { BW = null; redraw(); };
+  if ($('wBuy')) $('wBuy').onclick = async () => {
+    const b = $('wBuy'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = `確定花 ${it.s} 枚？再按一次`; return; }
+    b.disabled = true; const j = await spend({type: 'beast', act: 'buy', id: it.id}, $('wMsg'));
+    if (!j) { b.disabled = false; delete b.dataset.sure; return; }
+    BW = null; drawBeast(); confetti(); tip(`🎁 ${bstMe().name}收到你送的「${esc(it.name)}」，馬上穿上了！`); setTimeout(() => loadNews(false), 1200);
+  };
+  if ($('wPut')) $('wPut').onclick = async () => {
+    const b = $('wPut'); b.disabled = true; $('wMsg').textContent = '換裝中…';
+    const j = await postJ({type: 'beast', act: 'dress', o: BW});
+    if (!j.ok) { b.disabled = false; $('wMsg').textContent = '⚠️ ' + (j.error || '沒有成功'); return; }
+    BW = null; bstTake(j); tip(`👒 ${bstMe().name}換上新造型了！`);
+  };
+}
+function bstDiaryTab(B){
+  const p = PLAY(), F = p.rules.beast, L = B.log.slice().sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : 0);
+  const line = x => x.k === 'win' ? `⚔️ ${esc(x.who)}打出關鍵一擊，打破${bstOf(x.to) ? ` ${x.to} ${bstOf(x.to).name}的防線` : '野怪的防線'}` : x.k === 'dead' ? `🪦 第 ${x.gen} 代餓死了：${bstFew(x)}` : (x.k === 'hungry' ? `😢 ${bstFew(x)}，沒吃飽` : x.n >= x.need && x.need ? `🍖 ${x.n} 個人餵，吃飽了` : x.k === 'hit' && !x.need ? '' : '🍖 打贏搶到一頓飯') + (x.by ? `${x.need ? '；' : ''}💥 被 ${x.by} 打破防線` : '') + ` <span class="hearts">${'❤️'.repeat(x.h)}${'🤍'.repeat(3 - x.h)}</span>`;
+  $('bstBody').innerHTML = `<div class="bststate">${bstHearts(B)}<span>${bstEat(B)}</span></div>${B.who.length ? `<div>今天餵過的人：${B.who.map(esc).join('、')}</div>` : ''}${B.stage || B.best || B.wins ? `<div>${B.stage ? `這一代活了 <b>${B.days}</b> 個上課日・` : ''}最久紀錄 <b>${B.best}</b> 個上課日・打贏 <b>${B.wins}</b> 次</div>` : ''}` +
+    `<h4>📖 最近的日記</h4>${L.length ? `<ul class="bstlog">${L.map(x => `<li><b>${md(x.d)}</b><span>${line(x)}</span></li>`).join('')}</ul>` : `<div class="hint">還沒有紀錄。${p.hunger.soon ? tmDay(p.hunger.from) + '開始，每過一個上課日就會多一頁。' : ''}</div>`}` +
+    (B.tombs.length ? `<h4>🪦 紀念碑</h4><div class="tombs">${B.tombs.slice().reverse().map(t => `<div>${AV.tomb(B.cls, t.gen, 104)}<span><b>第 ${t.gen} 代${B.name}</b><br>養到「${esc(t.form)}」，撐了 ${t.days} 個上課日（到 ${md(t.to)}）<br>一共吃了 ${t.total} 枚${t.top.length ? `<br>最照顧牠的人：${t.top.map(esc).join('、')}` : ''}</span></div>`).join('')}</div>` : '') +
+    `<h4>養聖獸的規則</h4><ul class="tmhow"><li>每個上課日要有夠多<b>不同的人</b>餵，一個人最少 20 枚。越大隻吃越多：${F.form.slice(1).map((f, i) => `${f} ${B.eat[i + 1]} 人`).join('、')}。</li><li>吃飽補一顆心，沒吃飽掉一顆。三顆心掉光就餓死，<b>要從蛋重新養</b>。</li><li>週末、放假、寒假牠在睡覺，不會餓。</li><li>湊不到那麼多人？出擊打破別人的防線，也算吃飽一頓。</li><li>餓死的話，衣櫥裡的東西會留給下一代。</li></ul>`;
+}
+
+// ---------- 出擊
+async function bstFight(to, aim){
+  const p = PLAY(), B = bstMe(), demo = bstDemo(), seat = $('seat').value, msg = t => { if ($('bstWarMsg')) $('bstWarMsg').textContent = t; };
+  if (bstBusy) return; bstBusy = true; $('bstBody').querySelectorAll('button').forEach(x => x.disabled = true); msg('集合中…');
+  try { await loadJt(); } catch (e) {}
+  const j = !JT ? {ok: false, error: '寂天題庫載入失敗，請重新整理頁面'} : demo ? {ok: true} : await postJ({type: 'beast', act: 'go', to});
+  bstBusy = false; if (seat !== $('seat').value) return;
+  bstTake(j); if (!j.ok) { drawBst(); msg('⚠️ ' + (j.error || '沒有成功，請再試一次')); return; }
+  const me = bstMe(), f = Object.assign({}, bstFoe(me, to)), F = p.rules.beast, w = me.war[to], b = Object.assign({}, F.duel, {id: to, name: f.npc ? f.name : `${to} ${f.name}`, icon: '🐉'}), used = new Set();
+  const decks = b.mv.map(m => bossPick(JT.idx.filter(qi => { const q = DATA.bank[qi]; return q.j === m.j && q.u >= b.u[0] && q.u <= b.u[1]; }), m.pp, used));
+  $('bstModal').classList.add('hidden');
+  pendingQuiz = null; pendingMakeup = null; session_days = new Set(DATA.labels.map((_, i) => i));
+  start(decks.flat());
+  const s = session, X = f.npc ? BSX[f.npc] : BSTX[to];
+  if (demo && !f.npc && !f.stage) Object.assign(f, {stage: 2, form: '幼獸'});
+  s.items = []; s.order = [];
+  s.bs = {b, S: bossNew(b), D: {decks}, aim, back: [], log: [], v2: true, hot: false, paid: true, say: X.hi, bt: {to, f, X, me: Object.assign({}, me, demo && me.stage < 2 ? {stage: 2, form: '幼獸'} : {}), mul: w.rev ? F.rev : 1, acc: w.acc, def: me.def, demo, rid: Date.now().toString(36) + Math.random().toString(36).slice(2, 8)}};
+  s.kind = 'jt'; s.rangeText = 'BOSS 戰｜聖獸出擊・' + b.name;
+  $('quiz').classList.add('survmode', 'bossmode'); $('bossBar').classList.remove('hidden'); $('bossBar').style.cssText = f.npc ? bossVar(f.npc) : bstVar(to); $('quitBtn').textContent = '撤退';
+  bossDeal(s); show();
+}
+const bstDmg = G => duelHit(G.b, G.S, G.bt.me.stage, G.bt.mul);
+function drawDuel(s){   // 兩隻聖獸面對面
+  const G = s.bs, {b, S, bt} = G, el = $('bossBar'), d = bstDmg(G), left = Math.max(0, bt.def - bt.acc - d), x = BSTX[bt.me.cls].mv[G.cur.x];
+  if (!el.firstChild || G.drawn !== s) {
+    el.innerHTML = `<div class="duel"><div class="side"><div class="pic" id="arMe">${bstPic(bt.me, 96, {m: ''})}</div><b>${bt.me.name}</b><span id="arSh"></span></div><div class="mid"><div class="say"></div><span id="arSum"></span></div><div class="side"><div class="pic" id="arPic">${bstFoePic(bt.f, 104, '')}</div><b>${esc(b.name)}</b><div class="hp" role="img"><i></i></div><small id="arDl"></small></div></div><div class="mech" id="arMech"></div>`;
+    G.drawn = s;
+  }
+  $('arSh').textContent = '🛡️'.repeat(Math.max(0, S.life)) + '▫️'.repeat(Math.max(0, b.life - S.life));
+  $('arSum').innerHTML = `這次 <b>${d}</b> 點`;
+  el.querySelector('.hp i').style.width = left / bt.def * 100 + '%'; $('arDl').textContent = left ? `防線 ${Math.max(1, Math.round(left / bt.def * 100))}%` : '防線破了！';
+  if (G.say) { el.querySelector('.say').innerHTML = sayHTML(G.say); G.say = null; }
+  $('arMech').innerHTML = `<span class="mvnow" style="--c:${MVC[G.cur.x]}">${x[0]} ${x[1]} <span lang="en">${x[2]}</span></span><span>${S.run >= 3 ? `🔥 連對 ${S.run} 題，每招多 1 點` : `答對打 <b>${b.mv[G.cur.x].d}</b> 點`}</span>`;
+}
+function bstFx(s, ok, was){
+  const {S, bt} = s.bs, foe = $('arPic'), me = $('arMe'), lost = was.hp - S.hp; if (!foe) return;
+  const pop = (el, t, no) => { const d = document.createElement('span'); d.className = 'dmg' + (no ? ' no' : ''); d.textContent = t; el.appendChild(d); setTimeout(() => d.remove(), 1000); };
+  const face = (el, html, back) => { el.querySelector('svg').outerHTML = html; setTimeout(() => { if (session === s && el.isConnected && el.querySelector('svg')) el.querySelector('svg').outerHTML = back; }, 900); };
+  [foe, me].forEach(x => { x.classList.remove('hit', 'bite', 'dash', 'dashl'); void x.offsetWidth; });
+  if (ok) { pop(foe, '−' + lost); foe.classList.add('hit'); me.classList.add('dash'); face(foe, bstFoePic(bt.f, 104, 'hit'), bstFoePic(bt.f, 104, '')); face(me, bstPic(bt.me, 96, {m: 'happy'}), bstPic(bt.me, 96, {m: ''})); }
+  else { pop(me, '💥', 1); me.classList.add('hit'); foe.classList.add('dashl'); face(me, bstPic(bt.me, 96, {m: 'hit'}), bstPic(bt.me, 96, {m: ''})); const z = $('quiz'); z.classList.remove('hurt'); void z.offsetWidth; z.classList.add('hurt'); }
+}
+function bstAfter(s, ok, top, look){
+  const G = s.bs, {b, S, bt} = G, fb = $('qFb'), nb = $('nextBtn'), d = bstDmg(G);
+  if (S.over) {
+    top(S.over === 'lose' ? `🛡️ 護盾用完了，先收兵！這次一共 ${d} 點` : `✅ ${b.n} 題打完，收兵！這次一共 ${d} 點`, S.over !== 'lose'); nb.textContent = '看戰況'; look();
+    fb.onpointerdown = () => clearTimeout(G.auto); G.auto = setTimeout(() => { if (session === s && !fb.querySelector('.repform')) next(); }, ok ? 4000 : 9000);   // 忘了按，全班就看不到這次的攻勢
+    return;
+  }
+  nb.classList.add('hidden');
+  fb.insertAdjacentHTML('afterbegin', `<div class="mvask">下一招？</div>${bstMoves(bt.me.cls, i => G.D.decks[i].length, S.run >= 3)}`);
+  fb.querySelectorAll('[data-mv]').forEach(x => x.onclick = () => { G.aim = +x.dataset.mv; next(); });
+  fb.querySelector('.moves').scrollIntoView({block: 'nearest'});
+}
+// 打完：送出、看戰況。送出之前先存在這台裝置，網路斷了下次登入會補送（同一次不會算兩遍）
+function bstKeep(body){ try { const k = 'bstPend|' + $('seat').value; if (body) localStorage.setItem(k, JSON.stringify(Object.assign({at: Date.now()}, body))); else localStorage.removeItem(k); } catch (e) {} }
+async function bstResend(){
+  let b = null; const seat = $('seat').value;
+  try { b = JSON.parse(localStorage.getItem('bstPend|' + seat) || 'null'); } catch (e) {}
+  if (!b || bstBusy || !bstMine() || (session && session.bs && session.bs.bt && session.bs.bt.rid === b.rid && Date.now() - b.at < 60000)) return;
+  if (Date.now() - b.at > 864e5) { bstKeep(null); return; }
+  bstBusy = true; const j = await postJ(b); bstBusy = false; if (seat !== $('seat').value) return;
+  if (j.hit || j.gone || j.beast) bstKeep(null);
+  if (j.hit) { tip(`⚔️ 上次沒送出去的那次出擊補上了：${j.hit.d} 點！`); bstTake(j); }
+}
+const bstAtk = (a, n) => `<div class="atk big" role="img" aria-label="攻勢 ${a} / ${n}"><i style="width:${Math.min(100, a / n * 100)}%"></i><span>攻勢 ${Math.min(a, n)} / ${n}</span></div>`;
+async function finishBeast(s){
+  const G = s.bs, {b, S, bt} = G, box = $('rBoss'), secs = Math.round((Date.now() - s.t0) / 1000), d = bstDmg(G), X = bt.X;
+  const draw = (m, h3, say, body) => { box.innerHTML = `<div class="bsone" style="${bt.f.npc ? bossVar(bt.f.npc) : bstVar(bt.to)}">${bstFoePic(bt.f, 132, m)}<div><h3>${h3}</h3><p class="say">${sayHTML(say)}</p></div></div><div class="bsres" role="status">${body}</div>`; box.classList.remove('hidden'); };
+  const mine = `<div>答對 ${S.right} 題，這次 <b>${d}</b> 點攻勢${d ? `（${bt.mul > 1 ? `還手 ×${bt.mul}、` : ''}「${bt.me.form}」加成 ${bt.me.stage} 點）` : ''}。</div>`;
+  if (bt.demo) { draw('hit', `試打結束，${d} 點`, X.hit, mine + '<div class="hint">這是老師試打，沒有算進任何一班。</div>'); return; }
+  const body = {type: 'beast', act: 'hit', to: bt.to, rid: bt.rid, log: G.log, secs};
+  const send = async () => {
+    draw('hit', `打了 ${d} 點！`, X.hit, mine + '<span class="hint">回報戰況中…</span>'); bstKeep(body);
+    const j = await postJ(body);
+    if (j.hit || j.gone) bstKeep(null);
+    if (j.hit && j.hit.win) try { const k = 'bstSeen|' + $('seat').value, v = JSON.parse(localStorage.getItem(k) || '{"ids":[]}'); v.ids.push(twToday() + '|win|' + j.hit.to); localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}   // 自己打贏的當場就看到了，不用再跳一次
+    if (session !== s && !$('result').contains(box)) return;
+    bstTake(j);
+    if (!j.hit) { draw('', `打了 ${d} 點`, X.miss, `${mine}<span>⚠️ ${j.gone ? '' : '這次的結果沒有記到：'}${esc(j.error || '網路不穩')}</span>` + (j.gone ? '' : '<button type="button" class="ghostbtn" id="rbAgain">再送一次</button>')); if ($('rbAgain')) $('rbAgain').onclick = send; return; }
+    const h = j.hit, me = bstMe(), left = PLAY().rules.beast.round - PLAY().fed.hits, more = left > 0 ? `<div class="tmgo"><button type="button" class="ghostbtn" id="rbMore">再出擊（今天還有 ${left} 次）</button></div>` : '<div class="hint">你今天的出擊次數用完了，換同學上場。</div>';
+    if (h.win) {
+      draw('ko', bt.f.npc ? `打跑${esc(b.name)}了！` : `打破 ${esc(b.name)}的防線！`, X.bye, `<div><b>關鍵一擊是你打的！</b></div>${bstAtk(h.acc, me.def)}<div>${bt.f.npc ? '' : `${bt.f.name}掉了一顆心，`}${me.name}${h.ate ? '搶到一頓飯，今天吃飽了 🍖' : '今天本來就吃飽了，這次是賺到的'}</div>${mine}${more}`);
+      confetti(); SND.win(true); setTimeout(() => loadNews(false), 1500);
+    } else draw('hit', `打了 ${h.d} 點！`, S.over === 'lose' ? X.miss : X.hit, `${mine}${bstAtk(h.acc, me.def)}<div>${h.late ? `${esc(h.late)}。這次的攻勢先累積著，下次用。` : `再 <b>${Math.max(0, me.def - h.acc)}</b> 點就打破防線，找同學一起來！`}</div>${more}`);
+    if ($('rbMore')) $('rbMore').onclick = () => { back(); openBst('war'); };
+    loadProfile(true);
+  };
+  await send();
+}
+
+// ---------- 通知：改版說明一次、每天最多一則（餓死 > 剩一顆心 > 昨天的戰報）
+function bstNews(){
+  const B = bstMine(); if (!B || !PIN_OK || !bstNew()) return;
+  if (!bstNews.sent) { bstNews.sent = 1; setTimeout(bstResend, 900); }
+  const seat = $('seat').value, kn = 'beastV2|' + seat, ks = 'bstSeen|' + seat, h = PLAY().hunger, id = x => x.d + '|' + x.k + '|' + (x.by || x.to || x.gen || '');
+  let note = false, seen = null, add = null;
+  try {
+    note = !localStorage.getItem(kn); if (note) localStorage.setItem(kn, '1');
+    seen = JSON.parse(localStorage.getItem(ks) || 'null');
+    const ids = B.log.filter(x => x.k !== 'ok').map(id), day = twToday(), alarm = h.on && B.need && !B.ate && B.h <= 1, S = seen && seen.ids ? seen : {ids: [], alarm: ''};
+    const L = B.log.filter(x => x.k !== 'ok' && !S.ids.includes(id(x)) && (seen || x.k === 'dead') && x.d >= new Date(Date.parse(day + 'T00:00:00Z') - 5 * 864e5).toISOString().slice(0, 10)), dead = L.filter(x => x.k === 'dead').pop();
+    add = dead ? {dead} : alarm && S.alarm !== day ? {alarm: 1} : L.length ? {list: L.slice(-3)} : null;
+    localStorage.setItem(ks, JSON.stringify({ids: ids.slice(-30), alarm: alarm ? day : S.alarm}));
+  } catch (e) { return; }
+  if (note) chestQ.push({bst: {note: 1}});
+  if (add) chestQ.push({bst: add});
+  if ((note || add) && $('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
+}
+function bstChest(t){
+  const B = bstMine(), h = PLAY() && PLAY().hunger; if (!B || !h) { nextChest(); return; }
+  const go = (text, tab) => { $('chestOk').textContent = '知道了'; $('chestOk').onclick = nextChest; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = text; $('chestWear').onclick = () => { $('chest').classList.add('hidden'); if (tab) openBst(tab); else { if ($('setup').classList.contains('hidden')) back(); $('bstCard').scrollIntoView({behavior: 'smooth', block: 'center'}); } }; };
+  if (t.note) {
+    $('chestPic').innerHTML = bstPic(B, 150, {m: 'sad', w: {}});
+    $('chestTitle').textContent = `🐉 ${B.name}會肚子餓了！`;
+    $('chestText').innerHTML = `${h.soon ? `<b>${tmDay(h.from)}</b>起，` : ''}每個上課日都要有夠多人餵牠。連續沒吃飽就會<b>餓死，要從蛋重新養</b>。<br>也可以出擊打別班的聖獸搶飯吃，還可以幫牠打扮！`;
+    go('去看牠');
+  } else if (t.dead) {
+    const x = t.dead, T = B.tombs.find(y => y.gen === x.gen) || {};
+    $('chestPic').innerHTML = AV.tomb(B.cls, x.gen, 170);
+    $('chestTitle').textContent = `第 ${x.gen} 代${B.name}餓死了`;
+    $('chestText').innerHTML = `<span lang="en" class="lastw">“I was only a few bites away.”</span><br>牠撐了 ${T.days || 0} 個上課日。${md(x.d)} 那天${bstFew(x)}。<br>新的蛋已經在窩裡了，衣櫥也都還在。這次一起把牠養大吧！`;
+    go('看新的蛋');
+  } else if (t.alarm) {
+    if (B.ate) { nextChest(); return; }
+    $('chestPic').innerHTML = bstPic(B, 150);
+    $('chestTitle').textContent = `😰 ${B.name}只剩一顆心！`;
+    $('chestText').innerHTML = `今天晚上 12 點以前沒吃飽，牠就會<b>餓死</b>。還差 <b>${B.need - B.k}</b> 個人，一個人餵 20 枚就可以。`;
+    go('去餵牠');
+  } else {
+    const L = t.list;
+    $('chestPic').innerHTML = bstPic(B, 150);
+    $('chestTitle').textContent = L.some(x => x.k === 'win') ? `⚔️ ${B.name}打贏了！` : L.some(x => x.k === 'hit') ? `💥 ${B.name}被打破防線了！` : `😢 ${B.name}沒吃飽`;
+    $('chestText').innerHTML = L.map(x => `${md(x.d)}　` + (x.k === 'win' ? `${esc(x.who)}打出關鍵一擊，打破了${bstOf(x.to) ? ` ${x.to} ${bstOf(x.to).name}` : '野怪'}的防線` : x.k === 'hit' ? `被 ${x.by} 的${bstOf(x.by) ? bstOf(x.by).name : '聖獸'}打破防線，掉了一顆心${x.h >= 3 ? '，還好有吃飽，補回來了' : ''}` : `${bstFew(x)}，掉了一顆心`)).join('<br>') + `<br>現在：${bstHearts(B)}`;
+    go(L.some(x => x.k === 'hit') ? '還手' : '去看看', L.some(x => x.k === 'hit') ? 'war' : '');
+  }
+  $('chest').classList.remove('hidden');
 }
 // ---- 出題權
 let ASKH = '';
@@ -2470,13 +2817,13 @@ function doQuit(){
 function back(){ $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); }
 $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
-$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.bs) { const m = session.bs.tm; back(); if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
+$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
 document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   const k = e.key.toUpperCase(); const map = {A:0,B:1,C:2,D:3,'1':0,'2':1,'3':2,'4':3};
   if (session.bs && session.bs.veil && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); bossUnveil(); return; }
   if (k in map && !session.answered){ const btn = $('qOpts').children[map[k]]; if (btn) { KEY_TRUST = e.isTrusted; btn.click(); } }
-  else if (e.key === 'Enter' && session.answered && !(e.target.closest && e.target.closest('.greed'))){ e.preventDefault(); if (!$('nextBtn').classList.contains('hidden')) next(); }
+  else if (e.key === 'Enter' && session.answered && !(e.target.closest && e.target.closest('.greed,.moves'))){ e.preventDefault(); if (!$('nextBtn').classList.contains('hidden')) next(); }
 });
 // ---- student info
 // 座號的真正來源是試算表的「名單」分頁 —— 開頁時 action=boot 會回傳，由 mergeSeats() 併進下拉。
@@ -2538,7 +2885,7 @@ async function loadProfile(after, pre){
     setTimeout(checkChests, after ? 1600 : 300);
     setTimeout(checkInbox, after ? 2200 : 900);
     setTimeout(() => loadDuels(false), after ? 2600 : 1200);
-    if (!after) setTimeout(weekendNotice, 1800);
+    if (!after) { setTimeout(weekendNotice, 1800); setTimeout(shopNotice, 2100); }
     setTimeout(() => loadNews(true), after ? 4200 : 2400);
   } catch (e) {}
 }
@@ -2575,7 +2922,23 @@ const owned = (it, key) => it.pl != null ? !!(AVSEL && AVSEL.pet && AVSEL.pet !=
   : it.bst ? !!(ME.bst && ME.bst[0] === it.bst[0] && ME.bst[1] >= it.bst[1])   // 班級聖獸的小分身
   : it.t ? (ME.tr || []).includes(it.t) : (it.lv != null && it.lv <= ME.lv) || ((it.s != null || it.b) && (ME.own || []).includes(key + ':' + it.id));
 const shopList = () => AV.items ? AV.items.cats.flatMap(c => c.items.filter(it => it.s != null).map(it => Object.assign({cat: c.key}, it))) : [];
-let SHOP_SURE = '';
+let SHOP_SURE = '', SHOP_HOW = false;
+// 商店和送禮共用的篩選列。新商品在 avatar-items.json 寫 n: '上架日期'，三週內會有 NEW 標籤；不用改這裡
+const SHOPCAT = {hold: '🤲 手持', acc: '🎩 配件', deco: '✨ 小物', top: '👕 衣服', bg: '🖼️ 背景', pet: '🐾 寵物', hair: '💇 頭髮', hc: '💇 頭髮'}, SHF = {shop: 'all', gift: 'all'};
+const isNewIt = it => !!it.n && Date.now() - Date.parse(it.n + 'T00:00:00+08:00') < 21 * 864e5;
+const shopHit = (it, f) => f === 'all' || (f === 'new' ? isNewIt(it) : f === 'cheap' ? it.s <= 100 : (SHOPCAT[it.cat] || '其他') === f);
+function shopBar(L, w){
+  const C = [['all', '全部'], ['new', '🆕 新上架'], ['cheap', '🪙 100 枚以內']].concat([...new Set(L.map(it => SHOPCAT[it.cat] || '其他'))].sort((a, b) => Object.values(SHOPCAT).indexOf(a) - Object.values(SHOPCAT).indexOf(b)).map(k => [k, k])).map(x => x.concat(L.filter(it => shopHit(it, x[0])).length)).filter(x => x[2]);
+  if (!C.some(x => x[0] === SHF[w])) SHF[w] = 'all';
+  return `<div class="shopbar" role="group" aria-label="篩選商品">${C.map(([k, t, n]) => `<button type="button" data-f="${esc(k)}" aria-pressed="${SHF[w] === k}">${esc(t)} <small>${n}</small></button>`).join('')}</div>`;
+}
+function shopBind(box, w, draw, left){   // left：重畫之前捲到哪裡
+  const bar = box.querySelector('.shopbar'); if (!bar) return;
+  bar.scrollLeft = left || 0;
+  bar.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { SHF[w] = b.dataset.f; draw(); box.scrollTop = 0; });
+}
+const barAt = box => (box.querySelector('.shopbar') || {}).scrollLeft || 0;
+const shopName = it => `${isNewIt(it) ? '<span class="newt">NEW</span>' : ''}<b>${esc(it.name)}</b>${it.en ? `<span class="en" lang="en">${esc(it.en)}</span>` : ''}`;
 const trList = () => (AV.items && AV.items.treasures) || [];
 function trThumb(t, size){ const c = Object.assign({}, AV.norm(ME && ME.a)); c[t.cat] = t.id; return t.cat === 'pet' ? AV.thumb(c, 'pet', t.id, size) : AV.svg(c, {size}); }
 // 新拿到的寶物：一個一個開寶箱
@@ -2592,6 +2955,28 @@ function checkChests(){
 }
 // ===================== 寵物養成 =====================
 function petNameOf(id){ const it = AV.map && AV.map.pet && AV.map.pet[id]; return it ? it.name : id; }
+const PET_STAGE = [[30, '🌈 守護神'], [25, '😇 聖靈'], [20, '🌌 星靈'], [15, '🔮 幻獸'], [10, '👑 傳說'], [7, '⭐ 成熟期'], [4, '🌱 成長期'], [2, '🐣 寶寶'], [1, '🥚 蛋']];
+// 光環在 avatar.js 的 petAura；這裡是升級時的說明，兩邊的等級要一樣
+const PET_LOOK = {4: '長大了，身邊多了光環！', 7: '變得更大，身邊有星星！', 10: '光環變成金色了！', 15: '身邊出現紫色的魔法陣！', 20: '身邊多了一整片星空！', 25: '背後亮起聖光！', 30: '彩虹光輪亮起來了，牠是最高等級的守護神！'};
+const PET_TRICK = [[2, 'hop', '跳一跳'], [5, 'wig', '搖屁股'], [10, 'spin', '轉圈圈'], [15, 'flip', '翻跟斗'], [20, 'fly', '飛高高'], [25, 'twin', '分身術'], [30, 'guard', '守護光環']];
+const petNeed = () => (ME && ME.petNeed) || PET_NEED_C, petAccs = () => ((AV.items && (AV.items.cats.find(c => c.key === 'pacc') || {}).items) || []).filter(x => x.pl && x.pl <= petNeed().length);
+function petNext(lv){   // 下一個會拿到東西的等級，和那一等有什麼
+  for (let l = lv + 1; l <= petNeed().length; l++) {
+    const got = petAccs().filter(x => x.pl === l).map(x => `配件「${x.name}」`).concat(l >= 10 && PET_LOOK[l] ? ['新光環'] : [], PET_TRICK.filter(x => x[0] === l).map(x => `學會「${x[2]}」`), ME.petBig && ME.petBig.lv === l ? ['可以吃大餐'] : []);
+    if (got.length) return `Lv.${l}：${got.join('、')}`;
+  }
+  return '';
+}
+let petTurn = 0;
+function petPlay(box, lv, name){   // 點一下寵物：輪流表演學會的才藝，先演最新學會的
+  const el = box.querySelector('.petpic'), say = box.querySelector('.petsay'), L = PET_TRICK.filter(x => lv >= x[0]);
+  if (!el || el.classList.contains('busy')) return;
+  const t = L.length ? L[L.length - 1 - petTurn++ % L.length] : [1, 'wig', ''], p = el.querySelector('.p');
+  say.textContent = L.length ? `${name}表演「${t[2]}」！（會 ${L.length} 招${L.length < PET_TRICK.length && petNeed().length >= PET_TRICK[L.length][0] ? `，Lv.${PET_TRICK[L.length][0]} 學會下一招` : ''}）` : '蛋晃了一下，好像快出來了……';
+  if (t[1] === 'twin') [1, 2].forEach(k => { const c = p.cloneNode(true); c.setAttribute('class', 'p c' + k); if (RM()) return; el.insertBefore(c, p); });
+  el.classList.add('busy', 't-' + t[1]);
+  setTimeout(() => { el.classList.remove('busy', 't-' + t[1]); el.querySelectorAll('.c1,.c2').forEach(x => x.remove()); }, RM() ? 300 : 1350);
+}
 function drawPet(){
   const box = $('petBox'); if (!box) return;
   const pid = ME && ME.a && ME.a.pet;
@@ -2600,36 +2985,38 @@ function drawPet(){
     box.innerHTML = '🐾 還沒有帶寵物。到「換造型」選一隻寵物，牠會跟著你答對的題數一起長大！';
     return;
   }
-  const need = ME.petNeed || [0, 20, 60, 120, 200, 300, 450, 650, 900, 1200], lv = ME.petLv || 1, xp = ME.petXp || 0;
-  const lo = need[lv - 1] || 0, hi = need[lv] || lo, pct = lv >= 10 ? 100 : Math.round((xp - lo) / (hi - lo) * 100);
+  const need = petNeed(), lv = ME.petLv || 1, xp = ME.petXp || 0, top = lv >= need.length, STAR = 1000, over = top && need.length > 10 ? xp - need[need.length - 1] : 0;   // 滿等之後每 1,000 經驗一顆星
+  const lo = top ? 0 : need[lv - 1] || 0, hi = top ? STAR : need[lv], at = top ? over % STAR : xp, pct = top && need.length <= 10 ? 100 : Math.round((at - lo) / (hi - lo) * 100);
   const away = ME.away == null ? 0 : ME.away, mood = away <= 1 ? ['😊', '心情很好'] : away <= 3 ? ['😐', '有點想你'] : ['😢', '好久沒見到你了，快來背單字！'];
-  const stage = lv === 1 ? '🥚 蛋' : lv <= 3 ? '🐣 寶寶' : lv <= 6 ? '🌱 成長期' : lv <= 9 ? '⭐ 成熟期' : '👑 傳說';
-  const paccs = (AV.items && (AV.items.cats.find(c => c.key === 'pacc') || {}).items || []).filter(x => x.pl);
-  const nextAcc = paccs.find(x => x.pl > lv);
-  box.className = 'petbox';
-  box.innerHTML = `<span>🐾 <b>${lv === 1 ? '神秘的蛋' : esc(petNameOf(pid))}</b> Lv.${lv}・${stage}・${mood[0]} ${mood[1]}<br><small class="hint">${lv === 1 ? `再 ${hi - xp} 經驗就會孵化！答對 1 題 +1` : lv >= 10 ? '已經是最高等級！' : `再 ${hi - xp} 經驗升級・答對 1 題 +1`}` +
-    `${nextAcc ? `・Lv.${nextAcc.pl} 解鎖配件「${esc(nextAcc.name)}」` : ''}</small></span>` +
-    `<button type="button" id="petFeed">🍖 餵食 10🪙</button><span class="pbar"><i style="width:${pct}%"></i></span>`;
+  const stage = PET_STAGE.find(x => lv >= x[0])[1], name = lv === 1 ? '神秘的蛋' : petNameOf(pid), star = Math.floor(over / STAR), next = petNext(lv), big = ME.petBig && lv >= ME.petBig.lv ? ME.petBig : null;
+  box.className = 'petbox has';
+  box.innerHTML = `<button type="button" class="petbtn" id="petPic" title="點一下看牠表演" aria-label="看${esc(name)}表演">${AV.petPic(pid, lv, xp, ME.a.pacc, 74)}</button>` +
+    `<span><b>${esc(name)}</b> Lv.${lv}${star ? ` ⭐×${star}` : ''}・${stage}・${mood[0]} ${mood[1]}<br><small class="hint">${lv === 1 ? `再 ${hi - xp} 經驗就會孵化！答對 1 題 +1` : top ? need.length <= 10 ? '已經是最高等級！' : `最高等級！再 ${STAR - at} 經驗多一顆 ⭐` : `再 ${hi - xp} 經驗升級・答對 1 題 +1`}${next ? `<br>${esc(next)}` : ''}</small></span>` +
+    `<span class="petacts"><button type="button" id="petFeed">🍖 餵食 10🪙</button>${big ? `<button type="button" id="petBig" class="bigm">🍱 大餐 ${big.cost}🪙 +${big.xp}</button>` : ''}</span><span class="pbar"><i style="width:${pct}%"></i></span><p class="hint petsay" aria-live="polite"></p>`;
+  $('petPic').onclick = () => petPlay(box, lv, name);
   // 寵物升級：蛋孵化、解鎖配件時跳出通知（每隻寵物記住上次看到的等級）
   try {
     const k = 'petlv|' + $('seat').value + '|' + pid, prev = +localStorage.getItem(k) || 0;
-    if (prev && lv > prev) chestQ.push({pet: {pid, from: prev, to: lv, acc: paccs.filter(x => x.pl > prev && x.pl <= lv)}});
+    if (prev && lv > prev) chestQ.push({pet: {pid, from: prev, to: lv, acc: petAccs().filter(x => x.pl > prev && x.pl <= lv)}});
     localStorage.setItem(k, lv);
     if (prev && lv > prev && $('chest').classList.contains('hidden')) nextChest();
   } catch (e) {}
-  $('petFeed').onclick = async () => {
-    $('petFeed').disabled = true;
+  const feed = big => async () => {
+    const say = t => { const p = box.querySelector('.petsay'); if (p) p.textContent = t; };
+    box.querySelectorAll('.petacts button').forEach(b => { b.disabled = true; });
     try {
-      const j = await postJ({type: 'feed'});
+      const j = await postJ(big ? {type: 'feed', big: 1} : {type: 'feed'});
       if (!j.ok) throw new Error(j.error || '餵食失敗');
       ME.coin = j.coin; ME.petXp = j.xp;
       const up = j.lv > (ME.petLv || 1); ME.petLv = j.lv; ME.pets = Object.assign(ME.pets || {}, {[pid]: j.xp});
       drawMe();
-      box.insertAdjacentHTML('beforeend', `<small class="hint" style="grid-column:1/-1">😋 好吃！+15 經驗${up ? '・🎉 升到 Lv.' + j.lv + '！' : ''}（今天還能餵 ${j.fedLeft} 次）</small>`);
+      say(`${big ? '🍱 吃得好滿足！' : '😋 好吃！'}+${j.gain || 15} 經驗${up ? '・🎉 升到 Lv.' + j.lv + '！' : ''}${big ? '（大餐明天再來）' : `（今天還能餵 ${j.fedLeft} 次）`}`);
+      const el = box.querySelector('.petpic'); if (el) { el.classList.add('t-hop'); setTimeout(() => el.classList.remove('t-hop'), 950); }
       if (up && typeof confetti === 'function') confetti();
-    } catch (e) { box.insertAdjacentHTML('beforeend', `<small class="hint" style="grid-column:1/-1">⚠️ ${esc(e.message)}</small>`); }
-    const b = $('petFeed'); if (b) b.disabled = false;
+    } catch (e) { say('⚠️ ' + e.message); box.querySelectorAll('.petacts button').forEach(b => { b.disabled = false; }); }
   };
+  $('petFeed').onclick = feed(false);
+  if ($('petBig')) $('petBig').onclick = feed(true);
 }
 
 // ===================== 單字對戰 =====================
@@ -2763,6 +3150,12 @@ $('meDuel').onclick = openDuel;
 // BOSS-RULES-START
 // 每隻 BOSS 的規則。docs/index.html 和 apps-script/Code.gs 各有一份，一個字都不能不同（check_bank.py 會比對）：
 // 網頁打到一半就要知道輸贏，伺服器收到作答再從頭算一次；兩邊算法不同就會變成「網頁說贏、伺服器說輸」。
+// 平日但不上課的日子（國定假日、寒假），起訖都算，週六日不用列。OFFX 是老師在「設定」分頁另外填的「停課日」
+const OFFDAYS = ['2026-12-25', '2027-01-01', '2027-01-21~2027-02-10', '2027-03-01', '2027-04-05~2027-04-06', '2027-04-30', '2027-06-09'], OFFX = [];
+function offDay(d) {
+  const w = new Date(d + 'T00:00:00Z').getUTCDay();
+  return w === 0 || w === 6 || OFFDAYS.concat(OFFX).some(function (x) { const a = x.split('~'); return d >= a[0] && d <= (a[1] || a[0]); });
+}
 // bossNew 開局；bossStep 每答一題叫一次，h＝{ok 答對, ms 花了幾毫秒, q 題號, w 單字, x 各隻自己的用途}。S.over 變成 win／lose 就結束。
 function bossNew(B) {
   const S = { hp: B.hp, max: B.hp, life: B.life || 0, right: 0, wrong: 0, slip: 0, n: 0, run: 0, part: 0, lv: 0, t: B.clock || 0, m: {}, heads: (B.heads || []).slice(), k: 0, sub: null, over: '', ev: {} };
@@ -2808,16 +3201,21 @@ function bossStep(B, S, h) {
     else if (B.job === 'bow') { ev.quick = h.ms <= B.quick * 1000 ? 1 : 0; hit(ev.quick ? 2 : 1); }   // 射手：quick 秒內答對打 2 滴
     else if (++S.part >= 3) { S.part = 0; ev.crash = 1; hit(B.big); } else hit(1);             // 軍師：每答對 3 題（不用連續）放一次大招
     if (S.n >= B.n) S.over = 'end';
+  } else if (r === 'duel') {      // 聖獸出擊：x＝用第幾招，每招的傷害不一樣；連對 3 題起每一下多 1 點。打滿 n 題就收兵
+    S.m[h.x] = (S.m[h.x] || 0) + 1;
+    if (h.ok) { ev.hot = S.run >= 3 ? 1 : 0; hit(B.mv[h.x].d + ev.hot); } else hurt();
+    if (S.n >= B.n) S.over = 'end';
   } else if (h.ok) hit(1); else hurt();   // 一般：答對 1 滴，答錯 1 顆心
   if (!S.over) { if (S.hp <= 0) S.over = 'win'; else if (B.life && S.life <= 0) S.over = 'lose'; }
   return S;
 }
 function bossStar(S) { return S.slip === 0 ? 3 : S.slip <= 2 ? 2 : 1; }
+function duelHit(B, S, stage, mul) { const d = B.hp - S.hp; return d ? Math.round(d * mul) + stage : 0; }   // 一次出擊算多少攻勢：打到的 × 還手加成，聖獸每高一階再多 1 點
 // ---------- 三人團 ----------
 // 一次出戰走 bossStep 的 raid，傷害＝B.hp－S.hp。整隻還剩多少血每次都從頭算：log＝[{s 座號, j 位置, d 傷害, day 日期}]，照先後順序。
-function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日（週一到週五）
+function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日
   let n = 0;
-  for (let t = Date.parse(a + 'T00:00:00Z') + 864e5; t <= Date.parse(b + 'T00:00:00Z'); t += 864e5) { const w = new Date(t).getUTCDay(); if (w > 0 && w < 6) n++; }
+  for (let t = Date.parse(a + 'T00:00:00Z') + 864e5; t <= Date.parse(b + 'T00:00:00Z'); t += 864e5) if (!offDay(new Date(t).toISOString().slice(0, 10))) n++;
   return n;
 }
 // 回傳 {left 剩幾滴, part 巨人的三個零件, who 出過手的座號, hit 每次出戰實際扣幾滴, extra 其中多少是合體技, grow 樹精一共長回幾滴, over 倒了沒}
@@ -2923,6 +3321,13 @@ function drawBossCard(){
   $('bsAll').onclick = () => openBoss();
   if ($('bsTeam')) $('bsTeam').onclick = () => openBoss();
   setTimeout(weekendNotice, 1500);
+}
+function shopNotice(){   // 新商品上架，每個人只跳一次
+  if (!PIN_OK || !ME || ME.coin == null || !AV.items || !shopList().some(isNewIt)) return;
+  const k = 'shopV2|' + $('seat').value;
+  try { if (localStorage.getItem(k)) return; localStorage.setItem(k, '1'); } catch (e) { return; }
+  chestQ.push({shop: 1});
+  if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
 }
 function weekendNotice(){   // 改版通知每個人只跳一次；伺服器還是舊版時照舊，週末才提醒
   if (!PIN_OK) return;
@@ -3077,6 +3482,7 @@ function bossDeal(s){
   else if (r === 'bounce' && G.back.length && (G.back[0].at <= S.n || !D.decks[0].length)) c = {st: G.back.shift().st, again: 1};
   else if (r === 'heads') { if (!(S.heads[G.aim] > 0)) G.aim = S.heads.findIndex(x => x > 0); c = {st: D.decks[G.aim].shift(), x: G.aim}; }
   else if (r === 'raid') c = D.cards.shift() || {};
+  else if (r === 'duel') { if (!D.decks[G.aim].length) G.aim = D.decks.findIndex(x => x.length); c = {st: (D.decks[G.aim] || []).shift(), x: G.aim}; }
   else c = {st: D.decks[b.ph ? S.k : 0].shift()};
   if (c.st == null) return false;
   G.cur = Object.assign({x: 0}, c);
@@ -3087,6 +3493,7 @@ function bossDeal(s){
 function bossShow(s){
   const G = s.bs, {b, S} = G, R = b.ph ? b.ph[S.k] : b, Q = b.ph ? S.sub : S, q = typeof G.cur.st === 'number' ? DATA.bank[G.cur.st] : null, box = $('qOpts');
   bossStop(s); G.veil = false; G.R = R; G.Q = Q;
+  $('bossBar').classList.toggle('vs', !!G.bt);
   $('quiz').classList.toggle('notime', R.rule === 'armor' || R.rule === 'page');
   $('bossBar').classList.toggle('slim', R.rule === 'page');   // 文章很長：血條縮小、黏在畫面上方
   if (G.cur.again) $('qDay').textContent = '🔁 彈回來的題';
@@ -3107,7 +3514,7 @@ function bossShow(s){
     });
     TTS.say(w, .85);
   }
-  const sec = R.rule === 'heads' ? R.secs[S.heads.filter(x => x > 0).length - 1] : R.rule === 'clock' ? Q.t : R.rule === 'mist' ? R.think : R.sec || 0;
+  const sec = R.rule === 'heads' ? R.secs[S.heads.filter(x => x > 0).length - 1] : R.rule === 'clock' ? Q.t : R.rule === 'mist' ? R.think : R.rule === 'duel' ? R.mv[G.cur.x].sec : R.sec || 0;
   if (R.rule !== 'clock') $('bossBar').style.setProperty('--ice', 0);
   G.t0 = G.tv = Date.now(); G.limit = sec * 1000;
   drawArena(s);
@@ -3137,7 +3544,7 @@ function bossTick(){
 }
 function bossProg(s){
   const {b, S, left, limit, R, veil} = s.bs; if (!R) return '';
-  return (b.life ? '❤️'.repeat(Math.max(0, S.life)) + '🖤'.repeat(Math.max(0, b.life - S.life)) + ' ' : '') + `第 ${S.n + (s.answered ? 0 : 1)}${b.rule === 'raid' ? ' / ' + b.n : ''} 題` + (limit && !s.answered && R.rule !== 'clock' ? `・⏱ ${Math.ceil(left / 1000)} 秒${veil ? '想' : ''}` : '');
+  return (b.life && !s.bs.bt ? '❤️'.repeat(Math.max(0, S.life)) + '🖤'.repeat(Math.max(0, b.life - S.life)) + ' ' : '') + `第 ${S.n + (s.answered ? 0 : 1)}${b.rule === 'raid' || b.rule === 'duel' ? ' / ' + b.n : ''} 題` + (limit && !s.answered && R.rule !== 'clock' ? `・⏱ ${Math.ceil(left / 1000)} 秒${veil ? '想' : ''}` : '');
 }
 // 答完一題：照規則算一次，畫面跟著動
 function bossAnswer(s, ok, oi){
@@ -3149,7 +3556,7 @@ function bossAnswer(s, ok, oi){
   G.log.push([id, oi, ms, cur.x]);
   bossStep(b, S, {ok, ms, q: id, w, x: cur.x});
   if (G.tm) tmStep(s);
-  const ev = S.ev, X = BSX[b.id] || {};
+  const ev = S.ev, X = G.bt ? G.bt.X : BSX[b.id] || {};
   if (ev.back) G.back.push({st: cur.st, at: S.n + 3}); else if (R.rule === 'bounce' && !ok) G.back.push({st: cur.st, at: S.n + 3});
   if (R.rule === 'mine') { if (S.m[w] >= 2) (G.got = G.got || []).push(w); else G.D.words.splice(ok ? G.D.words.length : 2, 0, cur.w); }
   G.say = G.tm && G.tm.extra ? X.combo : S.over === 'win' ? X.bye : S.over === 'lose' ? X.ha : ev.shift ? (X.shift || [])[S.k - 1] : ev.cut && X.cut ? X.cut : !ok ? X.miss : ev.crash || ev.page || ev.up || ev.weak || S.right % 4 === 2 ? X.hit : null;
@@ -3159,6 +3566,7 @@ function bossAnswer(s, ok, oi){
   setTimeout(() => bossAfter(s, ok), 0);   // 等詳解畫好
 }
 function bossFx(s, ok, was){
+  if (s.bs.bt) return bstFx(s, ok, was);
   const {S, b} = s.bs, pic = $('arPic'), ev = S.ev; if (!pic) return;
   const d = document.createElement('span'), lost = was.hp - S.hp;
   d.className = 'dmg' + (lost > 0 ? '' : ' no'); d.textContent = lost > 0 ? '−' + lost : ev.back ? '🔁' : ev.cold ? '❄️ −' + ((b.ph ? b.ph[S.k] : b).loss || 0) + ' 秒' : lost < 0 ? '+' + -lost : !ok ? '💥' : b.rule === 'greed' ? '🪙' : '喀！';
@@ -3172,6 +3580,7 @@ function bossAfter(s, ok){
   if (session !== s || !s.answered) return;
   const G = s.bs, {b, S, R} = G, ev = S.ev, fb = $('qFb'), nb = $('nextBtn'), top = (t, good) => fb.insertAdjacentHTML('afterbegin', `<b class="survend${good ? ' good' : ''}">${t}</b>`), look = () => (nb.classList.contains('hidden') ? fb.firstElementChild : nb).scrollIntoView({block: 'nearest'});   // 手機上按鈕可能在畫面外
   $('qProg').textContent = progText(s); nb.textContent = '下一題';
+  if (G.bt) { bstAfter(s, ok, top, look); return; }
   if (G.tm && S.over) {   // 三人團：打完這一次
     const d = b.hp - S.hp, x = G.tm.extra ? `，加上合體技 ${G.tm.extra} 滴` : '';
     top(S.over === 'win' ? `⚔️ 你們打倒了${esc(b.name)}！` : S.over === 'end' ? `✅ 出戰結束！這次打了 ${d} 滴${x}` : `💀 心用完了，先退場休息。這次打了 ${d} 滴${x}`, S.over !== 'lose'); nb.textContent = S.over === 'win' ? '領取戰利品' : '看戰況'; look();
@@ -3204,6 +3613,7 @@ function bossNext(s){
 }
 // ---------- 戰鬥畫面上方：牠、血條、這一隻自己的機制
 function drawArena(s){
+  if (s.bs.bt) return drawDuel(s);
   const G = s.bs, {b, S} = G, el = $('bossBar'), TR = G.tm && G.tm.R, pc = TR ? TR.left / TR.max * 100 : Math.max(0, S.hp) / Math.max(S.max, S.hp) * 100;
   const o = {m: S.over === 'win' ? 2 : S.over === 'lose' ? 0 : (b.rule === 'greed' ? S.life < b.life : pc <= 35) ? 1 : 0, lv: S.lv, cut: TR ? TMJ.map(j => TR.part && !TR.part[j]) : S.heads.map(x => x <= 0), ph: S.k}, key = JSON.stringify(o);
   if (!el.firstChild || G.drawn !== s) { el.innerHTML = '<div class="pic" id="arPic"></div><div class="inf"><div class="nm"><b></b><span></span></div><div class="hp"><i></i></div><div class="say"></div></div><div class="mech" id="arMech"></div>'; G.drawn = s; G.art = ''; }
@@ -3243,6 +3653,7 @@ const bossOk = a => { const st = session.items[session.log.indexOf(a)]; return t
 // ---------- 打完：算獎勵
 async function finishBoss(s){
   if (s.bs.tm) return finishTeam(s);
+  if (s.bs.bt) return finishBeast(s);
   const G = s.bs, {b, S} = G, box = $('rBoss'), X = BSX[b.id] || {}, took = b.rule === 'greed' ? S.over === 'win' ? 5 : G.take ? S.lv : 0 : 0, win = b.rule === 'greed' ? took >= 3 : S.over === 'win';
   const secs = Math.round((Date.now() - s.t0) / 1000);
   const draw = body => { box.innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 132, {m: win || took ? 2 : 0, lv: took, cut: S.heads.map(x => x <= 0), ph: S.k}) || ''}<div><h3>${win ? `打倒了${esc(b.name)}！` : took ? `從寶箱裡帶走第 ${took} 級` : S.over ? `輸給了${esc(b.name)}` : '撤退了'}</h3><p class="say">${sayHTML(win || took ? X.bye : X.ha)}</p></div></div><div class="bsres" role="status">${body}</div>`; box.classList.remove('hidden'); };
@@ -3298,8 +3709,10 @@ const tmTrait = b => b.trait === 'sync' ? `<b>合體技</b>：同一天三個人
   : `<b>三個零件</b>：頭、大砲、爐子各 ${b.hp / 3} 滴，每個人先拆自己負責的那一個。拆完再打，一半的傷害會去幫隊友。`;
 
 // ---------- 接到新的狀態：更新畫面，該通知的只通知一次
+function setOff(L){ if (L) OFFX.splice(0, OFFX.length, ...L); }   // 老師在「設定」填的停課日
 function setTeam(j, quiet){
   if (!j || !j.bosses) return;
+  setOff(j.off);
   const seat = $('seat').value, was = TM && TM.seat === seat ? TM.team : null, key = () => TM && JSON.stringify([TM.seat, TM.team, TM.inv, TM.open, TM.bosses]), k0 = key();
   TM = {seat, rule: j.rule, days: j.days, ask: j.ask, help: j.help, pityN: j.pityN, bosses: j.bosses, team: j.team || null, inv: j.inv || [], open: j.open || []};
   const T = TM.team, s = session;
@@ -3424,7 +3837,7 @@ function drawTeamBoss(b){
   const X = BSX[b.id], T = TM.team, r = TM.rule, staff = isStaffSeat($('seat').value), open = T ? [] : TM.inv.concat(TM.open).filter(t => t.boss === b.id);
   const all = b.items.every(x => x.got), sure = !all && !b.week && b.dry + 1 >= TM.pityN;
   $('bsList').innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 150, {label: b.name})}<div><h3>${esc(b.name)}</h3><span class="bsdiff" style="background:${DIFFC[b.diff]}">${esc(b.diff)}</span><span class="bsdiff" style="background:rgba(0,0,0,.4)">三人團・血量 ${b.hp}</span><p class="say">${sayHTML(X.hi)}</p></div></div>` +
-    `<div class="bshow"><b>怎麼打</b><ul class="tmhow"><li><b>三個人到齊才能開打</b>，共用一條血。不用同時在線上，誰有空誰先打。</li><li>一次出戰 ${r.n} 題。打完換隊友上，隊友打過（或隔天）就又輪到你。</li><li>隊友答錯的題會變成牠的<b>破綻</b>：你幫他答對，打 ${r.weak} 滴。</li><li>${TM.days} 個上課日內打倒，三個人都要出過手才算贏。</li></ul></div>` +
+    `<div class="bshow"><b>怎麼打</b><ul class="tmhow"><li><b>三個人到齊才能開打</b>，共用一條血。不用同時在線上，誰有空誰先打。</li><li>一次出戰 ${r.n} 題。打完換隊友上，隊友打過（或隔天）就又輪到你。</li><li>隊友答錯的題會變成牠的<b>破綻</b>：你幫他答對，打 ${r.weak} 滴。</li><li>${TM.days} 個上課日內打倒（週末和放假日不算），三個人都要出過手才算贏。</li></ul></div>` +
     `<div class="bshow"><b>牠的特別招</b><p>${tmTrait(b)}</p></div>` +
     `<div class="bshow"><b>打贏可以拿到</b><p>每個人 ${b.coin} 🪙・掉寶機率 ${sure ? '100%（上次沒掉，這次保證）' : b.drop + '%'}。${b.week ? `這週領過了，來幫忙的話拿 ${TM.help} 🪙。` : '每隻每週領一次。'}${all ? '寶物都拿到了，改成多給一半代幣。' : ''}</p><div class="drops">${b.items.map(x => { const [c, i] = x.key.split(':'); return `<span class="${x.got ? 'got' : ''}">${AV.items ? AV.thumb(AV.norm(ME && ME.a), c, i, 44) : ''}<span>${esc(itemOf(x.key).name)}<small>${x.got ? '✓ 已經有了' : '只有三人團拿得到'}</small></span></span>`; }).join('')}</div></div>` +
     `<div class="bsrec">${starsOf(b.best)}<span>你打倒過 ${b.beat} 次・全校 ${b.kills} 團</span><span class="hint">★★★ 當天打倒；★★ 隔一個上課日；★ 期限內</span></div>` +
@@ -3602,12 +4015,12 @@ async function loadNews(check){
   } catch (e) {}
 }
 const newsWho = n => `<b class="who">${esc(n.given)}</b><small>（${n.cls === '老師' ? '老師' : n.cls + ' 班'}）</small>`;
-const newsPic = n => { if (!n.pic || !AV.items) return ''; const [c, i] = n.pic.split(':'); if (c === 'raid') return `<span class="pic">${AV.boss(i, 34)}</span>`; return `<span class="pic">${AV.thumb(AV.norm(n.a || (ME && ME.a)), c, i, 28)}</span>`; };
+const newsPic = n => { if (!n.pic || !AV.items) return ''; const [c, i, k, k2] = n.pic.split(':'); if (c === 'beast' || c === 'bwear') return AV.wear ? `<span class="pic">${AV.beast(i, c === 'beast' ? +k : Math.max(1, (bstOf(i) || {}).stage || 1), 38, '聖獸', c === 'bwear' ? {w: {[k]: k2}} : {})}</span>` : ''; if (c === 'tomb') return ''; if (c === 'raid') return `<span class="pic">${AV.boss(i, 34)}</span>`; return `<span class="pic">${AV.thumb(AV.norm(n.a || (ME && ME.a)), c, i, 28)}</span>`; };
 function drawNews(){
   $('newsBox').classList.toggle('hidden', !NEWS.length);
   if (!NEWS.length) return;
   const me = PIN_OK ? +$('seat').value : 0, L = NEWS_ALL ? NEWS : NEWS.slice(0, 6);
-  $('newsList').innerHTML = L.map(n => `<div class="newsrow${n.type === 'drop' || n.type === 'boss' || n.type === 'team' ? ' hot' : ''}"><span class="${n.mates ? 'trio' : ''}">${AV.items ? [n.a].concat(n.mates || []).map((a, i) => AV.svg(a || {}, {size: i ? 32 : 40})).join('') : ''}</span>` +
+  $('newsList').innerHTML = L.map(n => `<div class="newsrow${n.type === 'drop' || n.type === 'boss' || n.type === 'team' ? ' hot' : ''}"><span class="${n.mates ? 'trio' : ''}">${AV.items && n.pic && n.pic.startsWith('tomb:') && AV.tomb ? AV.tomb(n.pic.split(':')[1], n.pic.split(':')[2], 44) : AV.items ? [n.a].concat(n.mates || []).map((a, i) => AV.svg(a || {}, {size: i ? 32 : 40})).join('') : ''}</span>` +
     `<div class="nt">${NEWS_ICON[n.type] || '🎉'} ${newsWho(n)} ${esc(n.text)}${newsPic(n)}<br><small>${esc(n.at)}</small></div>` +
     `<button type="button" class="clap${n.iClap ? ' on' : ''}" data-clap="${n.id}" ${!me || n.seat === me || n.iClap ? 'disabled' : ''} title="${!me ? '登入後就可以拍手恭喜' : n.seat === me ? '大家幫你拍手的次數' : '恭喜一下'}">👏 ${n.claps || ''}</button></div>`).join('') +
     (NEWS.length > 6 ? `<button type="button" id="newsMore">${NEWS_ALL ? '收起' : '看更多（共 ' + NEWS.length + ' 則）'}</button>` : '');
@@ -3691,7 +4104,7 @@ async function openGift(){
   $('gfCoin').innerHTML = amts.map(a => `<button type="button" data-ga="${a}" aria-pressed="${a === GF.amount}">${a} 枚</button>`).join('');
   $('gfCoin').querySelectorAll('[data-ga]').forEach(b => b.onclick = () => { GF.amount = +b.dataset.ga; GF.sure = false; openGiftRefresh(); });
   if (!GF.names) {
-    $('gfTo').innerHTML = '<option>載入中…</option>';
+    $('gfTo').innerHTML = '<option value="">載入中…</option>';
     try { const j = await fetch(SHEET_URL + '?action=names').then(r => r.json()); GF.names = j.names; GF.msgs = j.msgs; } catch (e) {}
   }
   const me = +$('seat').value, groups = {};
@@ -3713,9 +4126,10 @@ function openGiftRefresh(){
   $('gfItems').classList.toggle('hidden', GF.kind !== 'item');
   $('gfCoin').querySelectorAll('[data-ga]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.ga === GF.amount));
   if (GF.kind === 'item') {
-    const L = shopList().sort((a, b) => a.s - b.s);
-    $('gfItems').innerHTML = L.map(it => { const k = it.cat + ':' + it.id;
-      return `<div class="shopcard${GF.item === k ? ' on' : ''}"><button type="button" class="pic" data-gi="${k}">${AV.thumb(AV.norm(ME.a), it.cat, it.id, 54)}</button><b>${esc(it.name)}</b><span class="coin">🪙 ${it.s}</span></div>`; }).join('');
+    const L = shopList().sort((a, b) => a.s - b.s), left = barAt($('gfItems'));
+    $('gfItems').innerHTML = shopBar(L, 'gift') + L.filter(it => shopHit(it, SHF.gift)).map(it => { const k = it.cat + ':' + it.id;
+      return `<div class="shopcard${GF.item === k ? ' on' : ''}"><button type="button" class="pic" data-gi="${k}">${AV.thumb(AV.norm(ME.a), it.cat, it.id, 54)}</button>${shopName(it)}<span class="coin">🪙 ${it.s}</span></div>`; }).join('');
+    shopBind($('gfItems'), 'gift', openGiftRefresh, left);
     $('gfItems').querySelectorAll('[data-gi]').forEach(b => b.onclick = () => { GF.item = b.dataset.gi; GF.sure = false; openGiftRefresh(); });
   }
   $('gfSend').textContent = GF.sure ? '確定送出？再按一次' : '送出禮物';
@@ -3763,11 +4177,23 @@ function nextChest(){
   const what = g => g.kind === 'item' ? '「' + g.name + '」' : ' ' + g.what + ' 枚代幣';
   $('chestNo').classList.add('hidden'); $('chestNo').textContent = '退回'; $('chestOk').textContent = '收下'; $('chestWear').textContent = '馬上戴上';
   $('chestOk').onclick = nextChest;
+  if (t.bst) { bstChest(t.bst); return; }   // 班級聖獸
+  if (t.shop) {   // 商店進貨
+    const N = shopList().filter(isNewIt), big = ['acc:santa', 'hold:teddy', 'pet:capybara'].map(k => k.split(':'));
+    $('chestPic').innerHTML = `<div style="display:flex;gap:8px;justify-content:center">${big.map(([c, i]) => AV.thumb(AV.norm(ME && ME.a), c, i, 88)).join('')}</div>`;
+    $('chestTitle').textContent = '🛒 商店大進貨！';
+    $('chestText').innerHTML = `一次來了 <b>${N.length}</b> 件新東西：聖誕帽、花束、泰迪熊、恐龍裝、水豚……<br>可以買給自己，也可以當禮物送同學。`;
+    $('chestOk').textContent = '知道了'; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = '去逛逛';
+    $('chestWear').onclick = () => { $('chest').classList.add('hidden'); SHF.shop = 'new'; $('meShop').onclick(); };
+    $('chest').classList.remove('hidden');
+    return;
+  }
   if (t.pet) {   // 寵物孵化／升級
     const P = t.pet, name = petNameOf(P.pid);
     $('chestPic').innerHTML = AV.svg(ME.a, {size: 130, petLv: P.to});
     $('chestTitle').textContent = P.from === 1 ? `🐣 蛋孵化了！是一隻${name}！` : `🎉 ${name} 升到 Lv.${P.to}！`;
-    $('chestText').textContent = (P.acc.length ? '解鎖寵物配件：' + P.acc.map(x => x.name).join('、') + '，到「換造型 → 寵物配件」幫牠穿上吧！' : P.to === 4 ? '寵物長大了，身邊多了光環！' : P.to === 7 ? '寵物變得更大，身邊有星星！' : '繼續答題讓牠長大！');
+    const lk = Object.keys(PET_LOOK).filter(l => l > P.from && l <= P.to).pop(), tr = PET_TRICK.filter(x => x[0] > Math.max(1, P.from) && x[0] <= P.to);
+    $('chestText').innerHTML = [lk && PET_LOOK[lk], P.acc.length && `解鎖配件：${P.acc.map(x => esc(x.name)).join('、')}（到「換造型 → 寵物配件」穿上）`, tr.length && `學會${tr.map(x => `「${x[2]}」`).join('')}，點一下牠就會表演`].filter(Boolean).join('<br>') || '繼續答題讓牠長大！';
     $('chestWear').classList.add('hidden'); $('chestOk').textContent = '好可愛！';
     $('chest').classList.remove('hidden');
     if (typeof confetti === 'function') confetti();
@@ -3918,7 +4344,7 @@ function openAv(keep){
 }
 function openAvTab(){
   $('avTabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.c === AVCAT));
-  $('avPrev').innerHTML = AV.svg(AVSEL, {size: 110, petLv: AVSEL.pet && AVSEL.pet !== 'none' ? petLvOf(AVSEL.pet) : 0, petXp: ((ME && ME.pets) || {})[AVSEL.pet] || 0});
+  $('avPrev').innerHTML = AV.svg(AVSEL, {size: 110, petLv: AVSEL.pet && AVSEL.pet !== 'none' && owned(AV.map.pet[AVSEL.pet], 'pet') ? petLvOf(AVSEL.pet) : 0, petXp: ((ME && ME.pets) || {})[AVSEL.pet] || 0});
   $('avGrid').className = AVCAT === '_tr' ? 'trgrid' : AVCAT === '_shop' ? 'shopgrid' : 'avgrid';
   if (AVCAT === '_shop') { drawShop(); return; }
   if (AVCAT === '_tr') {
@@ -3931,7 +4357,7 @@ function openAvTab(){
   }
   $('avLvTxt').textContent = `Lv.${ME.lv} ${ME.title}・等級越高，能選的越多；💎 是寶物`;
   const cat = AV.items.cats.find(c => c.key === AVCAT);
-  $('avGrid').innerHTML = cat.items.filter(it => (!it.t && it.lv != null) || owned(it, cat.key)).map(it => {
+  $('avGrid').innerHTML = cat.items.filter(it => ((!it.t && it.lv != null) || owned(it, cat.key)) && !(it.pl > petNeed().length)).map(it => {
     const lock = !owned(it, cat.key);
     const pic = it.c && cat.key !== 'skin' && !it.t ? `<span class="sw" style="background:${it.c}"></span>` : AV.thumb(AVSEL, cat.key, it.id, 52);
     return `<button type="button" data-i="${it.id}" aria-pressed="${AVSEL[cat.key] === it.id}" ${lock ? 'disabled' : ''} title="${lock ? (it.pl ? '寵物 Lv.' + it.pl : 'Lv.' + it.lv) + ' 解鎖' : esc(it.name)}">${it.t ? '<span class="gem">💎</span>' : it.b ? '<span class="gem">👹</span>' : ''}${pic}${lock ? `<span class="lock">🔒${it.pl ? '🐾' + it.pl : 'Lv.' + it.lv}</span>` : ''}${it.s != null && !it.t && it.lv == null ? '<span class="gem">🛒</span>' : ''}<span>${esc(it.name)}</span></button>`;
@@ -3947,15 +4373,17 @@ $('avRand').onclick = () => {
 };
 function drawShop(){
   const R = ME.coinRule || {right: 1, quiz: 20, badge: 20};
-  $('avLvTxt').innerHTML = `<span class="coin">🪙 ${ME.coin}</span> 枚代幣・答對 1 題 +${R.right}（同一題一天只算第一次答對）、錯題重做訂正成功再 +1、小考過關 +${R.quiz}、每個徽章 +${R.badge}，還有每日挑戰、連續交卷、全班週目標、班級對抗。點圖可以先試穿`;
-  const L = shopList().sort((a, b) => a.s - b.s);
-  $('avGrid').innerHTML = L.map(it => {
+  $('avLvTxt').innerHTML = `<span class="coin">🪙 ${ME.coin}</span> 枚代幣・點圖可以先試穿<details class="earn"${SHOP_HOW ? ' open' : ''}><summary>怎麼賺代幣？</summary>答對 1 題 +${R.right}（同一題一天只算第一次答對）、錯題重做訂正成功再 +1、小考過關 +${R.quiz}、每個徽章 +${R.badge}，還有每日挑戰、連續交卷、全班週目標、班級對抗。</details>`;
+  $('avLvTxt').querySelector('details').ontoggle = e => { SHOP_HOW = e.target.open; };
+  const L = shopList().sort((a, b) => a.s - b.s), left = barAt($('avGrid'));
+  $('avGrid').innerHTML = shopBar(L, 'shop') + L.filter(it => shopHit(it, SHF.shop)).map(it => {
     const k = it.cat + ':' + it.id, have = owned(it, it.cat), on = AVSEL[it.cat] === it.id;
     const pic = AV.thumb(AVSEL, it.cat, it.id, 58);
     const btn = have ? '<span class="have">✓ 已擁有</span>'
       : `<button type="button" class="buy${SHOP_SURE === k ? ' sure' : ''}" data-k="${k}" ${ME.coin < it.s ? 'disabled' : ''}>${SHOP_SURE === k ? '確定花 🪙' + it.s + '？' : '🪙 ' + it.s}</button>`;
-    return `<div class="shopcard${on ? ' on' : ''}"><button type="button" class="pic" data-cat="${it.cat}" data-i="${it.id}" title="試穿">${pic}</button><b>${esc(it.name)}</b>${it.lv != null && !have ? `<small class="hint">或 Lv.${it.lv} 免費</small>` : ''}${btn}</div>`;
+    return `<div class="shopcard${on ? ' on' : ''}"><button type="button" class="pic" data-cat="${it.cat}" data-i="${it.id}" title="試穿">${pic}</button>${shopName(it)}${it.lv != null && !have ? `<small class="hint">或 Lv.${it.lv} 免費</small>` : ''}${btn}</div>`;
   }).join('');
+  shopBind($('avGrid'), 'shop', drawShop, left);
   $('avGrid').querySelectorAll('.pic').forEach(b => b.onclick = () => { const c = b.dataset.cat; AVSEL[c] = AVSEL[c] === b.dataset.i ? AV.norm(ME.a)[c] : b.dataset.i; openAvTab(); });
   $('avGrid').querySelectorAll('.buy').forEach(b => b.onclick = () => { if (SHOP_SURE !== b.dataset.k) { SHOP_SURE = b.dataset.k; drawShop(); return; } buy(b.dataset.k); });
 }
@@ -3970,7 +4398,7 @@ async function buy(k){
     ME.coin = j.coin; ME.own = j.own; SHOP_SURE = '';
     AVSEL[cat] = id;
     const it = AV.map[cat][id];
-    $('avMsg').textContent = `🎉 買到「${it.name}」了！按「儲存」就會穿上`;
+    $('avMsg').textContent = cat === 'pet' ? `🎉 買到「${it.name}」了！按「儲存」帶牠回家。一開始是一顆蛋，答對 ${petNeed()[1]} 題就會孵出來` : `🎉 買到「${it.name}」了！按「儲存」就會穿上`;
     try { SND.ok(8); } catch (e) {}
     if (typeof confetti === 'function') confetti();
     drawMe(); openAvTab();
