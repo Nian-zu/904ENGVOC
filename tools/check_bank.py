@@ -354,6 +354,32 @@ for _u in sorted(units, key=_ukey):
             elif not _hasw(_m.group(1), _ans) and any(_hasw(_m.group(1), x) for x in _b['o'] if x != _ans):
                 errs.append('克漏字 %s 第 %d 格：詳解引的句子裡是別的選項，不是正解 %s' % (_p['id'], _j, _ans))
 
+# 兩個時間詞疊在一起（The number of students increased this year yesterday.）。自動補時間詞的時候沒看原句，
+# 2026/12 前前後後抓到 3 句。every day this week 這種是對的，開頭是 every 的不算。
+_TIME = r"(?:yesterday|tomorrow|(?:last|next|this) (?:night|week|month|year|summer|winter|weekend|semester))"
+_DT = _re.compile(r'\b(?<!every )(' + _TIME + r')[ ,]+(' + _TIME + r')\b', _re.I)
+for _i, _q in enumerate(bank):
+    _m = _DT.search((_q.get('a') or '') + (_q.get('m') or '＿') + (_q.get('b') or ''))
+    if _m: errs.append('題號 %s：時間詞疊在一起「%s」' % (_q.get('r', _i), _m.group(0)))
+
+# BOSS 戰：規則在網頁和伺服器各有一份，不同就會「網頁說贏、伺服器說輸」。順便看每一隻的圖、台詞、掉落物有沒有缺
+def _read(*p): return open(os.path.join(ROOT, *p), encoding='utf-8').read()
+def _rules(t):
+    _a, _b = t.find('// BOSS-RULES-START'), t.find('// BOSS-RULES-END')
+    return t[_a:_b] if 0 <= _a < _b else None
+_gs, _web, _art = _read('apps-script', 'Code.gs'), _read('docs', 'index.html'), _read('docs', 'avatar.js')
+if not _rules(_gs) or _rules(_gs) != _rules(_web): errs.append('BOSS 規則：docs/index.html 和 apps-script/Code.gs 的 BOSS-RULES 不一樣')
+_items = {c['key'] + ':' + i['id']: i for c in json.loads(_read('docs', 'avatar-items.json'))['cats'] for i in c['items']}
+_boss = _re.findall(r"\{ id: '(\w+)', name: '([^']+)'.*?items: \[([^\]]*)\]", _gs[_gs.find('const BOSSES = ['):_gs.find('// BOSS-RULES-START')], _re.S)
+if len(_boss) < 5: errs.append('BOSS：讀不到 BOSSES 設定')
+_bsx, _bos = _web[_web.find('const BSX = {'):_web.find('const HEAD3')], _art[_art.find('const BOS = (function'):_art.find('AV.boss =')]
+for _id, _nm, _it in _boss:
+    if not _re.search(r'^  %s: \{c:' % _id, _bsx, _re.M): errs.append('BOSS %s：網頁的 BSX 沒有台詞和配色' % _nm)
+    if not _re.search(r'^      %s\(o\) \{' % _id, _bos, _re.M): errs.append('BOSS %s：avatar.js 沒有圖' % _nm)
+    for _k in _re.findall(r"'([^']+)'", _it):
+        if _items.get(_k, {}).get('b') != _id: errs.append('BOSS %s：掉落物 %s 不在 avatar-items.json，或 b 不是 %s' % (_nm, _k, _id))
+print('BOSS %d 隻，規則兩邊一致' % len(_boss) if _rules(_gs) == _rules(_web) else 'BOSS 規則不一致')
+
 print(f'句子題 {len(bank)} 題；克漏字 {sum(units.values())} 篇（{len(units)} 回）')
 print('題號號段：' + '／'.join('%s %d 筆' % (k, len(v)) for k, v in spaces.items()))
 if short: print('未滿 30 篇的回：', '、'.join(short))

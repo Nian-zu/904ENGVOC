@@ -49,7 +49,8 @@ function doPost(e) {
     if (body.type === 'duelplay') return out_(duelPlay_(seat, body));
     if (body.type === 'duels') return out_(duels_(seat));
     if (body.type === 'dueldecline') return out_(duelDecline_(seat, body.id));
-    if (body.type === 'bossinfo') return out_(bossInfo_(seat));
+    if (body.type === 'bossinfo') return out_(bossInfo_(seat, body));
+    if (body.type === 'bossmine') return out_(bossMine_(seat));     // 遺忘幽靈：這個人還沒會的字
     if (body.type === 'boss') return out_(bossFight_(seat, body));
     if (body.type === 'news') return out_(news_(seat, !!body.check));
     if (body.type === 'seen') return out_({ ok: true, seen: seenPack_(Object.keys(seenFor_(seat))) });   // 未踏地探險：這個人做過哪些題
@@ -371,6 +372,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     battle: D.battle || null, wins: p.wins || 0, mvp: p.mvp || 0,
     play: Object.assign({}, p.play || playOf_(s, []).play, { beasts: D.beasts, authors: D.authors, rules: playRules_(),
       fed: BEASTS[classOf_(s)] ? { cls: classOf_(s), all: (D.fed[classOf_(s)].by || {})[s] || 0, today: (D.fed[classOf_(s)].day || {})[s] || 0 } : null }),
+    boss: bossToday_(),   // 今日懸賞；網頁看到這個才顯示首頁的 BOSS 卡片
     coins: { quest: p.qcoin || 0, streak: p.scoin || 0, goal: p.gcoin || 0, battle: p.bcoin || 0 }, clearDays: p.clear || 0 };
 }
 // ===== 開頁一次抓完 =====
@@ -656,6 +658,7 @@ function digestRows_() {
 // 故意不動 digest_()：那支一壞，排行榜、徽章、每日挑戰會一起掛掉。
 // 要整個重建：把「踏過題號」分頁刪掉即可。
 const EXPL = '未踏地探險', SEEN_NAME = '踏過題號', SEEN_CELL = 45000;   // 試算表一格上限 5 萬字
+const BAD_NAME = '還沒會的字', BAD_MAX = 400;   // 每人最後一次作答是錯的字（之後答對就拿掉），新的排後面；遺忘幽靈用
 function seenPack_(ids) {
   let p = 0;
   return ids.map(Number).sort(function (a, b) { return a - b; }).map(function (x) { const d = x - p; p = x; return d.toString(36); }).join(',');
@@ -665,45 +668,60 @@ function seenUnpack_(t) {
   if (t) t.split(',').forEach(function (x) { p += parseInt(x, 36); o[p] = 1; });
   return o;
 }
-function seenFor_(seat) {
+function seenFor_(seat) { return seenIdx_(seat).seen; }
+function badFor_(seat) { return seenIdx_(seat).bad; }
+function seenIdx_(seat) {
   const ss = SpreadsheetApp.openById(SPREADSHEET_ID), P = PropertiesService.getScriptProperties();
-  const read = function () {
-    const sh = ss.getSheetByName(SEEN_NAME), m = {};
+  const read = function (name) {
+    const sh = ss.getSheetByName(name), m = {};
     if (sh && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn()).getValues().forEach(function (r, i) {
       if (r[0]) m[r[0]] = { row: i + 2, t: r.slice(1).map(function (x) { return String(x).slice(1); }).join('') };   // 每格開頭的 s 是防止試算表當成數字
     });
     return m;
   };
+  const words = function (m, s) { const t = (m[s] || {}).t; return t ? t.split('|') : []; };
   const before = String(P.getProperty('SEEN_LAST'));   // 一定要在讀索引之前記下來，存檔時才看得出有沒有別人插隊
-  let map = read(), last = parseInt(before, 10) || 1;
+  let map = read(SEEN_NAME), bad = read(BAD_NAME), last = parseInt(before, 10) || 1;
   const dt = ss.getSheetByName(DETAIL_NAME), end = dt ? dt.getLastRow() : 1;
-  const rebuild = last > end || !Object.keys(map).length;   // 有人刪了明細、或索引分頁不見了 → 從頭建
-  if (rebuild) { last = 1; map = {}; }
-  if (end <= last) return seenUnpack_((map[seat] || {}).t);
+  const rebuild = last > end || !Object.keys(map).length || !ss.getSheetByName(BAD_NAME);   // 有人刪了明細、或索引分頁不見了 → 從頭建
+  if (rebuild) { last = 1; map = {}; bad = {}; }
+  if (end <= last) return { seen: seenUnpack_((map[seat] || {}).t), bad: words(bad, seat) };
   // 慢的部分（讀明細）放在鎖外面：交卷也用同一把鎖，第一次建索引不能把全班的成績卡住
-  const add = {};
-  dt.getRange(last + 1, 2, end - last, 4).getValues().forEach(function (r) {
-    const s = parseInt(r[0], 10), id = parseInt(r[3], 10);
-    if (s && id >= 0) (add[s] = add[s] || {})[id] = 1;
+  const add = {}, chg = {};
+  dt.getRange(last + 1, 2, end - last, 7).getValues().forEach(function (r) {   // B–H：座號 姓名 回 題號 單字 題型 答對
+    const s = parseInt(r[0], 10), id = parseInt(r[3], 10), w = String(r[4]).trim();
+    if (!s || !(id >= 0)) return;
+    (add[s] = add[s] || {})[id] = 1;
+    if (!w || r[5] === '會考文法') return;   // 會考文法考的是整句，不是這個字
+    const m = chg[s] = chg[s] || Object.create(null);
+    delete m[w]; m[w] = Number(r[6]) === 1 ? 1 : 0;   // 先刪再放，順序才會是「最後一次作答」的先後
   });
   const merged = function (m, s) { return Object.assign(seenUnpack_((m[s] || {}).t), add[s] || {}); };
-  const mine = merged(map, seat), lock = LockService.getScriptLock();
+  const badOf = function (m, s) {
+    const c = chg[s] || Object.create(null);
+    return words(m, s).filter(function (w) { return !(w in c); }).concat(Object.keys(c).filter(function (w) { return !c[w]; })).slice(-BAD_MAX);
+  };
+  const mine = { seen: merged(map, seat), bad: badOf(bad, seat) }, lock = LockService.getScriptLock();
   if (!lock.tryLock(3000)) return mine;   // 搶不到鎖就先用，下次再存
   try {
     if (String(P.getProperty('SEEN_LAST')) !== before) return mine;   // 別人剛存過
-    let sh = ss.getSheetByName(SEEN_NAME);
-    if (!sh) { sh = ss.insertSheet(SEEN_NAME); sh.getRange(1, 1, 1, 2).setValues([['座號', '做過的題號（系統用，請勿修改）']]).setFontWeight('bold'); sh.setFrozenRows(1); }
-    const cur = rebuild ? {} : read();
-    if (rebuild && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn()).clearContent();
-    let next = rebuild ? 2 : sh.getLastRow() + 1;
-    Object.keys(add).forEach(function (s) {
-      const t = seenPack_(Object.keys(merged(cur, s))), row = [+s];
-      for (let i = 0; i < t.length; i += SEEN_CELL) row.push('s' + t.slice(i, i + SEEN_CELL));
-      const at = cur[s] ? cur[s].row : next++;
-      if (at > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), 50);
-      if (row.length > sh.getMaxColumns()) sh.insertColumnsAfter(sh.getMaxColumns(), row.length - sh.getMaxColumns());
-      sh.getRange(at, 1, 1, row.length).setValues([row]);
-    });
+    const save = function (name, head, text) {
+      let sh = ss.getSheetByName(name);
+      if (!sh) { sh = ss.insertSheet(name); sh.getRange(1, 1, 1, 2).setValues([['座號', head + '（系統用，請勿修改）']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+      const cur = rebuild ? {} : read(name);
+      if (rebuild && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn()).clearContent();
+      let next = rebuild ? 2 : sh.getLastRow() + 1;
+      Object.keys(add).forEach(function (s) {
+        const t = text(cur, s), row = [+s];
+        for (let i = 0; i < t.length || !i; i += SEEN_CELL) row.push('s' + t.slice(i, i + SEEN_CELL));
+        const at = cur[s] ? cur[s].row : next++;
+        if (at > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), 50);
+        if (row.length > sh.getMaxColumns()) sh.insertColumnsAfter(sh.getMaxColumns(), row.length - sh.getMaxColumns());
+        sh.getRange(at, 1, 1, row.length).setValues([row]);
+      });
+    };
+    save(SEEN_NAME, '做過的題號', function (cur, s) { return seenPack_(Object.keys(merged(cur, s))); });
+    save(BAD_NAME, '最後一次答錯的字', function (cur, s) { return badOf(cur, s).join('|'); });
     SpreadsheetApp.flush();
     P.setProperty('SEEN_LAST', String(end));   // 最後才前進：中途失敗下次會重讀，重複加入沒有影響
   } finally { lock.releaseLock(); }
@@ -2272,53 +2290,98 @@ function buy_(seat, cat, id) {
 }
 
 
-// ===================== 週末 BOSS 戰 =====================
-// 題目：寂天 U1–U20。答對＝打 BOSS 一下（扣 1 滴血），答錯或超時＝自己少 1 顆心。
-// 打倒 BOSS：拿代幣，並有機率掉落這隻 BOSS 的稀有寶物／寵物（每樣只會掉一次）。
-// 週六、週日開放（老師、測試帳號隨時可以試打）；每人每天最多挑戰 3 次；要先打倒前一隻才能挑戰下一隻。
+// ===================== BOSS 戰 =====================
+// 每天都能打。每隻的規則都不同（見下面 BOSS-RULES），題目來源寫在 src：
+//   jt 寂天（u 單元範圍、j 題型）、day 單字書到今天為止（k 題型）、cloze 寂天克漏字、mine 自己還沒會的字
+// 獎勵：每隻每天第一次打贏有代幣和掉寶機會，一天最多 BOSS_PER_DAY 隻；沒有獎勵也能一直打，答對的題照樣算成績。
+// 今日懸賞：每天輪一隻（週末兩隻），代幣和掉寶機率加倍，還沒解鎖的人也打得到。
+// 解鎖：打倒過幾隻「不同的」BOSS 就開下一區。以前照順序解鎖過的不會被收回（old＝以前要先打倒誰）。老師帳號全開，方便試玩。
+// 2026/12/23 以前只有前後 5 隻、規則都一樣、只開週末：五週只有 12 個學生打過，有 8 個人沒看過第三隻以後的 BOSS。
 const BOSS_NAME = 'BOSS戰';
-const BOSS_PER_DAY = 3;
-const BOSS_PITY = 4;   // 保底：同一隻 BOSS 連續打倒 4 次都沒掉寶，第 4 次一定掉
-// 難度設計。勝率＝「答對 hp 題之前，錯不到 hearts 題」的機率（負二項分布）。
-// 2026/12 依實際戰績重算過一次。原本的問題是整條階梯兩頭都反了：
-//
-//   王          標示   原設計   實際（扣掉點進去隨便試兩題就放棄的場次）
-//   史萊姆王    簡單    97%      65%
-//   石像巨人    普通    75%      54%
-//   暗影巫師    困難    62%      23%   ← 真正的牆：25 題只給 2 顆心，要撐住 92% 答對率
-//   冰霜巨龍    極難    21%      33%
-//   混沌魔王    地獄    13%      50%   ← 只有 1 人打到過，而且嫌太簡單
-//
-// 前三隻各加一顆心，冰霜巨龍從 1 顆加到 2 顆（原本暗影巫師到冰霜巨龍是 8 倍斷崖）。
-// 調整後，以答對率 92% 的中上學生估：97%／79%／63%／28%／13%。
-//
-// 混沌魔王的 hp／hearts 刻意不動。它對頂標學生太簡單不是數字問題 ——
-// 要把答對率 99% 的人壓到 15%，hp 得開到 189 題。真正的槓桿是題目本身：
-//   1. 拿掉英翻中。原本最後一隻王是 e+c+s，前一隻冰霜巨龍反而是 c+s，
-//      等於最難的王含了最簡單的題型，這純粹是設定寫反了。
-//   2. 限時 7→5 秒。通關那場 40 題花 152 秒，每題 3.8 秒，7 秒根本沒咬到。
-//   3. 題目改抽最新的 U21–U30（當期段考範圍，最沒被刷熟），其餘四隻改成 U1–U30。
-// 這三項把有效答對率從 ~99% 壓到 ~95% 一帶，勝率回到當初設計的 13%。
+const BOSS_PER_DAY = 3;   // 一天最多幾隻有獎勵
+const BOSS_PITY = 4;      // 保底：同一隻有獎勵的勝利累積 4 次都沒掉寶，第 4 次一定掉
+const BOSS_ZONES = [{ need: 0, name: '草原' }, { need: 2, name: '古堡' }, { need: 5, name: '深淵' }, { need: 8, name: '混沌' }];
+// 難度：用 2026/12 的真實答對率模擬（第一次遇到的題：英翻中 79%、例句 80%、單字書 83%、動詞 81%、克漏字 72%）。
+// 答對率前 1/4／中間／後 1/4 的學生各自的勝率：
+//   史萊姆王 98／87／54　寶箱怪開滿 62／37／10　不倒翁 99／97／89　遺忘幽靈 80／55／22
+//   石像巨人 83／53／22　回音蝙蝠 86／68／36　蛀書怪 85／64／30　暗影巫師 87／66／28
+//   三頭蛇 74／43／8　冰霜巨龍 77／19／0　混沌魔王 6／0／0（最強的那幾個約六成）
+// 改數字以前先跑 tools/boss_sim.js，不要憑感覺調：很多條規則是「連對」，差一題勝率就差很多。
 const BOSSES = [
-  { id: 'slime', name: '史萊姆王', icon: '🟢', diff: '簡單', hp: 12, hearts: 4, sec: 15, u: [1, 30], j: ['e'], coin: 10, drop: 20, items: ['pet:crownslime', 'hold:slimewand'] },
-  { id: 'golem', name: '石像巨人', icon: '🗿', diff: '普通', hp: 18, hearts: 3, sec: 12, u: [1, 30], j: ['e', 'c'], coin: 20, drop: 22, items: ['pet:golem', 'acc:runeband'] },
-  { id: 'wizard', name: '暗影巫師', icon: '🧙', diff: '困難', hp: 25, hearts: 3, sec: 10, u: [1, 30], j: ['e', 'c', 's'], coin: 30, drop: 25, items: ['pet:shadowcat', 'hold:shadowstaff'] },
-  { id: 'icedragon', name: '冰霜巨龍', icon: '🐉', diff: '極難', hp: 30, hearts: 2, sec: 8, u: [1, 30], j: ['c', 's'], coin: 50, drop: 30, items: ['pet:icedragon', 'bg:glacier'] },
-  { id: 'chaos', name: '混沌魔王', icon: '😈', diff: '地獄', hp: 40, hearts: 1, sec: 5, u: [21, 30], j: ['c', 's'], coin: 80, drop: 35, items: ['pet:imp', 'acc:demonhorns'] }
+  { id: 'slime', name: '史萊姆王', icon: '🟢', zone: 1, diff: '簡單', rule: 'combo', hp: 20, life: 5, sec: 15, src: 'jt', u: [1, 30], j: ['e'], coin: 10, drop: 20, items: ['pet:crownslime', 'hold:slimewand'] },
+  { id: 'mimic', name: '貪吃寶箱怪', icon: '🧰', zone: 1, diff: '簡單', rule: 'greed', hp: 5, need: 3, life: 2, sec: 15, src: 'jt', u: [1, 30], j: ['e', 'c'], prize: [[5, 0], [10, 0], [16, 25], [26, 50], [45, 100]], coin: 16, drop: 25, items: ['pet:minimimic', 'hold:coinbag'] },
+  { id: 'tumbler', name: '不倒翁將軍', icon: '🪆', zone: 1, diff: '簡單', rule: 'bounce', hp: 16, life: 2, sec: 25, src: 'day', k: ['word', 'prep'], coin: 12, drop: 20, items: ['pet:tumbler', 'acc:warhelm'] },
+  { id: 'memghost', name: '遺忘幽靈', icon: '👻', zone: 1, diff: '普通', rule: 'mine', hp: 16, life: 5, sec: 30, src: 'mine', coin: 15, drop: 22, items: ['pet:memghost', 'hold:lantern'] },
+  { id: 'golem', name: '石像巨人', icon: '🗿', zone: 2, old: 'slime', diff: '普通', rule: 'armor', hp: 5, need: 3, life: 5, sec: 0, src: 'day', k: ['verb'], u: [1, 30], j: ['g'], coin: 18, drop: 22, items: ['pet:golem', 'acc:runeband'] },
+  { id: 'echobat', name: '回音蝙蝠', icon: '🦇', zone: 2, diff: '普通', rule: 'ear', hp: 20, life: 4, sec: 20, src: 'jt', u: [1, 30], j: ['e'], coin: 18, drop: 22, items: ['pet:echobat', 'acc:batphones'] },
+  { id: 'bookworm', name: '蛀書怪', icon: '🐛', zone: 2, diff: '普通', rule: 'page', hp: 13, pages: 3, bonus: 3, sec: 0, src: 'cloze', u: [1, 30], coin: 20, drop: 25, items: ['pet:bookworm', 'hold:quill'] },
+  { id: 'wizard', name: '暗影巫師', icon: '🧙', zone: 2, old: 'golem', diff: '困難', rule: 'mist', hp: 15, life: 3, think: 20, sec: 5, src: 'jt', u: [1, 30], j: ['c', 's'], coin: 22, drop: 25, items: ['pet:shadowcat', 'hold:shadowstaff'] },
+  { id: 'hydra', name: '三頭蛇', icon: '🐍', zone: 3, diff: '困難', rule: 'heads', hp: 18, heads: [6, 6, 6], life: 3, secs: [15, 12, 9], src: 'jt', u: [1, 30], j: ['e', 'c', 's'], coin: 30, drop: 28, items: ['pet:hydra', 'bg:swamp'] },
+  { id: 'icedragon', name: '冰霜巨龍', icon: '🐉', zone: 3, old: 'wizard', diff: '極難', rule: 'clock', hp: 30, clock: 40, gain: 4, loss: 8, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 40, drop: 30, items: ['pet:icedragon', 'bg:glacier'] },
+  { id: 'chaos', name: '混沌魔王', icon: '😈', zone: 4, old: 'icedragon', diff: '地獄', rule: 'shift', hp: 30, life: 3, src: 'jt', u: [21, 30], j: ['c', 's'],
+    ph: [{ rule: 'armor', hp: 4, need: 3 }, { rule: 'mist', hp: 8, think: 20, sec: 5 }, { rule: 'clock', hp: 8, clock: 20, gain: 3, loss: 6, j: ['c'] }, { rule: 'rush', hp: 10, sec: 4, j: ['c'] }], coin: 60, drop: 35, items: ['pet:imp', 'acc:demonhorns'] }
 ];
+// BOSS-RULES-START
+// 每隻 BOSS 的規則。docs/index.html 和 apps-script/Code.gs 各有一份，一個字都不能不同（check_bank.py 會比對）：
+// 網頁打到一半就要知道輸贏，伺服器收到作答再從頭算一次；兩邊算法不同就會變成「網頁說贏、伺服器說輸」。
+// bossNew 開局；bossStep 每答一題叫一次，h＝{ok 答對, ms 花了幾毫秒, q 題號, w 單字, x 各隻自己的用途}。S.over 變成 win／lose 就結束。
+function bossNew(B) {
+  const S = { hp: B.hp, max: B.hp, life: B.life || 0, right: 0, wrong: 0, slip: 0, n: 0, run: 0, part: 0, lv: 0, t: B.clock || 0, m: {}, heads: (B.heads || []).slice(), k: 0, sub: null, over: '', ev: {} };
+  if (B.ph) S.sub = bossNew(Object.assign({ life: B.life }, B.ph[0]));
+  return S;
+}
+function bossStep(B, S, h) {
+  if (S.over) return S;
+  const ev = S.ev = {}, r = B.rule;
+  const hit = function (d) { ev.dmg = (ev.dmg || 0) + d; S.hp = Math.max(0, S.hp - d); }, hurt = function () { ev.hurt = 1; S.life--; };
+  S.n++;
+  if (h.ok) { S.right++; S.run++; } else { S.wrong++; S.slip++; S.run = 0; }
+  if (r === 'combo') {            // 連對 3 題起每下 2 滴，6 題起每下 3 滴
+    if (h.ok) hit(S.run >= 6 ? 3 : S.run >= 3 ? 2 : 1); else hurt();
+  } else if (r === 'greed') {     // 每答對 need 題升一級；心用完，前面的全部吐回去
+    if (!h.ok) { hurt(); if (S.life <= 0) S.lv = 0; } else if (++S.part >= B.need) { S.part = 0; S.lv++; ev.up = 1; hit(1); }
+  } else if (r === 'bounce') {    // 第一次答錯只會彈回來，同一題再錯才扣心
+    if (h.ok) hit(1); else if (S.m[h.q]) hurt(); else { S.m[h.q] = 1; ev.back = 1; }
+  } else if (r === 'mine') {      // 每個字要答對 2 次；答錯，那個字從頭來
+    if (h.ok) { S.m[h.w] = (S.m[h.w] || 0) + 1; ev.half = S.m[h.w] < 2; hit(1); } else { S.hp += S.m[h.w] || 0; S.m[h.w] = 0; hurt(); }
+  } else if (r === 'armor') {     // 連對 need 題才敲碎一層；答錯，裂痕就補回去
+    if (!h.ok) { S.part = 0; hurt(); } else if (++S.part >= B.need) { S.part = 0; ev.crash = 1; hit(1); }
+  } else if (r === 'ear') {       // 用聽的 2 滴；看了字（x＝1）只有 1 滴
+    if (h.ok) { if (h.x) S.slip++; hit(h.x ? 1 : 2); } else hurt();
+  } else if (r === 'page') {      // 一頁 5 格，每格 1 滴，整頁全對再加 bonus 滴；沒有心，頁數用完就結束
+    if (h.ok) { S.part++; hit(1); }
+    if (S.n % 5 === 0) { if (S.part === 5) { ev.page = 1; hit(B.bonus); } S.part = 0; if (S.hp > 0 && S.n >= B.pages * 5) S.over = 'lose'; }
+  } else if (r === 'heads') {     // x＝打第幾顆頭
+    if (h.ok) { S.heads[h.x]--; ev.cut = S.heads[h.x] <= 0 ? 1 : 0; hit(1); } else hurt();
+  } else if (r === 'clock') {     // 時間就是血：答對加 gain 秒，答錯扣 loss 秒
+    S.t -= h.ms / 1000;
+    if (S.t > 0) { if (h.ok) { S.t = Math.min(B.clock, S.t + B.gain); hit(1); } else { S.t -= B.loss; ev.cold = 1; } }
+    if (S.hp > 0 && S.t <= 0) { S.t = 0; S.over = 'lose'; }
+  } else if (r === 'shift') {     // 變身：每個階段有自己的規則，心共用
+    const P = B.ph[S.k], Q = S.sub;
+    Q.life = S.life; bossStep(P, Q, h); Object.assign(ev, Q.ev); S.life = Q.life; S.hp = Math.max(0, S.hp - (ev.dmg || 0));
+    if (Q.over === 'lose') S.over = 'lose';
+    else if (Q.over === 'win' && S.k < B.ph.length - 1) { S.k++; S.sub = bossNew(Object.assign({ life: S.life }, B.ph[S.k])); ev.shift = 1; }
+  } else if (h.ok) hit(1); else hurt();   // 一般：答對 1 滴，答錯 1 顆心
+  if (!S.over) { if (S.hp <= 0) S.over = 'win'; else if (B.life && S.life <= 0) S.over = 'lose'; }
+  return S;
+}
+function bossStar(S) { return S.slip === 0 ? 3 : S.slip <= 2 ? 2 : 1; }
+// BOSS-RULES-END
 function bossSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID), H = ['時間', '座號', 'BOSS', '結果', '答對', '答錯', '秒數', '掉落', '代幣', '星星', '備註'];
   let sh = ss.getSheetByName(BOSS_NAME);
-  if (!sh) { sh = ss.insertSheet(BOSS_NAME); sh.getRange(1, 1, 1, 9).setValues([['時間', '座號', 'BOSS', '結果', '答對', '答錯', '秒數', '掉落', '代幣']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+  if (!sh) { sh = ss.insertSheet(BOSS_NAME); sh.setFrozenRows(1); }
+  if (sh.getLastColumn() < H.length) sh.getRange(1, 1, 1, H.length).setValues([H]).setFontWeight('bold');
   return sh;
 }
 function bossRows_() {
   const sh = bossSheet_(), n = sh.getLastRow() - 1;
   if (n <= 0) return [];
-  return sh.getRange(2, 1, n, 9).getValues().map(function (r) {
-    const t = r[0] instanceof Date ? r[0] : new Date(String(r[0]));
-    return { day: isNaN(t) ? '' : Utilities.formatDate(t, 'Asia/Taipei', 'yyyy-MM-dd'), seat: parseInt(r[1], 10), boss: String(r[2]), win: String(r[3]) === 'win',
-      drop: String(r[7] || ''), coin: Number(r[8]) || 0 };
+  return sh.getRange(2, 1, n, 10).getValues().map(function (r) {
+    const t = r[0] instanceof Date ? r[0] : new Date(String(r[0])), win = String(r[3]) === 'win', miss = Number(r[5]) || 0;
+    return { day: isNaN(t) ? '' : fmt_(t, 'yyyy-MM-dd'), seat: parseInt(r[1], 10), boss: String(r[2]), win: win, drop: String(r[7] || ''), coin: Number(r[8]) || 0,
+      star: Number(r[9]) || (win ? miss === 0 ? 3 : miss <= 2 ? 2 : 1 : 0) };   // 以前沒有記星星，用答錯幾題換算
   });
 }
 function bossTotals_() {
@@ -2330,80 +2393,109 @@ function bossTotals_() {
   });
   return t;
 }
-function bossOpen_(seat) {
-  if (seat === TEST_SEAT || isStaff_(seat)) return true;
-  const u = parseInt(Utilities.formatDate(new Date(), 'Asia/Taipei', 'u'), 10);   // 1＝週一 … 7＝週日
-  return u >= 6;
+function bossOf_(id) { return BOSSES.filter(function (b) { return b.id === id; })[0]; }
+// 今日懸賞：照日期輪流，全校同一隻。遺忘幽靈要有錯過的字才打得到、混沌魔王是最後一關，這兩隻不排
+function bossStars_(d) {
+  const o = BOSSES.filter(function (b) { return b.rule !== 'mine' && b.rule !== 'shift'; }).map(function (b) { return b.id; });
+  const n = Math.floor(Date.parse(d + 'T00:00:00Z') / 864e5), k = (n * 4 + 5) % o.length;   // 一次跳 4 隻，連續幾天不會都是同一區的
+  return weekday_(d) >= 6 ? [o[k], o[(k + 2) % o.length]] : [o[k]];
 }
 function bossState_(seat, rows) {
-  const today = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), mine = rows.filter(function (r) { return r.seat === seat; });
-  const beat = {}, drops = [], dry = {};   // dry：上次掉寶之後又打倒幾次
-  mine.forEach(function (r) {
-    if (r.win) { beat[r.boss] = (beat[r.boss] || 0) + 1; dry[r.boss] = (dry[r.boss] || 0) + 1; }
-    if (r.drop && r.drop.indexOf(':') > 0) { drops.push(r.drop); dry[r.boss] = 0; }
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), S = { beat: {}, star: {}, drops: [], dry: {}, spent: {}, used: 0, won: 0 };
+  rows.forEach(function (r) {
+    if (r.seat !== seat) return;
+    if (r.win) { S.beat[r.boss] = (S.beat[r.boss] || 0) + 1; S.star[r.boss] = Math.max(S.star[r.boss] || 0, r.star); }
+    if (r.win && r.coin) S.dry[r.boss] = (S.dry[r.boss] || 0) + 1;   // 上次掉寶之後，又有幾次「有獎勵的勝利」
+    if (r.drop && r.drop.indexOf(':') > 0) { S.drops.push(r.drop); S.dry[r.boss] = 0; }
+    if (r.day !== today) return;
+    if (r.coin) S.used++;
+    // 寶箱怪不管拿走還是被咬，今天的機會都用掉了：不然被咬了重來就好，「見好就收」就沒意義
+    if (r.coin || (bossOf_(r.boss) || {}).rule === 'greed') S.spent[r.boss] = 1;
   });
-  const used = mine.filter(function (r) { return r.day === today; }).length;
-  return { beat: beat, drops: drops, dry: dry, used: used, left: Math.max(0, BOSS_PER_DAY - used) };
+  S.won = BOSSES.filter(function (b) { return S.beat[b.id]; }).length;
+  S.left = Math.max(0, BOSS_PER_DAY - S.used);
+  return S;
 }
-function bossInfo_(seat) {
-  const rows = bossRows_(), st = bossState_(seat, rows);
-  const p = profiles_()[seat] || {}, own = p.own || [];
-  const top = {};   // 每隻 BOSS 被打倒幾次（全校）
+function bossUnlocked_(seat, B, S, stars) {
+  return S.won >= BOSS_ZONES[B.zone - 1].need || !!S.beat[B.id] || (B.old && !!S.beat[B.old]) || stars.indexOf(B.id) >= 0 || seat === TEST_SEAT || isStaff_(seat);
+}
+const BOSS_OLD = { ok: false, error: 'BOSS 戰改版了，請重新整理網頁再打！' };   // 還開著舊網頁的人：舊網頁不懂新規則，打了會算錯
+function bossInfo_(seat, b) {
+  if (!b || b.v !== 2) return BOSS_OLD;
+  const rows = bossRows_(), S = bossState_(seat, rows), today = fmt_(new Date(), 'yyyy-MM-dd'), stars = bossStars_(today);
+  const top = {};   // 每隻被打倒幾次（全校）
   rows.forEach(function (r) { if (r.win) top[r.boss] = (top[r.boss] || 0) + 1; });
-  return { ok: true, open: bossOpen_(seat), perDay: BOSS_PER_DAY, pityN: BOSS_PITY, left: st.left, used: st.used,
-    bosses: BOSSES.map(function (b, i) {
-      return { id: b.id, name: b.name, icon: b.icon, diff: b.diff, hp: b.hp, hearts: b.hearts, sec: b.sec, u: b.u, j: b.j, coin: b.coin, drop: b.drop,
-        items: b.items.map(function (x) { return { key: x, got: own.indexOf(x) >= 0 }; }),
-        beat: st.beat[b.id] || 0, unlocked: i === 0 || !!st.beat[BOSSES[i - 1].id], kills: top[b.id] || 0,
-        pity: BOSS_PITY - (st.dry[b.id] || 0) };
+  return { ok: true, v: 2, day: today, star: stars, perDay: BOSS_PER_DAY, left: S.left, pityN: BOSS_PITY, zones: BOSS_ZONES, won: S.won,
+    bosses: BOSSES.map(function (x) {
+      return Object.assign({}, x, { items: x.items.map(function (k) { return { key: k, got: S.drops.indexOf(k) >= 0 }; }),
+        beat: S.beat[x.id] || 0, best: S.star[x.id] || 0, spent: !!S.spent[x.id], kills: top[x.id] || 0, unlocked: bossUnlocked_(seat, x, S, stars), pity: BOSS_PITY - (S.dry[x.id] || 0) });
     }) };
 }
+// 首頁的「今日懸賞」卡片用，不用另外讀試算表
+function bossToday_() { return { v: 2, star: bossStars_(fmt_(new Date(), 'yyyy-MM-dd')).map(bossOf_) }; }
+// 遺忘幽靈的字：最後一次作答是錯的，最近錯的排前面
+function bossMine_(seat) { return { ok: true, words: badFor_(seat).slice(-80).reverse() }; }
+// 題目有沒有在這隻的範圍裡
+function bossSrcOk_(B, q, e, today) {
+  const jt = q >= 50000 && q < 60000, u = parseInt(String(e[2] || '').replace(/^U/, ''), 10), day = q < 6061 || (q >= 40000 && q < 50000) || q >= 70000;
+  if (B.src === 'mine') return jt || day;
+  if (B.src === 'cloze') return q >= 6061 && q < 40000;
+  if (jt) return !!B.u && u >= B.u[0] && u <= B.u[1];
+  return B.src === 'day' && day && Number(e[2]) <= today + 1;   // 多給一天：學生的裝置時間可能快一點
+}
 function bossFight_(seat, b) {
-  const i = BOSSES.map(function (x) { return x.id; }).indexOf(String(b.boss || '')), B = BOSSES[i];
+  if (b.v !== 2) return BOSS_OLD;
+  const B = bossOf_(String(b.boss || ''));
   if (!B) return { ok: false, error: '找不到這隻 BOSS' };
-  if (!bossOpen_(seat)) return { ok: false, error: 'BOSS 戰只在週六、週日開放喔！' };
-  const ans = (Array.isArray(b.answers) ? b.answers : []).slice(0, B.hp + B.hearts);
+  const log = (Array.isArray(b.log) ? b.log : []).slice(0, 300), id = function (a) { return parseInt(a[0], 10); };
+  if (!log.length) return { ok: false, error: '沒有作答資料' };
   let key = loadKey_();
-  if (ans.some(function (a) { return !key[parseInt(a[0], 10)]; })) key = loadKey_(true);   // 題庫剛加新題：重新抓答案檔
-  const seen = {};
-  for (let k = 0; k < ans.length; k++) {
-    const q = parseInt(ans[k][0], 10), e = key[q];
-    if (!e || q < 50000 || seen[q]) return { ok: false, error: '題目不正確' };
-    const u = parseInt(String(e[2] || '').replace(/^U/, ''), 10);
-    if (!(u >= B.u[0] && u <= B.u[1])) return { ok: false, error: '題目不在範圍內' };
-    seen[q] = 1;
+  if (log.some(function (a) { return !key[id(a)]; })) key = loadKey_(true);   // 題庫剛加新題：重新抓答案檔
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), dayIdx = Math.round((Date.parse(today + 'T00:00:00Z') - Date.UTC(2026, 10, 13)) / 864e5);
+  // 照順序重打一次，規則和網頁是同一份
+  const S = bossNew(B), done = {}; let ms = 0;
+  for (let k = 0; k < log.length && !S.over; k++) {
+    const q = id(log[k]), e = key[q], t = Math.max(0, Math.min(600000, parseInt(log[k][2], 10) || 0)), x = parseInt(log[k][3], 10) || 0;
+    if (!e || !bossSrcOk_(B, q, e, dayIdx)) return { ok: false, error: '題目不在範圍內' };
+    if (done[q] && B.rule !== 'mine') return { ok: false, error: '題目重複' };   // 不倒翁：答錯的會再來，答對過的不會
+    if (B.rule === 'heads' && !(S.heads[x] > 0)) return { ok: false, error: '這顆頭已經砍掉了' };
+    const ok = e[0] === parseInt(log[k][1], 10);
+    if (ok || B.rule !== 'bounce') done[q] = 1;
+    ms += t;
+    bossStep(B, S, { ok: ok, ms: t, q: q, w: String(e[1]), x: x });
   }
-  // 照順序重算：答對扣 BOSS 血、答錯扣自己的心
-  let hp = B.hp, hearts = B.hearts, right = 0, wrong = 0;
-  for (let k = 0; k < ans.length && hp > 0 && hearts > 0; k++) {
-    if (key[parseInt(ans[k][0], 10)][0] === parseInt(ans[k][1], 10)) { hp--; right++; } else { hearts--; wrong++; }
-  }
-  const win = hp <= 0, secs = Math.max(1, Math.min(3600, parseInt(b.secs, 10) || 0));
-  if (win && secs < right * 1.5) return { ok: false, error: '作答時間不合理' };
+  const raw = parseInt(b.secs, 10) || 0, secs = Math.max(1, Math.min(3600, raw));
+  const took = B.rule !== 'greed' ? 0 : S.over === 'win' ? S.lv : b.take && !S.over && S.part === 0 ? S.lv : 0;   // 寶箱怪：帶走第幾級
+  const win = B.rule === 'greed' ? took >= 3 : S.over === 'win';
+  if ((win || took) && (secs < S.right * 1.5 || ms > raw * 1000 + 5000)) return { ok: false, error: '作答時間不合理' };
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
-    const rows = bossRows_(), st = bossState_(seat, rows);
-    if (st.left <= 0) return { ok: false, error: '今天的 ' + BOSS_PER_DAY + ' 次挑戰用完了，明天再來！' };
-    if (i > 0 && !st.beat[BOSSES[i - 1].id]) return { ok: false, error: '要先打倒「' + BOSSES[i - 1].name + '」才能挑戰這隻' };
-    let drop = '', coin = 0, bonus = 0;
-    if (win) {
-      coin = B.coin;
-      const own = (profiles_()[seat] || {}).own || [];
-      const left = B.items.filter(function (x) { return own.indexOf(x) < 0 && st.drops.indexOf(x) < 0; });
-      if (left.length && (Math.random() * 100 < B.drop || (st.dry[B.id] || 0) + 1 >= BOSS_PITY)) drop = left[Math.floor(Math.random() * left.length)];
-      else if (!left.length) { bonus = Math.round(B.coin / 2); coin += bonus; }   // 寶物都拿到了：多給一點代幣
+    const st = bossState_(seat, bossRows_()), stars = bossStars_(today), hot = stars.indexOf(B.id) >= 0;
+    if (!bossUnlocked_(seat, B, st, stars)) return { ok: false, error: '這隻還沒解鎖，先去打別隻吧！' };
+    const why = st.spent[B.id] ? 'today' : !st.left ? 'max' : '';   // 為什麼這次沒有獎勵
+    let drop = '', coin = 0, bonus = 0, star = win ? (B.rule === 'greed' ? took - 2 : bossStar(S)) : 0;
+    if ((win || took) && !why) {
+      const P = took ? B.prize[took - 1] : [B.coin, B.drop], mul = hot ? 2 : 1;
+      coin = P[0] * mul;
+      const left = B.items.filter(function (x) { return st.drops.indexOf(x) < 0; });   // 這些東西只有 BOSS 會掉，看掉落紀錄就夠，不用重算整張等級表
+      if (win && left.length && (Math.random() * 100 < P[1] * mul || (st.dry[B.id] || 0) + 1 >= BOSS_PITY)) drop = left[Math.floor(Math.random() * left.length)];
+      else if (win && !left.length) { bonus = Math.round(coin / 2); coin += bonus; }   // 寶物都拿到了：多給一點代幣
     }
-    bossSheet_().appendRow([new Date(), seat, B.id, win ? 'win' : 'lose', right, wrong, secs, drop, coin]);
-    // 全校動態：掉寶、第一次打倒困難以上的 BOSS
+    const note = took ? '帶走第 ' + took + ' 級' : win ? '' : B.rule === 'greed' ? '被咬' : '剩 ' + S.hp + ' 滴血';
+    bossSheet_().appendRow([new Date(), seat, B.id, win ? 'win' : 'lose', S.right, S.wrong, secs, drop, coin, star || '', note]);
+    const first = win && !st.beat[B.id], won = st.won + (first ? 1 : 0);
+    // 全校動態：掉寶、第一次打倒第三區以後的 BOSS、第三區以後第一次三星
     try {
-      const nm = drop ? (avItemName_(drop) || drop) : '';
-      if (drop) newsAdd_(seat, 'drop', drop + '@' + Date.now(), '打倒' + B.icon + B.name + '，掉落稀有' + (drop.indexOf('pet:') === 0 ? '寵物' : '寶物') + '「' + nm + '」！', drop);
-      else if (win && !st.beat[B.id] && i >= 2) newsAdd_(seat, 'boss', B.id, '第一次打倒' + B.icon + B.name + '！', '');
+      if (drop) newsAdd_(seat, 'drop', drop + '@' + Date.now(), '打倒' + B.icon + B.name + '，掉落稀有' + (drop.indexOf('pet:') === 0 ? '寵物' : '寶物') + '「' + (avItemName_(drop) || drop) + '」！', drop);
+      else if (first && B.zone >= 3) newsAdd_(seat, 'boss', B.id, '第一次打倒' + B.icon + B.name + '！', '');
+      else if (star === 3 && B.zone >= 3 && (st.star[B.id] || 0) < 3) newsAdd_(seat, 'boss', B.id + '*3', '一題都沒錯，三星打倒' + B.icon + B.name + '！', '');
     } catch (e) {}
     bump_();
-    return { ok: true, win: win, right: right, wrong: wrong, hp: hp, hearts: hearts, coin: coin, bonus: bonus, drop: drop, first: win && !st.beat[B.id],
-      next: win && BOSSES[i + 1] && !st.beat[B.id] ? BOSSES[i + 1].name : '', left: st.left - 1 };
+    const spent = coin || B.rule === 'greed' ? 1 : 0;
+    return { ok: true, win: win, took: took, right: S.right, wrong: S.wrong, hp: S.hp, coin: coin, bonus: bonus, drop: drop, hot: hot, star: star, best: Math.max(star, st.star[B.id] || 0), record: star > (st.star[B.id] || 0),
+      first: first, why: why, left: Math.max(0, st.left - (coin ? 1 : 0)), spent: !!(st.spent[B.id] || spent),
+      open: BOSS_ZONES.filter(function (z) { return z.need > st.won && z.need <= won; }).map(function (z) { return z.name; }) };
   } finally { lock.releaseLock(); }
 }
 

@@ -907,13 +907,25 @@
      "id": "runeband",
      "name": "符文頭帶",
      "b": "golem",
-     "how": "週末 BOSS 戰打倒「石像巨人」掉落"
+     "how": "BOSS 戰打倒「石像巨人」掉落"
     },
     {
      "id": "demonhorns",
      "name": "魔王之角",
      "b": "chaos",
-     "how": "週末 BOSS 戰打倒「混沌魔王」掉落"
+     "how": "BOSS 戰打倒「混沌魔王」掉落"
+    },
+    {
+     "id": "warhelm",
+     "name": "將軍盔",
+     "b": "tumbler",
+     "how": "BOSS 戰打倒「不倒翁將軍」掉落"
+    },
+    {
+     "id": "batphones",
+     "name": "蝙蝠耳機",
+     "b": "echobat",
+     "how": "BOSS 戰打倒「回音蝙蝠」掉落"
     }
    ]
   },
@@ -1063,13 +1075,31 @@
      "id": "slimewand",
      "name": "果凍魔杖",
      "b": "slime",
-     "how": "週末 BOSS 戰打倒「史萊姆王」掉落"
+     "how": "BOSS 戰打倒「史萊姆王」掉落"
     },
     {
      "id": "shadowstaff",
      "name": "暗影法杖",
      "b": "wizard",
-     "how": "週末 BOSS 戰打倒「暗影巫師」掉落"
+     "how": "BOSS 戰打倒「暗影巫師」掉落"
+    },
+    {
+     "id": "coinbag",
+     "name": "金幣袋",
+     "b": "mimic",
+     "how": "BOSS 戰打倒「貪吃寶箱怪」掉落"
+    },
+    {
+     "id": "lantern",
+     "name": "記憶提燈",
+     "b": "memghost",
+     "how": "BOSS 戰打倒「遺忘幽靈」掉落"
+    },
+    {
+     "id": "quill",
+     "name": "書蟲羽毛筆",
+     "b": "bookworm",
+     "how": "BOSS 戰打倒「蛀書怪」掉落"
     }
    ]
   },
@@ -1228,31 +1258,67 @@
      "id": "crownslime",
      "name": "王冠史萊姆",
      "b": "slime",
-     "how": "週末 BOSS 戰打倒「史萊姆王」掉落"
+     "how": "BOSS 戰打倒「史萊姆王」掉落"
     },
     {
      "id": "golem",
      "name": "小石像",
      "b": "golem",
-     "how": "週末 BOSS 戰打倒「石像巨人」掉落"
+     "how": "BOSS 戰打倒「石像巨人」掉落"
     },
     {
      "id": "shadowcat",
      "name": "暗影黑貓",
      "b": "wizard",
-     "how": "週末 BOSS 戰打倒「暗影巫師」掉落"
+     "how": "BOSS 戰打倒「暗影巫師」掉落"
     },
     {
      "id": "icedragon",
      "name": "冰霜幼龍",
      "b": "icedragon",
-     "how": "週末 BOSS 戰打倒「冰霜巨龍」掉落"
+     "how": "BOSS 戰打倒「冰霜巨龍」掉落"
     },
     {
      "id": "imp",
      "name": "小惡魔",
      "b": "chaos",
-     "how": "週末 BOSS 戰打倒「混沌魔王」掉落"
+     "how": "BOSS 戰打倒「混沌魔王」掉落"
+    },
+    {
+     "id": "minimimic",
+     "name": "小寶箱怪",
+     "b": "mimic",
+     "how": "BOSS 戰打倒「貪吃寶箱怪」掉落"
+    },
+    {
+     "id": "tumbler",
+     "name": "小不倒翁",
+     "b": "tumbler",
+     "how": "BOSS 戰打倒「不倒翁將軍」掉落"
+    },
+    {
+     "id": "memghost",
+     "name": "提燈幽靈",
+     "b": "memghost",
+     "how": "BOSS 戰打倒「遺忘幽靈」掉落"
+    },
+    {
+     "id": "echobat",
+     "name": "小回音蝠",
+     "b": "echobat",
+     "how": "BOSS 戰打倒「回音蝙蝠」掉落"
+    },
+    {
+     "id": "bookworm",
+     "name": "小書蟲",
+     "b": "bookworm",
+     "how": "BOSS 戰打倒「蛀書怪」掉落"
+    },
+    {
+     "id": "hydra",
+     "name": "三頭小蛇",
+     "b": "hydra",
+     "how": "BOSS 戰打倒「三頭蛇」掉落"
     },
     {
      "id": "bst904",
@@ -1477,8 +1543,15 @@
      "id": "glacier",
      "name": "冰川",
      "b": "icedragon",
-     "how": "週末 BOSS 戰打倒「冰霜巨龍」掉落",
+     "how": "BOSS 戰打倒「冰霜巨龍」掉落",
      "c": "#cfeeff"
+    },
+    {
+     "id": "swamp",
+     "name": "毒霧沼澤",
+     "b": "hydra",
+     "how": "BOSS 戰打倒「三頭蛇」掉落",
+     "c": "#4b6a5c"
     }
    ]
   }
