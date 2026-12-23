@@ -475,6 +475,47 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
 @keyframes bshit{0%{transform:scale(var(--sz,1));filter:none}25%{transform:scale(calc(var(--sz,1)*.86)) translateX(8px) rotate(9deg);filter:brightness(2.1)}60%{transform:scale(var(--sz,1)) translateX(-5px) rotate(-5deg)}100%{transform:scale(var(--sz,1))}}
 @keyframes bsbite{0%{transform:scale(var(--sz,1))}40%{transform:scale(calc(var(--sz,1)*1.22)) translateY(6px)}100%{transform:scale(var(--sz,1))}}
 @keyframes bsdmg{0%{opacity:0;transform:translate(-50%,16px) scale(.6)}18%{opacity:1;transform:translate(-50%,0) scale(1.15)}100%{opacity:0;transform:translate(-50%,-26px) scale(1)}}
+/* 三人團：配色跟著 BOSS 走（--a 深、--b 淺，寫在 BSX） */
+.tmcard{border-color:#1f7a8c}
+.tmrow{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;border-radius:14px;color:#fff;padding:8px 14px 8px 8px;background:radial-gradient(130% 170% at 12% 15%,var(--b),var(--a) 76%)}
+.tmrow svg.boss{width:92px;height:92px}.tmrow p{margin:6px 0 0;line-height:1.5}
+.tmhp{position:relative;height:22px;border-radius:99px;background:rgba(0,0,0,.45);overflow:hidden}
+.tmhp i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ff5a6e,#ffb45a);transition:width .5s}
+.tmhp span{position:absolute;inset:0;display:grid;place-items:center;font-size:.82rem;font-weight:700;color:#fff;text-shadow:0 0 3px #000,0 1px 3px #000;font-variant-numeric:tabular-nums}
+.tmparts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.tmparts span{line-height:1.35}.tmparts small{display:block;font-size:.8rem;font-variant-numeric:tabular-nums}
+.tmparts i{display:block;height:12px;border-radius:99px;background:rgba(0,0,0,.45);overflow:hidden}.tmparts u{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ff5a6e,#ffb45a);transition:width .5s}.tmparts .off{opacity:.65}
+.bsres .tmhp,.bsres .tmparts i{background:#4b5551}
+.tmslots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.tmslot{display:grid;justify-items:center;align-content:start;text-align:center;border:1px solid var(--line);border-radius:14px;padding:8px 4px;background:var(--card);color:var(--ink);line-height:1.45}
+.tmslot svg{border-radius:50%}.tmslot small{font-size:.82rem;color:var(--muted)}.tmslot.me{border:2px solid #e0a81a;padding:7px 3px}.tmslot.none{border-style:dashed}.tmslot.none b{font-weight:500;color:var(--muted)}
+.tmslot .linkbtn{min-height:32px;font-size:.85rem}
+.tmq{display:grid;place-items:center;border-radius:50%;background:var(--line);color:var(--muted);font-weight:800;font-size:1.3rem}
+.tmgo{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tmgo .ghostbtn{min-height:44px}
+.tmcard .tmmsg:empty,.bsgo .tmmsg:empty,#bsList>.tmmsg:empty{display:none}.bsgo .tmmsg{flex:1 1 100%}
+.tminv{display:grid;grid-template-columns:84px minmax(0,1fr);gap:2px 12px;align-items:center;border-radius:14px;color:#fff;padding:8px 12px 12px 8px;margin-bottom:8px;background:radial-gradient(130% 170% at 12% 15%,var(--b),var(--a) 76%)}
+.tminv svg.boss{width:84px;height:84px}.tminv p{margin:0;line-height:1.5}.tminv small{color:rgba(255,255,255,.88);font-size:.85rem}.tminv .tmgo{grid-column:1/-1;padding-left:4px}
+.tminv .tmgo button{font:inherit;font-weight:700;border:0;border-radius:10px;background:#ffd75e;color:#3d2212;min-height:46px;padding:3px 14px;cursor:pointer;line-height:1.3;text-align:left}.tminv .tmgo button small{display:block;font-weight:500;font-size:.8rem;color:#5a3a18}
+.tminv .tmgo .no{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.65);font-weight:500}.tminv .tmgo button:disabled{opacity:.6}
+.tmbar{font:inherit;width:100%;text-align:left;border:0;border-radius:14px;color:#fff;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:6px 14px 6px 8px;margin-bottom:10px;line-height:1.5;background:radial-gradient(130% 170% at 12% 15%,var(--b),var(--a) 76%)}
+button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#ffd75e;white-space:nowrap}
+.bsgrid.tm3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tmhow{margin:4px 0 0;padding-left:1.2em;line-height:1.65}.tmhow li{margin:2px 0}
+.tmjobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tmjobs button{font:inherit;text-align:left;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:8px 10px;cursor:pointer;display:grid;align-content:start;line-height:1.5}.tmjobs small{color:var(--muted);font-size:.85rem}
+.tmjobs button[aria-checked="true"]{border-color:#e0a81a;background:#fff8e1;color:#1c2321}.tmjobs button[aria-checked="true"] small{color:#5f6b67}
+.tmgrp{margin:6px 0 10px}.tmgrp>b{font-size:.9rem}.tmgrp>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}#tmPeople summary{cursor:pointer;min-height:36px;color:var(--muted)}
+.tmchip{font:inherit;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);min-height:44px;padding:4px 16px;cursor:pointer}.tmchip small{margin-left:5px;color:var(--muted)}
+.tmchip[aria-pressed="true"]{background:#1f3d33;border-color:#1f3d33;color:#fff}.tmchip[aria-pressed="true"]::before{content:'✓ '}.tmchip[aria-pressed="true"] small{color:#d6e4dd}.tmchip:disabled{opacity:.5;cursor:default}
+.tmstick{position:sticky;bottom:-16px;background:var(--card);padding:10px 0 14px;margin-top:0;border-top:1px solid var(--line)}
+.tmnow{margin:0;font-size:1.05rem;line-height:1.6}
+.tmlog{list-style:none;margin:4px 0 0;padding:0}.tmlog li{padding:4px 0;border-bottom:1px dashed var(--line);line-height:1.5}.tmlog li:last-child{border-bottom:0}.tmlog small{float:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.mech .mates{display:flex;gap:6px 14px;flex:1 1 100%}.mech .mates>span{display:flex;gap:5px;align-items:center;font-variant-numeric:tabular-nums}.mech .mates svg{border-radius:50%;display:block}.mech .mates .me svg{outline:2px solid #ffd75e}.mech .mates b{font-weight:600}.mech .mates b,.mech .mates em{white-space:nowrap}.mech .mates .tmq{font-size:.9rem}.mech .mates em{margin-left:auto;font-style:normal}
+.mech .tmp3{display:flex;gap:5px;flex:1 1 100%}.mech .tmp3 i{font-style:normal;background:rgba(0,0,0,.35);border-radius:8px;padding:1px 9px;font-variant-numeric:tabular-nums}.mech .tmp3 .off{opacity:.6}
+.arena .dmg.combo{left:0;top:auto;bottom:0;z-index:2;font-size:1.2rem;color:#ffe27a;transform:none;animation:none}
+.tmphoto{display:grid;justify-items:center}.tmphoto>div{display:flex;justify-content:center;gap:12px;margin-top:-14px;position:relative}.tmphoto>div>span{display:grid;justify-items:center;line-height:1.5}.tmphoto svg.avatar{border-radius:50%;box-shadow:0 0 0 3px #fff}.bsone .tmphoto svg.avatar{width:74px;height:74px}
+.bsone.tmwin{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:14px 12px}.tmwin h3{margin:0}.tmwin .say{margin-top:8px}
+.newsrow .trio{display:flex}.newsrow .trio svg{margin-left:-14px;border-radius:50%;box-shadow:0 0 0 2px var(--card)}.newsrow .trio svg:first-child{margin-left:0;z-index:2;position:relative}
+@media (max-width:520px){.tmjobs{grid-template-columns:minmax(0,1fr)}.tmjobs button{grid-template-columns:auto 1fr;gap:0 10px}.tmjobs button small{grid-column:1/-1}.bsgrid.tm3 .bscard{padding:8px 4px}.bsgrid.tm3 .bscard svg{width:76px;height:76px}.bsgrid.tm3 .bscard .tag{display:none}.bsgrid.tm3 .bscard b{font-size:.92rem}.bsgrid.tm3 .bscard .tg{position:static;margin-bottom:2px}.tmbar em{display:none}}
 .newsrow{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
 .newsrow:last-child{border-bottom:0}.newsrow small{color:var(--muted);font-size:.75rem}.newsrow .nt{line-height:1.45}
 .newsrow.hot .nt b.who{color:#c8473a}.newsrow .pic svg{border-radius:50%;vertical-align:middle;margin-left:4px}
@@ -597,6 +638,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
     <div class="tb-text"><b>📌 補做任務</b><span id="oweRule"></span></div>
     <div id="oweList" class="owelist"></div>
   </div>
+  <div class="chcard tmcard hidden" id="tmCard" aria-live="polite"></div>
   <div class="chcard plcard hidden" id="plCard" aria-live="polite"></div>
   <div class="chcard hidden" id="chCard" aria-live="polite"></div>
   <div class="chcard bscardbox hidden" id="bsCard"></div>
@@ -858,7 +900,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=47b9c128"></script>
+<script src="avatar.js?v=0212966e"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -1573,7 +1615,7 @@ function finish(){
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
   if (s.duel && s.log.length) setTimeout(() => finishDuel(s), 300);
-  $('rBoss').classList.add('hidden'); document.querySelector('#result .score').classList.toggle('hidden', !!s.bs); $('againBtn').textContent = s.bs ? '回到 BOSS 圖鑑' : '同範圍再測一次';
+  $('rBoss').classList.add('hidden'); document.querySelector('#result .score').classList.toggle('hidden', !!s.bs); $('againBtn').textContent = s.bs ? s.bs.tm ? '回到三人團' : '回到 BOSS 圖鑑' : '同範圍再測一次';
   if (s.bs) {
     bossStop(s); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length;
     s.wrong = s.wrong.filter((w, i) => s.wrong.findIndex(x => x.st === w.st) === i);   // 彈回來又錯的題只列一次
@@ -1859,7 +1901,7 @@ function drawChallenge(before){
 // 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
 const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
 const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
-function playHide(){ ['plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal'].forEach(id => $(id).classList.add('hidden')); }
+function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['tmCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal'].forEach(id => $(id).classList.add('hidden')); }
 document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
 ['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
 async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
@@ -2428,7 +2470,7 @@ function doQuit(){
 function back(){ $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); }
 $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
-$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.bs) { back(); openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
+$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.bs) { const m = session.bs.tm; back(); if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
 document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   const k = e.key.toUpperCase(); const map = {A:0,B:1,C:2,D:3,'1':0,'2':1,'3':2,'4':3};
@@ -2631,6 +2673,7 @@ async function loadDuels(draw){
     const j = await postJ({type: 'duels'});
     if (!j.ok) return;
     DUEL = Object.assign(DUEL || {}, {list: j});
+    if (j.team) setTeam(j.team);
     if (draw || !$('duelModal').classList.contains('hidden')) drawDuels();
     (j.fresh || []).filter(d => !d.iStarted ? false : true).forEach(d => chestQ.push({duel: d}));
     if ((j.fresh || []).some(d => d.iStarted) && $('chest').classList.contains('hidden')) nextChest();
@@ -2758,11 +2801,67 @@ function bossStep(B, S, h) {
     Q.life = S.life; bossStep(P, Q, h); Object.assign(ev, Q.ev); S.life = Q.life; S.hp = Math.max(0, S.hp - (ev.dmg || 0));
     if (Q.over === 'lose') S.over = 'lose';
     else if (Q.over === 'win' && S.k < B.ph.length - 1) { S.k++; S.sub = bossNew(Object.assign({ life: S.life }, B.ph[S.k])); ev.shift = 1; }
+  } else if (r === 'raid') {      // 三人團的一次出戰：打滿 n 題就換人。x＝1 是隊友留下的破綻
+    if (!h.ok) hurt();
+    else if (h.x) { ev.weak = 1; hit(B.weak); }
+    else if (B.job === 'front') hit(S.run >= 3 ? 2 : 1);                                       // 前鋒：連對 3 題起每下 2 滴
+    else if (B.job === 'bow') { ev.quick = h.ms <= B.quick * 1000 ? 1 : 0; hit(ev.quick ? 2 : 1); }   // 射手：quick 秒內答對打 2 滴
+    else if (++S.part >= 3) { S.part = 0; ev.crash = 1; hit(B.big); } else hit(1);             // 軍師：每答對 3 題（不用連續）放一次大招
+    if (S.n >= B.n) S.over = 'end';
   } else if (h.ok) hit(1); else hurt();   // 一般：答對 1 滴，答錯 1 顆心
   if (!S.over) { if (S.hp <= 0) S.over = 'win'; else if (B.life && S.life <= 0) S.over = 'lose'; }
   return S;
 }
 function bossStar(S) { return S.slip === 0 ? 3 : S.slip <= 2 ? 2 : 1; }
+// ---------- 三人團 ----------
+// 一次出戰走 bossStep 的 raid，傷害＝B.hp－S.hp。整隻還剩多少血每次都從頭算：log＝[{s 座號, j 位置, d 傷害, day 日期}]，照先後順序。
+function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日（週一到週五）
+  let n = 0;
+  for (let t = Date.parse(a + 'T00:00:00Z') + 864e5; t <= Date.parse(b + 'T00:00:00Z'); t += 864e5) { const w = new Date(t).getUTCDay(); if (w > 0 && w < 6) n++; }
+  return n;
+}
+// 回傳 {left 剩幾滴, part 巨人的三個零件, who 出過手的座號, hit 每次出戰實際扣幾滴, extra 其中多少是合體技, grow 樹精一共長回幾滴, over 倒了沒}
+function raidState(B, log, today) {
+  const J = ['front', 'bow', 'sage'], R = { max: B.hp, left: B.hp, part: null, who: [], hit: [], extra: [], grow: 0, over: 0 }, seen = {}, did = {};
+  let last = '';
+  if (B.trait === 'part') R.part = { front: B.hp / 3, bow: B.hp / 3, sage: B.hp / 3 };
+  const night = function (d) {   // 樹精：每過一個上課日長回 grow 滴，不會超過原本的血量
+    if (B.trait === 'grow' && last && d > last) { const h = Math.min(R.max - R.left, raidDays(last, d) * B.grow); R.left += h; R.grow += h; }
+    if (d > last) last = d;
+  };
+  log.forEach(function (x) {
+    if (R.over) { R.hit.push(0); R.extra.push(0); return; }
+    night(x.day);
+    const was = R.left;
+    let extra = 0;
+    if (R.who.indexOf(x.s) < 0) R.who.push(x.s);
+    did[x.j] = 1;
+    if (B.trait === 'sync') {   // 章魚：同一天三個人都出過手，第三個人那一次多打 sync 滴（一天一次）
+      const t = seen[x.day] = seen[x.day] || {}, n = Object.keys(t).length;
+      t[x.s] = 1;
+      if (n === 2 && Object.keys(t).length === 3) extra = B.sync;
+    }
+    if (R.part) {   // 巨人：先拆自己負責的零件；多出來的傷害一半拿去幫隊友，打剩最多的那個
+      const own = Math.min(R.part[x.j], x.d);
+      let help = Math.ceil((x.d - own) / 2);
+      R.part[x.j] -= own;
+      while (help > 0) {
+        const k = J.slice().sort(function (a, b) { return R.part[b] - R.part[a]; })[0], h = Math.min(R.part[k], help);
+        if (!h) break;
+        R.part[k] -= h; help -= h;
+      }
+      R.left = R.part.front + R.part.bow + R.part.sage;
+    } else R.left = Math.max(0, R.left - x.d - extra);
+    if (!R.left && R.who.length < 3) {   // 三個人都出過手才倒得下：留 1 滴給還沒出手的人
+      R.left = 1;
+      if (R.part) R.part[J.filter(function (k) { return !did[k]; })[0] || x.j] = 1;
+    }
+    R.hit.push(was - R.left); R.extra.push(extra);
+    if (!R.left) R.over = 1;
+  });
+  if (!R.over && today) night(today);
+  return R;
+}
 // BOSS-RULES-END
 let BOSS = null;
 const twDay = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'short'}).formatToParts(new Date()).reduce((o, p) => (o[p.type] = p.value, o), {});
@@ -2781,7 +2880,11 @@ const BSX = {
   wizard: {c: ['#1a1233', '#553f99'], tag: '先想好答案，才看得到選項', hi: ['Can you answer in the dark?', '看不到選項，你答得出來嗎？'], hit: ['What? You can see in the mist?', '什麼？你在霧裡也看得見？'], miss: ['You are lost in the mist.', '你在霧裡迷路了。'], bye: ['My magic is gone!', '我的魔法消失了！'], ha: ['The dark wins tonight.', '今晚是黑暗贏了。']},
   hydra: {c: ['#0f3029', '#1f7a62'], tag: '三顆頭，先砍哪顆自己選', hi: ['Three heads are better than one!', '三顆頭總比一顆好！'], hit: ['Ow! Which head was that?', '好痛！剛剛打到哪一顆？'], miss: ['All three of us saw that!', '我們三個都看到囉！'], cut: ['Hey! That was my favorite head!', '喂！那是我最喜歡的頭！'], bye: ['We need three pillows…', '我們需要三個枕頭……'], ha: ['We win! We win! We win!', '贏了！贏了！我們贏了！']},
   icedragon: {c: ['#12344f', '#3b8fc8'], tag: '沒有愛心，時間就是血', hi: ['The clock is freezing.', '時間正在結冰。'], hit: ['My ice is melting!', '我的冰在融化！'], miss: ['Brrr! Colder now?', '呼——變更冷了吧？'], bye: ['Is it spring already?', '春天已經到了嗎？'], ha: ['Frozen solid!', '凍得硬邦邦！']},
-  chaos: {c: ['#1c0f20', '#6a1f3a'], tag: '一直變身，規則一直換', hi: ['I have more than one face.', '我不只一張臉。'], hit: ['Not bad for a human.', '以人類來說，還不錯。'], miss: ['Is that all you have?', '你就只有這點本事？'], shift: [['Let\'s play in the dark.', '來黑暗裡玩吧。'], ['Now, feel the cold.', '現在，感受寒冷吧。'], ['No more games!', '不跟你玩了！']], bye: ['You know every trick…', '你每一招都看穿了……'], ha: ['Come back when you\'re stronger.', '變強了再來吧。']}
+  chaos: {c: ['#1c0f20', '#6a1f3a'], tag: '一直變身，規則一直換', hi: ['I have more than one face.', '我不只一張臉。'], hit: ['Not bad for a human.', '以人類來說，還不錯。'], miss: ['Is that all you have?', '你就只有這點本事？'], shift: [['Let\'s play in the dark.', '來黑暗裡玩吧。'], ['Now, feel the cold.', '現在，感受寒冷吧。'], ['No more games!', '不跟你玩了！']], bye: ['You know every trick…', '你每一招都看穿了……'], ha: ['Come back when you\'re stronger.', '變強了再來吧。']},
+  // 三人團的三隻
+  kraken: {c: ['#0d2a45', '#1f7a8c'], tag: '同一天三個人都出手，會放合體技', hi: ['Three of you? I have eight arms!', '才三個人？我有八隻手！'], hit: ['Ouch! My favorite arm!', '好痛！那是我最喜歡的手！'], miss: ['Too slow, sailor!', '太慢了，水手！'], combo: ['What? All three at once?!', '什麼？三個一起上？！'], bye: ['Abandon ship…', '棄船……'], ha: ['The sea is mine!', '這片海是我的！']},
+  treant: {c: ['#22331a', '#5f8238'], tag: '每過一晚就長回一點血', hi: ['I have been here for a thousand years.', '我在這裡一千年了。'], hit: ['My leaves are falling!', '我的葉子掉下來了！'], miss: ['I grow a little every night.', '我每個晚上都會長一點。'], bye: ['Plant me again someday…', '改天再把我種回來吧……'], ha: ['Come back in a hundred years.', '一百年後再來吧。']},
+  gear: {c: ['#3a2a14', '#a06e1c'], tag: '三個零件，一人拆一個', hi: ['Tick, tock. Three parts, one machine.', '滴答。三個零件，一台機器。'], hit: ['Error! A screw is loose!', '錯誤！螺絲鬆了！'], miss: ['Beep. Try again, human.', '嗶。再試一次，人類。'], bye: ['Power… off…', '電力……關閉……'], ha: ['All systems are fine.', '所有系統正常。']}
 };
 const HEAD3 = [['英翻中', '#f2b03f'], ['中翻英', '#3fb896'], ['例句', '#cf74d6']];
 const PHASE = {armor: ['🗿', '石甲'], mist: ['🌫️', '黑霧'], clock: ['❄️', '冰封'], rush: ['🔥', '狂暴']};
@@ -2813,18 +2916,21 @@ function drawBossCard(){
   if (!T || !T.star || !T.star.length || !AV.boss) { el.classList.add('hidden'); return; }
   el.innerHTML = `<h3>👹 今日懸賞 BOSS <small>代幣和掉寶機率加倍，還沒解鎖也能打</small></h3>` +
     T.star.map(b => `<button type="button" class="bsday" data-bs="${b.id}" style="${bossVar(b.id)}">${AV.boss(b.id, 92, {label: b.name})}<span><b>${esc(b.name)}</b><span>${esc((BSX[b.id] || {}).tag || '')}</span><em>去打牠 →</em></span></button>`).join('') +
+    (TM && TM.seat === $('seat').value && !TM.team ? `<button type="button" class="tmbar" id="bsTeam" style="${bossVar('kraken')}">${AV.boss('kraken', 64)}<span><b>找兩個同學一起打 BOSS</b><br>${TM.open.length ? `現在有 ${TM.open.length} 團在找人` : '三個人到齊就開打，不用同時在線上'}</span><em>${TM.open.length ? '去看看' : '開一團'} →</em></button>` : '') +
     `<div class="hint">BOSS 每天都能打，一共 11 隻，每一隻的打法都不一樣。<button type="button" class="linkbtn" id="bsAll">看全部 BOSS</button></div>`;
   el.classList.remove('hidden');
   el.querySelectorAll('[data-bs]').forEach(b => b.onclick = () => openBoss(b.dataset.bs));
   $('bsAll').onclick = () => openBoss();
+  if ($('bsTeam')) $('bsTeam').onclick = () => openBoss();
   setTimeout(weekendNotice, 1500);
 }
 function weekendNotice(){   // 改版通知每個人只跳一次；伺服器還是舊版時照舊，週末才提醒
   if (!PIN_OK) return;
-  const v2 = !!(CH && CH.boss), d = twDay(), k = v2 ? 'bossV2|' + $('seat').value : 'bossNote|' + $('seat').value + '|' + d.year + d.month + d.day;
+  const v2 = !!(CH && CH.boss), d = twDay(), k = v2 ? 'bossV2|' + $('seat').value : 'bossNote|' + $('seat').value + '|' + d.year + d.month + d.day, kt = 'teamV1|' + $('seat').value;
   if (!v2 && !isWeekend()) return;
-  try { if (localStorage.getItem(k)) return; localStorage.setItem(k, '1'); } catch (e) {}
-  chestQ.push({weekend: true, v2});
+  let team = !!(v2 && CH.boss.raid), old = false;
+  try { old = !!localStorage.getItem(k); if (localStorage.getItem(kt)) team = false; if (old && !team) return; localStorage.setItem(k, '1'); if (team) localStorage.setItem(kt, '1'); } catch (e) {}
+  chestQ.push({weekend: true, v2, team, only: old});
   if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
 }
 
@@ -2832,6 +2938,7 @@ function weekendNotice(){   // 改版通知每個人只跳一次；伺服器還�
 let bossAt = '';   // 正在看哪一隻的說明（空的＝全部）
 async function openBoss(id){
   if (!ME) return;
+  tmAt = '';
   bossAt = typeof id === 'string' ? id : '';
   $('bossModal').classList.remove('hidden');
   const seat = $('seat').value, old = BOSS && BOSS.seat === seat && BOSS.day === twToday();
@@ -2842,7 +2949,7 @@ async function openBoss(id){
   if (!j.ok) { if (!old) $('bsHead').textContent = '⚠️ ' + (j.error || '載入失敗'); return; }
   if (j.v !== 2) j.bosses.forEach(b => Object.assign(b, {rule: 'plain', life: b.hearts, src: 'jt', zone: 0, best: 0}));
   BOSS = Object.assign(j, {seat, day: twToday()});
-  if (!$('bossModal').classList.contains('hidden')) drawBoss();
+  if (!$('bossModal').classList.contains('hidden') && !tmAt) drawBoss();
 }
 const twToday = () => { const d = twDay(); return d.year + '-' + d.month + '-' + d.day; };
 const hotOf = b => !!(BOSS.star && BOSS.star.includes(b.id));
@@ -2855,10 +2962,11 @@ function drawBoss(){
     : j.open ? `🗓️ 週末開放中・今天還能挑戰 <b>${j.left}</b> / ${j.perDay} 次` : '🗓️ BOSS 戰只在<b>週六、週日</b>開放，先看看有哪些 BOSS 和寶物吧！';
   const card = b => `<button type="button" class="bscard${b.unlocked ? '' : ' off'}" data-bs="${b.id}" style="${bossVar(b.id)}">${v2 && hotOf(b) ? '<span class="tg hot">懸賞 ×2</span>' : b.unlocked ? '' : '<span class="tg">🔒</span>'}${v2 && b.spent ? '<span class="tg done">今天領過</span>' : ''}` +
     `${AV.boss(b.id, 96, {label: b.name})}<b>${esc(b.name)}</b><span class="tag">${esc(v2 ? (BSX[b.id] || {}).tag || '' : b.diff)}</span>${v2 ? starsOf(b.best) : b.beat ? `<span class="tag">✓ 打倒 ${b.beat} 次</span>` : ''}</button>`;
-  $('bsList').innerHTML = (v2 ? j.zones.map((z, i) => {
+  $('bsList').innerHTML = (v2 ? tmZone() + j.zones.map((z, i) => {
     const xs = j.bosses.filter(b => b.zone === i + 1), more = z.need - j.won;
     return `<div class="bszone"><b>${esc(z.name)}</b>${more > 0 ? `<span class="hint">🔒 再打倒 ${more} 隻不同的 BOSS 就開放</span>` : ''}</div><div class="bsgrid">${xs.map(card).join('')}</div>`;
   }).join('') : `<div class="bsgrid">${j.bosses.map(card).join('')}</div>`);
+  tmBind($('bsList'));
   $('bsList').querySelectorAll('[data-bs]').forEach(b => b.onclick = () => { bossAt = b.dataset.bs; drawBoss(); $('bsList').parentNode.scrollTop = 0; });
 }
 function drawBossOne(b){
@@ -2968,6 +3076,7 @@ function bossDeal(s){
   if (r === 'mine') { const w = D.words.shift(); c = {st: w.qs[w.i++ % w.qs.length], w}; }
   else if (r === 'bounce' && G.back.length && (G.back[0].at <= S.n || !D.decks[0].length)) c = {st: G.back.shift().st, again: 1};
   else if (r === 'heads') { if (!(S.heads[G.aim] > 0)) G.aim = S.heads.findIndex(x => x > 0); c = {st: D.decks[G.aim].shift(), x: G.aim}; }
+  else if (r === 'raid') c = D.cards.shift() || {};
   else c = {st: D.decks[b.ph ? S.k : 0].shift()};
   if (c.st == null) return false;
   G.cur = Object.assign({x: 0}, c);
@@ -2981,6 +3090,7 @@ function bossShow(s){
   $('quiz').classList.toggle('notime', R.rule === 'armor' || R.rule === 'page');
   $('bossBar').classList.toggle('slim', R.rule === 'page');   // 文章很長：血條縮小、黏在畫面上方
   if (G.cur.again) $('qDay').textContent = '🔁 彈回來的題';
+  if (G.tm && G.cur.x) $('qDay').textContent = '🎯 隊友留下的破綻';
   box.classList.toggle('mist', R.rule === 'mist');
   if (R.rule === 'mist') {
     G.veil = true;
@@ -3027,7 +3137,7 @@ function bossTick(){
 }
 function bossProg(s){
   const {b, S, left, limit, R, veil} = s.bs; if (!R) return '';
-  return (b.life ? '❤️'.repeat(Math.max(0, S.life)) + '🖤'.repeat(Math.max(0, b.life - S.life)) + ' ' : '') + `第 ${S.n + (s.answered ? 0 : 1)} 題` + (limit && !s.answered && R.rule !== 'clock' ? `・⏱ ${Math.ceil(left / 1000)} 秒${veil ? '想' : ''}` : '');
+  return (b.life ? '❤️'.repeat(Math.max(0, S.life)) + '🖤'.repeat(Math.max(0, b.life - S.life)) + ' ' : '') + `第 ${S.n + (s.answered ? 0 : 1)}${b.rule === 'raid' ? ' / ' + b.n : ''} 題` + (limit && !s.answered && R.rule !== 'clock' ? `・⏱ ${Math.ceil(left / 1000)} 秒${veil ? '想' : ''}` : '');
 }
 // 答完一題：照規則算一次，畫面跟著動
 function bossAnswer(s, ok, oi){
@@ -3038,10 +3148,11 @@ function bossAnswer(s, ok, oi){
   const w = cur.w ? cur.w.w : typeof cur.st === 'number' ? DATA.bank[cur.st].w : '';
   G.log.push([id, oi, ms, cur.x]);
   bossStep(b, S, {ok, ms, q: id, w, x: cur.x});
+  if (G.tm) tmStep(s);
   const ev = S.ev, X = BSX[b.id] || {};
   if (ev.back) G.back.push({st: cur.st, at: S.n + 3}); else if (R.rule === 'bounce' && !ok) G.back.push({st: cur.st, at: S.n + 3});
   if (R.rule === 'mine') { if (S.m[w] >= 2) (G.got = G.got || []).push(w); else G.D.words.splice(ok ? G.D.words.length : 2, 0, cur.w); }
-  G.say = S.over === 'win' ? X.bye : S.over === 'lose' ? X.ha : ev.shift ? (X.shift || [])[S.k - 1] : ev.cut && X.cut ? X.cut : !ok ? X.miss : ev.crash || ev.page || ev.up || S.right % 4 === 2 ? X.hit : null;
+  G.say = G.tm && G.tm.extra ? X.combo : S.over === 'win' ? X.bye : S.over === 'lose' ? X.ha : ev.shift ? (X.shift || [])[S.k - 1] : ev.cut && X.cut ? X.cut : !ok ? X.miss : ev.crash || ev.page || ev.up || ev.weak || S.right % 4 === 2 ? X.hit : null;
   if (R.rule === 'ear') $('qText').innerHTML = `<span class="jw">${esc(DATA.bank[cur.st].w)}</span>`;   // 答完把字亮出來
   drawArena(s);
   bossFx(s, ok, was);
@@ -3052,6 +3163,7 @@ function bossFx(s, ok, was){
   const d = document.createElement('span'), lost = was.hp - S.hp;
   d.className = 'dmg' + (lost > 0 ? '' : ' no'); d.textContent = lost > 0 ? '−' + lost : ev.back ? '🔁' : ev.cold ? '❄️ −' + ((b.ph ? b.ph[S.k] : b).loss || 0) + ' 秒' : lost < 0 ? '+' + -lost : !ok ? '💥' : b.rule === 'greed' ? '🪙' : '喀！';
   pic.appendChild(d); setTimeout(() => d.remove(), 1000);
+  if (s.bs.tm && s.bs.tm.extra) { const x = document.createElement('span'); x.className = 'dmg combo'; x.textContent = '合體技 −' + s.bs.tm.extra; setTimeout(() => { pic.appendChild(x); setTimeout(() => x.remove(), 1600); }, 500); }
   pic.classList.remove('hit', 'bite'); void pic.offsetWidth; pic.classList.add(ok ? 'hit' : 'bite');
   if (S.life < was.life || ev.cold) { const z = $('quiz'); z.classList.remove('hurt'); void z.offsetWidth; z.classList.add('hurt'); }
   if (SND.on && (ev.crash || ev.cut || ev.page || ev.up || ev.shift)) { SND.init(); [523, 392, 262].forEach((f, i) => SND.tone(f, .1 + i * .07, .16, 'square', .05)); }
@@ -3060,6 +3172,12 @@ function bossAfter(s, ok){
   if (session !== s || !s.answered) return;
   const G = s.bs, {b, S, R} = G, ev = S.ev, fb = $('qFb'), nb = $('nextBtn'), top = (t, good) => fb.insertAdjacentHTML('afterbegin', `<b class="survend${good ? ' good' : ''}">${t}</b>`), look = () => (nb.classList.contains('hidden') ? fb.firstElementChild : nb).scrollIntoView({block: 'nearest'});   // 手機上按鈕可能在畫面外
   $('qProg').textContent = progText(s); nb.textContent = '下一題';
+  if (G.tm && S.over) {   // 三人團：打完這一次
+    const d = b.hp - S.hp, x = G.tm.extra ? `，加上合體技 ${G.tm.extra} 滴` : '';
+    top(S.over === 'win' ? `⚔️ 你們打倒了${esc(b.name)}！` : S.over === 'end' ? `✅ 出戰結束！這次打了 ${d} 滴${x}` : `💀 心用完了，先退場休息。這次打了 ${d} 滴${x}`, S.over !== 'lose'); nb.textContent = S.over === 'win' ? '領取戰利品' : '看戰況'; look();
+    fb.onpointerdown = () => clearTimeout(G.auto); G.auto = setTimeout(() => { if (session === s && !fb.querySelector('.repform')) next(); }, ok ? 4000 : 9000);   // 忘了按，隊友就看不到這次的傷害：等一下自己送出
+    return;
+  }
   if (S.over === 'win') { top(b.rule === 'greed' ? '🎁 寶箱開到最高的第 5 級！' : `⚔️ 你打倒了${esc(b.name)}！`, 1); nb.textContent = '領取戰利品'; look(); return; }
   if (S.over === 'lose') { top(b.rule === 'greed' ? '💀 被咬了！寶箱裡的東西全部吐回去了' : b.rule === 'page' ? `💀 文章補完了，${esc(b.name)}還剩 ${S.hp} 滴血` : R.rule === 'clock' ? `🧊 時間歸零，你被凍住了！${esc(b.name)}還剩 ${S.hp} 滴血` : `💀 心用完了！${esc(b.name)}還剩 ${S.hp} 滴血`); nb.textContent = '看結果'; look(); return; }
   if (b.rule === 'greed' && ev.up) {
@@ -3071,6 +3189,7 @@ function bossAfter(s, ok){
   }
   if (ev.shift) { const p = b.ph[S.k]; top(`${PHASE[p.rule][0]} ${esc(b.name)}換上「${PHASE[p.rule][1]}」面具！`); fb.insertAdjacentHTML('afterbegin', `<span class="why">${bossHow(Object.assign({}, p, {life: 0})).replace('沒有心，只有一條時間。', '這一段答錯不扣心，扣時間。')}${p.rule === 'rush' ? `每題只有 ${p.sec} 秒，答錯扣心！` : ''}</span>`); nb.textContent = '繼續打'; look(); return; }
   if (ev.cut) { top('🗡️ 砍掉一顆頭！每題時間變多了。下一顆要打哪個？點上面的頭，或直接按下一題。', 1); look(); return; }
+  if (ev.weak) top(`🎯 打中破綻！−${b.weak} 滴`, 1);
   if (ev.back) top('🔁 先不扣心。這題等一下會彈回來，把詳解看懂！');
   if (R.rule === 'page' && S.n % 5 === 0) { top(ev.page ? `📖 整篇補好了！多打 ${b.bonus} 滴` : '📖 這篇補完了，還有錯的格子', ev.page); nb.textContent = '翻下一頁'; look(); return; }
   if (!ok) return;
@@ -3080,18 +3199,18 @@ function bossAfter(s, ok){
 }
 function bossNext(s){
   bossStop(s);
-  if (s.bs.S.over || !bossDeal(s)) { finish(); return; }
+  if (s.bs.S.over || (s.bs.tm && s.bs.tm.t.st === 'won') || !bossDeal(s)) { finish(); return; }   // 三人團：打到一半隊友先打倒了，就不用再打
   s.i++; show();
 }
 // ---------- 戰鬥畫面上方：牠、血條、這一隻自己的機制
 function drawArena(s){
-  const G = s.bs, {b, S} = G, el = $('bossBar'), pc = Math.max(0, S.hp) / Math.max(S.max, S.hp) * 100;
-  const o = {m: S.over === 'win' ? 2 : S.over === 'lose' ? 0 : (b.rule === 'greed' ? S.life < b.life : pc <= 35) ? 1 : 0, lv: S.lv, cut: S.heads.map(x => x <= 0), ph: S.k}, key = JSON.stringify(o);
+  const G = s.bs, {b, S} = G, el = $('bossBar'), TR = G.tm && G.tm.R, pc = TR ? TR.left / TR.max * 100 : Math.max(0, S.hp) / Math.max(S.max, S.hp) * 100;
+  const o = {m: S.over === 'win' ? 2 : S.over === 'lose' ? 0 : (b.rule === 'greed' ? S.life < b.life : pc <= 35) ? 1 : 0, lv: S.lv, cut: TR ? TMJ.map(j => TR.part && !TR.part[j]) : S.heads.map(x => x <= 0), ph: S.k}, key = JSON.stringify(o);
   if (!el.firstChild || G.drawn !== s) { el.innerHTML = '<div class="pic" id="arPic"></div><div class="inf"><div class="nm"><b></b><span></span></div><div class="hp"><i></i></div><div class="say"></div></div><div class="mech" id="arMech"></div>'; G.drawn = s; G.art = ''; }
   if (G.art !== key) { const old = $('arPic').querySelector('svg'); if (old) old.remove(); $('arPic').insertAdjacentHTML('afterbegin', AV.boss(b.id, 104, o) || `<span class="em">${b.icon}</span>`); G.art = key; }
   if (b.rule === 'combo') $('arPic').style.setProperty('--sz', (.72 + pc / 100 * .28).toFixed(2));   // 史萊姆越打越小
   const nm = el.querySelector('.nm'); nm.children[0].textContent = b.name;
-  nm.children[1].textContent = b.rule === 'greed' ? `第 ${S.lv} 級` : b.rule === 'armor' ? `石甲 ${S.hp} / ${S.max} 層` : `${Math.max(0, S.hp)} / ${S.max}`;
+  nm.children[1].textContent = TR ? `剩 ${TR.left} / ${TR.max}` : b.rule === 'greed' ? `第 ${S.lv} 級` : b.rule === 'armor' ? `石甲 ${S.hp} / ${S.max} 層` : `${Math.max(0, S.hp)} / ${S.max}`;
   el.querySelector('.hp i').style.width = (b.rule === 'greed' ? S.lv / b.hp * 100 : pc) + '%';
   if (G.say) { el.querySelector('.say').innerHTML = sayHTML(G.say); G.say = null; }
   $('arMech').innerHTML = bossMech(G, b.ph ? b.ph[S.k] : b, b.ph ? S.sub : S);
@@ -3116,12 +3235,14 @@ function bossMech(G, R, Q){
     case 'heads': return `<span class="hds">${HEAD3.map((h, i) => `<button type="button" data-h="${i}" style="--c:${h[1]}" aria-pressed="${G.aim === i}"${Q.heads[i] > 0 ? '' : ' disabled'}><b>${h[0]}</b><span>${Q.heads[i] > 0 ? '●'.repeat(Q.heads[i]) : '砍掉了'}</span></button>`).join('')}</span><span id="arHint" class="arh"></span>`;
     case 'clock': return ph + `<span class="ck"><span class="tube"><i id="arClock" style="width:${Q.t / R.clock * 100}%"></i></span><b>${Q.t.toFixed(1)} 秒</b></span><span>答對 +${R.gain}・答錯 −${R.loss}</span>`;
     case 'rush': return ph + `<span>每題只有 ${R.sec} 秒！</span>`;
+    case 'raid': return tmMech(G, R, Q);
     default: return '';
   }
 }
 const bossOk = a => { const st = session.items[session.log.indexOf(a)]; return typeof st === 'object' ? clozeOf(st).blanks[st.b].c === a[1] : DATA.bank[st].c === a[1]; };
 // ---------- 打完：算獎勵
 async function finishBoss(s){
+  if (s.bs.tm) return finishTeam(s);
   const G = s.bs, {b, S} = G, box = $('rBoss'), X = BSX[b.id] || {}, took = b.rule === 'greed' ? S.over === 'win' ? 5 : G.take ? S.lv : 0 : 0, win = b.rule === 'greed' ? took >= 3 : S.over === 'win';
   const secs = Math.round((Date.now() - s.t0) / 1000);
   const draw = body => { box.innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 132, {m: win || took ? 2 : 0, lv: took, cut: S.heads.map(x => x <= 0), ph: S.k}) || ''}<div><h3>${win ? `打倒了${esc(b.name)}！` : took ? `從寶箱裡帶走第 ${took} 級` : S.over ? `輸給了${esc(b.name)}` : '撤退了'}</h3><p class="say">${sayHTML(win || took ? X.bye : X.ha)}</p></div></div><div class="bsres" role="status">${body}</div>`; box.classList.remove('hidden'); };
@@ -3155,9 +3276,309 @@ async function finishBoss(s){
 }
 $('meBoss').onclick = () => openBoss();
 
+// ===================== 三人團（組隊打 BOSS） =====================
+// 三個人到齊才開打，共用一條血，誰有空誰先打。伺服器那邊的說明在 Code.gs「三人團」。
+// 剩多少血一律用 raidState 從出戰紀錄算，和伺服器同一份規則。伺服器還是舊版時沒有這些資料，畫面上就什麼都不出現。
+let TM = null;      // 伺服器給的狀態：team 我的團、inv 邀我的、open 招募中、bosses 三隻、rule 一次出戰的規則
+let tmAt = '';      // BOSS 視窗停在哪一頁：'' 全部、'boss:kraken' 說明、'new:kraken' 開團、'add' 再邀人、'team' 我的團
+let TMP = {job: '', to: []}, TMW = null, tmTimer = 0, tmIdle = 0, tmBusy = false;   // TMP 開團頁選了什麼；TMW 誰最近有來、誰已經在別團
+const TMJ = ['front', 'bow', 'sage'], TMPART = {front: '頭', bow: '大砲', sage: '爐子'};
+const tmB = id => TM && TM.bosses.find(b => b.id === id);
+const tmJob = j => TM.rule.jobs[j];
+const tmKind = j => ({e: '英翻中', c: '中翻英', s: '例句填空'})[tmJob(j).j];
+const tmTrick = j => { const J = tmJob(j); return j === 'front' ? '連對 3 題起，每一下打 2 滴' : j === 'bow' ? `${J.quick} 秒內答對，打 2 滴` : `每答對 3 題放一次大招，打 ${J.big} 滴`; };
+const tmMe = () => +$('seat').value;
+const tmPeople = t => TMJ.map(j => t.slot[j]).filter(Boolean);
+const tmNames = L => L.map(p => esc(p.given)).join('、');
+const tmDay = d => `${+d.slice(5, 7)}/${+d.slice(8, 10)}（${'日一二三四五六'[new Date(d + 'T12:00:00+08:00').getUTCDay()]}）`;
+const tmState = t => raidState(tmB(t.boss), t.log, t.st === 'on' ? t.today : t.end);
+const tmAva = (p, size) => p ? AV.svg(p.a || {}, {size, label: p.given}) : `<span class="tmq" style="width:${size}px;height:${size}px">?</span>`;
+const tmQi = id => { let i = qiOf(id); if (i == null) { qiOf.m = null; i = qiOf(id); } return i; };   // 對照表可能是寂天還沒載入時建的
+const tmTrait = b => b.trait === 'sync' ? `<b>合體技</b>：同一天三個人都出過手，第三個人那一次會多打 ${b.sync} 滴。` : b.trait === 'grow' ? `<b>過夜回血</b>：每過一個上課日，牠會長回 ${b.grow} 滴血。最好同一天打完。`
+  : `<b>三個零件</b>：頭、大砲、爐子各 ${b.hp / 3} 滴，每個人先拆自己負責的那一個。拆完再打，一半的傷害會去幫隊友。`;
+
+// ---------- 接到新的狀態：更新畫面，該通知的只通知一次
+function setTeam(j, quiet){
+  if (!j || !j.bosses) return;
+  const seat = $('seat').value, was = TM && TM.seat === seat ? TM.team : null, key = () => TM && JSON.stringify([TM.seat, TM.team, TM.inv, TM.open, TM.bosses]), k0 = key();
+  TM = {seat, rule: j.rule, days: j.days, ask: j.ask, help: j.help, pityN: j.pityN, bosses: j.bosses, team: j.team || null, inv: j.inv || [], open: j.open || []};
+  const T = TM.team, s = session;
+  if (!quiet && T && was && was.id === T.id) T.log.slice(was.log.length).filter(x => x.s !== tmMe()).forEach(x => { const p = T.slot[x.j]; tmToast(`${tmJob(x.j).icon} ${p ? p.given : '隊友'}剛剛打了 ${x.d} 滴！`); });
+  if (s && s.bs && s.bs.tm && !s.bs.tm.demo && !$('quiz').classList.contains('hidden')) {   // 正在出戰：隊友打掉的血馬上算進去
+    const G = s.bs, now = T && T.id === G.tm.t.id ? T : (j.fresh || []).find(t => t.id === G.tm.t.id);
+    if (now && now.log.length !== G.tm.t.log.length) { G.tm.t = now; if (now.st === 'won') tmToast('🎉 隊友把牠打倒了！'); else { tmStep(s, true); drawArena(s); } }
+  }
+  (j.fresh || []).forEach(t => { chestQ.push({teamEnd: t}); if (t.res && t.res.drop) chestQ.push({bossDrop: {key: t.res.drop, boss: tmB(t.boss)}}); });
+  const k = 'tmSeen|' + seat; let seen = [];
+  try { seen = JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) {}
+  const inv = TM.inv.filter(t => !seen.includes('i' + t.id)), on = T && T.st === 'on' && !seen.includes('g' + T.id);
+  if (inv.length) chestQ.push({teamInv: inv});
+  if (on && !quiet && !T.log.some(x => x.s === tmMe())) chestQ.push({teamOn: T.id});
+  if (inv.length || on) try { localStorage.setItem(k, JSON.stringify(seen.concat(inv.map(t => 'i' + t.id), on ? ['g' + T.id] : []).slice(-60))); } catch (e) {}
+  if (chestQ.length && $('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
+  if (!was && T) setTimeout(tmResend, 800);
+  if (!quiet && key() === k0) return;   // 沒有變就不重畫，不然每次看有沒有新消息，畫面都會閃一下
+  drawTeamCard(); drawBossCard();
+  if (!$('bossModal').classList.contains('hidden') && !/^(new|add)/.test(tmAt)) { if (tmAt) drawTeamPage(); else if (BOSS && BOSS.seat === seat && !bossAt) drawBoss(); }
+}
+function tmToast(text){
+  const el = document.createElement('div'); el.className = 'toast'; el.innerHTML = `<span class="ti">🤝</span><span>${esc(text)}</span>`;
+  el.onclick = () => el.remove(); $('toastBox').appendChild(el);
+  setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 450); }, 4500);
+}
+// 開著團戰頁、或正在出戰的時候，每隔一會兒看看隊友打了沒
+function tmPoll(){
+  clearTimeout(tmTimer);
+  const T = TM && TM.team, fight = !!(session && session.bs && session.bs.tm && !session.bs.tm.demo && !$('quiz').classList.contains('hidden')), page = tmAt === 'team' && !$('bossModal').classList.contains('hidden');
+  if (!T || !(fight || page) || tmIdle > 30) return;
+  tmTimer = setTimeout(async () => {
+    if (!document.hidden && !tmBusy) { const n = JSON.stringify(TM && TM.team), j = await postJ({type: 'team', act: 'info'}); if (j.ok && TM && TM.seat === $('seat').value) { setTeam(j); tmIdle = JSON.stringify(TM.team) === n ? tmIdle + 1 : 0; } }
+    tmPoll();
+  }, fight ? 20000 : tmIdle < 12 ? 10000 : 30000);   // 一直沒動靜就看慢一點，十分鐘後不再看
+}
+// 按一個按鈕、送一個請求
+async function teamDo(btn, body, then){
+  if (tmBusy) return;
+  tmBusy = true; const t0 = btn && btn.textContent; if (btn) { btn.disabled = true; btn.textContent = '處理中…'; }
+  const seat = $('seat').value, j = await postJ(Object.assign({type: 'team'}, body));
+  tmBusy = false; if (seat !== $('seat').value) return;
+  if (j.bosses) setTeam(j, true);
+  if (j.ok) { tmIdle = 0; if (then) then(j); tmPoll(); return; }
+  if (btn && btn.isConnected) { btn.disabled = false; btn.textContent = t0; }
+  tmMsg('⚠️ ' + (j.error || '沒有成功，請再試一次'));
+}
+function tmMsg(m){ const inM = !$('bossModal').classList.contains('hidden'), e = (inM ? $('bossModal') : $('tmCard')).querySelector('.tmmsg'); if (e) e.textContent = m; else tmToast(m); }
+function openTeam(at){
+  if (!TM) return;
+  tmAt = at || 'team'; bossAt = ''; tmIdle = 0;
+  $('bossModal').classList.remove('hidden'); drawTeamPage(); $('bsList').parentNode.scrollTop = 0; tmPoll();
+}
+
+// ---------- 小零件
+function tmHp(t, R){   // 血條；齒輪巨人是三個零件各一條
+  const b = tmB(t.boss), pc = x => Math.max(0, Math.min(100, x)) + '%';
+  if (R.part) return `<div class="tmparts">${TMJ.map(j => `<span class="${R.part[j] ? '' : 'off'}"><small>${TMPART[j]}${R.part[j] ? ' ' + R.part[j] : ' 拆掉了'}</small><i><u style="width:${pc(R.part[j] / (b.hp / 3) * 100)}"></u></i></span>`).join('')}</div>`;
+  return `<div class="tmhp" role="img" aria-label="剩 ${R.left} 滴血，全部 ${R.max} 滴"><i style="width:${pc(R.left / R.max * 100)}"></i><span>剩 ${R.left} / ${R.max} 滴</span></div>`;
+}
+function tmSay(t, R){   // 現在該做什麼
+  const S = tmPeople(t), me = tmMe(), mates = S.filter(p => p.seat !== me), not = S.filter(p => !R.who.includes(p.seat));
+  if (S.length < 3) return t.st === 'wait' ? `還差 <b>${3 - S.length}</b> 個人就開打。` : `隊伍少了 ${3 - S.length} 個人，補滿三個人才能繼續打。`;
+  if (R.left === 1 && not.length) return not[0].seat === me ? '只剩 1 滴血，<b>就差你最後一擊！</b>' : `只剩 1 滴血，就差<b>${esc(not[0].given)}</b>最後一擊！`;
+  if (t.turn === 'mate') return `換隊友上場！${mates.map(p => esc(p.given)).join('或')}打過就又輪到你，明天也可以再打。`;
+  return '<b>輪到你了！</b>' + (t.weak ? `隊友留了 ${Math.min(t.weak, TM.rule.weakMax)} 個破綻給你，答對打 ${TM.rule.weak} 滴。` : R.who.includes(me) ? '' : '你還沒出過手。');
+}
+function tmSlots(t, R, small){   // 三個人
+  return `<div class="tmslots${small ? ' sm' : ''}">${TMJ.map(j => {
+    const p = t.slot[j], J = tmJob(j); let n = 0, d = 0;
+    t.log.forEach((x, i) => { if (x.j === j) { n++; d += R.hit[i]; } });
+    const kick = !small && p && t.me && p.seat !== tmMe() && !p.hit && (t.st === 'wait' ? t.by === tmMe() : t.swap && R.who.includes(tmMe()));
+    return `<div class="tmslot${p ? '' : ' none'}${p && p.seat === tmMe() ? ' me' : ''}">${tmAva(p, small ? 40 : 60)}<b>${p ? esc(p.given) : '等人加入'}</b><small>${J.icon} ${J.name}</small>${t.st === 'wait' || !p ? '' : `<small>${p.on ? '正在打…' : n ? `${n} 次・${d} 滴` : '還沒出手'}</small>`}${kick ? `<button type="button" class="linkbtn" data-kick="${p.seat}">換人</button>` : ''}</div>`;
+  }).join('')}</div>`;
+}
+// 邀請、招募中的一團：選一個位置就加入
+function tmInv(t, invited){
+  const b = tmB(t.boss), S = tmPeople(t), by = S.find(p => p.seat === t.by) || S[0], X = BSX[b.id];
+  return `<div class="tminv" style="${bossVar(b.id)}">${AV.boss(b.id, 84, {label: b.name})}<div><p>${invited ? `<b>${esc(by.given)}</b>找你一起打<b>${esc(b.name)}</b>` : `<b>${tmNames(S)}</b>要打<b>${esc(b.name)}</b>`}，還差 ${3 - S.length} 個人。</p><small>${esc(X.tag)}</small></div>` +
+    `<div class="tmgo">${TMJ.filter(j => !t.slot[j]).map(j => `<button type="button" data-join="${t.id}" data-job="${j}">${tmJob(j).icon} 當${tmJob(j).name}<small>${tmKind(j)}</small></button>`).join('')}${invited ? `<button type="button" class="no" data-no="${t.id}">這次不行</button>` : ''}</div></div>`;
+}
+function tmBind(box){   // 上面那些按鈕按下去
+  box.querySelectorAll('[data-join]').forEach(b => b.onclick = () => teamDo(b, {act: 'join', id: +b.dataset.join, job: b.dataset.job}, () => openTeam()));
+  box.querySelectorAll('[data-no]').forEach(b => b.onclick = () => teamDo(b, {act: 'no', id: +b.dataset.no}));
+  box.querySelectorAll('[data-tmfight]').forEach(b => b.onclick = () => teamFight(b));
+  box.querySelectorAll('[data-tmopen]').forEach(b => b.onclick = () => openTeam(b.dataset.tmopen));
+  box.querySelectorAll('[data-kick]').forEach(b => b.onclick = () => { if (b.dataset.sure) teamDo(b, {act: 'kick', id: TM.team.id, who: +b.dataset.kick}); else { b.dataset.sure = 1; b.textContent = '確定換掉？再按一次'; } });
+}
+
+// ---------- 首頁：有人邀我、或我已經在一團裡，才會出現
+function drawTeamCard(){
+  const el = $('tmCard'), T = TM && TM.seat === $('seat').value && PIN_OK ? TM.team : null, inv = TM && TM.seat === $('seat').value && !T ? TM.inv : [];
+  if (!T && !inv.length) { el.classList.add('hidden'); el.innerHTML = ''; return; }
+  if (T) {
+    const b = tmB(T.boss), R = tmState(T);
+    el.innerHTML = `<h3>🤝 三人團・${esc(b.name)}${T.st === 'on' ? ` <small>期限 ${tmDay(T.end)}</small>` : ''}</h3><div class="tmrow" style="${bossVar(b.id)}">${AV.boss(b.id, 92, {label: b.name, m: R.left <= R.max * .35 ? 1 : 0, cut: R.part ? TMJ.map(j => !R.part[j]) : []})}<div>${T.st === 'on' ? tmHp(T, R) : ''}<p>${tmSay(T, R)}</p></div></div>` +
+      tmSlots(T, R, true) + `<div class="tmgo">${T.st === 'on' && !T.turn ? `<button type="button" class="primary" data-tmfight="1">⚔️ 出戰（${TM.rule.n} 題）</button>` : ''}<button type="button" class="ghostbtn" data-tmopen="team">${T.st === 'wait' ? '看這一團' : '看戰況'}</button></div><div class="hint tmmsg" role="status"></div>`;
+  } else el.innerHTML = '<h3>🤝 三人團 <small>三個人到齊就開打，不用同時在線上</small></h3>' + inv.slice(0, 3).map(t => tmInv(t, 1)).join('') + '<div class="hint tmmsg" role="status"></div>';
+  el.classList.remove('hidden'); tmBind(el);
+}
+// BOSS 圖鑑最上面那一區
+function tmZone(){
+  if (!TM || TM.seat !== $('seat').value) return '';
+  const T = TM.team;
+  return `<div class="bszone"><b>🤝 三人團</b><span class="hint">找兩個同學，一起打特別大的 BOSS</span></div>` + (T ? `<button type="button" class="tmbar" data-tmopen="team" style="${bossVar(T.boss)}">${AV.boss(T.boss, 64)}<span>${tmSay(T, tmState(T))}</span><em>${T.st === 'wait' ? '看這一團' : '看戰況'} →</em></button>` : TM.inv.map(t => tmInv(t, 1)).join('')) +
+    `<div class="bsgrid tm3">${TM.bosses.map(b => `<button type="button" class="bscard" data-tmopen="boss:${b.id}" style="${bossVar(b.id)}">${b.week ? '<span class="tg done">這週領過</span>' : ''}${AV.boss(b.id, 96, {label: b.name})}<b>${esc(b.name)}</b><span class="tag">${esc(BSX[b.id].tag)}</span>${starsOf(b.best)}</button>`).join('')}</div>` +
+    (T || !TM.open.length ? '' : `<div class="bszone"><b>招募中</b><span class="hint">還缺人，選一個位置就能加入</span></div>${TM.open.map(t => tmInv(t)).join('')}`) + '<div class="hint tmmsg" role="status"></div>';
+}
+
+// ---------- BOSS 視窗裡的團戰頁
+function drawTeamPage(){
+  const [p, id] = tmAt.split(':'), b = id && tmB(id);
+  $('bsHead').innerHTML = '<button type="button" class="ghostbtn" id="bsBack">← 全部 BOSS</button>';
+  $('bsBack').onclick = () => { tmAt = ''; openBoss(); };
+  if (p === 'boss' && b) drawTeamBoss(b);
+  else if (p === 'new' && b && !TM.team) drawTeamPick(b);
+  else if (p === 'add' && TM.team && tmPeople(TM.team).length < 3) drawTeamPick(null);
+  else if (TM.team) { tmAt = 'team'; drawTeam(TM.team); }
+  else { tmAt = ''; openBoss(); }
+}
+function drawTeamBoss(b){
+  const X = BSX[b.id], T = TM.team, r = TM.rule, staff = isStaffSeat($('seat').value), open = T ? [] : TM.inv.concat(TM.open).filter(t => t.boss === b.id);
+  const all = b.items.every(x => x.got), sure = !all && !b.week && b.dry + 1 >= TM.pityN;
+  $('bsList').innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 150, {label: b.name})}<div><h3>${esc(b.name)}</h3><span class="bsdiff" style="background:${DIFFC[b.diff]}">${esc(b.diff)}</span><span class="bsdiff" style="background:rgba(0,0,0,.4)">三人團・血量 ${b.hp}</span><p class="say">${sayHTML(X.hi)}</p></div></div>` +
+    `<div class="bshow"><b>怎麼打</b><ul class="tmhow"><li><b>三個人到齊才能開打</b>，共用一條血。不用同時在線上，誰有空誰先打。</li><li>一次出戰 ${r.n} 題。打完換隊友上，隊友打過（或隔天）就又輪到你。</li><li>隊友答錯的題會變成牠的<b>破綻</b>：你幫他答對，打 ${r.weak} 滴。</li><li>${TM.days} 個上課日內打倒，三個人都要出過手才算贏。</li></ul></div>` +
+    `<div class="bshow"><b>牠的特別招</b><p>${tmTrait(b)}</p></div>` +
+    `<div class="bshow"><b>打贏可以拿到</b><p>每個人 ${b.coin} 🪙・掉寶機率 ${sure ? '100%（上次沒掉，這次保證）' : b.drop + '%'}。${b.week ? `這週領過了，來幫忙的話拿 ${TM.help} 🪙。` : '每隻每週領一次。'}${all ? '寶物都拿到了，改成多給一半代幣。' : ''}</p><div class="drops">${b.items.map(x => { const [c, i] = x.key.split(':'); return `<span class="${x.got ? 'got' : ''}">${AV.items ? AV.thumb(AV.norm(ME && ME.a), c, i, 44) : ''}<span>${esc(itemOf(x.key).name)}<small>${x.got ? '✓ 已經有了' : '只有三人團拿得到'}</small></span></span>`; }).join('')}</div></div>` +
+    `<div class="bsrec">${starsOf(b.best)}<span>你打倒過 ${b.beat} 次・全校 ${b.kills} 團</span><span class="hint">★★★ 當天打倒；★★ 隔一個上課日；★ 期限內</span></div>` +
+    (open.length ? `<div class="bszone"><b>已經有人在找隊友</b></div>${open.map(t => tmInv(t, TM.inv.includes(t))).join('')}` : '') +
+    `<div class="bsgo">${T ? `<button type="button" class="primary" data-tmopen="team">你已經在一團裡了，去看看</button>` : `<button type="button" class="primary" data-tmopen="new:${b.id}">🤝 ${open.length ? '自己開一團' : '開一團'}</button>`}${staff ? TMJ.map(j => `<button type="button" class="ghostbtn" data-demo="${j}">試打${tmJob(j).name}</button>`).join('') + '<span class="hint">老師帳號可以自己試打，不會記錄。</span>' : ''}<span class="hint tmmsg" role="status"></span></div>`;
+  tmBind($('bsList'));
+  $('bsList').querySelectorAll('[data-demo]').forEach(x => x.onclick = () => teamFight(x, tmDemo(b, x.dataset.demo)));
+}
+// 開團（b＝哪一隻）或再邀人（b＝null）
+function drawTeamPick(b){
+  const T = TM.team, max = b ? TM.ask : TM.ask - T.ask.length;
+  if (b && !TMJ.includes(TMP.job)) TMP.job = 'front';
+  TMP.to = TMP.to.slice(0, max);
+  $('bsList').innerHTML = (b ? `<div class="tmbar" style="${bossVar(b.id)}">${AV.boss(b.id, 64)}<span><b>${esc(b.name)}</b><br>${esc(BSX[b.id].tag)}</span></div><div class="gflab">1. 你要當哪個位置？</div><div class="tmjobs" role="radiogroup" aria-label="位置">${TMJ.map(j => `<button type="button" role="radio" data-job="${j}"><b>${tmJob(j).icon} ${tmJob(j).name}</b><span>考${tmKind(j)}</span><small>${tmTrick(j)}</small></button>`).join('')}</div><div class="gflab">2. 想找誰？<small>最多選 ${max} 個，先答應的兩個人加入</small></div>`
+    : `<div class="gflab">再找誰？<small>還可以邀 ${max} 個人，先答應的先加入</small></div>`) + '<div id="tmPeople"><span class="hint">正在看誰最近有來…</span></div><div class="bsgo tmstick"><button type="button" class="primary" id="tmMake"></button><span class="hint tmmsg" role="status"></span></div>';
+  const draw = () => {
+    $('bsList').querySelectorAll('.tmjobs [data-job]').forEach(x => x.setAttribute('aria-checked', x.dataset.job === TMP.job));
+    $('bsList').querySelectorAll('[data-who]').forEach(x => x.setAttribute('aria-pressed', TMP.to.includes(+x.dataset.who)));
+    const nm = TMP.to.map(s => (GF.names || []).find(x => x.seat === s)).filter(Boolean);
+    $('tmMake').textContent = b ? nm.length ? `邀請${nm.map(x => x.given).join('、')}，開團` : '不指定，開放大家加入' : nm.length ? `邀請${nm.map(x => x.given).join('、')}` : '先選人';
+    $('tmMake').disabled = !b && !nm.length;
+  };
+  $('bsList').querySelectorAll('.tmjobs [data-job]').forEach(x => x.onclick = () => { TMP.job = x.dataset.job; draw(); });
+  $('tmMake').onclick = () => teamDo($('tmMake'), b ? {act: 'new', boss: b.id, job: TMP.job, to: TMP.to} : {act: 'invite', id: T.id, to: TMP.to}, () => { TMP = {job: '', to: []}; openTeam(); });
+  draw();
+  tmLoadPeople().then(() => {
+    const box = $('tmPeople'); if (!box) return;
+    const me = tmMe(), mine = clsOf(me), skip = new Set(T ? tmPeople(T).concat(T.ask).map(p => p.seat) : []), away = s => TMW ? TMW.away[s] == null ? 99 : TMW.away[s] : 0;
+    const L = (GF.names || []).filter(x => x.seat !== me && !x.test && !skip.has(x.seat)).sort((x, y) => (y.cls === mine) - (x.cls === mine) || x.seat - y.seat);
+    if (!L.length) { box.innerHTML = '<span class="hint">名單載入失敗，請關掉再打開一次。</span>'; return; }
+    const chip = x => { const busy = TMW && TMW.busy.has(x.seat); return `<button type="button" class="tmchip" data-who="${x.seat}" aria-pressed="false"${busy ? ' disabled' : ''}>${esc(x.given)}${busy ? '<small>在別團</small>' : x.cls !== mine ? `<small>${esc(x.cls)}</small>` : ''}</button>`; };
+    const near = L.filter(x => away(x.seat) === 0), soon = L.filter(x => away(x.seat) > 0 && away(x.seat) <= 3), far = L.filter(x => away(x.seat) > 3), sec = (t, xs) => xs.length ? `<div class="tmgrp">${t ? `<b>${t}</b>` : ''}<div>${xs.map(chip).join('')}</div></div>` : '';
+    box.innerHTML = (TMW ? sec('今天有來', near) + sec('這三天有來', soon) : sec('', near)) + (far.length ? `<details${near.length + soon.length ? '' : ' open'}><summary>最近沒來的同學（可能不會看到邀請）</summary>${sec('', far)}</details>` : '');
+    box.querySelectorAll('[data-who]').forEach(x => x.onclick = () => {
+      const s = +x.dataset.who, i = TMP.to.indexOf(s);
+      if (i >= 0) TMP.to.splice(i, 1); else if (TMP.to.length >= max) { tmMsg(`最多選 ${max} 個人`); return; } else TMP.to.push(s);
+      tmMsg(''); draw();
+    });
+    draw();
+  });
+}
+async function tmLoadPeople(){
+  if (!GF.names) { try { const j = await fetch(SHEET_URL + '?action=names').then(r => r.json()); GF.names = j.names; GF.msgs = j.msgs; } catch (e) {} }
+  if (!TMW || Date.now() - TMW.at > 120000) { const j = await postJ({type: 'team', act: 'who'}); if (j.ok) TMW = {at: Date.now(), away: j.away || {}, busy: new Set(j.busy || [])}; }
+}
+function drawTeam(t){
+  const b = tmB(t.boss), R = tmState(t), S = tmPeople(t), room = S.length < 3, me = tmMe(), hit = R.who.includes(me), X = BSX[b.id];
+  const td = new Set(t.log.filter(x => x.day === t.today).map(x => x.s)).size, sync = b.trait === 'sync' && t.st === 'on' && !room ? td >= 3 ? '今天的合體技放過了，明天還可以再放一次。' : td ? `今天 ${td} 個人出過手了，三個人都出手就放合體技（多打 ${b.sync} 滴）。` : tmTrait(b) : '';
+  const log = t.log.map((x, i) => { const p = t.slot[x.j]; return `<li>${tmJob(x.j).icon} <b>${p ? esc(p.given) : ''}</b> 打了 ${R.hit[i]} 滴${R.extra[i] ? `（含合體技 ${R.extra[i]}）` : ''}${x.x ? `・打中 ${x.x} 個破綻` : ''}<small>${esc(x.t.replace('-', '/'))}</small></li>`; }).reverse();
+  $('bsList').innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 132, {label: b.name, m: R.left <= R.max * .35 ? 1 : 0, cut: R.part ? TMJ.map(j => !R.part[j]) : []})}<div><h3>${esc(b.name)}</h3>${t.st === 'on' ? tmHp(t, R) + `<p>期限 ${tmDay(t.end)}</p>` : `<p class="say">${sayHTML(X.hi)}</p>`}</div></div>` +
+    tmSlots(t, R) + `<p class="tmnow">${tmSay(t, R)}</p>` + (sync || (t.st === 'on' && b.trait !== 'sync') ? `<p class="hint">${sync || tmTrait(b) + (R.grow ? `已經長回 ${R.grow} 滴。` : '')}</p>` : '') +
+    (room ? `<p class="hint">${t.ask.length ? `等 ${tmNames(t.ask)} 回覆。` : t.open ? '' : '現在沒有在等誰。'}${t.open ? '這一團開放大家加入，選了位置就會進來。' : ''}</p>` : '') +
+    `<div class="bsgo">${room ? `${t.ask.length < TM.ask ? '<button type="button" class="primary" data-tmopen="add">再找人</button>' : ''}${t.open ? '' : '<button type="button" class="ghostbtn" id="tmOpen">開放大家加入</button>'}` : t.turn ? '' : `<button type="button" class="primary" data-tmfight="1">⚔️ 出戰（${TM.rule.n} 題）</button>`}${hit ? '' : `<button type="button" class="ghostbtn" id="tmLeave">${S.length === 1 ? '取消這一團' : '退出'}</button>`}<span class="hint tmmsg" role="status"></span></div>` +
+    (log.length ? `<div class="bshow"><b>出戰紀錄</b><ul class="tmlog">${log.slice(0, 8).join('')}</ul></div>` : '') + `<p class="hint">你是 ${tmJob(t.me).icon} ${tmJob(t.me).name}：考${tmKind(t.me)}，${tmTrick(t.me)}。<button type="button" class="linkbtn" data-tmopen="boss:${b.id}">看規則</button></p>`;
+  tmBind($('bsList'));
+  if ($('tmOpen')) $('tmOpen').onclick = () => teamDo($('tmOpen'), {act: 'open', id: t.id});
+  if ($('tmLeave')) $('tmLeave').onclick = () => { const x = $('tmLeave'); if (x.dataset.sure) teamDo(x, {act: 'leave', id: t.id}, () => { tmAt = ''; openBoss(); }); else { x.dataset.sure = 1; x.textContent = '確定？再按一次'; } };
+}
+
+// ---------- 出戰
+function tmDemo(b, job){   // 老師試打：隊友是假的，血量剩一半多，不送伺服器
+  const day = twToday(), bot = (seat, given) => ({seat, given, cls: '', a: {}, on: false, hit: true}), o = TMJ.filter(j => j !== job), slot = {[job]: {seat: tmMe(), given: '你', cls: '', a: ME && ME.a, on: true, hit: false}, [o[0]]: bot(-1, '隊友甲'), [o[1]]: bot(-2, '隊友乙')};
+  return {id: 0, boss: b.id, st: 'on', by: tmMe(), start: day, end: day, today: day, slot, me: job, ask: [], weak: 0, turn: '', log: [{s: -1, j: o[0], d: 18, day, t: '', x: 0}, {s: -2, j: o[1], d: 17, day, t: '', x: 0}]};
+}
+async function teamFight(btn, demo){
+  const t = demo || (TM && TM.team), seat = $('seat').value; if (!t || tmBusy) return;
+  tmBusy = true; const t0 = btn && btn.textContent; if (btn) { btn.disabled = true; btn.textContent = '集合中…'; }
+  const stop = m => { tmBusy = false; if (btn && btn.isConnected) { btn.disabled = false; btn.textContent = t0; } if (m) tmMsg('⚠️ ' + m); };
+  try { await loadJt(); } catch (e) {}
+  if (!JT) { stop('寂天題庫載入失敗，請重新整理頁面'); return; }
+  const j = demo ? {ok: true, team: t, weak: []} : await postJ({type: 'team', act: 'go', id: t.id});
+  if (seat !== $('seat').value) { stop(); return; }
+  if (!j.ok) { stop(); if (j.bosses) setTeam(j, true); tmMsg('⚠️ ' + (j.error || '沒有成功，請再試一次')); return; }
+  const b0 = tmB(t.boss), J = tmJob(t.me), B = Object.assign({}, b0, TM.rule, J, {job: t.me, id: b0.id, name: b0.name, icon: b0.icon}), used = new Set();   // hp 用 rule 的：一次出戰打不完的量，傷害看它少了多少
+  const weak = (j.weak || []).map(tmQi).filter(qi => qi != null); weak.forEach(qi => used.add(DATA.bank[qi].w));
+  const cards = bossPick(JT.idx.filter(qi => { const q = DATA.bank[qi]; return q.j === J.j && q.u >= b0.u[0] && q.u <= b0.u[1]; }), B.n - weak.length, used).map(st => ({st, x: 0}));
+  weak.forEach((st, i) => cards.splice(2 + i * 3, 0, {st, x: 1}));   // 破綻穿插在中間
+  stop(); clearTimeout(tmTimer);
+  $('bossModal').classList.add('hidden');
+  pendingQuiz = null; pendingMakeup = null; session_days = new Set(DATA.labels.map((_, i) => i));
+  start(cards.map(c => c.st));
+  const s = session;
+  s.items = []; s.order = [];
+  s.bs = {b: B, S: bossNew(B), D: {cards}, aim: 0, back: [], log: [], v2: true, hot: false, paid: true, say: BSX[b0.id].hi, tm: {t: j.team, b: b0, demo: !!demo, rid: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), extra: 0}};
+  s.kind = 'jt'; s.rangeText = 'BOSS 戰｜三人團・' + b0.name;
+  $('quiz').classList.add('survmode', 'bossmode'); $('bossBar').classList.remove('hidden'); $('bossBar').style.cssText = bossVar(b0.id); $('quitBtn').textContent = '撤退';
+  tmStep(s, true); bossDeal(s); show(); tmIdle = 0; tmPoll();
+}
+// 把這次打的加進團戰紀錄算一次：還剩多少血、合體技有沒有放、倒了沒。合體技等這次打完才放
+function tmStep(s, look){
+  const G = s.bs, {b, S, tm} = G, mine = S.n ? [{s: tmMe(), j: b.job, d: b.hp - S.hp, day: tm.t.today}] : [], calc = c => raidState(Object.assign({}, tm.b, c ? {} : {sync: 0}), tm.t.log.concat(mine), tm.t.today);
+  tm.R = calc(false);
+  if (look) return;
+  if (S.over && !tm.R.over) { const R = calc(true); tm.extra = R.extra[R.extra.length - 1] || 0; tm.R = R; }
+  if (tm.R.over) S.over = 'win';
+}
+function tmMech(G, R, Q){   // 血條下面：三個人、這個位置的招
+  const {b, tm, cur} = G, dmg = b.hp - G.S.hp, pip = (on, c) => [0, 1, 2].map(i => `<i class="pip${i < on ? ' on' : ''} ${c}"></i>`).join('');
+  const mate = TMJ.map(j => { const p = tm.t.slot[j]; let d = 0; tm.R.hit.forEach((h, i) => { const x = tm.t.log[i] || {j: b.job}; if (x.j === j) d += h; }); return `<span class="${j === b.job ? 'me' : ''}">${tmAva(p, 28)}<b>${d}</b></span>`; }).join('');
+  const parts = tm.R.part ? `<span class="tmp3">${TMJ.map(j => `<i class="${tm.R.part[j] ? '' : 'off'}">${TMPART[j]} ${tm.R.part[j] || '✓'}</i>`).join('')}</span>` : '';
+  const trick = cur && cur.x && !session.answered ? `<span class="tagx">🎯 隊友留下的破綻！答對打 ${b.weak} 滴</span>` : b.job === 'front' ? `${pip(Math.min(3, Q.run), 'fire')}<span>連對 ${Q.run} 題・下一下打 <b>${Q.run >= 2 ? 2 : 1}</b> 滴</span>` : b.job === 'bow' ? `<span>${b.quick} 秒內答對打 <b>2</b> 滴</span>` : `${pip(Q.part, 'crack')}<span>再對 ${3 - Q.part} 題放大招，打 <b>${b.big}</b> 滴</span>`;
+  return `<span class="mates">${mate}<em>這次 <b>${dmg}</b> 滴</em></span>${parts}${trick}`;
+}
+// ---------- 打完：送出、看結果
+// 送出之前先存在這台裝置：網路斷了、或直接把網頁關掉，下次登入會自動補送（同一次不會算兩遍）
+function tmKeep(body){ try { const k = 'tmPend|' + $('seat').value; if (body) localStorage.setItem(k, JSON.stringify(Object.assign({at: Date.now()}, body))); else localStorage.removeItem(k); } catch (e) {} }
+async function tmResend(){
+  let b = null; const seat = $('seat').value;
+  try { b = JSON.parse(localStorage.getItem('tmPend|' + seat) || 'null'); } catch (e) {}
+  if (!b || tmBusy || !TM || !TM.team || TM.team.id !== b.id || (session && session.bs && session.bs.tm && session.bs.tm.rid === b.rid && Date.now() - b.at < 60000)) { if (b && Date.now() - b.at > 864e5) tmKeep(null); return; }
+  const j = await postJ(b); if (seat !== $('seat').value) return;
+  if (j.hit || j.gone || (j.error && j.bosses)) tmKeep(null);
+  if (j.hit) { tmToast(`上次沒送出去的那一次補上了，打了 ${j.hit.d} 滴！`); setTeam(j); }
+}
+const tmPhoto = (t, size) => `<div class="tmphoto">${AV.boss(t.boss, size, {m: 2, cut: [1, 1, 1]})}<div>${tmPeople(t).map(p => `<span>${tmAva(p, Math.round(size * .56))}<b>${esc(p.given)}</b></span>`).join('')}</div></div>`;
+const tmPrize = t => { const r = t.res; return r ? [`${starsOf(t.star)} ${t.star === 3 ? '當天就打倒了！' : t.star === 2 ? '兩個上課日打倒！' : '期限內打倒！'}`, `<b>+${r.coin} 🪙</b>${r.help ? '（這週領過了，這次是來幫忙的，謝謝你）' : r.bonus ? `（寶物都收集齊了，裡面多給 ${r.bonus} 枚）` : ''}`].concat(r.help || r.drop || r.bonus ? [] : ['這次沒有掉寶，下一次保證掉。']) : []; };
+async function finishTeam(s){
+  const G = s.bs, {b, S, tm} = G, box = $('rBoss'), X = BSX[b.id], secs = Math.round((Date.now() - s.t0) / 1000), dmg = b.hp - S.hp, cut = tm.R.part ? TMJ.map(j => !tm.R.part[j]) : [];
+  const draw = (m, h3, say, body) => { box.innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 132, {m, cut})}<div><h3>${h3}</h3><p class="say">${sayHTML(say)}</p></div></div><div class="bsres" role="status">${body}</div>`; box.classList.remove('hidden'); };
+  const got = s.log.filter((a, i) => G.log[i] && G.log[i][3] && bossOk(a)).length, mine = `<div>這次打了 <b>${dmg}</b> 滴：答對 ${S.right} 題${got ? `、打中 ${got} 個破綻` : ''}。</div>`;
+  if (tm.demo) { draw(0, `試打結束，打了 ${dmg} 滴`, X.miss, `${mine}<div class="hint">這是老師試打，沒有記進任何一團。</div>`); return; }
+  const body = {type: 'team', act: 'hit', id: tm.t.id, rid: tm.rid, log: G.log, secs};
+  const send = async () => {
+    draw(0, `打了 ${dmg} 滴！`, X.hit, mine + '<span class="hint">回報戰況中…</span>');
+    tmKeep(body);
+    const j = await postJ(body);
+    if (j.hit || j.gone) tmKeep(null);
+    if (session !== s && !$('result').contains(box)) return;
+    if (!j.hit) {
+      if (j.bosses) setTeam(j, true);
+      draw(0, `打了 ${dmg} 滴`, X.miss, `${mine}<span>⚠️ ${j.gone ? '' : '這次的結果沒有記到：'}${esc(j.error || '網路不穩')}</span>` + (j.gone ? '' : '<button type="button" class="ghostbtn" id="rbAgain">再送一次</button>'));
+      if ($('rbAgain')) $('rbAgain').onclick = send; return;
+    }
+    const h = j.hit, w = h.won;
+    if (w) chestQ = chestQ.filter(x => !(x.teamEnd && x.teamEnd.id === w.id) && !(x.bossDrop && w.res && x.bossDrop.key === w.res.drop));   // 當場就看到了，不用再跳一次
+    setTeam(j, true);
+    if (w) {
+      box.innerHTML = `<div class="bsone tmwin" style="${bossVar(b.id)}"><h3>${h.late ? '隊友剛剛把牠打倒了！' : `你們打倒了${esc(b.name)}！`}</h3>${tmPhoto(w, 132)}<p class="say">${sayHTML(X.bye)}</p></div><div class="bsres" role="status">${(h.late ? [] : [`最後一擊是你打的：${h.d} 滴${h.extra ? `（含合體技 ${h.extra}）` : ''}`]).concat(tmPrize(w)).map(x => `<div>${x}</div>`).join('')}<div class="tmgo"><button type="button" class="ghostbtn" id="tmMore">再約一團</button></div></div>`;
+      $('tmMore').onclick = () => { TMP = {job: '', to: tmPeople(w).map(p => p.seat).filter(x => x !== tmMe())}; back(); openTeam('boss:' + b.id); };
+      confetti(); SND.win(true);
+      if (w.res && w.res.drop) { chestQ.push({bossDrop: {key: w.res.drop, boss: tm.b}}); setTimeout(() => { if ($('chest').classList.contains('hidden')) nextChest(); }, 1200); }
+      setTimeout(() => loadNews(false), 1500);
+    } else {
+      const T = TM.team || tm.t, R = tmState(T);
+      draw(R.left <= R.max * .35 ? 1 : 0, `打了 ${h.d} 滴！`, h.extra ? X.combo : X.hit, `<div>${S.over === 'lose' ? '心用完了，先退場休息。' : ''}答對 ${h.r} 題${h.x ? `、打中 ${h.x} 個破綻` : ''}${h.extra ? `，三個人今天都出手，<b>合體技多打 ${h.extra} 滴</b>` : ''}。</div>${tmHp(T, R)}<div>${tmSay(T, R)}</div>${h.w ? `<div class="hint">你答錯的 ${h.w} 題變成牠的破綻了，隊友會幫你討回來。</div>` : ''}${tmSlots(T, R, true)}`);
+    }
+    loadProfile(true);
+  };
+  await send();
+}
+
 // ===================== 全校光榮榜 =====================
 let NEWS = [], NEWS_ALL = false;
-const NEWS_ICON = {beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', lv: '⬆️'};
+const NEWS_ICON = {team: '🤝', beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', lv: '⬆️'};
 // 沒登入也看得到（唯讀、不能拍手）；登入後改用 POST，才會檢查自己的新成就、知道自己拍過哪些
 async function loadNewsPublic(pre){
   if (PIN_OK) return;
@@ -3181,12 +3602,12 @@ async function loadNews(check){
   } catch (e) {}
 }
 const newsWho = n => `<b class="who">${esc(n.given)}</b><small>（${n.cls === '老師' ? '老師' : n.cls + ' 班'}）</small>`;
-const newsPic = n => { if (!n.pic || !AV.items) return ''; const [c, i] = n.pic.split(':'); return `<span class="pic">${AV.thumb(AV.norm(n.a || (ME && ME.a)), c, i, 28)}</span>`; };
+const newsPic = n => { if (!n.pic || !AV.items) return ''; const [c, i] = n.pic.split(':'); if (c === 'raid') return `<span class="pic">${AV.boss(i, 34)}</span>`; return `<span class="pic">${AV.thumb(AV.norm(n.a || (ME && ME.a)), c, i, 28)}</span>`; };
 function drawNews(){
   $('newsBox').classList.toggle('hidden', !NEWS.length);
   if (!NEWS.length) return;
   const me = PIN_OK ? +$('seat').value : 0, L = NEWS_ALL ? NEWS : NEWS.slice(0, 6);
-  $('newsList').innerHTML = L.map(n => `<div class="newsrow${n.type === 'drop' || n.type === 'boss' ? ' hot' : ''}"><span>${AV.items ? AV.svg(n.a || {}, {size: 40}) : ''}</span>` +
+  $('newsList').innerHTML = L.map(n => `<div class="newsrow${n.type === 'drop' || n.type === 'boss' || n.type === 'team' ? ' hot' : ''}"><span class="${n.mates ? 'trio' : ''}">${AV.items ? [n.a].concat(n.mates || []).map((a, i) => AV.svg(a || {}, {size: i ? 32 : 40})).join('') : ''}</span>` +
     `<div class="nt">${NEWS_ICON[n.type] || '🎉'} ${newsWho(n)} ${esc(n.text)}${newsPic(n)}<br><small>${esc(n.at)}</small></div>` +
     `<button type="button" class="clap${n.iClap ? ' on' : ''}" data-clap="${n.id}" ${!me || n.seat === me || n.iClap ? 'disabled' : ''} title="${!me ? '登入後就可以拍手恭喜' : n.seat === me ? '大家幫你拍手的次數' : '恭喜一下'}">👏 ${n.claps || ''}</button></div>`).join('') +
     (NEWS.length > 6 ? `<button type="button" id="newsMore">${NEWS_ALL ? '收起' : '看更多（共 ' + NEWS.length + ' 則）'}</button>` : '');
@@ -3204,7 +3625,7 @@ function toast(n){
   $('toastBox').appendChild(el);
   setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 450); }, 6000);
 }
-$('bsClose').onclick = () => $('bossModal').classList.add('hidden');
+$('bsClose').onclick = () => { $('bossModal').classList.add('hidden'); clearTimeout(tmTimer); };
 $('duClose').onclick = () => $('duelModal').classList.add('hidden');
 
 // ===================== 送禮物 =====================
@@ -3340,7 +3761,7 @@ function nextChest(){
   if (!t) { $('chest').classList.add('hidden'); return; }
   const pic = g => { const [c, i] = (g.what || '').split(':'); return g.kind === 'item' && AV.items ? AV.thumb(AV.norm(ME && ME.a), c, i, 130) : '<div style="font-size:4.5rem;line-height:1.2">🪙</div>'; };
   const what = g => g.kind === 'item' ? '「' + g.name + '」' : ' ' + g.what + ' 枚代幣';
-  $('chestNo').classList.add('hidden'); $('chestNo').textContent = '退回'; $('chestOk').textContent = '收下';
+  $('chestNo').classList.add('hidden'); $('chestNo').textContent = '退回'; $('chestOk').textContent = '收下'; $('chestWear').textContent = '馬上戴上';
   $('chestOk').onclick = nextChest;
   if (t.pet) {   // 寵物孵化／升級
     const P = t.pet, name = petNameOf(P.pid);
@@ -3357,9 +3778,48 @@ function nextChest(){
     $('chestTitle').textContent = t.v2 ? '👹 BOSS 戰大改版！' : '🎉 週末 BOSS 戰開放中！';
     $('chestText').textContent = t.v2 ? '現在每天都能打！新來了 6 隻，一共 11 隻，每一隻的打法都不一樣。打贏有代幣，還有機會把牠的小分身帶回家當寵物。' : '打倒 BOSS 有機會掉落稀有寶物和寵物！每天只能挑戰 3 次，要好好把握！';
     if (t.v2 && AV.boss) $('chestPic').innerHTML = `<div style="display:flex;gap:8px;justify-content:center">${['tumbler', 'mimic', 'echobat'].map(x => AV.boss(x, 86)).join('')}</div>`;
+    if (t.team) {   // 三人團
+      const L = t.only ? ['kraken', 'treant', 'gear'] : ['tumbler', 'kraken', 'echobat'];
+      $('chestPic').innerHTML = `<div style="display:flex;gap:8px;justify-content:center">${L.map(x => AV.boss(x, 86)).join('')}</div>`;
+      if (t.only) $('chestTitle').textContent = '🤝 找兩個同學一起打 BOSS！';
+      $('chestText').textContent = t.only ? '新來了 3 隻特別大的，三個人到齊才能開打。不用同時在線上，誰有空誰先打。打贏有機會拿到只有組隊才有的寵物！' : '現在每天都能打，一共 11 隻，每一隻的打法都不一樣。還有 3 隻特別大的，要找兩個同學組隊才能打！';
+    }
     $('chestWear').classList.add('hidden');
     $('chestNo').classList.remove('hidden'); $('chestNo').textContent = '等等再說'; $('chestNo').onclick = nextChest;
     $('chestOk').textContent = '去挑戰'; $('chestOk').onclick = () => { $('chest').classList.add('hidden'); chestQ = chestQ.filter(x => !x.weekend); openBoss(); };
+    $('chest').classList.remove('hidden');
+    return;
+  }
+  if (t.teamInv) {   // 同學邀我組隊
+    const L = t.teamInv.filter(x => TM && TM.inv.some(y => y.id === x.id)), d = L[0]; if (!d) { nextChest(); return; }
+    const by = tmPeople(d).find(p => p.seat === d.by) || tmPeople(d)[0], go = () => { $('chest').classList.add('hidden'); if ($('setup').classList.contains('hidden')) back(); $('tmCard').scrollIntoView({behavior: 'smooth', block: 'center'}); };
+    $('chestPic').innerHTML = AV.boss(d.boss, 140);
+    $('chestTitle').textContent = `🤝 ${by.given}找你一起打${tmB(d.boss).name}！`;
+    $('chestText').textContent = (L.length > 1 ? `還有另外 ${L.length - 1} 團也在找你。` : '') + `三個人到齊就開打，不用同時在線上，${TM.days} 個上課日內打倒就好。`;
+    $('chestOk').textContent = '等等再說'; $('chestOk').onclick = nextChest;
+    $('chestWear').classList.remove('hidden'); $('chestWear').textContent = '選位置加入'; $('chestWear').onclick = go;
+    $('chest').classList.remove('hidden');
+    return;
+  }
+  if (t.teamOn) {   // 三個人到齊了
+    const T = TM && TM.team; if (!T || T.id !== t.teamOn || T.st !== 'on') { nextChest(); return; }
+    $('chestPic').innerHTML = AV.boss(T.boss, 140);
+    $('chestTitle').textContent = '🤝 三個人到齊，開打！';
+    $('chestText').textContent = `你和${tmPeople(T).filter(p => p.seat !== tmMe()).map(p => p.given).join('、')}一起打${tmB(T.boss).name}，到 ${tmDay(T.end)} 晚上 12 點。誰有空誰先打！`;
+    $('chestOk').textContent = '等等再說'; $('chestOk').onclick = nextChest;
+    $('chestWear').classList.remove('hidden'); $('chestWear').textContent = '去看看'; $('chestWear').onclick = () => { $('chest').classList.add('hidden'); openTeam(); };
+    $('chest').classList.remove('hidden');
+    return;
+  }
+  if (t.teamEnd) {   // 打倒了，或時間到
+    const T = t.teamEnd, b = tmB(T.boss), won = T.st === 'won';
+    if (!b) { nextChest(); return; }
+    $('chestPic').innerHTML = won ? tmPhoto(T, 120) : AV.boss(T.boss, 140);
+    $('chestTitle').textContent = won ? `🎉 你們打倒了${b.name}！` : `⏰ 時間到，${b.name}還剩 ${tmState(T).left} 滴血`;
+    $('chestText').innerHTML = won ? tmPrize(T).join('<br>') : '沒有損失任何東西。再約一次，三個人早一點出手就打得贏！';
+    $('chestWear').classList.add('hidden');
+    if (won) { $('chestOk').textContent = '太棒了'; confetti(); setTimeout(() => loadProfile(), 600); }
+    else { $('chestNo').classList.remove('hidden'); $('chestNo').textContent = '知道了'; $('chestNo').onclick = nextChest; $('chestOk').textContent = '再約一次'; $('chestOk').onclick = () => { $('chest').classList.add('hidden'); TMP = {job: T.me, to: tmPeople(T).map(p => p.seat).filter(x => x !== tmMe())}; openTeam(TM.team ? 'team' : 'new:' + T.boss); }; }
     $('chest').classList.remove('hidden');
     return;
   }

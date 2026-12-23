@@ -52,6 +52,7 @@ function doPost(e) {
     if (body.type === 'bossinfo') return out_(bossInfo_(seat, body));
     if (body.type === 'bossmine') return out_(bossMine_(seat));     // 遺忘幽靈：這個人還沒會的字
     if (body.type === 'boss') return out_(bossFight_(seat, body));
+    if (body.type === 'team') return out_(team_(seat, body));       // 三人團
     if (body.type === 'news') return out_(news_(seat, !!body.check));
     if (body.type === 'seen') return out_({ ok: true, seen: seenPack_(Object.keys(seenFor_(seat))) });   // 未踏地探險：這個人做過哪些題
     if (body.type === 'report') return out_(report_(seat, body));
@@ -635,7 +636,7 @@ function digest_() {
     });
     dg.last = lastRow;
     try {
-      const t = JSON.stringify(dg), parts = {}, N = 90000, n = Math.ceil(t.length / N);
+      const t = JSON.stringify(dg), parts = {}, N = 80000, n = Math.ceil(t.length / N);   // 一格上限 100KB：中文一個字佔 3 個位元組，切 90000 字時已經用到 98%，超過就整份存不進去、每次都要重讀
       for (let i = 0; i < n; i++) parts['dg5|' + i] = t.slice(i * N, (i + 1) * N);
       parts['dg5|meta'] = JSON.stringify({ n: n, last: dg.last });
       cache.putAll(parts, 21600);
@@ -2260,7 +2261,8 @@ function duels_(seat) {
   const T = duelTotals_()[seat] || { coin: 0, win: 0, n: 0 };
   return { ok: true, incoming: incoming.map(fmt), waiting: waiting.map(fmt), unplayed: unplayed.map(fmt), fresh: fresh.map(fmt),
     recent: rows.filter(function (d) { return (d.a === seat || d.b === seat) && d.st === 'done'; }).slice(-10).reverse().map(fmt),
-    stats: T, petNeed: PET_NEED };
+    stats: T, petNeed: PET_NEED,
+    team: (function () { try { return teamInfo_(seat); } catch (e) { return null; } })() };   // 三人團的邀請和戰況搭這班車，不用多打一次請求
 }
 
 // 商店：用代幣買造型（代幣＝答對題數＋小考過關＋徽章，扣掉已經花掉的）
@@ -2362,11 +2364,67 @@ function bossStep(B, S, h) {
     Q.life = S.life; bossStep(P, Q, h); Object.assign(ev, Q.ev); S.life = Q.life; S.hp = Math.max(0, S.hp - (ev.dmg || 0));
     if (Q.over === 'lose') S.over = 'lose';
     else if (Q.over === 'win' && S.k < B.ph.length - 1) { S.k++; S.sub = bossNew(Object.assign({ life: S.life }, B.ph[S.k])); ev.shift = 1; }
+  } else if (r === 'raid') {      // 三人團的一次出戰：打滿 n 題就換人。x＝1 是隊友留下的破綻
+    if (!h.ok) hurt();
+    else if (h.x) { ev.weak = 1; hit(B.weak); }
+    else if (B.job === 'front') hit(S.run >= 3 ? 2 : 1);                                       // 前鋒：連對 3 題起每下 2 滴
+    else if (B.job === 'bow') { ev.quick = h.ms <= B.quick * 1000 ? 1 : 0; hit(ev.quick ? 2 : 1); }   // 射手：quick 秒內答對打 2 滴
+    else if (++S.part >= 3) { S.part = 0; ev.crash = 1; hit(B.big); } else hit(1);             // 軍師：每答對 3 題（不用連續）放一次大招
+    if (S.n >= B.n) S.over = 'end';
   } else if (h.ok) hit(1); else hurt();   // 一般：答對 1 滴，答錯 1 顆心
   if (!S.over) { if (S.hp <= 0) S.over = 'win'; else if (B.life && S.life <= 0) S.over = 'lose'; }
   return S;
 }
 function bossStar(S) { return S.slip === 0 ? 3 : S.slip <= 2 ? 2 : 1; }
+// ---------- 三人團 ----------
+// 一次出戰走 bossStep 的 raid，傷害＝B.hp－S.hp。整隻還剩多少血每次都從頭算：log＝[{s 座號, j 位置, d 傷害, day 日期}]，照先後順序。
+function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日（週一到週五）
+  let n = 0;
+  for (let t = Date.parse(a + 'T00:00:00Z') + 864e5; t <= Date.parse(b + 'T00:00:00Z'); t += 864e5) { const w = new Date(t).getUTCDay(); if (w > 0 && w < 6) n++; }
+  return n;
+}
+// 回傳 {left 剩幾滴, part 巨人的三個零件, who 出過手的座號, hit 每次出戰實際扣幾滴, extra 其中多少是合體技, grow 樹精一共長回幾滴, over 倒了沒}
+function raidState(B, log, today) {
+  const J = ['front', 'bow', 'sage'], R = { max: B.hp, left: B.hp, part: null, who: [], hit: [], extra: [], grow: 0, over: 0 }, seen = {}, did = {};
+  let last = '';
+  if (B.trait === 'part') R.part = { front: B.hp / 3, bow: B.hp / 3, sage: B.hp / 3 };
+  const night = function (d) {   // 樹精：每過一個上課日長回 grow 滴，不會超過原本的血量
+    if (B.trait === 'grow' && last && d > last) { const h = Math.min(R.max - R.left, raidDays(last, d) * B.grow); R.left += h; R.grow += h; }
+    if (d > last) last = d;
+  };
+  log.forEach(function (x) {
+    if (R.over) { R.hit.push(0); R.extra.push(0); return; }
+    night(x.day);
+    const was = R.left;
+    let extra = 0;
+    if (R.who.indexOf(x.s) < 0) R.who.push(x.s);
+    did[x.j] = 1;
+    if (B.trait === 'sync') {   // 章魚：同一天三個人都出過手，第三個人那一次多打 sync 滴（一天一次）
+      const t = seen[x.day] = seen[x.day] || {}, n = Object.keys(t).length;
+      t[x.s] = 1;
+      if (n === 2 && Object.keys(t).length === 3) extra = B.sync;
+    }
+    if (R.part) {   // 巨人：先拆自己負責的零件；多出來的傷害一半拿去幫隊友，打剩最多的那個
+      const own = Math.min(R.part[x.j], x.d);
+      let help = Math.ceil((x.d - own) / 2);
+      R.part[x.j] -= own;
+      while (help > 0) {
+        const k = J.slice().sort(function (a, b) { return R.part[b] - R.part[a]; })[0], h = Math.min(R.part[k], help);
+        if (!h) break;
+        R.part[k] -= h; help -= h;
+      }
+      R.left = R.part.front + R.part.bow + R.part.sage;
+    } else R.left = Math.max(0, R.left - x.d - extra);
+    if (!R.left && R.who.length < 3) {   // 三個人都出過手才倒得下：留 1 滴給還沒出手的人
+      R.left = 1;
+      if (R.part) R.part[J.filter(function (k) { return !did[k]; })[0] || x.j] = 1;
+    }
+    R.hit.push(was - R.left); R.extra.push(extra);
+    if (!R.left) R.over = 1;
+  });
+  if (!R.over && today) night(today);
+  return R;
+}
 // BOSS-RULES-END
 function bossSheet_() {
   const ss = SpreadsheetApp.openById(SPREADSHEET_ID), H = ['時間', '座號', 'BOSS', '結果', '答對', '答錯', '秒數', '掉落', '代幣', '星星', '備註'];
@@ -2378,10 +2436,11 @@ function bossSheet_() {
 function bossRows_() {
   const sh = bossSheet_(), n = sh.getLastRow() - 1;
   if (n <= 0) return [];
-  return sh.getRange(2, 1, n, 10).getValues().map(function (r) {
+  return sh.getRange(2, 1, n, 11).getValues().map(function (r) {
     const t = r[0] instanceof Date ? r[0] : new Date(String(r[0])), win = String(r[3]) === 'win', miss = Number(r[5]) || 0;
     return { day: isNaN(t) ? '' : fmt_(t, 'yyyy-MM-dd'), seat: parseInt(r[1], 10), boss: String(r[2]), win: win, drop: String(r[7] || ''), coin: Number(r[8]) || 0,
-      star: Number(r[9]) || (win ? miss === 0 ? 3 : miss <= 2 ? 2 : 1 : 0) };   // 以前沒有記星星，用答錯幾題換算
+      star: Number(r[9]) || (win ? miss === 0 ? 3 : miss <= 2 ? 2 : 1 : 0),   // 以前沒有記星星，用答錯幾題換算
+      help: String(r[10] || '').indexOf('來幫忙') >= 0 };                        // 三人團：這週領過獎勵還來幫忙的
   });
 }
 function bossTotals_() {
@@ -2408,7 +2467,7 @@ function bossState_(seat, rows) {
     if (r.win && r.coin) S.dry[r.boss] = (S.dry[r.boss] || 0) + 1;   // 上次掉寶之後，又有幾次「有獎勵的勝利」
     if (r.drop && r.drop.indexOf(':') > 0) { S.drops.push(r.drop); S.dry[r.boss] = 0; }
     if (r.day !== today) return;
-    if (r.coin) S.used++;
+    if (r.coin && bossOf_(r.boss)) S.used++;   // 三人團的獎勵另外算，不佔一天 3 隻的名額
     // 寶箱怪不管拿走還是被咬，今天的機會都用掉了：不然被咬了重來就好，「見好就收」就沒意義
     if (r.coin || (bossOf_(r.boss) || {}).rule === 'greed') S.spent[r.boss] = 1;
   });
@@ -2432,7 +2491,7 @@ function bossInfo_(seat, b) {
     }) };
 }
 // 首頁的「今日懸賞」卡片用，不用另外讀試算表
-function bossToday_() { return { v: 2, star: bossStars_(fmt_(new Date(), 'yyyy-MM-dd')).map(bossOf_) }; }
+function bossToday_() { return { v: 2, star: bossStars_(fmt_(new Date(), 'yyyy-MM-dd')).map(bossOf_), raid: RAIDS.map(function (b) { return { id: b.id, name: b.name }; }) }; }
 // 遺忘幽靈的字：最後一次作答是錯的，最近錯的排前面
 function bossMine_(seat) { return { ok: true, words: badFor_(seat).slice(-80).reverse() }; }
 // 題目有沒有在這隻的範圍裡
@@ -2500,6 +2559,315 @@ function bossFight_(seat, b) {
 }
 
 
+// ===================== 三人團（組隊打 BOSS） =====================
+// 三個人到齊才開打，共用一條血；不用同時在線上，誰有空誰先打。
+// 為什麼不做成三個人同時在線：2026/11–12 的紀錄，隨便三個活躍學生平日同時在線的機率只有 13%，三個上課日內都會上線的有 81–95%。
+// 流程：開團（選 BOSS、選位置、邀同學）→ 三個位置都有人就開打 → 輪流出戰，每次 TEAM_RULE.n 題 → 三個上課日內打倒。
+//   · 打完一次要換隊友打（或隔天）才能再打，不能一個人打完整隻
+//   · 答錯的題變成「破綻」，隊友下次出戰會遇到，答對打 weak 滴
+//   · 還沒出過手的人，開打隔天起隊友可以把他換掉，不會整團被一個人卡住
+// 「三人團」分頁一團一列。「紀錄」那格是 JSON：log＝每次出戰、weak＝還沒打中的破綻 [[題號, 誰答錯的]]、res＝打倒時每個人拿到什麼、sec＝每次花幾秒。
+// 拿到的代幣和寶物記在「BOSS戰」分頁（備註寫團號），所以等級、造型、代幣不用另外算。
+const TEAM_NAME = '三人團', TEAM_HEAD = ['團號', '建立時間', 'BOSS', '狀態', '團長', '前鋒', '射手', '軍師', '邀請中', '這次不行', '開放加入', '開打日', '截止日', '戰況', '紀錄（系統用，請勿修改）', '結束時間', '看過結果'];
+const TEAM_JOBS = ['front', 'bow', 'sage'];
+const TEAM_DAYS = 3;     // 幾個上課日內要打倒（開打那天算第一天，週六日不算）
+const TEAM_ASK = 4;      // 同時最多等幾個人回覆
+const TEAM_NEW = 5;      // 每人每天最多開幾團
+const TEAM_HELP = 15;    // 這週已經領過這隻的獎勵、還來幫忙的人拿的代幣
+const TEAM_PITY = 2;     // 保底：同一隻有獎勵的勝利，連續第 2 次一定掉寶
+// 一次出戰：n 題、life 顆心；每個位置考一種題型、各有一招。平均一次打 14–22 滴，三個位置差不多（tools/team_sim.js）
+const TEAM_RULE = { rule: 'raid', hp: 1000000, n: 12, life: 5, weak: 3, weakMax: 3, jobs: {
+  front: { name: '前鋒', icon: '⚔️', j: 'e', sec: 15 },
+  bow: { name: '射手', icon: '🏹', j: 'c', sec: 15, quick: 4 },
+  sage: { name: '軍師', icon: '📖', j: 's', sec: 30, big: 3 }
+} };
+// trait：sync 合體技、grow 過夜回血、part 三個零件（規則在 raidState）
+// 血量：隨便三個活躍學生，用 2026/11–12 的真實上線時間和答對率模擬，贏的機率（每次上線打一場／打兩場）：
+//   章魚 89%／91%　樹精 73%／85%　巨人 65%／81%。輸的幾乎都是因為有人沒來，不是題目太難。改數字以前先跑 tools/team_sim.js。
+const RAIDS = [
+  { id: 'kraken', name: '章魚船長', icon: '🐙', diff: '普通', trait: 'sync', hp: 100, sync: 20, u: [1, 30], coin: 40, drop: 50, items: ['pet:kraken', 'hold:spyglass'] },
+  { id: 'treant', name: '千年樹精', icon: '🌳', diff: '困難', trait: 'grow', hp: 120, grow: 15, u: [1, 30], coin: 60, drop: 55, items: ['pet:treant', 'acc:leafcrown'] },
+  { id: 'gear', name: '齒輪巨人', icon: '⚙️', diff: '極難', trait: 'part', hp: 150, u: [1, 30], coin: 80, drop: 60, items: ['pet:gear', 'acc:goggles'] }
+];
+const TEAM_WAIT = '招募', TEAM_ON = '開打', TEAM_WON = '打倒', TEAM_LOST = '時間到', TEAM_OFF = '解散', TEAM_OLD = '沒湊滿';
+function raidOf_(x) { return RAIDS.filter(function (b) { return b.id === x || b.name === x; })[0]; }
+function teamB_(job) { const o = Object.assign({}, TEAM_RULE, TEAM_RULE.jobs[job], { job: job }); delete o.jobs; return o; }
+function teamEnd_(d, n) { let k = 0; for (;;) { if (weekday_(d) < 6 && ++k >= n) return d; d = shift_(d, 1); } }   // 從 d 起算第 n 個上課日
+function teamSeats_(t) { return TEAM_JOBS.map(function (j) { return t.slot[j]; }).filter(Boolean); }
+function teamJob_(t, seat) { return TEAM_JOBS.filter(function (j) { return t.slot[j] === seat; })[0] || ''; }
+function teamLive_(t) { return t.st === TEAM_WAIT || t.st === TEAM_ON; }
+function teamHit1_(t, seat) { return t.log.some(function (x) { return x.s === seat; }); }   // 這個人出過手沒
+function teamSheet_(make) {
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  let sh = ss.getSheetByName(TEAM_NAME);
+  if (!sh && make) { sh = ss.insertSheet(TEAM_NAME); sh.getRange(1, 1, 1, TEAM_HEAD.length).setValues([TEAM_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+  return sh;
+}
+function teamRows_() {
+  const sh = teamSheet_(), n = sh ? sh.getLastRow() - 1 : 0, today = fmt_(new Date(), 'yyyy-MM-dd');
+  if (n <= 0) return [];
+  const list = function (v) { return dstr_(v).split('、').map(function (x) { return parseInt(x, 10); }).filter(Boolean); };   // 每格寫「座號 名字」，老師看得懂，程式只讀座號
+  return sh.getRange(2, 1, n, TEAM_HEAD.length).getValues().map(function (r, i) {
+    const B = raidOf_(String(r[2])), id = parseInt(r[0], 10);
+    if (!B || !id) return null;
+    let rec = {};
+    try { rec = JSON.parse(String(r[14] || '{}')); } catch (e) {}
+    const t = { row: i + 2, id: id, at: dstr_(r[1]), B: B, st: String(r[3]), by: parseInt(r[4], 10) || 0, slot: {}, ask: list(r[8]), no: list(r[9]), open: !!r[10],
+      start: dstr_(r[11]).slice(0, 10), end: dstr_(r[12]).slice(0, 10), log: rec.log || [], weak: rec.weak || [], res: rec.res || {}, star: rec.star || 0, done: dstr_(r[15]), seen: list(r[16]) };
+    TEAM_JOBS.forEach(function (j, k) { t.slot[j] = parseInt(r[5 + k], 10) || 0; });
+    if (t.st === TEAM_WAIT && today > teamEnd_(t.at.slice(0, 10), TEAM_DAYS)) t.st = TEAM_OLD;
+    if (t.st === TEAM_ON && today > t.end) t.st = TEAM_LOST;
+    t.raid = raidState(B, t.log, t.st === TEAM_ON ? today : t.end);
+    return t;
+  }).filter(Boolean);
+}
+function teamSave_(t) {   // 呼叫的人要先拿到鎖
+  const sh = teamSheet_(true), ro = roster_();
+  const who = function (s) { return s ? "'" + s + ' ' + (ro[s] ? givenName(ro[s]) : '') : ''; }, list = function (a) { return a.length ? "'" + a.map(function (s) { return s + ' ' + (ro[s] ? givenName(ro[s]) : ''); }).join('、') : ''; };
+  t.raid = raidState(t.B, t.log, t.log.length ? t.log[t.log.length - 1].day : t.start);
+  const note = t.st === TEAM_WAIT ? '還差 ' + (3 - teamSeats_(t).length) + ' 個人' : t.st === TEAM_ON || t.st === TEAM_WON || t.st === TEAM_LOST ? '剩 ' + t.raid.left + '／' + t.raid.max + ' 滴｜' + TEAM_JOBS.map(function (j) {
+    let n = 0, d = 0;
+    t.log.forEach(function (x, i) { if (x.j === j) { n++; d += t.raid.hit[i]; } });
+    return TEAM_RULE.jobs[j].name + ' ' + n + ' 次 ' + d + ' 滴';
+  }).join('、') : '';
+  const row = [t.id, "'" + t.at, t.B.name, t.st, who(t.by), who(t.slot.front), who(t.slot.bow), who(t.slot.sage), list(t.ask), list(t.no), t.open ? 1 : '', t.start ? "'" + t.start : '', t.end ? "'" + t.end : '',
+    note, JSON.stringify({ log: t.log, weak: t.weak, res: t.res, star: t.star }), t.done ? "'" + t.done : '', list(t.seen)];
+  if (!t.row) t.row = sh.getLastRow() + 1;
+  if (t.row > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), 50);
+  sh.getRange(t.row, 1, 1, row.length).setValues([row]);
+}
+// 現在能不能出戰：'' 可以、full 人還沒到齊、mate 要等隊友打過、end 已經結束
+function teamTurn_(t, seat, today) {
+  if (t.st !== TEAM_ON) return t.st === TEAM_WAIT ? 'full' : 'end';
+  if (teamSeats_(t).length < 3) return 'full';
+  const z = t.log[t.log.length - 1];
+  return z && z.s === seat && z.day === today ? 'mate' : '';
+}
+function teamAv_() {   // {座號: 造型}：只畫頭像，不用算整張等級表
+  const sh = avSheet_(), m = {}, n = sh.getLastRow() - 1;
+  if (n > 0) sh.getRange(2, 1, n, 2).getValues().forEach(function (r) { try { m[parseInt(r[0], 10)] = JSON.parse(String(r[1] || '{}')); } catch (e) {} });
+  return m;
+}
+// 給網頁看的一團。血量讓網頁自己用 raidState 從 log 算，兩邊同一份規則
+function teamPub_(t, seat, av) {
+  const ro = roster_(), today = fmt_(new Date(), 'yyyy-MM-dd'), on = {};
+  const who = function (s, a) { const o = { seat: s, given: ro[s] ? givenName(ro[s]) : s + ' 號', cls: isStaff_(s) ? '老師' : classOf_(s) }; if (a) o.a = (av || {})[s] || null; return o; };
+  if (t.st === TEAM_ON) {
+    const ks = teamSeats_(t).map(function (s) { return 'tmOn|' + t.id + '|' + s; }), g = ks.length ? CacheService.getScriptCache().getAll(ks) : {};
+    ks.forEach(function (k) { if (g[k]) on[k.split('|')[2]] = 1; });
+  }
+  const slot = {};
+  TEAM_JOBS.forEach(function (j) { const s = t.slot[j]; slot[j] = s ? Object.assign(who(s, true), { on: !!on[s], hit: teamHit1_(t, s) }) : null; });
+  return { id: t.id, boss: t.B.id, st: t.st === TEAM_WAIT ? 'wait' : t.st === TEAM_ON ? 'on' : t.st === TEAM_WON ? 'won' : t.st === TEAM_LOST ? 'lost' : 'off', by: t.by, open: t.open, at: t.at.slice(0, 16), start: t.start, end: t.end, today: today,
+    slot: slot, me: teamJob_(t, seat), ask: t.ask.map(function (s) { return who(s); }), left: t.raid.left,
+    log: t.log.map(function (x) { return { s: x.s, j: x.j, d: x.d, day: x.day, t: x.t, x: x.x }; }), weak: t.weak.filter(function (w) { return w[1] !== seat; }).length,
+    turn: teamTurn_(t, seat, today), swap: t.st === TEAM_ON && today > t.start, star: t.star, res: t.res[seat] || null };
+}
+function teamInfo_(seat) {
+  const rows = teamRows_(), room = function (t) { return teamLive_(t) && teamSeats_(t).length < 3; };
+  const mine = rows.filter(function (t) { return teamLive_(t) && teamJob_(t, seat); })[0];
+  const inv = rows.filter(function (t) { return room(t) && t !== mine && t.ask.indexOf(seat) >= 0; });
+  const open = mine ? [] : rows.filter(function (t) { return room(t) && t.open && inv.indexOf(t) < 0 && (seat === TEST_SEAT || teamSeats_(t).indexOf(TEST_SEAT) < 0); }).slice(-6);
+  const fresh = rows.filter(function (t) { return (t.st === TEAM_WON || t.st === TEAM_LOST) && t.log.length && teamJob_(t, seat) && t.seen.indexOf(seat) < 0; }).slice(-3);
+  const av = mine || inv.length || open.length || fresh.length ? teamAv_() : {}, pub = function (t) { return teamPub_(t, seat, av); };
+  if (fresh.length) {   // 看過就不再跳
+    const sh = teamSheet_(), ro = roster_();
+    fresh.forEach(function (t) { sh.getRange(t.row, TEAM_HEAD.length).setValue("'" + t.seen.concat([seat]).map(function (s) { return s + ' ' + (ro[s] ? givenName(ro[s]) : ''); }).join('、')); });
+  }
+  const my = teamWins_(seat, bossRows_(), fmt_(new Date(), 'yyyy-MM-dd')), kills = {};
+  rows.forEach(function (t) { if (t.st === TEAM_WON) kills[t.B.id] = (kills[t.B.id] || 0) + 1; });
+  return { ok: true, v: 1, rule: TEAM_RULE, days: TEAM_DAYS, ask: TEAM_ASK, help: TEAM_HELP, pityN: TEAM_PITY,
+    bosses: RAIDS.map(function (b) { const w = my[b.id]; return Object.assign({ rule: 'raid' }, b, { items: b.items.map(function (k) { return { key: k, got: my.drops.indexOf(k) >= 0 }; }), beat: w.beat, best: w.best, week: w.week, dry: w.dry, kills: kills[b.id] || 0 }); }),
+    team: mine ? pub(mine) : null, inv: inv.map(pub), open: open.map(pub), fresh: fresh.map(pub) };
+}
+// 這個人每隻打倒幾次、這週領過獎勵沒、幾次沒掉寶了
+function teamWins_(seat, rows, today) {
+  const W = weekStart_(today), m = { drops: [] };
+  RAIDS.forEach(function (b) { m[b.id] = { beat: 0, best: 0, week: false, dry: 0 }; });
+  rows.forEach(function (r) {
+    if (r.seat !== seat) return;
+    if (r.drop && r.drop.indexOf(':') > 0) m.drops.push(r.drop);
+    if (!raidOf_(r.boss) || !r.win) return;
+    const w = m[r.boss];
+    w.beat++; w.best = Math.max(w.best, r.star);
+    if (r.help) return;
+    if (r.day >= W) w.week = true;
+    w.dry = r.drop ? 0 : w.dry + 1;
+  });
+  return m;
+}
+// 開團頁要的：誰最近有來、誰已經在別團
+function teamWho_() {
+  const away = {}, busy = {}, P = profilesSoft_();
+  Object.keys(P).forEach(function (s) { away[s] = P[s].away; });
+  teamRows_().forEach(function (t) { if (teamLive_(t)) teamSeats_(t).forEach(function (s) { busy[s] = 1; }); });
+  return { ok: true, away: away, busy: Object.keys(busy).map(Number) };
+}
+function team_(seat, b) {
+  const act = String(b.act || 'info');
+  if (act === 'info') return teamInfo_(seat);
+  if (act === 'who') return teamWho_();
+  if (act === 'go') return teamGo_(seat, b);
+  if (act === 'hit') return teamHit_(seat, b);
+  const lock = LockService.getScriptLock();
+  let err = '';
+  lock.waitLock(20000);
+  try { err = teamEdit_(seat, act, b); SpreadsheetApp.flush(); } finally { lock.releaseLock(); }
+  const info = teamInfo_(seat);
+  return err ? Object.assign(info, { ok: false, error: err }) : info;   // 出錯也把最新狀態帶回去，網頁馬上更新
+}
+// 開團、加入、婉拒、再邀人、開放加入、退出、換人。回傳錯誤訊息，空字串＝成功
+function teamEdit_(seat, act, b) {
+  const rows = teamRows_(), ro = roster_(), today = fmt_(new Date(), 'yyyy-MM-dd'), t = rows.filter(function (x) { return x.id === parseInt(b.id, 10); })[0];
+  const mine = rows.filter(function (x) { return teamLive_(x) && teamJob_(x, seat); })[0], job = String(b.job || '');
+  if (!ro[seat] && seat !== TEST_SEAT) return '找不到這個座號';
+  const invite = function (T) {   // 把 b.to 加進邀請名單
+    const to = (Array.isArray(b.to) ? b.to : []).map(function (x) { return parseInt(x, 10); }).filter(function (s, i, a) { return ro[s] && s !== seat && s !== TEST_SEAT && a.indexOf(s) === i && teamSeats_(T).indexOf(s) < 0 && T.ask.indexOf(s) < 0; });
+    const can = to.filter(function (s) { return T.no.indexOf(s) < 0 && !rows.some(function (x) { return teamLive_(x) && teamJob_(x, s); }); });
+    if (to.length && !can.length) return (to.length > 1 ? '他們' : givenName(ro[to[0]]) + ' ') + '這次沒辦法加入，換個人邀吧';
+    if (T.ask.length + can.length > TEAM_ASK) return '一次最多等 ' + TEAM_ASK + ' 個人回覆';
+    T.ask = T.ask.concat(can);
+    return '';
+  };
+  if (act === 'new') {
+    const B = raidOf_(String(b.boss || ''));
+    if (!B || TEAM_JOBS.indexOf(job) < 0) return '請選 BOSS 和位置';
+    if (mine) return '你已經在一團裡了';
+    if (rows.filter(function (x) { return x.by === seat && x.at.slice(0, 10) === today; }).length >= TEAM_NEW) return '今天開太多團了，明天再來！';
+    const T = { id: rows.reduce(function (a, x) { return Math.max(a, x.id); }, 0) + 1, at: fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), B: B, st: TEAM_WAIT, by: seat, slot: { front: 0, bow: 0, sage: 0 }, ask: [], no: [], open: false, start: '', end: '', log: [], weak: [], res: {}, star: 0, done: '', seen: [] };
+    T.slot[job] = seat;
+    const e = invite(T); if (e) return e;
+    T.open = !T.ask.length || !!b.open;   // 沒有指定邀誰，就開放給大家加入
+    teamSave_(T);
+    return '';
+  }
+  if (!t || !teamLive_(t)) return '這一團已經結束了';
+  const my = teamJob_(t, seat), room = teamSeats_(t).length < 3;
+  if (act === 'join') {
+    if (my) return '你已經在這一團了';
+    if (mine) return '你已經在一團裡了，先退出才能加入別團';
+    if (!room) return '這一團剛剛滿了，下次早點來！';
+    if (t.ask.indexOf(seat) < 0 && !t.open) return '這一團只收團長邀請的人';
+    if (TEAM_JOBS.indexOf(job) < 0 || t.slot[job]) return '這個位置剛剛被選走了，換一個吧';
+    t.slot[job] = seat; t.ask = t.ask.filter(function (s) { return s !== seat; });
+    if (teamSeats_(t).length === 3) {
+      t.ask = [];
+      if (t.st === TEAM_WAIT) { t.st = TEAM_ON; t.start = today; t.end = teamEnd_(today, TEAM_DAYS); }
+      else { const e = teamEnd_(today, 2); if (e > t.end) t.end = e; }   // 中途換人：新隊友至少有兩個上課日
+    }
+  } else if (act === 'no') {
+    if (t.ask.indexOf(seat) < 0) return '';
+    t.ask = t.ask.filter(function (s) { return s !== seat; }); t.no.push(seat);
+  } else if (!my) return '你不在這一團裡';
+  else if (act === 'invite') {
+    if (!room) return '已經滿三個人了';
+    if (!(Array.isArray(b.to) && b.to.length)) return '請選要邀請的同學';
+    const e = invite(t); if (e) return e;
+  } else if (act === 'open') t.open = true;
+  else if (act === 'leave') {
+    if (teamHit1_(t, seat)) return '你已經出過手了，不能半路離隊';
+    t.slot[my] = 0;
+    const rest = teamSeats_(t);
+    if (!rest.length) t.st = TEAM_OFF; else if (t.by === seat) t.by = rest[0];
+  } else if (act === 'kick') {
+    const who = parseInt(b.who, 10), wj = teamJob_(t, who);
+    if (!wj || who === seat) return '找不到這位隊友';
+    if (teamHit1_(t, who)) return '他已經出過手了，不能換人';
+    if (t.st === TEAM_WAIT ? t.by !== seat : !teamHit1_(t, seat)) return t.st === TEAM_WAIT ? '只有團長可以換人' : '自己先出過手，才能換掉隊友';
+    if (t.st === TEAM_ON && today <= t.start) return '今天才開打，明天他還沒出手再換人吧';
+    t.slot[wj] = 0; if (t.by === who) t.by = seat;
+  } else return '不知道要做什麼';
+  teamSave_(t);
+  return '';
+}
+// 準備出戰：拿最新的血量，和這次會遇到的破綻（先幫他留著，別的隊友同時出戰不會拿到同一題）
+function teamGo_(seat, b) {
+  const C = CacheService.getScriptCache(), t = teamRows_().filter(function (x) { return x.id === parseInt(b.id, 10); })[0], today = fmt_(new Date(), 'yyyy-MM-dd');
+  const why = !t || !teamJob_(t, seat) ? '找不到這一團' : { end: '這一團已經結束了', full: '三個人到齊才能出戰', mate: '換隊友上場，等他打過就又輪到你' }[teamTurn_(t, seat, today)] || '';
+  if (why) return Object.assign(teamInfo_(seat), { ok: false, error: why });
+  const mates = teamSeats_(t).filter(function (s) { return s !== seat; }).map(function (s) { return 'tmWk|' + t.id + '|' + s; }), kept = C.getAll(mates), used = {};
+  mates.forEach(function (k) { (kept[k] || '').split(',').forEach(function (q) { used[q] = 1; }); });
+  const weak = t.weak.filter(function (w) { return w[1] !== seat && !used[w[0]]; }).slice(0, TEAM_RULE.weakMax).map(function (w) { return w[0]; });
+  C.put('tmWk|' + t.id + '|' + seat, weak.join(','), 1800);
+  C.put('tmOn|' + t.id + '|' + seat, '1', 240);
+  return { ok: true, team: teamPub_(t, seat, teamAv_()), weak: weak };
+}
+// 打完一次：照順序重算一次傷害，記進團戰紀錄；打倒了就發獎勵
+function teamHit_(seat, b) {
+  const log = (Array.isArray(b.log) ? b.log : []).slice(0, 60), rid = String(b.rid || '').slice(0, 24), id = function (a) { return parseInt(a[0], 10); };
+  if (!log.length || !rid) return { ok: false, error: '沒有作答資料' };
+  let key = loadKey_();
+  if (log.some(function (a) { return !key[id(a)]; })) key = loadKey_(true);
+  const lock = LockService.getScriptLock(), C = CacheService.getScriptCache();
+  let hit = null;
+  lock.waitLock(20000);
+  try {
+    const now = new Date(), today = fmt_(now, 'yyyy-MM-dd'), t = teamRows_().filter(function (x) { return x.id === parseInt(b.id, 10); })[0], job = t && teamJob_(t, seat);
+    if (!job) return { ok: false, error: '找不到這一團', gone: 1 };
+    const raw = Math.max(1, parseInt(b.secs, 10) || 0), from = fmt_(new Date(now.getTime() - Math.min(raw, 1800) * 1000), 'yyyy-MM-dd');
+    let k = t.log.map(function (x) { return x.id; }).indexOf(rid);
+    if (k < 0) {
+      if (t.st === TEAM_LOST && from <= t.end) t.st = TEAM_ON;   // 最後一天半夜打到一半：開始的時候還沒過期就算數
+      const day = today > t.end ? t.end : today;
+      if (t.st === TEAM_WON) hit = { late: 1, d: 0 };            // 打到一半，隊友先把牠打倒了
+      else if (t.st !== TEAM_ON) return Object.assign(teamInfo_(seat), { ok: false, error: t.st === TEAM_WAIT ? '三個人到齊才能出戰' : '時間到了，這次來不及算進去', gone: 1 });
+      else if (teamTurn_(t, seat, day)) return Object.assign(teamInfo_(seat), { ok: false, error: '還沒輪到你，等隊友打過再來', gone: 1 });
+      else {
+        const B = teamB_(job), S = bossNew(B), weak = {}, done = {}, miss = [], got = [];
+        let ms = 0;
+        (C.get('tmWk|' + t.id + '|' + seat) || '').split(',').forEach(function (q) { if (q) weak[q] = 1; });
+        t.weak.forEach(function (w) { if (w[1] !== seat) weak[w[0]] = 1; });
+        for (let i = 0; i < log.length && !S.over; i++) {
+          const q = id(log[i]), e = key[q], u = e && parseInt(String(e[2] || '').replace(/^U/, ''), 10), m = Math.max(0, Math.min(600000, parseInt(log[i][2], 10) || 0)), x = parseInt(log[i][3], 10) && weak[q] ? 1 : 0;
+          if (!e || q < 50000 || q >= 60000 || (!x && !(u >= t.B.u[0] && u <= t.B.u[1]))) return { ok: false, error: '題目不在範圍內' };
+          if (done[q]) return { ok: false, error: '題目重複' };
+          done[q] = 1; ms += m;
+          const ok = e[0] === parseInt(log[i][1], 10);
+          bossStep(B, S, { ok: ok, ms: m, q: q, w: String(e[1]), x: x });
+          if (!ok) miss.push(q); else if (x) got.push(q);
+        }
+        if (raw < S.right * 1.5 || ms > raw * 1000 + 5000) return { ok: false, error: '作答時間不合理' };
+        t.log.push({ s: seat, j: job, d: B.hp - S.hp, day: day, t: fmt_(now, 'yyyy-MM-dd HH:mm').slice(5), r: S.right, w: S.wrong, x: got.length, sec: Math.min(raw, 3600), id: rid });
+        t.weak = t.weak.filter(function (w) { return !done[w[0]]; }).concat(miss.map(function (q) { return [q, seat]; })).slice(-12);   // 遇過的破綻就拿掉，自己答錯的留給隊友
+        t.raid = raidState(t.B, t.log, day);
+        if (t.raid.over) teamWin_(t, seat, day, now);
+        teamSave_(t);
+        if (t.raid.over) bump_();
+        k = t.log.length - 1;
+      }
+    }
+    if (!hit) hit = { d: t.raid.hit[k] || 0, raw: t.log[k].d, extra: t.raid.extra[k] || 0, x: t.log[k].x, r: t.log[k].r, w: t.log[k].w, k: k };
+    if (t.st === TEAM_WON) { hit.won = teamPub_(t, seat, teamAv_()); if (t.seen.indexOf(seat) < 0) { t.seen.push(seat); teamSave_(t); } }   // 當場看到結果，下次登入不用再跳
+    C.removeAll(['tmWk|' + t.id + '|' + seat, 'tmOn|' + t.id + '|' + seat]);
+    SpreadsheetApp.flush();
+  } finally { lock.releaseLock(); }
+  return Object.assign(teamInfo_(seat), { hit: hit });
+}
+// 打倒了：每個人各自算獎勵。這週第一次打倒這隻才有完整的代幣和掉寶；領過的人來幫忙，也有一點代幣
+function teamWin_(t, seat, day, now) {
+  const rows = bossRows_(), ro = roster_(), sh = bossSheet_(), seats = teamSeats_(t);
+  t.st = TEAM_WON; t.done = fmt_(now, 'yyyy-MM-dd HH:mm:ss'); t.ask = [];
+  t.star = day === t.start ? 3 : raidDays(t.start, day) <= 1 ? 2 : 1;   // 當天打倒三星、隔一個上課日兩星
+  seats.forEach(function (s) {
+    const m = teamWins_(s, rows, day), w = m[t.B.id], left = t.B.items.filter(function (k) { return m.drops.indexOf(k) < 0; });
+    let coin = w.week ? TEAM_HELP : t.B.coin, drop = '', bonus = 0, r = 0, x = 0, sec = 0;
+    if (!w.week) {
+      if (left.length && (Math.random() * 100 < t.B.drop || w.dry + 1 >= TEAM_PITY)) drop = left[Math.floor(Math.random() * left.length)];
+      else if (!left.length) { bonus = Math.round(coin / 2); coin += bonus; }
+    }
+    t.log.forEach(function (y) { if (y.s === s) { r += y.r; x += y.w; sec += y.sec || 0; } });
+    sh.appendRow([now, s, t.B.id, 'win', r, x, sec, drop, coin, t.star, '三人團 #' + t.id + (w.week ? '（來幫忙）' : '')]);
+    t.res[s] = { coin: coin, drop: drop, bonus: bonus, help: w.week ? 1 : 0 };
+  });
+  if (seats.indexOf(TEST_SEAT) >= 0) return;
+  try {
+    const mates = seats.filter(function (s) { return s !== seat; });
+    newsAdd_(seat, 'team', String(t.id), '和' + mates.map(function (s) { return givenName(ro[s]); }).join('、') + '組隊打倒了' + t.B.icon + t.B.name + (t.star === 3 ? '，只花了一天！' : '！'), 'raid:' + t.B.id + ':' + mates.join(','));
+    seats.forEach(function (s) { const k = t.res[s].drop; if (k) newsAdd_(s, 'drop', k + '@' + now.getTime(), '打倒' + t.B.icon + t.B.name + '，掉落稀有' + (k.indexOf('pet:') === 0 ? '寵物' : '寶物') + '「' + (avItemName_(k) || k) + '」！', k); });
+  } catch (e) {}
+}
+
+
 // ===================== 全校動態（光榮榜） =====================
 // 稀有寶物、BOSS 掉寶、金／鑽石徽章、每 5 級升級 → 寫進「動態」表，大家首頁都看得到，還能按 👏 恭喜
 // 第一次幫某個人檢查時，把他「以前就有的」成就先記成隱藏（不廣播舊的），之後新拿到的才廣播
@@ -2548,7 +2916,7 @@ function newsCheck_(seat) {
   for (let L = 5; L <= (p.lv || 0); L += 5) want.push(['lv', String(L), '升到 Lv.' + L + '！', '']);
   const mine = newsRows_().filter(function (r) { return r.seat === seat; }), have = {};
   mine.forEach(function (r) { have[r.type + '|' + r.key] = 1; });
-  const seed = !mine.some(function (r) { return r.type !== 'drop' && r.type !== 'boss' && r.type !== 'beast'; });   // 第一次檢查：舊成就不廣播
+  const seed = !mine.some(function (r) { return r.type !== 'drop' && r.type !== 'boss' && r.type !== 'beast' && r.type !== 'team'; });   // 第一次檢查：舊成就不廣播
   let lvTop = 0;
   want.forEach(function (w) { if (w[0] === 'lv' && !have['lv|' + w[1]]) lvTop = Math.max(lvTop, +w[1]); });
   want.forEach(function (w) {
@@ -2565,8 +2933,10 @@ function news_(seat, check) {
   }
   const since = Date.now() - NEWS_DAYS * 864e5, ro = roster_(), av = avMap_();
   const list = newsRows_().filter(function (r) { return !r.hidden && r.t >= since && ro[r.seat]; }).slice(-30).reverse().map(function (r) {
+    const raid = r.type === 'team' && r.pic.indexOf('raid:') === 0 ? r.pic.split(':') : null;   // raid:BOSS:隊友座號
     return { id: r.id, at: Utilities.formatDate(new Date(r.t), 'Asia/Taipei', 'MM/dd HH:mm'), t: r.t, seat: r.seat, given: givenName(ro[r.seat]),
-      cls: isStaff_(r.seat) ? '老師' : classOf_(r.seat), type: r.type, text: r.text, pic: r.pic, a: (av[r.seat] || {}).a || null,
+      cls: isStaff_(r.seat) ? '老師' : classOf_(r.seat), type: r.type, text: r.text, pic: raid ? raid[0] + ':' + raid[1] : r.pic, a: (av[r.seat] || {}).a || null,
+      mates: raid ? raid[2].split(',').map(function (s) { return (av[s] || {}).a || null; }) : undefined,
       claps: r.claps.length, iClap: r.claps.indexOf(seat) >= 0 };
   });
   return { ok: true, news: list };

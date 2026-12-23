@@ -372,8 +372,13 @@ if not _rules(_gs) or _rules(_gs) != _rules(_web): errs.append('BOSS 規則：do
 _items = {c['key'] + ':' + i['id']: i for c in json.loads(_read('docs', 'avatar-items.json'))['cats'] for i in c['items']}
 _boss = _re.findall(r"\{ id: '(\w+)', name: '([^']+)'.*?items: \[([^\]]*)\]", _gs[_gs.find('const BOSSES = ['):_gs.find('// BOSS-RULES-START')], _re.S)
 if len(_boss) < 5: errs.append('BOSS：讀不到 BOSSES 設定')
+_ra = _gs.find('const RAIDS = [')
+_raid = _re.findall(r"\{ id: '(\w+)', name: '([^']+)'.*?items: \[([^\]]*)\]", _gs[_ra:_gs.find('];', _ra)], _re.S) if _ra >= 0 else []   # 三人團的 BOSS 也一起看
+if len(_raid) < 3: errs.append('三人團：讀不到 RAIDS 設定')
+for _id, _hp in _re.findall(r"\{ id: '(\w+)'[^}]*?trait: 'part', hp: (\d+)", _gs[_ra:_gs.find('];', _ra)]):
+    if int(_hp) % 3: errs.append('三人團 %s：血量 %s 不能平分成三個零件' % (_id, _hp))
 _bsx, _bos = _web[_web.find('const BSX = {'):_web.find('const HEAD3')], _art[_art.find('const BOS = (function'):_art.find('AV.boss =')]
-for _id, _nm, _it in _boss:
+for _id, _nm, _it in _boss + _raid:
     if not _re.search(r'^  %s: \{c:' % _id, _bsx, _re.M): errs.append('BOSS %s：網頁的 BSX 沒有台詞和配色' % _nm)
     if not _re.search(r'^      %s\(o\) \{' % _id, _bos, _re.M): errs.append('BOSS %s：avatar.js 沒有圖' % _nm)
     for _k in _re.findall(r"'([^']+)'", _it):
@@ -382,7 +387,7 @@ for _id, _nm, _it in _boss:
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from split_bank import stamp as _stamp
 if 'src="avatar.js?v=%s"' % _stamp() not in _web: errs.append('avatar.js 或 avatar-items.json 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
-print('BOSS %d 隻，規則兩邊一致' % len(_boss) if _rules(_gs) == _rules(_web) else 'BOSS 規則不一致')
+print('BOSS %d 隻＋三人團 %d 隻，規則兩邊一致' % (len(_boss), len(_raid)) if _rules(_gs) == _rules(_web) else 'BOSS 規則不一致')
 
 print(f'句子題 {len(bank)} 題；克漏字 {sum(units.values())} 篇（{len(units)} 回）')
 print('題號號段：' + '／'.join('%s %d 筆' % (k, len(v)) for k, v in spaces.items()))
