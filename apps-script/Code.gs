@@ -3570,7 +3570,10 @@ function beasts_() {
 }
 // 把過完的日子寫進日記。登入、餵食、出擊的時候順便做，一天只有第一個人會真的寫到
 function beastSettle_() {
-  if (!beasts_().pend.length) return;
+  // 今天結算過就不用再看。少了這一步，每個人登入、三人團每次更新戰況，都要重讀整張成績表（「押自己」沒做到的要算成飼料）
+  const cache = CacheService.getScriptCache(), done = 'bstDone|' + fmt_(new Date(), 'yyyy-MM-dd');
+  if (cache.get(done)) return;
+  if (!beasts_().pend.length) { cache.put(done, '1', 21600); return; }
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(8000)) return;   // 有人正在存就下次再寫，畫面上的狀態本來就算好了
   try {
@@ -3584,6 +3587,7 @@ function beastSettle_() {
       try { newsAdd_(0, 'beast', 'dead-' + x.c + '-' + t.gen, '餓死了……牠撐了 ' + t.days + ' 個上課日，養到「' + BEAST_FORM[x.st] + '」。' + x.c + ' 班要從蛋重新養起。', 'tomb:' + x.c + ':' + t.gen); } catch (e) {}
     });
     SpreadsheetApp.flush();
+    cache.put(done, '1', 21600);
     bump_();
   } finally { lock.releaseLock(); }
 }
