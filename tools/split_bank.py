@@ -5,13 +5,22 @@
 題目本體（bank，約 5 MB）可以等背景載完再開放「開始測驗」。
 兩個檔案帶同一個 v（bank 的 sha1 前 12 碼），對不起來時網頁會退回整包 bank.json。
 
-每次有腳本改過 docs/bank.json 之後都要再跑一次這支。
+每次有腳本改過 docs/bank.json 之後都要再跑一次這支。改過 avatar.js 或 avatar-items.json 也要（見 stamp）。
 """
-import hashlib, json, os
+import hashlib, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'docs')
 META_KEYS = ['labels', 'themes', 'words', 'days', 'gl', 'more']
+
+
+def stamp():
+    """index.html 載入 avatar.js 時帶內容指紋（?v=…），改過圖就換一個網址。
+    不帶的話，剛推上線的 10 分鐘內瀏覽器會拿到新網頁＋舊圖，新功能一按就壞（2026-12-23 在線上看到的）。"""
+    h = hashlib.sha1()
+    for f in ('avatar.js', 'avatar-items.json'):
+        h.update(open(os.path.join(DOCS, f), 'rb').read())
+    return h.hexdigest()[:8]
 
 
 def main():
@@ -60,6 +69,13 @@ def main():
     print(f'land.json {os.path.getsize(lp) / 1024:.0f} KB')
     if extra:
         print('meta 另外帶了這些欄位：', extra)
+    hp = os.path.join(DOCS, 'index.html')
+    h = open(hp, encoding='utf-8').read()
+    h2, n = re.subn(r'<script src="avatar\.js(\?v=\w+)?"></script>', f'<script src="avatar.js?v={stamp()}"></script>', h)
+    assert n == 1, 'index.html 裡找不到載入 avatar.js 的那一行'
+    if h2 != h:
+        open(hp, 'w', encoding='utf-8').write(h2)
+        print('index.html：avatar.js 的版本換成', stamp())
 
 
 if __name__ == '__main__':

@@ -378,6 +378,10 @@ for _id, _nm, _it in _boss:
     if not _re.search(r'^      %s\(o\) \{' % _id, _bos, _re.M): errs.append('BOSS %s：avatar.js 沒有圖' % _nm)
     for _k in _re.findall(r"'([^']+)'", _it):
         if _items.get(_k, {}).get('b') != _id: errs.append('BOSS %s：掉落物 %s 不在 avatar-items.json，或 b 不是 %s' % (_nm, _k, _id))
+# 圖和網頁要一起換：index.html 用 avatar.js?v=指紋 載入，改了圖卻沒換指紋，學生的瀏覽器會拿舊圖配新網頁
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from split_bank import stamp as _stamp
+if 'src="avatar.js?v=%s"' % _stamp() not in _web: errs.append('avatar.js 或 avatar-items.json 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 print('BOSS %d 隻，規則兩邊一致' % len(_boss) if _rules(_gs) == _rules(_web) else 'BOSS 規則不一致')
 
 print(f'句子題 {len(bank)} 題；克漏字 {sum(units.values())} 篇（{len(units)} 回）')

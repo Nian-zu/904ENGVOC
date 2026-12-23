@@ -858,7 +858,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
   </details>
 </section>
 </div></main>
-<script src="avatar.js"></script>
+<script src="avatar.js?v=47b9c128"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -3001,7 +3001,7 @@ function bossShow(s){
   if (R.rule !== 'clock') $('bossBar').style.setProperty('--ice', 0);
   G.t0 = G.tv = Date.now(); G.limit = sec * 1000;
   drawArena(s);
-  if (sec) { G.timer = setInterval(bossTick, 100); bossTick(); }
+  if (sec) { G.timer = setInterval(() => session && session.bs === G ? bossTick() : clearInterval(G.timer), 100); bossTick(); }   // 只算自己這一場的，換一場就停
   // 上一題的詳解把畫面往下推了：回到牠身上。蛀書怪同一篇文章裡不動，不然會找不到讀到哪
   const y = $('quiz').getBoundingClientRect().top;
   if ((R.rule !== 'page' || Q.n % 5 === 0) && (y < -4 || y > 40)) $('quiz').scrollIntoView({block: 'start'});

@@ -3,9 +3,11 @@
    cfg = {skin, hair, hc, eyes, mouth, top, tc, acc, pet, bg}（缺的部位用預設） */
 (function () {
   const AV = {items: null, map: {}};
+  // index.html 用 avatar.js?v=… 載入這支；清單跟著用同一個 v，才不會新圖配到瀏覽器裡的舊清單
+  const VER = (typeof document !== 'undefined' && document.currentScript && document.currentScript.src.split('?')[1]) || '';
   AV.load = function (base) {
     if (AV._p) return AV._p;
-    AV._p = fetch((base || '') + 'avatar-items.json').then(r => r.json()).then(j => {
+    AV._p = fetch((base || '') + 'avatar-items.json' + (VER && '?' + VER)).then(r => r.json()).then(j => {
       AV.items = j;
       j.cats.forEach(c => { AV.map[c.key] = {}; c.items.forEach(it => { AV.map[c.key][it.id] = it; }); });
       return j;
