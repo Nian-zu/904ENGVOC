@@ -4044,6 +4044,7 @@ $('duClose').onclick = () => $('duelModal').classList.add('hidden');
 // ===================== 送禮物 =====================
 let GF = {kind: 'coin', amount: 10, item: '', names: null, sure: false};
 const isStaffSeat = s => +s >= 31 && +s < 100;
+const SRV_ERR = /^(Exception|Error|TypeError|ScriptError)\b/;   // 伺服器程式自己出錯，不是有意拒絕
 async function postJ(body){
   // 以前是直接 return r.json()，完全沒有錯誤處理。Apps Script 逾時或配額用盡時會回
   // HTML 錯誤頁、網路斷線則整個 reject，而 13 個呼叫端全都是
@@ -4073,8 +4074,11 @@ async function postJ(body){
   try {
     const j = JSON.parse(text);
     if (!j || typeof j !== 'object') { note('回傳不是物件：' + text.slice(0, 200)); return {ok: false, error: '伺服器回傳的資料不完整，請再試一次'}; }
-    // Google 偶爾會說「沒有權限存取文件」，過一下就好。可能已經寫進去了才失敗，所以請學生先看有沒有成功，不要自動重送
-    if (!j.ok && /^(Exception|Error|TypeError|ScriptError)\b/.test(String(j.error || ''))) { note('伺服器錯誤：' + String(j.error).slice(0, 200)); j.error = 'Google 剛剛忙不過來。請重新整理，看看有沒有成功，沒有的話再按一次'; }
+    // 「沒有權限」多半是試算表整份寫不進去（擁有者的 Google 空間滿了），重試沒有用，要請老師處理。不自動重送，免得重複扣款
+    if (!j.ok && SRV_ERR.test(String(j.error || ''))) {
+      note('伺服器錯誤：' + String(j.error).slice(0, 200));
+      j.error = /權限|permission/i.test(j.error) ? '紀錄現在寫不進去，請先跟老師說。老師修好之前，不要再花代幣或打 BOSS' : '伺服器剛剛出錯了。請重新整理，看看有沒有成功，沒有的話再按一次';
+    }
     return j;
   } catch (e) {
     note('不是 JSON：' + text.slice(0, 200));
@@ -4501,7 +4505,8 @@ async function qFlush(){
       // 伺服器有回應就從佇列拿掉，不管收或不收。拒收（憑證過期／已經交過）是永久的，
       // 再送一百次也一樣，留著只會每次開網頁都重送一輪、「擋下紀錄」愈積愈多，
       // 學生那邊也會一直看到上傳失敗。只有連不上（catch）才值得留下來下次再試。
-      if (j.ok || /交過/.test(j.error || '')) done++; else refused++;
+      // 例外：伺服器自己出錯（Exception…）不是拒收。2026-12-24 試算表整份寫不進去，補送失敗的成績被當成拒收刪掉了，所以要留著
+      if (j.ok || /交過/.test(j.error || '')) done++; else if (SRV_ERR.test(j.error || '')) keep.push(it); else refused++;
     } catch (e) { keep.push(it); }
   }
   qSave(keep);
