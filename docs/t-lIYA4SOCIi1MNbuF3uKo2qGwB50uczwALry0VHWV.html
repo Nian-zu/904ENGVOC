@@ -139,6 +139,31 @@ details.t-def ul{font-size:var(--t-small);color:var(--color-fg-muted);line-heigh
   <p class="tk-rule" style="margin-top:0">綠色＝當天過關（顯示過關日期）、黃色＝之後補做過關、紅色＝有做但還沒過關（顯示最高答對率）、橘色＝當天做了但範圍或題數不對、空白＝還沒做。</p>
   <div class="scroll" id="tkHist"></div>
 </section>
+<section class="tk" id="topSec">
+  <div class="tk-head"><h2>🏆 每週前三名</h2></div>
+  <p class="tk-rule">勾選要的週次，按「產生名單」。單字書不含克漏字、寂天和課本；同名次會並列，所以可能超過三個人。規則和學生看到的排行榜一樣，老師帳號不列入。</p>
+  <div class="tw-weeks" id="twWeeks" role="group" aria-label="選擇週次"></div>
+  <div class="tw-bar">
+    <button type="button" id="twLast">只勾上一週</button><button type="button" id="twAll">全選</button><button type="button" id="twNone">全不選</button>
+    <select id="twCls" aria-label="班級"><option value="904">904</option><option value="915">915</option><option value="916">916</option><option value="">三班一起排</option></select>
+    <select id="twSort" aria-label="排名方式"><option value="right">依答對題數</option><option value="rate">依答對率（至少作答 30 題）</option></select>
+    <button type="button" id="twGo" class="go">產生名單</button><button type="button" id="twCopy" class="hidden">複製文字</button>
+    <span class="mut" id="twNote" aria-live="polite"></span>
+  </div>
+  <div id="twBody"></div>
+</section>
+<style>
+.tw-weeks,.tw-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.tw-weeks label{display:flex;gap:7px;align-items:center;border:1px solid var(--color-border-line);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:15px}
+.tw-weeks label:has(input:checked){background:#e7f6ec;border-color:#2a7d63}
+.tw-weeks input{width:18px;height:18px;accent-color:#2a7d63}
+.tw-bar button{font:inherit;font-size:15px;padding:7px 12px;border-radius:8px;border:1px solid var(--color-border-line);background:#fff;cursor:pointer}
+.tw-bar button.go{background:#2a7d63;border-color:#2a7d63;color:#fff;font-weight:700}
+.tw-bar button:disabled{opacity:.5}
+.tw-week{margin-bottom:16px}.tw-week>h3{margin:0 0 8px;font-size:1.1rem}
+.tw-week ol{list-style:none;margin:0;padding:0}.tw-week li{display:flex;gap:8px;padding:5px 0;align-items:baseline}
+.tw-week li b{min-width:0}.tw-week li span{margin-left:auto;color:var(--color-fg-muted);font-size:14px;white-space:nowrap}
+</style>
 <section class="tk" id="anomSec">
   <div class="tk-head"><h2>⚠️ 可疑作答</h2><span class="mut" id="anomRange"></span></div>
   <p class="tk-rule">系統每天自動檢查：非真人的點選（程式自動作答）、盲測題（答案不在網頁裡，讀答案作弊的程式答不出來）、每題秒數太平均、被擋下的假交卷、同一份結果重複送出、短時間連續交卷、每題作答快到不像在讀題、每日小考一直重開、答對率突然暴增、亂猜。按「標成無效」會把那一段寫進「無效紀錄」分頁，排行榜自動扣掉；按「沒問題」就不再顯示。</p>
@@ -896,6 +921,58 @@ function wqRows(items, onlyOpen){
   dash._load(k.value);
   loadTasks(k.value);
   loadAnom();
+})();
+</script>
+<script>
+// 每週前三名：直接用學生排行榜那支（?action=board&period=w週一日期），所以名次一定和學生看到的一樣
+(() => {
+  const $ = id => document.getElementById(id), esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const md = d => (+d.slice(5, 7)) + '/' + (+d.slice(8, 10)), KIND = [['all', '📗 單字書'], ['jt', '📘 寂天']], MEDAL = ['🥇', '🥈', '🥉'];
+  const today = T904.today(), W = [['2026-11-14', '2026-11-22']];   // 第 1 週 9 天，之後每週一到週日（和 Code.gs 的 FIRST_WEEK 一樣）
+  for (let a = '2026-11-23'; a <= today; a = T904.addDays(a, 7)) W.push([a, T904.addDays(a, 6)]);
+  const nameW = i => `第 ${i + 1} 週（${md(W[i][0])}～${md(W[i][1])}${W[i][1] >= today ? '，進行中' : ''}）`, memo = {};
+  $('twWeeks').innerHTML = W.map((w, i) => `<label><input type="checkbox" value="${i}">${nameW(i)}</label>`).reverse().join('');
+  const boxes = [...$('twWeeks').querySelectorAll('input')], last = W.length - (W[W.length - 1][1] >= today ? 2 : 1);
+  const pick = f => boxes.forEach(b => { b.checked = f(+b.value); });
+  pick(i => i === last);
+  $('twLast').onclick = () => pick(i => i === last); $('twAll').onclick = () => pick(() => true); $('twNone').onclick = () => pick(() => false);
+  const isStaff = s => s >= 31 && s <= 99;
+  async function board(w, type, cls){
+    const k = [w, type, cls].join('|'); if (memo[k]) return memo[k];
+    for (let n = 0; ; n++) {
+      try {
+        const j = await fetch(SHEET_URL + '?action=board&period=w' + w + '&type=' + type + (cls ? '&cls=' + cls : '')).then(r => r.json());
+        if (!j.ok || j.period !== 'w' + w || !j.boards) throw new Error(j.error || '讀取失敗');
+        if (j.to < today) memo[k] = j;   // 已經結束的週才記住
+        return j;
+      } catch (e) { if (n) throw e; }
+    }
+  }
+  function top3(list, sort){   // 拿掉老師帳號之後重新排名次，同分並列
+    const L = list.filter(x => !isStaff(x.seat)), out = []; let rank = 0, prev = null;
+    L.forEach((x, i) => { if (x[sort] !== prev) { rank = i + 1; prev = x[sort]; } if (rank <= 3) out.push(Object.assign({}, x, {rank})); });
+    return out;
+  }
+  const who = (x, cls) => (cls ? '' : (x.seat > 99 ? Math.floor(x.seat / 100) : 904) + ' ') + (x.seat % 100) + ' 號 ' + x.given;
+  const val = (x, sort) => sort === 'rate' ? `答對率 ${x.rate}%（作答 ${x.fAns} 題）` : `答對 ${x.right} 題`;
+  let text = '';
+  $('twGo').onclick = async () => {
+    const S = boxes.filter(b => b.checked).map(b => +b.value).sort((a, b) => a - b), cls = $('twCls').value, sort = $('twSort').value, note = $('twNote');
+    if (!S.length) { note.textContent = '請先勾選至少一週'; return; }
+    const jobs = S.flatMap(i => KIND.map(k => ({i, k}))); let done = 0, next = 0, bad = 0;
+    $('twGo').disabled = true; $('twCopy').classList.add('hidden'); $('twBody').innerHTML = ''; note.textContent = `讀取中 0／${jobs.length}`;
+    const work = async () => { while (next < jobs.length) { const q = jobs[next++]; try { q.L = top3((await board(W[q.i][0], q.k[0], cls)).boards[sort] || [], sort); } catch (e) { bad++; } note.textContent = `讀取中 ${++done}／${jobs.length}`; } };
+    await Promise.all([work(), work(), work()]);
+    const head = (cls ? cls + ' 班' : '三班一起排') + '・' + (sort === 'rate' ? '依答對率' : '依答對題數');
+    $('twBody').innerHTML = S.map(i => `<div class="tw-week"><h3>${nameW(i)}</h3><div class="tk-cols">${jobs.filter(q => q.i === i).map(q => `<div class="tk-list"><h3>${q.k[1]}</h3>${!q.L ? '<div class="empty">⚠ 沒有讀到，請再按一次「產生名單」</div>' : q.L.length ? '<ol>' + q.L.map(x => `<li>${MEDAL[x.rank - 1]} <b>${esc(who(x, cls))}</b><span>${val(x, sort)}</span></li>`).join('') + '</ol>' : '<div class="empty">這週沒有人上榜</div>'}</div>`).join('')}</div></div>`).join('');
+    text = `每週前三名（${head}）\n\n` + S.map(i => nameW(i) + '\n' + jobs.filter(q => q.i === i).map(q => q.k[1] + '\n' + (!q.L ? '（沒有讀到）' : q.L.length ? q.L.map(x => `第 ${x.rank} 名　${who(x, cls)}　${val(x, sort)}`).join('\n') : '這週沒有人上榜')).join('\n')).join('\n\n');
+    $('twGo').disabled = false; $('twCopy').classList.toggle('hidden', !!bad); note.textContent = bad ? `⚠ 有 ${bad} 份沒有讀到` : head;
+  };
+  $('twCopy').onclick = async () => {
+    try { await navigator.clipboard.writeText(text); }
+    catch (e) { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
+    $('twNote').textContent = '✓ 已複製，可以貼到 LINE 或文件';
+  };
 })();
 </script>
 </body>
