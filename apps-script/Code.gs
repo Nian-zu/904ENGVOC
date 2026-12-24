@@ -21,13 +21,23 @@ function classOf_(seat) { seat = +seat; return seat >= 90000 ? String(Math.floor
 function isStudent_(seat) { return !!classOf_(seat); }
 function validSeat_(seat) { seat = +seat; return (seat >= 1 && seat <= 99) || (seat >= 91501 && seat <= 91599) || (seat >= 91601 && seat <= 91699); }
 function sheet_() {
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(SHEET_NAME);
+  const sh = ss_().getSheetByName(SHEET_NAME);
   if (!sh) throw new Error('試算表裡找不到「' + SHEET_NAME + '」分頁');
   return sh;
 }
 // 答案卷放在 GitHub Pages 上，伺服器用它重新計分（學生改網頁分數沒有用）
 const KEY_URL = 'https://nian-zu.github.io/904ENGVOC/answer-key.json';
 
+// 開試算表一律用 ss_()：同一次執行只開一次，被拒絕就等一下再試。
+// 2026-12-24 學生餵聖獸時看到「沒有權限存取文件」。權限沒有變，是 Google 偶爾會這樣回；以前餵一次要開 18 次，任何一次碰到就整個失敗。
+// 不要再直接寫 SpreadsheetApp.openById
+let SS_ = null;
+function ss_() {
+  for (let i = 0; !SS_; i++) {
+    try { SS_ = SpreadsheetApp.openById(SPREADSHEET_ID); } catch (e) { if (i >= 3) throw e; Utilities.sleep(400 * Math.pow(2, i)); }
+  }
+  return SS_;
+}
 function doPost(e) {
   try {
     const body = JSON.parse(e.postData.contents);
@@ -541,7 +551,7 @@ function dash_(key, from, to) {
   if (want && String(key || '') !== want) return { ok: false, error: key ? '密碼不正確' : '請輸入老師密碼' };
   // 直接從「成績」「作答明細」算，才能依期間（from～to，yyyy-MM-dd）篩選；沒給期間就是全部
   try { return dashRange_(from, to); } catch (e) {}
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName('儀表板資料');
+  const sh = ss_().getSheetByName('儀表板資料');
   if (!sh) return { ok: false, error: '找不到「儀表板資料」分頁' };
   const n = Math.max(1, sh.getLastRow());
   const all = sh.getRange(1, 1, n, 34).getDisplayValues();
@@ -595,7 +605,7 @@ function readRows_() {
 let DETAIL_VALUES_ = null;   // 同一次執行內只讀一次「作答明細」
 function detailValues_() {
   if (DETAIL_VALUES_) return DETAIL_VALUES_;
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(DETAIL_NAME);
+  const sh = ss_().getSheetByName(DETAIL_NAME);
   DETAIL_VALUES_ = !sh || sh.getLastRow() < 2 ? [] : sh.getRange(2, 1, sh.getLastRow() - 1, Math.min(12, sh.getLastColumn())).getValues();
   const inv = invStamps_();
   if (inv.n) DETAIL_VALUES_ = DETAIL_VALUES_.filter(function (r) { return !inv.s[parseInt(r[1], 10) + '|' + String(r[10])]; });
@@ -618,7 +628,7 @@ function digest_() {
       if (keys.every(function (k) { return got[k] != null; })) dg = JSON.parse(keys.map(function (k) { return got[k]; }).join(''));
     }
   } catch (e) { dg = null; }
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(DETAIL_NAME);
+  const sh = ss_().getSheetByName(DETAIL_NAME);
   const lastRow = sh ? sh.getLastRow() : 1;
   if (!dg || dg.last > lastRow) dg = { last: 1, S: {}, U: {} };   // 第一次、或有人刪了列 → 從頭建
   if (lastRow > dg.last) {
@@ -671,7 +681,7 @@ function seenUnpack_(t) {
 function seenFor_(seat) { return seenIdx_(seat).seen; }
 function badFor_(seat) { return seenIdx_(seat).bad; }
 function seenIdx_(seat) {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID), P = PropertiesService.getScriptProperties();
+  const ss = ss_(), P = PropertiesService.getScriptProperties();
   const read = function (name) {
     const sh = ss.getSheetByName(name), m = {};
     if (sh && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn()).getValues().forEach(function (r, i) {
@@ -848,7 +858,7 @@ function append_(sh, rows) {
 }
 
 function detailSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName(DETAIL_NAME);
   if (!sh) {
     sh = ss.insertSheet(DETAIL_NAME);
@@ -1307,7 +1317,7 @@ const TASK_NAME = '每日任務';
 const TASK_HEAD = ['日期', '起', '迄', '題數', '過關答對率(%)', '備註', '小考密碼'];
 
 function taskSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName(TASK_NAME);
   if (!sh) {
     sh = ss.insertSheet(TASK_NAME);
@@ -1586,7 +1596,7 @@ function roster_() {
   const cache = CacheService.getScriptCache(), hit = cache.get('roster-v1');
   if (hit) { const o = JSON.parse(hit); ROSTER_ = o.r; PINS_ = o.p; return ROSTER_; }
   ROSTER_ = {};
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName('名單');
+  const sh = ss_().getSheetByName('名單');
   if (!sh || sh.getLastRow() < 2) return ROSTER_;
   sh.getRange(2, 1, sh.getLastRow() - 1, Math.min(3, Math.max(2, sh.getLastColumn()))).getValues().forEach(function (r) {
     const seat = parseInt(r[0], 10), nm = String(r[1] || '').trim(), pin = String(r[2] == null ? '' : r[2]).trim();
@@ -1619,7 +1629,7 @@ function checkPin_(seat, pin) {
 let SETTINGS_ = null;
 function settings_() {
   if (SETTINGS_) return SETTINGS_;
-  const o = {}, sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName('設定');
+  const o = {}, sh = ss_().getSheetByName('設定');
   if (sh && sh.getLastRow() >= 1) {
     sh.getRange(1, 1, sh.getLastRow(), 2).getValues().forEach(function (r) {
       const k = String(r[0]).trim();
@@ -1665,7 +1675,7 @@ function wrongQ_(seat, from, to) {
 }
 
 function parentKey_() {
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName('設定');
+  const sh = ss_().getSheetByName('設定');
   if (sh && sh.getLastRow() >= 1) {
     const v = sh.getRange(1, 1, sh.getLastRow(), 2).getValues();
     for (let i = 0; i < v.length; i++) if (String(v[i][0]).trim() === '家長密碼') return String(v[i][1]).trim();
@@ -1712,7 +1722,7 @@ function parent_(key, seat) {
 
   // ---- 各題型答對率、常錯的單字（作答明細分頁）
   const types = {}, ctypes = {}, words = {};
-  const dsh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(DETAIL_NAME);
+  const dsh = ss_().getSheetByName(DETAIL_NAME);
   if (dsh && dsh.getLastRow() > 1) {
     dsh.getRange(2, 1, dsh.getLastRow() - 1, 11).getValues().forEach(function (r) {
       const st = parseInt(r[1], 10);
@@ -1812,7 +1822,7 @@ function avItems_() {
   return JSON.parse(t);
 }
 function avSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName('造型');
   if (!sh) { sh = ss.insertSheet('造型'); sh.getRange(1, 1, 1, 5).setValues([['座號', '造型', '更新時間', '已購買', '已花代幣']]).setFontWeight('bold'); sh.setFrozenRows(1); }
   else if (sh.getLastColumn() < 5) sh.getRange(1, 4, 1, 2).setValues([['已購買', '已花代幣']]).setFontWeight('bold');
@@ -1962,7 +1972,7 @@ function saveShow_(seat, ids) {
 const GIFT_NAME = '禮物';
 const GIFT_MSGS = ['加油！一起背單字 💪', '謝謝你幫我 🙏', '恭喜過關 🎉', '你超強 👍', '一起拚段考 📚', '生日快樂 🎂', '早安！今天也要努力 ☀️', '老師給你的獎勵 🏅'];
 function giftSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName(GIFT_NAME);
   if (!sh) { sh = ss.insertSheet(GIFT_NAME); sh.setFrozenRows(1); }
   if (sh.getRange(1, 10).getValue() !== '退回已通知') sh.getRange(1, 1, 1, 10).setValues([['時間', '送禮座號', '收禮座號', '類型', '內容', '祝福語', '花費', '開啟時間', '狀態', '退回已通知']]).setFontWeight('bold');
@@ -2099,7 +2109,7 @@ const PET_NEED = [0, 20, 60, 120, 200, 300, 450, 650, 900, 1200, 1500, 1850, 225
 const PET_BIG = { lv: 10, cost: 50, xp: 80 };   // 大餐：養到 10 等才吃得下，每隻每天一次
 function petLv_(xp) { let lv = 1; for (let i = 1; i < PET_NEED.length; i++) if (xp >= PET_NEED[i]) lv = i + 1; return lv; }
 function petSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName(PET_NAME);
   if (!sh) { sh = ss.insertSheet(PET_NAME); sh.getRange(1, 1, 1, 5).setValues([['座號', '寵物', '經驗', '最後餵食日', '當天餵食次數']]).setFontWeight('bold'); sh.setFrozenRows(1); }
   if (sh.getMaxColumns() < 6) sh.insertColumnsAfter(sh.getMaxColumns(), 6 - sh.getMaxColumns());
@@ -2179,7 +2189,7 @@ function feedPet_(seat, big) {   // big：大餐
 //       每人每天最多發起 3 場；同一對每天 1 場；對手可以拒絕；2 天內沒應戰就結束（挑戰者拿 5 代幣參加獎）。
 const DUEL_NAME = '對戰';
 function duelSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName(DUEL_NAME);
   if (!sh) { sh = ss.insertSheet(DUEL_NAME); sh.getRange(1, 1, 1, 10).setValues([['時間', '挑戰者', '對手', '題號', '挑戰者答對', '挑戰者秒數', '對手答對', '對手秒數', '狀態', '已看結果']]).setFontWeight('bold'); sh.setFrozenRows(1); }
   return sh;
@@ -2462,7 +2472,7 @@ function raidState(B, log, today) {
 }
 // BOSS-RULES-END
 function bossSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID), H = ['時間', '座號', 'BOSS', '結果', '答對', '答錯', '秒數', '掉落', '代幣', '星星', '備註'];
+  const ss = ss_(), H = ['時間', '座號', 'BOSS', '結果', '答對', '答錯', '秒數', '掉落', '代幣', '星星', '備註'];
   let sh = ss.getSheetByName(BOSS_NAME);
   if (!sh) { sh = ss.insertSheet(BOSS_NAME); sh.setFrozenRows(1); }
   if (sh.getLastColumn() < H.length) sh.getRange(1, 1, 1, H.length).setValues([H]).setFontWeight('bold');
@@ -2633,7 +2643,7 @@ function teamJob_(t, seat) { return TEAM_JOBS.filter(function (j) { return t.slo
 function teamLive_(t) { return t.st === TEAM_WAIT || t.st === TEAM_ON; }
 function teamHit1_(t, seat) { return t.log.some(function (x) { return x.s === seat; }); }   // 這個人出過手沒
 function teamSheet_(make) {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName(TEAM_NAME);
   if (!sh && make) { sh = ss.insertSheet(TEAM_NAME); sh.getRange(1, 1, 1, TEAM_HEAD.length).setValues([TEAM_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
   return sh;
@@ -2910,7 +2920,7 @@ function teamWin_(t, seat, day, now) {
 const NEWS_NAME = '動態';
 const NEWS_DAYS = 3;
 function newsSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName(NEWS_NAME);
   if (!sh) { sh = ss.insertSheet(NEWS_NAME); sh.getRange(1, 1, 1, 8).setValues([['時間', '座號', '類型', '代號', '內容', '圖', '拍手', '隱藏']]).setFontWeight('bold'); sh.setFrozenRows(1); }
   return sh;
@@ -3097,7 +3107,7 @@ function startTok_(seat, ids, quizPw) {
 // 「暗樁題」分頁：編號｜題型｜題幹前｜題幹後｜A｜B｜C｜D｜答案（A–D）
 function canaryPool_() {
   return cachedSoft_('cnpool', 600, 300, function () {
-    const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName('暗樁題');
+    const sh = ss_().getSheetByName('暗樁題');
     if (!sh || sh.getLastRow() < 2) return [];
     return sh.getRange(2, 1, sh.getLastRow() - 1, 9).getValues().map(function (r) {
       const A = String(r[2]).trim(), B = String(r[3]).trim();   // 試算表會吃掉頭尾空白，空格前後補回來
@@ -3107,7 +3117,7 @@ function canaryPool_() {
 }
 // 「作答行為」分頁：每份交卷一列，記下非真人點擊、每題秒數的平均與變異、盲測題結果（給「可疑作答」用）
 function behaviorSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName('作答行為');
   if (!sh) {
     sh = ss.insertSheet('作答行為');
@@ -3143,7 +3153,7 @@ function hasOfficialQuiz_(seat, date) {
 }
 // 「小考開始」分頁：每次開始每日小考記一列（時間、座號、日期、憑證）
 function quizStartSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName('小考開始');
   if (!sh) { sh = ss.insertSheet('小考開始'); sh.getRange(1, 1, 1, 4).setValues([['時間', '座號', '日期', '憑證']]).setFontWeight('bold'); sh.setFrozenRows(1); }
   return sh;
@@ -3201,7 +3211,7 @@ function invRules_() {
   if (INV_RULES_) return INV_RULES_;
   INV_RULES_ = [];
   try {
-    const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(INV_NAME);
+    const sh = ss_().getSheetByName(INV_NAME);
     if (sh && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, 4).getValues().forEach(function (r) {
       const seat = parseInt(r[0], 10); if (!seat) return;
       const ds = function (v) { return v instanceof Date ? Utilities.formatDate(v, 'Asia/Taipei', 'yyyy-MM-dd') : String(v || '').trim().replace(/^'/, '').replace(/\//g, '-'); };
@@ -3238,7 +3248,7 @@ function okToday_(seat, today) {
   const set = {};
   if (v != null) { if (v) v.split(',').forEach(function (x) { set[x] = 1; }); return set; }
   try {
-    const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(DETAIL_NAME);
+    const sh = ss_().getSheetByName(DETAIL_NAME);
     const last = sh ? sh.getLastRow() : 1, n = Math.min(6000, last - 1);
     if (n > 0) sh.getRange(last - n + 1, 1, n, 8).getValues().forEach(function (r) {
       const d = r[0] instanceof Date ? Utilities.formatDate(r[0], 'Asia/Taipei', 'yyyy-MM-dd') : String(r[0]).replace(/^'/, '').slice(0, 10);
@@ -3264,7 +3274,7 @@ let LEDGER_ = null, TICKETS_ = null, PLEDGED_ = null, ASKS_ = null;   // 只活�
 function dstr_(v) { return v instanceof Date ? fmt_(v, 'yyyy-MM-dd HH:mm:ss') : String(v == null ? '' : v).replace(/^'/, ''); }
 function ledger_() {
   if (LEDGER_) return LEDGER_;
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(LED_NAME), n = sh ? sh.getLastRow() - 1 : 0, out = [];
+  const sh = ss_().getSheetByName(LED_NAME), n = sh ? sh.getLastRow() - 1 : 0, out = [];
   if (n > 0) sh.getRange(2, 1, n, 6).getValues().forEach(function (r) {
     const seat = parseInt(r[1], 10);
     if (seat) out.push({ d: dstr_(r[0]).slice(0, 10), seat: seat, item: String(r[3]), n: Number(r[4]) || 0, ref: dstr_(r[5]) });
@@ -3273,7 +3283,7 @@ function ledger_() {
   return out;
 }
 function ledgerAdd_(seat, item, cost, ref) {   // 呼叫的人要先拿到鎖
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID), stamp = fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss');
+  const ss = ss_(), stamp = fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss');
   let sh = ss.getSheetByName(LED_NAME);
   if (!sh) { sh = ss.insertSheet(LED_NAME); sh.getRange(1, 1, 1, LED_HEAD.length).setValues([LED_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
   const L = ledger_();
@@ -3479,11 +3489,11 @@ function beastFrom_() {   // 從哪天開始會餓：記在指令碼屬性。晚
   return (FROM_ = d);
 }
 function beastRows_(name, w) {
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(name), n = sh ? sh.getLastRow() - 1 : 0;
+  const sh = ss_().getSheetByName(name), n = sh ? sh.getLastRow() - 1 : 0;
   return n > 0 ? sh.getRange(2, 1, n, w).getValues() : [];
 }
 function beastAdd_(name, head, rows) {   // 呼叫的人要先拿到鎖
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName(name);
   if (!sh) { sh = ss.insertSheet(name); sh.getRange(1, 1, 1, head.length).setValues([head]).setFontWeight('bold'); sh.setFrozenRows(1); }
   append_(sh, rows);
@@ -3761,7 +3771,7 @@ const ASK_NAME = '學生出題', ASK_COST = 300, ASK_OPEN = 2;   // ASK_OPEN：�
 const ASK_HEAD = ['時間', '座號', '姓名', '單字', '句子', '要考的字', '中文翻譯', '代幣', '狀態', '說明', '題號'];
 function asks_() {
   if (ASKS_) return ASKS_;
-  const sh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(ASK_NAME), n = sh ? sh.getLastRow() - 1 : 0, out = [];
+  const sh = ss_().getSheetByName(ASK_NAME), n = sh ? sh.getLastRow() - 1 : 0, out = [];
   if (n > 0) sh.getRange(2, 1, n, ASK_HEAD.length).getValues().forEach(function (r) {
     const seat = parseInt(r[1], 10); if (!seat) return;
     out.push({ d: dstr_(r[0]).slice(0, 10), seat: seat, w: String(r[3]), s: String(r[4]), cost: Number(r[7]) || 0, st: String(r[8]).trim(), note: String(r[9]).trim(), id: parseInt(r[10], 10) });
@@ -3788,7 +3798,7 @@ function ask_(seat, b) {
     if (mine.filter(function (a) { return !a.st; }).length >= ASK_OPEN) return { error: '你有 ' + ASK_OPEN + ' 題還在審稿，等結果出來再出新的' };
     if (asks_().some(function (a) { return a.st !== '退回' && a.s.toLowerCase() === s.toLowerCase(); })) return { error: '這個句子已經有人出過了' };
     return { cost: ASK_COST, ref: w, done: function () {
-      const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+      const ss = ss_();
       let sh = ss.getSheetByName(ASK_NAME);
       if (!sh) { sh = ss.insertSheet(ASK_NAME); sh.getRange(1, 1, 1, ASK_HEAD.length).setValues([ASK_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
       append_(sh, [["'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), seat, "'" + (roster_()[seat] || ''), "'" + w, "'" + s, "'" + h, "'" + z, ASK_COST, '', '', '']]);
@@ -3851,7 +3861,7 @@ function report_(seat, b) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
-    const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+    const ss = ss_();
     let sh = ss.getSheetByName(REP_NAME);
     if (!sh) { sh = ss.insertSheet(REP_NAME); sh.getRange(1, 1, 1, REP_HEAD.length).setValues([REP_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
     const n = sh.getLastRow() - 1;
@@ -3883,13 +3893,13 @@ function teacherOk_(key) {
   return !want || String(key || '') === want;
 }
 function blockedSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName('擋下紀錄');
   if (!sh) { sh = ss.insertSheet('擋下紀錄'); sh.getRange(1, 1, 1, 7).setValues([['時間', '座號', '姓名', '原因', '範圍', '題數', '秒數']]).setFontWeight('bold'); sh.setFrozenRows(1); }
   return sh;
 }
 function anomalyDoneSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = ss_();
   let sh = ss.getSheetByName('異常處理');
   if (!sh) { sh = ss.insertSheet('異常處理'); sh.getRange(1, 1, 1, 3).setValues([['代號', '處理', '時間']]).setFontWeight('bold'); sh.setFrozenRows(1); }
   return sh;
@@ -3962,7 +3972,7 @@ function anomalies_(from, to) {
     add('blocked', +p[0], p[1], '交卷被系統擋下 ' + o.n + ' 次：' + Object.keys(o.why).map(function (w) { return w.replace(/[，。].*$/, '') + ' ×' + o.why[w]; }).join('、'));
   });
   // 作答行為：非真人點擊、每題秒數太平均、盲測題（讀網頁答案作弊的程式答不出來）
-  const hsh = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName('作答行為');
+  const hsh = ss_().getSheetByName('作答行為');
   if (hsh && hsh.getLastRow() > 1) {
     const bot = {}, even = {}, cnS = {};
     hsh.getRange(2, 1, hsh.getLastRow() - 1, 11).getValues().forEach(function (r) {
@@ -3995,8 +4005,8 @@ function anomalyAct_(k, act) {
   if (act === 'invalid') {
     const it = (anomalies_(p[2], p[2]).items || []).filter(function (x) { return x.k === k; })[0];
     const range = it ? it.range : '';
-    SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(INV_NAME) || SpreadsheetApp.openById(SPREADSHEET_ID).insertSheet(INV_NAME).getRange(1, 1, 1, 5).setValues([['座號', '範圍（空白＝全部）', '起日', '迄日', '原因']]);
-    SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(INV_NAME).appendRow([+p[1], range, "'" + p[2], "'" + p[2], '老師從可疑作答標記：' + (it ? it.ev : p[0])]);
+    ss_().getSheetByName(INV_NAME) || ss_().insertSheet(INV_NAME).getRange(1, 1, 1, 5).setValues([['座號', '範圍（空白＝全部）', '起日', '迄日', '原因']]);
+    ss_().getSheetByName(INV_NAME).appendRow([+p[1], range, "'" + p[2], "'" + p[2], '老師從可疑作答標記：' + (it ? it.ev : p[0])]);
     sh.appendRow([k, '標成無效', new Date()]);
     bump_();
   } else sh.appendRow([k, '沒問題', new Date()]);

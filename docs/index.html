@@ -4073,6 +4073,8 @@ async function postJ(body){
   try {
     const j = JSON.parse(text);
     if (!j || typeof j !== 'object') { note('回傳不是物件：' + text.slice(0, 200)); return {ok: false, error: '伺服器回傳的資料不完整，請再試一次'}; }
+    // Google 偶爾會說「沒有權限存取文件」，過一下就好。可能已經寫進去了才失敗，所以請學生先看有沒有成功，不要自動重送
+    if (!j.ok && /^(Exception|Error|TypeError|ScriptError)\b/.test(String(j.error || ''))) { note('伺服器錯誤：' + String(j.error).slice(0, 200)); j.error = 'Google 剛剛忙不過來。請重新整理，看看有沒有成功，沒有的話再按一次'; }
     return j;
   } catch (e) {
     note('不是 JSON：' + text.slice(0, 200));
