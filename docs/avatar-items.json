@@ -2274,6 +2274,36 @@
      "id": "tamer",
      "name": "馴獸師",
      "lv": 1
+    },
+    {
+     "id": "guardian",
+     "name": "守護者",
+     "lv": 1
+    },
+    {
+     "id": "ninja",
+     "name": "忍者",
+     "lv": 1
+    },
+    {
+     "id": "detective",
+     "name": "偵探",
+     "lv": 1
+    },
+    {
+     "id": "bard",
+     "name": "吟遊詩人",
+     "lv": 1
+    },
+    {
+     "id": "alchemist",
+     "name": "煉金術士",
+     "lv": 1
+    },
+    {
+     "id": "dragoon",
+     "name": "龍騎士",
+     "lv": 1
     }
    ]
   },

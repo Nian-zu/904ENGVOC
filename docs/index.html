@@ -746,7 +746,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .hero.po-boom{animation:hbm 1.1s ease-in-out infinite}@keyframes hbm{0%,to{filter:drop-shadow(0 0 3px #ffb03c);transform:none}50%{filter:drop-shadow(0 -5px 13px #ff6a2c);transform:scale(1.03)}}
 .hero.po-climb{animation:hcl 1.4s ease-in-out infinite}@keyframes hcl{0%,to{transform:rotate(-7deg)}50%{transform:translateY(-6%) rotate(7deg)}}
 .hero.po-crown{animation:hcr 3s ease-in-out infinite}@keyframes hcr{0%,to{transform:translateY(-2%);filter:drop-shadow(0 0 4px #ffe27a)}50%{transform:translateY(-6%);filter:drop-shadow(0 0 16px #ffd75e)}}
-.hero.atk .harmr{transform-origin:122px 122px;animation:hat .6s ease-out}.hero.atk .hfx,.hero.win .hfx{animation:hfx .65s ease-out}.hero.ouch{animation:hou .45s}.hero.win{animation:hwn .55s ease-out 2}
+.hero.h-atk .harmr{transform-origin:122px 122px;animation:hat .6s ease-out}.hero.h-atk .hfx,.hero.h-win .hfx{animation:hfx .65s ease-out}.hero.h-ouch{animation:hou .45s}.hero.h-win{animation:hwn .55s ease-out 2}
 @keyframes hat{25%{transform:rotate(-34deg)}55%{transform:rotate(46deg)}}@keyframes hfx{0%{opacity:0}35%{opacity:1}to{opacity:0}}@keyframes hou{25%{transform:translateX(-7%) rotate(-7deg);filter:brightness(1.7)}60%{transform:translateX(5%)}}@keyframes hwn{50%{transform:translateY(-13%)}}
 .px{animation:8s linear infinite}.px-fall{animation-name:pfall}.px-rise{animation-name:prise}.px-drift{animation-name:pdrift}.px-glow,.px-twinkle{animation-name:pglow;animation-timing-function:ease-in-out}
 @keyframes pfall{from{transform:translate(0,-120px);opacity:0}15%{opacity:1}to{transform:translate(-50px,240px)}}@keyframes prise{from{transform:translateY(120px);opacity:0}25%{opacity:1}to{transform:translate(14px,-220px);opacity:0}}@keyframes pdrift{from{transform:translateX(-90px);opacity:0}30%,70%{opacity:.8}to{transform:translateX(120px);opacity:0}}@keyframes pglow{0%,to{opacity:.12;transform:none}50%{opacity:1;transform:translate(8px,-9px)}}
@@ -1089,7 +1089,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=bf9b18f3"></script>
+<script src="avatar.js?v=e5c28c11"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -3655,6 +3655,7 @@ function bossShow(s){
   box.classList.toggle('mist', fog || R.rule === 'bet');
   if (R.rule === 'spell') spellUI(s);
   if (R.rule === 'tower') { if (!S.part && G.eye) skDrop(s, Math.min(2, G.eye)); $('qDay').textContent = `第 ${S.lv + 1} 層`; }
+  if (G.sk && G.sk.j === 'dragoon' && skAuto(G) && S.run >= DRG_RUN[rankOf('dragoon', ME.st) - 1]) skDrop(s, 1);   // 龍騎士
   if (fog) {
     G.veil = true;
     const v = document.createElement('button'); v.type = 'button'; v.className = 'veil'; v.innerHTML = '<b>我想好了，把霧吹開</b><small>先在心裡想好答案，再按</small>'; v.onclick = bossUnveil; box.appendChild(v);
@@ -3704,7 +3705,7 @@ function bossTick(){
   $('qProg').textContent = progText(s);
   const bm = $('arBomb'); if (bm) { const z = left <= 2000 ? 4 : left <= 5000 ? 2 : 1; bm.className = 'bmb z' + z; bm.innerHTML = `<b>💣 ${(left / 1000).toFixed(1)}</b><span>現在答對打 <b>${z}</b> 滴</span>`; }
   if (left > 0) return;
-  if (G.veil && G.R.rule !== 'spell') bossUnveil(); else { G.veil = false; bossStop(s); answer(-1); }
+  if (G.veil && G.R.rule !== 'spell') bossUnveil(); else if (!skHold(s)) { G.veil = false; bossStop(s); answer(-1); }
 }
 function bossProg(s){
   const {b, S, left, limit, R, veil} = s.bs; if (!R) return '';
@@ -3721,6 +3722,7 @@ function bossAnswer(s, ok, oi){
   G.log.push([id, oi, ms, cur.x]);
   bossStep(b, S, {ok, ms, q: id, w, x: cur.x});
   if (G.tm) tmStep(s);
+  if (ok && G.sk && G.sk.j === 'alchemist' && S.run % 5 === 0) G.sk.n++;   // 煉金術士：每連對 5 題多一次
   const ev = S.ev, X = G.bt ? G.bt.X : BSX[b.id] || {};
   if (ev.back) G.back.push({st: cur.st, at: S.n + 3}); else if (R.rule === 'bounce' && !ok) G.back.push({st: cur.st, at: S.n + 3});
   if (R.rule === 'mine') { if (S.m[w] >= 2) (G.got = G.got || []).push(w); else G.D.words.splice(ok ? G.D.words.length : 2, 0, cur.w); }
@@ -4080,10 +4082,19 @@ const HJOB = {
   archer: {st: 1, ic: '🏹', sk: '換一支箭', say: '把這一題換成別題', rk: ['見習弓手', '遊俠', '神射手', '風之王']},
   sage: {st: 2, ic: '📖', sk: '慧眼', say: '刪掉兩個錯的選項', rk: ['見習學者', '解讀者', '博士', '大賢者']},
   mage: {st: 3, ic: '🔮', sk: '時間暫停', say: '這一題的時間停住；不限時的題改成刪掉一個選項', rk: ['見習法師', '元素師', '大魔導士', '星辰法師']},
-  tamer: {st: 4, ic: '🐾', sk: '問問寵物', say: '寵物指一個答案，牠十次會對八次左右', rk: ['見習馴獸師', '好夥伴', '獸群隊長', '獸王']}
+  tamer: {st: 4, ic: '🐾', sk: '問問寵物', say: '寵物指一個答案，牠十次會對八次左右', rk: ['見習馴獸師', '好夥伴', '獸群隊長', '獸王']},
+  guardian: {st: 5, ic: '🛡️', sk: '堅持', auto: 1, say: '時間到的時候自動多給 8 秒；不限時的題、冰霜巨龍和炸彈河豚，改成刪掉一個選項', rk: ['見習守衛', '守護者', '鐵壁', '不動之盾']},
+  // 進階職業：看兩種能力的平均，兩種都到 JOB_OPEN 才能轉
+  ninja: {st: [1, 5], ic: '🥷', sk: '替身術', auto: 1, say: '答錯的時候自動換成別題，那一次不算', rk: ['下忍', '中忍', '上忍', '影']},
+  detective: {st: [2, 0], ic: '🔍', sk: '找線索', say: '告訴你答案的第一個字母，或給你一個例句', rk: ['實習偵探', '偵探', '名偵探', '傳奇偵探']},
+  bard: {st: [3, 4], ic: '🎵', sk: '唱給你聽', say: '把答案唸出來，選項是英文的題才行；其他的改成刪掉一個選項', rk: ['街頭歌手', '吟遊詩人', '宮廷樂師', '傳說之聲']},
+  alchemist: {st: [2, 3], ic: '⚗️', sk: '提煉', say: '刪掉一個錯的選項；每連對 5 題，多一次', rk: ['學徒', '煉金術士', '調配大師', '賢者之石']},
+  dragoon: {st: [0, 4], ic: '🐲', sk: '龍之氣勢', auto: 1, say: '連對幾題以後，每一題自動刪掉一個錯的選項，直到答錯為止', rk: ['見習騎兵', '龍騎兵', '龍騎士', '龍王之友']}
 };
+const JOB_OPEN = 20, DRG_RUN = [5, 4, 4, 3];   // 進階職業的門檻；龍騎士每一階要連對幾題
+const jobStat = j => [].concat(HJOB[j].st).map(i => i < 0 ? '平均' : HST[i][0]).join('＋'), jobOpen = (j, st) => !Array.isArray(HJOB[j].st) || HJOB[j].st.every(i => st[i] >= JOB_OPEN);
 const jobOf = a => HJOB[(a || {}).job] ? a.job : 'free';
-const jobVal = (job, st) => !st ? 0 : HJOB[job].st < 0 ? Math.round(st.reduce((x, y) => x + y, 0) / 6) : st[HJOB[job].st];
+const jobVal = (job, st) => !st ? 0 : Array.isArray(HJOB[job].st) ? Math.round(HJOB[job].st.reduce((t, i) => t + st[i], 0) / HJOB[job].st.length) : HJOB[job].st < 0 ? Math.round(st.reduce((x, y) => x + y, 0) / 6) : st[HJOB[job].st];
 const rankOf = (job, st) => HERO_NEED.filter(n => jobVal(job, st) >= n).length;
 const heroOn = () => !!(ME && ME.st && AV.hero && AV.map.job);
 const heroPic = (p, o) => AV.hero(p.a, Object.assign({rank: rankOf(jobOf(p.a), p.st), petLv: p.petLv, petXp: p.petXp}, o));
@@ -4099,7 +4110,7 @@ function heroCard(p){
     `<div class="hr">${heroRadar(p.st)}</div><div class="hbars">${p.st.map((v, i) => `<span><b>${HST[i][0]}</b><i><em style="width:${v}%"></em></i><u>${v}</u></span>`).join('')}</div></div>`;
 }
 const heroMe = a => ({a: a || ME.a, st: ME.st, lv: ME.lv, title: ME.title, name: $('meName').textContent, petLv: a && a.pet ? petLvOf(a.pet) : ME.petLv, petXp: ME.petXp, show: ME.show});
-function heroAct(el, k, ms){ const v = el && el.querySelector('.hero'); if (!v) return; v.classList.remove('atk', 'ouch', 'win'); void v.getBoundingClientRect(); v.classList.add(k); clearTimeout(el._t); el._t = setTimeout(() => v.classList.remove(k), ms || 700); }
+function heroAct(el, k, ms){ const v = el && el.querySelector('.hero'); if (!v) return; v.classList.remove('h-atk', 'h-ouch', 'h-win'); /* 前面加 h-：聖獸的攻勢條也叫 .atk，會撞到 */ void v.getBoundingClientRect(); v.classList.add('h-' + k); clearTimeout(el._t); el._t = setTimeout(() => v.classList.remove('h-' + k), ms || 700); }
 
 // ---------- 首頁上方的橫幅
 function drawHero(){
@@ -4108,7 +4119,7 @@ function drawHero(){
   const p = heroMe(), j = jobOf(ME.a), r = rankOf(j, ME.st), key = JSON.stringify([ME.a, ME.st, r, p.petLv, p.lv]);
   if (el.dataset.k !== key) {
     el.dataset.k = key; const a = AV.norm(ME.a), v = jobVal(j, ME.st), nx = HERO_NEED[r];
-    el.innerHTML = `${AV.scene(a.scene)}<span class="mh">${heroPic(p, {size: 156})}</span><span class="mt"><b>${HJOB[j].ic} ${HJOB[j].rk[r - 1]}</b><span class="rst">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span><small>${j === 'free' ? '還沒選職業，去選一個！' : nx ? `${HST[HJOB[j].st][0]} ${v}，到 ${nx} 升「${HJOB[j].rk[r]}」` : '已經是最高階！'}</small><em>我的角色 →</em></span>`;
+    el.innerHTML = `${AV.scene(a.scene)}<span class="mh">${heroPic(p, {size: 156})}</span><span class="mt"><b>${HJOB[j].ic} ${HJOB[j].rk[r - 1]}</b><span class="rst">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span><small>${j === 'free' ? '還沒選職業，去選一個！' : nx ? `${jobStat(j)} ${v}，到 ${nx} 升「${HJOB[j].rk[r]}」` : '已經是最高階！'}</small><em>我的角色 →</em></span>`;
     el.style.setProperty('--jc', AV.jobc[j][0]);
   }
   el.classList.remove('hidden');
@@ -4156,11 +4167,12 @@ function drawHeroPane(msg){
     return;
   }
   const cur = HR.a[t], own = it => owned(it, t), items = heroCat(t);
-  if (t === 'job') el.innerHTML = `<div class="hjobs">${items.map(it => { const J = HJOB[it.id], r = rankOf(it.id, st), v = jobVal(it.id, st), nx = HERO_NEED[r]; return `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" style="--jc:${AV.jobc[it.id][0]}"><span class="pic">${AV.hero(Object.assign({}, HR.a, {job: it.id, pose: 'stand'}), {size: 112, mini: 1, rank: r})}</span><b>${J.ic} ${it.name}</b><span>${J.rk[r - 1]}<span class="rst">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span></span><small>${J.st < 0 ? '' : `技能「${J.sk}」×${SK_N[r - 1]}：`}${J.say}</small><small class="nx">${J.st < 0 ? '平均' : HST[J.st][0]} ${v}${nx ? `，到 ${nx} 升「${J.rk[r]}」` : '・最高階'}</small></button>`; }).join('')}</div><div class="hint">隨時可以換職業，不用代幣，每個職業的階級分開算。技能在打 BOSS 和試煉之塔的時候用（三人團、聖獸出擊不能用）。</div>`;
+  if (t === 'job') el.innerHTML = `<div class="hjobs">${items.map(it => { const J = HJOB[it.id], r = rankOf(it.id, st), v = jobVal(it.id, st), nx = HERO_NEED[r], ok = jobOpen(it.id, st); return `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" style="--jc:${AV.jobc[it.id][0]}"><span class="pic">${AV.hero(Object.assign({}, HR.a, {job: it.id, pose: 'stand'}), {size: 112, mini: 1, rank: r})}</span><b>${J.ic} ${it.name}</b><span>${J.rk[r - 1]}<span class="rst">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span></span><small>${J.st < 0 ? '' : it.id === 'dragoon' ? `技能「${J.sk}」（連對 ${DRG_RUN[r - 1]} 題）：` : `技能「${J.sk}」×${SK_N[r - 1]}：`}${J.say}</small><small class="nx">${ok ? `${jobStat(it.id)} ${v}` : `🔒 ${J.st.map(i => `${HST[i][0]} ${st[i]}/${JOB_OPEN}`).join('、')}`}${!ok ? '' : nx ? `，到 ${nx} 升「${J.rk[r]}」` : '・最高階'}</small></button>`; }).join('')}</div><div class="hint">隨時可以換職業，不用代幣，每個職業的階級分開算。後面 5 個是進階職業，兩種能力都到 ${JOB_OPEN} 才能轉。技能在打 BOSS 和試煉之塔的時候用（三人團、聖獸出擊不能用）。</div>`;
   else el.innerHTML = `<div class="hpick">${items.map(it => `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" class="${own(it) ? '' : 'lock'}">${AV.thumb(HR.a, t, it.id, 84)}<b>${esc(it.name)}</b><small>${own(it) ? '✓ 有了' : it.s ? it.s + ' 🪙' : '🔒 ' + esc(it.how)}</small></button>`).join('')}</div>`;
   const bad = ['job', 'scene', 'lay', 'pose'].map(k => [k, AV.map[k][HR.a[k]]]).filter(([k, it]) => !owned(it, k)), same = ['job', 'scene', 'lay', 'pose'].every(k => HR.a[k] === AV.norm(ME.a)[k]);
+  const shut = !jobOpen(HR.a.job, st);
   const buy = bad.find(([, it]) => it.s), stuck = bad.find(([, it]) => !it.s);
-  el.insertAdjacentHTML('beforeend', `<div class="hsave"><span role="status">${msg || (stuck ? `「${esc(stuck[1].name)}」要${esc(stuck[1].how)}` : buy ? `「${esc(buy[1].name)}」${buy[1].s} 枚，你有 ${ME.coin} 枚` : same ? '點一個就能先看樣子' : '還沒存')}</span>${stuck ? '' : buy ? `<button type="button" class="primary" id="heroBuy"${ME.coin < buy[1].s ? ' disabled' : ''}>買下來</button>` : `<button type="button" class="primary" id="heroSave"${same ? ' disabled' : ''}>就用這個</button>`}</div>`);
+  el.insertAdjacentHTML('beforeend', `<div class="hsave"><span role="status">${msg || (shut ? `「${AV.map.job[HR.a.job].name}」要${HJOB[HR.a.job].st.map(i => HST[i][0]).join('和')}都到 ${JOB_OPEN}` : stuck ? `「${esc(stuck[1].name)}」要${esc(stuck[1].how)}` : buy ? `「${esc(buy[1].name)}」${buy[1].s} 枚，你有 ${ME.coin} 枚` : same ? '點一個就能先看樣子' : '還沒存')}</span>${stuck || shut ? '' : buy ? `<button type="button" class="primary" id="heroBuy"${ME.coin < buy[1].s ? ' disabled' : ''}>買下來</button>` : `<button type="button" class="primary" id="heroSave"${same ? ' disabled' : ''}>就用這個</button>`}</div>`);
   el.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { HR.a[t] = b.dataset.i; const top = el.closest('.gfbody').scrollTop, x0 = b.parentNode.scrollLeft; $('heroBody').querySelector('.hcard').outerHTML = heroCard(heroMe(HR.a)); $('heroBody').querySelector('.hh').onclick = e => heroAct(e.currentTarget, 'atk'); drawHeroPane(); el.closest('.gfbody').scrollTop = top; el.firstElementChild.scrollLeft = x0; if (t === 'job') heroAct($('heroBody').querySelector('.hh'), 'atk'); });
   if ($('heroBuy')) $('heroBuy').onclick = async e => {
     const b = e.currentTarget; if (!b.dataset.ok) { b.dataset.ok = 1; b.textContent = `確定花 ${buy[1].s} 枚？`; return; }
@@ -4175,10 +4187,12 @@ function drawHeroPane(msg){
 
 // ---------- 技能：只在網頁上生效，都是「幫你答題」，不改 BOSS 的規則，所以伺服器重算不受影響
 function skInit(G){ const j = heroOn() ? jobOf(ME.a) : 'free'; return j === 'free' || G.tm || G.bt || G.b.rule === 'page' ? null : {j, n: SK_N[rankOf(j, ME.st) - 1] + (G.moreSk || 0)}; }
+const skAuto = G => { const r = G.R && G.R.rule, j = G.sk && G.sk.j; return !!r && r !== 'spell' && (['sword', 'ninja', 'dragoon'].includes(j) || (j === 'guardian' && G.limit > 0 && r !== 'clock' && r !== 'bomb')); };   // 自動發動的，不用按
 function skHTML(G, s){
   if (G.sk === undefined) G.sk = skInit(G); const k = G.sk; if (!k) return '';
-  const J = HJOB[k.j], auto = k.j === 'sword' && G.R && G.R.rule !== 'spell';
-  return `<button type="button" class="askill" id="arSk" ${k.n < 1 || auto || s.answered || G.veil && !(G.R && G.R.rule === 'spell') || G.used ? 'disabled' : ''} style="--jc:${AV.jobc[k.j][0]}">${J.ic} ${G.R && G.R.rule === 'spell' ? '提示一個字母' : J.sk} ×${k.n}${auto && k.n ? '（答錯自動用）' : ''}</button>`;
+  const J = HJOB[k.j], auto = skAuto(G);
+  if (auto && k.j === 'dragoon') { const n = DRG_RUN[rankOf('dragoon', ME.st) - 1]; return `<span class="askill" style="--jc:${AV.jobc.dragoon[0]}">${J.ic} ${G.S.run >= n ? '龍之氣勢發動中！' : `再連對 ${n - G.S.run} 題發動龍之氣勢`}</span>`; }
+  return `<button type="button" class="askill" id="arSk" ${k.n < 1 || auto || s.answered || G.veil && !(G.R && G.R.rule === 'spell') || G.used ? 'disabled' : ''} style="--jc:${AV.jobc[k.j][0]}">${J.ic} ${G.R && G.R.rule === 'spell' ? '提示一個字母' : J.sk} ×${k.n}${auto && k.n ? `（${k.j === 'guardian' ? '時間到' : '答錯'}自動用）` : ''}</button>`;
 }
 function skSay(t){ const b = $('bossBar').querySelector('.say'); if (b) b.innerHTML = `<span>${t}</span>`; heroAct($('arHero'), 'atk'); if (SND.on) { SND.init(); [660, 880, 1175].forEach((f, i) => SND.tone(f, i * .06, .14)); } }
 function skDrop(s, n){ const c = DATA.bank[s.items[s.i]].c, L = shuffle([...$('qOpts').querySelectorAll('.opt')].filter(b => +b.dataset.oi !== c && !b.disabled)).slice(0, n); L.forEach(b => { b.disabled = true; b.classList.add('gone'); }); return L.length; }
@@ -4186,20 +4200,33 @@ function skUse(){
   const s = session, G = s && s.bs, k = G && G.sk; if (!k || k.n < 1 || s.answered || G.used) return;
   const r = G.R.rule;
   if (r === 'spell') { if (!G.spHint) return; k.n--; G.used = 1; G.spHint(); skSay('提示一個字母！'); drawSk(s); return; }
-  if (G.veil || typeof G.cur.st !== 'number') return;
+  if (G.veil || typeof G.cur.st !== 'number' || skAuto(G)) return;
+  const q = DATA.bank[G.cur.st], drop1 = () => { skDrop(s, 1); skSay('刪掉一個錯的'); };
   if (k.j === 'sage') { skDrop(s, 2); skSay('慧眼！刪掉兩個錯的'); }
   else if (k.j === 'mage') { if (G.limit) { bossStop(s); G.frozen = Date.now() - G.t0; $('quiz').classList.add('frozen'); skSay('時間暫停！慢慢想'); } else { skDrop(s, 1); skSay('刪掉一個錯的'); } }
   else if (k.j === 'tamer') { const c = DATA.bank[G.cur.st].c, L = [...$('qOpts').querySelectorAll('.opt')].filter(b => !b.disabled), hit = Math.random() < .82, b = L.find(x => (+x.dataset.oi === c) === hit) || L[0]; b.classList.add('petsay'); b.insertAdjacentHTML('beforeend', '<span class="paw" aria-label="寵物選這個">🐾</span>'); skSay('牠覺得是這個！'); }
-  else if (k.j === 'archer') {
-    const D = G.D, dk = r === 'mine' || G.cur.again ? null : D.decks[G.b.ph ? G.S.k : r === 'heads' ? G.cur.x : r === 'tower' ? twType(G.S.lv) : 0];
-    if (!dk || !dk.length) { $('bossBar').querySelector('.say').innerHTML = '<span>這一題不能換</span>'; return; }
-    G.cur.st = dk.shift(); s.items[s.i] = G.cur.st; s.order[s.i] = shuffle([0, 1, 2, 3]); k.n--; show(); skSay('換一支箭！'); return;
+  else if (k.j === 'archer') { if (skSwap(s)) skSay('換一支箭！'); else $('bossBar').querySelector('.say').innerHTML = '<span>這一題不能換</span>'; return; }
+  else if (k.j === 'detective') {   // 選項是英文的：第一個字母；選項是中文的：找一句有這個字的例句
+    const en = /^[a-z]/i.test(q.o[q.c]), ex = !en && JT && JT.idx.map(i => DATA.bank[i]).find(x => x.j === 's' && x.w === q.w);
+    if (en) skSay(`線索：答案是 ${esc(q.o[q.c][0])} 開頭，${q.o[q.c].length} 個字母`); else if (ex) skSay('線索：' + esc((ex.a + ex.o[ex.c] + ex.b).replace(/\s+/g, ' '))); else drop1();
   }
+  else if (k.j === 'bard' && TTS.ok && /^[a-z]/i.test(q.o[q.c])) { TTS.say(q.o[q.c], .85); skSay('仔細聽……'); }
+  else drop1();   // 煉金術士，還有吟遊詩人、守護者用不上自己那一招的時候
   k.n--; G.used = 1; drawSk(s);
 }
-function skRetry(s, oi){   // 劍士：答錯自動再給一次
+function skSwap(s){   // 這一題換成同一疊的下一題；換不了就回 false
+  const G = s.bs, r = G.R.rule, dk = r === 'mine' || G.cur.again ? null : G.D.decks[G.b.ph ? G.S.k : r === 'heads' ? G.cur.x : r === 'tower' ? twType(G.S.lv) : 0];
+  if (!dk || !dk.length) return false;
+  G.cur.st = dk.shift(); s.items[s.i] = G.cur.st; s.order[s.i] = shuffle([0, 1, 2, 3]); G.sk.n--; show(); return true;
+}
+function skHold(s){   // 守護者：時間到，自動多 8 秒
+  const G = s.bs, k = G.sk; if (!k || k.j !== 'guardian' || k.n < 1 || !skAuto(G)) return false;
+  k.n--; G.limit += 8000; skSay('堅持！再 8 秒'); drawSk(s); return true;
+}
+function skRetry(s, oi){   // 劍士：答錯自動再給一次；忍者：答錯自動換題
   const G = s.bs, k = G.sk, q = typeof G.cur.st === 'number' && DATA.bank[G.cur.st];
-  if (!k || k.j !== 'sword' || k.n < 1 || !q || oi < 0 || oi === q.c || G.R.rule === 'spell') return false;
+  if (!k || (k.j !== 'sword' && k.j !== 'ninja') || k.n < 1 || !q || oi < 0 || oi === q.c || G.R.rule === 'spell') return false;
+  if (k.j === 'ninja') { const w = q.w, a = q.o[q.c]; if (!skSwap(s)) return false; skSay(`替身術！剛剛那題是 ${esc(w === a ? w : w + '＝' + a)}`); return true; }
   const b = [...$('qOpts').querySelectorAll('.opt')].find(x => +x.dataset.oi === oi); if (!b) return false;
   k.n--; b.disabled = true; b.classList.add('gone'); skSay('不是這個，再來一刀！'); drawSk(s); return true;
 }
@@ -4770,9 +4797,9 @@ function nextChest(){
   if (t.bst) { bstChest(t.bst); return; }   // 班級聖獸
   if (t.hero) {   // 角色開張、升階
     const H = t.hero, p = heroMe(), j = H.j || 'free', r = H.up || 4;
-    $('chestPic').innerHTML = H.up ? heroPic(p, {size: 190}) : `<div style="display:flex;justify-content:center">${['sword', 'mage', 'tamer'].map(k => AV.hero(Object.assign({}, ME.a, {job: k}), {size: 130, mini: 1, rank: 3})).join('')}</div>`;
+    $('chestPic').innerHTML = H.up ? heroPic(p, {size: 190}) : `<div style="display:flex;justify-content:center">${['sword', 'mage', 'dragoon'].map(k => AV.hero(Object.assign({}, ME.a, {job: k}), {size: 130, mini: 1, rank: 3})).join('')}</div>`;
     $('chestTitle').textContent = H.up ? `🎉 升階了！你現在是「${HJOB[j].rk[r - 1]}」` : '⚔️ 你的角色可以選職業了！';
-    $('chestText').innerHTML = H.up ? `衣服和裝備換新的了${SK_N[r - 1] > SK_N[r - 2] ? `，技能「${HJOB[j].sk}」可以用 ${SK_N[r - 1]} 次` : ''}。` : '劍士、弓手、法師、學者、馴獸師，每種職業的技能都不一樣，打 BOSS 的時候可以用。<br>能力看你平常練什麼：你以前練的已經都算進去了。';
+    $('chestText').innerHTML = H.up ? `衣服和裝備換新的了${SK_N[r - 1] > SK_N[r - 2] ? `，技能「${HJOB[j].sk}」可以用 ${SK_N[r - 1]} 次` : ''}。` : '劍士、法師、守護者、忍者、龍騎士……一共 11 種，每種職業的技能都不一樣，打 BOSS 的時候可以用。<br>能力看你平常練什麼：你以前練的已經都算進去了。';
     $('chestOk').textContent = '知道了'; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = H.up ? '看我的角色' : '去選職業';
     $('chestWear').onclick = () => { $('chest').classList.add('hidden'); openHero(H.up ? 'st' : 'job'); };
     $('chest').classList.remove('hidden'); if (H.up) confetti();
