@@ -16,6 +16,10 @@ for (const i of cat('ear')) say(i.id === 'none' || AV.ear(i.id), `耳朵 ${i.nam
 for (const i of cat('scene')) say(AV.scenes.includes(i.id), `場景 ${i.name} 沒有圖（SCN）`);
 for (const i of cat('lay')) say(AV.lays[i.id] && (i.id === 'page' || web.includes('.l-' + i.id)), `版面 ${i.name} 沒有小圖示或樣式`);
 for (const i of cat('pose')) say(i.id === 'stand' || web.includes('.po-' + i.id), `動作 ${i.name} 沒有動畫樣式`);
+// 稱號：要的徽章都真的有；不能用會掉下去的徽章（答對率）；代號 t 要對得上
+{ const bd = new Set([...gs.matchAll(/\{ id: '(\w+)', icon: '[^']+', name: '[^']+', desc:/g)].map(m => m[1])), nm = new Set();
+  for (const i of cat('ttl')) { if (i.id === 'none') continue; say(i.need.length >= 3 && i.need.every(b => bd.has(b)), `稱號「${i.name}」要的徽章不存在：${i.need.filter(b => !bd.has(b))}`); say(!i.need.some(b => ['acc90', 'cloze85'].includes(b)), `稱號「${i.name}」用了會掉下去的徽章`); say(i.t === 'ttl:' + i.id && i.en && i.r >= 1 && i.r <= 3 && !nm.has(i.name), `稱號「${i.name}」的設定不完整或名字重複`); nm.add(i.name); }
+  const ser = [...(gs.match(/const BADGE_SERIES = \[([\s\S]*?)\n\];/) || [])[1].matchAll(/'(\w+)'/g)].map(m => m[1]); for (const b of bd) say(ser.includes(b), `徽章 ${b} 沒有放進分類（BADGE_SERIES）`); }
 // 1) 清單上的都有圖；bg 可以只有顏色，不檢查
 for (const k of ['top', 'acc', 'deco', 'hold', 'pet', 'pacc']) for (const i of cat(k)) {
   if (i.id === 'none' || i.id === J.default[k] || (k === 'top' && i.id === 'tee')) continue;   // T 恤就是「其他都不是」的那一種

@@ -715,7 +715,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .l-web{background:#1d1528}.l-web .hs{opacity:.4}.l-web .hr{left:50%;right:auto;top:20px;width:min(100%,400px);transform:translateX(-50%);background:none;z-index:0}.l-web .radar .rg{stroke:rgba(255,255,255,.6)}.l-web .hh{left:0;width:100%;bottom:62px;z-index:1}.l-web .hh .hero{height:235px}.l-web .hn{z-index:2;top:auto;bottom:12px;left:14px}.l-web .hn b{font-size:1.35rem}.l-web .hk{z-index:2;bottom:10px;right:10px;width:auto}
 /* 攻塔紀錄 */
 .l-tower .hs{right:0}.l-tower::before{content:"";position:absolute;right:0;top:0;bottom:0;width:46%;background:repeating-linear-gradient(0deg,#8a7452 0 3px,transparent 3px 46px),repeating-linear-gradient(90deg,transparent 0 58px,#a8967a 58px 61px),#cbb89a;border-left:6px solid #8a7452}.l-tower .hh{left:12%;bottom:80px;width:56%}.l-tower .hr{background:rgba(40,28,14,.82);top:16px;width:42%}.l-tower .hk{background:rgba(40,28,14,.86);width:42%;right:7px}
-#heroBody>*,#heroPane>*{min-width:0;max-width:100%}.htabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:12px 0 10px}.htabs button{font:inherit;font-weight:700;border:0;border-bottom:3px solid var(--line);background:none;color:var(--muted);padding:9px 2px;cursor:pointer;min-height:44px}.htabs button[aria-selected="true"]{color:var(--ink);border-color:#c98a12}
+#heroBody>*,#heroPane>*{min-width:0;max-width:100%}.htabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:12px 0 10px}.htabs button{font:inherit;font-weight:700;border:0;border-bottom:3px solid var(--line);background:none;color:var(--muted);padding:9px 2px;cursor:pointer;min-height:44px}.htabs button[aria-selected="true"]{color:var(--ink);border-color:#c98a12}
 .hstl{display:grid;gap:10px;margin-bottom:10px}.hstl>div{grid-template-columns:5.4em minmax(0,1fr) 2em}.hstl small{grid-column:2/-1;color:var(--muted);font-size:.85rem;margin-top:-6px}
 .hjobs{display:grid;grid-auto-flow:column;grid-auto-columns:168px;gap:10px;margin-bottom:6px}.hjobs button,.hpick button{font:inherit;color:inherit;border:2px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;padding:8px;display:grid;justify-items:center;align-content:start;gap:3px;text-align:center;line-height:1.4}.hjobs .pic{width:100%;display:grid;place-items:center;border-radius:10px;padding:6px 0;background:linear-gradient(180deg,color-mix(in srgb,var(--jc) 20%,var(--card)),color-mix(in srgb,var(--jc) 45%,var(--card)))}.hjobs small,.hpick small{font-size:.82rem;color:var(--muted)}.hjobs .nx{color:var(--ink);font-weight:700}.hjobs .rst{color:#c98a12;margin-left:4px}.hjobs .rst i{color:var(--line)}
 .hpick,.hjobs{overflow-x:auto;padding:3px 3px 8px;scroll-snap-type:x proximity}.hpick{display:grid;grid-auto-flow:column;grid-auto-columns:112px;gap:8px;margin-bottom:6px}.hpick button,.hjobs button{scroll-snap-align:start}.hpick svg.scn{border-radius:10px}.hpick .lock>:first-child{opacity:.62}.hjobs button[aria-pressed="true"],.hpick button[aria-pressed="true"]{border-color:#c98a12;box-shadow:0 0 0 2px #f2c94c}
@@ -749,6 +749,11 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .twpick{display:grid;gap:8px;margin-bottom:8px}.twpick>b{font-size:1.1rem}.twpick>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px}.twpick button{font:inherit;border:2px solid #c98a12;border-radius:14px;background:#fffaf0;color:#1c2321;cursor:pointer;padding:10px 6px;display:grid;justify-items:center;gap:1px;line-height:1.35;text-align:center}.twpick button i{font-style:normal;font-size:1.8rem}.twpick button small{font-size:.84rem}
 .rhero .hero{overflow:visible}
 @container (max-width:420px){.hcard .hn b{font-size:1.35rem}}
+.hnr{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;font-size:.78rem;font-weight:800;line-height:1.5;white-space:nowrap;vertical-align:middle;text-shadow:none;letter-spacing:.02em}
+.hnr.r1{background:#dcefe2;color:#1d5a38;box-shadow:inset 0 0 0 1px #8cc4a2}.hnr.r2{background:#dfe6ff;color:#2b3a8f;box-shadow:inset 0 0 0 1px #8fa2ea}.hnr.r3{background:linear-gradient(100deg,#ffe9a0,#fff7d6 45%,#ffd35c);color:#6b4300;box-shadow:inset 0 0 0 1px #d9a21a}
+.hcard .hn .hnr{font-size:.86rem}.hnew{background:#b8323f;color:#fff;border-radius:99px;padding:1px 7px;font-size:.78rem}.plp .hnr{margin:2px 0 0;font-size:.7rem;padding:0 6px}
+.tt{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0}.tt.on{border-color:#c98a12;box-shadow:0 0 0 1px #c98a12}.tt.off .hnr{filter:grayscale(.75);opacity:.8}.th{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.th .hnr{margin:0;font-size:.95rem;padding:2px 11px}.th small,.th .trr{color:var(--muted);font-size:.85rem}.th u{margin-left:auto;text-decoration:none;font-weight:700;font-size:.9rem}.th button{margin-left:auto;min-height:42px}
+.tn{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px;margin-top:8px}.tb{border:1px dashed var(--line);border-radius:10px;padding:5px 9px;font-size:.88rem;color:var(--muted)}.tb.ok{border-style:solid;color:var(--ink);font-weight:700}.tb small{display:block;font-weight:400;font-size:.78rem;line-height:1.4}.ttcap{font-weight:800;margin:16px 0 4px}
 @media (max-width:420px){.hcard{height:400px}.hcard .hh .hero{height:270px}.l-card .hh .hero{height:250px}.l-battle .hh .hero{height:290px}.l-poster .hh .hero{height:530px}.l-book .hh .hero{height:206px}.l-web .hh .hero{height:215px}.hbars b{font-size:.8rem}.twgo{grid-template-columns:auto minmax(0,1fr)}.twgo em{grid-column:2}.mehero .mt{max-width:50%;padding:6px 10px}.arena .ahero{height:60px;top:40px;width:44px}.arena .ahero .hero{height:60px}.arena.hasme .say{padding-right:48px}}
 @media (prefers-reduced-motion:no-preference){
 .hero .hup{animation:hbr 3s ease-in-out infinite}.hero .hcape{transform-box:fill-box;transform-origin:50% 0;animation:hcp 3.4s ease-in-out infinite}.hero .haura{transform-origin:100px 112px;animation:hsp 24s linear infinite}.hero .hwing{transform-origin:0 100px;animation:hwg 2.6s ease-in-out infinite}.hero .horb{animation:hgl 2s ease-in-out infinite}.hero .hbook{animation:hbk 2.8s ease-in-out infinite}.hero .hflag{transform-box:fill-box;transform-origin:0 50%;animation:hfl 1.6s ease-in-out infinite}.hero .hpet{transform-box:fill-box;transform-origin:50% 100%;animation:hpt 1.7s ease-in-out infinite}.hero .hhead{transform-origin:100px 96px}
@@ -803,11 +808,11 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <button type="button" class="mehero hidden" id="meHero"></button>
     <button type="button" class="meav" id="meAv" aria-label="換造型"></button>
     <div class="meinfo">
-      <div class="mename"><b id="meName"></b><span class="lv" id="meLv"></span><span class="mettl" id="meTitle"></span></div>
+      <div class="mename"><b id="meName"></b><span id="meHnr"></span><span class="lv" id="meLv"></span><span class="mettl" id="meTitle"></span></div>
       <div class="xpbar" aria-hidden="true"><span id="meXpBar"></span></div>
       <div class="xptxt" id="meXp"></div>
     </div>
-    <div class="mebtns"><button type="button" class="ghostbtn" id="meEdit">🎨 換造型</button><button type="button" class="ghostbtn" id="meTr">🎁 寶物</button><button type="button" class="ghostbtn" id="meShop">🛒 商店</button><button type="button" class="ghostbtn" id="meGift">💝 送禮物</button><button type="button" class="ghostbtn hidden" id="meAsk">✍️ 出題</button><button type="button" class="ghostbtn" id="meDuel">🤺 單字對戰</button><button type="button" class="ghostbtn" id="meBoss">👹 BOSS 戰</button></div>
+    <div class="mebtns"><button type="button" class="ghostbtn" id="meEdit">🎨 換造型</button><button type="button" class="ghostbtn" id="meTr">🎁 寶物</button><button type="button" class="ghostbtn" id="meShop">🛒 商店</button><button type="button" class="ghostbtn" id="meGift">💝 送禮物</button><button type="button" class="ghostbtn hidden" id="meTtl">🎖️ 稱號</button><button type="button" class="ghostbtn hidden" id="meAsk">✍️ 出題</button><button type="button" class="ghostbtn" id="meDuel">🤺 單字對戰</button><button type="button" class="ghostbtn" id="meBoss">👹 BOSS 戰</button></div>
       <div class="petbox hidden" id="petBox"></div>
   </div>
   <div class="taskban hidden" id="taskBan">
@@ -1051,6 +1056,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   <div class="field hidden" id="rBadgesBox">
     <div class="label">我的徽章</div>
     <div class="newbadge" id="rNew"></div>
+    <div class="newbadge" id="rTtl"></div>
     <div class="newbadge" id="rCh"></div>
     <div class="badges" id="rBadges"></div>
   </div>
@@ -1112,7 +1118,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=d4177f73"></script>
+<script src="avatar.js?v=5b1deb9b"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -1978,7 +1984,7 @@ function fetchBadges(force){
   badgePromise = fetch(SHEET_URL + '?action=badges').then(r => r.json()).then(j => {
     badgePromise = null;
     if (!j.ok || !j.defs) return badgeData;   // 舊版成績程式還沒有徽章功能
-    badgeData = j; badgeAt = Date.now(); return j;
+  badgeData = j; badgeAt = Date.now(); setTimeout(drawTtlBtn, 0); return j;
   }).catch(() => { badgePromise = null; return badgeData; });
   return badgePromise;
 }
@@ -1993,22 +1999,33 @@ function bic(seat){
   return `<span class="bic" title="${ids.length} 個徽章">${ic}${ids.length > 3 ? '<small>+' + (ids.length - 3) + '</small>' : ''}</span>`;
 }
 const avm = () => (boardData && boardData.av) || {};
+// ===== 稱號（12/26）：徽章湊齊一組就有，自己選一個，跟在名字後面 =====
+// 清單在 avatar-items.json 的 ttl（need＝要哪幾個徽章，r＝1 特別／2 稀有／3 傳說）；選了哪一個存在造型裡，所以看得到造型的地方都有稱號。
+// 不放「答對率 85%／90%」那種會掉下去的徽章：不然學生會為了保住稱號，不敢去碰難的題目。
+const TTR = ['', '特別', '稀有', '傳說'];
+const ttlOn = () => !!(badgeData && badgeData.ttl && AV.map && AV.map.ttl);   // 舊版成績程式還沒有稱號
+const ttlOf = a => { const i = a && a.ttl && a.ttl !== 'none' && window.AV && AV.map && AV.map.ttl && AV.map.ttl[a.ttl]; return i || null; };
+const ttlTag = a => { const i = ttlOf(a); return i ? `<span class="hnr r${i.r}" title="${esc(i.en)}">${esc(i.name)}</span>` : ''; };
+const ttlAll = () => AV.map && AV.map.ttl ? Object.values(AV.map.ttl).filter(i => i.need) : [];
+const ttlGot = ids => ttlAll().filter(i => i.need.every(b => ids.includes(b)));
+const myBadges = () => (badgeData && badgeData.badges && badgeData.badges[$('seat').value]) || [];
 function myShow(){ const seat = +$('seat').value, M = avm()[seat]; return ((ME && ME.seat === seat && ME.show) || (M && M.show) || []).slice(); }
 function drawBadgeBook(){
   if (!badgeData) return;
   const seat = $('seat').value, mine = (badgeData.badges && badgeData.badges[seat]) || [];
-  const canPick = PIN_OK && ME, show = myShow().filter(id => mine.includes(id)), total = badgeData.defs.length;
+  const canPick = PIN_OK && ME, show = myShow().filter(id => mine.includes(id)), total = badgeData.defs.length, big = ttlOn() ? 100 : total;
   // 徽章收集進度：收集到一定數量會解鎖特殊寶物
-  const goals = [[10, 'b10'], [20, 'b20'], [30, 'b30'], [total, 'b40']].map(([n, t]) => {
+  const goals = [[10, 'b10'], [20, 'b20'], [30, 'b30'], [big, 'b40']].map(([n, t]) => {
     const tr = AV.items && (AV.items.treasures || []).find(x => x.t === t);
-    return tr ? `<span class="goal${mine.length >= n ? ' ok' : ''}">${mine.length >= n ? '💎' : '🔒'} ${n === total ? '全部 ' + n : n} 個 → ${esc(tr.name)}</span>` : '';
+    return tr ? `<span class="goal${mine.length >= n ? ' ok' : ''}">${mine.length >= n ? '💎' : '🔒'} ${n} 個 → ${esc(tr.name)}</span>` : '';
   }).join('');
   const head = `<div class="bkhead"><b>已收集 ${mine.length} / ${total} 個徽章</b><div class="bkbar"><i style="width:${Math.round(mine.length / total * 100)}%"></i></div>${goals}` +
+    (ttlOn() ? `<button type="button" class="ghostbtn" id="bkTtl">🎖️ 稱號 ${ttlGot(mine).length} / ${ttlAll().length}：徽章湊齊一組就有</button>` : '') +
     (canPick ? `<div class="hint">點已經拿到的徽章，選擇要在排行榜上展示哪幾個（最多 3 個，已選 ${show.length} 個）<span id="showMsg"></span></div>` : '<div class="hint">輸入個人密碼後，可以選擇排行榜上要展示的徽章。</div>') + '</div>';
   const TIER = ['', '銅', '銀', '金', '鑽石'];
   const card = d => {
     const got = mine.includes(d.id), on = show.includes(d.id);
-    return `<div class="bk t${d.tier || 2}${got ? '' : ' off'}${got && canPick ? ' pick' : ''}${on ? ' shown' : ''}" data-b="${d.id}"${got && canPick ? ' role="button" tabindex="0"' : ''}><span class="bi">${d.icon}</span><div><b>${esc(d.name)}<span class="tierlb">${TIER[d.tier || 2]}</span></b><small>${esc(d.desc)}</small></div>${on ? '<span class="got">⭐ 展示中</span>' : got ? '<span class="got">✓</span>' : ''}</div>`;
+    return `<div class="bk t${d.tier || 2}${got ? '' : ' off'}${got && canPick ? ' pick' : ''}${on ? ' shown' : ''}" data-b="${d.id}"${got && canPick ? ' role="button" tabindex="0"' : ''}><span class="bi">${d.sec && !got ? '❓' : d.icon}</span><div><b>${d.sec && !got ? '？？？' : esc(d.name)}<span class="tierlb">${TIER[d.tier || 2]}</span></b><small>${d.sec && !got ? '提示：' + esc(d.hint) : esc(d.desc)}</small></div>${on ? '<span class="got">⭐ 展示中</span>' : got ? '<span class="got">✓</span>' : ''}</div>`;
   };
   // 依分類分組（堅持、題量、精準…），每組顯示收集進度
   const cats = badgeData.cats && badgeData.cats.length ? badgeData.cats : [{name: '', icon: ''}];
@@ -2017,6 +2034,7 @@ function drawBadgeBook(){
     if (!ds.length) return '';
     return (c.name ? `<div class="bkcat">${c.icon} ${esc(c.name)}<small>${ds.filter(d => mine.includes(d.id)).length} / ${ds.length}</small></div>` : '') + ds.map(card).join('');
   }).join('');
+  if ($('bkTtl')) $('bkTtl').onclick = () => canPick && heroOn() ? openHero('ttl') : ($('bkTtl').textContent = '🎖️ 先輸入個人密碼，才能看稱號');
   if (canPick) $('badgeBookBody').querySelectorAll('.bk.pick').forEach(el => el.onclick = el.onkeydown = ev => {
     if (ev.type === 'keydown' && ev.key !== 'Enter' && ev.key !== ' ') return;
     const id = el.dataset.b, cur = myShow().filter(x => mine.includes(x));
@@ -2042,6 +2060,13 @@ async function saveShow(ids){
     if (boardData) drawBoard();
   } catch (e) { if ($('showMsg')) $('showMsg').textContent = '　⚠️ ' + e.message; }
 }
+// 首頁的稱號按鈕：有稱號還沒看過就亮一個數字
+function drawTtlBtn(){
+  const b = $('meTtl'), on = ttlOn() && ME && PIN_OK && heroOn(); b.classList.toggle('hidden', !on); if (!on) return;
+  let seen = []; try { seen = JSON.parse(localStorage.getItem('ttlSeen|' + ME.seat) || '[]'); } catch (e) {}
+  const n = ttlGot(myBadges()).filter(i => !seen.includes(i.id)).length;
+  b.innerHTML = `🎖️ 稱號${n ? ` <span class="hnew">${n} 個新的</span>` : ''}`; b.onclick = () => openHero('ttl');
+}
 async function renderBadges(){
   const j = await fetchBadges(true);
   if (!j) return;
@@ -2055,6 +2080,13 @@ async function renderBadges(){
   $('rBadges').innerHTML = mine.map(id => defs[id] ? `<span class="badge${fresh.includes(id) ? ' new' : ''}" title="${esc(defs[id].desc)}">${defs[id].icon} ${esc(defs[id].name)}</span>` : '').join('');
   $('rNew').textContent = fresh.length ? '🎉 獲得新徽章：' + fresh.map(id => defs[id] ? defs[id].icon + ' ' + defs[id].name : '').join('、') : '';
   if (fresh.length && !$('result').classList.contains('hidden')) { burst($('rNew')); SND.win(false); }
+  // 新稱號：剛湊齊的馬上可以戴
+  if (ttlOn() && PIN_OK && ME) {
+    const had = ttlGot(old).map(i => i.id), neu = old.length ? ttlGot(mine).filter(i => !had.includes(i.id)) : [];
+    $('rTtl').innerHTML = neu.length ? `🎖️ 解鎖稱號：${neu.map(i => ttlTag({ttl: i.id})).join(' ')} <button type="button" class="minibtn" id="rTtlGo">戴上</button>` : '';
+    if (neu.length) $('rTtlGo').onclick = () => { openHero('ttl'); };
+    drawTtlBtn();
+  }
   $('rBadgesBox').classList.remove('hidden');
   if (typeof drawBoard === 'function' && boardData) drawBoard();   // 排行榜旁的徽章一起更新
 }
@@ -3032,6 +3064,7 @@ function drawMe(){
   drawPet();
   setTimeout(drawHero, 0);   // 等名字填好
   $('meName').textContent = TEACHERS[ME.seat] || $('sname').value || (seatNo(ME.seat) + ' 號');
+  $('meHnr').innerHTML = ttlTag(ME.a); drawTtlBtn();
   $('meLv').textContent = 'Lv.' + ME.lv;
   $('meTitle').innerHTML = esc(ME.title) + (AV.items && AV.items.treasures ? `<span class="trcount">・💎 寶物 ${trList().filter(t => (ME.tr || []).includes(t.t)).length}/${trList().length}</span>` : '') + (ME.coin != null ? `<span class="trcount">・<span class="coin">🪙 ${ME.coin}</span></span>` : '');
   $('meShop').classList.toggle('hidden', ME.coin == null);
@@ -4129,7 +4162,7 @@ function heroRadar(st){
 function heroCard(p){
   const j = jobOf(p.a), J = HJOB[j], r = rankOf(j, p.st), a = AV.norm(p.a), it = (p.show || []).slice(0, 3).map(id => { const b = badgeData && (badgeData.defs || []).find(x => x.id === id); return b ? `<span title="${esc(b.name)}">${b.icon}</span>` : ''; }).join('');
   return `<div class="hcard l-${a.lay} j-${j}" style="--jc:${AV.jobc[j][0]};--jd:${AV.jobc[j][1]};--jt:${AV.jobc[j][3]}"><div class="hs">${AV.scene(a.scene)}</div><button type="button" class="hh" aria-label="點一下，看${esc(J.sk)}">${heroPic(p)}</button>` +
-    `<div class="hsay" lang="en">${esc(AV.map.say ? AV.map.say[a.say].name : '')}</div><div class="hn"><b>${esc(p.name)}</b><span>Lv.${p.lv}${p.title ? '・' + esc(p.title) : ''}</span></div><div class="hk"><b>${J.ic} ${J.rk[r - 1]}</b><span class="rst" aria-label="第 ${r} 階">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span>${it ? `<span class="hbd">${it}</span>` : ''}</div>` +
+    `<div class="hsay" lang="en">${esc(AV.map.say ? AV.map.say[a.say].name : '')}</div><div class="hn"><b>${esc(p.name)}${ttlTag(p.a)}</b><span>Lv.${p.lv}${p.title ? '・' + esc(p.title) : ''}</span></div><div class="hk"><b>${J.ic} ${J.rk[r - 1]}</b><span class="rst" aria-label="第 ${r} 階">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span>${it ? `<span class="hbd">${it}</span>` : ''}</div>` +
     `<div class="hr">${heroRadar(p.st)}</div><div class="hbars">${p.st.map((v, i) => `<span><b>${HST[i][0]}</b><i><em style="width:${v}%"></em></i><u>${v}</u></span>`).join('')}</div></div>`;
 }
 const heroMe = a => ({a: a || ME.a, st: ME.st, lv: ME.lv, title: ME.title, name: $('meName').textContent, petLv: a && a.pet ? petLvOf(a.pet) : ME.petLv, petXp: ME.petXp, show: ME.show});
@@ -4173,16 +4206,31 @@ function openHeroOf(seat){   // 從排行榜點別人的頭像
 $('heroClose').onclick = () => { $('heroModal').classList.add('hidden'); HR = null; };
 function drawHeroPage(){
   const w = HR.who, p = w || heroMe(HR.a), box = $('heroBody');
-  $('heroTitle').textContent = w ? w.name + ' 的角色' : '我的角色'; $('heroSub').textContent = w ? HJOB[jobOf(w.a)].say : '練什麼就長什麼，每個人都不一樣';
-  const tabs = [['st', '能力'], ['job', '職業'], ['hold', '道具'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作'], ['say', '招呼']];
+  $('heroTitle').innerHTML = w ? esc(w.name) + ttlTag(w.a) + ' 的角色' : '我的角色'; $('heroSub').textContent = w ? HJOB[jobOf(w.a)].say : '練什麼就長什麼，每個人都不一樣';
+  const tabs = [['st', '能力'], ['job', '職業'], ...(ttlOn() ? [['ttl', '稱號']] : []), ['hold', '道具'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作'], ['say', '招呼']];
   box.innerHTML = heroCard(p) + (w ? '' : `<div class="htabs" role="tablist">${tabs.map(([k, t]) => `<button type="button" role="tab" data-t="${k}" aria-selected="${HR.tab === k}">${t}</button>`).join('')}</div><div id="heroPane"></div>`);
   box.querySelector('.hh').onclick = e => { heroAct(e.currentTarget, 'atk'); SND.ok(0); };
   if (w) { box.insertAdjacentHTML('beforeend', `<div class="hisay hint"><span lang="en">“${esc(AV.map.say[AV.norm(w.a).say].name)}”</span> ${esc(AV.map.say[AV.norm(w.a).say].zh || '')}</div><div id="hiBox"></div>`); drawHi(); return; }
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { HR.tab = b.dataset.t; box.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-selected', x === b)); drawHeroPane(); });
   drawHeroPane();
 }
-const HCAT = ['job', 'hold', 'scene', 'lay', 'pose', 'say'], lockWhy = it => it.how || 'Lv.' + it.lv + ' 解鎖';
+const HCAT = ['job', 'ttl', 'hold', 'scene', 'lay', 'pose', 'say'], lockWhy = it => it.how || 'Lv.' + it.lv + ' 解鎖';
 const heroCat = k => AV.items.cats.find(c => c.key === k).items;
+// 稱號：已經有的可以戴；還沒有的，列出差哪幾個徽章（最接近的排前面）
+function drawTtlPane(el, msg){
+  const mine = myBadges(), defs = badgeDefs(), miss = i => i.need.filter(b => !mine.includes(b)).length, wear = AV.norm(ME.a).ttl, cur = HR.a.ttl;
+  const L = ttlAll().sort((a, b) => !!miss(a) - !!miss(b) || (miss(a) ? miss(a) - miss(b) || a.r - b.r : b.r - a.r)), got = L.filter(i => !miss(i));
+  let seen = []; try { seen = JSON.parse(localStorage.getItem('ttlSeen|' + ME.seat) || '[]'); localStorage.setItem('ttlSeen|' + ME.seat, JSON.stringify(got.map(i => i.id))); } catch (e) {} drawTtlBtn();
+  const chip = b => { const d = defs[b], ok = mine.includes(b), hide = d && d.sec && !ok; return d ? `<span class="tb${ok ? ' ok' : ''}">${hide ? '❓' : d.icon} ${hide ? '秘密徽章' : esc(d.name)}${ok ? ' ✓' : ''}<small>${ok ? '' : hide ? '提示：' + esc(d.hint) : esc(d.desc)}</small></span>` : ''; };
+  const row = i => { const m = miss(i); return `<div class="tt r${i.r}${m ? ' off' : ''}${cur === i.id ? ' on' : ''}"><div class="th">${ttlTag({ttl: i.id})}<small lang="en">${esc(i.en)}</small><span class="trr">${TTR[i.r]}${!m && !seen.includes(i.id) ? '・<b>新</b>' : ''}</span>${m ? `<u>還差 ${m} 個</u>` : `<button type="button" class="${wear === i.id ? 'ghostbtn' : 'minibtn'}" data-tt="${i.id}">${wear === i.id ? '拿下來' : '戴上'}</button>`}</div><div class="tn">${i.need.map(chip).join('')}</div></div>`; };
+  el.innerHTML = `<div class="hint" role="status" id="ttMsg">${msg || (got.length ? `你有 <b>${got.length}</b> 個稱號，選一個戴在名字後面，排行榜和園地都看得到。` : '徽章湊齊一組就有稱號，會跟在名字後面。最接近的排在最上面。')}</div>${got.map(row).join('')}${got.length < L.length ? `<div class="ttcap">還沒拿到的</div>` : ''}${L.filter(miss).map(row).join('')}`;
+  el.querySelectorAll('[data-tt]').forEach(b => b.onclick = async () => {
+    const id = b.dataset.tt === wear ? 'none' : b.dataset.tt, h = HR; el.querySelectorAll('[data-tt]').forEach(x => x.disabled = true); $('ttMsg').textContent = '換稱號中…';
+    const j = await postJ({type: 'avatar', avatar: Object.assign(AV.norm(ME.a), {ttl: id})}); if (HR !== h) return;
+    const ok = j.ok && AV.norm(j.a).ttl === id; if (j.ok) { ME.a = j.a; HR.a.ttl = AV.norm(j.a).ttl; drawMe(); $('heroBody').querySelector('.hcard').outerHTML = heroCard(heroMe(HR.a)); $('heroBody').querySelector('.hh').onclick = e => heroAct(e.currentTarget, 'atk'); }
+    if (HR.tab === 'ttl') { const top = el.closest('.gfbody'); drawTtlPane(el, ok ? id === 'none' ? '拿下來了。' : `✓ 戴上了：<b>${esc($('meName').textContent)}</b>${ttlTag(j.a)}` : j.ok ? '這個稱號要再等一下才能戴（徽章剛更新，約 5 分鐘）' : '⚠️ ' + esc(j.error || '沒有存成功')); if (ok && id !== 'none') { heroAct($('heroBody').querySelector('.hh'), 'win', 1200); top.scrollTo({top: 0, behavior: 'smooth'}); } }
+  });
+}
 function drawHeroPane(msg){
   const el = $('heroPane'), t = HR.tab, st = ME.st;
   if (t === 'st') {
@@ -4190,6 +4238,7 @@ function drawHeroPane(msg){
     el.innerHTML = `<div class="hstl">${st.map((v, k) => `<div><b>${HST[k][2]} ${HST[k][0]}</b><i><em style="width:${v}%"></em></i><u>${v}</u><small>${HST[k][1]}</small></div>`).join('')}</div><div class="hint">越低的長越快。你現在練<b>${HST[i][1]}</b>最划算：大約再答對 ${n} 題，${HST[i][0]}就 +1。答對才算，錯題重做不算。能力不能用代幣買。</div>`;
     return;
   }
+  if (t === 'ttl') { drawTtlPane(el, msg); return; }
   const cur = HR.a[t], own = it => owned(it, t), items = t === 'hold' ? heroCat(t).slice().sort((a, b) => owned(b, t) - owned(a, t) || !!b.s - !!a.s || (a.s || a.lv || 0) - (b.s || b.lv || 0)) : heroCat(t);
   if (t === 'job') el.innerHTML = `<div class="hjobs">${items.map(it => { const J = HJOB[it.id], r = rankOf(it.id, st), v = jobVal(it.id, st), nx = HERO_NEED[r], ok = jobOpen(it.id, st); return `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" style="--jc:${AV.jobc[it.id][0]}"><span class="pic">${AV.hero(Object.assign({}, HR.a, {job: it.id, pose: 'stand'}), {size: 112, mini: 1, rank: r})}</span><b>${J.ic} ${it.name}</b><span>${J.rk[r - 1]}<span class="rst">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span></span><small>${J.st < 0 ? '' : it.id === 'dragoon' ? `技能「${J.sk}」（連對 ${DRG_RUN[r - 1]} 題）：` : `技能「${J.sk}」×${SK_N[r - 1]}：`}${J.say}</small><small class="nx">${ok ? `${jobStat(it.id)} ${v}` : `🔒 ${J.st.map(i => `${HST[i][0]} ${st[i]}/${JOB_OPEN}`).join('、')}`}${!ok ? '' : nx ? `，到 ${nx} 升「${J.rk[r]}」` : '・最高階'}</small></button>`; }).join('')}</div><div class="hint">隨時可以換職業，不用代幣，每個職業的階級分開算。後面 5 個是進階職業，兩種能力都到 ${JOB_OPEN} 才能轉。技能在打 BOSS 和試煉之塔的時候用（三人團、聖獸出擊不能用）。</div>`;
   else el.innerHTML = `<div class="hpick">${items.map(it => `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" class="${own(it) ? '' : 'lock'}">${t === 'hold' ? `<span class="hth" style="width:84px;height:84px">${AV.hero(Object.assign({}, HR.a, {hold: it.id, pose: 'stand'}), {size: 84, mini: 1, rank: rankOf(jobOf(HR.a), st)})}</span>` : AV.thumb(HR.a, t, it.id, 84)}<b>${t === 'say' ? '' : esc(it.name)}</b><small>${own(it) ? '✓ 有了' : it.s ? it.s + ' 🪙' : '🔒 ' + esc(lockWhy(it))}</small>${it.zh ? `<small>${esc(it.zh)}</small>` : ''}</button>`).join('')}</div>`;
@@ -4259,13 +4308,13 @@ function drawPlaza(){
   const mob = L.map(p => ({p})); pals.forEach((x, i) => mob.splice(Math.min(mob.length, 2 + i * 3), 0, {x}));
   const rows = big.length ? 3 : Math.max(1, Math.min(3, Math.ceil(mob.length / 5))), taken = new Set(), cell = []; big.forEach((b, i) => { for (const c of [0, 1]) for (const r of [0, 1]) taken.add((i * 5 + c) + ',' + r); });
   let cols = big.length ? big.length * 5 - 3 : 0; for (let c = 0; cell.length < mob.length; c++) { cols = Math.max(cols, c + 1); for (let r = 0; r < rows && cell.length < mob.length; r++) if (!taken.has(c + ',' + r)) cell.push([c, r]); }
-  const box = $('plBody').clientWidth - 2 * parseFloat(getComputedStyle($('plBody')).paddingLeft), cw = Math.max(100, Math.min(150, (box - 60) / cols)), w = Math.round(Math.max(box, cols * 100 + 60)), h = rows * 134 + 66, hr = new Date().getHours(), sent = new Set(PLZ.sent.map(x => x[0]));
+  const box = $('plBody').clientWidth - 2 * parseFloat(getComputedStyle($('plBody')).paddingLeft), cw = Math.max(100, Math.min(150, (box - 60) / cols)), w = Math.round(Math.max(box, cols * 100 + 60)), h = rows * 150 + 62, hr = new Date().getHours(), sent = new Set(PLZ.sent.map(x => x[0]));
   const say = p => AV.map.say[AV.norm(p.a).say], old = $('plBody').querySelector('.plfield'), sx = old && YK === PLC ? old.scrollLeft : 0; if (YK !== PLC) YP = {}; YK = PLC;
   const pos = (k, x, y, H, r) => { const q = YP[k] || [0, 0]; return `data-k="${k}" data-r="${r}" style="left:${x}px;top:${y}px;z-index:${Math.round(y + H + q[1])};transform:translate(${q[0].toFixed(0)}px,${q[1].toFixed(0)}px)"`; };
   const bg = big.map((b, i) => { const z = [116, 132, 150, 172, 186, 200][b.stage] || 150, m = bstMood(b), T = bstNew() && BSTSAY[bstFeel(b)]; return `<button type="button" class="plp bst" data-b="${b.cls}" ${pos('b' + b.cls, Math.round(i * 5 * cw + 14 + (200 - z) / 2), 46 + (200 - z) / 2, z + 26, b.stage && m !== 'sleep' ? '120,70' : '0,0')} aria-label="${b.cls} 的聖獸${b.name}">${T ? `<span class="bub" lang="en">${esc(T[0])}</span>` : ''}<span class="wk">${bstPic(b, z)}</span><b>${b.name}</b></button>`; }).join('');
-  const mb = mob.map((o, i) => { const [c, r] = cell[i], x = Math.round(c * cw + 14 + r * 26), y = 52 + r * 134;
-    if (o.x) { const id = o.x.id.split(':')[1]; return `<button type="button" class="plp pal" data-pal="${id}" ${pos('p' + id, x, y, 134, '110,60')} aria-label="夥伴${esc(o.x.name)}"><span class="wk">${AV.pal(id, 104, o.x.name)}</span><b>${esc(o.x.name)}</b></button>`; }
-    const p = o.p; return `<button type="button" class="plp${p.s === me ? ' me' : ''}" data-s="${p.s}" ${pos('s' + p.s, x, y, 134, '46,22')} aria-label="${esc(p.n)}，${HJOB[jobOf(p.a)].rk[rankOf(jobOf(p.a), p.st) - 1]}">${c % 3 === r || p.s === me ? `<span class="bub" lang="en">${esc(say(p).name)}</span>` : ''}<span class="wk">${plHero(p, {size: 112})}</span><b>${p.on ? '<i title="今天練過了">✨</i>' : ''}${esc(p.n)}${sent.has(p.s) ? ' 👋' : ''}</b></button>`; }).join('');
+  const mb = mob.map((o, i) => { const [c, r] = cell[i], x = Math.round(c * cw + 14 + r * 26), y = 52 + r * 150;
+    if (o.x) { const id = o.x.id.split(':')[1]; return `<button type="button" class="plp pal" data-pal="${id}" ${pos('p' + id, x, y, 146, '110,60')} aria-label="夥伴${esc(o.x.name)}"><span class="wk">${AV.pal(id, 104, o.x.name)}</span><b>${esc(o.x.name)}</b></button>`; }
+    const p = o.p; return `<button type="button" class="plp${p.s === me ? ' me' : ''}" data-s="${p.s}" ${pos('s' + p.s, x, y, 146, '46,16')} aria-label="${esc(p.n)}，${HJOB[jobOf(p.a)].rk[rankOf(jobOf(p.a), p.st) - 1]}">${c % 3 === r || p.s === me ? `<span class="bub" lang="en">${esc(say(p).name)}</span>` : ''}<span class="wk">${plHero(p, {size: 112})}</span><b>${p.on ? '<i title="今天練過了">✨</i>' : ''}${esc(p.n)}${sent.has(p.s) ? ' 👋' : ''}</b>${ttlTag(p.a)}</button>`; }).join('');
   const mine = B && bstMine() === B && bstNew(), did = mine && P.fed.today > 0, poor = ME && ME.coin < 20;
   $('plBody').innerHTML = `${cs.length > 1 ? `<div class="plcls" role="group" aria-label="看哪一班">${[''].concat(cs).map(c => `<button type="button" data-c="${c}" aria-pressed="${c === PLC}">${c || '全部'}</button>`).join('')}</div>` : ''}<div class="plfield" tabindex="0" aria-label="左右滑動看更多人" style="min-height:${h}px"><div class="plin${hr >= 17 || hr < 6 ? ' eve' : ''}" style="width:${w}px;height:${h}px">${AV.yard ? AV.yard(PLC, w, h) : ''}${bg}${mb}</div></div>` +
     (B ? `<div class="ydbar"><div class="in"><b>${bstName(B)}</b> ${bstNew() ? bstHearts(B) : ''}<div>${bstNew() ? bstEat(B) + '　' : ''}🐾 夥伴 ${pals.length} / ${n0}</div></div>${mine ? `${did ? '<span class="did">✓ 你今天餵過了</span>' : `<button type="button" class="minibtn" id="ydFeed" ${poor ? 'disabled' : ''}>餵 20 🪙</button>`}<button type="button" class="ghostbtn" id="ydPal">🐾 邀請夥伴</button><button type="button" class="ghostbtn" data-bst="wear">👒 打扮</button>` : ''}<div class="hint" id="ydMsg" aria-live="polite" style="flex:1 1 100%">${mine ? '夥伴是全班一起養的，住進來就不會走，也不用餵。' : ''}</div></div>` : '') +
@@ -4713,7 +4762,7 @@ async function finishTeam(s){
 
 // ===================== 全校光榮榜 =====================
 let NEWS = [], NEWS_ALL = false;
-const NEWS_ICON = {team: '🤝', beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', lv: '⬆️'};
+const NEWS_ICON = {team: '🤝', beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', ttl: '🎖️', lv: '⬆️'};
 // 沒登入也看得到（唯讀、不能拍手）；登入後改用 POST，才會檢查自己的新成就、知道自己拍過哪些
 async function loadNewsPublic(pre){
   if (PIN_OK) return;
@@ -5420,8 +5469,8 @@ function drawBoard(){
   body.className = '';
   body.innerHTML = (titles ? `<div class="titles">${titles}</div>` : '') + myBox + podium + (list.length
     ? `<table><thead><tr><th>名次</th><th>班-號</th><th>名字</th>${cols[0]}</tr></thead><tbody>` +
-      list.map(x => `<tr class="r${x.rank}${x.seat === me ? ' me' : ''}"><td><span class="rk">${x.rank}</span></td><td>${seatLabel(x.seat)}</td><td><span class="nmav">${avOf(x.seat)}<span>${nm(x)}${lvOf(x.seat)}</span></span>${bic(x.seat)}</td>${cols[1](x)}</tr>`).join('') +
-      (boardSort === 'right' && M && !inList && M.rank ? `<tr class="gap"><td colspan="${cols[0].split('<th').length + 2}">⋯</td></tr><tr class="me"><td><span class="rk">${M.rank}</span></td><td>${seatLabel(me)}</td><td><span class="nmav">${avOf(me)}<span>我${lvOf(me)}</span></span>${bic(me)}</td>${cols[1](M)}</tr>` : '') + '</tbody></table>'
+      list.map(x => `<tr class="r${x.rank}${x.seat === me ? ' me' : ''}"><td><span class="rk">${x.rank}</span></td><td>${seatLabel(x.seat)}</td><td><span class="nmav">${avOf(x.seat)}<span>${nm(x)}${ttlTag((AVM[x.seat] || {}).a)}${lvOf(x.seat)}</span></span>${bic(x.seat)}</td>${cols[1](x)}</tr>`).join('') +
+      (boardSort === 'right' && M && !inList && M.rank ? `<tr class="gap"><td colspan="${cols[0].split('<th').length + 2}">⋯</td></tr><tr class="me"><td><span class="rk">${M.rank}</span></td><td>${seatLabel(me)}</td><td><span class="nmav">${avOf(me)}<span>我${ttlTag((AVM[me] || {}).a)}${lvOf(me)}</span></span>${bic(me)}</td>${cols[1](M)}</tr>` : '') + '</tbody></table>'
     : `<div class="empty">${empty}</div>`);
   body.querySelectorAll('[data-hero]').forEach(x => { x.onclick = () => openHeroOf(x.dataset.hero); x.onkeydown = e => { if (e.key === 'Enter') openHeroOf(x.dataset.hero); }; });
   $('boardHint').textContent = {

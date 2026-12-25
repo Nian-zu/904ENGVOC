@@ -417,7 +417,7 @@ function boot_(seat) {
   return out;
 }
 function newsC_() { return cachedSoft_('news0', 21600, 180, function () { return news_(0, false); }); }
-function badgesC_() { return cachedSoft_('badges2|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 240, badges_); }
+function badgesC_() { return cachedSoft_('badges3|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 240, badges_); }
 function ver_() { return CacheService.getScriptCache().get('ver') || '0'; }
 function bump_() { CacheService.getScriptCache().put('ver', Date.now() + '.' + Math.floor(Math.random() * 1e6), 21600); }
 // 排行榜這類「大家都在看、晚一分鐘也沒關係」的資料：有人交卷後，舊結果最多再用 stale 秒才重算，
@@ -1068,7 +1068,49 @@ const BADGE_DEFS = [
   { id: 'feed20', icon: '🍱', name: '聖獸管家', desc: '有 20 天餵過班級聖獸' },
   { id: 'feed60', icon: '🍖', name: '聖獸大廚', desc: '有 60 天餵過班級聖獸' },
   { id: 'strike1', icon: '🏹', name: '初次出擊', desc: '第一次帶班級聖獸出擊' },
-  { id: 'strike20', icon: '🛡️', name: '守護戰士', desc: '帶班級聖獸出擊 20 次' }
+  { id: 'strike20', icon: '🛡️', name: '守護戰士', desc: '帶班級聖獸出擊 20 次' },
+  // ---- 12/26 加的：給這幾天的新玩法。門檻寫死，不要跟著 BOSS 隻數走，不然以後加了新 BOSS，拿到的人會被收回 ----
+  { id: 'boss1', icon: '🗡️', name: '初次討伐', desc: '第一次打倒 BOSS' },
+  { id: 'boss5', icon: '👹', name: 'BOSS 獵人', desc: '打倒 5 隻不同的 BOSS' },
+  { id: 'boss10', icon: '🔱', name: 'BOSS 剋星', desc: '打倒 10 隻不同的 BOSS' },
+  { id: 'boss15', icon: '☠️', name: '魔王終結者', desc: '打倒 15 隻不同的 BOSS' },
+  { id: 'bossw20', icon: '⚒️', name: '身經百戰', desc: '一共打贏 BOSS 20 次' },
+  { id: 'boss3s', icon: '✨', name: '毫髮無傷', desc: '用三顆星打倒 5 隻不同的 BOSS' },
+  { id: 'team1', icon: '🤜', name: '團結力量大', desc: '和隊友打倒一隻三人團 BOSS' },
+  { id: 'team5', icon: '🛶', name: '老班底', desc: '三人團打贏 5 次' },
+  { id: 'raid3', icon: '🐙', name: '三王討伐', desc: '三隻三人團 BOSS 都打倒過' },
+  { id: 'teamjob', icon: '🎭', name: '什麼都能演', desc: '前鋒、射手、軍師三個位置都打贏過' },
+  { id: 'cross', icon: '🌉', name: '跨班好隊友', desc: '和別班的同學一起打贏三人團' },
+  { id: 'tower5', icon: '🧱', name: '爬塔新手', desc: '試煉之塔爬到第 5 層' },
+  { id: 'tower10', icon: '🧗', name: '攀登者', desc: '試煉之塔爬到第 10 層' },
+  { id: 'tower20', icon: '🌤️', name: '雲端之上', desc: '試煉之塔爬到第 20 層' },
+  { id: 'tower30', icon: '🗼', name: '登頂', desc: '爬到試煉之塔的塔頂（30 層）' },
+  { id: 'towerw4', icon: '⛰️', name: '每週都爬', desc: '有 4 個星期，試煉之塔都爬到第 10 層' },
+  { id: 'mini5', icon: '🕹️', name: '小遊戲通', desc: '每日一關的 5 種玩法都過關' },
+  { id: 'mini15', icon: '🎮', name: '小遊戲王', desc: '每日一關的 5 種玩法都拿到三顆星' },
+  { id: 'miniw4', icon: '📮', name: '集章達人', desc: '有 4 個星期，每日一關集滿 4 個印章' },
+  { id: 'land500', icon: '👣', name: '踏出腳步', desc: '走過 500 題不同的題目' },
+  { id: 'land2000', icon: '🪧', name: '開路先鋒', desc: '走過 2000 題不同的題目' },
+  { id: 'land5000', icon: '🏕️', name: '大探險家', desc: '走過 5000 題不同的題目' },
+  { id: 'hex30', icon: '🔷', name: '六邊形戰士', desc: '角色的六種能力都到 30' },
+  { id: 'hex50', icon: '🔯', name: '沒有弱點', desc: '角色的六種能力都到 50' },
+  { id: 'peak75', icon: '⭐', name: '登峰造極', desc: '力量、敏捷、智慧、魔力其中一種到 75' },
+  { id: 'pledge1', icon: '✊', name: '說到做到', desc: '「押自己」做到 1 次' },
+  { id: 'pledge5', icon: '📜', name: '言出必行', desc: '「押自己」做到 5 次' },
+  { id: 'turn1', icon: '🔄', name: '逆轉勝', desc: '同一個範圍先考不到 60 分，後來考到 100 分（10 題以上）' },
+  { id: 'turn5', icon: '🌪️', name: '逆轉大師', desc: '有 5 個不同的範圍逆轉勝' },
+  { id: 'pal1', icon: '🎀', name: '聖獸造型師', desc: '送班級聖獸一件裝飾或一隻夥伴' },
+  { id: 'pal5', icon: '🎪', name: '聖獸贊助人', desc: '送班級聖獸 5 件裝飾或夥伴' },
+  { id: 'hi10', icon: '👋', name: '到處打招呼', desc: '跟 10 位不同的同學打過招呼' },
+  { id: 'pets3', icon: '🐣', name: '熱鬧的家', desc: '有 3 隻寵物都養到 Lv.5' },
+  { id: 'bug1', icon: '🐞', name: '抓蟲高手', desc: '回報的題目查證後真的有錯' },
+  { id: 'ask1', icon: '✍️', name: '小小出題者', desc: '自己出的題目被採用' },
+  // sec：還沒拿到的時候，網頁只顯示提示（hint）
+  { id: 's100', icon: '🎲', name: '剛剛好', desc: '某一天不多不少，剛好作答 100 題', sec: 1, hint: '不多也不少' },
+  { id: 'shat', icon: '🎩', name: '帽子戲法', desc: '同一天有 3 次測驗全對（10 題以上）', sec: 1, hint: '好事成三，而且要在同一天' },
+  { id: 'smix', icon: '🍲', name: '大雜燴', desc: '有 5 天，一天就練了 8 種題型', sec: 1, hint: '每一種題型都來一點，而且不只一天' },
+  { id: 'salmost', icon: '🤏', name: '差一點點', desc: '有 15 次考 20 題以上，只錯 1 題', sec: 1, hint: '可惜！就差那麼一點，而且好多次' },
+  { id: 'snew', icon: '🎆', name: '新年第一題', desc: '元旦當天有交卷', sec: 1, hint: '一年只有一次機會' }
 ];
 // 徽章分類與等級（1 銅、2 銀、3 金、4 鑽石）：同一系列越後面越難
 const BADGE_SERIES = [
@@ -1078,12 +1120,15 @@ const BADGE_SERIES = [
   ['好習慣', '🌅', [['early', 'early20'], ['first', 'first10', 'first30'], ['redo10', 'redo50'], ['fix20', 'fix50', 'fix100', 'fix300']]],
   ['題型大師', '🧩', [['word300', 'word1000'], ['verb200', 'verb600'], ['prep200', 'prep600'], ['cloze85', 'cloze200', 'cloze500'], ['sense100', 'sense300'], ['phrase100', 'phrase300'], ['cap80', 'cap200'], ['allkind']]],
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
-  ['探索', '🗺️', [['cover50', 'cover100', 'cover183']]],
+  ['探索', '🗺️', [['cover50', 'cover100', 'cover183'], ['land500', 'land2000', 'land5000']]],
+  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
+  ['角色', '🦸', [['hex30', 'hex50'], ['peak75'], ['pledge1', 'pledge5'], ['turn1', 'turn5']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
-  ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20']]],
+  ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
   ['收藏', '🛍️', [['shop5', 'shop15']]],
-  ['友誼', '🎁', [['gift1', 'gift10'], ['friends5']]],
-  ['對戰與寵物', '🤺', [['duel1', 'duel30'], ['duelwin10'], ['pet5', 'pet10', 'pet20', 'pet30']]]
+  ['友誼', '🎁', [['gift1', 'gift10'], ['friends5'], ['hi10'], ['bug1'], ['ask1']]],
+  ['對戰與寵物', '🤺', [['duel1', 'duel30'], ['duelwin10'], ['pet5', 'pet10', 'pet20', 'pet30'], ['pets3']]],
+  ['秘密', '🔮', [['s100'], ['shat'], ['smix'], ['salmost'], ['snew']]]
 ];
 (function () {
   const meta = {};
@@ -1096,6 +1141,7 @@ const BADGE_SERIES = [
       });
     });
   });
+  meta.boss15.tier = meta.tower30.tier = 4; meta.hex50.tier = meta.raid3.tier = meta.towerw4.tier = meta.peak75.tier = 3;
   meta.pet10.tier = 3;   // 系列變長了，已經拿到的人不要從金牌變銀牌
   BADGE_DEFS.forEach(function (d) { Object.assign(d, meta[d.id] || { cat: '其他', tier: 2 }); });
 })();
@@ -1165,6 +1211,46 @@ function improveEver_(rows, today) {
   return out;
 }
 
+// 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
+function newPlay_() {
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0 }; };
+  const safe = function (f) { try { f(); } catch (e) {} };
+  safe(function () {
+    const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
+    bossRows_().forEach(function (r) {
+      if (!r.seat) return;
+      const x = T(r.seat), g = miniId_(r);
+      if (r.boss === 'tower') { x.tw = Math.max(x.tw, r.star); if (r.star >= 10) x.twk[weekStart_(r.day)] = 1; }
+      else if (g) { x.mi[g] = Math.max(x.mi[g] || 0, r.star); if (r.star) { const w = weekStart_(r.day); (x.mwk[w] = x.mwk[w] || {})[g] = 1; } }
+      else if (r.win && real[r.boss]) { x.bw++; x.b[r.boss] = 1; if (r.star >= 3) x.b3[r.boss] = 1; }
+    });
+  });
+  safe(function () {
+    teamRows_().forEach(function (t) {
+      if (t.st !== TEAM_WON) return;
+      const ss = teamSeats_(t);
+      ss.forEach(function (s) { const x = T(s); x.team++; x.raid[t.B.id] = 1; x.job[teamJob_(t, s)] = 1; if (ss.some(function (k) { return classOf_(k) !== classOf_(s) && !isStaff_(k); })) x.cross++; });
+    });
+  });
+  safe(function () {
+    const sh = ss_().getSheetByName(SEEN_NAME);
+    if (sh && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn()).getValues().forEach(function (r) {
+      if (r[0]) T(r[0]).land = Object.keys(seenUnpack_(r.slice(1).map(function (x) { return String(x).slice(1); }).join(''))).length;
+    });
+  });
+  safe(function () { ledger_().forEach(function (x) { if (x.item === '聖獸裝飾') T(x.seat).pal++; }); });
+  safe(function () { const P = pledges_(); Object.keys(P).forEach(function (s) { T(s).pl = P[s].filter(function (p) { return p.st === 'won'; }).length; }); });
+  safe(function () { asks_().forEach(function (a) { if (a.st === '採用') T(a.seat).ask++; }); });
+  safe(function () {
+    const sh = ss_().getSheetByName(HI_NAME), n = sh ? sh.getLastRow() - 1 : 0;
+    if (n > 0) sh.getRange(2, 2, n, 2).getValues().forEach(function (r) { if (r[0]) T(r[0]).hi[r[1]] = 1; });
+  });
+  safe(function () {   // 題目回報：老師或 Claude 在「處理狀態」寫「已修正」的才算
+    const sh = ss_().getSheetByName(REP_NAME), n = sh ? sh.getLastRow() - 1 : 0;
+    if (n > 0) sh.getRange(2, 2, n, 14).getValues().forEach(function (r) { if (r[0] && String(r[13]).indexOf('已修正') >= 0) T(r[0]).bug++; });
+  });
+  return o;
+}
 function badges_() {
   const tz = 'Asia/Taipei', today = Utilities.formatDate(new Date(), tz, 'yyyy-MM-dd');
   const vals = gradeValues_(), per = {}, first = {};
@@ -1172,7 +1258,7 @@ function badges_() {
     vals.forEach(function (r) { // 用到 A:K
       const seat = parseInt(r[2], 10);
       if (!seat || seat === TEST_SEAT) return;
-      const p = per[seat] = per[seat] || { days: {}, early: false, earlyD: {}, full: false, fullN: 0, ans: 0, right: 0, redoN: 0, dayAns: {}, big: false, speed: false };
+      const p = per[seat] = per[seat] || { days: {}, early: false, earlyD: {}, full: false, fullN: 0, ans: 0, right: 0, redoN: 0, dayAns: {}, big: false, speed: false, dayFull: {}, near: 0, low: {}, turn: {} };
       const d = r[1] instanceof Date ? fmt_(r[1], 'yyyy-MM-dd') : String(r[1]).replace(/\//g, '-');
       if (invMatch_(seat, r[4], d)) return;
       p.days[d] = 1;
@@ -1183,6 +1269,9 @@ function badges_() {
         if (answered >= 10 && right === answered) { p.full = true; p.fullN++; }
         if (answered >= 20 && right === answered && (Number(r[10]) || 999) > 0 && Number(r[10]) <= answered * 6) p.speed = true;
         if (answered >= 50) p.big = true;
+        if (answered >= 10 && right === answered) p.dayFull[d] = (p.dayFull[d] || 0) + 1;
+        if (answered >= 20 && right === answered - 1) p.near++;
+        if (answered >= 10 && String(r[4]).indexOf('生存') < 0) { const at = String(r[4]); if (right === answered) { if (p.low[at]) p.turn[at] = 1; } else if (right / answered < .6) p.low[at] = 1; }
         p.dayAns[d] = (p.dayAns[d] || 0) + answered;
       }
       const ts = r[0] instanceof Date ? r[0].getTime() : Date.parse(String(r[0]).replace(/\//g, '-').replace(' ', 'T'));
@@ -1220,6 +1309,8 @@ function badges_() {
   try { GT = giftTotals_(); } catch (e) {}
   try { DTb = duelTotals_(); } catch (e) {}
   try { PAb = petAll_(); } catch (e) {}
+  const NP = newPlay_(), mix = {};
+  digestRows_().forEach(function (r) { if (r.redo) return; const m = mix[r.seat] = mix[r.seat] || {}; (m[r.d] = m[r.d] || {})[r.kind] = 1; });
   const KINDS4 = ['單字', '動詞變化', '介系詞', '克漏字'], TK = tickets_();
   const out = {}, firstN = {};
   Object.keys(first).forEach(function (d) { const k = first[d].seat; firstN[k] = (firstN[k] || 0) + 1; });
@@ -1310,9 +1401,23 @@ function badges_() {
     if (gt.sent >= 1) ids.push('gift1');
     if (gt.sent >= 10) ids.push('gift10');
     if (Object.keys(gt.from).filter(function (k) { return +k !== +seat; }).length >= 5) ids.push('friends5');
+    // ---- 12/26 加的 ----
+    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0 }, cnt = function (x) { return Object.keys(x).length; };
+    const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
+    [[cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
+     [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
+     [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
+     [Math.min.apply(null, minis), [[1, 'mini5'], [3, 'mini15']]], [Object.keys(np.mwk).filter(function (w) { return cnt(np.mwk[w]) >= MINI_NEED; }).length, [[4, 'miniw4']]],
+     [np.land, [[500, 'land500'], [2000, 'land2000'], [5000, 'land5000']]], [low6, [[30, 'hex30'], [50, 'hex50']]], [Math.max.apply(null, s6.slice(0, 4)), [[75, 'peak75']]],
+     [np.pl, [[1, 'pledge1'], [5, 'pledge5']]], [cnt(p.turn), [[1, 'turn1'], [5, 'turn5']]], [np.pal, [[1, 'pal1'], [5, 'pal5']]], [cnt(np.hi), [[10, 'hi10']]],
+     [pxs.filter(function (l) { return l >= 5; }).length, [[3, 'pets3']]], [np.bug, [[1, 'bug1']]], [np.ask, [[1, 'ask1']]], [p.near, [[15, 'salmost']]],
+     [dl.filter(function (d) { return d < today && p.dayAns[d] === 100; }).length, [[1, 's100']]],   // 今天還可能再做，過完才算
+     [dl.filter(function (d) { return p.dayFull[d] >= 3; }).length, [[1, 'shat']]], [Object.keys(mix[seat] || {}).filter(function (d) { return cnt(mix[seat][d]) >= 8; }).length, [[5, 'smix']]],
+     [dl.filter(function (d) { return d.slice(5) === '01-01'; }).length, [[1, 'snew']]]
+    ].forEach(function (g) { g[1].forEach(function (x) { if (g[0] >= x[0]) ids.push(x[1]); }); });
     if (ids.length) out[seat] = ids;
   });
-  return { ok: true, defs: BADGE_DEFS, cats: BADGE_CATS, badges: out, today: today };
+  return { ok: true, ttl: 1, defs: BADGE_DEFS, cats: BADGE_CATS, badges: out, today: today };
 }
 
 // ===== 每日任務：老師在「每日任務」分頁設定每天要考的範圍、題數、過關答對率 =====
@@ -1859,6 +1964,8 @@ function profiles_() {
       if (t.quiz && res[k].best >= 100 && res[k].attempts) perfect[k] = 1;
     });
   });
+  // 稱號（12/26）：清單在 avatar-items.json 的 ttl，need＝要哪幾個徽章。加新的稱號不用重新部署
+  const TT = ((avItems_().cats.filter(function (c) { return c.key === 'ttl'; })[0] || {}).items || []).filter(function (i) { return i.need; });
   // 寶物：徽章＋小考次數＋等級＋講義題答對數
   let bd = {}, det = {};
   try { bd = badgesC_().badges || {}; } catch (e) {}
@@ -1896,7 +2003,8 @@ function profiles_() {
     if (nb >= 10) tr.push('b10');
     if (nb >= 20) tr.push('b20');
     if (nb >= 30) tr.push('b30');
-    if (nb >= BADGE_DEFS.length) tr.push('b40');
+    if (nb >= 100) tr.push('b40');   // 代號是舊的，實際要 100 個。不要寫成「全部」：有隱藏徽章，而且以後還會加
+    TT.forEach(function (t) { if (t.need.every(function (b) { return (bd[k] || []).indexOf(b) >= 0; })) tr.push(t.t); });   // 稱號：徽章湊齊就有
     [['一字多義', 50, 'sense50'], ['片語', 50, 'phrase50'], ['會考文法', 30, 'cap30']].forEach(function (x) { if (dk[x[0]] && dk[x[0]].right >= x[1]) tr.push(x[2]); });
     const dp = dper[k] || {};
     const earn = o.right * CR.right + (o.fix || 0) * (CR.fix == null ? 1 : CR.fix) + (o.expl || 0) + o.quiz * CR.quiz + (bd[k] || []).length * CR.badge + (dp.qcoin || 0) + (dp.scoin || 0) + (dp.gcoin || 0) + (dp.bcoin || 0);
@@ -3175,18 +3283,22 @@ function newsCheck_(seat) {
   (pledges_()[seat] || []).forEach(function (x) {   // 押得大、或一週天天交卷的才廣播，不然每週五會洗版
     if (x.st === 'won' && (x.g === 'd7' || x.stake >= 500)) want.push(['pledge', x.w + '-' + x.g, '說到做到！押 ' + x.stake + ' 枚，完成「' + PLEDGES.filter(function (g) { return g.id === x.g; })[0].t + '」🔥', '']);
   });
+  const TTL = (items.cats.filter(function (c) { return c.key === 'ttl'; })[0] || {}).items || [];
+  TTL.forEach(function (t) { if (t.need && t.r >= 2 && (p.tr || []).indexOf(t.t) >= 0) want.push(['ttl', t.id, '獲得稱號「' + t.name + '」🎖️', '']); });
   for (let L = 5; L <= (p.lv || 0); L += 5) want.push(['lv', String(L), '升到 Lv.' + L + '！', '']);
   const mine = newsRows_().filter(function (r) { return r.seat === seat; }), have = {};
   mine.forEach(function (r) { have[r.type + '|' + r.key] = 1; });
   const seed = !mine.some(function (r) { return r.type !== 'drop' && r.type !== 'boss' && r.type !== 'beast' && r.type !== 'team'; });   // 第一次檢查：舊成就不廣播
+  const late = !seed && !have['seed|b1226'], since26 = BADGE_DEFS.slice(BADGE_DEFS.findIndex(function (d) { return d.id === 'boss1'; })).map(function (d) { return d.id; });   // 新徽章和稱號剛上線：以前就達成的不廣播，不然會洗版
   let lvTop = 0;
   want.forEach(function (w) { if (w[0] === 'lv' && !have['lv|' + w[1]]) lvTop = Math.max(lvTop, +w[1]); });
   want.forEach(function (w) {
     if (have[w[0] + '|' + w[1]]) return;
-    const quiet = seed || (w[0] === 'lv' && +w[1] !== lvTop);   // 一次跳好幾級只廣播最高的
+    const quiet = seed || (late && (w[0] === 'ttl' || (w[0] === 'badge' && since26.indexOf(w[1]) >= 0))) || (w[0] === 'lv' && +w[1] !== lvTop);   // 一次跳好幾級只廣播最高的
     newsAdd_(seat, w[0], w[1], w[2], w[3], quiet);
   });
   if (seed) newsAdd_(seat, 'seed', '', '', '', true);
+  if (seed || late) newsAdd_(seat, 'seed', 'b1226', '', '', true);
 }
 function news_(seat, check) {
   if (check) {

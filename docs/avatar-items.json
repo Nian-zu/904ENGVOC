@@ -1962,7 +1962,7 @@
      "name": "星河神龍",
      "lv": 1,
      "t": "b40",
-     "how": "收集全部 40 個徽章"
+     "how": "收集 100 個徽章"
     },
     {
      "id": "crownslime",
@@ -2941,6 +2941,410 @@
      "zh": "塔頂見！"
     }
    ]
+  },
+  {
+   "key": "ttl",
+   "name": "稱號",
+   "h": 1,
+   "items": [
+    {
+     "id": "none",
+     "name": "不戴稱號",
+     "lv": 1
+    },
+    {
+     "id": "dawn",
+     "name": "晨光學者",
+     "en": "Early Bird",
+     "r": 1,
+     "t": "ttl:dawn",
+     "need": [
+      "early",
+      "first",
+      "week7"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "fixer",
+     "name": "錯題終結者",
+     "en": "Mistake Hunter",
+     "r": 1,
+     "t": "ttl:fixer",
+     "need": [
+      "fix100",
+      "redo50",
+      "turn1"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "gram",
+     "name": "文法偵探",
+     "en": "Grammar Detective",
+     "r": 1,
+     "t": "ttl:gram",
+     "need": [
+      "verb200",
+      "sense100",
+      "cap80"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "steady",
+     "name": "風雨無阻",
+     "en": "Rain or Shine",
+     "r": 1,
+     "t": "ttl:steady",
+     "need": [
+      "streak14",
+      "days30",
+      "weekend"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "kind",
+     "name": "暖心使者",
+     "en": "Ray of Sunshine",
+     "r": 1,
+     "t": "ttl:kind",
+     "need": [
+      "gift10",
+      "friends5",
+      "hi10"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "zoo",
+     "name": "寵物保母",
+     "en": "Pet Sitter",
+     "r": 1,
+     "t": "ttl:zoo",
+     "need": [
+      "pet10",
+      "pets3",
+      "feed1"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "storm",
+     "name": "單字風暴",
+     "en": "Word Storm",
+     "r": 1,
+     "t": "ttl:storm",
+     "need": [
+      "marathon",
+      "day100",
+      "land2000"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "nope",
+     "name": "永不放棄",
+     "en": "Never Give Up",
+     "r": 1,
+     "t": "ttl:nope",
+     "need": [
+      "comeback",
+      "turn1",
+      "fix50"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "gamer",
+     "name": "玩樂高手",
+     "en": "Game Expert",
+     "r": 1,
+     "t": "ttl:gamer",
+     "need": [
+      "mini5",
+      "duelwin10",
+      "surv20"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "style",
+     "name": "潮流教主",
+     "en": "Trendsetter",
+     "r": 1,
+     "t": "ttl:style",
+     "need": [
+      "shop15",
+      "gift1",
+      "pal1"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "sniper",
+     "name": "百發百中",
+     "en": "Sharpshooter",
+     "r": 2,
+     "t": "ttl:sniper",
+     "need": [
+      "full20",
+      "speed",
+      "surv50"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "reader",
+     "name": "書海漫遊者",
+     "en": "Sea of Books",
+     "r": 2,
+     "t": "ttl:reader",
+     "need": [
+      "cloze500",
+      "jtcover25",
+      "land2000"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "hunter",
+     "name": "魔王獵人",
+     "en": "Boss Hunter",
+     "r": 2,
+     "t": "ttl:hunter",
+     "need": [
+      "boss10",
+      "bossw20",
+      "surv50"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "mate",
+     "name": "最佳隊友",
+     "en": "Dream Teammate",
+     "r": 2,
+     "t": "ttl:mate",
+     "need": [
+      "team5",
+      "teamjob",
+      "cross"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "beast",
+     "name": "聖獸守護者",
+     "en": "Beast Guardian",
+     "r": 2,
+     "t": "ttl:beast",
+     "need": [
+      "feed20",
+      "strike20",
+      "pal5"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "word",
+     "name": "一言九鼎",
+     "en": "Person of My Word",
+     "r": 2,
+     "t": "ttl:word",
+     "need": [
+      "pledge5",
+      "streak14",
+      "quest7"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "hexa",
+     "name": "文武雙全",
+     "en": "Jack of All Trades",
+     "r": 2,
+     "t": "ttl:hexa",
+     "need": [
+      "hex50",
+      "allkind",
+      "boss5"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "wkend",
+     "name": "週末不打烊",
+     "en": "Weekend Warrior",
+     "r": 2,
+     "t": "ttl:wkend",
+     "need": [
+      "weekend",
+      "week7",
+      "miniw4"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "pride",
+     "name": "班級之光",
+     "en": "Pride of the Class",
+     "r": 2,
+     "t": "ttl:pride",
+     "need": [
+      "mvp1",
+      "goal4",
+      "win4"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "eagle",
+     "name": "火眼金睛",
+     "en": "Eagle Eye",
+     "r": 2,
+     "t": "ttl:eagle",
+     "need": [
+      "bug1",
+      "full20",
+      "ask1"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "last",
+     "name": "不倒傳說",
+     "en": "Last One Standing",
+     "r": 2,
+     "t": "ttl:last",
+     "need": [
+      "surv100",
+      "tower20",
+      "boss3s"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "myst",
+     "name": "神祕客",
+     "en": "Mystery Guest",
+     "r": 2,
+     "t": "ttl:myst",
+     "need": [
+      "s100",
+      "shat",
+      "smix"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "jtking",
+     "name": "寂天霸主",
+     "en": "King of RS3",
+     "r": 3,
+     "t": "ttl:jtking",
+     "need": [
+      "jt1500",
+      "jtcover50",
+      "cloze500"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "slayer",
+     "name": "屠魔勇者",
+     "en": "Hero of Legend",
+     "r": 3,
+     "t": "ttl:slayer",
+     "need": [
+      "boss15",
+      "raid3",
+      "surv100"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "peak",
+     "name": "塔頂的人",
+     "en": "On Top of the Tower",
+     "r": 3,
+     "t": "ttl:peak",
+     "need": [
+      "tower30",
+      "towerw4",
+      "peak75"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "globe",
+     "name": "字海航海家",
+     "en": "Word Voyager",
+     "r": 3,
+     "t": "ttl:globe",
+     "need": [
+      "cover183",
+      "land5000",
+      "jtcover50"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "iron",
+     "name": "鋼鐵意志",
+     "en": "Iron Will",
+     "r": 3,
+     "t": "ttl:iron",
+     "need": [
+      "streak60",
+      "days100",
+      "quest60"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "scholar",
+     "name": "滿級學霸",
+     "en": "Max-Level Scholar",
+     "r": 3,
+     "t": "ttl:scholar",
+     "need": [
+      "full50",
+      "cap200",
+      "sense300"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "legend",
+     "name": "單字之神",
+     "en": "Word Legend",
+     "r": 3,
+     "t": "ttl:legend",
+     "need": [
+      "q10000",
+      "word1000",
+      "hex50"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "secret",
+     "name": "秘密守護者",
+     "en": "Keeper of Secrets",
+     "r": 3,
+     "t": "ttl:secret",
+     "need": [
+      "s100",
+      "shat",
+      "smix",
+      "salmost",
+      "snew"
+     ],
+     "how": "集滿 5 個徽章"
+    }
+   ]
   }
  ],
  "default": {
@@ -2967,7 +3371,8 @@
   "lay": "page",
   "pose": "stand",
   "ear": "none",
-  "say": "hi"
+  "say": "hi",
+  "ttl": "none"
  },
  "treasures": [
   {
@@ -3185,7 +3590,7 @@
    "id": "galaxydragon",
    "name": "星河神龍",
    "t": "b40",
-   "how": "收集全部 40 個徽章"
+   "how": "收集 100 個徽章"
   }
  ],
  "beast": {
