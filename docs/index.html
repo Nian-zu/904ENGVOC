@@ -723,9 +723,11 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 /* ===== 廣場 ===== */
 .pzcard{border-color:#62ad54}.plstrip{position:relative;display:block;width:100%;height:132px;border:0;border-radius:14px;overflow:hidden;padding:0;cursor:pointer;font:inherit}.plstrip:focus-visible,.plp:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}.plstrip>.scn{position:absolute;inset:0;width:100%;height:100%}.pzrow{position:absolute;inset:auto 0 4px;display:flex;justify-content:space-evenly;overflow:hidden;flex-wrap:wrap;height:116px}.pzrow>span{display:grid;justify-items:center;width:64px;height:116px;align-content:end}.pzrow small{background:rgba(12,18,28,.72);color:#fff;border-radius:99px;padding:0 9px;font-size:.82rem;white-space:nowrap;z-index:1}
 .plbox{width:min(980px,100%)!important;max-width:980px!important}.plcls{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}.plcls button{font:inherit;font-weight:700;border:2px solid var(--line);border-radius:99px;background:none;color:inherit;padding:5px 16px;min-height:40px;cursor:pointer}.plcls button[aria-pressed="true"]{background:#62ad54;border-color:#62ad54;color:#10240c}
-.plfield{overflow-x:auto;border-radius:16px;margin-bottom:8px}.plin{position:relative;overflow:hidden;border-radius:16px;background:radial-gradient(circle,#fff 0 3px,transparent 3.5px) 20px 130px/170px 134px,radial-gradient(circle,#ffd166 0 3px,transparent 3.5px) 110px 190px/210px 134px,radial-gradient(ellipse 130px 40px at 50% 100%,#7cc46a 98%,transparent) 0 62px/240px 40px repeat-x,linear-gradient(#7cc8f2,#d9f2ff 100px,#7cc46a 100px,#5aa64c)}
+.plfield{flex:none;overflow-x:auto;overflow-y:hidden;border-radius:16px;margin-bottom:8px}.plin{position:relative;overflow:hidden;border-radius:16px;background:radial-gradient(circle,#fff 0 3px,transparent 3.5px) 20px 130px/170px 134px,radial-gradient(circle,#ffd166 0 3px,transparent 3.5px) 110px 190px/210px 134px,radial-gradient(ellipse 130px 40px at 50% 100%,#7cc46a 98%,transparent) 0 62px/240px 40px repeat-x,linear-gradient(#7cc8f2,#d9f2ff 100px,#7cc46a 100px,#5aa64c)}
 .plin.eve{background:radial-gradient(circle,#ffe9a0 0 2px,transparent 2.5px) 20px 130px/170px 134px,radial-gradient(circle,#fff6c4 0 1.5px,transparent 2px) 30px 14px/140px 400px,radial-gradient(ellipse 130px 40px at 50% 100%,#3f6b52 98%,transparent) 0 62px/240px 40px repeat-x,linear-gradient(#3a3a7a,#e58a6a 100px,#3f6b52 100px,#2c4f3c)}
 .plp{position:absolute;width:104px;border:0;background:none;padding:0;cursor:pointer;font:inherit;display:grid;justify-items:center;color:#fff}.plp .wk{display:block}.plp>b{background:rgba(12,18,28,.76);border-radius:99px;padding:1px 10px;font-size:.88rem;white-space:nowrap;margin-top:-6px;position:relative;z-index:1}.plp>b i{font-style:normal}.plp.me>b{background:#c98a12;color:#1c1400}.bub{position:absolute;bottom:calc(100% - 14px);background:#fff;color:#1c2321;border-radius:12px;padding:3px 9px;font-size:.8rem;line-height:1.3;font-weight:700;white-space:nowrap;z-index:2;box-shadow:0 1px 4px rgba(0,0,0,.3)}.bub::after{content:"";position:absolute;left:50%;top:100%;border:5px solid transparent;border-top-color:#fff}
+.ydbg{position:absolute;left:0;top:0;pointer-events:none}.plin.eve .ydbg{filter:brightness(.72) saturate(.9)}.plp.lf .wk>svg,.plp.lf .wk>.hero{scale:-1 1}.plp.bst{width:auto}.plp.pal{width:100px}.plp .bub small{display:block;font-weight:400;font-size:.74rem}
+.ydbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;border:1px solid var(--line);border-radius:14px;padding:8px 12px;margin-bottom:8px}.ydbar .in{flex:1 1 200px;line-height:1.5}.ydbar .in b{font-size:1.05rem}.ydbar .ghostbtn,.ydbar .minibtn{min-height:42px}
 .plgot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}.plgot b{flex:1 1 100%}.plgot button{font:inherit;border:1px solid var(--line);border-radius:99px;background:var(--card);color:inherit;padding:4px 12px;min-height:38px;cursor:pointer}
 .hibox{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:10px}.hibox>span{flex:1 1 100%;text-align:center}.hibox button{font-size:1.6rem;line-height:1;width:54px;height:50px;border:2px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer}.hisay{text-align:center;margin-top:8px}.hisay span{font-weight:700;color:var(--ink)}
 .hcard .hsay{left:14px;top:66px;max-width:44%;background:#fff;color:#1c2321;border-radius:12px;padding:4px 10px;font-size:.88rem;font-weight:700;line-height:1.3;z-index:2}.l-card .hsay{top:22px;left:22px}.l-poster .hsay{left:auto;right:12px;top:12px}.l-battle .hsay{top:14px;max-width:38%}.l-book .hsay{left:30px;top:34px;max-width:38%}.l-web .hsay{top:auto;bottom:290px}.l-tower .hsay{top:66px}
@@ -733,7 +735,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 #heroModal{z-index:82}#chest{z-index:90}.pdh{border:0;background:none;padding:0;cursor:pointer}.pdh:focus-visible{outline:3px solid var(--chalk)}
 /* 一次很多人：只留整個人的動作，裡面的小動畫停掉，手機才不會卡 */
 .plin .hero *,.pzrow .hero *,.podium .hero *{animation:none!important}
-@media (prefers-reduced-motion:no-preference){.plp .wk{animation:plw 11s ease-in-out infinite;animation-delay:var(--d)}@keyframes plw{0%,20%,to{translate:0 0}35%,55%{translate:13px 0}75%,90%{translate:-9px 0}}.pzrow .hero,.plin .hero.po-stand{animation:hft2 3s ease-in-out infinite}@keyframes hft2{50%{transform:translateY(-1.5%)}}.hero .htail{animation:none}}
+@media (prefers-reduced-motion:no-preference){.plp{transition:transform var(--t,2s) linear}.plp.go .wk{animation:plstep .42s ease-in-out infinite}@keyframes plstep{50%{translate:0 -5px;rotate:1.6deg}}.plp.hop .wk{animation:plhop .5s ease-out 2}@keyframes plhop{40%{translate:0 -20px}}.pzrow .hero,.plin .hero.po-stand{animation:hft2 3s ease-in-out infinite}@keyframes hft2{50%{transform:translateY(-1.5%)}}.hero .htail{animation:none}}
 /* 戰鬥畫面裡的角色和技能 */
 .arena .ahero{position:absolute;right:8px;top:42px;height:70px;width:52px;pointer-events:none;display:grid;place-items:end center}.arena .ahero .hero{height:70px}.arena.hasme .say{padding-right:58px;min-height:44px}.arena.slim .ahero,.arena.vs .ahero{display:none}
 #arSkBox:empty{display:none}#arSkBox{grid-column:1/-1;padding-left:6px}.askill{font:inherit;font-weight:700;border:2px solid #fff;border-radius:99px;background:var(--jc);color:#fff;padding:5px 14px;min-height:40px;cursor:pointer}.askill:disabled{opacity:.62;border-color:rgba(255,255,255,.4);cursor:default}
@@ -951,9 +953,9 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <div class="gfbody" id="heroBody"></div>
   </div>
 </div>
-<div class="avmodal hidden" id="plazaModal" role="dialog" aria-modal="true" aria-label="廣場">
+<div class="avmodal hidden" id="plazaModal" role="dialog" aria-modal="true" aria-label="廣場和班級園地">
   <div class="avbox bsbox plbox">
-    <div class="avtop"><div><b>🏞️ 廣場</b><div class="hint" id="plSub"></div></div><button type="button" class="avx" id="plClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="avtop"><div><b><span id="plTitle">🏞️ 廣場</span></b><div class="hint" id="plSub"></div></div><button type="button" class="avx" id="plClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
     <div class="gfbody" id="plBody"></div>
   </div>
 </div>
@@ -1110,7 +1112,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=34479d8c"></script>
+<script src="avatar.js?v=5c5655fc"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2312,9 +2314,9 @@ function bstWearTab(B){
   const same = cat.slots.every(s => (BW[s.key] || '') === (B.wear[s.key] || '')), it = pick && !has(pick) ? pick : buy[0];
   const state = x => has(x) ? x.need ? '🏅 戰利品' : `${esc(B.own[x.id])} 送的` : x.need ? `🔒 ${x.need.win ? `打贏 ${x.need.win} 次（${B.wins}）` : `活過 ${x.need.age} 個上課日（${B.best}）`}` : `${x.s} 🪙`;
   $('bstBody').innerHTML = `<div class="wtop"><div class="wpic">${bstPic(B, 168, {w: BW, m: ''})}</div><div><div>${B.by ? `現在這一套是 <b>${esc(B.by)}</b> 搭配的。` : '還沒有人幫牠打扮過。'}</div>` +
-    `<div class="wgo">${it ? it.need ? `<span class="did">「${esc(it.name)}」還沒解鎖：${state(it)}</span>` : `<button type="button" class="primary" id="wBuy" ${demo || (ME && ME.coin < it.s) ? 'disabled' : ''}>送牠「${esc(it.name)}」 ${it.s} 🪙</button>${ME && ME.coin < it.s ? `<span class="hint">你有 ${ME.coin} 枚</span>` : ''}` : same ? '<span class="did">穿著這一套</span>' : `<button type="button" class="primary" id="wPut" ${demo || did ? 'disabled' : ''}>${did ? '你今天換過了' : '幫牠換上'}</button>`}${same ? '' : '<button type="button" class="ghostbtn" id="wBack">換回來</button>'}</div><div class="hint" id="wMsg" aria-live="polite"></div></div></div>` +
+    `<div class="wgo">${it ? it.need ? `<span class="did">「${esc(it.name)}」還沒解鎖：${state(it)}</span>` : `<button type="button" class="primary" id="wBuy" ${demo || (ME && ME.coin < it.s) ? 'disabled' : ''}>${it.id.startsWith('pal:') ? `邀請「${esc(it.name)}」住進園地` : `送牠「${esc(it.name)}」`} ${it.s} 🪙</button>${ME && ME.coin < it.s ? `<span class="hint">你有 ${ME.coin} 枚</span>` : ''}` : same ? '<span class="did">穿著這一套</span>' : `<button type="button" class="primary" id="wPut" ${demo || did ? 'disabled' : ''}>${did ? '你今天換過了' : '幫牠換上'}</button>`}${same ? '' : '<button type="button" class="ghostbtn" id="wBack">換回來</button>'}</div><div class="hint" id="wMsg" aria-live="polite"></div></div></div>` +
     `<div class="wslots" role="tablist">${cat.slots.map(s => `<button type="button" role="tab" data-slot="${s.key}" aria-selected="${s.key === BWS}">${esc(s.name)}</button>`).join('')}</div>` +
-    `<div class="wgrid">${cat.items.filter(x => x.id.startsWith(BWS + ':')).sort((a, b) => (has(b) - has(a)) || (!!a.need - !!b.need) || (a.s || 0) - (b.s || 0)).map(x => { const id = x.id.split(':')[1]; return `<button type="button" class="wcard${x.n && !has(x) && Date.now() - Date.parse(x.n) < 21 * 864e5 ? ' new' : ''}${has(x) ? ' own' : x.need ? ' lock' : ''}" data-w="${id}" aria-pressed="${BW[BWS] === id}">${AV.beast(B.cls, Math.max(1, B.stage), 84, x.name, {w: {[BWS]: id}})}<b>${esc(x.name)}</b><span lang="en">${esc(x.en)}</span><small>${state(x)}</small></button>`; }).join('')}</div><div class="hint">衣櫥是全班共用的，餓死重養也會留著。送牠一件會寫上你的名字；換裝每人每天一次。</div>`;
+    `<div class="wgrid">${cat.items.filter(x => x.id.startsWith(BWS + ':')).sort((a, b) => (has(b) - has(a)) || (!!a.need - !!b.need) || (a.s || 0) - (b.s || 0)).map(x => { const id = x.id.split(':')[1]; return `<button type="button" class="wcard${x.n && !has(x) && Date.now() - Date.parse(x.n) < 21 * 864e5 ? ' new' : ''}${has(x) ? ' own' : x.need ? ' lock' : ''}" data-w="${id}" aria-pressed="${BW[BWS] === id}">${BWS === 'pal' ? AV.pal(id, 84, x.name) : AV.beast(B.cls, Math.max(1, B.stage), 84, x.name, {w: {[BWS]: id}})}<b>${esc(x.name)}</b><span lang="en">${esc(x.en)}</span><small>${state(x)}</small></button>`; }).join('')}</div><div class="hint">${BWS === 'pal' ? '夥伴住在班級園地，不用餵，也不會餓死；換上的那一隻會跟在聖獸旁邊。' : ''}衣櫥是全班共用的，餓死重養也會留著。送牠一件會寫上你的名字；換裝每人每天一次。</div>`;
   const redraw = () => { const y = $('bstBody').scrollTop; bstWearTab(B); $('bstBody').scrollTop = y; };
   $('bstBody').querySelectorAll('[data-slot]').forEach(x => x.onclick = () => { BWS = x.dataset.slot; redraw(); });
   $('bstBody').querySelectorAll('[data-w]').forEach(x => x.onclick = () => { if (BW[BWS] === x.dataset.w) delete BW[BWS]; else { buy.forEach(z => { const a = z.id.split(':'); if (a[0] !== BWS) { if (B.wear[a[0]]) BW[a[0]] = B.wear[a[0]]; else delete BW[a[0]]; } }); BW[BWS] = x.dataset.w; } redraw(); });   // 一次只試一件還沒有的，不然不知道要送哪件
@@ -2323,7 +2325,7 @@ function bstWearTab(B){
     const b = $('wBuy'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = `確定花 ${it.s} 枚？再按一次`; return; }
     b.disabled = true; const j = await spend({type: 'beast', act: 'buy', id: it.id}, $('wMsg'));
     if (!j) { b.disabled = false; delete b.dataset.sure; return; }
-    BW = null; drawBeast(); confetti(); tip(`🎁 ${bstMe().name}收到你送的「${esc(it.name)}」，馬上穿上了！`); setTimeout(() => loadNews(false), 1200);
+    BW = null; drawBeast(); confetti(); tip(it.id.startsWith('pal:') ? `🐾 「${esc(it.name)}」住進 ${bstMe().cls} 的園地了！` : `🎁 ${bstMe().name}收到你送的「${esc(it.name)}」，馬上穿上了！`); if (!$('plazaModal').classList.contains('hidden')) drawPlaza(); setTimeout(() => loadNews(false), 1200);
   };
   if ($('wPut')) $('wPut').onclick = async () => {
     const b = $('wPut'); b.disabled = true; $('wMsg').textContent = '換裝中…';
@@ -4221,22 +4223,62 @@ const plNew = () => { if (!PLZ) return []; let t = ''; try { t = localStorage.ge
 function drawPlCard(){
   const el = $('pzCard'); if (!PLZ || PLZ.seat !== $('seat').value || !heroOn() || PLZ.who.length < 2) { el.classList.add('hidden'); return; }
   const me = +PLZ.seat, mine = clsOf(me), L = PLZ.who.filter(p => p.s !== me).sort((a, b) => b.on - a.on || (b.c === mine) - (a.c === mine) || b.lv - a.lv), n = PLZ.who.filter(p => p.on).length, nw = plNew();
-  el.innerHTML = `<h3>🏞️ 廣場 <small>${n ? `今天有 ${n} 個人練過了` : '看看同學的角色'}</small></h3><button type="button" class="plstrip" id="pzGo" aria-label="進廣場看同學">${AV.scene('meadow')}<span class="pzrow">${L.slice(0, 7).map(p => `<span>${plHero(p, {size: 92, mini: 1})}<small>${esc(p.n)}</small></span>`).join('')}</span></button>${nw.length ? `<div class="hint">👋 ${nw.slice(0, 3).map(g => esc(g.n) + ' ' + g.e).join('、')}${nw.length > 3 ? `……一共 ${nw.length} 個` : ''} 跟你打招呼！</div>` : ''}`;
+  const B = bstMine() || null;
+  el.innerHTML = `<h3>${B ? `🏡 ${B.cls} 的園地和廣場` : '🏞️ 廣場'} <small>${n ? `今天有 ${n} 個人練過了` : '看看同學的角色'}</small></h3><button type="button" class="plstrip" id="pzGo" aria-label="進園地看聖獸和同學">${AV.scene('meadow')}<span class="pzrow">${B ? `<span style="width:104px">${bstPic(B, 98)}<small>${B.name}</small></span>` : ''}${L.slice(0, 7).map(p => `<span>${plHero(p, {size: 92, mini: 1})}<small>${esc(p.n)}</small></span>`).join('')}</span></button>${nw.length ? `<div class="hint">👋 ${nw.slice(0, 3).map(g => esc(g.n) + ' ' + g.e).join('、')}${nw.length > 3 ? `……一共 ${nw.length} 個` : ''} 跟你打招呼！</div>` : ''}`;
   el.classList.remove('hidden'); $('pzGo').onclick = openPlaza;
 }
 function openPlaza(){ if (!PLZ) return; $('plazaModal').classList.remove('hidden'); drawPlaza(); $('plBody').scrollTop = 0; try { const g = PLZ.got[0]; if (g) localStorage.setItem('hiSeen|' + PLZ.seat, PLZ.got.map(x => x.d + x.s).sort().pop()); } catch (e) {} }
-$('plClose').onclick = () => { $('plazaModal').classList.add('hidden'); $('plBody').innerHTML = ''; drawPlCard(); };
+$('plClose').onclick = () => { $('plazaModal').classList.add('hidden'); ydStop(); $('plBody').innerHTML = ''; drawPlCard(); };
+// 班級園地（12/25 和廣場合併）：選一班就是那一班的園地，班級聖獸、夥伴聖獸和同學都在裡面走動。夥伴是衣櫥裡的 pal:，全班共用，不用餵。
+const PALSAY = {fox: ['Can you count my tails?', '你數得出我有幾條尾巴嗎？'], rabbit: ['Do you want some rice cakes?', '要吃年糕嗎？'], turtle: ['Slow and steady wins the race.', '慢慢來，比較快。'], tiger: ['I look scary, but I am shy.', '我看起來很兇，其實很害羞。'], unicorn: ['Make a wish!', '許個願吧！'], lion: ['I am guarding the door.', '我在看門。'], owl: ['Did you sleep well last night?', '你昨天睡得好嗎？'], yeti: ['It is too hot here!', '這裡太熱了！'], whale: ['I would rather fly than swim.', '比起游泳，我更喜歡飛。'], qilin: ['Good luck on your test!', '祝你考試順利！'], griffin: ['Nobody flies faster than me.', '沒有人飛得比我快。'], thunder: ['Boom! Did I scare you?', '轟！嚇到你了嗎？'], spirit: ['Please plant more trees.', '請多種一些樹。']};
+let YP = {}, YT = null, YK = '';   // YP：每一個走到哪裡（重畫不會跳回原位）；YK：現在畫的是哪一班
+const ydPals = B => AV.items && AV.items.beast ? AV.items.beast.items.filter(x => x.id.startsWith('pal:') && bstHas(x, B)) : [];
+function ydStop(){ clearInterval(YT); YT = null; }
+function ydBub(el, t){ const o = el.querySelector('.bub.tmp'); if (o) o.remove(); el.querySelectorAll('.bub').forEach(x => x.style.visibility = 'hidden'); const b = document.createElement('span'); b.className = 'bub tmp'; b.innerHTML = `<span lang="en">${esc(t[0])}</span><small>${esc(t[1])}</small>`; el.prepend(b); const f = el.closest('.plfield').getBoundingClientRect(), r = b.getBoundingClientRect(), dx = Math.max(f.left + 6 - r.left, 0) || Math.min(f.right - 6 - r.right, 0); if (dx) b.style.translate = dx + 'px 0'; setTimeout(() => { b.remove(); el.querySelectorAll('.bub').forEach(x => x.style.visibility = ''); }, 3200); }
+function ydHop(el){ el.classList.remove('hop'); void el.offsetWidth; el.classList.add('hop'); setTimeout(() => el.classList.remove('hop'), 1050); }
+// 走路：每一下挑一兩個，在自己家附近換位置。同時在走的不超過 5 個，手機才不會卡；設定「減少動態」的人不走
+function ydWalk(){
+  ydStop(); if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  YT = setInterval(() => {
+    if ($('plazaModal').classList.contains('hidden')) { ydStop(); return; } if (document.hidden) return;
+    const all = [...$('plBody').querySelectorAll('.plp[data-r]')], idle = all.filter(e => !e.classList.contains('go')); if (all.length - idle.length > 4 || !idle.length) return;
+    const an = idle.filter(e => e.dataset.k[0] !== 's'), pool = an.length && Math.random() < .45 ? an : idle, el = pool[Math.floor(Math.random() * pool.length)];
+    const [rx, ry] = el.dataset.r.split(',').map(Number), k = el.dataset.k, was = YP[k] || [0, 0], fw = el.parentNode.offsetWidth, x0 = el.offsetLeft, y0 = el.offsetTop, fh = el.parentNode.offsetHeight;
+    const x = Math.max(4 - x0, Math.min(fw - x0 - el.offsetWidth - 4, (Math.random() * 2 - 1) * rx)), y = Math.max(22 - y0, Math.min(fh - y0 - el.offsetHeight - 2, (Math.random() * 2 - 1) * ry)), d = Math.hypot(x - was[0], y - was[1]); if (d < 14) return;
+    YP[k] = [x, y]; const t = d / (k[0] === 's' ? 26 : 34); el.style.setProperty('--t', t.toFixed(2) + 's'); el.classList.toggle('lf', k[0] !== 'b' && x < was[0]); el.classList.add('go'); el.style.transform = `translate(${x.toFixed(0)}px,${y.toFixed(0)}px)`; el.style.zIndex = Math.round(y0 + y + el.offsetHeight);
+    setTimeout(() => el.classList.remove('go'), t * 1000);
+  }, 700);
+}
 function drawPlaza(){
-  const me = +PLZ.seat, cs = [...new Set(PLZ.who.map(p => p.c).filter(Boolean))].sort(), had = PLZ.who.some(p => p.s === me);
+  const P = PLAY(), BL = P && P.beasts && window.AV && AV.beast ? P.beasts : [], me = +PLZ.seat, cs = [...new Set(PLZ.who.map(p => p.c).filter(Boolean).concat(BL.map(b => b.cls)))].sort(), had = PLZ.who.some(p => p.s === me);
   if (PLC && !cs.includes(PLC)) PLC = '';
-  const my = Object.assign({s: me, n: TEACHERS[me] || $('meName').textContent, c: clsOf(me), on: had && PLZ.who.find(p => p.s === me).on}, heroMe()), L = [my, ...PLZ.who.filter(p => p.s !== me && (!PLC || p.c === PLC)).sort((a, b) => b.on - a.on || b.lv - a.lv)];
-  $('plSub').textContent = `最近兩週有練習的 ${PLZ.who.length} 個人，點一下看他的角色`;
-  const rows = Math.max(1, Math.min(3, Math.ceil(L.length / 5))), w = Math.max(100, Math.ceil(L.length / rows) * 100 + 60), hr = new Date().getHours(), sent = new Set(PLZ.sent.map(x => x[0]));
-  const say = p => AV.map.say[AV.norm(p.a).say];
-  $('plBody').innerHTML = `${cs.length > 1 ? `<div class="plcls" role="group" aria-label="看哪一班">${[''].concat(cs).map(c => `<button type="button" data-c="${c}" aria-pressed="${c === PLC}">${c ? c + ' 班' : '全部'}</button>`).join('')}</div>` : ''}<div class="plfield" tabindex="0" aria-label="左右滑動看更多人"><div class="plin${hr >= 17 || hr < 6 ? ' eve' : ''}" style="width:max(100%,${w}px);height:${rows * 134 + 66}px">${L.map((p, i) => { const r = i % rows, x = Math.floor(i / rows) * 100 + 14 + r * 26; return `<button type="button" class="plp${p.s === me ? ' me' : ''}" data-s="${p.s}" style="left:${x}px;top:${52 + r * 134}px;z-index:${r + 1};--d:-${(i * 1.7 % 9).toFixed(1)}s" aria-label="${esc(p.n)}，${HJOB[jobOf(p.a)].rk[rankOf(jobOf(p.a), p.st) - 1]}">${Math.floor(i / rows) % 3 === r || p.s === me ? `<span class="bub" lang="en">${esc(say(p).name)}</span>` : ''}<span class="wk">${plHero(p, {size: 112})}</span><b>${p.on ? '<i title="今天練過了">✨</i>' : ''}${esc(p.n)}${sent.has(p.s) ? ' 👋' : ''}</b></button>`; }).join('')}</div></div>` +
-    `<div class="hint">✨＝今天練過了。說的話和角色都在「我的角色」換。${L.length > 5 ? '往右滑還有人。' : ''}</div>${PLZ.got.length ? `<div class="plgot"><b>最近跟你打招呼的人</b>${PLZ.got.slice(0, 10).map(g => `<button type="button" data-s="${g.s}">${g.e} ${esc(g.n)}</button>`).join('')}</div>` : ''}`;
+  const mc = clsOf(me), B = BL.find(b => b.cls === PLC), my = Object.assign({s: me, n: TEACHERS[me] || $('meName').textContent, c: mc, on: had && PLZ.who.find(p => p.s === me).on}, heroMe());
+  const L = [my, ...PLZ.who.filter(p => p.s !== me && (!PLC || p.c === PLC)).sort((a, b) => b.on - a.on || b.lv - a.lv)], pals = B ? ydPals(B) : [], big = B ? [B] : PLC ? [] : BL, n0 = AV.items && AV.items.beast ? AV.items.beast.items.filter(x => x.id.startsWith('pal:')).length : 0;
+  $('plTitle').textContent = B ? `🏡 ${PLC} 的園地` : '🏞️ 廣場'; $('plSub').textContent = B ? '點聖獸、點同學都會有反應' : `最近兩週有練習的 ${PLZ.who.length} 個人，點一下看他的角色`;
+  // 排位子：一欄 100 寬、三列；大聖獸佔兩欄兩列，夥伴和同學一起排
+  const mob = L.map(p => ({p})); pals.forEach((x, i) => mob.splice(Math.min(mob.length, 2 + i * 3), 0, {x}));
+  const rows = big.length ? 3 : Math.max(1, Math.min(3, Math.ceil(mob.length / 5))), taken = new Set(), cell = []; big.forEach((b, i) => { for (const c of [0, 1]) for (const r of [0, 1]) taken.add((i * 5 + c) + ',' + r); });
+  let cols = big.length ? big.length * 5 - 3 : 0; for (let c = 0; cell.length < mob.length; c++) { cols = Math.max(cols, c + 1); for (let r = 0; r < rows && cell.length < mob.length; r++) if (!taken.has(c + ',' + r)) cell.push([c, r]); }
+  const box = $('plBody').clientWidth - 2 * parseFloat(getComputedStyle($('plBody')).paddingLeft), cw = Math.max(100, Math.min(150, (box - 60) / cols)), w = Math.round(Math.max(box, cols * 100 + 60)), h = rows * 134 + 66, hr = new Date().getHours(), sent = new Set(PLZ.sent.map(x => x[0]));
+  const say = p => AV.map.say[AV.norm(p.a).say], old = $('plBody').querySelector('.plfield'), sx = old && YK === PLC ? old.scrollLeft : 0; if (YK !== PLC) YP = {}; YK = PLC;
+  const pos = (k, x, y, H, r) => { const q = YP[k] || [0, 0]; return `data-k="${k}" data-r="${r}" style="left:${x}px;top:${y}px;z-index:${Math.round(y + H + q[1])};transform:translate(${q[0].toFixed(0)}px,${q[1].toFixed(0)}px)"`; };
+  const bg = big.map((b, i) => { const z = [116, 132, 150, 172, 186, 200][b.stage] || 150, m = bstMood(b), T = bstNew() && BSTSAY[bstFeel(b)]; return `<button type="button" class="plp bst" data-b="${b.cls}" ${pos('b' + b.cls, Math.round(i * 5 * cw + 14 + (200 - z) / 2), 46 + (200 - z) / 2, z + 26, b.stage && m !== 'sleep' ? '120,70' : '0,0')} aria-label="${b.cls} 的聖獸${b.name}">${T ? `<span class="bub" lang="en">${esc(T[0])}</span>` : ''}<span class="wk">${bstPic(b, z)}</span><b>${b.name}</b></button>`; }).join('');
+  const mb = mob.map((o, i) => { const [c, r] = cell[i], x = Math.round(c * cw + 14 + r * 26), y = 52 + r * 134;
+    if (o.x) { const id = o.x.id.split(':')[1]; return `<button type="button" class="plp pal" data-pal="${id}" ${pos('p' + id, x, y, 134, '110,60')} aria-label="夥伴${esc(o.x.name)}"><span class="wk">${AV.pal(id, 104, o.x.name)}</span><b>${esc(o.x.name)}</b></button>`; }
+    const p = o.p; return `<button type="button" class="plp${p.s === me ? ' me' : ''}" data-s="${p.s}" ${pos('s' + p.s, x, y, 134, '46,22')} aria-label="${esc(p.n)}，${HJOB[jobOf(p.a)].rk[rankOf(jobOf(p.a), p.st) - 1]}">${c % 3 === r || p.s === me ? `<span class="bub" lang="en">${esc(say(p).name)}</span>` : ''}<span class="wk">${plHero(p, {size: 112})}</span><b>${p.on ? '<i title="今天練過了">✨</i>' : ''}${esc(p.n)}${sent.has(p.s) ? ' 👋' : ''}</b></button>`; }).join('');
+  const mine = B && bstMine() === B && bstNew(), did = mine && P.fed.today > 0, poor = ME && ME.coin < 20;
+  $('plBody').innerHTML = `${cs.length > 1 ? `<div class="plcls" role="group" aria-label="看哪一班">${[''].concat(cs).map(c => `<button type="button" data-c="${c}" aria-pressed="${c === PLC}">${c || '全部'}</button>`).join('')}</div>` : ''}<div class="plfield" tabindex="0" aria-label="左右滑動看更多人" style="min-height:${h}px"><div class="plin${hr >= 17 || hr < 6 ? ' eve' : ''}" style="width:${w}px;height:${h}px">${AV.yard ? AV.yard(PLC, w, h) : ''}${bg}${mb}</div></div>` +
+    (B ? `<div class="ydbar"><div class="in"><b>${bstName(B)}</b> ${bstNew() ? bstHearts(B) : ''}<div>${bstNew() ? bstEat(B) + '　' : ''}🐾 夥伴 ${pals.length} / ${n0}</div></div>${mine ? `${did ? '<span class="did">✓ 你今天餵過了</span>' : `<button type="button" class="minibtn" id="ydFeed" ${poor ? 'disabled' : ''}>餵 20 🪙</button>`}<button type="button" class="ghostbtn" id="ydPal">🐾 邀請夥伴</button><button type="button" class="ghostbtn" data-bst="wear">👒 打扮</button>` : ''}<div class="hint" id="ydMsg" aria-live="polite" style="flex:1 1 100%">${mine ? '夥伴是全班一起養的，住進來就不會走，也不用餵。' : ''}</div></div>` : '') +
+    `<div class="hint">✨＝今天練過了。說的話和角色都在「我的角色」換。${w > box + 4 ? '往右滑還有。' : ''}</div>${PLZ.got.length ? `<div class="plgot"><b>最近跟你打招呼的人</b>${PLZ.got.slice(0, 10).map(g => `<button type="button" data-s="${g.s}">${g.e} ${esc(g.n)}</button>`).join('')}</div>` : ''}`;
+  $('plBody').querySelector('.plfield').scrollLeft = sx;
   $('plBody').querySelectorAll('[data-c]').forEach(b => b.onclick = () => { PLC = b.dataset.c; PLZ.pick = 1; drawPlaza(); });
   $('plBody').querySelectorAll('[data-s]').forEach(b => b.onclick = () => plSee(+b.dataset.s));
+  $('plBody').querySelectorAll('[data-pal]').forEach(b => b.onclick = () => { ydHop(b); ydBub(b, PALSAY[b.dataset.pal] || ['Hello!', '你好！']); });
+  $('plBody').querySelectorAll('[data-b]').forEach(b => b.onclick = () => { const x = bstOf(b.dataset.b); ydHop(b); if (bstNew()) ydBub(b, BSTSAY[bstFeel(x)]); });
+  bstBind($('plBody'));
+  if ($('ydPal')) $('ydPal').onclick = () => { BWS = 'pal'; openBst('wear'); };
+  if ($('ydFeed')) $('ydFeed').onclick = async () => { $('ydFeed').disabled = true; await bstFeed(20, $('ydMsg')); const t = $('ydMsg') ? $('ydMsg').textContent : ''; if ($('plazaModal').classList.contains('hidden')) return; const ok = PLAY().fed.today > 0; drawPlaza(); const e = $('plBody').querySelector('[data-b]'); if (ok && e) { ydHop(e); ydBub(e, ['Yum! Thank you!', '好好吃！謝謝你！']); } else if (t) $('ydMsg').textContent = t; };
+  ydWalk();
 }
 function plSee(s){
   if (s === +PLZ.seat) { openHero('say'); return; }
@@ -4695,7 +4737,7 @@ async function loadNews(check){
   } catch (e) {}
 }
 const newsWho = n => `<b class="who">${esc(n.given)}</b><small>（${n.cls === '老師' ? '老師' : n.cls + ' 班'}）</small>`;
-const newsPic = n => { if (!n.pic || !AV.items) return ''; const [c, i, k, k2] = n.pic.split(':'); if (c === 'beast' || c === 'bwear') return AV.wear ? `<span class="pic">${AV.beast(i, c === 'beast' ? +k : Math.max(1, (bstOf(i) || {}).stage || 1), 38, '聖獸', c === 'bwear' ? {w: {[k]: k2}} : {})}</span>` : ''; if (c === 'tomb') return ''; if (c === 'raid') return `<span class="pic">${AV.boss(i, 34)}</span>`; return `<span class="pic">${AV.thumb(AV.norm(n.a || (ME && ME.a)), c, i, 28)}</span>`; };
+const newsPic = n => { if (!n.pic || !AV.items) return ''; const [c, i, k, k2] = n.pic.split(':'); if (c === 'beast' || c === 'bwear') return AV.wear ? `<span class="pic">${k === 'pal' && c === 'bwear' ? AV.pal(k2, 38, '聖獸夥伴') : AV.beast(i, c === 'beast' ? +k : Math.max(1, (bstOf(i) || {}).stage || 1), 38, '聖獸', c === 'bwear' ? {w: {[k]: k2}} : {})}</span>` : ''; if (c === 'tomb') return ''; if (c === 'raid') return `<span class="pic">${AV.boss(i, 34)}</span>`; return `<span class="pic">${AV.thumb(AV.norm(n.a || (ME && ME.a)), c, i, 28)}</span>`; };
 function drawNews(){
   $('newsBox').classList.toggle('hidden', !NEWS.length);
   if (!NEWS.length) return;

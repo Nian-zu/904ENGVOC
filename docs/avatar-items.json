@@ -3011,6 +3011,10 @@
    {
     "key": "fx",
     "name": "特效"
+   },
+   {
+    "key": "pal",
+    "name": "夥伴"
    }
   ],
   "items": [
@@ -3758,6 +3762,101 @@
     "name": "金幣雨",
     "en": "raining coins",
     "s": 800,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:rabbit",
+    "name": "月兔",
+    "en": "moon rabbit",
+    "s": 400,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:turtle",
+    "name": "玄龜",
+    "en": "black tortoise",
+    "s": 500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:owl",
+    "name": "星夜貓頭鷹",
+    "en": "starry owl",
+    "s": 500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:fox",
+    "name": "九尾狐",
+    "en": "nine-tailed fox",
+    "s": 600,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:lion",
+    "name": "石獅子",
+    "en": "stone lion",
+    "s": 600,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:yeti",
+    "name": "雪怪",
+    "en": "yeti",
+    "s": 800,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:tiger",
+    "name": "白虎",
+    "en": "white tiger",
+    "s": 1000,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:unicorn",
+    "name": "獨角獸",
+    "en": "unicorn",
+    "s": 1200,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:whale",
+    "name": "飛天鯨魚",
+    "en": "flying whale",
+    "s": 1500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:qilin",
+    "name": "麒麟",
+    "en": "qilin",
+    "s": 2000,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:griffin",
+    "name": "獅鷲",
+    "en": "griffin",
+    "s": 2000,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:thunder",
+    "name": "雷鳥",
+    "en": "thunderbird",
+    "need": {
+     "win": 5
+    },
+    "n": "2026-12-25"
+   },
+   {
+    "id": "pal:spirit",
+    "name": "森林精靈",
+    "en": "forest spirit",
+    "need": {
+     "age": 20
+    },
     "n": "2026-12-25"
    }
   ]
