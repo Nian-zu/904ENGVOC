@@ -1591,6 +1591,216 @@
      "name": "巨大鉛筆",
      "b": "mini",
      "how": "每日一關一個星期集滿 4 個印章"
+    },
+    {
+     "id": "pencil",
+     "name": "鉛筆",
+     "en": "pencil",
+     "lv": 1,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "flag",
+     "name": "加油旗",
+     "en": "flag",
+     "lv": 1,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "apple",
+     "name": "蘋果",
+     "en": "apple",
+     "lv": 1,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "clover",
+     "name": "幸運草",
+     "en": "four-leaf clover",
+     "lv": 3,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "yoyo",
+     "name": "溜溜球",
+     "en": "yo-yo",
+     "lv": 8,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "lolly",
+     "name": "棒棒糖",
+     "en": "lollipop",
+     "s": 30,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "fries",
+     "name": "薯條",
+     "en": "French fries",
+     "s": 40,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "donut",
+     "name": "甜甜圈",
+     "en": "donut",
+     "s": 40,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "sushi",
+     "name": "壽司",
+     "en": "sushi",
+     "s": 50,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "popcorn",
+     "name": "爆米花",
+     "en": "popcorn",
+     "s": 60,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "pinwheel",
+     "name": "風車",
+     "en": "pinwheel",
+     "s": 60,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "bubbles",
+     "name": "泡泡棒",
+     "en": "bubble wand",
+     "s": 70,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "sunflower",
+     "name": "向日葵",
+     "en": "sunflower",
+     "s": 80,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "soccer",
+     "name": "足球",
+     "en": "soccer ball",
+     "s": 90,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "brush",
+     "name": "畫筆",
+     "en": "paintbrush",
+     "s": 100,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "dumbbell",
+     "name": "啞鈴",
+     "en": "dumbbell",
+     "s": 100,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "bat",
+     "name": "球棒",
+     "en": "baseball bat",
+     "s": 120,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "net",
+     "name": "捕蟲網",
+     "en": "butterfly net",
+     "s": 120,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "fan",
+     "name": "摺扇",
+     "en": "folding fan",
+     "s": 150,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "sparkler",
+     "name": "仙女棒",
+     "en": "sparkler",
+     "s": 150,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "cushion",
+     "name": "貓咪抱枕",
+     "en": "cat pillow",
+     "s": 180,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "globe",
+     "name": "地球儀",
+     "en": "globe",
+     "s": 200,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "starjar",
+     "name": "星星瓶",
+     "en": "jar of stars",
+     "s": 220,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "skateboard",
+     "name": "滑板",
+     "en": "skateboard",
+     "s": 250,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "laptop",
+     "name": "筆電",
+     "en": "laptop",
+     "s": 280,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "trumpet",
+     "name": "小號",
+     "en": "trumpet",
+     "s": 300,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "violin",
+     "name": "小提琴",
+     "en": "violin",
+     "s": 350,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "moonlamp",
+     "name": "月亮燈",
+     "en": "moon lamp",
+     "s": 350,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "harp",
+     "name": "豎琴",
+     "en": "harp",
+     "s": 450,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "scepter",
+     "name": "黃金權杖",
+     "en": "golden scepter",
+     "s": 700,
+     "n": "2026-12-25"
     }
    ]
   },

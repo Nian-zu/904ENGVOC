@@ -715,7 +715,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .l-web{background:#1d1528}.l-web .hs{opacity:.4}.l-web .hr{left:50%;right:auto;top:20px;width:min(100%,400px);transform:translateX(-50%);background:none;z-index:0}.l-web .radar .rg{stroke:rgba(255,255,255,.6)}.l-web .hh{left:0;width:100%;bottom:62px;z-index:1}.l-web .hh .hero{height:235px}.l-web .hn{z-index:2;top:auto;bottom:12px;left:14px}.l-web .hn b{font-size:1.35rem}.l-web .hk{z-index:2;bottom:10px;right:10px;width:auto}
 /* 攻塔紀錄 */
 .l-tower .hs{right:0}.l-tower::before{content:"";position:absolute;right:0;top:0;bottom:0;width:46%;background:repeating-linear-gradient(0deg,#8a7452 0 3px,transparent 3px 46px),repeating-linear-gradient(90deg,transparent 0 58px,#a8967a 58px 61px),#cbb89a;border-left:6px solid #8a7452}.l-tower .hh{left:12%;bottom:80px;width:56%}.l-tower .hr{background:rgba(40,28,14,.82);top:16px;width:42%}.l-tower .hk{background:rgba(40,28,14,.86);width:42%;right:7px}
-#heroBody>*,#heroPane>*{min-width:0;max-width:100%}.htabs{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:12px 0 10px}.htabs button{font:inherit;font-weight:700;border:0;border-bottom:3px solid var(--line);background:none;color:var(--muted);padding:9px 2px;cursor:pointer;min-height:44px}.htabs button[aria-selected="true"]{color:var(--ink);border-color:#c98a12}
+#heroBody>*,#heroPane>*{min-width:0;max-width:100%}.htabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:12px 0 10px}.htabs button{font:inherit;font-weight:700;border:0;border-bottom:3px solid var(--line);background:none;color:var(--muted);padding:9px 2px;cursor:pointer;min-height:44px}.htabs button[aria-selected="true"]{color:var(--ink);border-color:#c98a12}
 .hstl{display:grid;gap:10px;margin-bottom:10px}.hstl>div{grid-template-columns:5.4em minmax(0,1fr) 2em}.hstl small{grid-column:2/-1;color:var(--muted);font-size:.85rem;margin-top:-6px}
 .hjobs{display:grid;grid-auto-flow:column;grid-auto-columns:168px;gap:10px;margin-bottom:6px}.hjobs button,.hpick button{font:inherit;color:inherit;border:2px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;padding:8px;display:grid;justify-items:center;align-content:start;gap:3px;text-align:center;line-height:1.4}.hjobs .pic{width:100%;display:grid;place-items:center;border-radius:10px;padding:6px 0;background:linear-gradient(180deg,color-mix(in srgb,var(--jc) 20%,var(--card)),color-mix(in srgb,var(--jc) 45%,var(--card)))}.hjobs small,.hpick small{font-size:.82rem;color:var(--muted)}.hjobs .nx{color:var(--ink);font-weight:700}.hjobs .rst{color:#c98a12;margin-left:4px}.hjobs .rst i{color:var(--line)}
 .hpick,.hjobs{overflow-x:auto;padding:3px 3px 8px;scroll-snap-type:x proximity}.hpick{display:grid;grid-auto-flow:column;grid-auto-columns:112px;gap:8px;margin-bottom:6px}.hpick button,.hjobs button{scroll-snap-align:start}.hpick svg.scn{border-radius:10px}.hpick .lock>:first-child{opacity:.62}.hjobs button[aria-pressed="true"],.hpick button[aria-pressed="true"]{border-color:#c98a12;box-shadow:0 0 0 2px #f2c94c}
@@ -1112,7 +1112,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=5c5655fc"></script>
+<script src="avatar.js?v=d4177f73"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -4174,14 +4174,14 @@ $('heroClose').onclick = () => { $('heroModal').classList.add('hidden'); HR = nu
 function drawHeroPage(){
   const w = HR.who, p = w || heroMe(HR.a), box = $('heroBody');
   $('heroTitle').textContent = w ? w.name + ' 的角色' : '我的角色'; $('heroSub').textContent = w ? HJOB[jobOf(w.a)].say : '練什麼就長什麼，每個人都不一樣';
-  const tabs = [['st', '能力'], ['job', '職業'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作'], ['say', '招呼']];
+  const tabs = [['st', '能力'], ['job', '職業'], ['hold', '道具'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作'], ['say', '招呼']];
   box.innerHTML = heroCard(p) + (w ? '' : `<div class="htabs" role="tablist">${tabs.map(([k, t]) => `<button type="button" role="tab" data-t="${k}" aria-selected="${HR.tab === k}">${t}</button>`).join('')}</div><div id="heroPane"></div>`);
   box.querySelector('.hh').onclick = e => { heroAct(e.currentTarget, 'atk'); SND.ok(0); };
   if (w) { box.insertAdjacentHTML('beforeend', `<div class="hisay hint"><span lang="en">“${esc(AV.map.say[AV.norm(w.a).say].name)}”</span> ${esc(AV.map.say[AV.norm(w.a).say].zh || '')}</div><div id="hiBox"></div>`); drawHi(); return; }
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { HR.tab = b.dataset.t; box.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-selected', x === b)); drawHeroPane(); });
   drawHeroPane();
 }
-const HCAT = ['job', 'scene', 'lay', 'pose', 'say'], lockWhy = it => it.how || 'Lv.' + it.lv + ' 解鎖';
+const HCAT = ['job', 'hold', 'scene', 'lay', 'pose', 'say'], lockWhy = it => it.how || 'Lv.' + it.lv + ' 解鎖';
 const heroCat = k => AV.items.cats.find(c => c.key === k).items;
 function drawHeroPane(msg){
   const el = $('heroPane'), t = HR.tab, st = ME.st;
@@ -4190,9 +4190,9 @@ function drawHeroPane(msg){
     el.innerHTML = `<div class="hstl">${st.map((v, k) => `<div><b>${HST[k][2]} ${HST[k][0]}</b><i><em style="width:${v}%"></em></i><u>${v}</u><small>${HST[k][1]}</small></div>`).join('')}</div><div class="hint">越低的長越快。你現在練<b>${HST[i][1]}</b>最划算：大約再答對 ${n} 題，${HST[i][0]}就 +1。答對才算，錯題重做不算。能力不能用代幣買。</div>`;
     return;
   }
-  const cur = HR.a[t], own = it => owned(it, t), items = heroCat(t);
+  const cur = HR.a[t], own = it => owned(it, t), items = t === 'hold' ? heroCat(t).slice().sort((a, b) => owned(b, t) - owned(a, t) || !!b.s - !!a.s || (a.s || a.lv || 0) - (b.s || b.lv || 0)) : heroCat(t);
   if (t === 'job') el.innerHTML = `<div class="hjobs">${items.map(it => { const J = HJOB[it.id], r = rankOf(it.id, st), v = jobVal(it.id, st), nx = HERO_NEED[r], ok = jobOpen(it.id, st); return `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" style="--jc:${AV.jobc[it.id][0]}"><span class="pic">${AV.hero(Object.assign({}, HR.a, {job: it.id, pose: 'stand'}), {size: 112, mini: 1, rank: r})}</span><b>${J.ic} ${it.name}</b><span>${J.rk[r - 1]}<span class="rst">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span></span><small>${J.st < 0 ? '' : it.id === 'dragoon' ? `技能「${J.sk}」（連對 ${DRG_RUN[r - 1]} 題）：` : `技能「${J.sk}」×${SK_N[r - 1]}：`}${J.say}</small><small class="nx">${ok ? `${jobStat(it.id)} ${v}` : `🔒 ${J.st.map(i => `${HST[i][0]} ${st[i]}/${JOB_OPEN}`).join('、')}`}${!ok ? '' : nx ? `，到 ${nx} 升「${J.rk[r]}」` : '・最高階'}</small></button>`; }).join('')}</div><div class="hint">隨時可以換職業，不用代幣，每個職業的階級分開算。後面 5 個是進階職業，兩種能力都到 ${JOB_OPEN} 才能轉。技能在打 BOSS 和試煉之塔的時候用（三人團、聖獸出擊不能用）。</div>`;
-  else el.innerHTML = `<div class="hpick">${items.map(it => `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" class="${own(it) ? '' : 'lock'}">${AV.thumb(HR.a, t, it.id, 84)}<b>${t === 'say' ? '' : esc(it.name)}</b><small>${own(it) ? '✓ 有了' : it.s ? it.s + ' 🪙' : '🔒 ' + esc(lockWhy(it))}</small>${it.zh ? `<small>${esc(it.zh)}</small>` : ''}</button>`).join('')}</div>`;
+  else el.innerHTML = `<div class="hpick">${items.map(it => `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" class="${own(it) ? '' : 'lock'}">${t === 'hold' ? `<span class="hth" style="width:84px;height:84px">${AV.hero(Object.assign({}, HR.a, {hold: it.id, pose: 'stand'}), {size: 84, mini: 1, rank: rankOf(jobOf(HR.a), st)})}</span>` : AV.thumb(HR.a, t, it.id, 84)}<b>${t === 'say' ? '' : esc(it.name)}</b><small>${own(it) ? '✓ 有了' : it.s ? it.s + ' 🪙' : '🔒 ' + esc(lockWhy(it))}</small>${it.zh ? `<small>${esc(it.zh)}</small>` : ''}</button>`).join('')}</div>`;
   const bad = HCAT.map(k => [k, AV.map[k][HR.a[k]]]).filter(([k, it]) => !owned(it, k)), same = HCAT.every(k => HR.a[k] === AV.norm(ME.a)[k]);
   const shut = !jobOpen(HR.a.job, st);
   const buy = bad.find(([, it]) => it.s), stuck = bad.find(([, it]) => !it.s);
