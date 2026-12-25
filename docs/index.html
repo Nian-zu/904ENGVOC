@@ -607,7 +607,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .duel .pic svg{width:100px;height:100px}#arMe svg{width:92px;height:92px}
 .mvnow{border-radius:99px;background:var(--c);padding:2px 12px;font-weight:700}.mvnow span{font-family:var(--font-en);font-weight:500}
 .wtop{display:grid;grid-template-columns:168px minmax(0,1fr);gap:6px 16px;align-items:center;line-height:1.55}.wpic{line-height:0}.wgo{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}.wgo .did{font-weight:700}.wslots{flex-wrap:wrap}
-.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.wcard.new{position:relative}.wcard.new::after{content:"NEW";position:absolute;right:6px;top:6px;background:#b8323f;color:#fff;font-size:.72rem;font-weight:800;border-radius:99px;padding:1px 7px}.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
 .wcard{font:inherit;color:inherit;border:2px solid var(--line);border-radius:14px;background:var(--paper);padding:8px 4px;cursor:pointer;display:grid;justify-items:center;gap:0;text-align:center;line-height:1.35}.wcard b{font-size:.92rem}.wcard span{font-family:var(--font-en);font-size:.8rem;color:var(--muted)}.wcard small{font-size:.8rem;font-weight:700;color:#9a6a00}.wcard.own{border-color:#7fc49a}.wcard.own small{color:#1f6b45}.wcard.lock svg{filter:grayscale(1) opacity(.6)}.wcard.lock small{color:var(--muted)}.wcard[aria-pressed="true"]{border-color:#e0a81a;box-shadow:0 0 0 2px #e0a81a}
 .bstlog{list-style:none;margin:0;padding:0;display:grid;gap:4px}.bstlog li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;line-height:1.5;border-top:1px dashed var(--line);padding-top:4px}
 .tombs{display:grid;gap:10px}.tombs>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;line-height:1.55}
@@ -1110,7 +1110,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=af3fde79"></script>
+<script src="avatar.js?v=34479d8c"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2314,7 +2314,7 @@ function bstWearTab(B){
   $('bstBody').innerHTML = `<div class="wtop"><div class="wpic">${bstPic(B, 168, {w: BW, m: ''})}</div><div><div>${B.by ? `現在這一套是 <b>${esc(B.by)}</b> 搭配的。` : '還沒有人幫牠打扮過。'}</div>` +
     `<div class="wgo">${it ? it.need ? `<span class="did">「${esc(it.name)}」還沒解鎖：${state(it)}</span>` : `<button type="button" class="primary" id="wBuy" ${demo || (ME && ME.coin < it.s) ? 'disabled' : ''}>送牠「${esc(it.name)}」 ${it.s} 🪙</button>${ME && ME.coin < it.s ? `<span class="hint">你有 ${ME.coin} 枚</span>` : ''}` : same ? '<span class="did">穿著這一套</span>' : `<button type="button" class="primary" id="wPut" ${demo || did ? 'disabled' : ''}>${did ? '你今天換過了' : '幫牠換上'}</button>`}${same ? '' : '<button type="button" class="ghostbtn" id="wBack">換回來</button>'}</div><div class="hint" id="wMsg" aria-live="polite"></div></div></div>` +
     `<div class="wslots" role="tablist">${cat.slots.map(s => `<button type="button" role="tab" data-slot="${s.key}" aria-selected="${s.key === BWS}">${esc(s.name)}</button>`).join('')}</div>` +
-    `<div class="wgrid">${cat.items.filter(x => x.id.startsWith(BWS + ':')).sort((a, b) => (has(b) - has(a)) || (!!a.need - !!b.need) || (a.s || 0) - (b.s || 0)).map(x => { const id = x.id.split(':')[1]; return `<button type="button" class="wcard${has(x) ? ' own' : x.need ? ' lock' : ''}" data-w="${id}" aria-pressed="${BW[BWS] === id}">${AV.beast(B.cls, Math.max(1, B.stage), 84, x.name, {w: {[BWS]: id}})}<b>${esc(x.name)}</b><span lang="en">${esc(x.en)}</span><small>${state(x)}</small></button>`; }).join('')}</div><div class="hint">衣櫥是全班共用的，餓死重養也會留著。送牠一件會寫上你的名字；換裝每人每天一次。</div>`;
+    `<div class="wgrid">${cat.items.filter(x => x.id.startsWith(BWS + ':')).sort((a, b) => (has(b) - has(a)) || (!!a.need - !!b.need) || (a.s || 0) - (b.s || 0)).map(x => { const id = x.id.split(':')[1]; return `<button type="button" class="wcard${x.n && !has(x) && Date.now() - Date.parse(x.n) < 21 * 864e5 ? ' new' : ''}${has(x) ? ' own' : x.need ? ' lock' : ''}" data-w="${id}" aria-pressed="${BW[BWS] === id}">${AV.beast(B.cls, Math.max(1, B.stage), 84, x.name, {w: {[BWS]: id}})}<b>${esc(x.name)}</b><span lang="en">${esc(x.en)}</span><small>${state(x)}</small></button>`; }).join('')}</div><div class="hint">衣櫥是全班共用的，餓死重養也會留著。送牠一件會寫上你的名字；換裝每人每天一次。</div>`;
   const redraw = () => { const y = $('bstBody').scrollTop; bstWearTab(B); $('bstBody').scrollTop = y; };
   $('bstBody').querySelectorAll('[data-slot]').forEach(x => x.onclick = () => { BWS = x.dataset.slot; redraw(); });
   $('bstBody').querySelectorAll('[data-w]').forEach(x => x.onclick = () => { if (BW[BWS] === x.dataset.w) delete BW[BWS]; else { buy.forEach(z => { const a = z.id.split(':'); if (a[0] !== BWS) { if (B.wear[a[0]]) BW[a[0]] = B.wear[a[0]]; else delete BW[a[0]]; } }); BW[BWS] = x.dataset.w; } redraw(); });   // 一次只試一件還沒有的，不然不知道要送哪件

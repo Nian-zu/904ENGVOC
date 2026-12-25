@@ -2981,6 +2981,10 @@
  "beast": {
   "slots": [
    {
+    "key": "skin",
+    "name": "毛色"
+   },
+   {
     "key": "hat",
     "name": "頭上"
    },
@@ -2991,6 +2995,14 @@
    {
     "key": "neck",
     "name": "脖子"
+   },
+   {
+    "key": "back",
+    "name": "背上"
+   },
+   {
+    "key": "side",
+    "name": "腳邊"
    },
    {
     "key": "bg",
@@ -3207,6 +3219,546 @@
     "need": {
      "age": 30
     }
+   },
+   {
+    "id": "skin:pink",
+    "name": "草莓牛奶",
+    "en": "strawberry milk",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:mint",
+    "name": "薄荷",
+    "en": "mint",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:choco",
+    "name": "巧克力",
+    "en": "chocolate",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:lemon",
+    "name": "檸檬",
+    "en": "lemon",
+    "s": 400,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:snow",
+    "name": "白雪",
+    "en": "snow white",
+    "s": 400,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:grape",
+    "name": "葡萄",
+    "en": "grape",
+    "s": 400,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:night",
+    "name": "夜空",
+    "en": "night sky",
+    "s": 700,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:gold",
+    "name": "黃金",
+    "en": "gold",
+    "s": 2500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:moon",
+    "name": "月光",
+    "en": "moonlight",
+    "need": {
+     "age": 20
+    },
+    "n": "2026-12-25"
+   },
+   {
+    "id": "skin:dark",
+    "name": "暗影",
+    "en": "shadow",
+    "need": {
+     "win": 8
+    },
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:melon",
+    "name": "西瓜皮",
+    "en": "watermelon hat",
+    "s": 100,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:cone",
+    "name": "交通錐",
+    "en": "traffic cone",
+    "s": 120,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:cap",
+    "name": "棒球帽",
+    "en": "baseball cap",
+    "s": 150,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:beanie",
+    "name": "毛線帽",
+    "en": "beanie",
+    "s": 150,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:ribbon",
+    "name": "大蝴蝶結",
+    "en": "big ribbon",
+    "s": 150,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:prop",
+    "name": "螺旋槳帽",
+    "en": "propeller hat",
+    "s": 250,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:chick",
+    "name": "頭上的小雞",
+    "en": "chick",
+    "s": 250,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:frog",
+    "name": "青蛙帽",
+    "en": "frog hat",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:witch",
+    "name": "魔法帽",
+    "en": "wizard hat",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:pirate",
+    "name": "海盜帽",
+    "en": "pirate hat",
+    "s": 350,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:grad",
+    "name": "學士帽",
+    "en": "graduation cap",
+    "s": 400,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "hat:horn",
+    "name": "角盔",
+    "en": "horned helmet",
+    "s": 600,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "face:aid",
+    "name": "OK繃",
+    "en": "bandage",
+    "s": 60,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "face:med",
+    "name": "口罩",
+    "en": "face mask",
+    "s": 80,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "face:clown",
+    "name": "紅鼻子",
+    "en": "red nose",
+    "s": 100,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "face:star",
+    "name": "星星貼紙",
+    "en": "star stickers",
+    "s": 100,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "face:lolly",
+    "name": "棒棒糖",
+    "en": "lollipop",
+    "s": 120,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "face:hearts",
+    "name": "愛心眼鏡",
+    "en": "heart glasses",
+    "s": 200,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "face:mono",
+    "name": "單片眼鏡",
+    "en": "monocle",
+    "s": 250,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "face:dive",
+    "name": "潛水鏡",
+    "en": "diving mask",
+    "s": 250,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "neck:bib",
+    "name": "圍兜",
+    "en": "bib",
+    "s": 100,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "neck:tie",
+    "name": "領帶",
+    "en": "tie",
+    "s": 120,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "neck:ninja",
+    "name": "忍者圍巾",
+    "en": "ninja scarf",
+    "s": 250,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "neck:spike",
+    "name": "刺刺項圈",
+    "en": "spiked collar",
+    "s": 250,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "neck:pearl",
+    "name": "珍珠項鍊",
+    "en": "pearl necklace",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "neck:camera",
+    "name": "相機",
+    "en": "camera",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "neck:phones",
+    "name": "耳機",
+    "en": "headphones",
+    "s": 350,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "neck:key",
+    "name": "金鑰匙",
+    "en": "golden key",
+    "s": 500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:balloon",
+    "name": "氣球",
+    "en": "balloons",
+    "s": 200,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:kite",
+    "name": "風箏",
+    "en": "kite",
+    "s": 250,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:bee",
+    "name": "透明翅膀",
+    "en": "bee wings",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:bfly",
+    "name": "蝴蝶翅膀",
+    "en": "butterfly wings",
+    "s": 500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:angel",
+    "name": "天使翅膀",
+    "en": "angel wings",
+    "s": 700,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:bat",
+    "name": "惡魔翅膀",
+    "en": "bat wings",
+    "s": 700,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:jet",
+    "name": "噴射背包",
+    "en": "jetpack",
+    "s": 900,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:peacock",
+    "name": "孔雀尾巴",
+    "en": "peacock tail",
+    "s": 1200,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "back:sword",
+    "name": "勝利大劍",
+    "en": "giant sword",
+    "need": {
+     "win": 3
+    },
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:ball",
+    "name": "皮球",
+    "en": "ball",
+    "s": 80,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:sign",
+    "name": "加油牌",
+    "en": "sign",
+    "s": 100,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:meat",
+    "name": "大雞腿",
+    "en": "drumstick",
+    "s": 100,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:books",
+    "name": "一疊書",
+    "en": "stack of books",
+    "s": 120,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:cactus",
+    "name": "仙人掌",
+    "en": "cactus",
+    "s": 150,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:radio",
+    "name": "音響",
+    "en": "stereo",
+    "s": 200,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:cake",
+    "name": "蛋糕",
+    "en": "cake",
+    "s": 200,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:snowman",
+    "name": "雪人",
+    "en": "snowman",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:fire",
+    "name": "營火",
+    "en": "campfire",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:slime",
+    "name": "史萊姆朋友",
+    "en": "slime friend",
+    "s": 400,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:tent",
+    "name": "帳篷",
+    "en": "tent",
+    "s": 500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:chest",
+    "name": "寶箱",
+    "en": "treasure chest",
+    "s": 800,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "side:cup",
+    "name": "冠軍獎盃",
+    "en": "trophy",
+    "need": {
+     "win": 10
+    },
+    "n": "2026-12-25"
+   },
+   {
+    "id": "bg:beach",
+    "name": "沙灘",
+    "en": "beach",
+    "s": 400,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "bg:forest",
+    "name": "森林",
+    "en": "forest",
+    "s": 400,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "bg:sunset",
+    "name": "夕陽",
+    "en": "sunset",
+    "s": 500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "bg:market",
+    "name": "夜市",
+    "en": "night market",
+    "s": 600,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "bg:library",
+    "name": "圖書館",
+    "en": "library",
+    "s": 600,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "bg:candy",
+    "name": "糖果國",
+    "en": "candy land",
+    "s": 800,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "bg:stage",
+    "name": "演唱會",
+    "en": "concert stage",
+    "s": 1000,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "bg:aurora",
+    "name": "極光",
+    "en": "northern lights",
+    "s": 1200,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "fx:star",
+    "name": "星星",
+    "en": "stars",
+    "s": 150,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "fx:leaf",
+    "name": "落葉",
+    "en": "falling leaves",
+    "s": 150,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "fx:petal",
+    "name": "花瓣雨",
+    "en": "falling petals",
+    "s": 150,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "fx:party",
+    "name": "彩帶",
+    "en": "confetti",
+    "s": 200,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "fx:fly",
+    "name": "蝴蝶",
+    "en": "butterflies",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "fx:ghost",
+    "name": "小幽靈",
+    "en": "little ghosts",
+    "s": 300,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "fx:flame",
+    "name": "火焰",
+    "en": "flames",
+    "s": 500,
+    "n": "2026-12-25"
+   },
+   {
+    "id": "fx:coin",
+    "name": "金幣雨",
+    "en": "raining coins",
+    "s": 800,
+    "n": "2026-12-25"
    }
   ]
  }
