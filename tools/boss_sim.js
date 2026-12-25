@@ -34,6 +34,8 @@ function fight(B, p) {
     if (R.rule === 'bet') { const u = Math.random(); h.x = ok ? (u < .5 ? 3 : u < .85 ? 2 : 1) : (u < .5 ? 1 : u < .8 ? 2 : 3); s += 1.5; sec = 0; }
     if (R.rule === 'guard') h.x = !S.part && S.n % R.every >= 1 ? 1 : 0;   // 熔岩犀牛：先打一下，還沒有盾就補盾
     if (sec && s > sec) { s = sec; ok = false; }
+    if (R.rule === 'spell') { ok = Math.random() < p.c - .06; h.x = Math.random() < .3 ? 1 : 0; s += 5; }   // 織字蛛后：會這個字的，也有三成會點錯一次
+    if (R.rule === 'bomb' && ok) { const aim = R.sec - (.6 + Math.random() * 2.6); if (Math.random() < .7 && s < aim) s = aim + gauss() * .35; if (s > R.sec) { s = R.sec; ok = false; } }   // 炸彈河豚：七成的時候敢等到最後
     if (R.rule === 'clock' && s >= Q.t) { s = Q.t; ok = false; }
     secs += s + (ok ? .9 : 4);
     bossStep(B, S, Object.assign(h, {ok, ms: Math.round(s * 1000)}));

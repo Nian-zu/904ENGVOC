@@ -382,7 +382,7 @@
       case 'kitsune': return `<g fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5">${[-64, -32, 0, 32, 64].map(a => `<ellipse cx="50" cy="26" rx="9" ry="26" transform="rotate(${a} 50 66)"/>`).join('')}</g>${[-64, -32, 0, 32, 64].map(a => `<circle cx="50" cy="4" r="5" fill="#f29d4c" transform="rotate(${a} 50 66)"/>`).join('')}<path d="M20 48 L24 14 L44 34Z M80 48 L76 14 L56 34Z" fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5"/><path d="M25 40 L27 22 L38 34Z M75 40 L73 22 L62 34Z" fill="#f3b7c6"/><path d="M16 50 Q18 86 50 94 Q82 86 84 50 Q70 34 50 34 Q30 34 16 50Z" fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5"/>${eye(38, 60)}${eye(62, 60)}<path d="M46 42 Q50 48 54 42 M32 52 L40 54 M68 52 L60 54" stroke="#e2445f" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="80" rx="4" ry="3" fill="#2b2523"/>`;
       case 'golddragon': return `<path d="M10 54 Q0 30 20 22 Q18 40 30 46Z M90 54 Q100 30 80 22 Q82 40 70 46Z" fill="#e8553b"/><path d="M34 26 L25 3 L44 22Z M66 26 L75 3 L56 22Z" fill="#c98a12"/><ellipse cx="50" cy="58" rx="33" ry="32" fill="#f2c230"/><path d="M40 28 L44 20 L48 28 L52 20 L56 28 L60 20 L62 30Z" fill="#e8553b"/><ellipse cx="50" cy="72" rx="20" ry="14" fill="#fbe7a0"/>${eye(38, 50)}${eye(62, 50)}<circle cx="45" cy="68" r="2" fill="#8a5a10"/><circle cx="55" cy="68" r="2" fill="#8a5a10"/><path d="M32 70 Q14 72 6 90 M68 70 Q86 72 94 90" stroke="#c98a12" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="50" cy="94" r="6" fill="#bfe7ff" stroke="#7fb8e6" stroke-width="1.5"/>`;
       case 'minimimic': return `<g transform="translate(0 4) scale(.5)">${BOS('mimic', {lv: 3})}</g>`;   // BOSS 的小分身
-      case 'tumbler': case 'memghost': case 'echobat': case 'bookworm': case 'hydra': case 'kraken': case 'treant': case 'gear': case 'puffcap': case 'mindfox': case 'rhino': return `<g transform="translate(0 4) scale(.5)">${BOS(id, {})}</g>`;
+      case 'tumbler': case 'memghost': case 'echobat': case 'bookworm': case 'hydra': case 'kraken': case 'treant': case 'gear': case 'puffcap': case 'mindfox': case 'rhino': case 'puffer': case 'spider': return `<g transform="translate(0 4) scale(.5)">${BOS(id, {})}</g>`;
       case 'bst904': case 'bst915': case 'bst916': return `<g transform="translate(-10 -16) scale(.6)">${BST(id.slice(3), 2)}</g>`;   // 班級聖獸的小分身
       default: return X2.pet[id] || '';
     }
@@ -426,12 +426,12 @@
     const sx = f => f === 1 ? '' : ` transform="translate(60 0) scale(${f} 1) translate(-60 0)"`;
     const id = 'av' + (++uid);
     let g = GRAD[a.hc] ? `<defs><linearGradient id="${id}h" x1="0" y1="0" x2="1" y2="1">${GRAD[a.hc].map((c2, i, arr) => `<stop offset="${i / (arr.length - 1)}" stop-color="${c2}"/>`).join('')}</linearGradient></defs>` : '';
-    g += bgSVG(a.bg, col('bg', a.bg, '#cfeee0'));
-    g += `<clipPath id="${id}c"><circle cx="60" cy="60" r="60"/></clipPath><g clip-path="${opt.square ? '' : `url(#${id}c)`}">`;
+    if (!opt.head) g += bgSVG(a.bg, col('bg', a.bg, '#cfeee0'));   // head：只要頭（全身角色用）
+    g += `<clipPath id="${id}c"><circle cx="60" cy="60" r="60"/></clipPath><g clip-path="${opt.square || opt.head ? '' : `url(#${id}c)`}">`;
     if (H.back) g += `<path d="${H.back}" fill="${hc}"${sx(BD[1])}/>`;
-    g += `<g${sx(BD[0])}>${top(a.top, tc, skin)}`;
-    if (a.body === 'muscle' || a.body === 'athletic') g += `<path d="M44 99 Q52 ${a.body === 'muscle' ? 106 : 103} 60 101 Q68 ${a.body === 'muscle' ? 106 : 103} 76 99" stroke="rgba(0,0,0,.2)" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
-    if (a.body === 'muscle') g += '<path d="M28 98 Q33 104 35 113 M92 98 Q87 104 85 113" stroke="rgba(0,0,0,.16)" stroke-width="1.6" fill="none" stroke-linecap="round"/>' + (a.top === 'tank' ? '<path d="M60 104 L60 120 M53 110 L58 110 M62 110 L67 110 M53 116 L58 116 M62 116 L67 116" stroke="rgba(0,0,0,.14)" stroke-width="1.3" stroke-linecap="round"/>' : '');
+    g += `<g${sx(BD[0])}>${opt.head ? '' : top(a.top, tc, skin)}`;
+    if (opt.head) ; else if (a.body === 'muscle' || a.body === 'athletic') g += `<path d="M44 99 Q52 ${a.body === 'muscle' ? 106 : 103} 60 101 Q68 ${a.body === 'muscle' ? 106 : 103} 76 99" stroke="rgba(0,0,0,.2)" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
+    if (a.body === 'muscle' && !opt.head) g += '<path d="M28 98 Q33 104 35 113 M92 98 Q87 104 85 113" stroke="rgba(0,0,0,.16)" stroke-width="1.6" fill="none" stroke-linecap="round"/>' + (a.top === 'tank' ? '<path d="M60 104 L60 120 M53 110 L58 110 M62 110 L67 110 M53 116 L58 116 M62 116 L67 116" stroke="rgba(0,0,0,.14)" stroke-width="1.3" stroke-linecap="round"/>' : '');
     g += '</g>';
     const F = FACE[a.face] || FACE.round, ex = x => (60 + (x - 60) * BD[1]).toFixed(1);
     const DO = {hair: shade(hcSolid, -0.05), earL: +ex(F.ear[0]), earR: +ex(F.ear[1])};
@@ -451,8 +451,8 @@
     if (H.ties) g += `<g${sx(BD[1])}>` + H.ties.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.2" fill="#e65a7f"/>`).join('') + '</g>';
     g += acc(a.acc, hc);
     if (a.deco === 'sweatband') g += `<g${sx(BD[1])}>${deco(a.deco, 'top', DO)}</g>`; else g += deco(a.deco, 'top', DO);
-    g += hold(a.hold, skin);
-    if (a.pet && a.pet !== 'none') {
+    if (!opt.head) g += hold(a.hold, skin);
+    if (!opt.head && a.pet && a.pet !== 'none') {
       // 寵物成長（opt.petLv）：Lv1 是蛋 → Lv2–3 寶寶（小）→ Lv4–6 長大 → Lv7 以上變大、有星星；Lv4 起有光暈，10、15、20、25、30 等會換光環
       // 沒給 petLv（例如造型編輯器的小圖）就照一般大小畫
       const pl = +opt.petLv || 0;
@@ -464,7 +464,7 @@
     }
     g += '</g>';
     const size = opt.size || 64;
-    return `<svg class="avatar${opt.cls ? ' ' + opt.cls : ''}" viewBox="0 0 120 120" width="${size}" height="${size}" role="img" aria-label="${opt.label || '人物頭像'}">${g}</svg>`;
+    return `<svg class="avatar${opt.cls ? ' ' + opt.cls : ''}"${opt.head ? ` x="${opt.x}" y="${opt.y}" overflow="visible"` : ''} viewBox="0 0 120 120" width="${size}" height="${size}" role="img" aria-label="${opt.label || '人物頭像'}">${g}</svg>`;
   };
   // 寵物身後的光環，原點在寵物中間：4 米白、7 淡藍、10 金、15 紫、20 星空、25 聖光、30 彩虹
   function petAura(lv) {
@@ -485,7 +485,7 @@
     unicorn: '#c9a6f2', phoenix: '#e2445f', whale: '#3b78c4', turtle: '#3fa66b', chihuahua: '#e0b27a', corgi: '#e8913a', slime: '#6fd38f', ghost: '#9aa4ae',
     wingdragon: '#7c5cc4', pegasus: '#8fc8f2', kitsune: '#f29d4c', golddragon: '#f2c230', scholarowl: '#a0764e', galaxydragon: '#2f3a8f',
     crownslime: '#6fd38f', golem: '#8d959c', shadowcat: '#7b4fc8', icedragon: '#7fc8f2', imp: '#e8553b', bst904: '#4a8ad4', bst915: '#57b07a', bst916: '#e8603f',
-    minimimic: '#a8693a', tumbler: '#d8463c', memghost: '#8d8be0', echobat: '#6a559e', bookworm: '#a5d46a', hydra: '#3fb896', kraken: '#ef7f5a', treant: '#6fae5a', gear: '#e0a93f', puffcap: '#e2604f', mindfox: '#ef8a3c', rhino: '#6d6470'};
+    minimimic: '#a8693a', tumbler: '#d8463c', memghost: '#8d8be0', echobat: '#6a559e', bookworm: '#a5d46a', hydra: '#3fb896', kraken: '#ef7f5a', treant: '#6fae5a', gear: '#e0a93f', puffcap: '#e2604f', mindfox: '#ef8a3c', rhino: '#6d6470', puffer: '#f2b84a', spider: '#5b4a78'};
   Object.assign(PETC, X2.petc, {shiba: '#d99a5b', hamster: '#e0b06c', dino: '#6fbf73'});
   function egg(id, cracked) {
     const c = PETC[id] || '#f29d4c';
@@ -832,6 +832,31 @@
           eyes(56, 144, 92, 9, o.m, '#1f1822') + mir(`<ellipse cx="80" cy="142" rx="6" ry="7" fill="${d}"/>`) + mouth(100, 155, 11, o.m, d, 4) +
           (o.m === 2 ? '' : mir(`<path d="M66 144 q-18 -10 -34 0 q-8 10 4 14 q18 2 30 -14Z" fill="#fff" opacity=".75"/>`));
       },
+      // 自己的影子：用你自己的頭像變成的（AV.me 由網頁設定）
+      shadow(o) {
+        const e = o.m === 2 ? '#8a86a0' : o.m === 1 ? '#ff5a6e' : '#c79cff';
+        return shadow(66) + `<path d="M22 190 C30 120 50 96 100 96 C150 96 170 120 178 190 Q164 178 152 190 Q138 176 124 190 Q112 178 100 190 Q88 178 76 190 Q62 176 48 190 Q36 178 22 190Z" fill="#2a2146" stroke="#120e22" stroke-width="4.500" stroke-linejoin="round"/>` +
+          `<g style="filter:brightness(.34) saturate(.55) hue-rotate(220deg)">${AV.svg(AV.me || {}, {size: 176, head: 1, x: 12, y: -8})}</g>` +
+          (o.m === 2 ? eye(83, 76, 8, 2, e) + eye(117, 76, 8, 2, e) : `<ellipse cx="83" cy="76" rx="9" ry="${o.m === 1 ? 6 : 9}" fill="${e}"/><ellipse cx="117" cy="76" rx="9" ry="${o.m === 1 ? 6 : 9}" fill="${e}"/><circle cx="86" cy="73" r="3" fill="#fff"/><circle cx="120" cy="73" r="3" fill="#fff"/>`) +
+          `<path d="M46 150 Q34 128 18 132 Q28 140 26 154Z M154 150 Q166 128 182 132 Q172 140 174 154Z" fill="#2a2146" stroke="#120e22" stroke-width="3.600" stroke-linejoin="round"/>` + star(40, 40, .5, '#b79cff') + star(168, 52, .6, '#b79cff');
+      },
+      // 炸彈河豚：頭上有引信，等越久越鼓
+      puffer(o) {
+        const c = '#f2b84a', d = '#8a5410', sp = Array.from({length: 14}, (_, i) => { const t = Math.PI * 2 * i / 14 + .1, x = 100 + Math.cos(t) * 74, y = 112 + Math.sin(t) * 66, a = t * 180 / Math.PI + 90; return `<path transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(0)})" d="M-8 6 L0 -13 L8 6Z" fill="#fff3d0" stroke="${d}" stroke-width="3" stroke-linejoin="round"/>`; }).join('');
+        return shadow(66) + `<path d="M172 108 L198 86 Q192 110 198 134Z" fill="#e2803f" stroke="${d}" stroke-width="4" stroke-linejoin="round"/>` + sp + `<ellipse cx="100" cy="112" rx="74" ry="66" fill="${c}" stroke="${d}" stroke-width="4.500"/><path d="M32 134 Q100 166 168 134 Q152 178 100 178 Q48 178 32 134Z" fill="#fff6e0"/>` +
+          [[60, 70, 8], [84, 60, 6], [140, 72, 9], [120, 62, 5]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#d9903a"/>`).join('') + `<path d="M30 118 Q12 112 8 126 Q18 136 32 130Z" fill="#e2803f" stroke="${d}" stroke-width="3.600"/>` +
+          eyes(72, 128, 104, 12, o.m) + blush(54, 126, 9) + blush(146, 126, 9) + (o.m === 2 ? mouth(100, 134, 10, 2, d, 4) : `<ellipse cx="100" cy="134" rx="10" ry="8" fill="#a8432f" stroke="${d}" stroke-width="3.400"/>`) +
+          `<rect x="88" y="34" width="24" height="16" rx="4" fill="#4a5157" stroke="#23282c" stroke-width="3"/><path d="M100 34 Q100 14 118 12 Q132 10 134 0" stroke="#c9b48a" stroke-width="5" fill="none" stroke-linecap="round"/>` + (o.m === 2 ? `<path d="M132 -4 q-8 -8 2 -14" stroke="#9aa4ae" stroke-width="3" fill="none"/>` : star(134, 0, o.m === 1 ? 1.7 : 1.2, '#ff8a3c') + star(134, 0, o.m === 1 ? .9 : .6, '#fff3a0'));
+      },
+      // 織字蛛后：用英文字母織網
+      spider(o) {
+        const c = '#5b4a78', d = '#2a1f3c', L = [['M62 112 Q28 84 14 104 Q8 120 6 138', 0], ['M60 124 Q24 116 20 144 Q18 160 24 174', 0], ['M64 138 Q40 146 44 172 Q46 182 54 188', 0]];
+        return shadow(76) + `<g stroke="#cfc3dc" stroke-width="2" fill="none" opacity=".75"><path d="M100 -8 V44 M20 4 Q100 40 180 4 M40 24 Q100 50 160 24"/></g><text x="34" y="36" font-size="22" ${EN} fill="#8f7cc4" transform="rotate(-14 34 36)">b</text><text x="156" y="38" font-size="22" ${EN} fill="#8f7cc4" transform="rotate(12 156 38)">Q</text>` +
+          mir(L.map(([q]) => `<path d="${q}" stroke="${d}" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="${q}" stroke="${c}" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('')) +
+          `<ellipse cx="100" cy="142" rx="48" ry="44" fill="${c}" stroke="${d}" stroke-width="4.500"/><path d="M100 118 L116 140 L100 168 L84 140Z" fill="#e2445f" stroke="${d}" stroke-width="2.400"/><text x="100" y="150" font-size="22" text-anchor="middle" ${EN} fill="#fff">A</text>` +
+          `<ellipse cx="100" cy="84" rx="42" ry="36" fill="#7a659c" stroke="${d}" stroke-width="4.500"/>` + eyes(82, 118, 86, 10, o.m) + `<circle cx="70" cy="66" r="4" fill="${d}"/><circle cx="130" cy="66" r="4" fill="${d}"/><circle cx="86" cy="60" r="3.400" fill="${d}"/><circle cx="114" cy="60" r="3.400" fill="${d}"/>` + blush(68, 98, 7) + blush(132, 98, 7) + mouth(100, 104, 8, o.m, d, 3.6) + (o.m === 2 ? '' : `<path d="M92 107 l3 8 l3 -7 M102 108 l3 7 l3 -8" fill="#fff" stroke="${d}" stroke-width="1.400"/>`) +
+          `<path d="M72 52 L66 26 L84 40 L100 18 L116 40 L134 26 L128 52 Q100 42 72 52Z" fill="#f7d35c" stroke="#b98a12" stroke-width="3" stroke-linejoin="round"/><circle cx="100" cy="38" r="4.500" fill="#e2445f"/>`;
+      },
       // 回音蝙蝠：閉著眼睛聽
       echobat(o) {
         const c = '#6a559e', d = '#443470', wave = [10, 19, 28].map((r, i) => `<path d="M${22 - r * .5} ${34 - r * .8} A${r} ${r} 0 0 0 ${22 - r * .5} ${34 + r * .8}" stroke="#58b8e0" stroke-width="4.2" fill="none" stroke-linecap="round" opacity="${1 - i * .25}"/>`).join('');
@@ -955,11 +980,109 @@
     return (id, o) => D[id] ? D[id](Object.assign({m: 0}, o)) : '';
   })();
   AV.boss = (id, size, o) => { const g = BOS(id, o || {}); return g ? `<svg class="boss" viewBox="-6 -12 212 212" width="${size}" height="${size}" role="img" aria-label="${(o && o.label) || 'BOSS'}">${g}</svg>` : ''; };
+  // ===================== 角色（全身、會動） =====================
+  // AV.hero(造型, {size, rank 1–4, petLv, petXp, mini 只畫人})：頭用原本的頭像，身體照職業（a.job）和階級畫。動作（a.pose）是 class，動畫在 index.html 的樣式。
+  // 階級：1 基本、2 披風、3 肩甲＋武器發光、4 光環和翅膀。座標 200×250，腳底在 y＝228。
+  const JOBC = {free: ['#5b87b8', '#34597f', '#a9c8e6', '#f2c94c'], sword: ['#c8413c', '#7d1f24', '#f0988c', '#f7d35c'], archer: ['#3f9a5a', '#1f5c36', '#9fdca8', '#e9c46a'], mage: ['#7a4fc0', '#432a7a', '#c3a5ee', '#7fe3f2'], sage: ['#2f6fb5', '#183f70', '#9cc8f2', '#f7e08a'], tamer: ['#e0852f', '#8a4a14', '#f8c98a', '#8fd06a']};
+  AV.jobc = JOBC;
+  AV.hero = function (cfg, o) {
+    o = o || {};
+    const a = AV.norm(cfg || {}), job = JOBC[a.job] ? a.job : 'free', r = Math.max(1, Math.min(4, o.rank || 1)), [c, d, l, t] = JOBC[job], skin = col('skin', a.skin, '#f1c27d'), sd = shade(skin, -.18), free = job === 'free';
+    const m = free ? col('tc', a.tc, '#f1f1ee') : c, md = free ? shade(m, -.22) : d, wide = {slim: .9, lean: .95, athletic: 1.06, muscle: 1.14, sturdy: 1.1, chubby: 1.18, big: 1.28}[a.body] || 1;
+    const p = (q, f, x) => `<path d="${q}" fill="${f || 'none'}" ${x || ''}/>`, st = (k, w) => `stroke="${k}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`, ci = (x, y, k, f, z) => `<circle cx="${x}" cy="${y}" r="${k}" fill="${f}" ${z || ''}/>`;
+    const star = (x, y, k, f) => `<path transform="translate(${x} ${y}) scale(${k})" d="M0 -10 L2.4 -2.4 L10 0 L2.4 2.4 L0 10 L-2.4 2.4 L-10 0 L-2.4 -2.4Z" fill="${f}"/>`;
+    const robe = job === 'mage' || job === 'sage';
+    // 背後：光環、翅膀、披風
+    let g = `<ellipse class="hsh" cx="100" cy="230" rx="46" ry="7" fill="#000" opacity=".22"/>`;
+    if (r >= 4) g += `<g class="haura"><circle cx="100" cy="112" r="82" fill="none" stroke="${t}" stroke-width="2.5" stroke-dasharray="26 10 4 10" opacity=".85"/><circle cx="100" cy="112" r="72" fill="none" stroke="${l}" stroke-width="1.6" stroke-dasharray="3 9" opacity=".9"/>${[0, 90, 180, 270].map(k => `<g transform="rotate(${k} 100 112)">${star(100, 30, .8, t)}</g>`).join('')}</g>`;
+    const wing = {sword: ['#fff', '#e8c65a'], archer: ['#c9f0c4', '#3f9a5a'], mage: ['#d9c6ff', '#7a4fc0'], sage: ['#d6ecff', '#2f6fb5'], tamer: ['#ffe0b5', '#e0852f'], free: ['#fff', '#9db3c8']}[job];
+    if (r >= 4) g += [1, -1].map(k => `<g transform="translate(100 0) scale(${k} 1)"><g class="hwing">${p('M22 128 C44 92 74 70 98 72 C94 86 90 92 84 97 C90 97 92 98 94 100 C88 112 80 116 72 118 C76 119 78 121 79 124 C64 138 42 142 22 138Z', wing[0], st(wing[1], 2.6))}${p('M34 126 C50 106 66 92 84 84 M40 131 C54 120 66 112 78 108', '', st(wing[1], 1.8))}</g></g>`).join('');
+    if (r >= 2 || a.pose === 'hero') g += `<g class="hcape">${p('M74 118 C58 150 50 184 46 212 Q60 220 74 212 Q88 222 100 214 Q112 222 126 212 Q140 220 154 212 C150 184 142 150 126 118Z', d, st(shade(d, -.25), 2.6))}${p('M66 142 C58 166 55 188 54 208 M134 142 C142 166 145 188 146 208', '', st(shade(d, .2), 2))}${r >= 3 ? p('M47 206 Q60 214 74 206 Q88 216 100 208 Q112 216 126 206 Q140 214 153 206', '', st(t, 3)) : ''}</g>`;
+    if (job === 'archer') g += `<g transform="rotate(24 124 130)">${p('M118 104 H134 V152 H118Z', '#8a5a2c', st('#5a3418', 2.4))}${[121, 126, 131].map(x => p(`M${x} 104 V90`, '', st('#e8dcc0', 2)) + p(`M${x - 3} 94 L${x} 86 L${x + 3} 94Z`, '#e2604f')).join('')}</g>`;
+    // 腳
+    const pant = free ? '#3a4a63' : shade(d, -.1), boot = free ? '#fff' : r >= 3 ? t : '#5a3a24';
+    g += `<g transform="translate(100 0) scale(${wide} 1) translate(-100 0)">` + [80, 106].map(x => p(`M${x} 178 h14 v36 h-14Z`, pant, st(shade(pant, -.3), 2))).join('') + p('M74 212 h21 v14 q-16 4 -23 0 q-3 -9 2 -14Z M126 212 h-21 v14 q16 4 23 0 q3 -9 -2 -14Z', boot, st('#3b2a20', 2.2)) + '</g>';
+    // 上半身（會呼吸的部分）
+    g += '<g class="hup">';
+    const armL = `<g class="harml">${p('M78 122 C64 130 56 144 55 156', '', st(md, 17))}${p('M78 122 C64 130 56 144 55 156', '', st(m, 13))}${ci(55, 160, 7.500, skin, st(sd, 1.6))}</g>`;
+    g += armL;
+    g += `<g transform="translate(100 0) scale(${wide} 1) translate(-100 0)">` + p('M92 98 H108 V116 H92Z', sd);
+    if (robe) g += p('M78 112 Q100 104 122 112 L134 208 Q100 220 66 208Z', m, st(md, 2.8)) + p('M100 112 L108 212 Q100 215 92 212Z', l, 'opacity=".55"') + p('M68 196 Q100 210 132 196 L134 208 Q100 220 66 208Z', r >= 3 ? t : md);
+    else g += p('M78 112 Q100 104 122 112 L127 186 Q100 194 73 186Z', m, st(md, 2.8)) + (free ? p('M88 110 L100 124 L112 110 L117 112 L102 132 H98 L83 112Z', shade(m, -.12)) + p('M100 126 L96 156 L100 162 L104 156Z', '#2c4a7a') : p('M73 172 Q100 182 127 172 L128 188 Q100 196 72 188Z', md));
+    if (!free) g += p('M75 158 Q100 168 125 158 L126 168 Q100 178 74 168Z', '#6b4526', st('#432a16', 1.6)) + `<rect x="93" y="160" width="14" height="13" rx="3" fill="${t}" stroke="#7d5a14" stroke-width="1.600"/>`;
+    // 胸口的徽記
+    g += {sword: p('M88 122 H112 V136 Q110 148 100 152 Q90 148 88 136Z', '#e4e9ee', st('#8d99a8', 2)) + p('M100 126 V146 M93 134 H107', '', st('#c8413c', 3)), archer: p('M84 114 L116 154', '', st('#6b4526', 5)) + ci(100, 134, 5, t, st('#7d5a14', 1.6)), mage: star(100, 136, 1.1, t) + star(88, 184, .6, t) + star(114, 192, .5, t), sage: p('M88 126 Q94 122 100 127 Q106 122 112 126 V146 Q106 142 100 147 Q94 142 88 146Z', '#fff', st('#183f70', 1.8)) + p('M100 127 V147', '', st('#183f70', 1.6)), tamer: ci(100, 140, 7, '#fff3e0') + [[91, 131], [97, 126], [104, 126], [110, 131]].map(([x, y]) => ci(x, y, 3.2, '#fff3e0')).join(''), free: ''}[job];
+    if (r >= 3) g += [1, -1].map(k => `<g transform="translate(100 0) scale(${k} 1)">${p('M14 112 Q30 102 42 118 Q44 130 36 132 Q24 124 12 122Z', t, st('#7d5a14', 2.2))}${p('M20 113 Q30 109 37 119', '', st('#fff', 2) + ' opacity=".8"')}</g>`).join('');
+    else if (r === 2) g += p('M76 113 Q100 128 124 113 L126 120 Q100 137 74 120Z', t, st(md, 1.6));
+    g += '</g>';
+    // 頭
+    g += `<g class="hhead">${AV.svg(a, {size: 140, head: 1, x: 30, y: 3})}</g>`;
+    // 右手和武器
+    const big = r >= 3 ? 1.12 : 1, gl = r >= 3 ? ` style="filter:drop-shadow(0 0 5px ${t})"` : '';
+    const W = {
+      free: `<g transform="rotate(16)">${p('M-4 -46 H4 V14 H-4Z', '#ffcf3f', st('#b98a12', 1.6))}${p('M-4 -46 L0 -58 L4 -46Z', '#f7dfb8', st('#b98a12', 1.4))}${p('M-4 14 H4 V20 H-4Z', '#f28aa8')}</g>`,
+      sword: `<g transform="rotate(14)">${p('M-6 -8 L-6 -72 L0 -86 L6 -72 L6 -8Z', '#eef3f7', st('#7d8b99', 2))}${p('M0 -80 V-10', '', st('#b9c5d0', 2.4))}${p('M-16 -10 H16 V-3 H-16Z', t, st('#7d5a14', 1.8))}${p('M-3 -3 H3 V12 H-3Z', '#6b4526', st('#3b2413', 1.4))}${ci(0, 15, 4.5, '#e2445f', st('#7d5a14', 1.6))}</g>`,
+      archer: `<g>${p('M-6 -56 Q24 -30 22 0 Q24 30 -6 56', '', st('#8a5a2c', 6))}${p('M-6 -56 Q24 -30 22 0 Q24 30 -6 56', '', st('#c98a4a', 2))}${p('M-6 -56 L-10 0 L-6 56', '', st('#f2f0e6', 1.6))}<g class="harrow">${p('M-22 0 H34', '', st('#e8dcc0', 2.6))}${p('M30 -6 L44 0 L30 6Z', t, st('#7d5a14', 1.4))}${p('M-24 -5 L-16 0 L-24 5', '', st('#e2604f', 3))}</g></g>`,
+      mage: `<g transform="rotate(8)">${p('M0 -54 V52', '', st('#5a3418', 6))}${p('M0 -54 V52', '', st('#a06a3a', 2.4))}${p('M-13 -54 Q-16 -72 0 -82 Q16 -72 13 -54 Q0 -46 -13 -54Z', '#432a7a', st('#2a1850', 2))}<g class="horb">${ci(0, -66, 9.5, t, st('#fff', 1.8))}${ci(-3, -69, 3, '#fff')}</g></g>`,
+      sage: `<g class="hbook" transform="translate(6 -16)">${p('M0 0 Q-14 -8 -28 -2 V20 Q-14 14 0 22 Q14 14 28 20 V-2 Q14 -8 0 0Z', '#fffdf4', st('#183f70', 2.4))}${p('M0 0 V22 M-22 5 Q-14 2 -6 5 M-22 11 Q-14 8 -6 11 M6 5 Q14 2 22 5 M6 11 Q14 8 22 11', '', st('#7fa3c8', 1.6))}${star(-12, -18, .6, t)}${star(10, -26, .8, t)}${star(24, -14, .5, t)}</g>`,
+      tamer: `<g transform="rotate(6)">${p('M0 -70 V44', '', st('#6b4526', 5))}<g class="hflag">${p('M2 -70 Q22 -78 42 -66 Q34 -54 42 -40 Q22 -50 2 -40Z', c, st(d, 2.2))}${ci(20, -54, 4.4, '#fff3e0')}${[[13, -60], [18, -64], [24, -63], [28, -58]].map(([x, y]) => ci(x, y, 2.2, '#fff3e0')).join('')}</g>${ci(0, -73, 4.5, t, st('#7d5a14', 1.4))}</g>`
+    }[job];
+    g += `<g class="harmr">${p('M122 122 C136 130 146 140 149 150', '', st(md, 17))}${p('M122 122 C136 130 146 140 149 150', '', st(m, 13))}<g transform="translate(152 154) scale(${big})"${gl}>${W}</g>${ci(152, 155, 7.500, skin, st(sd, 1.6))}</g>`;
+    if (job === 'sword' && r >= 3) g += `<g class="harml">${p('M34 140 Q54 132 74 140 V164 Q72 182 54 190 Q36 182 34 164Z', c, st(t, 4))}${star(54, 162, 1.2, t)}</g>`;
+    g += '</g>';
+    // 出招的特效（平常看不到，.atk 才出現）
+    g += `<g class="hfx">${{free: star(176, 90, 2.2, t) + star(150, 60, 1.2, l), sword: p('M120 40 Q214 70 186 196 Q196 100 120 40Z', '#fff', `opacity=".9" ${st(t, 3)}`), archer: p('M150 150 H214 M160 138 H206 M160 162 H206', '', st(t, 4)), mage: ci(152, 82, 30, 'none', st(t, 4)) + ci(152, 82, 20, 'none', st(l, 3)) + star(152, 82, 2, '#fff'), sage: [[128, 100], [176, 96], [160, 66], [190, 126]].map(([x, y], i) => `<text x="${x}" y="${y}" font-size="24" font-family="Georgia,serif" font-weight="700" fill="${t}" stroke="${d}" stroke-width="1">${'ABCD'[i]}</text>`).join(''), tamer: [[130, 76], [166, 60], [184, 100]].map(([x, y]) => p(`M${x} ${y} q-9 -12 -14 -2 q-2 8 14 16 q16 -8 14 -16 q-5 -10 -14 2Z`, '#ff7a9a')).join('')}[job]}</g>`;
+    // 寵物
+    if (!o.mini && a.pet && a.pet !== 'none') {
+      const pl = +o.petLv || 2, k = pl === 1 ? .44 : pl <= 3 ? .42 : pl <= 6 ? .5 : pl < 15 ? .56 : .62, z = k * (job === 'tamer' ? 1.25 : 1);
+      g += `<g transform="translate(${28 - 50 * z} ${232 - 100 * z}) scale(${z})">${pl >= 4 ? `<g transform="translate(50 52) scale(1.7)" opacity=".9">${petAura(pl)}</g>` : ''}<g class="hpet">${pl === 1 ? egg(a.pet, (+o.petXp || 0) >= 10) : pacc(a.pacc, 'back') + pet(a.pet) + pacc(a.pacc, 'front')}</g></g>`;
+    }
+    return `<svg class="hero po-${/^[a-z]+$/.test(a.pose || '') ? a.pose : 'stand'} r${r} j-${job}" viewBox="${o.mini ? '30 0 160 240' : '-22 -6 236 246'}" ${o.size ? `height="${o.size}"` : ''} role="img" aria-label="${o.label || '我的角色'}">${g}</svg>`;
+  };
+  // 場景：會動的背景。sky＝上中下三個顏色，art＝剪影，fx＝飄的東西 [種類, 顏色, 幾個]
+  const SCN = (function () {
+    const p = (d, f, z) => `<path d="${d}" fill="${f}" ${z || ''}/>`, c = (x, y, r, f, z) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${z || ''}/>`, hills = (f, y, h) => p(`M0 300 V${y} Q50 ${y - h} 100 ${y} T200 ${y} T300 ${y} T400 ${y} V300Z`, f), cloud = (x, y, k, o) => `<g class="scl" transform="translate(${x} ${y}) scale(${k})" opacity="${o || .9}"><path d="M0 20 Q-4 6 12 6 Q16 -8 32 -2 Q46 -12 56 4 Q72 4 68 20Z" fill="#fff"/></g>`;
+    const tree = (x, y, k, a, b) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-4 0 V-30 H4 V0Z" fill="#6b4526"/><path d="M0 -92 L26 -46 H14 L32 -18 H-32 L-14 -46 H-26Z" fill="${a}"/><path d="M0 -92 L-26 -46 H-14 L-32 -18 H0Z" fill="${b}"/></g>`;
+    const bld = (x, y, w, h, f, win) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>` + (win ? Array.from({length: Math.floor(w / 16) * Math.floor(h / 22)}, (_, i) => (i * 7 % 3) ? `<rect x="${x + 6 + i % Math.floor(w / 16) * 16}" y="${y + 8 + Math.floor(i / Math.floor(w / 16)) * 22}" width="7" height="10" fill="${win}"/>` : '').join('') : '');
+    const tower = (x, y, w, h, f, roof) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>` + p(`M${x - 5} ${y} L${x + w / 2} ${y - w * 1.3} L${x + w + 5} ${y}Z`, roof) + p(`M${x + w / 2 - 4} ${y + 26} v-10 a4 4 0 0 1 8 0 v10Z`, '#ffe08a');
+    return {
+      meadow: {sky: ['#7cc8f2', '#cdefff', '#f4fbe8'], art: c(330, 50, 24, '#ffe27a') + cloud(40, 40, 1) + cloud(230, 76, .7) + hills('#9fd88a', 210, 34) + hills('#7cc46a', 236, 20) + p('M0 300 V250 H400 V300Z', '#62ad54') + [[30, 262], [90, 280], [300, 268], [360, 284]].map(([x, y], i) => c(x, y, 4, ['#fff', '#ffd166', '#f7a6c8', '#fff'][i]) + c(x, y, 1.6, '#e0a81a')).join(''), fx: ['drift', '#ffffff', 8]},
+      dusk: {sky: ['#5b4a8c', '#f08a5c', '#ffd08a'], art: c(290, 150, 30, '#fff0b8') + bld(20, 120, 130, 140, '#5a3f5e', '#ffd98a') + bld(66, 92, 38, 30, '#5a3f5e') + c(85, 106, 9, '#ffe9b0') + bld(160, 160, 90, 100, '#6d4b66', '#ffd98a') + p('M0 300 V246 H400 V300Z', '#3f3350') + p('M270 246 h110 M270 256 h110', 'none', 'stroke="#f2c9a0" stroke-width="2" opacity=".5"'), fx: ['drift', '#ffd9a0', 7]},
+      sakura: {sky: ['#f9c9dc', '#fde6ee', '#fff6f0'], art: p('M120 250 V120 H136 V250Z M264 250 V120 H280 V250Z', '#c8413c') + p('M96 112 Q200 126 304 112 L308 96 Q200 110 92 96Z', '#a02c2c') + p('M112 146 H288 V156 H112Z', '#c8413c') + [[20, 90, 60], [70, 60, 44], [350, 80, 62], [390, 130, 50]].map(([x, y, r]) => c(x, y, r, '#f7a6c4', 'opacity=".85"')).join('') + p('M30 250 Q40 180 24 110 L40 110 Q54 180 52 250Z M352 250 Q356 180 346 100 L362 100 Q372 180 376 250Z', '#6b4a3a') + p('M0 300 V248 H400 V300Z', '#d9b7a8'), fx: ['fall', '#f48fb1', 16]},
+      forest: {sky: ['#0f2a3a', '#1d4d4a', '#3a7a5a'], art: c(320, 54, 22, '#f4f2d0', 'opacity=".9"') + [[20, 250, 1.6], [80, 246, 1.2], [330, 248, 1.7], [390, 250, 1.3], [270, 244, 1]].map(([x, y, k]) => tree(x, y, k, '#1c5a44', '#164a3a')).join('') + p('M0 300 V246 Q100 236 200 246 T400 246 V300Z', '#143c2e') + [[60, 270], [340, 276]].map(([x, y]) => p(`M${x - 5} ${y} h10 v12 h-10Z`, '#f3e3cf') + p(`M${x - 14} ${y} Q${x} ${y - 20} ${x + 14} ${y}Z`, '#e2604f')).join(''), fx: ['glow', '#d8ff8a', 14]},
+      snow: {sky: ['#7fa8d8', '#c7dcf2', '#f3f9ff'], art: p('M0 220 L70 110 L130 190 L200 90 L290 200 L340 140 L400 210 V300 H0Z', '#a9c3e0') + p('M70 110 L52 138 L66 132 L74 142 L84 130Z M200 90 L176 126 L194 118 L206 132 L222 116Z M340 140 L324 160 L338 156 L352 162Z', '#fff') + tree(50, 256, .9, '#d8ebf7', '#b9d6ea') + tree(350, 258, 1.1, '#d8ebf7', '#b9d6ea') + p('M0 300 V246 Q120 232 240 246 T400 244 V300Z', '#fff'), fx: ['fall', '#ffffff', 20]},
+      sea: {sky: ['#1a6fa8', '#1f8fb8', '#0f4f78'], art: p('M60 0 L20 260 H90 L110 0Z M200 0 L190 260 H260 L240 0Z', '#fff', 'opacity=".09"') + p('M0 300 V262 Q100 246 200 260 T400 256 V300Z', '#e6cf9a') + [[40, '#e2604f'], [70, '#f29dc4'], [340, '#f2a53c'], [372, '#e2604f']].map(([x, f], i) => p(`M${x} 268 q-12 -30 -4 -50 m4 50 q0 -34 10 -56 m-10 56 q12 -22 22 -30`, 'none', `stroke="${f}" stroke-width="8" stroke-linecap="round"`)).join('') + [[300, 80, 1], [80, 130, -1], [250, 170, -1]].map(([x, y, k], i) => `<g class="sfi" transform="translate(${x} ${y}) scale(${k} 1)"><path d="M0 0 Q14 -12 30 0 L40 -9 V9 L30 0 Q14 12 0 0Z" fill="${['#ffd166', '#ff8a7a', '#b9e6ff'][i]}"/><circle cx="8" cy="-2" r="1.800" fill="#23232e"/></g>`).join(''), fx: ['rise', '#d6f3ff', 14]},
+      castle: {sky: ['#141b4a', '#3a3a86', '#8a6ab8'], art: c(80, 60, 28, '#fff3c4') + c(92, 54, 24, '#1b2256', 'opacity=".55"') + tower(130, 120, 34, 140, '#4a4a8a', '#c84a7a') + tower(236, 120, 34, 140, '#4a4a8a', '#c84a7a') + tower(178, 84, 44, 170, '#5a5aa0', '#e2607a') + p('M112 180 H290 V260 H112Z', '#54549a') + p('M186 260 v-34 a14 14 0 0 1 28 0 v34Z', '#2a2a5c') + p('M0 300 V246 Q200 226 400 246 V300Z', '#23235a'), fx: ['twinkle', '#fff6c4', 22]},
+      volcano: {sky: ['#2a0f1c', '#7a1f22', '#e0602f'], art: p('M60 260 L160 110 H240 L340 260Z', '#3a2028') + p('M160 110 H240 L226 130 L214 118 L204 150 L190 122 L176 134Z', '#ff8a3c') + p('M204 150 Q196 200 214 260', 'none', 'stroke="#ffb03c" stroke-width="7" stroke-linecap="round" class="slv"') + p('M0 300 V250 L60 240 L130 252 L210 242 L300 254 L400 240 V300Z', '#24121a') + p('M20 272 q30 -8 60 0 t60 0 M250 276 q30 -8 60 0 t60 0', 'none', 'stroke="#ff7a2c" stroke-width="5" stroke-linecap="round" class="slv"'), fx: ['rise', '#ffb35c', 18]},
+      galaxy: {sky: ['#0a0820', '#2a1658', '#6a2f8a'], art: `<g class="spl"><circle cx="318" cy="76" r="34" fill="#f29d6c"/><path d="M288 66 Q318 78 350 62 M286 84 Q318 96 350 82" stroke="#d9743f" stroke-width="5" fill="none"/><ellipse cx="318" cy="76" rx="60" ry="12" fill="none" stroke="#ffe0b0" stroke-width="5" transform="rotate(-18 318 76)"/></g>` + c(60, 110, 16, '#7fd0f2') + p('M-10 70 Q120 10 230 80 T420 40', 'none', 'stroke="#c9a6f2" stroke-width="26" opacity=".18"') + p('M0 300 V262 Q100 240 200 258 T400 252 V300Z', '#3b2470') + p('M70 276 a16 5 0 1 0 1 0Z M290 282 a20 6 0 1 0 1 0Z', '#2a1650'), fx: ['twinkle', '#ffffff', 28]},
+      shadow: {sky: ['#0c0a16', '#2a2146', '#5a4a80'], art: c(200, 100, 58, '#8a78c0', 'opacity=".5"') + c(200, 100, 44, '#c9b8f2', 'opacity=".55"') + p('M20 260 Q30 160 10 90 Q40 130 44 170 Q60 140 84 130 Q56 170 52 260Z M380 260 Q372 160 392 80 Q360 130 356 176 Q340 150 316 140 Q346 178 350 260Z', '#100c1c') + p('M0 300 V248 Q200 232 400 248 V300Z', '#0c0a16'), fx: ['glow', '#b79cff', 12]},
+      gate: {sky: ['#6aa6d8', '#bfe0f2', '#fff3d6'], art: cloud(30, 60, 1.1) + cloud(300, 40, .8) + p('M130 300 V60 L200 14 L270 60 V300Z', '#cbb89a') + p('M130 60 L200 14 L270 60Z', '#a8876a') + [100, 150].map(y => p(`M130 ${y} H270`, 'none', 'stroke="#a8967a" stroke-width="4"')).join('') + p('M168 260 V196 A32 32 0 0 1 232 196 V260Z', '#5a3a24') + p('M200 164 V260', 'none', 'stroke="#3b2413" stroke-width="3"') + c(192, 214, 3.4, '#f2c94c') + c(208, 214, 3.4, '#f2c94c') + p('M0 300 V256 H400 V300Z', '#8fbf74'), fx: ['drift', '#ffffff', 8]},
+      skytower: {sky: ['#2f6fc4', '#8fd0f7', '#fff0d6'], art: c(320, 60, 26, '#fff3b0') + p('M150 300 V120 H250 V300Z', '#e4dccb') + p('M140 120 H260 V104 H140Z M140 200 H260 V190 H140Z', '#c4b698') + p('M150 104 L200 40 L250 104Z', '#5a7ac8') + p('M200 40 V14 L226 22 L200 30', '#e2445f') + [-20, 60, 150, 250, 330].map((x, i) => cloud(x, 226 + i % 2 * 14, 1.7, 1)).join('') + p('M0 300 V262 H400 V300Z', '#fff'), fx: ['drift', '#ffffff', 12]}
+    };
+  })();
+  AV.scenes = Object.keys(SCN);
+  AV.scene = function (id, size) {
+    const s = SCN[id] || SCN.meadow, n = ++uid, [k, f, m] = s.fx;
+    const rnd = i => ((i * 73 + 29) % 101) / 101, bit = i => { const x = (rnd(i) * 400).toFixed(0), y = (rnd(i + 31) * (k === 'twinkle' ? 200 : 260)).toFixed(0), z = 1.5 + rnd(i + 7) * 3; return `<g style="animation-delay:-${(rnd(i + 13) * 9).toFixed(1)}s;animation-duration:${(5 + rnd(i + 5) * 6).toFixed(1)}s" class="px px-${k}">${id === 'sakura' ? `<ellipse cx="${x}" cy="${y}" rx="${z + 1.6}" ry="${z}" fill="${f}"/>` : k === 'twinkle' ? `<path transform="translate(${x} ${y}) scale(${(z / 7).toFixed(2)})" d="M0 -10 L2.4 -2.4 L10 0 L2.4 2.4 L0 10 L-2.4 2.4 L-10 0 L-2.4 -2.4Z" fill="${f}"/>` : k === 'rise' && id === 'sea' ? `<circle cx="${x}" cy="${y}" r="${z + 1}" fill="none" stroke="${f}" stroke-width="1.500"/>` : `<circle cx="${x}" cy="${y}" r="${z.toFixed(1)}" fill="${f}" opacity=".85"/>`}</g>`; };
+    return `<svg class="scn" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" ${size ? `width="${size}" height="${size}"` : ''} aria-hidden="true"><defs><linearGradient id="scg${n}" x1="0" y1="0" x2="0" y2="1">${s.sky.map((h, i) => `<stop offset="${i / 2}" stop-color="${h}"/>`).join('')}</linearGradient></defs><rect width="400" height="300" fill="url(#scg${n})"/>${s.art}${Array.from({length: size ? Math.min(5, m) : m}, (_, i) => bit(i + 1)).join('')}</svg>`;
+  };
+  // 版面的小圖示：S 場景、P 人、T 字、R 能力圖
+  AV.lays = {page: '<rect x="6" y="6" width="88" height="54" rx="6" fill="#8fd0f7"/><circle cx="50" cy="32" r="9" fill="#fff"/><path d="M36 60 Q50 38 64 60Z" fill="#fff"/><rect x="6" y="66" width="52" height="7" rx="3" fill="#7d8b99"/><rect x="6" y="78" width="38" height="6" rx="3" fill="#b9c5d0"/><path d="M80 66 L92 74 L88 90 H72 L68 74Z" fill="#f2c94c"/>',
+    card: '<rect x="20" y="4" width="60" height="92" rx="8" fill="#e0a93f"/><rect x="25" y="9" width="50" height="56" rx="4" fill="#8fd0f7"/><circle cx="50" cy="32" r="9" fill="#fff"/><path d="M36 65 Q50 40 64 65Z" fill="#fff"/><rect x="25" y="70" width="50" height="20" rx="4" fill="#fff3d6"/><path d="M34 80 h32" stroke="#7d5a14" stroke-width="4"/>',
+    poster: '<rect x="6" y="6" width="88" height="88" rx="6" fill="#c8413c"/><path d="M40 6 H94 V94 H22Z" fill="#8fd0f7"/><circle cx="66" cy="38" r="13" fill="#fff"/><path d="M44 94 Q66 48 90 94Z" fill="#fff"/><path d="M16 16 v44 M26 16 v30" stroke="#fff" stroke-width="6"/>',
+    battle: '<rect x="4" y="14" width="92" height="72" rx="6" fill="#2a2146"/><path d="M4 14 H60 L40 86 H4Z" fill="#c8413c"/><circle cx="28" cy="42" r="9" fill="#fff"/><path d="M14 80 Q28 48 42 80Z" fill="#fff"/><path d="M62 32 h26 M58 46 h30 M56 60 h22" stroke="#f2c94c" stroke-width="6"/>',
+    book: '<path d="M50 18 Q28 8 6 18 V86 Q28 76 50 86 Q72 76 94 86 V18 Q72 8 50 18Z" fill="#fff8e6" stroke="#8a5a2c" stroke-width="4"/><path d="M50 18 V86" stroke="#8a5a2c" stroke-width="3"/><circle cx="28" cy="40" r="8" fill="#e0852f"/><path d="M16 70 Q28 46 40 70Z" fill="#e0852f"/><path d="M60 32 h24 M60 44 h24 M60 56 h16" stroke="#b9a98a" stroke-width="4"/>',
+    neon: '<rect x="4" y="8" width="92" height="84" rx="8" fill="#120c24" stroke="#ff5ab8" stroke-width="4"/><circle cx="40" cy="38" r="10" fill="none" stroke="#3fe0d0" stroke-width="4"/><path d="M22 82 Q40 48 58 82" fill="none" stroke="#3fe0d0" stroke-width="4"/><path d="M68 28 v50 M80 40 v38" stroke="#ff5ab8" stroke-width="6"/>',
+    web: '<rect x="4" y="8" width="92" height="84" rx="8" fill="#2a1f33"/><path d="M50 8 V92 M4 50 H96 M4 8 L96 92 M96 8 L4 92" stroke="#cfc3dc" stroke-width="2"/><path d="M50 30 L66 36 L72 50 L66 64 L50 70 L34 64 L28 50 L34 36Z" fill="none" stroke="#fff" stroke-width="3"/><circle cx="50" cy="50" r="8" fill="#b79cff"/>',
+    tower: '<rect x="4" y="4" width="92" height="92" rx="8" fill="#8fd0f7"/><path d="M34 96 V34 L50 12 L66 34 V96Z" fill="#cbb89a" stroke="#8a7452" stroke-width="3"/><path d="M34 52 H66 M34 72 H66" stroke="#8a7452" stroke-width="3"/><path d="M44 96 V84 a6 6 0 0 1 12 0 V96Z" fill="#5a3a24"/>'};
   // 只畫一個部件的小縮圖（造型編輯器用）
   AV.thumb = function (cfg, key, itemId, size) {
     const c = Object.assign({}, cfg, {[key]: itemId});
     if (key === 'pacc') { const pt = (cfg && cfg.pet && cfg.pet !== 'none') ? cfg.pet : 'cat';
       return `<svg viewBox="${X2.pacc[itemId] ? '-20 -28 140 146' : '0 -6 100 112'}" width="${size}" height="${size}">${itemId === 'none' ? pet(pt) : pacc(itemId, 'back') + pet(pt) + pacc(itemId, 'front')}</svg>`; }
+    if (key === 'scene') return AV.scene(itemId, size);
+    if (key === 'lay') return `<svg viewBox="0 0 100 100" width="${size}" height="${size}">${AV.lays[itemId] || ''}</svg>`;
+    if (key === 'pose' || key === 'job') return `<span class="hth" style="width:${size}px;height:${size}px">${AV.hero(c, {size, mini: 1, rank: key === 'job' ? 2 : 1})}</span>`;
     if (key === 'pet') return `<svg viewBox="0 0 100 100" width="${size}" height="${size}">${itemId === 'none' ? '<path d="M30 30 L70 70 M70 30 L30 70" stroke="#aaa" stroke-width="6" stroke-linecap="round"/>' : pet(itemId)}</svg>`;
     return AV.svg(c, {size: size});
   };

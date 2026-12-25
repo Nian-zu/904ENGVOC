@@ -1858,6 +1858,18 @@
      "name": "紙鶴",
      "b": "mini",
      "how": "每日一關一個星期集滿 4 個印章"
+    },
+    {
+     "id": "puffer",
+     "name": "小炸彈河豚",
+     "b": "puffer",
+     "how": "BOSS 戰打倒「炸彈河豚」掉落"
+    },
+    {
+     "id": "spider",
+     "name": "小織字蛛",
+     "b": "spider",
+     "how": "BOSS 戰打倒「織字蛛后」掉落"
     }
    ]
   },
@@ -2227,6 +2239,255 @@
      "c": "#fffdf4"
     }
    ]
+  },
+  {
+   "key": "job",
+   "name": "職業",
+   "h": 1,
+   "items": [
+    {
+     "id": "free",
+     "name": "自由人",
+     "lv": 1
+    },
+    {
+     "id": "sword",
+     "name": "劍士",
+     "lv": 1
+    },
+    {
+     "id": "archer",
+     "name": "弓手",
+     "lv": 1
+    },
+    {
+     "id": "mage",
+     "name": "法師",
+     "lv": 1
+    },
+    {
+     "id": "sage",
+     "name": "學者",
+     "lv": 1
+    },
+    {
+     "id": "tamer",
+     "name": "馴獸師",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "key": "scene",
+   "name": "場景",
+   "h": 1,
+   "items": [
+    {
+     "id": "meadow",
+     "name": "晴天草原",
+     "lv": 1
+    },
+    {
+     "id": "dusk",
+     "name": "放學後的校園",
+     "lv": 1
+    },
+    {
+     "id": "sakura",
+     "name": "櫻花鳥居",
+     "en": "cherry blossoms",
+     "s": 300,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "snow",
+     "name": "雪山",
+     "en": "snowy mountain",
+     "s": 300,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "forest",
+     "name": "螢火蟲森林",
+     "en": "firefly forest",
+     "s": 400,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "sea",
+     "name": "海底",
+     "en": "under the sea",
+     "s": 400,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "volcano",
+     "name": "火山",
+     "en": "volcano",
+     "s": 600,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "castle",
+     "name": "月夜城堡",
+     "en": "moonlit castle",
+     "s": 600,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "galaxy",
+     "name": "銀河",
+     "en": "galaxy",
+     "s": 1000,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "shadow",
+     "name": "暗影界",
+     "b": "shadow",
+     "how": "BOSS 戰打倒「自己的影子」掉落"
+    },
+    {
+     "id": "gate",
+     "name": "塔的大門",
+     "b": "tower",
+     "how": "試煉之塔爬到第 5 層"
+    },
+    {
+     "id": "skytower",
+     "name": "雲上的塔頂",
+     "b": "tower",
+     "how": "試煉之塔爬到第 20 層"
+    }
+   ]
+  },
+  {
+   "key": "lay",
+   "name": "版面",
+   "h": 1,
+   "items": [
+    {
+     "id": "page",
+     "name": "冒險頁",
+     "lv": 1
+    },
+    {
+     "id": "card",
+     "name": "收藏卡",
+     "lv": 1
+    },
+    {
+     "id": "poster",
+     "name": "海報",
+     "en": "poster",
+     "s": 300,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "battle",
+     "name": "格鬥選角",
+     "en": "fighting game",
+     "s": 300,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "book",
+     "name": "冒險手冊",
+     "en": "adventure journal",
+     "s": 400,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "neon",
+     "name": "霓虹",
+     "en": "neon",
+     "s": 600,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "web",
+     "name": "蛛網",
+     "b": "spider",
+     "how": "BOSS 戰打倒「織字蛛后」掉落"
+    },
+    {
+     "id": "tower",
+     "name": "攻塔紀錄",
+     "b": "tower",
+     "how": "試煉之塔爬到第 15 層"
+    }
+   ]
+  },
+  {
+   "key": "pose",
+   "name": "動作",
+   "h": 1,
+   "items": [
+    {
+     "id": "stand",
+     "name": "站好",
+     "lv": 1
+    },
+    {
+     "id": "bounce",
+     "name": "蹦蹦跳跳",
+     "en": "bouncing",
+     "s": 150,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "sway",
+     "name": "搖擺",
+     "en": "swaying",
+     "s": 150,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "dance",
+     "name": "跳舞",
+     "en": "dancing",
+     "s": 250,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "float",
+     "name": "漂浮",
+     "en": "floating",
+     "s": 300,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "hero",
+     "name": "披風飄飄",
+     "en": "cape in the wind",
+     "s": 400,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "shadow",
+     "name": "分身術",
+     "b": "shadow",
+     "how": "BOSS 戰打倒「自己的影子」掉落"
+    },
+    {
+     "id": "boom",
+     "name": "氣勢爆發",
+     "b": "puffer",
+     "how": "BOSS 戰打倒「炸彈河豚」掉落"
+    },
+    {
+     "id": "climb",
+     "name": "向上爬",
+     "b": "tower",
+     "how": "試煉之塔爬到第 10 層"
+    },
+    {
+     "id": "crown",
+     "name": "登頂王者",
+     "b": "tower",
+     "how": "試煉之塔爬到第 30 層"
+    }
+   ]
   }
  ],
  "default": {
@@ -2247,7 +2508,11 @@
   "body": "normal",
   "deco": "none",
   "hold": "none",
-  "pacc": "none"
+  "pacc": "none",
+  "job": "free",
+  "scene": "meadow",
+  "lay": "page",
+  "pose": "stand"
  },
  "treasures": [
   {

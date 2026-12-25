@@ -62,6 +62,7 @@ function doPost(e) {
     if (body.type === 'bossinfo') return out_(bossInfo_(seat, body));
     if (body.type === 'bossmine') return out_(bossMine_(seat));     // 遺忘幽靈：這個人還沒會的字
     if (body.type === 'boss') return out_(bossFight_(seat, body));
+    if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
     if (body.type === 'mini') return out_(mini_(seat, body));       // 每日一關
     if (body.type === 'team') return out_(team_(seat, body));       // 三人團
     if (body.type === 'news') return out_(news_(seat, !!body.check));
@@ -372,9 +373,9 @@ function daily_() {
     .sort(function (a, b) { return b.best - a.best; }).slice(0, 10);
   return { ok: true, today: today, quests: qs.map(function (q) { return { id: q.id, t: q.t, need: q.need, coin: q.coin, tier: q.tier }; }), clear: QUEST_CLEAR,
     week: CLASSES.reduce(function (o, c) { const cw = c + '|' + thisW; o[c] = { from: thisW, total: wk[cw] || 0, goal: goalOf(cw), mine: wkSeat[cw] || {} }; return o; }, {}),
-    survTop: survTop, battle: battle, per: per, beasts: beastsPub_(), fed: (function () { const B = beasts_(), o = {}; CLASSES.forEach(function (c) { o[c] = { ever: B[c].ever, day: B[c].day }; }); return o; })(), hits: beasts_().hits, authors: authors_(), mini: miniAll_(today) };
+    survTop: survTop, battle: battle, per: per, beasts: beastsPub_(), fed: (function () { const B = beasts_(), o = {}; CLASSES.forEach(function (c) { o[c] = { ever: B[c].ever, day: B[c].day }; }); return o; })(), hits: beasts_().hits, authors: authors_(), mini: miniAll_(today), tower: towerAll_(today) };
 }
-function dailyC_(fresh) { return cachedSoft_('daily5|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, fresh ? 0 : 120, daily_); }
+function dailyC_(fresh) { return cachedSoft_('daily6|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, fresh ? 0 : 120, daily_); }
 function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進度，不沿用兩分鐘內的舊資料
   const D = dailyC_(fresh), s = parseInt(seat, 10), p = D.per[s] || { today: [0, 0, 0], streak: 0, survBest: 0, survWeek: 0 };
   return { ok: true, today: D.today, quests: D.quests.map(function (q, i) { return Object.assign({ val: (p.today || [])[i] || 0 }, q); }), clear: D.clear,
@@ -384,6 +385,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     battle: D.battle || null, wins: p.wins || 0, mvp: p.mvp || 0,
     play: Object.assign({}, p.play || playOf_(s, []).play, { beasts: beastLive_(D.beasts), authors: D.authors, rules: playRules_(), hunger: beastHunger_(), fed: beastFed_(s, Object.assign({ hits: D.hits }, D.fed)) }),
     mini: miniFor_(s, D.mini),   // 每日一關；網頁看到這個才顯示
+    tower: towerFor_(s, D.tower),   // 試煉之塔
     boss: bossToday_(),   // 今日懸賞；網頁看到這個才顯示首頁的 BOSS 卡片
     coins: { quest: p.qcoin || 0, streak: p.scoin || 0, goal: p.gcoin || 0, battle: p.bcoin || 0 }, clearDays: p.clear || 0 };
 }
@@ -1907,14 +1909,24 @@ function profiles_() {
       pets: PA[k] || {}, petXp: ((PA[k] || {})[(av[k] || {}).pet] || 0), petLv: petLv_((PA[k] || {})[(av[k] || {}).pet] || 0),
       away: last[k] ? Math.round((new Date(today0 + 'T12:00:00+08:00') - new Date(last[k] + 'T12:00:00+08:00')) / 864e5) : 99,
       show: (show[k] || []).filter(function (id) { return (bd[k] || []).indexOf(id) >= 0; }) };
+    res[k].st = stats_(dk, PA[k] || {}, days);
   });
   try { cache.put(pk, JSON.stringify(res), 600); } catch (e) {}
   return res;
 }
+// 角色的六種能力，全部從練習紀錄算出來，不能花代幣買：練什麼就長什麼，所以每個人的形狀不一樣。
+// 開根號：剛開始練的題型長得最快，練很多的慢慢變平 —— 讓只練同一種的人，去碰別的題型最划算。
+// 順序：力量（單字、片語）、敏捷（動詞、介系詞）、智慧（克漏字、一字多義、會考文法）、魔力（寂天、課本）、羈絆（寵物等級加總）、毅力（練習天數）
+// 網頁 index.html 的 HST 是同樣的順序。職業階級看主能力（HERO_NEED），也在網頁算。
+function stats_(dk, pets, days) {
+  const n = function (ks) { return ks.reduce(function (t, k) { return t + ((dk[k] || {}).right || 0); }, 0); }, v = function (x) { return Math.min(99, Math.floor(1.6 * Math.sqrt(x))); };
+  return [v(n(['單字', '片語'])), v(n(['動詞變化', '介系詞'])), v(n(['克漏字', '一字多義', '會考文法'])), v(n(['寂天', '課本'])),
+    Math.min(99, 3 * Object.keys(pets).reduce(function (t, k) { return t + petLv_(pets[k] || 0); }, 0)), Math.min(99, Math.floor(1.5 * days))];
+}
 function avMap_() {
   try {
     const p = profilesSoft_(), m = {};
-    Object.keys(p).forEach(function (k) { m[k] = { lv: p[k].lv, a: p[k].a, show: p[k].show || [], petLv: p[k].petLv || 1, fl: p[k].fl || null }; });
+    Object.keys(p).forEach(function (k) { m[k] = { lv: p[k].lv, a: p[k].a, show: p[k].show || [], petLv: p[k].petLv || 1, petXp: p[k].petXp || 0, fl: p[k].fl || null, st: p[k].st || null }; });
     return m;
   } catch (e) { return {}; }
 }
@@ -1928,7 +1940,7 @@ function profile_(seat, fresh) {
   const L = avItems_().levels;
   return { ok: true, seat: s, xp: p.xp, lv: p.lv, title: avTitle_(p.lv, L.titles), cur: avNeed_(p.lv, L.base), next: p.lv >= 50 ? null : avNeed_(p.lv + 1, L.base),
     right: p.right, quiz: p.quiz, days: p.days, a: p.a, xpRule: L.xp, tr: p.tr || [],
-    coin: p.coin || 0, earn: p.earn || 0, own: p.own || [], show: p.show || [], fl: p.fl || null, bst: [classOf_(s), p.bst || 0],
+    coin: p.coin || 0, earn: p.earn || 0, own: p.own || [], show: p.show || [], st: p.st || null, fl: p.fl || null, bst: [classOf_(s), p.bst || 0],
     pets: p.pets || {}, petXp: p.petXp || 0, petLv: p.petLv || 1, petNeed: PET_NEED, petBig: PET_BIG, away: p.away == null ? 99 : p.away, duel: p.duel || { coin: 0, win: 0, n: 0 }, coinRule: L.coin || { right: 1, quiz: 20, badge: 20 } };
 }
 // 存造型：每個部件都要存在、而且等級夠才能用，否則換回預設
@@ -2356,9 +2368,12 @@ const BOSSES = [
   { id: 'echobat', name: '回音蝙蝠', icon: '🦇', zone: 2, diff: '普通', rule: 'ear', hp: 20, life: 4, sec: 20, src: 'jt', u: [1, 30], j: ['e'], coin: 18, drop: 22, items: ['pet:echobat', 'acc:batphones'] },
   { id: 'bookworm', name: '蛀書怪', icon: '🐛', zone: 2, diff: '普通', rule: 'page', hp: 13, pages: 3, bonus: 3, sec: 0, src: 'cloze', u: [1, 30], coin: 20, drop: 25, items: ['pet:bookworm', 'hold:quill'] },
   { id: 'mindfox', name: '讀心狐狸', icon: '🦊', zone: 2, diff: '普通', rule: 'bet', hp: 20, life: 6, n: 12, think: 15, sec: 10, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 20, drop: 25, items: ['pet:mindfox', 'hold:crystalball'] },
+  { id: 'shadow', name: '自己的影子', icon: '👤', zone: 2, diff: '普通', rule: 'race', hp: 17, goal: 18, lag: 3, quick: 4, sec: 12, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 20, drop: 25, items: ['scene:shadow', 'pose:shadow'] },
+  { id: 'puffer', name: '炸彈河豚', icon: '🐡', zone: 2, diff: '普通', rule: 'bomb', hp: 20, life: 3, sec: 10, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 20, drop: 25, items: ['pet:puffer', 'pose:boom'] },
   { id: 'wizard', name: '暗影巫師', icon: '🧙', zone: 2, old: 'golem', diff: '困難', rule: 'mist', hp: 15, life: 3, think: 20, sec: 5, src: 'jt', u: [1, 30], j: ['c', 's'], coin: 22, drop: 25, items: ['pet:shadowcat', 'hold:shadowstaff'] },
   { id: 'hydra', name: '三頭蛇', icon: '🐍', zone: 3, diff: '困難', rule: 'heads', hp: 18, heads: [6, 6, 6], life: 3, secs: [15, 12, 9], src: 'jt', u: [1, 30], j: ['e', 'c', 's'], coin: 30, drop: 28, items: ['pet:hydra', 'bg:swamp'] },
   { id: 'rhino', name: '熔岩犀牛', icon: '🦏', zone: 3, diff: '困難', rule: 'guard', hp: 28, life: 4, every: 3, slam: 2, back: 2, sec: 15, src: 'jt', u: [1, 30], j: ['c', 's'], coin: 30, drop: 28, items: ['pet:rhino', 'hold:lavashield'] },
+  { id: 'spider', name: '織字蛛后', icon: '🕷️', zone: 3, diff: '困難', rule: 'spell', hp: 18, life: 4, slips: 3, sec: 30, src: 'jt', u: [1, 30], j: ['c'], coin: 30, drop: 28, items: ['pet:spider', 'lay:web'] },
   { id: 'icedragon', name: '冰霜巨龍', icon: '🐉', zone: 3, old: 'wizard', diff: '極難', rule: 'clock', hp: 30, clock: 40, gain: 4, loss: 8, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 40, drop: 30, items: ['pet:icedragon', 'bg:glacier'] },
   { id: 'chaos', name: '混沌魔王', icon: '😈', zone: 4, old: 'icedragon', diff: '地獄', rule: 'shift', hp: 30, life: 3, src: 'jt', u: [21, 30], j: ['c', 's'],
     ph: [{ rule: 'armor', hp: 4, need: 3 }, { rule: 'mist', hp: 8, think: 20, sec: 5 }, { rule: 'clock', hp: 8, clock: 20, gain: 3, loss: 6, j: ['c'] }, { rule: 'rush', hp: 10, sec: 4, j: ['c'] }], coin: 60, drop: 35, items: ['pet:imp', 'acc:demonhorns'] }
@@ -2430,6 +2445,22 @@ function bossStep(B, S, h) {
   } else if (r === 'guard') {     // x＝1 舉盾、不然就是攻擊；每 every 題牠衝撞一次，有盾擋下來還能反擊，沒盾少 slam 顆心。答錯那一招沒用，還少 1 顆心
     if (!h.ok) hurt(); else if (h.x === 1) { S.part = 1; ev.shield = 1; } else hit(2);
     if (S.hp > 0 && S.n % B.every === 0) { if (S.part) { S.part = 0; ev.block = 1; hit(B.back); } else { ev.slam = B.slam; ev.hurt = 1; S.life -= B.slam; } }
+  } else if (r === 'race') {      // 跟影子賽跑：血＝離終點幾步，part＝影子走了幾步。quick 秒內答對走 2 步；影子每題走 1 步，答錯就讓牠衝 lag 步
+    if (h.ok) { ev.fast = h.ms <= B.quick * 1000 ? 1 : 0; hit(ev.fast ? 2 : 1); }
+    S.part += h.ok ? 1 : B.lag;
+    if (S.hp > 0 && S.part >= B.goal) { S.part = B.goal; S.over = 'lose'; }
+  } else if (r === 'bomb') {      // 引信剩越少才答對，打越痛：剩 2 秒內 4 滴、5 秒內 2 滴，不然 1 滴。答錯或炸到自己少 1 顆心
+    const left = B.sec - h.ms / 1000;
+    if (h.ok) { ev.boom = left <= 2 ? 4 : left <= 5 ? 2 : 1; hit(ev.boom); } else hurt();
+  } else if (r === 'spell') {     // 拼字：一次拼對 2 滴；中間點錯過（x＝1）只有 1 滴
+    if (h.ok) hit(h.x ? 1 : 2); else hurt();
+  } else if (r === 'tower') {     // 試煉之塔：每層 per 題，lv＝過了幾層。每層第一題的 x 是剛選的祝福：1 補心、2 護盾（這兩個每 3 層才選得到，m.big）、5 捷徑（只要 2 題）、6 挑戰（全對多爬一層），其他只影響網頁
+    if (!S.part) {
+      S.m.cut = S.m.bet = S.m.bad = 0;
+      if (h.x === 1 && S.m.big) S.life = Math.min(B.cap, S.life + 1); else if (h.x === 2 && S.m.big) S.m.sh = 1; else if (h.x === 5) S.m.cut = 1; else if (h.x === 6) S.m.bet = 1;
+    }
+    if (!h.ok) { S.m.bad = 1; if (S.m.sh) { S.m.sh--; ev.block = 1; } else { hurt(); if ((S.lv + 1) % 5 === 0) S.life--; } }   // 每 5 層是守門層，錯一題少 2 顆心
+    if (++S.part >= (S.m.cut ? 2 : B.per) && S.life > 0) { S.part = 0; S.lv++; ev.up = 1; S.m.fl = (S.m.fl || 0) + 1; S.m.big = S.m.fl % 3 ? 0 : 1; if (S.m.bet && !S.m.bad) { S.lv++; ev.jump = 1; } if (S.lv >= B.top) { S.lv = B.top; S.over = 'win'; } }
   } else if (h.ok) hit(1); else hurt();   // 一般：答對 1 滴，答錯 1 顆心
   if (!S.over) { if (S.hp <= 0) S.over = 'win'; else if (B.life && S.life <= 0) S.over = 'lose'; }
   return S;
@@ -2516,7 +2547,7 @@ function bossOf_(id) { return BOSSES.filter(function (b) { return b.id === id; }
 // 今日懸賞：照日期輪流，全校同一隻。遺忘幽靈要有錯過的字才打得到、混沌魔王是最後一關，這兩隻不排
 function bossStars_(d) {
   const o = BOSSES.filter(function (b) { return b.rule !== 'mine' && b.rule !== 'shift'; }).map(function (b) { return b.id; });
-  const n = Math.floor(Date.parse(d + 'T00:00:00Z') / 864e5), k = (n * 5 + 3) % o.length;   // 一次跳 5 隻，連續幾天不會都是同一區的。5 和隻數（12）不能有公因數，不然有些會永遠輪不到
+  const n = Math.floor(Date.parse(d + 'T00:00:00Z') / 864e5), k = (n * 4 + 3) % o.length;   // 一次跳 4 隻，連續幾天不會都是同一區的。4 和隻數（15）不能有公因數，不然有些會永遠輪不到
   return weekday_(d) >= 6 ? [o[k], o[(k + 2) % o.length]] : [o[k]];
 }
 function bossState_(seat, rows) {
@@ -2615,6 +2646,70 @@ function bossFight_(seat, b) {
     return { ok: true, win: win, took: took, right: S.right, wrong: S.wrong, hp: S.hp, coin: coin, bonus: bonus, drop: drop, hot: hot, star: star, best: Math.max(star, st.star[B.id] || 0), record: star > (st.star[B.id] || 0),
       first: first, why: why, left: Math.max(0, st.left - (coin ? 1 : 0)), spent: !!(st.spent[B.id] || spent),
       open: BOSS_ZONES.filter(function (z) { return z.need > st.won && z.need <= won; }).map(function (z) { return z.name; }) };
+  } finally { lock.releaseLock(); }
+}
+
+
+// ===================== 試煉之塔（個人挑戰） =====================
+// 一個人往上爬：每層 4 題，過一層選一個祝福，每 5 層有守門層（錯一題少兩顆心）。每星期一換規則、樓層重新算，所以中段的學生每星期都有新的紀錄可以破。
+// 規則和 BOSS 一樣是 bossStep（rule: 'tower'），伺服器收到作答會從頭算一次，所以樓層可以排名（跟每日一關不一樣）。
+// 紀錄寫在「BOSS戰」分頁：BOSS 欄 tower、星星欄＝到第幾層。難度用 tools/tower_sim.js 看：中間的學生一半的時候到 9 層、運氣好 21 層。
+const TOWER = { id: 'tower', name: '試煉之塔', icon: '🗼', rule: 'tower', hp: 1, life: 3, cap: 5, per: 4, top: 30, sec: 16, low: 4, fast: .7, offer: 3, src: 'day', u: [1, 30], j: ['e', 'c', 's'], k: ['word'] };
+const TOWER_WEEK = [   // 每星期輪一種
+  { id: 'fog', name: '濃霧週', icon: '🌫️', say: '雙數層的選項會被霧蓋住，先想好再打開', b: { fog: 1 } },
+  { id: 'haste', name: '疾風週', icon: '🌪️', say: '每題少 3 秒，但是一開始就有 4 顆心', b: { sec: 13, life: 4 } },
+  { id: 'feast', name: '祝福週', icon: '🎁', say: '每次有 4 個祝福可以選', b: { offer: 4 } }
+];
+const TOWER_PAY = [[3, 10], [6, 15], [10, 20], [15, 25], [20, 30], [30, 40]];   // 每星期第一次到這一層，幾枚
+const TOWER_GIFT = [[5, 'scene:gate'], [10, 'pose:climb'], [15, 'lay:tower'], [20, 'scene:skytower'], [30, 'pose:crown']];   // 這輩子第一次到這一層，送什麼（只有這裡有）
+function towerWeek_(W) { return TOWER_WEEK[(Math.round(Date.parse(W + 'T00:00:00Z') / 6048e5) % 3 + 3) % 3]; }
+function towerB_(W) { return Object.assign({}, TOWER, towerWeek_(W).b); }
+function towerAll_(today) {
+  const W = weekStart_(today), o = { per: {}, top: [] }, ro = roster_();
+  bossRows_().forEach(function (r) {
+    if (r.boss !== 'tower') return;
+    const x = o.per[r.seat] = o.per[r.seat] || { best: 0, week: 0 };
+    x.best = Math.max(x.best, r.star); if (r.day >= W) x.week = Math.max(x.week, r.star);
+  });
+  o.top = Object.keys(o.per).filter(function (k) { return o.per[k].week && +k !== TEST_SEAT; }).map(function (k) { return { given: givenName(ro[k] || ''), f: o.per[k].week }; }).sort(function (a, b) { return b.f - a.f; }).slice(0, 5);
+  return o;
+}
+function towerFor_(seat, D) {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), W = weekStart_(today), w = towerWeek_(W), me = (D && D.per[seat]) || { best: 0, week: 0 };
+  return { b: towerB_(W), w: { id: w.id, name: w.name, icon: w.icon, say: w.say }, week: W, best: me.best, mine: me.week, top: (D && D.top) || [], pay: TOWER_PAY, gift: TOWER_GIFT };
+}
+function tower_(seat, b) {
+  const log = (Array.isArray(b.log) ? b.log : []).slice(0, 200), id = function (a) { return parseInt(a[0], 10); }, today = fmt_(new Date(), 'yyyy-MM-dd'), W = weekStart_(today);
+  if (!log.length) return { ok: false, late: 1, error: '沒有作答資料' };
+  // 爬到一半跨過星期一：照開始那個星期的規則算，但是記在今天
+  const B = towerB_(String(b.week || '') === shift_(W, -7) ? shift_(W, -7) : W), S = bossNew(B), done = {}, dayIdx = Math.round((Date.parse(today + 'T00:00:00Z') - Date.UTC(2026, 10, 13)) / 864e5);
+  let key = loadKey_(), ms = 0;
+  if (log.some(function (a) { return !key[id(a)]; })) key = loadKey_(true);
+  for (let k = 0; k < log.length && !S.over; k++) {
+    const q = id(log[k]), e = key[q], t = Math.max(0, Math.min(600000, parseInt(log[k][2], 10) || 0));
+    if (!e || !bossSrcOk_(B, q, e, dayIdx)) return { ok: false, late: 1, error: '題目不在範圍內' };
+    if (done[q]) return { ok: false, late: 1, error: '題目重複' };
+    done[q] = 1; ms += t;
+    bossStep(B, S, { ok: e[0] === parseInt(log[k][1], 10), ms: t, q: q, w: String(e[1]), x: parseInt(log[k][3], 10) || 0 });
+  }
+  const f = S.lv, raw = parseInt(b.secs, 10) || 0, secs = Math.max(1, Math.min(7200, raw));
+  if (f && (secs < S.right * 1.5 || ms > raw * 1000 + 5000)) return { ok: false, late: 1, error: '作答時間不合理' };
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    let best = 0, week = 0; const have = {}, rid = String(b.rid || '').replace(/[^\w]/g, '').slice(0, 24);
+    const rows = bossRows_(), old = rid && CacheService.getScriptCache().get('twr|' + seat + rid);
+    if (old) return JSON.parse(old);   // 同一次重送：回上次的結果，不要記兩遍
+    rows.forEach(function (r) { if (r.seat !== seat) return; if (r.drop) have[r.drop] = 1; if (r.boss === 'tower') { best = Math.max(best, r.star); if (r.day >= W) week = Math.max(week, r.star); } });
+    const coin = TOWER_PAY.reduce(function (t, x) { return t + (f >= x[0] && week < x[0] ? x[1] : 0); }, 0), gift = TOWER_GIFT.filter(function (x) { return f >= x[0] && !have[x[1]]; }).map(function (x) { return x[1]; });
+    const sh = bossSheet_();
+    sh.appendRow([new Date(), seat, 'tower', f ? 'win' : 'lose', S.right, S.wrong, secs, gift[0] || '', coin, f || '', '試煉之塔・到第 ' + f + ' 層']);
+    gift.slice(1).forEach(function (g) { sh.appendRow([new Date(), seat, 'tower', 'win', '', '', '', g, 0, f, '試煉之塔・同一次的另一件寶物']); });
+    try { if (gift.length) { const g = gift[gift.length - 1]; newsAdd_(seat, 'drop', g + '@' + Date.now(), '爬上試煉之塔第 ' + f + ' 層，拿到「' + (avItemName_(g) || g) + '」！', g); } } catch (e) {}
+    bump_();
+    const res = { ok: true, floor: f, right: S.right, wrong: S.wrong, coin: coin, gift: gift, best: Math.max(best, f), mine: Math.max(week, f), record: f > best, wrec: f > week };
+    if (rid) CacheService.getScriptCache().put('twr|' + seat + rid, JSON.stringify(res), 21600);
+    return res;
   } finally { lock.releaseLock(); }
 }
 
