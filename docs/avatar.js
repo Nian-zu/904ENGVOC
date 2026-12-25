@@ -412,6 +412,41 @@
 
   // 主程式：回傳 <svg> 字串
   let uid = 0;
+  // 耳朵和角：大頭貼和全身角色都看得到；有些全身角色會多一條尾巴（TAIL）。hc＝頭髮顏色，貓狗的耳朵跟著頭髮走
+  const EAR = (function () {
+    const p = (d, f, k, w) => `<path d="${d}" fill="${f}" stroke="${k}" stroke-width="${w || 1.6}" stroke-linejoin="round" stroke-linecap="round"/>`, mir = t => t + `<g transform="translate(120 0) scale(-1 1)">${t}</g>`, c = (x, y, r, f, z) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${z || ''}/>`;
+    return {
+      cat: (h, d) => mir(p('M35 38 L33 13 L53 26Z', h, d) + p('M38 32 L37 19 L48 27Z', '#f7a6b8', '#f7a6b8', .6)),
+      dog: (h, d) => mir(p('M42 27 Q26 22 24 40 Q23 54 31 56 Q37 48 40 38Z', h, d) + p('M33 34 Q28 42 31 50', 'none', '#f7a6b8', 2)),
+      bunny: () => mir(p('M44 30 Q34 6 41 -8 Q50 -10 53 6 Q55 18 54 27Z', '#fff', '#b9b3ae') + p('M46 24 Q40 8 43 -2 Q49 4 49.500 23Z', '#f9b8c8', '#f9b8c8', .6)),
+      bear: (h, d) => mir(c(39, 27, 9, h, `stroke="${d}" stroke-width="1.6"`) + c(39, 28, 5, '#f3c9a0')),
+      mouse: () => mir(c(34, 24, 13, '#b9c0c8', 'stroke="#7d868f" stroke-width="1.6"') + c(35, 25, 8.500, '#f9c3cf')),
+      fox: () => mir(p('M34 40 L30 9 L54 26Z', '#ef8a3c', '#9a4a14') + p('M30 9 L33 20 L40 14Z', '#3b2413', '#3b2413', .6) + p('M38 33 L37 22 L47 28Z', '#fff3e2', '#fff3e2', .6)),
+      panda: () => mir(c(38, 26, 9.500, '#2b2b30', 'stroke="#111" stroke-width="1.2"')),
+      elf: (h, d, sk) => mir(p('M39 50 L18 42 Q22 58 38 63Z', sk, shadeS(sk)) + p('M34 53 L25 48', 'none', shadeS(sk), 1.4)),
+      deer: () => mir(p('M46 27 Q40 16 41 2 M41 14 Q34 12 31 4 M42 20 Q34 20 29 15', 'none', '#7a5230', 4) + p('M36 38 Q22 32 18 36 Q22 46 36 45Z', '#c98a4a', '#7a5230')) + '',
+      horns: () => mir(p('M42 29 Q32 24 33 9 Q42 16 52 24Z', '#c8323f', '#6e1520') + p('M37 16 Q39 21 45 25', 'none', '#f28a92', 1.6)),
+      dragon: () => mir(p('M43 28 Q30 20 24 3 Q40 8 53 23Z', '#e9c46a', '#8a6414') + p('M33 13 L38 11 M38 19 L44 16', 'none', '#8a6414', 1.4) + p('M36 52 L20 44 L25 52 L17 56 L26 59 L23 67 L37 62Z', '#3fa37a', '#1f5c44')),
+      unicorn: () => p('M54 28 L60 -8 L66 28Z', '#fff0b8', '#c9a13a') + p('M56 18 L64 14 M57.500 8 L62.500 5 M55 25 L65 22', 'none', '#e58ab8', 1.8) + mir(p('M38 34 L34 17 L49 26Z', '#fff', '#c3b8c9')),
+      angel: () => '<ellipse cx="60" cy="9" rx="21" ry="6" fill="none" stroke="#e0a91a" stroke-width="5.5"/><ellipse cx="60" cy="9" rx="21" ry="6" fill="none" stroke="#fff0a0" stroke-width="2.6"/>' + mir(p('M37 52 Q20 44 13 32 Q14 44 20 49 Q13 48 9 44 Q14 58 36 61Z', '#fff', '#b3bfcc')),
+      robot: () => p('M60 28 V9', 'none', '#6b7688', 3) + c(60, 7, 5, '#ff5a5a', 'stroke="#8a1c24" stroke-width="1.4"') + c(58.500, 5.500, 1.5, '#fff') + mir(p('M28 48 H37 V67 H28 Q24 58 28 48Z', '#aeb9c6', '#5c6878') + c(31.500, 57.500, 2.4, '#3fe0d0')),
+      sprout: () => p('M60 28 Q59 18 60 12', 'none', '#3a8a45', 3) + p('M60 14 Q46 14 42 2 Q56 0 60 14Z', '#7cc46a', '#3a8a45') + p('M60 14 Q74 12 79 0 Q64 -2 60 14Z', '#9fdc8a', '#3a8a45')
+    };
+    function shadeS(x) { return shade(x, -.22); }
+  })();
+  AV.ear = id => !!EAR[id];
+  const TAIL = {cat: 'M0 0 C22 6 34 -10 28 -30', dog: 'M0 0 C16 -4 22 -16 20 -28', fox: 0, bunny: 1, mouse: 'M0 0 C24 14 40 -4 52 6', dragon: 2, horns: 3, bear: 1, panda: 1, deer: 1, unicorn: 4};
+  function tailSVG(id, h) {
+    const t = TAIL[id], d = shade(h, -.25), p = (q, f, k, w) => `<path d="${q}" fill="${f}" stroke="${k}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    if (t == null) return '';
+    const b = typeof t === 'string' ? p(t, 'none', id === 'mouse' ? '#a86a78' : d, id === 'mouse' ? 6 : 13) + p(t, 'none', id === 'mouse' ? '#f3b3c0' : h, id === 'mouse' ? 3.4 : 9)
+      : t === 0 ? p('M0 0 C30 10 54 -14 42 -52 C26 -44 10 -26 0 -10Z', '#ef8a3c', '#9a4a14', 2.4) + p('M42 -52 C48 -36 44 -24 38 -16 C34 -26 32 -36 42 -52Z', '#fff3e2', '#9a4a14', 1.6)
+      : t === 1 ? `<circle cx="9" cy="-4" r="10" fill="${{bunny: '#fff', panda: '#2b2b30', deer: '#fff3e2'}[id] || h}" stroke="${id === 'bear' ? d : '#a39c96'}" stroke-width="1.8"/>`
+      : t === 2 ? p('M-4 -8 C24 -4 44 12 62 -14 C52 24 22 26 -4 10Z', '#3fa37a', '#1f5c44', 2.4) + p('M62 -14 L74 -30 L76 -10Z', '#e9c46a', '#8a6414', 2)
+      : t === 3 ? p('M0 0 C24 10 34 -10 44 -28', 'none', '#8a1c2c', 5) + p('M44 -42 L54 -24 L36 -24Z', '#c8323f', '#6e1520', 2)
+      : p('M0 -6 C26 -14 40 4 34 34 C24 24 12 18 0 8Z', '#e58ab8', '#9a4a7a', 2.2) + p('M4 0 C22 0 30 10 32 26', 'none', '#9fd0f2', 4);
+    return `<g class="htail" transform="translate(120 178)">${b}</g>`;
+  }
   AV.svg = function (cfg, opt) {
     opt = opt || {};
     const a = AV.norm(cfg || {});
@@ -449,6 +484,7 @@
     if (H.front) g += `<path d="${H.front}" fill="${hc}"${sx(BD[1])}/>`;
     if (H.tie) g += `<circle cx="84" cy="44" r="3" fill="#e65a7f"/>`;
     if (H.ties) g += `<g${sx(BD[1])}>` + H.ties.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.2" fill="#e65a7f"/>`).join('') + '</g>';
+    if (EAR[a.ear]) g += `<g${sx(BD[1])}>${EAR[a.ear](hc, shade(hcSolid, -.3), skin)}</g>`;
     g += acc(a.acc, hc);
     if (a.deco === 'sweatband') g += `<g${sx(BD[1])}>${deco(a.deco, 'top', DO)}</g>`; else g += deco(a.deco, 'top', DO);
     if (!opt.head) g += hold(a.hold, skin);
@@ -998,6 +1034,7 @@
     if (r >= 4) g += `<g class="haura"><circle cx="100" cy="112" r="82" fill="none" stroke="${t}" stroke-width="2.5" stroke-dasharray="26 10 4 10" opacity=".85"/><circle cx="100" cy="112" r="72" fill="none" stroke="${l}" stroke-width="1.6" stroke-dasharray="3 9" opacity=".9"/>${[0, 90, 180, 270].map(k => `<g transform="rotate(${k} 100 112)">${star(100, 30, .8, t)}</g>`).join('')}</g>`;
     const wing = {sword: ['#fff', '#e8c65a'], archer: ['#c9f0c4', '#3f9a5a'], mage: ['#d9c6ff', '#7a4fc0'], sage: ['#d6ecff', '#2f6fb5'], tamer: ['#ffe0b5', '#e0852f'], free: ['#fff', '#9db3c8']}[job] || [l, c];
     if (r >= 4) g += [1, -1].map(k => `<g transform="translate(100 0) scale(${k} 1)"><g class="hwing">${p('M22 128 C44 92 74 70 98 72 C94 86 90 92 84 97 C90 97 92 98 94 100 C88 112 80 116 72 118 C76 119 78 121 79 124 C64 138 42 142 22 138Z', wing[0], st(wing[1], 2.6))}${p('M34 126 C50 106 66 92 84 84 M40 131 C54 120 66 112 78 108', '', st(wing[1], 1.8))}</g></g>`).join('');
+    const hh = col('hc', a.hc, '#2b2523'); g += tailSVG(a.ear, /^#[0-9a-f]{6}$/i.test(hh) ? hh : '#8a6ab8');
     if (r >= 2 || a.pose === 'hero') g += `<g class="hcape">${p('M74 118 C58 150 50 184 46 212 Q60 220 74 212 Q88 222 100 214 Q112 222 126 212 Q140 220 154 212 C150 184 142 150 126 118Z', d, st(shade(d, -.25), 2.6))}${p('M66 142 C58 166 55 188 54 208 M134 142 C142 166 145 188 146 208', '', st(shade(d, .2), 2))}${r >= 3 ? p('M47 206 Q60 214 74 206 Q88 216 100 208 Q112 216 126 206 Q140 214 153 206', '', st(t, 3)) : ''}</g>`;
     if (job === 'archer') g += `<g transform="rotate(24 124 130)">${p('M118 104 H134 V152 H118Z', '#8a5a2c', st('#5a3418', 2.4))}${[121, 126, 131].map(x => p(`M${x} 104 V90`, '', st('#e8dcc0', 2)) + p(`M${x - 3} 94 L${x} 86 L${x + 3} 94Z`, '#e2604f')).join('')}</g>`;
     // 腳
@@ -1095,6 +1132,7 @@
     const c = Object.assign({}, cfg, {[key]: itemId});
     if (key === 'pacc') { const pt = (cfg && cfg.pet && cfg.pet !== 'none') ? cfg.pet : 'cat';
       return `<svg viewBox="${X2.pacc[itemId] ? '-20 -28 140 146' : '0 -6 100 112'}" width="${size}" height="${size}">${itemId === 'none' ? pet(pt) : pacc(itemId, 'back') + pet(pt) + pacc(itemId, 'front')}</svg>`; }
+    if (key === 'say') { const it = AV.map.say[itemId]; return `<span class="sayth" lang="en">${it ? it.name : ''}</span>`; }
     if (key === 'scene') return AV.scene(itemId, size);
     if (key === 'lay') return `<svg viewBox="0 0 100 100" width="${size}" height="${size}">${AV.lays[itemId] || ''}</svg>`;
     if (key === 'pose' || key === 'job') return `<span class="hth" style="width:${size}px;height:${size}px">${AV.hero(c, {size, mini: 1, rank: key === 'job' ? 2 : 1})}</span>`;

@@ -8,8 +8,11 @@ const cat = k => J.cats.find(c => c.key === k).items, need = JSON.parse(num(gs, 
 AV.items = J; J.cats.forEach(c => { AV.map[c.key] = {}; c.items.forEach(i => { AV.map[c.key][i.id] = i; }); });
 // 0) 程式要讀得進去：少一個引號，整個網頁就打不開（2026-12-25 差點推上去）
 [...web.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).concat(gs).forEach((t, i, L) => { try { new vm.Script(t); } catch (e) { say(0, `${i === L.length - 1 ? 'Code.gs' : 'index.html 的程式'}有語法錯誤：${e.message}`); } });
+// 同一個 id 用兩次：後面那個會一直沒反應（2026-12-25 廣場和押自己的卡片撞名）
+{ const n = {}; for (const m of web.replace(/<script>[\s\S]*?<\/script>/g, '').matchAll(/ id="([\w-]+)"/g)) n[m[1]] = (n[m[1]] || 0) + 1; Object.keys(n).forEach(k => say(n[k] === 1, `index.html 有 ${n[k]} 個 id="${k}"`)); }
 // 角色：每種職業、每一階都畫得出來，網頁也有設定
 for (const i of cat('job')) { say(AV.jobc[i.id], `職業 ${i.name} 沒有配色（JOBC）`); say(new RegExp('\\n  ' + i.id + ': \\{st:').test(web), `職業 ${i.name} 在 index.html 的 HJOB 沒有設定`); for (const r of [1, 4]) say(!/undefined|NaN/.test(AV.hero({job: i.id}, {rank: r})), `職業 ${i.name} 第 ${r} 階的圖有 undefined`); }
+for (const i of cat('ear')) say(i.id === 'none' || AV.ear(i.id), `耳朵 ${i.name} 沒有圖（EAR）`);
 for (const i of cat('scene')) say(AV.scenes.includes(i.id), `場景 ${i.name} 沒有圖（SCN）`);
 for (const i of cat('lay')) say(AV.lays[i.id] && (i.id === 'page' || web.includes('.l-' + i.id)), `版面 ${i.name} 沒有小圖示或樣式`);
 for (const i of cat('pose')) say(i.id === 'stand' || web.includes('.po-' + i.id), `動作 ${i.name} 沒有動畫樣式`);

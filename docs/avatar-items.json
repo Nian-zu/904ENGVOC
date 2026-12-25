@@ -337,6 +337,112 @@
    ]
   },
   {
+   "key": "ear",
+   "name": "耳朵和角",
+   "items": [
+    {
+     "id": "none",
+     "name": "人類耳朵",
+     "lv": 1
+    },
+    {
+     "id": "cat",
+     "name": "貓耳",
+     "lv": 1
+    },
+    {
+     "id": "dog",
+     "name": "狗耳",
+     "lv": 1
+    },
+    {
+     "id": "bunny",
+     "name": "兔耳",
+     "lv": 1
+    },
+    {
+     "id": "bear",
+     "name": "熊耳",
+     "lv": 1
+    },
+    {
+     "id": "elf",
+     "name": "精靈耳",
+     "lv": 3
+    },
+    {
+     "id": "panda",
+     "name": "貓熊耳",
+     "en": "panda ears",
+     "s": 100,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "mouse",
+     "name": "老鼠耳",
+     "en": "mouse ears",
+     "s": 100,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "sprout",
+     "name": "頭上長小苗",
+     "en": "sprout",
+     "s": 120,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "fox",
+     "name": "狐狸耳",
+     "en": "fox ears",
+     "s": 200,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "deer",
+     "name": "鹿角",
+     "en": "antlers",
+     "s": 250,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "horns",
+     "name": "小惡魔角",
+     "en": "little horns",
+     "s": 300,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "robot",
+     "name": "機器人天線",
+     "en": "robot antenna",
+     "s": 350,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "angel",
+     "name": "天使光環",
+     "en": "angel halo",
+     "s": 400,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "unicorn",
+     "name": "獨角獸",
+     "en": "unicorn horn",
+     "s": 450,
+     "n": "2026-12-25"
+    },
+    {
+     "id": "dragon",
+     "name": "龍角",
+     "en": "dragon horns",
+     "s": 500,
+     "n": "2026-12-25"
+    }
+   ]
+  },
+  {
    "key": "face",
    "name": "臉型",
    "items": [
@@ -2518,6 +2624,113 @@
      "how": "試煉之塔爬到第 30 層"
     }
    ]
+  },
+  {
+   "key": "say",
+   "name": "招呼語",
+   "h": 1,
+   "items": [
+    {
+     "id": "hi",
+     "name": "Hi, everyone!",
+     "lv": 1,
+     "zh": "大家好！"
+    },
+    {
+     "id": "go",
+     "name": "Let's go!",
+     "lv": 1,
+     "zh": "出發吧！"
+    },
+    {
+     "id": "hello",
+     "name": "Um… hello.",
+     "lv": 1,
+     "zh": "嗯……你好。"
+    },
+    {
+     "id": "try",
+     "name": "Keep trying!",
+     "lv": 1,
+     "zh": "繼續努力！"
+    },
+    {
+     "id": "luck",
+     "name": "Good luck today!",
+     "lv": 1,
+     "zh": "今天加油！"
+    },
+    {
+     "id": "boss",
+     "name": "Ready for the boss?",
+     "lv": 5,
+     "zh": "準備好打魔王了嗎？"
+    },
+    {
+     "id": "more",
+     "name": "One more question!",
+     "lv": 8,
+     "zh": "再來一題！"
+    },
+    {
+     "id": "catch",
+     "name": "Can you catch me?",
+     "lv": 12,
+     "zh": "你追得上我嗎？"
+    },
+    {
+     "id": "perfect",
+     "name": "Practice makes perfect.",
+     "lv": 16,
+     "zh": "熟能生巧。"
+    },
+    {
+     "id": "never",
+     "name": "I never give up.",
+     "lv": 20,
+     "zh": "我從不放棄。"
+    },
+    {
+     "id": "snack",
+     "name": "I need some snacks.",
+     "en": "I need some snacks.",
+     "s": 100,
+     "n": "2026-12-25",
+     "zh": "我需要一點零食。"
+    },
+    {
+     "id": "friday",
+     "name": "Is it Friday yet?",
+     "en": "Is it Friday yet?",
+     "s": 100,
+     "n": "2026-12-25",
+     "zh": "星期五到了沒？"
+    },
+    {
+     "id": "sleepy",
+     "name": "Five more minutes…",
+     "en": "Five more minutes…",
+     "s": 100,
+     "n": "2026-12-25",
+     "zh": "再五分鐘就好……"
+    },
+    {
+     "id": "pet",
+     "name": "Look at my cute pet!",
+     "en": "Look at my cute pet!",
+     "s": 150,
+     "n": "2026-12-25",
+     "zh": "看看我可愛的寵物！"
+    },
+    {
+     "id": "top",
+     "name": "See you at the top!",
+     "en": "See you at the top!",
+     "s": 200,
+     "n": "2026-12-25",
+     "zh": "塔頂見！"
+    }
+   ]
   }
  ],
  "default": {
@@ -2542,7 +2755,9 @@
   "job": "free",
   "scene": "meadow",
   "lay": "page",
-  "pose": "stand"
+  "pose": "stand",
+  "ear": "none",
+  "say": "hi"
  },
  "treasures": [
   {

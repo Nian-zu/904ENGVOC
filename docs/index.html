@@ -715,11 +715,25 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .l-web{background:#1d1528}.l-web .hs{opacity:.4}.l-web .hr{left:50%;right:auto;top:20px;width:min(100%,400px);transform:translateX(-50%);background:none;z-index:0}.l-web .radar .rg{stroke:rgba(255,255,255,.6)}.l-web .hh{left:0;width:100%;bottom:62px;z-index:1}.l-web .hh .hero{height:235px}.l-web .hn{z-index:2;top:auto;bottom:12px;left:14px}.l-web .hn b{font-size:1.35rem}.l-web .hk{z-index:2;bottom:10px;right:10px;width:auto}
 /* 攻塔紀錄 */
 .l-tower .hs{right:0}.l-tower::before{content:"";position:absolute;right:0;top:0;bottom:0;width:46%;background:repeating-linear-gradient(0deg,#8a7452 0 3px,transparent 3px 46px),repeating-linear-gradient(90deg,transparent 0 58px,#a8967a 58px 61px),#cbb89a;border-left:6px solid #8a7452}.l-tower .hh{left:12%;bottom:80px;width:56%}.l-tower .hr{background:rgba(40,28,14,.82);top:16px;width:42%}.l-tower .hk{background:rgba(40,28,14,.86);width:42%;right:7px}
-#heroBody>*,#heroPane>*{min-width:0;max-width:100%}.htabs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:12px 0 10px}.htabs button{font:inherit;font-weight:700;border:0;border-bottom:3px solid var(--line);background:none;color:var(--muted);padding:9px 2px;cursor:pointer;min-height:44px}.htabs button[aria-selected="true"]{color:var(--ink);border-color:#c98a12}
+#heroBody>*,#heroPane>*{min-width:0;max-width:100%}.htabs{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:12px 0 10px}.htabs button{font:inherit;font-weight:700;border:0;border-bottom:3px solid var(--line);background:none;color:var(--muted);padding:9px 2px;cursor:pointer;min-height:44px}.htabs button[aria-selected="true"]{color:var(--ink);border-color:#c98a12}
 .hstl{display:grid;gap:10px;margin-bottom:10px}.hstl>div{grid-template-columns:5.4em minmax(0,1fr) 2em}.hstl small{grid-column:2/-1;color:var(--muted);font-size:.85rem;margin-top:-6px}
 .hjobs{display:grid;grid-auto-flow:column;grid-auto-columns:168px;gap:10px;margin-bottom:6px}.hjobs button,.hpick button{font:inherit;color:inherit;border:2px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;padding:8px;display:grid;justify-items:center;align-content:start;gap:3px;text-align:center;line-height:1.4}.hjobs .pic{width:100%;display:grid;place-items:center;border-radius:10px;padding:6px 0;background:linear-gradient(180deg,color-mix(in srgb,var(--jc) 20%,var(--card)),color-mix(in srgb,var(--jc) 45%,var(--card)))}.hjobs small,.hpick small{font-size:.82rem;color:var(--muted)}.hjobs .nx{color:var(--ink);font-weight:700}.hjobs .rst{color:#c98a12;margin-left:4px}.hjobs .rst i{color:var(--line)}
 .hpick,.hjobs{overflow-x:auto;padding:3px 3px 8px;scroll-snap-type:x proximity}.hpick{display:grid;grid-auto-flow:column;grid-auto-columns:112px;gap:8px;margin-bottom:6px}.hpick button,.hjobs button{scroll-snap-align:start}.hpick svg.scn{border-radius:10px}.hpick .lock>:first-child{opacity:.62}.hjobs button[aria-pressed="true"],.hpick button[aria-pressed="true"]{border-color:#c98a12;box-shadow:0 0 0 2px #f2c94c}
 .hsave{position:sticky;z-index:2;bottom:-14px;background:var(--card);border-top:1px solid var(--line);padding:10px 0;display:flex;gap:10px;align-items:center;justify-content:space-between}.hsave .primary{white-space:nowrap}
+/* ===== 廣場 ===== */
+.pzcard{border-color:#62ad54}.plstrip{position:relative;display:block;width:100%;height:132px;border:0;border-radius:14px;overflow:hidden;padding:0;cursor:pointer;font:inherit}.plstrip:focus-visible,.plp:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}.plstrip>.scn{position:absolute;inset:0;width:100%;height:100%}.pzrow{position:absolute;inset:auto 0 4px;display:flex;justify-content:space-evenly;overflow:hidden;flex-wrap:wrap;height:116px}.pzrow>span{display:grid;justify-items:center;width:64px;height:116px;align-content:end}.pzrow small{background:rgba(12,18,28,.72);color:#fff;border-radius:99px;padding:0 9px;font-size:.82rem;white-space:nowrap;z-index:1}
+.plbox{width:min(980px,100%)!important;max-width:980px!important}.plcls{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}.plcls button{font:inherit;font-weight:700;border:2px solid var(--line);border-radius:99px;background:none;color:inherit;padding:5px 16px;min-height:40px;cursor:pointer}.plcls button[aria-pressed="true"]{background:#62ad54;border-color:#62ad54;color:#10240c}
+.plfield{overflow-x:auto;border-radius:16px;margin-bottom:8px}.plin{position:relative;overflow:hidden;border-radius:16px;background:radial-gradient(circle,#fff 0 3px,transparent 3.5px) 20px 130px/170px 134px,radial-gradient(circle,#ffd166 0 3px,transparent 3.5px) 110px 190px/210px 134px,radial-gradient(ellipse 130px 40px at 50% 100%,#7cc46a 98%,transparent) 0 62px/240px 40px repeat-x,linear-gradient(#7cc8f2,#d9f2ff 100px,#7cc46a 100px,#5aa64c)}
+.plin.eve{background:radial-gradient(circle,#ffe9a0 0 2px,transparent 2.5px) 20px 130px/170px 134px,radial-gradient(circle,#fff6c4 0 1.5px,transparent 2px) 30px 14px/140px 400px,radial-gradient(ellipse 130px 40px at 50% 100%,#3f6b52 98%,transparent) 0 62px/240px 40px repeat-x,linear-gradient(#3a3a7a,#e58a6a 100px,#3f6b52 100px,#2c4f3c)}
+.plp{position:absolute;width:104px;border:0;background:none;padding:0;cursor:pointer;font:inherit;display:grid;justify-items:center;color:#fff}.plp .wk{display:block}.plp>b{background:rgba(12,18,28,.76);border-radius:99px;padding:1px 10px;font-size:.88rem;white-space:nowrap;margin-top:-6px;position:relative;z-index:1}.plp>b i{font-style:normal}.plp.me>b{background:#c98a12;color:#1c1400}.bub{position:absolute;bottom:calc(100% - 14px);background:#fff;color:#1c2321;border-radius:12px;padding:3px 9px;font-size:.8rem;line-height:1.3;font-weight:700;white-space:nowrap;z-index:2;box-shadow:0 1px 4px rgba(0,0,0,.3)}.bub::after{content:"";position:absolute;left:50%;top:100%;border:5px solid transparent;border-top-color:#fff}
+.plgot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}.plgot b{flex:1 1 100%}.plgot button{font:inherit;border:1px solid var(--line);border-radius:99px;background:var(--card);color:inherit;padding:4px 12px;min-height:38px;cursor:pointer}
+.hibox{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:10px}.hibox>span{flex:1 1 100%;text-align:center}.hibox button{font-size:1.6rem;line-height:1;width:54px;height:50px;border:2px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer}.hisay{text-align:center;margin-top:8px}.hisay span{font-weight:700;color:var(--ink)}
+.hcard .hsay{left:14px;top:66px;max-width:44%;background:#fff;color:#1c2321;border-radius:12px;padding:4px 10px;font-size:.88rem;font-weight:700;line-height:1.3;z-index:2}.l-card .hsay{top:22px;left:22px}.l-poster .hsay{left:auto;right:12px;top:12px}.l-battle .hsay{top:14px;max-width:38%}.l-book .hsay{left:30px;top:34px;max-width:38%}.l-web .hsay{top:auto;bottom:290px}.l-tower .hsay{top:66px}
+.sayth{display:grid;place-items:center;min-height:62px;background:#fff;color:#1c2321;border-radius:12px;padding:6px 8px;font-weight:700;font-size:.92rem;line-height:1.3;box-shadow:inset 0 0 0 1px #d9dee0}
+#heroModal{z-index:82}#chest{z-index:90}.pdh{border:0;background:none;padding:0;cursor:pointer}.pdh:focus-visible{outline:3px solid var(--chalk)}
+/* 一次很多人：只留整個人的動作，裡面的小動畫停掉，手機才不會卡 */
+.plin .hero *,.pzrow .hero *,.podium .hero *{animation:none!important}
+@media (prefers-reduced-motion:no-preference){.plp .wk{animation:plw 11s ease-in-out infinite;animation-delay:var(--d)}@keyframes plw{0%,20%,to{translate:0 0}35%,55%{translate:13px 0}75%,90%{translate:-9px 0}}.pzrow .hero,.plin .hero.po-stand{animation:hft2 3s ease-in-out infinite}@keyframes hft2{50%{transform:translateY(-1.5%)}}.hero .htail{animation:none}}
 /* 戰鬥畫面裡的角色和技能 */
 .arena .ahero{position:absolute;right:8px;top:42px;height:70px;width:52px;pointer-events:none;display:grid;place-items:end center}.arena .ahero .hero{height:70px}.arena.hasme .say{padding-right:58px;min-height:44px}.arena.slim .ahero,.arena.vs .ahero{display:none}
 #arSkBox:empty{display:none}#arSkBox{grid-column:1/-1;padding-left:6px}.askill{font:inherit;font-weight:700;border:2px solid #fff;border-radius:99px;background:var(--jc);color:#fff;padding:5px 14px;min-height:40px;cursor:pointer}.askill:disabled{opacity:.62;border-color:rgba(255,255,255,.4);cursor:default}
@@ -804,6 +818,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <div class="tb-text"><b>📌 補做任務</b><span id="oweRule"></span></div>
     <div id="oweList" class="owelist"></div>
   </div>
+  <div class="chcard pzcard hidden" id="pzCard"></div>
   <div class="chcard mncard hidden" id="mnCard"></div>
   <div class="chcard twcard hidden" id="twCard"></div>
   <div class="chcard tmcard hidden" id="tmCard" aria-live="polite"></div>
@@ -934,6 +949,12 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   <div class="avbox bsbox">
     <div class="avtop"><div><b id="heroTitle">我的角色</b><div class="hint" id="heroSub"></div></div><button type="button" class="avx" id="heroClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
     <div class="gfbody" id="heroBody"></div>
+  </div>
+</div>
+<div class="avmodal hidden" id="plazaModal" role="dialog" aria-modal="true" aria-label="廣場">
+  <div class="avbox bsbox plbox">
+    <div class="avtop"><div><b>🏞️ 廣場</b><div class="hint" id="plSub"></div></div><button type="button" class="avx" id="plClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="gfbody" id="plBody"></div>
   </div>
 </div>
 <div class="avmodal hidden" id="miniModal" role="dialog" aria-modal="true" aria-label="每日一關">
@@ -1089,7 +1110,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=e5c28c11"></script>
+<script src="avatar.js?v=af3fde79"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2092,7 +2113,7 @@ function drawChallenge(before){
 // 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
 const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
 const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
-function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
+function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
 document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
 ['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
 async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
@@ -3037,7 +3058,7 @@ const owned = (it, key) => it.pl != null ? !!(AVSEL && AVSEL.pet && AVSEL.pet !=
 const shopList = () => AV.items ? AV.items.cats.filter(c => !c.h || heroOn()).flatMap(c => c.items.filter(it => it.s != null).map(it => Object.assign({cat: c.key}, it))) : [];
 let SHOP_SURE = '', SHOP_HOW = false;
 // 商店和送禮共用的篩選列。新商品在 avatar-items.json 寫 n: '上架日期'，三週內會有 NEW 標籤；不用改這裡
-const SHOPCAT = {hold: '🤲 手持', acc: '🎩 配件', deco: '✨ 小物', top: '👕 衣服', bg: '🖼️ 背景', pet: '🐾 寵物', scene: '🏞️ 角色頁', lay: '🏞️ 角色頁', pose: '🏞️ 角色頁', hair: '💇 頭髮', hc: '💇 頭髮'}, SHF = {shop: 'all', gift: 'all'};
+const SHOPCAT = {hold: '🤲 手持', acc: '🎩 配件', deco: '✨ 小物', top: '👕 衣服', bg: '🖼️ 背景', pet: '🐾 寵物', scene: '🏞️ 角色頁', lay: '🏞️ 角色頁', pose: '🏞️ 角色頁', say: '🏞️ 角色頁', ear: '🎩 配件', hair: '💇 頭髮', hc: '💇 頭髮'}, SHF = {shop: 'all', gift: 'all'};
 const isNewIt = it => !!it.n && Date.now() - Date.parse(it.n + 'T00:00:00+08:00') < 21 * 864e5;
 const shopHit = (it, f) => f === 'all' || (f === 'new' ? isNewIt(it) : f === 'cheap' ? it.s <= 100 : (SHOPCAT[it.cat] || '其他') === f);
 function shopBar(L, w){
@@ -4106,7 +4127,7 @@ function heroRadar(st){
 function heroCard(p){
   const j = jobOf(p.a), J = HJOB[j], r = rankOf(j, p.st), a = AV.norm(p.a), it = (p.show || []).slice(0, 3).map(id => { const b = badgeData && (badgeData.defs || []).find(x => x.id === id); return b ? `<span title="${esc(b.name)}">${b.icon}</span>` : ''; }).join('');
   return `<div class="hcard l-${a.lay} j-${j}" style="--jc:${AV.jobc[j][0]};--jd:${AV.jobc[j][1]};--jt:${AV.jobc[j][3]}"><div class="hs">${AV.scene(a.scene)}</div><button type="button" class="hh" aria-label="點一下，看${esc(J.sk)}">${heroPic(p)}</button>` +
-    `<div class="hn"><b>${esc(p.name)}</b><span>Lv.${p.lv}${p.title ? '・' + esc(p.title) : ''}</span></div><div class="hk"><b>${J.ic} ${J.rk[r - 1]}</b><span class="rst" aria-label="第 ${r} 階">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span>${it ? `<span class="hbd">${it}</span>` : ''}</div>` +
+    `<div class="hsay" lang="en">${esc(AV.map.say ? AV.map.say[a.say].name : '')}</div><div class="hn"><b>${esc(p.name)}</b><span>Lv.${p.lv}${p.title ? '・' + esc(p.title) : ''}</span></div><div class="hk"><b>${J.ic} ${J.rk[r - 1]}</b><span class="rst" aria-label="第 ${r} 階">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span>${it ? `<span class="hbd">${it}</span>` : ''}</div>` +
     `<div class="hr">${heroRadar(p.st)}</div><div class="hbars">${p.st.map((v, i) => `<span><b>${HST[i][0]}</b><i><em style="width:${v}%"></em></i><u>${v}</u></span>`).join('')}</div></div>`;
 }
 const heroMe = a => ({a: a || ME.a, st: ME.st, lv: ME.lv, title: ME.title, name: $('meName').textContent, petLv: a && a.pet ? petLvOf(a.pet) : ME.petLv, petXp: ME.petXp, show: ME.show});
@@ -4123,7 +4144,7 @@ function drawHero(){
     el.style.setProperty('--jc', AV.jobc[j][0]);
   }
   el.classList.remove('hidden');
-  setTimeout(heroNotice, 1900);
+  setTimeout(heroNotice, 1900); loadPlaza();
 }
 function heroNotice(){   // 開張通知一次；升階的時候恭喜一次
   if (!PIN_OK || !heroOn()) return;
@@ -4144,20 +4165,21 @@ function openHeroOf(seat){   // 從排行榜點別人的頭像
   if (ME && +seat === +ME.seat) { openHero(); return; }
   const m = boardData && boardData.av && boardData.av[seat]; if (!m || !m.st || !AV.hero) return;
   const row = Object.values(boardData.boards || {}).flat().find(x => x.seat === +seat);
-  HR = {who: Object.assign({}, m, {name: TEACHERS[seat] || (row && (row.given ?? givenName(row.name))) || seatNo(seat) + ' 號', title: AV.title(m.lv)})};
+  HR = {who: Object.assign({}, m, {seat: +seat, name: TEACHERS[seat] || (row && (row.given ?? givenName(row.name))) || seatNo(seat) + ' 號', title: AV.title(m.lv)})};
   $('heroModal').classList.remove('hidden'); drawHeroPage();
 }
 $('heroClose').onclick = () => { $('heroModal').classList.add('hidden'); HR = null; };
 function drawHeroPage(){
   const w = HR.who, p = w || heroMe(HR.a), box = $('heroBody');
   $('heroTitle').textContent = w ? w.name + ' 的角色' : '我的角色'; $('heroSub').textContent = w ? HJOB[jobOf(w.a)].say : '練什麼就長什麼，每個人都不一樣';
-  const tabs = [['st', '能力'], ['job', '職業'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作']];
+  const tabs = [['st', '能力'], ['job', '職業'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作'], ['say', '招呼']];
   box.innerHTML = heroCard(p) + (w ? '' : `<div class="htabs" role="tablist">${tabs.map(([k, t]) => `<button type="button" role="tab" data-t="${k}" aria-selected="${HR.tab === k}">${t}</button>`).join('')}</div><div id="heroPane"></div>`);
   box.querySelector('.hh').onclick = e => { heroAct(e.currentTarget, 'atk'); SND.ok(0); };
-  if (w) return;
+  if (w) { box.insertAdjacentHTML('beforeend', `<div class="hisay hint"><span lang="en">“${esc(AV.map.say[AV.norm(w.a).say].name)}”</span> ${esc(AV.map.say[AV.norm(w.a).say].zh || '')}</div><div id="hiBox"></div>`); drawHi(); return; }
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { HR.tab = b.dataset.t; box.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-selected', x === b)); drawHeroPane(); });
   drawHeroPane();
 }
+const HCAT = ['job', 'scene', 'lay', 'pose', 'say'], lockWhy = it => it.how || 'Lv.' + it.lv + ' 解鎖';
 const heroCat = k => AV.items.cats.find(c => c.key === k).items;
 function drawHeroPane(msg){
   const el = $('heroPane'), t = HR.tab, st = ME.st;
@@ -4168,11 +4190,11 @@ function drawHeroPane(msg){
   }
   const cur = HR.a[t], own = it => owned(it, t), items = heroCat(t);
   if (t === 'job') el.innerHTML = `<div class="hjobs">${items.map(it => { const J = HJOB[it.id], r = rankOf(it.id, st), v = jobVal(it.id, st), nx = HERO_NEED[r], ok = jobOpen(it.id, st); return `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" style="--jc:${AV.jobc[it.id][0]}"><span class="pic">${AV.hero(Object.assign({}, HR.a, {job: it.id, pose: 'stand'}), {size: 112, mini: 1, rank: r})}</span><b>${J.ic} ${it.name}</b><span>${J.rk[r - 1]}<span class="rst">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span></span><small>${J.st < 0 ? '' : it.id === 'dragoon' ? `技能「${J.sk}」（連對 ${DRG_RUN[r - 1]} 題）：` : `技能「${J.sk}」×${SK_N[r - 1]}：`}${J.say}</small><small class="nx">${ok ? `${jobStat(it.id)} ${v}` : `🔒 ${J.st.map(i => `${HST[i][0]} ${st[i]}/${JOB_OPEN}`).join('、')}`}${!ok ? '' : nx ? `，到 ${nx} 升「${J.rk[r]}」` : '・最高階'}</small></button>`; }).join('')}</div><div class="hint">隨時可以換職業，不用代幣，每個職業的階級分開算。後面 5 個是進階職業，兩種能力都到 ${JOB_OPEN} 才能轉。技能在打 BOSS 和試煉之塔的時候用（三人團、聖獸出擊不能用）。</div>`;
-  else el.innerHTML = `<div class="hpick">${items.map(it => `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" class="${own(it) ? '' : 'lock'}">${AV.thumb(HR.a, t, it.id, 84)}<b>${esc(it.name)}</b><small>${own(it) ? '✓ 有了' : it.s ? it.s + ' 🪙' : '🔒 ' + esc(it.how)}</small></button>`).join('')}</div>`;
-  const bad = ['job', 'scene', 'lay', 'pose'].map(k => [k, AV.map[k][HR.a[k]]]).filter(([k, it]) => !owned(it, k)), same = ['job', 'scene', 'lay', 'pose'].every(k => HR.a[k] === AV.norm(ME.a)[k]);
+  else el.innerHTML = `<div class="hpick">${items.map(it => `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" class="${own(it) ? '' : 'lock'}">${AV.thumb(HR.a, t, it.id, 84)}<b>${t === 'say' ? '' : esc(it.name)}</b><small>${own(it) ? '✓ 有了' : it.s ? it.s + ' 🪙' : '🔒 ' + esc(lockWhy(it))}</small>${it.zh ? `<small>${esc(it.zh)}</small>` : ''}</button>`).join('')}</div>`;
+  const bad = HCAT.map(k => [k, AV.map[k][HR.a[k]]]).filter(([k, it]) => !owned(it, k)), same = HCAT.every(k => HR.a[k] === AV.norm(ME.a)[k]);
   const shut = !jobOpen(HR.a.job, st);
   const buy = bad.find(([, it]) => it.s), stuck = bad.find(([, it]) => !it.s);
-  el.insertAdjacentHTML('beforeend', `<div class="hsave"><span role="status">${msg || (shut ? `「${AV.map.job[HR.a.job].name}」要${HJOB[HR.a.job].st.map(i => HST[i][0]).join('和')}都到 ${JOB_OPEN}` : stuck ? `「${esc(stuck[1].name)}」要${esc(stuck[1].how)}` : buy ? `「${esc(buy[1].name)}」${buy[1].s} 枚，你有 ${ME.coin} 枚` : same ? '點一個就能先看樣子' : '還沒存')}</span>${stuck || shut ? '' : buy ? `<button type="button" class="primary" id="heroBuy"${ME.coin < buy[1].s ? ' disabled' : ''}>買下來</button>` : `<button type="button" class="primary" id="heroSave"${same ? ' disabled' : ''}>就用這個</button>`}</div>`);
+  el.insertAdjacentHTML('beforeend', `<div class="hsave"><span role="status">${msg || (shut ? `「${AV.map.job[HR.a.job].name}」要${HJOB[HR.a.job].st.map(i => HST[i][0]).join('和')}都到 ${JOB_OPEN}` : stuck ? `「${esc(stuck[1].name)}」要${esc(lockWhy(stuck[1]))}` : buy ? `「${esc(buy[1].name)}」${buy[1].s} 枚，你有 ${ME.coin} 枚` : same ? '點一個就能先看樣子' : '還沒存')}</span>${stuck || shut ? '' : buy ? `<button type="button" class="primary" id="heroBuy"${ME.coin < buy[1].s ? ' disabled' : ''}>買下來</button>` : `<button type="button" class="primary" id="heroSave"${same ? ' disabled' : ''}>就用這個</button>`}</div>`);
   el.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { HR.a[t] = b.dataset.i; const top = el.closest('.gfbody').scrollTop, x0 = b.parentNode.scrollLeft; $('heroBody').querySelector('.hcard').outerHTML = heroCard(heroMe(HR.a)); $('heroBody').querySelector('.hh').onclick = e => heroAct(e.currentTarget, 'atk'); drawHeroPane(); el.closest('.gfbody').scrollTop = top; el.firstElementChild.scrollLeft = x0; if (t === 'job') heroAct($('heroBody').querySelector('.hh'), 'atk'); });
   if ($('heroBuy')) $('heroBuy').onclick = async e => {
     const b = e.currentTarget; if (!b.dataset.ok) { b.dataset.ok = 1; b.textContent = `確定花 ${buy[1].s} 枚？`; return; }
@@ -4183,6 +4205,53 @@ function drawHeroPane(msg){
     e.currentTarget.disabled = true; const h = HR, j = await postJ({type: 'avatar', avatar: HR.a}); if (HR !== h) return;
     if (j.ok) { ME.a = j.a; HR.a = AV.norm(j.a); drawMe(); heroAct($('heroBody').querySelector('.hh'), 'atk'); } if (HR.tab !== 'st') drawHeroPane(j.ok ? '✓ 換好了，同學在排行榜點你的頭像就看得到' : '⚠️ ' + esc(j.error || '沒有存成功'));
   };
+}
+
+// ===================== 廣場：看到彼此 =====================
+// 最近兩週有練習的人都站在這裡（伺服器 action=plaza）。點一個人看他的角色、跟他打招呼。
+let PLZ = null, PLC = '', PLT = 0;   // PLC：在看哪一班（'' ＝全部）
+const plHero = (p, o) => heroPic(p, Object.assign({label: p.n}, o));
+async function loadPlaza(fresh){
+  const seat = $('seat').value; if (!heroOn() || (!fresh && PLZ && PLZ.seat === seat && Date.now() - PLT < 120000)) { drawPlCard(); return; }
+  PLT = Date.now();
+  try { const j = await fetch(SHEET_URL + '?action=plaza&seat=' + seat + (fresh ? '&fresh=1' : '') + '&_=' + Date.now()).then(r => r.json()); if (seat !== $('seat').value) return; if (j.ok && j.who) { PLZ = Object.assign(j, {seat}); if (PLC === '' && !PLZ.pick) PLC = clsOf(seat); } } catch (e) {}
+  drawPlCard(); if (!$('plazaModal').classList.contains('hidden')) drawPlaza();
+}
+const plNew = () => { if (!PLZ) return []; let t = ''; try { t = localStorage.getItem('hiSeen|' + PLZ.seat) || ''; } catch (e) {} return PLZ.got.filter(g => !t || g.d + g.s > t); };
+function drawPlCard(){
+  const el = $('pzCard'); if (!PLZ || PLZ.seat !== $('seat').value || !heroOn() || PLZ.who.length < 2) { el.classList.add('hidden'); return; }
+  const me = +PLZ.seat, mine = clsOf(me), L = PLZ.who.filter(p => p.s !== me).sort((a, b) => b.on - a.on || (b.c === mine) - (a.c === mine) || b.lv - a.lv), n = PLZ.who.filter(p => p.on).length, nw = plNew();
+  el.innerHTML = `<h3>🏞️ 廣場 <small>${n ? `今天有 ${n} 個人練過了` : '看看同學的角色'}</small></h3><button type="button" class="plstrip" id="pzGo" aria-label="進廣場看同學">${AV.scene('meadow')}<span class="pzrow">${L.slice(0, 7).map(p => `<span>${plHero(p, {size: 92, mini: 1})}<small>${esc(p.n)}</small></span>`).join('')}</span></button>${nw.length ? `<div class="hint">👋 ${nw.slice(0, 3).map(g => esc(g.n) + ' ' + g.e).join('、')}${nw.length > 3 ? `……一共 ${nw.length} 個` : ''} 跟你打招呼！</div>` : ''}`;
+  el.classList.remove('hidden'); $('pzGo').onclick = openPlaza;
+}
+function openPlaza(){ if (!PLZ) return; $('plazaModal').classList.remove('hidden'); drawPlaza(); $('plBody').scrollTop = 0; try { const g = PLZ.got[0]; if (g) localStorage.setItem('hiSeen|' + PLZ.seat, PLZ.got.map(x => x.d + x.s).sort().pop()); } catch (e) {} }
+$('plClose').onclick = () => { $('plazaModal').classList.add('hidden'); $('plBody').innerHTML = ''; drawPlCard(); };
+function drawPlaza(){
+  const me = +PLZ.seat, cs = [...new Set(PLZ.who.map(p => p.c).filter(Boolean))].sort(), had = PLZ.who.some(p => p.s === me);
+  if (PLC && !cs.includes(PLC)) PLC = '';
+  const my = Object.assign({s: me, n: TEACHERS[me] || $('meName').textContent, c: clsOf(me), on: had && PLZ.who.find(p => p.s === me).on}, heroMe()), L = [my, ...PLZ.who.filter(p => p.s !== me && (!PLC || p.c === PLC)).sort((a, b) => b.on - a.on || b.lv - a.lv)];
+  $('plSub').textContent = `最近兩週有練習的 ${PLZ.who.length} 個人，點一下看他的角色`;
+  const rows = Math.max(1, Math.min(3, Math.ceil(L.length / 5))), w = Math.max(100, Math.ceil(L.length / rows) * 100 + 60), hr = new Date().getHours(), sent = new Set(PLZ.sent.map(x => x[0]));
+  const say = p => AV.map.say[AV.norm(p.a).say];
+  $('plBody').innerHTML = `${cs.length > 1 ? `<div class="plcls" role="group" aria-label="看哪一班">${[''].concat(cs).map(c => `<button type="button" data-c="${c}" aria-pressed="${c === PLC}">${c ? c + ' 班' : '全部'}</button>`).join('')}</div>` : ''}<div class="plfield" tabindex="0" aria-label="左右滑動看更多人"><div class="plin${hr >= 17 || hr < 6 ? ' eve' : ''}" style="width:max(100%,${w}px);height:${rows * 134 + 66}px">${L.map((p, i) => { const r = i % rows, x = Math.floor(i / rows) * 100 + 14 + r * 26; return `<button type="button" class="plp${p.s === me ? ' me' : ''}" data-s="${p.s}" style="left:${x}px;top:${52 + r * 134}px;z-index:${r + 1};--d:-${(i * 1.7 % 9).toFixed(1)}s" aria-label="${esc(p.n)}，${HJOB[jobOf(p.a)].rk[rankOf(jobOf(p.a), p.st) - 1]}">${Math.floor(i / rows) % 3 === r || p.s === me ? `<span class="bub" lang="en">${esc(say(p).name)}</span>` : ''}<span class="wk">${plHero(p, {size: 112})}</span><b>${p.on ? '<i title="今天練過了">✨</i>' : ''}${esc(p.n)}${sent.has(p.s) ? ' 👋' : ''}</b></button>`; }).join('')}</div></div>` +
+    `<div class="hint">✨＝今天練過了。說的話和角色都在「我的角色」換。${L.length > 5 ? '往右滑還有人。' : ''}</div>${PLZ.got.length ? `<div class="plgot"><b>最近跟你打招呼的人</b>${PLZ.got.slice(0, 10).map(g => `<button type="button" data-s="${g.s}">${g.e} ${esc(g.n)}</button>`).join('')}</div>` : ''}`;
+  $('plBody').querySelectorAll('[data-c]').forEach(b => b.onclick = () => { PLC = b.dataset.c; PLZ.pick = 1; drawPlaza(); });
+  $('plBody').querySelectorAll('[data-s]').forEach(b => b.onclick = () => plSee(+b.dataset.s));
+}
+function plSee(s){
+  if (s === +PLZ.seat) { openHero('say'); return; }
+  const p = PLZ.who.find(x => x.s === s); if (!p || !p.st) return;
+  HR = {who: Object.assign({}, p, {seat: s, name: p.n, title: AV.title(p.lv)})}; $('heroModal').classList.remove('hidden'); drawHeroPage(); heroAct($('heroBody').querySelector('.hh'), 'win', 1200);
+}
+function drawHi(msg){
+  const el = $('hiBox'), w = HR && HR.who; if (!el || !w || !w.seat || !PLZ || !PIN_OK) return;
+  const done = PLZ.sent.find(x => x[0] === w.seat);
+  el.innerHTML = `<div class="hibox">${done ? `<span>${done[1]} 今天打過招呼了，他下次打開網頁會看到</span>` : `<span>跟他打招呼</span>${PLZ.e.map(e => `<button type="button" data-e="${e}" aria-label="送 ${e}">${e}</button>`).join('')}`}</div>${msg ? `<div class="hint" role="status">${msg}</div>` : ''}`;
+  el.querySelectorAll('[data-e]').forEach(b => b.onclick = async () => {
+    el.querySelectorAll('button').forEach(x => x.disabled = true); const h = HR, j = await postJ({type: 'hi', to: w.seat, e: b.dataset.e});
+    if (j.ok) { PLZ.sent = j.sent; SND.ok(0); if (!$('plazaModal').classList.contains('hidden')) drawPlaza(); }
+    if (HR === h) { drawHi(j.ok ? '' : '⚠️ ' + esc(j.error || '沒有送出')); if (j.ok) heroAct($('heroBody').querySelector('.hh'), 'win', 1200); }
+  });
 }
 
 // ---------- 技能：只在網頁上生效，都是「幫你答題」，不改 BOSS 的規則，所以伺服器重算不受影響
@@ -5301,7 +5370,7 @@ function drawBoard(){
   const AVM = j.av || {}, avOf = seat => (window.AV && AV.items) ? `<span class="nmhero" ${(AVM[seat] || {}).st ? `data-hero="${seat}" role="button" tabindex="0" aria-label="看角色"` : ''}>${flWrap(AV.svg((AVM[seat] || {}).a, {size: 28, petLv: (AVM[seat] || {}).petLv}), (AVM[seat] || {}).fl)}</span>` : '';
   const lvOf = seat => AVM[seat] ? `<span class="lvs">Lv.${AVM[seat].lv}</span>` : '';
   const top3 = list.filter(x => x.rank <= 3).slice(0, 3);
-  const podium = top3.length && window.AV && AV.items ? `<div class="podium">${[top3[1], top3[0], top3[2]].filter(Boolean).map(x => `<div class="pd p${x.rank}"><span class="medal">${['🥇', '🥈', '🥉'][x.rank - 1]}</span>${flWrap(AV.svg((AVM[x.seat] || {}).a, {size: x.rank === 1 ? 86 : 64, petLv: (AVM[x.seat] || {}).petLv}), (AVM[x.seat] || {}).fl, true)}<b>${nm(x)}</b><small>${AVM[x.seat] ? 'Lv.' + AVM[x.seat].lv + '・' : ''}${boardSort === 'right' ? '答對 ' + x.right + (x.answered != null ? '／' + x.answered + ' 題' : ' 題') : boardSort === 'rate' ? pct(x.rate) : '+' + x.up}</small></div>`).join('')}</div>` : '';
+  const podium = top3.length && window.AV && AV.items ? `<div class="podium">${[top3[1], top3[0], top3[2]].filter(Boolean).map(x => `<div class="pd p${x.rank}"><span class="medal">${['🥇', '🥈', '🥉'][x.rank - 1]}</span>${(AVM[x.seat] || {}).st && AV.map.job ? `<button type="button" class="pdh" data-hero="${x.seat}" aria-label="看${esc(nm(x))}的角色">${heroPic(AVM[x.seat], {size: x.rank === 1 ? 128 : 100, mini: 1})}</button>` : flWrap(AV.svg((AVM[x.seat] || {}).a, {size: x.rank === 1 ? 86 : 64, petLv: (AVM[x.seat] || {}).petLv}), (AVM[x.seat] || {}).fl, true)}<b>${nm(x)}</b><small>${AVM[x.seat] ? 'Lv.' + AVM[x.seat].lv + '・' : ''}${boardSort === 'right' ? '答對 ' + x.right + (x.answered != null ? '／' + x.answered + ' 題' : ' 題') : boardSort === 'rate' ? pct(x.rate) : '+' + x.up}</small></div>`).join('')}</div>` : '';
   // 我自己的這段期間成績（沒上榜也看得到）
   const M = j.me && j.me.seat === me ? j.me : null;
   const myBox = M ? `<div class="mybox">${window.AV && AV.items ? flWrap(AV.svg((AVM[me] || {}).a, {size: 40}), (AVM[me] || {}).fl) : ''}<div><b>我${PERIOD_ZH[boardPeriod] ? '（' + PERIOD_ZH[boardPeriod] + (tz ? '・' + tz : '') + '）' : ''}</b><div>作答 <b>${M.answered}</b> 題・答對 <b>${M.right}</b> 題・答對率 ${pct(M.rate)}・交卷 ${M.tests} 次</div><small>${M.rank ? `答對題數排第 ${M.rank} 名（共 ${M.total} 人）` : '這段期間還沒交卷，做一回就能上榜！'}</small></div></div>` : '';

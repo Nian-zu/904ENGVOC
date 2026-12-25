@@ -62,6 +62,7 @@ function doPost(e) {
     if (body.type === 'bossinfo') return out_(bossInfo_(seat, body));
     if (body.type === 'bossmine') return out_(bossMine_(seat));     // 遺忘幽靈：這個人還沒會的字
     if (body.type === 'boss') return out_(bossFight_(seat, body));
+    if (body.type === 'hi') return out_(hi_(seat, body));           // 廣場：打招呼
     if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
     if (body.type === 'mini') return out_(mini_(seat, body));       // 每日一關
     if (body.type === 'team') return out_(team_(seat, body));       // 三人團
@@ -225,6 +226,7 @@ function doGet(e) {
   if (p.action === 'tasks') return out_(tasks_(p.key, p.seat));
   if (p.action === 'profile') return out_(profile_(p.seat, p.fresh === '1'));
   if (p.action === 'daily') return out_(dailyFor_(p.seat, p.fresh === '1'));
+  if (p.action === 'plaza') return out_(plaza_(p.seat, p.fresh === '1'));   // 廣場：大家的角色
   if (p.action === 'names') return out_(names_());
   if (p.action === 'news') return out_(newsC_());   // 光榮榜：不用登入也能看
   if (p.action === 'parent') return out_(parent_(p.key, p.seat));
@@ -2646,6 +2648,50 @@ function bossFight_(seat, b) {
     return { ok: true, win: win, took: took, right: S.right, wrong: S.wrong, hp: S.hp, coin: coin, bonus: bonus, drop: drop, hot: hot, star: star, best: Math.max(star, st.star[B.id] || 0), record: star > (st.star[B.id] || 0),
       first: first, why: why, left: Math.max(0, st.left - (coin ? 1 : 0)), spent: !!(st.spent[B.id] || spent),
       open: BOSS_ZONES.filter(function (z) { return z.need > st.won && z.need <= won; }).map(function (z) { return z.name; }) };
+  } finally { lock.releaseLock(); }
+}
+
+
+// ===================== 廣場：看到彼此的角色，打招呼 =====================
+// 只放最近 14 天有練習的人，所以不會有人被看到「都沒來」；也不寫誰幾天沒來。
+// 打招呼只有固定的幾個圖案，不能打字，也不能選會被拿來笑人的圖案。同一個人一天一次、一天最多 HI_MAX 個人。
+// 收到幾個只有本人看得到，不要拿來排名（那會變成比人緣）。
+const HI = ['👋', '👏', '🔥', '⭐'], HI_MAX = 10, HI_NAME = '打招呼', PLAZA_DAYS = 14;
+function hiSheet_() {
+  const ss = ss_();
+  let sh = ss.getSheetByName(HI_NAME);
+  if (!sh) { sh = ss.insertSheet(HI_NAME); sh.getRange(1, 1, 1, 4).setValues([['時間', '座號', '給誰', '圖案']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+  return sh;
+}
+function hiRows_() {   // 最近 7 天。只讀最後 1,500 列就夠
+  const sh = ss_().getSheetByName(HI_NAME), n = sh ? sh.getLastRow() - 1 : 0; if (n < 1) return [];
+  const k = Math.min(n, 1500), from = shift_(fmt_(new Date(), 'yyyy-MM-dd'), -6);
+  return sh.getRange(n - k + 2, 1, k, 4).getValues().map(function (r) { return { d: r[0] instanceof Date ? fmt_(r[0], 'yyyy-MM-dd') : String(r[0]).slice(0, 10), from: Number(r[1]), to: Number(r[2]), e: String(r[3]) }; }).filter(function (r) { return r.d >= from; });
+}
+function plazaAll_() {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), from = shift_(today, -PLAZA_DAYS + 1), last = {}, ro = roster_(), av = avMap_();
+  readRows_().forEach(function (r) { if (r.d >= from && !(last[r.seat] > r.d)) last[r.seat] = r.d; });
+  return { who: Object.keys(last).filter(function (k) { return ro[k] && av[k] && +k !== TEST_SEAT; }).map(function (k) { return Object.assign({ s: +k, n: givenName(ro[k]), c: classOf_(+k), on: last[k] === today ? 1 : 0 }, av[k]); }), hi: hiRows_() };
+}
+function plazaFor_(seat, D) {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), ro = roster_();
+  return { ok: true, e: HI, max: HI_MAX, who: D.who, sent: D.hi.filter(function (r) { return r.from === seat && r.d === today; }).map(function (r) { return [r.to, r.e]; }),
+    got: D.hi.filter(function (r) { return r.to === seat && ro[r.from]; }).slice(-20).reverse().map(function (r) { return { s: r.from, n: givenName(ro[r.from]), e: r.e, d: r.d }; }) };
+}
+function plaza_(seat, fresh) { return plazaFor_(parseInt(seat, 10), fresh ? plazaAll_() : cachedSoft_('plaza1', 21600, 90, plazaAll_)); }
+function hi_(seat, b) {
+  const to = parseInt(b.to, 10), e = String(b.e || ''), today = fmt_(new Date(), 'yyyy-MM-dd');
+  if (HI.indexOf(e) < 0) return { ok: false, error: '沒有這個圖案' };
+  if (!roster_()[to] || to === seat) return { ok: false, error: '找不到這位同學' };
+  const lock = LockService.getScriptLock();
+  lock.waitLock(15000);
+  try {
+    const mine = hiRows_().filter(function (r) { return r.from === seat && r.d === today; });
+    if (mine.some(function (r) { return r.to === to; })) return { ok: false, error: '今天跟他打過招呼了' };
+    if (mine.length >= HI_MAX) return { ok: false, error: '今天已經跟 ' + HI_MAX + ' 個人打過招呼了，明天再來' };
+    hiSheet_().appendRow([new Date(), seat, to, e]);
+    CacheService.getScriptCache().remove('plaza1');
+    return { ok: true, sent: mine.map(function (r) { return [r.to, r.e]; }).concat([[to, e]]) };
   } finally { lock.releaseLock(); }
 }
 
