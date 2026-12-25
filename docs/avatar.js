@@ -42,6 +42,9 @@
     const flake = c => [0, 60, 120].map(a => P('M0 -8 V8 M-2.6 -6 L0 -3.4 L2.6 -6 M-2.6 6 L0 3.4 L2.6 6', '', S(c, 1.8) + ` transform="rotate(${a})"`)).join('');
     const eye = (x, y, r) => C(x, y, r || 4, '#2b2523') + C(x + 1.3, y - 1.3, 1.3, '#fff'), blush = (a, y) => E(a, y, 5, 3.2, '#f08a8a', 'opacity=".45"') + E(100 - a, y, 5, 3.2, '#f08a8a', 'opacity=".45"');
     const hold = {
+      crystalball: C(28, 88, 20, '#9be4f7', 'opacity=".3"') + P('M14 116 Q28 122 42 116 L38 104 H18Z', '#f7d35c', S('#b98a12', 1.6)) + C(28, 89, 16, '#9be4f7', S('#3a7fa8', 1.8)) + P('M17 86 Q19 77 28 75', '', S('#fff', 3)) + at(32, 92, .8, P(STAR, '#fff')) + at(24, 96, .5, P(STAR, '#fff')),
+      lavashield: P('M8 72 Q28 66 48 72 V94 Q46 110 28 118 Q10 110 8 94Z', '#6d6470', S('#2f2833', 2.2)) + P('M13 77 Q28 72 43 77 V94 Q41 106 28 112 Q15 106 13 94Z', '#938a97') + P('M28 74 L23 86 L32 92 L24 102 L29 111 M23 86 L14 90 M32 92 L42 89', '', S('#ff7a2c', 2.6)),
+      bigpencil: `<g transform="rotate(14 28 90)">${P('M20 72 H36 V112 H20Z', '#ffcf3f', S('#b98a12', 1.4))}${P('M25.500 72 V112 M30.500 72 V112', '', S('#e0a81a', 1.2))}${P('M20 72 L28 56 L36 72Z', '#f7dfb8', S('#b98a12', 1.4))}${P('M25.200 61.600 L28 56 L30.800 61.600Z', '#2b2523')}${R(20, 108, 16, 5, 0, '#c9d2da')}${R(20, 112, 16, 7, 3, '#f28aa8')}</g>`,
       card: `<g transform="rotate(-10 28 92)">${R(12, 80, 32, 24, 2.5, '#fff', S('#e57aa8', 1.6))}${P('M13 82 L28 94 L43 82', '', S('#e57aa8', 1.6))}${at(28, 95, .72, P(HEART, '#e2445f'))}</g>`,
       coffee: P('M27 74 Q24 70 27 66 M33 74 Q30 70 33 66', '', S('#b9aa9a', 1.6)) + P('M19 82 L41 82 L38 116 L22 116Z', '#fff', S('#cbbba8', 1.2)) + P('M20.200 91 L39.800 91 L38.700 105 L21.300 105Z', '#8a5a3a') + R(17, 77, 26, 6, 2.4, '#5a3a24') + at(30, 98, .42, P(HEART, '#fff')),
       ramen: P('M36 84 L48 62 M31 84 L42 60', '', S('#8a5a2c', 2)) + E(30, 90, 18, 6, '#f7e3a8', S('#c8342f', 1.6)) + P('M20 90 Q24 86 28 90 T36 90 T42 89 M19 92 Q24 89 29 92 T40 92', '', S('#e8b64c', 1.5)) + C(25, 88.600, 3.400, '#fff') + C(25, 88.600, 1.700, '#f2a53c') + P('M12 91 Q13 112 23 115 L37 115 Q47 112 48 91 Q30 100 12 91Z', '#d9363e') + P('M18 104 q3 -3 6 0 t6 0 t6 0 t6 0', '', S('#fff', 1.500)),
@@ -61,6 +64,8 @@
       guitar: `<g transform="rotate(-22 30 96)">${P('M30 80 V38', '', S('#6b4423', 4.600))}${R(26, 28, 8, 12, 2, '#4f2d1a')}${P('M30 78 C40 76 43 84 38 90 C48 96 46 116 30 117 C14 116 12 96 22 90 C17 84 20 76 30 78Z', '#e08a3c', S('#8a4f1c', 1.400))}${C(30, 98, 5, '#4f2d1a')}${R(24, 107, 12, 2.600, 1, '#4f2d1a')}${P('M28.500 40 V107 M31.500 40 V107', '', S('#fff3dc', .700))}</g>`
     };
     const acc = {
+      mushcap: P('M28 44 C24 16 42 2 60 2 C78 2 96 16 92 44 Q60 52 28 44Z', '#e2604f', S('#8a2c22', 1.6)) + [[60, 15, 6], [42, 28, 5], [79, 27, 5.500], [62, 36, 3.500]].map(([x, y, r]) => C(x, y, r, '#fff')).join(''),
+      paperhat: P('M28 42 L60 6 L92 42Z', '#fdfaf0', S('#b9ad94', 1.6)) + P('M60 6 V42', '', S('#d8cdb4', 1.4)) + P('M25 36 H95 L90 48 H30Z', '#fff', S('#b9ad94', 1.6)) + P('M36 40 H52 M36 44 H48 M66 41 H84', '', S('#9aa4ae', 1.4)) + `<text x="71" y="33" font-size="12" font-weight="900" text-anchor="middle" fill="#d9363e" font-family="Georgia,serif">A+</text>`,
       santa: P('M33 42 C34 14 60 4 84 16 C96 23 97 36 93 46 C91 39 89 37 87 37 L86 42Z', '#d9363e') + P('M42 30 C48 18 62 14 76 18', '', S('#ef6a6f', 3)) + R(29, 36, 62, 11, 5.500, '#fff', S('#e3e8ea', 1)) + C(93, 49, 6, '#fff', S('#e3e8ea', 1)),
       reindeer: mir(P('M45 29 C42 18 32 18 30 4 M38 19 C32 20 26 16 24 11 M34 13 C38 11 40 6 39 1', '', S('#8a5a34', 4)), 120) + P('M34 42 Q36 25 60 24 Q84 25 86 42', '', S('#d9363e', 3.400)) + mir(P('M36 33 Q24 28 20 37 Q28 43 37 39Z', '#b98352') + P('M33 34 Q27 32 24 36.500 Q29 39 34 37Z', '#f3c4b0'), 120),
       strawhat: E(60, 41, 45, 9.500, '#dfb260') + P('M36 40 C35 14 85 14 84 40 Q60 48 36 40Z', '#f2d08a') + P('M35.600 34 Q60 42 84.400 34 L84 40 Q60 48 36 40Z', '#3b8fd1') + P('M46 22 Q60 26 74 22 M41 29 Q60 34 79 29', '', S('#dfb260', 1.300)),
@@ -74,6 +79,7 @@
       ribbon: P('M34 43 Q36 25 60 24 Q84 25 86 43', '', S('#8a5cc8', 3.400)) + P('M60 20 C48 2 32 4 33 17 C34 30 50 28 60 20Z M60 20 C72 2 88 4 87 17 C86 30 70 28 60 20Z', '#b48ae8', S('#8a5cc8', 1.400)) + P('M56 19 Q46 14 40 15 M64 19 Q74 14 80 15', '', S('#8a5cc8', 1.300)) + R(55, 13, 10, 13, 4, '#8a5cc8')
     };
     const deco = {
+      letters: [[18, 40, 'A', '#e2604f', -12], [102, 38, 'B', '#3b78c4', 12], [105, 70, 'C', '#3a9a55', 8], [14, 70, 'Z', '#c98a12', -8]].map(([x, y, t, c, r]) => at(x, y, 1, R(-8, -8, 16, 16, 3, '#fff', S(c, 1.8)) + `<text x="0" y="5" font-size="13" font-weight="900" text-anchor="middle" fill="${c}" font-family="Georgia,serif">${t}</text>`, r)).join(''),
       rednose: C(60, 62, 5, '#e2333f') + C(58.300, 60.300, 1.500, '#fff', 'opacity=".8"'),
       toast: `<g transform="rotate(8 66 74)">${P('M54 67 Q52 61 59 61 L74 61 Q81 61 79 67 L78 81 Q66 84 55 81Z', '#c98a4a')}${P('M56.500 67.500 Q55 63.500 60 63.500 L73 63.500 Q78 63.500 76.500 67.500 L75.700 79 Q66 81.500 57.300 79Z', '#fbe3b4')}${R(62, 67.500, 8, 7, 1.500, '#ffe27a')}</g>` + P('M53.500 65.500 q-3 3 -.5 6', '', S('#7a3b2e', 1.500)),
       rose: P('M46 73 Q60 68 78 70', '', S('#3a8a4c', 2)) + P('M64 69 l4 -4 l1.500 4Z M56 70.500 l2 4 l2.500 -4.500Z', '#4fae62') + C(82, 69, 5.600, '#d9304a') + P('M79 69 a3 3 0 1 1 3 3 a2 2 0 0 1 -1.500 -3', '', S('#8e1c30', 1.200)),
@@ -96,6 +102,7 @@
     const sky = (a, b, id) => `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="120" height="120" fill="url(#${id})"/>`;
     const tree = (x, y, k, c) => at(x, y, k, P('M0 -30 L11 -10 L6 -10 L15 6 L-15 6 L-6 -10 L-11 -10Z', c || '#3f8f6a') + R(-2.500, 6, 5, 6, 0, '#7a5233'));
     const bg = {
+      notepage: () => R(0, 0, 120, 120, 0, '#fffdf4') + [18, 32, 46, 60, 74, 88, 102].map(y => P(`M0 ${y} H120`, '', S('#bcd6ee', 1.2))).join('') + P('M20 0 V120', '', S('#f08a8a', 1.6)) + `<g font-family="Georgia,serif" font-style="italic" font-weight="700" fill="#5b7fb0"><text x="26" y="30" font-size="13">Hi!</text><text x="90" y="44" font-size="12">abc</text></g>` + at(92, 24, 1.1, P(STAR, '#f2c230')) + at(11, 70, .9, P(STAR, '#f2c230')),
       snowy: () => sky('#a9cdec', '#eaf4fb', 'avsn') + P('M0 84 Q26 62 58 82 Q92 62 120 80 V120 H0Z', '#fff') + tree(14, 80, 1.1) + tree(106, 78, 1.2) + tree(94, 88, .7) + [[14, 22], [32, 10], [48, 30], [86, 14], [106, 34], [6, 48], [112, 58], [70, 6]].map(([x, y]) => C(x, y, 2.1, '#fff')).join(''),
       beach: () => sky('#8fd8f5', '#dff5fb', 'avbe') + C(98, 22, 11, '#ffe27a') + R(0, 62, 120, 26, 0, '#46b3d6') + P('M0 68 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0', '', S('#dff5fb', 2)) + P('M0 86 Q60 78 120 88 V120 H0Z', '#f5dfa8') + P('M16 100 Q20 62 10 40', '', S('#9a6b3a', 5)) + [-70, -30, 20, 60, 110].map(r => at(11, 40, 1, P('M0 0 Q12 -12 26 -2 Q12 -3 0 0Z', '#4fae62'), r)).join(''),
       forest: () => sky('#cfe9c9', '#8cc58a', 'avfo') + [[10, 78, 1.8, '#5a9f68'], [110, 76, 1.9, '#5a9f68'], [32, 66, 1.3, '#79b57e'], [90, 64, 1.3, '#79b57e']].map(([x, y, k, c]) => tree(x, y, k, c)).join('') + P('M0 98 Q60 86 120 98 V120 H0Z', '#4f8f5a') + at(16, 106, .9, R(-3, -2, 6, 8, 2, '#fff3dc') + P('M-10 0 Q0 -16 10 0Z', '#e2445f') + C(-3, -5, 1.5, '#fff') + C(4, -4, 1.3, '#fff')) + [[26, 24], [94, 20], [104, 44]].map(([x, y]) => C(x, y, 1.8, '#fff7c4')).join(''),
@@ -108,6 +115,8 @@
       gaming: () => sky('#1a1433', '#3a1f5c', 'avgm') + R(6, 22, 46, 30, 3, '#0d1024', S('#8a5cff', 1.8)) + R(70, 16, 44, 30, 3, '#0d1024', S('#3fe0d0', 1.8)) + P('M12 44 L20 34 L28 40 L36 28 L46 36', '', S('#3fe0d0', 2)) + `<text x="92" y="38" font-size="19" font-weight="900" text-anchor="middle" fill="#ff5ab8" font-family="Arial,sans-serif">GG</text>` + P('M0 74 H120', '', S('#ff5ab8', 2)) + P('M0 78 H120', '', S('#8a5cff', 1.4)) + [[12, 92, '#3fe0d0'], [104, 92, '#ff5ab8']].map(([x, y, c]) => R(x - 8, y - 12, 16, 34, 3, '#0d1024', S(c, 1.6)) + C(x, y - 3, 4.6, 'none', S(c, 1.8)) + C(x, y + 11, 4.6, 'none', S(c, 1.8))).join('')
     };
     const pet = {
+      inkdrop: P('M50 4 Q58 30 78 50 Q94 68 82 84 Q72 96 50 96 Q28 96 18 84 Q6 68 22 50 Q42 30 50 4Z', '#3b5bb8', S('#1f2f6a', 2.4)) + P('M30 54 Q36 42 42 36', '', S('#9db6f2', 5)) + C(38, 66, 9, '#fff') + C(62, 66, 9, '#fff') + eye(39, 67, 5) + eye(61, 67, 5) + P('M43 80 Q50 87 57 80', '', S('#fff', 2.6)),
+      papercrane: P('M50 56 L2 22 L34 70Z', '#f7a6b8', S('#b9566e', 1.8)) + P('M50 56 L98 22 L66 70Z', '#f28aa8', S('#b9566e', 1.8)) + P('M34 70 L50 40 L66 70 L50 96Z', '#ffd6e0', S('#b9566e', 1.8)) + P('M50 52 V96', '', S('#e08aa0', 1.6)) + P('M42 54 L32 14 L68 14 L58 54Z', '#fff', S('#b9566e', 1.8)) + P('M44 33 L50 42 L56 33Z', '#f2c230', S('#b98a12', 1.4)) + eye(42, 25, 3.4) + eye(58, 25, 3.4) + blush(40, 34),
       bee: E(28, 30, 16, 11, '#dff1fb', S('#a9cfe6', 1.6) + ' transform="rotate(-28 28 30)"') + E(72, 30, 16, 11, '#dff1fb', S('#a9cfe6', 1.6) + ' transform="rotate(28 72 30)"') + P('M40 26 Q34 12 28 12 M60 26 Q66 12 72 12', '', S('#2b2523', 2.6)) + C(28, 12, 3.4, '#2b2523') + C(72, 12, 3.4, '#2b2523') + E(50, 60, 33, 31, '#ffd23f') + P('M22 76 Q50 88 78 76 L73 84 Q50 95 27 84Z', '#3a2a1c') + P('M18 62 Q22 66 26 66 L25 73 Q20 72 17 67Z M82 62 Q78 66 74 66 L75 73 Q80 72 83 67Z', '#3a2a1c') + eye(38, 52, 4.4) + eye(62, 52, 4.4) + P('M43 62 Q50 69 57 62', '', S('#2b2523', 2)) + blush(29, 61),
       hedgehog: P('M50 12 L58 22 L70 15 L73 27 L87 26 L84 39 L96 45 L87 55 L94 68 L82 72 L82 85 L50 92 L18 85 L18 72 L6 68 L13 55 L4 45 L16 39 L13 26 L27 27 L30 15 L42 22Z', '#8a6248') + E(50, 63, 29, 27, '#f5dcbc') + C(24, 40, 6, '#c99a72') + C(76, 40, 6, '#c99a72') + eye(39, 57) + eye(61, 57) + E(50, 68, 5, 3.8, '#2b2523') + P('M50 72 V75 Q46 79 43 76 M50 75 Q54 79 57 76', '', S('#2b2523', 1.6)) + blush(30, 69),
       parrot: P('M46 18 Q40 4 28 4 Q36 12 38 22Z M54 16 Q56 2 68 0 Q62 10 62 20Z', '#ffd23f') + P('M16 60 Q4 78 16 94 Q28 86 30 70Z M84 60 Q96 78 84 94 Q72 86 70 70Z', '#2f7fc4') + E(50, 56, 34, 36, '#3fae72') + E(50, 72, 20, 18, '#ffe27a') + E(36, 46, 12, 13, '#fff') + E(64, 46, 12, 13, '#fff') + eye(38, 47, 5) + eye(62, 47, 5) + P('M40 56 Q50 48 60 56 Q58 72 50 74 Q42 72 40 56Z', '#f2803c', S('#b9551c', 1.4)) + P('M41 60 Q50 64 59 60', '', S('#b9551c', 1.4)),
@@ -132,8 +141,8 @@
       royal: {b: P('M20 54 Q-10 96 0 112 L100 112 Q110 96 80 54Z', '#6a2fa8') + P('M0 112 L100 112 L100 106 L0 106Z', '#fff') + [8, 24, 40, 56, 72, 90].map(x => C(x, 109, 1.5, '#2b2523')).join(''), f: P('M20 78 Q50 96 80 78 L82 88 Q50 106 18 88Z', '#fff', S('#dcd3e8', 1.2)) + [30, 42, 58, 70].map(x => C(x, 89 + (x > 36 && x < 64 ? 3 : 0), 1.5, '#2b2523')).join('') + C(50, 92, 5, '#f2c94c', S('#b98a12', 1.4))},
       divine: {b: Array.from({length: 16}, (_, i) => P('M50 -14 L55 6 L45 6Z', i % 2 ? '#ffe27a' : '#f2c230', `transform="rotate(${i * 22.5} 50 52)"`)).join('') + C(50, 52, 46, '#fff6d0') + C(50, 52, 46, 'none', S('#f2c230', 3.4)) + C(50, 52, 39, 'none', 'stroke="#f7d35c" stroke-width="2" stroke-dasharray="3 5"')}
     };
-    const petc = {bee: '#ffd23f', hedgehog: '#8a6248', parrot: '#3fae72', capybara: '#b9835a', axolotl: '#f28aa8', octopus: '#f07aa6', leopardcat: '#cfa36b', blackbear: '#2b2b33', magpie: '#3b78d4', robodog: '#7d8fa3'};
-    return {hold, acc, deco, top: topW, bg, pet, pacc, petc, decoTop: ['hearts', 'notes', 'snowfx', 'fire']};
+    const petc = {inkdrop: '#3b5bb8', papercrane: '#f7a6b8', bee: '#ffd23f', hedgehog: '#8a6248', parrot: '#3fae72', capybara: '#b9835a', axolotl: '#f28aa8', octopus: '#f07aa6', leopardcat: '#cfa36b', blackbear: '#2b2b33', magpie: '#3b78d4', robodog: '#7d8fa3'};
+    return {hold, acc, deco, top: topW, bg, pet, pacc, petc, decoTop: ['letters', 'hearts', 'notes', 'snowfx', 'fire']};
   })();
   // ---------- 頭髮（back：畫在頭後面；front：畫在臉上面）
   const HAIR = {
@@ -373,7 +382,7 @@
       case 'kitsune': return `<g fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5">${[-64, -32, 0, 32, 64].map(a => `<ellipse cx="50" cy="26" rx="9" ry="26" transform="rotate(${a} 50 66)"/>`).join('')}</g>${[-64, -32, 0, 32, 64].map(a => `<circle cx="50" cy="4" r="5" fill="#f29d4c" transform="rotate(${a} 50 66)"/>`).join('')}<path d="M20 48 L24 14 L44 34Z M80 48 L76 14 L56 34Z" fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5"/><path d="M25 40 L27 22 L38 34Z M75 40 L73 22 L62 34Z" fill="#f3b7c6"/><path d="M16 50 Q18 86 50 94 Q82 86 84 50 Q70 34 50 34 Q30 34 16 50Z" fill="#fff6ea" stroke="#f0c39a" stroke-width="1.5"/>${eye(38, 60)}${eye(62, 60)}<path d="M46 42 Q50 48 54 42 M32 52 L40 54 M68 52 L60 54" stroke="#e2445f" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="80" rx="4" ry="3" fill="#2b2523"/>`;
       case 'golddragon': return `<path d="M10 54 Q0 30 20 22 Q18 40 30 46Z M90 54 Q100 30 80 22 Q82 40 70 46Z" fill="#e8553b"/><path d="M34 26 L25 3 L44 22Z M66 26 L75 3 L56 22Z" fill="#c98a12"/><ellipse cx="50" cy="58" rx="33" ry="32" fill="#f2c230"/><path d="M40 28 L44 20 L48 28 L52 20 L56 28 L60 20 L62 30Z" fill="#e8553b"/><ellipse cx="50" cy="72" rx="20" ry="14" fill="#fbe7a0"/>${eye(38, 50)}${eye(62, 50)}<circle cx="45" cy="68" r="2" fill="#8a5a10"/><circle cx="55" cy="68" r="2" fill="#8a5a10"/><path d="M32 70 Q14 72 6 90 M68 70 Q86 72 94 90" stroke="#c98a12" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="50" cy="94" r="6" fill="#bfe7ff" stroke="#7fb8e6" stroke-width="1.5"/>`;
       case 'minimimic': return `<g transform="translate(0 4) scale(.5)">${BOS('mimic', {lv: 3})}</g>`;   // BOSS 的小分身
-      case 'tumbler': case 'memghost': case 'echobat': case 'bookworm': case 'hydra': case 'kraken': case 'treant': case 'gear': return `<g transform="translate(0 4) scale(.5)">${BOS(id, {})}</g>`;
+      case 'tumbler': case 'memghost': case 'echobat': case 'bookworm': case 'hydra': case 'kraken': case 'treant': case 'gear': case 'puffcap': case 'mindfox': case 'rhino': return `<g transform="translate(0 4) scale(.5)">${BOS(id, {})}</g>`;
       case 'bst904': case 'bst915': case 'bst916': return `<g transform="translate(-10 -16) scale(.6)">${BST(id.slice(3), 2)}</g>`;   // 班級聖獸的小分身
       default: return X2.pet[id] || '';
     }
@@ -476,7 +485,7 @@
     unicorn: '#c9a6f2', phoenix: '#e2445f', whale: '#3b78c4', turtle: '#3fa66b', chihuahua: '#e0b27a', corgi: '#e8913a', slime: '#6fd38f', ghost: '#9aa4ae',
     wingdragon: '#7c5cc4', pegasus: '#8fc8f2', kitsune: '#f29d4c', golddragon: '#f2c230', scholarowl: '#a0764e', galaxydragon: '#2f3a8f',
     crownslime: '#6fd38f', golem: '#8d959c', shadowcat: '#7b4fc8', icedragon: '#7fc8f2', imp: '#e8553b', bst904: '#4a8ad4', bst915: '#57b07a', bst916: '#e8603f',
-    minimimic: '#a8693a', tumbler: '#d8463c', memghost: '#8d8be0', echobat: '#6a559e', bookworm: '#a5d46a', hydra: '#3fb896', kraken: '#ef7f5a', treant: '#6fae5a', gear: '#e0a93f'};
+    minimimic: '#a8693a', tumbler: '#d8463c', memghost: '#8d8be0', echobat: '#6a559e', bookworm: '#a5d46a', hydra: '#3fb896', kraken: '#ef7f5a', treant: '#6fae5a', gear: '#e0a93f', puffcap: '#e2604f', mindfox: '#ef8a3c', rhino: '#6d6470'};
   Object.assign(PETC, X2.petc, {shiba: '#d99a5b', hamster: '#e0b06c', dino: '#6fbf73'});
   function egg(id, cracked) {
     const c = PETC[id] || '#f29d4c';
@@ -789,6 +798,39 @@
           `<path d="M66 32 Q100 14 134 32 L140 74 Q100 90 60 74Z" fill="${sl}" stroke="#4a5157" stroke-width="4.5" stroke-linejoin="round"/><path d="M66 46 Q100 34 134 46 L133 40 Q100 24 67 40Z" fill="${sd}" opacity=".5"/><rect x="72" y="48" width="22" height="15" rx="4" fill="#2b3440"/><rect x="106" y="48" width="22" height="15" rx="4" fill="#2b3440"/>` +
           (o.m === 2 ? eye(83, 55, 6, 2, '#8a98a6') + eye(117, 55, 6, 2, '#8a98a6') : `<rect x="78" y="52" width="10" height="7" rx="2" fill="${ru}"/><rect x="112" y="52" width="10" height="7" rx="2" fill="${ru}"/>`) + (o.m === 1 ? `<path d="M68 40 L94 49 M132 40 L106 49" stroke="#4a5157" stroke-width="5" stroke-linecap="round"/>` : '') + `<path d="M88 72 H112" stroke="#4a5157" stroke-width="4" stroke-linecap="round"/>` +
           `<path d="M60 30 Q74 16 88 24 Q82 34 60 38Z M118 20 Q134 18 138 34 Q126 32 118 20Z M44 84 Q58 74 72 80 Q62 90 46 94Z M136 78 Q150 78 156 88 Q146 92 136 78Z" fill="#6fae5a" stroke="#4a8a3a" stroke-width="1.6"/><circle cx="78" cy="20" r="4" fill="#f7a6c8"/><circle cx="78" cy="20" r="1.6" fill="#f7d35c"/>`;
+      },
+      // 分身菇菇：答錯就多長幾朵
+      puffcap(o) {
+        const cap = '#e2604f', d = '#8a2c22', kid = (x, y, k, c) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-12 0 Q-14 22 0 22 Q14 22 12 0Z" fill="#fff3dc" stroke="${d}" stroke-width="3.6"/><path d="M-24 2 Q-24 -24 0 -24 Q24 -24 24 2 Q0 10 -24 2Z" fill="${c}" stroke="${d}" stroke-width="3.6" stroke-linejoin="round"/><circle cx="-10" cy="-10" r="4.500" fill="#fff"/><circle cx="8" cy="-14" r="5" fill="#fff"/><circle cx="-5" cy="11" r="2.400" fill="#2b2523"/><circle cx="5" cy="11" r="2.400" fill="#2b2523"/></g>`;
+        return shadow(86) + kid(26, 164, 1, '#f2a24f') + kid(174, 164, 1, '#f2c94c') +
+          `<path d="M62 104 C54 150 52 188 100 188 C148 188 146 150 138 104Z" fill="#fff3dc" stroke="${d}" stroke-width="4.500" stroke-linejoin="round"/><path d="M72 172 Q100 184 128 172" stroke="#e6d2ae" stroke-width="5" fill="none" stroke-linecap="round"/>` +
+          `<path d="M20 106 C14 48 54 12 100 12 C146 12 186 48 180 106 C160 124 40 124 20 106Z" fill="${cap}" stroke="${d}" stroke-width="4.500" stroke-linejoin="round"/><path d="M36 86 C38 54 62 30 90 26" stroke="#f6988a" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M28 106 Q100 126 172 106 Q100 116 28 106Z" fill="${d}" opacity=".45"/>` +
+          [[100, 48, 16], [56, 78, 12], [146, 76, 13], [122, 90, 7], [84, 88, 7], [138, 42, 7]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity=".95"/>`).join('') +
+          eyes(82, 118, 140, 9.5, o.m) + blush(70, 154, 7) + blush(130, 154, 7) + mouth(100, 156, 9, o.m, '#5a2a20', 4);
+      },
+      // 讀心狐狸：捧著水晶球，看你有多確定
+      mindfox(o) {
+        const c = '#ef8a3c', d = '#7a3512', l = '#fff3e2', v = '#6a4bb8';
+        return shadow(70) + `<path d="M138 176 C190 180 200 130 178 98 C176 120 160 124 146 134Z" fill="${c}" stroke="${d}" stroke-width="4.500" stroke-linejoin="round"/><path d="M178 98 C188 114 188 128 182 140 C174 132 172 118 178 98Z" fill="${l}"/>` +
+          `<path d="M52 186 Q46 126 100 118 Q154 126 148 186Z" fill="${v}" stroke="#2e1f5c" stroke-width="4.500" stroke-linejoin="round"/>` +
+          mir(`<path d="M46 74 L34 8 L84 36Z" fill="${c}" stroke="${d}" stroke-width="4.500" stroke-linejoin="round"/><path d="M50 54 L44 24 L68 38Z" fill="#5a2a20"/>`) +
+          `<path d="M100 28 C140 28 164 54 164 84 C164 104 132 130 100 130 C68 130 36 104 36 84 C36 54 60 28 100 28Z" fill="${c}" stroke="${d}" stroke-width="4.500"/><path d="M38 88 Q66 80 88 98 L100 106 L112 98 Q134 80 162 88 C160 106 130 128 100 128 C70 128 40 106 38 88Z" fill="${l}"/>` +
+          eyes(72, 128, 80, 10, o.m) + blush(58, 100, 7) + blush(142, 100, 7) + `<path d="M92 98 Q100 94 108 98 Q106 106 100 108 Q94 106 92 98Z" fill="#2b2523"/>` + mouth(100, 114, 7, o.m, '#5a2a20', 3.4) +
+          `<path d="M100 32 L92 48 L100 62 L108 48Z" fill="#f7d35c" stroke="#b98a12" stroke-width="2.400"/>` +
+          `<path d="M76 194 Q100 201 124 194 L118 182 H82Z" fill="#f7d35c" stroke="#b98a12" stroke-width="3" stroke-linejoin="round"/><circle cx="100" cy="162" r="25" fill="${o.m === 2 ? '#aeb6bd' : '#9be4f7'}" stroke="#3a7fa8" stroke-width="4"/><path d="M84 156 Q88 144 100 143" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>` + (o.m === 2 ? `<path d="M96 140 L104 156 L94 166 L106 184" stroke="#4d5964" stroke-width="3.400" fill="none"/>` : `<text x="102" y="174" font-size="28" text-anchor="middle" ${EN} fill="#2f6a94">?</text>`) +
+          mir(`<path d="M56 168 Q64 152 78 160 Q82 172 72 180 Q60 182 56 168Z" fill="${c}" stroke="${d}" stroke-width="4"/>`);
+      },
+      // 熔岩犀牛：低著頭，準備衝撞
+      rhino(o) {
+        const c = '#6d6470', d = '#2f2833', l = '#938a97', hot = o.m === 2 ? '#a89a92' : o.m === 1 ? '#ff5a2a' : '#ff9a3c';
+        return shadow(88, 190) + mir(`<path d="M44 150 H80 V182 Q62 192 42 182Z" fill="${c}" stroke="${d}" stroke-width="4.500" stroke-linejoin="round"/><path d="M50 182 h6 M64 184 h6" stroke="#e8dcd0" stroke-width="6" stroke-linecap="round"/>`) +
+          mir(`<path d="M44 66 C26 52 22 30 32 16 C50 20 62 38 66 56Z" fill="${c}" stroke="${d}" stroke-width="4.500" stroke-linejoin="round"/><path d="M46 54 C38 44 35 34 37 26 C46 32 53 42 56 50Z" fill="#c98a96"/>`) +
+          `<path d="M18 118 C18 74 52 50 100 50 C148 50 182 74 182 118 C182 158 150 172 100 172 C50 172 18 158 18 118Z" fill="${c}" stroke="${d}" stroke-width="4.500"/>` +
+          mir(`<path d="M28 100 L42 112 L34 128 L48 144 M66 60 L74 72 L66 80" stroke="${hot}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`) +
+          `<path d="M56 122 C56 100 74 92 100 92 C126 92 144 100 144 122 C144 152 128 168 100 168 C72 168 56 152 56 122Z" fill="${l}" stroke="${d}" stroke-width="4"/>` +
+          `<path d="M78 120 C80 84 90 44 106 14 C118 48 122 86 122 120 Q100 130 78 120Z" fill="#fff0d8" stroke="${d}" stroke-width="4.500" stroke-linejoin="round"/><path d="M85 102 Q102 110 120 102 M91 76 Q104 84 117 76 M98 50 Q106 55 113 50" stroke="${hot}" stroke-width="4.500" fill="none" stroke-linecap="round"/>` +
+          eyes(56, 144, 92, 9, o.m, '#1f1822') + mir(`<ellipse cx="80" cy="142" rx="6" ry="7" fill="${d}"/>`) + mouth(100, 155, 11, o.m, d, 4) +
+          (o.m === 2 ? '' : mir(`<path d="M66 144 q-18 -10 -34 0 q-8 10 4 14 q18 2 30 -14Z" fill="#fff" opacity=".75"/>`));
       },
       // 回音蝙蝠：閉著眼睛聽
       echobat(o) {

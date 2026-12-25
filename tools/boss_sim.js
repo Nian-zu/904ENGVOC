@@ -30,6 +30,9 @@ function fight(B, p) {
     if (R.rule === 'ear') pr = p.e - .06;   // 用聽的比用看的難一點
     if (R.rule === 'mist') sec = 0;         // 想好才開，開了之後 5 秒夠用
     let s = secOf(p, t), ok = Math.random() < (pr == null ? p[t] : pr);
+    // 讀心狐狸：會的多半敢選「很確定」，不會的多半選「猜的」，但是都有看走眼的時候；多想一下
+    if (R.rule === 'bet') { const u = Math.random(); h.x = ok ? (u < .5 ? 3 : u < .85 ? 2 : 1) : (u < .5 ? 1 : u < .8 ? 2 : 3); s += 1.5; sec = 0; }
+    if (R.rule === 'guard') h.x = !S.part && S.n % R.every >= 1 ? 1 : 0;   // 熔岩犀牛：先打一下，還沒有盾就補盾
     if (sec && s > sec) { s = sec; ok = false; }
     if (R.rule === 'clock' && s >= Q.t) { s = Q.t; ok = false; }
     secs += s + (ok ? .9 : 4);
