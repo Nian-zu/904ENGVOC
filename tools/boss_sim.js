@@ -14,11 +14,16 @@ const P = {
   C: {e: .90, c: .94, s: .91, word: .92, prep: .85, verb: .90, g: .80, z: .86, m1: .78, m2: .90, te: 3.2, ts: 6},
   D: {e: .96, c: .98, s: .965, word: .965, prep: .92, verb: .95, g: .88, z: .93, m1: .88, m2: .95, te: 2.6, ts: 4.8}
 };
+// 高難度的六隻專挑沒做過的題，用「第一次遇到」的答對率（同一批資料，12/22 量的）。D 是最強的 4 個人
+const F = {
+  A: {word: .65, prep: .58, verb: .60, sense: .64, phrase: .70, cap: .40, e: .64, c: .79, s: .61, g: .45}, B: {word: .83, prep: .69, verb: .80, sense: .79, phrase: .83, cap: .59, e: .75, c: .77, s: .60, g: .62},
+  C: {word: .93, prep: .84, verb: .93, sense: .90, phrase: .90, cap: .78, e: .88, c: .91, s: .89, g: .80}, D: {word: .97, prep: .92, verb: .94, sense: .94, phrase: .92, cap: .94, e: .91, c: .94, s: .93, g: .92}
+};
 const gauss = () => { let u = 0; for (let i = 0; i < 12; i++) u += Math.random(); return u - 6; };
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const secOf = (p, t) => { const m = t === 'e' || t === 'c' ? p.te : p.ts; return .4 + (m - .4) * Math.exp(gauss() * .42); };
 const again = x => x + (1 - x) * .45;   // 剛看過詳解，再來一次會比較準
-function fight(B, p) {
+function fight(B, p, f) {
   const S = bossNew(B), mix = B.src === 'cloze' ? ['z'] : (B.k || []).flatMap(k => k === 'word' ? Array(9).fill(k) : [k, k]).concat(B.j || []);
   let secs = 0, id = 0, fresh = 0, head = 0; const back = [], ghosts = B.rule === 'mine' ? Array.from({length: B.hp / 2}, (_, i) => 'w' + i) : null, seen = {};
   while (!S.over && S.n < 400) {
@@ -29,12 +34,21 @@ function fight(B, p) {
     if (R.rule === 'heads') { while (S.heads[head] <= 0) head++; h.x = head; t = 'ecs'[head]; sec = R.secs[S.heads.filter(x => x > 0).length - 1]; }
     if (R.rule === 'ear') pr = p.e - .06;   // 用聽的比用看的難一點
     if (R.rule === 'mist') sec = 0;         // 想好才開，開了之後 5 秒夠用
+    if (B.dk) {   // 挑哪一個打：雙子交替打；兩個都快倒了就先補平；八道門從最拿手的開始
+      if (R.rule === 'twin') { const [a, b] = S.heads; h.x = !a ? 1 : !b ? 0 : S.part ? (a ? 0 : 1) : S.m.last == null ? 0 : 1 - S.m.last; if (a > 0 && b > 0 && S.heads[h.x] <= 2 && S.heads[1 - h.x] > 3) h.x = 1 - h.x; }
+      if (R.rule === 'gates') { const L = B.dk.map((d, i) => [i, f[d[0]] + (S.m[i] ? 1 : 0)]).filter(x => S.heads[x[0]] > 0).sort((a, b) => b[1] - a[1]); h.x = L[0][0]; }
+      t = pick(B.dk[B.dk.length > 1 ? h.x : 0]);
+    }
+    if (B.fresh) pr = f[t];
+    if (R.rule === 'haste') sec = Math.max(R.min, R.sec - R.step * S.run);
     let s = secOf(p, t), ok = Math.random() < (pr == null ? p[t] : pr);
     // 讀心狐狸：會的多半敢選「很確定」，不會的多半選「猜的」，但是都有看走眼的時候；多想一下
     if (R.rule === 'bet') { const u = Math.random(); h.x = ok ? (u < .5 ? 3 : u < .85 ? 2 : 1) : (u < .5 ? 1 : u < .8 ? 2 : 3); s += 1.5; sec = 0; }
     if (R.rule === 'guard') h.x = !S.part && S.n % R.every >= 1 ? 1 : 0;   // 熔岩犀牛：先打一下，還沒有盾就補盾
     if (sec && s > sec) { s = sec; ok = false; }
     if (R.rule === 'spell') { ok = Math.random() < p.c - .06; h.x = Math.random() < .3 ? 1 : 0; s += 5; }   // 織字蛛后：會這個字的，也有三成會點錯一次
+    if (R.rule === 'dictate') { ok = Math.random() < f.c - .10; const peek = Math.random() < .12, bad = Math.random() < .28; h.x = (peek ? 1 : 0) + (bad ? 2 : 0); s += 6; if (s > sec) { s = sec; ok = false; } }   // 聽寫：會這個字也不一定聽得出來、拼得對
+    if (R.rule === 'trial' && !ok && S.part < R.pass && Math.random() < .6) h.x = 1;   // 不會的題，六成的時候自己知道不會
     if (R.rule === 'bomb' && ok) { const aim = R.sec - (.6 + Math.random() * 2.6); if (Math.random() < .7 && s < aim) s = aim + gauss() * .35; if (s > R.sec) { s = R.sec; ok = false; } }   // 炸彈河豚：七成的時候敢等到最後
     if (R.rule === 'clock' && s >= Q.t) { s = Q.t; ok = false; }
     secs += s + (ok ? .9 : 4);
@@ -51,7 +65,7 @@ for (const B0 of BOSSES) {
   let out = (B.name + '　　　').slice(0, 6);
   for (const k in P) {
     let w = 0, sec = 0, n = 0, s3 = 0, half = 0;
-    for (let i = 0; i < N; i++) { const r = fight(B, P[k]), win = r.S.over === 'win'; w += win; sec += r.secs; n += r.S.n; s3 += win && bossStar(r.S) === 3; }
+    for (let i = 0; i < N; i++) { const r = fight(B, P[k], F[k]), win = r.S.over === 'win'; w += win; sec += r.secs; n += r.S.n; s3 += win && bossStar(r.S) === 3; }
     out += `｜${k} 勝 ${String(Math.round(w / N * 100)).padStart(3)}%・三星 ${String(Math.round(s3 / N * 100)).padStart(2)}%・${Math.round(n / N)} 題 ${(sec / N / 60).toFixed(1)} 分`;
   }
   console.log(out + (B.rule === 'greed' ? '（勝＝一路開到第 5 級）' : ''));

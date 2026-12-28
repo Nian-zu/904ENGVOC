@@ -673,6 +673,12 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .s3cb{position:absolute;right:10px;bottom:8px;display:grid;justify-items:end;line-height:1;color:#fff;pointer-events:none;text-shadow:0 2px 4px rgba(0,0,0,.6);animation:s3pop .3s cubic-bezier(.2,1.8,.4,1)}.s3cb b{font:900 italic 2rem/.95 var(--font-body)}.s3cb i{font:800 italic .66rem/1.1 var(--font-body);letter-spacing:.08em}.s3cb em{font:900 italic .82rem/1.2 var(--font-body);color:#ffe27a}.s3cb.k2 b{font-size:2.6rem;color:#ffd23f}.s3cb.k3 b{font-size:3.1rem;color:#ff9d3c;text-shadow:0 0 12px #ff5a1a,0 2px 4px rgba(0,0,0,.6)}.s3cb.off{transition:.35s;opacity:0;translate:0 26px;rotate:14deg}@keyframes s3pop{0%{scale:1.9}100%{scale:1}}
 .s3c{transition:filter .6s}.s3c.lose{filter:grayscale(.85) brightness(.6)}
 @media (max-width:420px){.arena.d3 #ar3d{height:216px}}
+/* ===== 高難度 BOSS ===== */
+.mech .hds.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;width:100%}.gts button{display:grid;gap:1px;justify-items:center;padding:5px 2px;border-radius:9px;border:2px solid transparent;background:var(--c);color:#1c2321;font:inherit;font-size:.74rem;line-height:1.25;min-width:0;cursor:pointer}.gts button b{font-size:.78rem;white-space:nowrap}.gts button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px rgba(0,0,0,.35)}.gts button:disabled{opacity:.42;cursor:default}
+.fall{position:relative;display:block;width:100%;height:16px;border-radius:9px;background:rgba(0,0,0,.38);margin:4px 0}.fall i{position:absolute;inset:0 auto 0 0;border-radius:9px;background:linear-gradient(90deg,#5a3a8a,#ff7a2c)}.fall span{position:absolute;top:50%;translate:-50% -50%;font-size:1.25rem;transition:left .5s}.fall b{position:absolute;right:-2px;top:50%;translate:0 -50%;font-size:1.15rem}
+.spd{display:block;width:100%;height:10px;border-radius:9px;background:rgba(0,0,0,.35);overflow:hidden}.spd i{display:block;height:100%;width:calc(6% + 94%*var(--k));background:linear-gradient(90deg,#7fe3c0,#ffd23f 60%,#ff5a3c);transition:width .3s}.sand{font-size:1.15rem;letter-spacing:.1em}.sand i{opacity:.25;font-style:normal}
+.skipbtn{grid-column:1/-1;display:grid;gap:2px;justify-items:center;padding:10px;border-radius:12px;border:2px dashed #a8842c;background:#fff8e4;color:#5a4208;font:inherit;font-weight:700;cursor:pointer}.skipbtn small{font-weight:400;font-size:.8rem}.dcz{min-height:1.5em;text-align:center;font-size:1.1rem;font-weight:700}
 /* ===== 小隊聯賽 ===== */
 .sqcard{border-color:var(--sq,#c98a12)}.sqhead{display:flex;align-items:center;gap:12px}.sqhead>i{font-style:normal;font-size:2.6rem;line-height:1}.sqhead b{font-size:1.15rem}.sqhead>div{flex:1;min-width:0;line-height:1.55}
 .sqpts{text-align:right;white-space:nowrap;line-height:1.2}.sqpts b{font-size:1.7rem;display:block}.sqpts small{color:var(--muted)}
@@ -1146,7 +1152,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=118d55f0"></script>
+<script src="avatar.js?v=96746a28"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -3420,6 +3426,26 @@ function bossStep(B, S, h) {
     if (h.ok) { ev.boom = left <= 2 ? 4 : left <= 5 ? 2 : 1; hit(ev.boom); } else hurt();
   } else if (r === 'spell') {     // 拼字：一次拼對 2 滴；中間點錯過（x＝1）只有 1 滴
     if (h.ok) hit(h.x ? 1 : 2); else hurt();
+  } else if (r === 'dictate') {   // 聽寫：只有聲音，自己拼。x 是用了哪些幫忙加起來：1 看過中文、2 點錯過。都沒有 3 滴、有一樣 2 滴、兩樣都有 1 滴
+    if (h.ok) { if (h.x % 2) S.slip++; hit(h.x === 3 ? 1 : h.x ? 2 : 3); } else hurt();
+  } else if (r === 'haste') {     // 越打越快：每連對一題，下一題的時間少 step 秒，最少 min 秒（網頁計時）；連對 5 題起一下 2 滴、10 題起 3 滴
+    if (h.ok) hit(S.run >= 10 ? 3 : S.run >= 5 ? 2 : 1); else hurt();
+  } else if (r === 'twin') {      // 日月雙子：x＝打哪一個。這題和上一題打不同的那個、而且都答對，就打 2 滴。先倒一個之後，gap 題內沒把另一個也打倒，牠會帶著 back 滴血站起來
+    if (h.ok) {
+      const d = Math.min(S.heads[h.x], S.run > 1 && S.m.last !== h.x ? 2 : 1);
+      S.heads[h.x] -= d; hit(d); if (d > 1) ev.duo = 1;
+      if (!S.heads[h.x] && S.hp > 0) { ev.cut = 1; S.part = B.gap + 1; }
+    } else hurt();
+    S.m.last = h.x;
+    if (S.part && S.hp > 0 && !--S.part) { const i = S.heads[0] > 0 ? 1 : 0; S.heads[i] = B.back; S.hp += B.back; ev.rise = B.back; }
+  } else if (r === 'gates') {     // 八道門：x＝哪一道，每道門一種題型，連對 need 題才會開；答錯少 1 顆心，那道門要從頭來
+    if (!h.ok) { S.m[h.x] = 0; hurt(); } else if ((S.m[h.x] = (S.m[h.x] || 0) + 1) >= B.need) { S.heads[h.x] = 0; ev.cut = 1; hit(1); }
+  } else if (r === 'doom') {      // 隕石：每題近 1 格，答錯多近 lag 格，滿 goal 格就撞上來。連對幾題，這一下就打幾滴（最多 peak 滴）。沒有心
+    if (h.ok) hit(Math.min(B.peak, S.run));
+    S.part += h.ok ? 1 : 1 + B.lag;
+    if (S.hp > 0 && S.part >= B.goal) { S.part = B.goal; S.over = 'lose'; }
+  } else if (r === 'trial') {     // 時空之王：只有一顆心。x＝1 是時光倒流，跳過這一題，不算答錯，一共 pass 次
+    if (h.ok) hit(1); else if (h.x === 1 && S.part < B.pass) { S.part++; S.wrong--; ev.skip = 1; } else hurt();
   } else if (r === 'tower') {     // 試煉之塔：每層 per 題，lv＝過了幾層。每層第一題的 x 是剛選的祝福：1 補心、2 護盾（這兩個每 3 層才選得到，m.big）、5 捷徑（只要 2 題）、6 挑戰（全對多爬一層），其他只影響網頁
     if (!S.part) {
       S.m.cut = S.m.bet = S.m.bad = 0;
@@ -3486,7 +3512,7 @@ function raidState(B, log, today) {
 let BOSS = null;
 const twDay = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'short'}).formatToParts(new Date()).reduce((o, p) => (o[p.type] = p.value, o), {});
 const isWeekend = () => ['Sat', 'Sun'].includes(twDay().weekday);
-const DIFFC = {'簡單': '#2f8f5b', '普通': '#3b6fd1', '困難': '#8a5cc8', '極難': '#c85a1c', '地獄': '#c8333f'};
+const DIFFC = {'簡單': '#2f8f5b', '普通': '#3b6fd1', '困難': '#8a5cc8', '極難': '#c85a1c', '地獄': '#c8333f', '神話': '#6b2fb8'};
 const itemOf = key => { const [c, i] = key.split(':'); return (AV.map && AV.map[c] && AV.map[c][i]) || {name: i}; };
 // 每隻的配色 c［深, 淺］、一句話的特色 tag、台詞［英文, 中文］：hi 開場、hit 被打、miss 學生答錯、bye 被打倒、ha 贏了
 const BSX = {
@@ -3508,12 +3534,26 @@ const BSX = {
   puffer: {c: ['#4a2a0c', '#c07a1f'], tag: '敢等到最後一秒嗎？', hi: ['Tick, tock… who will blow first?', '滴答……誰會先爆？'], hit: ['Hey! Take it back!', '喂！拿回去啦！'], miss: ['BOOM! That was yours!', '砰！那顆是你的！'], bye: ['I am out of air…', '我沒氣了……'], ha: ['Too hot to handle!', '太燙手了吧！']},
   spider: {c: ['#20162e', '#6a4f94'], tag: '沒有選項，自己拼出來', hi: ['Spell it, or stay in my web.', '拼出來，不然就留在網子裡。'], hit: ['Not a single wrong letter!', '一個字母都沒錯！'], miss: ['Tangled up again?', '又纏住了嗎？'], bye: ['My beautiful web…', '我美麗的網……'], ha: ['Dinner is ready!', '晚餐準備好了！']},
   tower: {c: ['#1f3a63', '#6a6a6a'], tag: '', hi: ['Welcome. How high can you go?', '歡迎，你能爬多高？'], hit: ['Up you go!', '繼續往上！'], miss: ['Watch your step.', '小心腳下。'], bye: ['You can see the whole world from here.', '從這裡可以看到整個世界。'], ha: ['The tower will wait for you.', '塔會在這裡等你。']},
+  // 高難度的六隻（2026-12-28）
+  siren: {c: ['#0a2f4a', '#1f8f9c'], tag: '沒有字、沒有選項，用聽的拼出來', hi: ['Listen to my song. Can you spell it?', '聽我唱歌。你拼得出來嗎？'], hit: ['You have perfect ears!', '你的耳朵太厲害了！'], miss: ['You lost the tune.', '你跟丟旋律了。'], bye: ['My song… is over…', '我的歌……唱完了……'], ha: ['Sleep under the sea.', '在海底睡一覺吧。']},
+  blade: {c: ['#17302c', '#3f8f78'], tag: '你越會，牠就越快', hi: ['Blink, and you will miss it.', '眨個眼，你就錯過了。'], hit: ['Good. Now, faster.', '不錯。再快一點。'], miss: ['Too slow.', '太慢了。'], bye: ['You are… the wind itself.', '你……就是風。'], ha: ['Come back when you are faster.', '等你更快了再來。']},
+  twins: {c: ['#2a1a3e', '#c9762b'], tag: '兩個要一起倒，不然會站起來', hi: ['Day and night never fall alone.', '白天和黑夜，從來不會單獨倒下。'], hit: ['Sun! Moon! Together!', '太陽！月亮！一起上！'], miss: ['You forgot one of us.', '你忘了我們其中一個。'], cut: ['Hurry! I will wake my twin!', '快！我要叫醒我的雙胞胎了！'], rise: ['Good morning again!', '又是新的早晨！'], bye: ['An eclipse… how beautiful…', '日蝕……好美……'], ha: ['The sun rises without you.', '沒有你，太陽一樣升起。']},
+  sphinx: {c: ['#4a3512', '#c99a3a'], tag: '八道門，八種題型，全部要開', hi: ['Eight gates. Eight riddles. No mercy.', '八道門，八個謎題，我不會放水。'], hit: ['Hmm. You know that one.', '嗯，這個你會。'], miss: ['Wrong. The gate is shut again.', '錯。門又關上了。'], cut: ['A gate opens…', '一道門開了……'], bye: ['You may pass, wise one.', '有智慧的人，你可以過去了。'], ha: ['Go home and read more books.', '回家多讀點書吧。']},
+  meteor: {c: ['#160f33', '#c8502a'], tag: '隕石落下之前打倒牠', hi: ['Look up. The sky is falling.', '抬頭看，天要塌下來了。'], hit: ['My star… is cracking!', '我的星星……裂開了！'], miss: ['It is getting closer!', '它越來越近了！'], bye: ['Now I am just a shooting star…', '現在我只是一顆流星了……'], ha: ['Boom. Good night, world.', '砰。晚安，世界。']},
+  chronos: {c: ['#1d1a2e', '#a8842c'], tag: '你只有一顆心', hi: ['One heart. One chance. No second try.', '一顆心，一次機會，不能重來。'], hit: ['Impossible… you saw the future?', '不可能……你看見了未來？'], miss: ['Time is up.', '時間到了。'], skip: ['Turning back time? Clever.', '讓時光倒流？真聰明。'], bye: ['Even time… bows to you.', '就連時間……也向你低頭。'], ha: ['Your clock has stopped.', '你的時鐘停了。']},
   // 三人團的三隻
   kraken: {c: ['#0d2a45', '#1f7a8c'], tag: '同一天三個人都出手，會放合體技', hi: ['Three of you? I have eight arms!', '才三個人？我有八隻手！'], hit: ['Ouch! My favorite arm!', '好痛！那是我最喜歡的手！'], miss: ['Too slow, sailor!', '太慢了，水手！'], combo: ['What? All three at once?!', '什麼？三個一起上？！'], bye: ['Abandon ship…', '棄船……'], ha: ['The sea is mine!', '這片海是我的！']},
   treant: {c: ['#22331a', '#5f8238'], tag: '每過一晚就長回一點血', hi: ['I have been here for a thousand years.', '我在這裡一千年了。'], hit: ['My leaves are falling!', '我的葉子掉下來了！'], miss: ['I grow a little every night.', '我每個晚上都會長一點。'], bye: ['Plant me again someday…', '改天再把我種回來吧……'], ha: ['Come back in a hundred years.', '一百年後再來吧。']},
   gear: {c: ['#3a2a14', '#a06e1c'], tag: '三個零件，一人拆一個', hi: ['Tick, tock. Three parts, one machine.', '滴答。三個零件，一台機器。'], hit: ['Error! A screw is loose!', '錯誤！螺絲鬆了！'], miss: ['Beep. Try again, human.', '嗶。再試一次，人類。'], bye: ['Power… off…', '電力……關閉……'], ha: ['All systems are fine.', '所有系統正常。']}
 };
 const HEAD3 = [['英翻中', '#f2b03f'], ['中翻英', '#3fb896'], ['例句', '#cf74d6']];
+const v3Gen = 3;   // 這一版網頁看得懂第幾代的 BOSS，跟 Code.gs 裡 BOSSES 的 gen 對應
+const SPL = r => r === 'spell' || r === 'dictate';   // 用點字母回答的
+// 同音字：深海歌姬只給聲音，這些字聽起來和別的字一樣（bear／bare），學生拼對了也會被判錯，所以不考
+const HOMO = new Set('aisle allowed aloud bare bear berry blew blue board bored brake break bury buy cell cent dear deer die dye eight fair fare feat feet flour flower hair hare heal heel hear here hole hour idle idol knew knight knot know knows made maid mail main male mane maze meat medal meddle meet metal mist missed muscle mussel new night nose one our pail pain pair pale pane pass passed past peace pear piece plain plane pole poll poor pore pour pray prey principal principle profit prophet rain read red reign right road rode role roll root route sail sale scene scent sea seam seem seen sell sent sew sight site soar sole some sore soul stair stare stationary stationery steal steel story storey sum sun son sweet suite tail tale threw through tide tied tire tyre toe tow vain vein waist wait war waste way weak wear weather week weigh weight where whether which whole witch won wood wore worn would write'.split(' '));
+const DKZ = {word: '單字', phrase: '片語', prep: '介系詞', verb: '動詞變化', sense: '一字多義', cap: '會考文法', e: '英翻中', c: '中翻英', s: '寂天例句', g: '寂天文法'};
+const GATEC = ['#f2b03f', '#ef7f5a', '#e2609a', '#b07ae0', '#6f8ff0', '#48b0d8', '#3fb896', '#9bbf4a'];
+const headsOf = b => b.rule === 'twin' ? [['☀️ 太陽', '#f2a03f', '單字'], ['🌙 月亮', '#8fa8f0', '文法']] : b.rule === 'gates' ? b.dk.map((d, i) => [DKZ[d[0]], GATEC[i]]) : HEAD3;   // 可以自己選打哪一個的
 const PHASE = {armor: ['🗿', '石甲'], mist: ['🌫️', '黑霧'], clock: ['❄️', '冰封'], rush: ['🔥', '狂暴']};
 const bossHow = b => ({
   plain: () => '答對打牠 1 滴，答錯或超時少一顆心。',
@@ -3532,13 +3572,19 @@ const bossHow = b => ({
   race: () => `跟影子比誰先走 ${b.goal} 步，你先出發 ${b.goal - b.hp} 步。答對走 1 步，<b>${b.quick} 秒內答對走 2 步</b>；影子每題走 1 步，<b>你答錯牠就衝 ${b.lag} 步</b>。沒有心。`,
   bomb: () => `每題 ${b.sec} 秒的炸彈。<b>越晚答對，炸得越大</b>：剩 5 秒內打 2 滴，剩 2 秒內打 4 滴，太早只有 1 滴。但是答錯，或炸在自己手上，都少一顆心。`,
   spell: () => `看中文，<b>自己把字母照順序點回去</b>，沒有選項。一次拼對打 2 滴，中間點錯過只有 1 滴；一個字點錯 ${b.slips} 次就被纏住，少一顆心。`,
+  dictate: () => `<b>沒有字、沒有中文，也沒有選項。</b>聽牠唱出一個英文字，自己把字母點出來，裡面還混了 ${b.more} 個多的字母。直接拼對打 3 滴；看過中文、或點錯過，各少 1 滴。一個字點錯 ${b.slips} 次就少一顆心。`,
+  haste: () => `一開始每題 ${b.sec} 秒，<b>每連對一題就快 ${b.step} 秒</b>，最快 ${b.min} 秒。連對 5 題起一下打 2 滴，10 題起打 3 滴。答錯少一顆心，速度回到最慢，要重新加速。`,
+  twin: () => `太陽考單字，月亮考文法。<b>輪流打、連續答對，一下打 2 滴</b>；一直打同一個只有 1 滴。其中一個倒了之後，<b>${b.gap} 題內沒把另一個也打倒，牠會帶著 ${b.back} 滴血站起來</b>。所以兩個要一起打到快倒。`,
+  gates: () => `八道門考八種題型，<b>先開哪一道自己決定</b>，隨時可以換。每道門要<b>連對 ${b.need} 題</b>才會開；答錯少一顆心，那道門要從頭來。弱點藏不住，每一種都要會。`,
+  doom: () => `隕石從 ${b.goal} 格遠的地方掉下來。每答一題近 1 格，<b>答錯會多近 ${b.lag} 格</b>。連對幾題，這一下就打幾滴，最多 ${b.peak} 滴。沒有心，但是隕石撞上來就輸了：<b>斷一次連擊，代價很大</b>。`,
+  trial: () => `<b>你只有一顆心，錯一題就結束。</b>不會的題目可以用「時光倒流」跳過，一共只有 ${b.pass} 次。考九種題型，優先出你沒做過的題。重點是知道自己哪裡不會。`,
   clock: () => `沒有心，只有一條時間。答對加 ${b.gain} 秒，<b>答錯扣 ${b.loss} 秒</b>，歸零就結冰了。看詳解的時候不會倒數。`,
   shift: () => `每打掉一段血就換一張面具，規則也跟著換：${b.ph.map(p => PHASE[p.rule].join(' ')).join(' → ')}。心是共用的，換面具不會補。`
 }[b.rule] || (() => ''))();
-const bossSrc = b => b.src === 'mine' ? '你最後一次答錯的字' : b.src === 'cloze' ? `寂天克漏字 U${b.u[0]}–U${b.u[1]}` : b.src === 'day' ? '單字書到今天・' + (b.k.includes('verb') ? '動詞變化，加寂天文法' : '例句')
+const bossSrc = b => b.dk ? `單字書到今天＋寂天 U${b.u[0]}–U${b.u[1]}・` + [...new Set(b.dk.flat())].map(x => DKZ[x]).join('、') : b.src === 'mine' ? '你最後一次答錯的字' : b.src === 'cloze' ? `寂天克漏字 U${b.u[0]}–U${b.u[1]}` : b.src === 'day' ? '單字書到今天・' + (b.k.includes('verb') ? '動詞變化，加寂天文法' : '例句')
   : `寂天 U${b.u[0]}–U${b.u[1]}・` + b.j.map(x => ({e: '英翻中', c: '中翻英', s: '例句', g: '文法'})[x]).join('、');
-const bossSize = b => ({armor: () => `石甲 ${b.hp} 層`, greed: () => `寶箱 ${b.hp} 級`, bounce: () => `${b.hp} 題`, mine: () => `${b.hp / 2} 個字`, page: () => `血量 ${b.hp}・${b.pages} 篇文章`, heads: () => `3 顆頭各 ${b.heads[0]} 滴`, clock: () => `血量 ${b.hp}・時間 ${b.clock} 秒`, race: () => `${b.goal} 步`, swarm: () => `一開始 ${b.hp} 朵・滿 ${b.cap} 朵就輸`, bet: () => `血量 ${b.hp}・${b.n} 題`}[b.rule] || (() => '血量 ' + b.hp))()
-  + (b.life ? '・' + '❤️'.repeat(b.life) : '') + (['armor', 'page'].includes(b.rule) ? '・不限時' : b.rule === 'heads' || b.rule === 'clock' || b.rule === 'shift' ? '' : b.rule === 'mist' ? '' : `・每題 ${b.sec} 秒`);
+const bossSize = b => ({twin: () => `太陽、月亮各 ${b.heads[0]} 滴`, gates: () => `${b.hp} 道門・每道連對 ${b.need} 題`, doom: () => `血量 ${b.hp}・隕石 ${b.goal} 格`, haste: () => `血量 ${b.hp}・每題 ${b.sec} 秒，越來越快`, trial: () => `${b.hp} 題・時光倒流 ${b.pass} 次`, armor: () => `石甲 ${b.hp} 層`, greed: () => `寶箱 ${b.hp} 級`, bounce: () => `${b.hp} 題`, mine: () => `${b.hp / 2} 個字`, page: () => `血量 ${b.hp}・${b.pages} 篇文章`, heads: () => `3 顆頭各 ${b.heads[0]} 滴`, clock: () => `血量 ${b.hp}・時間 ${b.clock} 秒`, race: () => `${b.goal} 步`, swarm: () => `一開始 ${b.hp} 朵・滿 ${b.cap} 朵就輸`, bet: () => `血量 ${b.hp}・${b.n} 題`}[b.rule] || (() => '血量 ' + b.hp))()
+  + (b.life ? '・' + '❤️'.repeat(b.life) : '') + (['armor', 'page'].includes(b.rule) ? '・不限時' : b.rule === 'heads' || b.rule === 'clock' || b.rule === 'shift' ? '' : b.rule === 'mist' || b.rule === 'haste' ? '' : `・每題 ${b.sec} 秒`) + (b.sk ? `<br>牠會壓制技能：一場最多用 ${b.sk} 次` : '') + (b.fresh ? '<br>優先出你沒做過的題' : '');
 const starsOf = n => '<span class="st" aria-label="' + n + ' 顆星">' + '★'.repeat(n) + '<i>' + '★'.repeat(3 - n) + '</i></span>';
 const bossVar = id => { const c = (BSX[id] || {c: ['#2b2033', '#5a4a66']}).c; return `--a:${c[0]};--b:${c[1]}`; };
 const sayHTML = L => L ? `<span lang="en">${esc(L[0])}</span><small>${esc(L[1])}</small>` : '';
@@ -3568,6 +3614,7 @@ function weekendNotice(){   // 改版通知每個人只跳一次；伺服器還�
   if (!PIN_OK) return;
   const v2 = !!(CH && CH.boss), d = twDay(), k = v2 ? 'bossV2|' + $('seat').value : 'bossNote|' + $('seat').value + '|' + d.year + d.month + d.day, kt = 'teamV1|' + $('seat').value;
   if (!v2 && !isWeekend()) return;
+  if (v2 && CH.boss.gen >= 3) { const kh = 'hardV1|' + $('seat').value; let seen = true; try { seen = !!localStorage.getItem(kh); if (localStorage.getItem(k)) localStorage.setItem(kh, '1'); else seen = true; } catch (e) {} if (!seen) { chestQ.push({weekend: true, v2, hard: 1}); if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest(); return; } }   // 六隻高難度的：看過改版通知的人才跳，新來的人先看基本的
   let team = !!(v2 && CH.boss.raid), old = false;
   try { old = !!localStorage.getItem(k); if (localStorage.getItem(kt)) team = false; if (old && !team) return; localStorage.setItem(k, '1'); if (team) localStorage.setItem(kt, '1'); } catch (e) {}
   chestQ.push({weekend: true, v2, team, only: old});
@@ -3584,7 +3631,7 @@ async function openBoss(id){
   const seat = $('seat').value, old = BOSS && BOSS.seat === seat && BOSS.day === twToday();
   if (old) drawBoss(); else { $('bsHead').textContent = '載入中…'; $('bsList').innerHTML = ''; }   // 剛看過的先畫出來，新的到了再更新
   try { await loadJt(); } catch (e) {}
-  const j = await postJ({type: 'bossinfo', v: 2});
+  const j = await postJ({type: 'bossinfo', v: 2, g: v3Gen});
   if (seat !== $('seat').value) return;
   if (!j.ok) { if (!old) $('bsHead').textContent = '⚠️ ' + (j.error || '載入失敗'); return; }
   if (j.v !== 2) j.bosses.forEach(b => Object.assign(b, {rule: 'plain', life: b.hearts, src: 'jt', zone: 0, best: 0}));
@@ -3617,15 +3664,15 @@ function drawBossOne(b){
   let why = '';
   if (!v2) why = !j.open ? 'BOSS 戰只在週六、週日開放' : !b.unlocked ? '要先打倒前一隻才能挑戰' : j.left <= 0 ? '今天的次數用完了' : '';
   else if (!b.unlocked) why = `再打倒 ${j.zones[b.zone - 1].need - j.won} 隻不同的 BOSS 就能打牠`;
-  else if (b.rule === 'ear' && !TTS.ok) why = '這台裝置不能朗讀，換手機或電腦的 Chrome／Safari 再來打牠';
+  else if ((b.rule === 'ear' || b.rule === 'dictate') && !TTS.ok) why = '這台裝置不能朗讀，換手機或電腦的 Chrome／Safari 再來打牠';
   const no = v2 && !why ? b.spent ? '今天這隻的獎勵拿過了，這場不會再有代幣和掉寶，但是會記星星。' : !j.left ? '今天的獎勵都拿完了，這場不會有代幣和掉寶，但是會記星星。' : '' : '';
   $('bsHead').innerHTML = '<button type="button" class="ghostbtn" id="bsBack">← 全部 BOSS</button>';
   $('bsList').innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 150, {label: b.name})}<div><h3>${esc(b.name)}</h3><span class="bsdiff" style="background:${DIFFC[b.diff] || '#888'}">${esc(b.diff)}</span>${hot ? '<span class="bsdiff" style="background:#c98a12">今日懸賞 ×2</span>' : ''}<p class="say">${sayHTML(X.hi)}</p></div></div>` +
     `<div class="bshow"><b>怎麼打</b><p>${bossHow(b)}</p><p class="hint">${bossSize(b)}<br>題目：${bossSrc(b)}</p></div>` +
     `<div class="bshow"><b>打贏可以拿到</b><p>${prize}${pity ? '・' + pity : ''}${all ? '・寶物都拿到了，改成多給一半代幣' : ''}</p><div class="drops">${drops}</div></div>` +
-    (v2 ? `<div class="bsrec">${starsOf(b.best)}<span>你打倒過 ${b.beat} 次・全校 ${b.kills} 次</span><span class="hint">${b.rule === 'greed' ? '★ 開到第 3 級、★★ 第 4 級、★★★ 第 5 級' : b.rule === 'ear' ? '★★★ 全部用聽的、一題都沒錯；★★ 失誤 2 次以內' : '★★★ 一題都沒錯；★★ 錯 2 題以內'}</span></div>` : '') +
-    `<div class="bsgo">${why ? `<span class="hint">🔒 ${why}</span>` : b.rule === 'heads' ? `<span>先砍哪一顆頭？</span>${HEAD3.map((h, i) => `<button type="button" class="primary" data-go="${i}" style="background:${h[1]};color:#1c2321">${h[0]}</button>`).join('')}` : `<button type="button" class="primary" data-go="0">⚔️ 開打</button>`}` +
-    `${b.rule === 'ear' && !why ? '<button type="button" class="ghostbtn" id="bsHear">🔊 先試聽，確認有聲音</button>' : ''}<span class="hint" id="bsMsg" role="status">${no}</span></div>`;
+    (v2 ? `<div class="bsrec">${starsOf(b.best)}<span>你打倒過 ${b.beat} 次・全校 ${b.kills} 次</span><span class="hint">${b.rule === 'greed' ? '★ 開到第 3 級、★★ 第 4 級、★★★ 第 5 級' : b.rule === 'ear' ? '★★★ 全部用聽的、一題都沒錯；★★ 失誤 2 次以內' : b.rule === 'dictate' ? '★★★ 沒看中文、一個字都沒拼錯；★★ 失誤 2 次以內' : b.rule === 'trial' ? '★★★ 沒有用時光倒流；★★ 用 2 次以內' : '★★★ 一題都沒錯；★★ 錯 2 題以內'}</span></div>` : '') +
+    `<div class="bsgo">${why ? `<span class="hint">🔒 ${why}</span>` : b.heads ? `<span>${b.rule === 'gates' ? '先開哪一道門？' : b.rule === 'twin' ? '先打哪一個？' : '先砍哪一顆頭？'}</span>${headsOf(b).map((h, i) => `<button type="button" class="primary" data-go="${i}" style="background:${h[1]};color:#1c2321">${h[0]}${h[2] ? '・' + h[2] : ''}</button>`).join('')}` : `<button type="button" class="primary" data-go="0">⚔️ 開打</button>`}` +
+    `${(b.rule === 'ear' || b.rule === 'dictate') && !why ? '<button type="button" class="ghostbtn" id="bsHear">🔊 先試聽，確認有聲音</button>' : ''}<span class="hint" id="bsMsg" role="status">${no}</span></div>`;
   $('bsBack').onclick = () => { bossAt = ''; drawBoss(); };
   if ($('bsHear')) $('bsHear').onclick = () => TTS.say('Hello! Can you hear me?');
   const go = [...$('bsList').querySelectorAll('[data-go]')];
@@ -3660,14 +3707,14 @@ async function mineReady(b, go){
 }
 
 // ---------- 抽題：一半挑沒做過的，同一個字一場只出一次
-function bossPick(list, n, used){
+function bossPick(list, n, used, all){   // all＝沒做過的全部優先，不只一半
   const fresh = EX.seen && EX.seat === $('seat').value ? qi => !EX.seen.has(qidOf(qi)) : () => false, a = shuffle(list.slice()), out = [];
   const take = (xs, m) => { for (const qi of xs) { if (out.length >= m) break; const w = DATA.bank[qi].w; if (used.has(w)) continue; used.add(w); out.push(qi); } };
-  take(a.filter(fresh), Math.ceil(n / 2)); take(a, n);
+  take(a.filter(fresh), all ? n : Math.ceil(n / 2)); take(a, n);
   return shuffle(out);
 }
 async function bossDecks(b){
-  const jt = (js, u) => JT.idx.filter(qi => { const q = DATA.bank[qi]; return q.u >= u[0] && q.u <= u[1] && js.includes(q.j) && (b.rule !== 'spell' || /^[a-z]{3,9}$/.test(q.w)); }), used = new Set();
+  const jt = (js, u) => JT.idx.filter(qi => { const q = DATA.bank[qi]; return q.u >= u[0] && q.u <= u[1] && js.includes(q.j) && (b.rule !== 'spell' || /^[a-z]{3,9}$/.test(q.w)) && (b.rule !== 'dictate' || (/^[a-z]{4,9}$/.test(q.w) && !HOMO.has(q.w))); }), used = new Set();
   if (b.rule === 'mine') return {words: shuffle(minePool().slice(0, 24)).slice(0, b.hp / 2)};   // 最近錯的優先
   if (b.src === 'cloze') {
     let ps = [];
@@ -3679,6 +3726,10 @@ async function bossDecks(b){
     await loadCloze(pick.map(c => c.u));
     return {decks: [pick.flatMap(c => [0, 1, 2, 3, 4].map(k => ({u: c.u, p: c.p, b: k})))]};
   }
+  if (b.dk) {   // 混好幾種題型：每一種先各抽一點，再洗在一起，數量才平均
+    const main = [...new Set(DATA.days.slice(0, todayIdx() + 1).flat())], n = {twin: 44, gates: 14, doom: 34, trial: b.hp + b.pass + 3}[b.rule] || 40;
+    return {decks: b.dk.map(d => { const L = d.map(k => bossPick(k.length === 1 ? jt([k], b.u) : main.filter(qi => DATA.bank[qi].k === k), Math.ceil(n / d.length) + 2, used, 1)), out = []; for (let i = 0; out.length < n && L.some(x => x.length); i++) { const x = shuffle(L.filter(y => y.length)); x.forEach(y => out.push(y.pop())); } return out; })};
+  }
   if (b.src === 'day') {
     const main = [...new Set(DATA.days.slice(0, todayIdx() + 1).flat())].filter(qi => b.k.includes(DATA.bank[qi].k)), n = b.rule === 'armor' ? 40 : b.hp;
     if (!b.j) return {decks: [bossPick(main, n, used)]};
@@ -3686,7 +3737,7 @@ async function bossDecks(b){
   }
   if (b.rule === 'heads') return {decks: b.j.map((x, i) => bossPick(jt([x], b.u), b.heads[i] + b.life, used))};
   if (b.ph) return {decks: b.ph.map(p => bossPick(jt(p.j || b.j, b.u), {armor: p.hp * p.need + b.life * p.need, clock: p.hp + 12}[p.rule] || p.hp + b.life, used))};
-  return {decks: [bossPick(jt(b.j, b.u), {greed: b.hp * (b.need || 1) + b.life, swarm: 70, race: 30, bomb: 34, spell: 34, bet: b.n + 4, guard: 60, clock: b.hp + 40, armor: b.hp * b.need + b.life * b.need}[b.rule] || b.hp + b.life, used)]};
+  return {decks: [bossPick(jt(b.j, b.u), {greed: b.hp * (b.need || 1) + b.life, swarm: 70, race: 30, bomb: 34, spell: 34, dictate: b.hp + b.life, haste: b.hp + b.life, bet: b.n + 4, guard: 60, clock: b.hp + 40, armor: b.hp * b.need + b.life * b.need}[b.rule] || b.hp + b.life, used, b.fresh)]};
 }
 async function bossGo(b, aim, btns){
   const msg = t => { if ($('bsMsg')) $('bsMsg').textContent = t; };
@@ -3703,7 +3754,7 @@ async function bossGo(b, aim, btns){
   const s = session;
   s.items = []; s.order = [];
   s.bs = {b, S: bossNew(b), D, aim, back: [], log: [], v2: BOSS.v === 2, hot: BOSS.v === 2 && hotOf(b), paid: BOSS.v !== 2 || (!b.spent && BOSS.left > 0), say: (BSX[b.id] || {}).hi};
-  s.kind = b.src === 'cloze' ? 'cloze' : b.src === 'mine' ? 'all' : b.src === 'day' ? b.k.concat(b.j ? ['jt'] : []).join('+') : 'jt';
+  s.kind = b.dk ? [...new Set(b.dk.flat().map(x => x.length === 1 ? 'jt' : x))].join('+') : b.src === 'cloze' ? 'cloze' : b.src === 'mine' ? 'all' : b.src === 'day' ? b.k.concat(b.j ? ['jt'] : []).join('+') : 'jt';
   s.rangeText = 'BOSS 戰｜' + b.name;
   $('quiz').classList.add('survmode', 'bossmode'); $('bossBar').classList.remove('hidden'); $('bossBar').style.cssText = bossVar(b.id);
   $('quitBtn').textContent = '撤退';
@@ -3715,7 +3766,7 @@ function bossDeal(s){
   let c;
   if (r === 'mine') { const w = D.words.shift(); c = {st: w.qs[w.i++ % w.qs.length], w}; }
   else if (r === 'bounce' && G.back.length && (G.back[0].at <= S.n || !D.decks[0].length)) c = {st: G.back.shift().st, again: 1};
-  else if (r === 'heads') { if (!(S.heads[G.aim] > 0)) G.aim = S.heads.findIndex(x => x > 0); c = {st: D.decks[G.aim].shift(), x: G.aim}; }
+  else if (S.heads.length) { if (!(S.heads[G.aim] > 0) || !D.decks[G.aim].length) G.aim = S.heads.findIndex((x, i) => x > 0 && D.decks[i].length); c = G.aim < 0 ? {} : {st: D.decks[G.aim].shift(), x: G.aim}; }
   else if (r === 'raid') c = D.cards.shift() || {};
   else if (r === 'tower') { const t = twType(S.lv), d = D.decks[t].length ? D.decks[t] : D.decks.find(x => x.length) || []; c = {st: d.shift(), x: S.part ? 0 : G.pick}; if (!S.part) G.pick = 0; }
   else if (r === 'guard') c = {st: D.decks[0].shift(), x: G.aim ? 1 : 0};
@@ -3737,7 +3788,10 @@ function bossShow(s){
   if (G.cur.again) $('qDay').textContent = '🔁 彈回來的題';
   if (G.tm && G.cur.x) $('qDay').textContent = '🎯 隊友留下的破綻';
   box.classList.toggle('mist', fog || R.rule === 'bet');
-  if (R.rule === 'spell') spellUI(s);
+  if (SPL(R.rule)) spellUI(s);
+  if (S.heads.length && b.rule !== 'heads') $('qDay').textContent = headsOf(b)[G.cur.x][0];
+  if (R.rule === 'trial') trialUI(s);
+  if (R.rule === 'dictate') dictUI(s, q);
   if (R.rule === 'tower') { if (!S.part && G.eye) skDrop(s, Math.min(2, G.eye)); $('qDay').textContent = `第 ${S.lv + 1} 層`; }
   if (G.sk && G.sk.j === 'dragoon' && skAuto(G) && S.run >= DRG_RUN[rankOf('dragoon', ME.st) - 1]) skDrop(s, 1);   // 龍騎士
   if (fog) {
@@ -3760,7 +3814,7 @@ function bossShow(s){
     });
     TTS.say(w, .85);
   }
-  const sec = R.rule === 'heads' ? R.secs[S.heads.filter(x => x > 0).length - 1] : R.rule === 'clock' ? Q.t : fog || R.rule === 'bet' ? R.think || 15 : R.rule === 'tower' ? twSec(G) : R.rule === 'duel' ? R.mv[G.cur.x].sec : R.sec || 0;
+  const sec = R.rule === 'haste' ? Math.max(R.min, R.sec - R.step * Q.run) : R.rule === 'heads' ? R.secs[S.heads.filter(x => x > 0).length - 1] : R.rule === 'clock' ? Q.t : fog || R.rule === 'bet' ? R.think || 15 : R.rule === 'tower' ? twSec(G) : R.rule === 'duel' ? R.mv[G.cur.x].sec : R.sec || 0;
   if (R.rule !== 'clock') $('bossBar').style.setProperty('--ice', 0);
   G.t0 = G.tv = Date.now(); G.limit = sec * 1000;
   drawArena(s);
@@ -3790,29 +3844,31 @@ function bossTick(){
   $('qProg').textContent = progText(s);
   const bm = $('arBomb'); if (bm) { const z = left <= 2000 ? 4 : left <= 5000 ? 2 : 1; bm.className = 'bmb z' + z; bm.innerHTML = `<b>💣 ${(left / 1000).toFixed(1)}</b><span>現在答對打 <b>${z}</b> 滴</span>`; }
   if (left > 0) return;
-  if (G.veil && G.R.rule !== 'spell') bossUnveil(); else if (!skHold(s)) { G.veil = false; bossStop(s); answer(-1); }
+  if (G.veil && !SPL(G.R.rule)) bossUnveil(); else if (!skHold(s)) { G.veil = false; bossStop(s); answer(-1); }
 }
 function bossProg(s){
   const {b, S, left, limit, R, veil} = s.bs; if (!R) return '';
-  return (b.life && !s.bs.bt ? '❤️'.repeat(Math.max(0, S.life)) + '🖤'.repeat(Math.max(0, b.life - S.life)) + ' ' : '') + `第 ${S.n + (s.answered ? 0 : 1)}${b.rule === 'raid' || b.rule === 'duel' || b.rule === 'bet' ? ' / ' + b.n : ''} 題` + (limit && !s.answered && R.rule !== 'clock' ? `・⏱ ${Math.ceil(left / 1000)} 秒${veil && R.rule !== 'spell' ? '想' : ''}` : '');
+  return (b.life && !s.bs.bt ? '❤️'.repeat(Math.max(0, S.life)) + '🖤'.repeat(Math.max(0, b.life - S.life)) + ' ' : '') + `第 ${S.n + (s.answered ? 0 : 1)}${b.rule === 'raid' || b.rule === 'duel' || b.rule === 'bet' ? ' / ' + b.n : ''} 題` + (limit && !s.answered && R.rule !== 'clock' ? `・⏱ ${Math.ceil(left / 1000)} 秒${veil && !SPL(R.rule) ? '想' : ''}` : '');
 }
 // 答完一題：照規則算一次，畫面跟著動
 function bossAnswer(s, ok, oi){
   const G = s.bs, {b, S, cur, R, Q} = G, id = s.log[s.log.length - 1][0], was = {hp: S.hp, life: S.life};
   bossStop(s);
   let ms = G.frozen != null ? G.frozen : Math.max(0, Date.now() - G.t0);   // 時間暫停：停住以後的時間不算
-  if (R.rule === 'spell') { $('qOpts').classList.remove('spl'); const z = $('qOpts').querySelector('.splbox'); if (z) z.remove(); G.spHint = G.spKey = null; }
+  { const k = $('qOpts').querySelector('.skipbtn'); if (k) k.remove(); }
+  if (SPL(R.rule)) { $('qOpts').classList.remove('spl'); const z = $('qOpts').querySelector('.splbox'); if (z) z.remove(); G.spHint = G.spKey = null; }
   if (oi < 0 && R.rule === 'clock') ms = Math.max(ms, Math.ceil(Q.t * 1000));   // 時間到：確定兩邊都算成歸零
   const w = cur.w ? cur.w.w : typeof cur.st === 'number' ? DATA.bank[cur.st].w : ''; G.lw = ok ? w : '';
   G.log.push([id, oi, ms, cur.x]);
   bossStep(b, S, {ok, ms, q: id, w, x: cur.x});
   if (G.tm) tmStep(s);
-  if (ok && G.sk && G.sk.j === 'alchemist' && S.run % 5 === 0) G.sk.n++;   // 煉金術士：每連對 5 題多一次
+  if (ok && G.sk && G.sk.j === 'alchemist' && S.run % 5 === 0 && !b.sk) G.sk.n++;   // 煉金術士：每連對 5 題多一次
   const ev = S.ev, X = G.bt ? G.bt.X : BSX[b.id] || {};
   if (ev.back) G.back.push({st: cur.st, at: S.n + 3}); else if (R.rule === 'bounce' && !ok) G.back.push({st: cur.st, at: S.n + 3});
   if (R.rule === 'mine') { if (S.m[w] >= 2) (G.got = G.got || []).push(w); else G.D.words.splice(ok ? G.D.words.length : 2, 0, cur.w); }
-  G.say = G.tm && G.tm.extra ? X.combo : S.over === 'win' ? X.bye : S.over === 'lose' ? X.ha : ev.shift ? (X.shift || [])[S.k - 1] : ev.cut && X.cut ? X.cut : ev.block ? X.block : ev.slam ? X.slam : !ok ? X.miss : ev.crash || ev.page || ev.up || ev.weak || S.right % 4 === 2 ? X.hit : null;
-  if (R.rule === 'ear') $('qText').innerHTML = `<span class="jw">${esc(DATA.bank[cur.st].w)}</span>`;   // 答完把字亮出來
+  G.say = G.tm && G.tm.extra ? X.combo : S.over === 'win' ? X.bye : S.over === 'lose' ? X.ha : ev.skip ? X.skip : ev.rise ? X.rise : ev.shift ? (X.shift || [])[S.k - 1] : ev.cut && X.cut ? X.cut : ev.block ? X.block : ev.slam ? X.slam : !ok ? X.miss : ev.crash || ev.page || ev.up || ev.weak || S.right % 4 === 2 ? X.hit : null;
+  if (S.heads.length && b.rule === 'twin') G.aim = S.heads[1 - cur.x] > 0 ? 1 - cur.x : cur.x;   // 雙子：下一題先幫他換邊，不想換再自己點
+  if (R.rule === 'ear' || R.rule === 'dictate') $('qText').innerHTML = `<span class="jw">${esc(DATA.bank[cur.st].w)}</span>`;   // 答完把字亮出來
   if (ev.shield || S.part) G.aim = b.rule === 'guard' ? 0 : G.aim;   // 盾舉好了，下一題換回攻擊
   drawArena(s);
   heroAct($('arHero'), ok ? 'atk' : 'ouch');
@@ -3823,11 +3879,11 @@ function bossFx(s, ok, was){
   if (s.bs.bt) return bstFx(s, ok, was);
   const {S, b} = s.bs, pic = $('arPic'), ev = S.ev; if (!pic) return;
   const d = document.createElement('span'), lost = was.hp - S.hp;
-  d.className = 'dmg' + (lost > 0 ? '' : ' no'); d.textContent = lost > 0 ? '−' + lost : ev.back ? '🔁' : ev.cold ? '❄️ −' + ((b.ph ? b.ph[S.k] : b).loss || 0) + ' 秒' : lost < 0 ? '+' + -lost : !ok || ev.slam ? '💥' : ev.shield ? '🛡️' : b.rule === 'greed' ? '🪙' : '喀！';
+  d.className = 'dmg' + (lost > 0 ? '' : ' no'); d.textContent = ev.skip ? '⏪' : ev.rise ? '☀️🌙 +' + ev.rise : lost > 0 ? '−' + lost : ev.back ? '🔁' : ev.cold ? '❄️ −' + ((b.ph ? b.ph[S.k] : b).loss || 0) + ' 秒' : lost < 0 ? '+' + -lost : !ok || ev.slam ? '💥' : ev.shield ? '🛡️' : b.rule === 'greed' ? '🪙' : '喀！';
   s.bs.fxMs = 0;
   if ($('ar3d') && V3 === 2) {
     const r = $('ar3d').getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) $('ar3d').scrollIntoView({block: 'nearest'});   // 按最下面的選項時，舞台可能已經捲出畫面
-    try { s.bs.fxMs = S3.fx(lost > 0 ? 'hit' : ev.slam ? 'bite' : ok ? ev.shield ? 'guard' : 'tap' : ev.block ? 'block' : 'bite', d.textContent, {job: heroOn() ? heroMe().a.job : '', run: S.run, big: !!(ev.crash || ev.cut || ev.up || ev.shift || ev.weak || lost >= 4), back: ev.block && lost > 0, boss: s.bs.tw ? twGuard(Math.max(0, S.lv - (ev.up ? 1 : 0))) : b.id, word: s.bs.lw}) || 0; } catch (e) { console.error('[3D]', e); }
+    try { s.bs.fxMs = S3.fx(ev.skip ? 'guard' : lost > 0 ? 'hit' : ev.slam ? 'bite' : ok ? ev.shield ? 'guard' : 'tap' : ev.block ? 'block' : 'bite', d.textContent, {job: heroOn() ? jobOf(ME.a) : '', run: S.run, big: !!(ev.crash || ev.cut || ev.up || ev.shift || ev.weak || (lost >= 4 && b.rule !== 'doom')), back: ev.block && lost > 0, boss: s.bs.tw ? twGuard(Math.max(0, S.lv - (ev.up ? 1 : 0))) : b.id, word: s.bs.lw}) || 0; } catch (e) { console.error('[3D]', e); }
   }
   pic.appendChild(d); setTimeout(() => d.remove(), 1000);
   if (s.bs.tm && s.bs.tm.extra) { const x = document.createElement('span'); x.className = 'dmg combo'; x.textContent = '合體技 −' + s.bs.tm.extra; setTimeout(() => { pic.appendChild(x); setTimeout(() => x.remove(), 1600); }, 500); }
@@ -3849,7 +3905,7 @@ function bossAfter(s, ok){
   if (G.tw && S.over) { top(S.over === 'win' ? `👑 登頂！${b.top} 層都爬完了！` : `💀 心用完了！這次爬到第 ${S.lv} 層`, S.over === 'win'); nb.textContent = '看結果'; look(); return; }
   if (G.tw && ev.up) { twAfter(s, top, look); return; }
   if (S.over === 'win') { top(b.rule === 'race' ? '🏁 你先到終點！超越自己了！' : b.rule === 'greed' ? '🎁 寶箱開到最高的第 5 級！' : `⚔️ 你打倒了${esc(b.name)}！`, 1); nb.textContent = '領取戰利品'; look(); return; }
-  if (S.over === 'lose') { top(b.rule === 'greed' ? '💀 被咬了！寶箱裡的東西全部吐回去了' : b.rule === 'page' ? `💀 文章補完了，${esc(b.name)}還剩 ${S.hp} 滴血` : R.rule === 'race' ? `🏁 影子先到終點了，你還差 ${S.hp} 步` : R.rule === 'swarm' ? `🍄 滿 ${b.cap} 朵了！森林被菇菇佔領` : R.rule === 'bet' && S.life > 0 ? `💨 ${b.n} 題打完，牠溜走了！還剩 ${S.hp} 滴血` : R.rule === 'clock' ? `🧊 時間歸零，你被凍住了！${esc(b.name)}還剩 ${S.hp} 滴血` : `💀 心用完了！${esc(b.name)}還剩 ${S.hp} 滴血`); nb.textContent = '看結果'; look(); return; }
+  if (S.over === 'lose') { top(b.rule === 'doom' ? `☄️ 隕石撞上來了！牠還剩 ${S.hp} 滴血` : b.rule === 'trial' ? `⌛ 唯一的一顆心沒了。你撐過了 ${S.right} 題` : b.rule === 'greed' ? '💀 被咬了！寶箱裡的東西全部吐回去了' : b.rule === 'page' ? `💀 文章補完了，${esc(b.name)}還剩 ${S.hp} 滴血` : R.rule === 'race' ? `🏁 影子先到終點了，你還差 ${S.hp} 步` : R.rule === 'swarm' ? `🍄 滿 ${b.cap} 朵了！森林被菇菇佔領` : R.rule === 'bet' && S.life > 0 ? `💨 ${b.n} 題打完，牠溜走了！還剩 ${S.hp} 滴血` : R.rule === 'clock' ? `🧊 時間歸零，你被凍住了！${esc(b.name)}還剩 ${S.hp} 滴血` : `💀 心用完了！${esc(b.name)}還剩 ${S.hp} 滴血`); nb.textContent = '看結果'; look(); return; }
   if (b.rule === 'greed' && ev.up) {
     const m = G.hot ? 2 : 1, now = b.prize[S.lv - 1], nx = b.prize[S.lv], pay = p => G.paid ? `${p[0] * m} 🪙${p[1] ? `・掉寶 ${Math.min(100, p[1] * m)}%` : ''}` : '練習，沒有獎勵';
     nb.classList.add('hidden');
@@ -3858,7 +3914,11 @@ function bossAfter(s, ok){
     look(); return;
   }
   if (ev.shift) { const p = b.ph[S.k]; top(`${PHASE[p.rule][0]} ${esc(b.name)}換上「${PHASE[p.rule][1]}」面具！`); fb.insertAdjacentHTML('afterbegin', `<span class="why">${bossHow(Object.assign({}, p, {life: 0})).replace('沒有心，只有一條時間。', '這一段答錯不扣心，扣時間。')}${p.rule === 'rush' ? `每題只有 ${p.sec} 秒，答錯扣心！` : ''}</span>`); nb.textContent = '繼續打'; look(); return; }
-  if (ev.cut) { top('🗡️ 砍掉一顆頭！每題時間變多了。下一顆要打哪個？點上面的頭，或直接按下一題。', 1); look(); return; }
+  if (ev.skip) { const t = fb.querySelector('b'); if (t) t.textContent = t.textContent.replace('⏱ 時間到！', '⏪ 時光倒流，跳過這一題。'); top(`⏳ 還可以倒流 ${b.pass - S.part} 次。這題看懂，下次就不用跳了`, 1); look(); return; }
+  if (ev.rise) { top(`☀️🌙 太慢了！牠帶著 ${ev.rise} 滴血站起來了`); look(); return; }
+  if (ev.cut && b.rule === 'twin') { top(`⚡ 打倒一個了！${b.gap} 題內把另一個也打倒`, 1); if (!ok) return; }
+  else if (ev.cut && b.rule === 'gates') { top(`🚪 「${headsOf(b)[G.cur.x][0]}」的門開了！下一道要開哪個？點上面的門，或直接按下一題`, 1); look(); return; }
+  else if (ev.cut) { top('🗡️ 砍掉一顆頭！每題時間變多了。下一顆要打哪個？點上面的頭，或直接按下一題。', 1); look(); return; }
   if (ev.split) top(`🍄 又長出 ${b.split} 朵！現在 ${S.hp} 朵，滿 ${b.cap} 朵就輸`);
   if (ev.block) top(G.tw ? '🛡️ 護盾幫你擋掉了，不扣心' : `🛡️ 擋下衝撞，反擊 ${b.back} 滴！`, !G.tw);
   if (ev.slam) top(`💥 牠衝過來了！沒有舉盾，少 ${b.slam} 顆心`);
@@ -3880,7 +3940,7 @@ function bossNext(s){
 // 舞台本身在 docs/stage3d.js（原始檔 tools/stage3d/stage3d.src.js，改完跑 tools/stage3d/build.sh）。
 try { const m = /[?&]3d=([01])/.exec(location.search); if (m) localStorage.setItem('v3', m[1]); } catch (e) {}
 const V3ON = () => { try { return localStorage.getItem('v3') === '1'; } catch (e) { return false; } };
-const V3V = '2a09eaf2';
+const V3V = '05840b68';
 let V3 = 0;   // 0 還沒載、1 載入中、2 可以用、-1 這台不能用
 function v3Load(then){
   if (V3) return; V3 = 1; const x = document.createElement('script'); x.src = 'stage3d.js?v=' + V3V; x.onload = () => { V3 = window.S3 ? 2 : -1; then(); }; x.onerror = () => { V3 = 0; }; document.head.appendChild(x);
@@ -3904,7 +3964,7 @@ function v3Draw(s, o){
   if (V3 < 2) { v3Load(() => { if (session === s && s.bs) drawArena(s); }); return; }
   const el = $('bossBar'); let x = $('ar3d'); if (!x) { x = document.createElement('div'); x.id = 'ar3d'; el.prepend(x); } el.classList.add('d3');
   const id = G.tw ? twGuard(G.S.over ? Math.max(0, G.S.lv - (G.S.over === 'win')) : G.S.lv) : b.id, me = heroOn() ? heroMe() : null, sz = b.rule === 'combo' ? .72 + Math.max(0, G.S.hp) / G.S.max * .28 : 1;
-  try { S3.mount(x, {run: G.v3 = G.v3 || Date.now(), id: b.id, tower: !!G.tw, lv: G.S.lv, tint: (BSX[b.id] || {c: []}).c[1], boss: AV.boss(id, 300, o), bossKey: id + JSON.stringify(o) + (b.rule === 'race' ? JSON.stringify(ME && ME.a) : ''), hero: me ? heroPic(me, {mini: 1, size: 300}) : '', heroKey: me ? JSON.stringify([me.a, me.petLv]) : '', size: sz, rage: o.m === 1 && b.rule !== 'greed', snd: v3Snd, over: G.S.over || '', lost: () => { V3 = -1; v3Off(); }}); }
+  try { S3.mount(x, {run: G.v3 = G.v3 || Date.now(), id: b.id, tower: !!G.tw, lv: G.S.lv, tint: (BSX[b.id] || {c: []}).c[1], boss: AV.boss(id, 300, o), bossKey: id + JSON.stringify(o) + (b.rule === 'race' ? JSON.stringify(ME && ME.a) : ''), hero: me ? heroPic(me, {mini: 1, size: 300}) : '', heroKey: me ? JSON.stringify([me.a, me.petLv]) : '', size: sz, prog: b.rule === 'doom' ? G.S.part / b.goal : 0, rage: o.m === 1 && b.rule !== 'greed', snd: v3Snd, over: G.S.over || '', lost: () => { V3 = -1; v3Off(); }}); }
   catch (e) { V3 = -1; try { S3.stop(); } catch (er) {} v3Off(); }
 }
 // ---------- 戰鬥畫面上方：牠、血條、這一隻自己的機制
@@ -3929,7 +3989,7 @@ function drawArena(s){
   $('arMech').querySelectorAll('[data-h]').forEach(x => x.onclick = () => {
     G.aim = +x.dataset.h; if (s.answered) { next(); return; }
     $('arMech').querySelectorAll('[data-h]').forEach(y => y.setAttribute('aria-pressed', y === x));
-    $('arHint').textContent = G.aim === G.cur.x ? '' : '下一題換打這顆';
+    $('arHint').textContent = G.aim === G.cur.x ? '' : b.rule === 'gates' ? '下一題換這道門' : b.rule === 'twin' ? '下一題換打這個' : '下一題換打這顆';
   });
 }
 function bossMech(G, R, Q){
@@ -3954,6 +4014,12 @@ function bossMech(G, R, Q){
     case 'bomb': return session.answered ? `<span>${Q.ev.boom === 4 ? '💥 大爆炸！' : Q.ev.boom ? '💣 丟回去了' : '💥 炸在自己手上'}</span>` : `<span class="bmb" id="arBomb"><b>💣 ${R.sec.toFixed(1)}</b><span>越晚答對，炸得越大</span></span>`;
     case 'spell': return '<span>一次拼對打 2 滴，點錯過打 1 滴</span>';
     case 'tower': return `<span>${pip(Q.m.cut ? 2 : R.per, Q.part)}</span><span>${['英翻中', '單字書例句', '中翻英', '寂天例句'][twType(Q.lv)]}</span>${Q.m.sh ? '<span class="tagx">🛡️ 護盾</span>' : ''}${Q.m.bet ? '<span class="tagx">🔥 全對多爬一層</span>' : ''}${G.add ? `<span class="tagx">⏳ +${G.add} 秒</span>` : ''}${G.eye ? `<span class="tagx">👁️ ×${G.eye}</span>` : ''}`;
+    case 'dictate': return '<span>直接拼對打 3 滴，看中文或點錯過各少 1 滴</span>';
+    case 'haste': { const t = Math.max(R.min, R.sec - R.step * Q.run), d = Q.run >= 9 ? 3 : Q.run >= 4 ? 2 : 1; return `<span class="spd" style="--k:${((R.sec - t) / (R.sec - R.min)).toFixed(2)}"><i></i></span><span>每題 <b>${t.toFixed(1)}</b> 秒・下一下打 <b>${d}</b> 滴</span>`; }
+    case 'twin': { const lone = Q.part && Q.hp > 0; return `<span class="hds two">${headsOf(R).map((h, i) => `<button type="button" data-h="${i}" style="--c:${h[1]}" aria-pressed="${G.aim === i}"${Q.heads[i] > 0 ? '' : ' disabled'}><b>${h[0]}・${h[2]}</b><span>${Q.heads[i] > 0 ? `${Q.heads[i]} 滴` : `倒了，再 ${Q.part} 題會站起來`}</span></button>`).join('')}</span><span id="arHint" class="arh">${lone ? `<b>⚡ ${Q.part} 題內打倒另一個！</b>` : Q.run ? '換邊打：2 滴' : '輪流打、連續答對，一下 2 滴'}</span>`; }
+    case 'gates': return `<span class="gts">${headsOf(R).map((h, i) => `<button type="button" data-h="${i}" style="--c:${h[1]}" aria-pressed="${G.aim === i}"${Q.heads[i] > 0 ? '' : ' disabled'}><b>${h[0]}</b><span>${Q.heads[i] > 0 ? '●'.repeat(Q.m[i] || 0) + '○'.repeat(R.need - (Q.m[i] || 0)) : '✓ 開了'}</span></button>`).join('')}</span><span id="arHint" class="arh"></span>`;
+    case 'doom': { const far = Math.max(0, R.goal - Q.part); return `<span class="fall"><i style="width:${Q.part / R.goal * 100}%"></i><span style="left:${Math.max(4, Math.min(94, Q.part / R.goal * 100))}%">☄️</span><b>🌍</b></span><span>還有 <b>${far}</b> 格・下一下打 <b>${Math.min(R.peak, Q.run + 1)}</b> 滴</span>`; }
+    case 'trial': return `<span class="sand">${'⏳'.repeat(R.pass - Q.part)}<i>${'⏳'.repeat(Q.part)}</i></span><span>撐過 <b>${Q.right}</b> / ${R.hp} 題・只有一顆心</span>`;
     case 'raid': return tmMech(G, R, Q);
     default: return '';
   }
@@ -3969,7 +4035,7 @@ async function finishBoss(s){
   const draw = body => { box.innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 132, {m: win || took ? 2 : 0, lv: took, cut: S.heads.map(x => x <= 0), ph: S.k}) || ''}<div><h3>${win ? `打倒了${esc(b.name)}！` : took ? `從寶箱裡帶走第 ${took} 級` : S.over ? `輸給了${esc(b.name)}` : '撤退了'}</h3><p class="say">${sayHTML(win || took ? X.bye : X.ha)}</p></div></div><div class="bsres" role="status">${body}</div>`; box.classList.remove('hidden'); };
   const send = async () => {
     draw('<span class="hint">結算中…</span>');
-    const j = await postJ(G.v2 ? {type: 'boss', v: 2, boss: b.id, log: G.log, secs, take: G.take || 0} : {type: 'boss', boss: b.id, answers: G.log.map(x => [x[0], x[1]]), secs});
+    const j = await postJ(G.v2 ? {type: 'boss', v: 2, g: v3Gen, boss: b.id, log: G.log, secs, take: G.take || 0} : {type: 'boss', boss: b.id, answers: G.log.map(x => [x[0], x[1]]), secs});
     if (session !== s && !$('result').contains(box)) return;
     if (!j.ok) { draw(`<span>⚠️ 這場的結果沒有記到：${esc(j.error || '網路不穩')}</span><button type="button" class="ghostbtn" id="rbAgain">再送一次</button>`); $('rbAgain').onclick = send; return; }
     const L = [];
@@ -4480,20 +4546,20 @@ function drawHi(msg){
 }
 
 // ---------- 技能：只在網頁上生效，都是「幫你答題」，不改 BOSS 的規則，所以伺服器重算不受影響
-function skInit(G){ const j = heroOn() ? jobOf(ME.a) : 'free'; return j === 'free' || G.tm || G.bt || G.b.rule === 'page' ? null : {j, n: SK_N[rankOf(j, ME.st) - 1] + (G.moreSk || 0)}; }
-const skAuto = G => { const r = G.R && G.R.rule, j = G.sk && G.sk.j; return !!r && r !== 'spell' && (['sword', 'ninja', 'dragoon'].includes(j) || (j === 'guardian' && G.limit > 0 && r !== 'clock' && r !== 'bomb')); };   // 自動發動的，不用按
+function skInit(G){ const j = heroOn() ? jobOf(ME.a) : 'free'; return j === 'free' || G.tm || G.bt || G.b.rule === 'page' ? null : {j, n: Math.min(G.b.sk || 99, SK_N[rankOf(j, ME.st) - 1] + (G.moreSk || 0))}; }
+const skAuto = G => { const r = G.R && G.R.rule, j = G.sk && G.sk.j; return !!r && !SPL(r) && (['sword', 'ninja', 'dragoon'].includes(j) || (j === 'guardian' && G.limit > 0 && r !== 'clock' && r !== 'bomb')); };   // 自動發動的，不用按
 function skHTML(G, s){
   if (G.sk === undefined) G.sk = skInit(G); const k = G.sk; if (!k) return '';
   const J = HJOB[k.j], auto = skAuto(G);
   if (auto && k.j === 'dragoon') { const n = DRG_RUN[rankOf('dragoon', ME.st) - 1]; return `<span class="askill" style="--jc:${AV.jobc.dragoon[0]}">${J.ic} ${G.S.run >= n ? '龍之氣勢發動中！' : `再連對 ${n - G.S.run} 題發動龍之氣勢`}</span>`; }
-  return `<button type="button" class="askill" id="arSk" ${k.n < 1 || auto || s.answered || G.veil && !(G.R && G.R.rule === 'spell') || G.used ? 'disabled' : ''} style="--jc:${AV.jobc[k.j][0]}">${J.ic} ${G.R && G.R.rule === 'spell' ? '提示一個字母' : J.sk} ×${k.n}${auto && k.n ? `（${k.j === 'guardian' ? '時間到' : '答錯'}自動用）` : ''}</button>`;
+  return `<button type="button" class="askill" id="arSk" ${k.n < 1 || auto || s.answered || G.veil && !(G.R && SPL(G.R.rule)) || G.used ? 'disabled' : ''} style="--jc:${AV.jobc[k.j][0]}">${J.ic} ${G.R && SPL(G.R.rule) ? '提示一個字母' : J.sk} ×${k.n}${auto && k.n ? `（${k.j === 'guardian' ? '時間到' : '答錯'}自動用）` : ''}</button>`;
 }
 function skSay(t){ const b = $('bossBar').querySelector('.say'); if (b) b.innerHTML = `<span>${t}</span>`; heroAct($('arHero'), 'atk'); if (SND.on) { SND.init(); [660, 880, 1175].forEach((f, i) => SND.tone(f, i * .06, .14)); } }
 function skDrop(s, n){ const c = DATA.bank[s.items[s.i]].c, L = shuffle([...$('qOpts').querySelectorAll('.opt')].filter(b => +b.dataset.oi !== c && !b.disabled)).slice(0, n); L.forEach(b => { b.disabled = true; b.classList.add('gone'); }); return L.length; }
 function skUse(){
   const s = session, G = s && s.bs, k = G && G.sk; if (!k || k.n < 1 || s.answered || G.used) return;
   const r = G.R.rule;
-  if (r === 'spell') { if (!G.spHint) return; k.n--; G.used = 1; G.spHint(); skSay('提示一個字母！'); drawSk(s); return; }
+  if (SPL(r)) { if (!G.spHint) return; k.n--; G.used = 1; G.spHint(); skSay('提示一個字母！'); drawSk(s); return; }
   if (G.veil || typeof G.cur.st !== 'number' || skAuto(G)) return;
   const q = DATA.bank[G.cur.st], drop1 = () => { skDrop(s, 1); skSay('刪掉一個錯的'); };
   if (k.j === 'sage') { skDrop(s, 2); skSay('慧眼！刪掉兩個錯的'); }
@@ -4509,7 +4575,7 @@ function skUse(){
   k.n--; G.used = 1; drawSk(s);
 }
 function skSwap(s){   // 這一題換成同一疊的下一題；換不了就回 false
-  const G = s.bs, r = G.R.rule, dk = r === 'mine' || G.cur.again ? null : G.D.decks[G.b.ph ? G.S.k : r === 'heads' ? G.cur.x : r === 'tower' ? twType(G.S.lv) : 0];
+  const G = s.bs, r = G.R.rule, dk = r === 'mine' || G.cur.again ? null : G.D.decks[G.b.ph ? G.S.k : G.S.heads.length ? G.cur.x : r === 'tower' ? twType(G.S.lv) : 0];
   if (!dk || !dk.length) return false;
   G.cur.st = dk.shift(); s.items[s.i] = G.cur.st; s.order[s.i] = shuffle([0, 1, 2, 3]); G.sk.n--; show(); return true;
 }
@@ -4519,7 +4585,7 @@ function skHold(s){   // 守護者：時間到，自動多 8 秒
 }
 function skRetry(s, oi){   // 劍士：答錯自動再給一次；忍者：答錯自動換題
   const G = s.bs, k = G.sk, q = typeof G.cur.st === 'number' && DATA.bank[G.cur.st];
-  if (!k || (k.j !== 'sword' && k.j !== 'ninja') || k.n < 1 || !q || oi < 0 || oi === q.c || G.R.rule === 'spell') return false;
+  if (!k || (k.j !== 'sword' && k.j !== 'ninja') || k.n < 1 || !q || oi < 0 || oi === q.c || SPL(G.R.rule)) return false;
   if (k.j === 'ninja') { const w = q.w, a = q.o[q.c]; if (!skSwap(s)) return false; skSay(`替身術！剛剛那題是 ${esc(w === a ? w : w + '＝' + a)}`); return true; }
   const b = [...$('qOpts').querySelectorAll('.opt')].find(x => +x.dataset.oi === oi); if (!b) return false;
   k.n--; b.disabled = true; b.classList.add('gone'); skSay('不是這個，再來一刀！'); drawSk(s); return true;
@@ -4528,19 +4594,38 @@ function drawSk(s){ const el = $('arSkBox'); if (!el) return; el.innerHTML = skH
 
 // ---------- 織字蛛后：把字母點回去
 function spellUI(s){
-  const G = s.bs, q = DATA.bank[G.cur.st], w = q.w, box = $('qOpts'); let L = shuffle([...w]), k = 0, bad = 0; for (let t = 0; t < 9 && L.join('') === w; t++) L = shuffle(L);
+  const G = s.bs, q = DATA.bank[G.cur.st], w = q.w, box = $('qOpts'); more = shuffle([...'abcdefghilmnoprstuwy'].filter(c => !w.includes(c))).slice(0, G.R.more || 0), net = G.R.rule === 'dictate' ? '就跟丟了' : '就會被網子纏住'; let L = shuffle([...w, ...more]), k = 0, bad = 0; for (let t = 0; t < 9 && L.join('') === w; t++) L = shuffle(L);
   G.veil = true; box.classList.add('spl'); $('qAsk').textContent = '把字母照順序點回去';
   const el = document.createElement('div'); el.className = 'splbox';
-  el.innerHTML = `<div class="mnslots">${L.map(() => '<i lang="en"></i>').join('')}</div><div class="mntiles">${L.map(c => `<button type="button" lang="en">${c}</button>`).join('')}</div><div class="hint" role="status">點錯 ${G.R.slips} 次就會被網子纏住</div>`; box.appendChild(el);
+  el.innerHTML = `<div class="mnslots">${[...w].map(() => '<i lang="en"></i>').join('')}</div><div class="mntiles">${L.map(c => `<button type="button" lang="en">${c}</button>`).join('')}</div><div class="hint" role="status">點錯 ${G.R.slips} 次${net}</div>`; box.appendChild(el);
   const B = [...el.querySelectorAll('button')], I = el.querySelectorAll('i'), msg = el.querySelector('.hint');
   const put = b => {
     if (s.answered || G.cur.st !== s.items[s.i] || !el.isConnected) return;
-    if (b.textContent !== w[k]) { bad++; G.cur.x = 1; mnTone(0); b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); msg.textContent = `點錯 ${bad} 次，滿 ${G.R.slips} 次就會被網子纏住`; if (bad >= G.R.slips) { G.veil = false; answer((q.c + 1) % 4); } return; }
+    if (b.textContent !== w[k]) { bad++; if (G.R.rule === 'dictate') { if (bad === 1) G.cur.x += 2; } else G.cur.x = 1; mnTone(0); b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); msg.textContent = `點錯 ${bad} 次，滿 ${G.R.slips} 次${net}`; if (bad >= G.R.slips) { G.veil = false; answer((q.c + 1) % 4); } return; }
     I[k].textContent = w[k]; I[k].classList.add('on'); b.classList.add('used'); k++; if (k === w.length) { G.veil = false; answer(q.c); }
   };
   B.forEach(b => b.onclick = () => put(b));
   G.spHint = () => { const b = B.find(x => !x.classList.contains('used') && x.textContent === w[k]); if (b) put(b); };
   G.spKey = c => { const b = B.find(x => !x.classList.contains('used') && x.textContent === c) || B.find(x => !x.classList.contains('used')); if (b) put(b); };
+}
+
+// ---------- 深海歌姬：只給聲音。中文要自己按才看得到，看了少打 1 滴
+function dictUI(s, q){
+  const G = s.bs, w = sayWord(q); $('qAsk').textContent = '把聽到的英文字拼出來';
+  $('qText').innerHTML = '<div class="earbox"><button type="button" class="play" data-ear="1">🔊<b>再聽一次</b></button><button type="button" class="ghostbtn" data-ear=".55">🐢 慢速</button><button type="button" class="ghostbtn" data-ear="0">👀 看中文（少打 1 滴）</button></div><div class="dcz" role="status"></div>';
+  $('qText').querySelectorAll('[data-ear]').forEach(x => x.onclick = () => {
+    if (+x.dataset.ear) { TTS.say(w, +x.dataset.ear); return; }
+    if (s.answered || G.cur.x % 2) return;
+    G.cur.x += 1; x.remove(); $('qText').querySelector('.dcz').textContent = `${q.zh} ${q.p || ''}`;
+  });
+  TTS.say(w, .85);
+}
+// ---------- 時空之王：跳過這一題
+function trialUI(s){
+  const G = s.bs, n = G.b.pass - G.S.part; if (n < 1) return;
+  const x = document.createElement('button'); x.type = 'button'; x.className = 'skipbtn'; x.innerHTML = `⏪ 時光倒流<small>不會這題就跳過，不算錯・還有 ${n} 次</small>`;
+  x.onclick = () => { if (s.answered || G !== s.bs) return; G.cur.x = 1; bossStop(s); answer(-1); };
+  $('qOpts').appendChild(x);
 }
 
 // ===================== 試煉之塔 =====================
@@ -5157,6 +5242,10 @@ function nextChest(){
       $('chestPic').innerHTML = `<div style="display:flex;gap:8px;justify-content:center">${L.map(x => AV.boss(x, 86)).join('')}</div>`;
       if (t.only) $('chestTitle').textContent = '🤝 找兩個同學一起打 BOSS！';
       $('chestText').textContent = t.only ? '新來了 3 隻特別大的，三個人到齊才能開打。不用同時在線上，誰有空誰先打。打贏有機會拿到只有組隊才有的寵物！' : '現在每天都能打，一共 11 隻，每一隻的打法都不一樣。還有 3 隻特別大的，要找兩個同學組隊才能打！';
+    }
+    if (t.hard) {
+      $('chestTitle').textContent = '🌌 六隻最難的 BOSS 來了！'; $('chestPic').innerHTML = `<div style="display:flex;gap:4px;justify-content:center">${['twins', 'chronos', 'meteor'].map(x => AV.boss(x, 92)).join('')}</div>`;
+      $('chestText').textContent = '拼出聽到的字、和越來越快的劍聖過招、在隕石落下之前打倒巨龍……最後一隻，你只有一顆心。你敢來嗎？';
     }
     $('chestWear').classList.add('hidden');
     $('chestNo').classList.remove('hidden'); $('chestNo').textContent = '等等再說'; $('chestNo').onclick = nextChest;
