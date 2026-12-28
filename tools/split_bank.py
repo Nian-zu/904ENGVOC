@@ -14,11 +14,11 @@ DOCS = os.path.join(ROOT, 'docs')
 META_KEYS = ['labels', 'themes', 'words', 'days', 'gl', 'more']
 
 
-def stamp():
+def stamp(files=('avatar.js', 'avatar-items.json')):
     """index.html 載入 avatar.js 時帶內容指紋（?v=…），改過圖就換一個網址。
     不帶的話，剛推上線的 10 分鐘內瀏覽器會拿到新網頁＋舊圖，新功能一按就壞（2026-12-23 在線上看到的）。"""
     h = hashlib.sha1()
-    for f in ('avatar.js', 'avatar-items.json'):
+    for f in files:
         h.update(open(os.path.join(DOCS, f), 'rb').read())
     return h.hexdigest()[:8]
 
@@ -73,9 +73,11 @@ def main():
     h = open(hp, encoding='utf-8').read()
     h2, n = re.subn(r'<script src="avatar\.js(\?v=\w+)?"></script>', f'<script src="avatar.js?v={stamp()}"></script>', h)
     assert n == 1, 'index.html 裡找不到載入 avatar.js 的那一行'
+    h2, n = re.subn(r"const V3V = '\w+';", f"const V3V = '{stamp(['stage3d.js'])}';", h2)
+    assert n == 1, 'index.html 裡找不到 V3V（3D 舞台的版本）'
     if h2 != h:
         open(hp, 'w', encoding='utf-8').write(h2)
-        print('index.html：avatar.js 的版本換成', stamp())
+        print('index.html：avatar.js、stage3d.js 的版本換成', stamp(), stamp(['stage3d.js']))
 
 
 if __name__ == '__main__':
