@@ -3343,6 +3343,32 @@
       "snew"
      ],
      "how": "集滿 5 個徽章"
+    },
+    {
+     "id": "rescue",
+     "name": "救援英雄",
+     "en": "Rescue Hero",
+     "r": 1,
+     "t": "ttl:rescue",
+     "need": [
+      "resc30",
+      "squad4",
+      "hi10"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "champ",
+     "name": "常勝軍",
+     "en": "Born to Win",
+     "r": 2,
+     "t": "ttl:champ",
+     "need": [
+      "squad1",
+      "squad4",
+      "streak14"
+     ],
+     "how": "集滿 3 個徽章"
     }
    ]
   }

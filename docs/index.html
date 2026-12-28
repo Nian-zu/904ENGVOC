@@ -661,6 +661,14 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .contbox{margin-top:8px;padding:10px 12px;border-radius:12px;background:#fff3c4;border:2px dashed #e0a81a;color:#1c2321;line-height:1.6}
 .contbox button{margin:2px 10px 2px 0}
 
+/* ===== 小隊聯賽 ===== */
+.sqcard{border-color:var(--sq,#c98a12)}.sqhead{display:flex;align-items:center;gap:12px}.sqhead>i{font-style:normal;font-size:2.6rem;line-height:1}.sqhead b{font-size:1.15rem}.sqhead>div{flex:1;min-width:0;line-height:1.55}
+.sqpts{text-align:right;white-space:nowrap;line-height:1.2}.sqpts b{font-size:1.7rem;display:block}.sqpts small{color:var(--muted)}
+.sqmates{min-height:142px;display:flex;gap:2px;overflow-x:auto;border-radius:14px;background:linear-gradient(#bfe6f7,#dff3e2 62%,#a9d69a 62%);padding:8px 8px 6px;margin:10px 0}.sqmates button{font:inherit;border:0;background:none;padding:0;cursor:pointer;flex:1 0 84px;display:grid;justify-items:center}.sqmates b{background:rgba(23,40,34,.82);color:#fff;border-radius:99px;padding:1px 9px;font-size:.85rem;white-space:nowrap}.sqmates b i{font-style:normal}.sqmates .me b{background:#c98a12;color:#1c1206}.sqmates .hero *{animation:none!important}
+.sqtb{display:grid;gap:7px;margin:8px 0}.sqr{display:grid;grid-template-columns:1.6em 1.7em minmax(0,1fr) auto;gap:6px;align-items:center}.sqr>i{font-style:normal;font-size:1.25rem}.sqr .sqb{position:relative;height:26px;border-radius:8px;background:var(--line);overflow:hidden}.sqr .sqb em{position:absolute;inset:0 auto 0 0;border-radius:8px;opacity:.85}.sqr .sqb span{position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;padding:0 9px;font-weight:700;font-size:.92rem;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.5);white-space:nowrap}.sqr.mine .sqb{outline:2px solid #c98a12;outline-offset:1px}.sqr u{text-decoration:none;font-weight:800;min-width:2.6em;text-align:right}
+.sqact{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:10px 0}.sqact button{font:inherit;text-align:left;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:10px 12px;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:center;min-height:64px}.sqact button>i{font-style:normal;font-size:1.8rem;grid-row:1/3}.sqact button small{color:var(--muted);line-height:1.45}.sqact button.hot{border-color:#c98a12}.sqact button:disabled{opacity:.65;cursor:default}
+.sqgift{border:1px dashed #c98a12;border-radius:12px;padding:9px 12px;margin:8px 0;line-height:1.7}.sqgift span{display:inline-block;margin-right:10px}
+#rSquad{border:2px solid var(--sq,#c98a12);border-radius:14px;padding:10px 14px;margin:10px 0;line-height:1.7}#rSquad .big{font-size:1.25rem;font-weight:800}
 /* ===== 每日一關 ===== */
 .mncard{border-color:#3f9fb8}
 .mngo{font:inherit;width:100%;text-align:left;border:0;border-radius:14px;color:#fff;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;background:linear-gradient(120deg,#17505f,#2b7f94)}
@@ -781,7 +789,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .trapnote,.carenote,.chcard,.taskban,.tbpw,.badge,.bk,.bkhead .goal.ok,.owerow,.clap,.dupick button,.drops>span,.tts button.on,#ttsBtn[aria-pressed="true"],#sndBtn[aria-pressed="true"]{--ink:#1c2321;--muted:#5f6b67;--line:#dde3df;--paper:#fbfaf6;--card:#ffffff;--ok:#1f8a4c;--bad:#c2412d;color:#1c2321}
 /* 填進句子裡的答案：深色模式原本是深綠字配深色底 */
 :root[data-theme="dark"] .blank{color:var(--ok)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .blank{color:var(--ok)}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .blank{color:var(--ok)}:root:not([data-theme="light"]) .newbadge{color:#8fd8ac}}
 /* 選到的回報原因：深色模式底色和旁邊差不多，加個勾和黃框才看得出來 */
 .repform .why6 button[aria-pressed="true"]{border-color:var(--chalk)}
 .repform .why6 button[aria-pressed="true"]::before{content:'✓ '}
@@ -825,6 +833,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <div class="tb-text"><b>📌 補做任務</b><span id="oweRule"></span></div>
     <div id="oweList" class="owelist"></div>
   </div>
+  <div class="chcard sqcard hidden" id="sqCard"></div>
   <div class="chcard pzcard hidden" id="pzCard"></div>
   <div class="chcard mncard hidden" id="mnCard"></div>
   <div class="chcard twcard hidden" id="twCard"></div>
@@ -964,6 +973,12 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <div class="gfbody" id="plBody"></div>
   </div>
 </div>
+<div class="avmodal hidden" id="squadModal" role="dialog" aria-modal="true" aria-label="小隊聯賽">
+  <div class="avbox bsbox">
+    <div class="avtop"><div style="font-size:2rem" id="sqIcon">🏁</div><div><b id="sqTitle">小隊聯賽</b><div class="hint" id="sqSub"></div></div><button type="button" class="avx" id="sqClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="gfbody" id="sqBody"></div>
+  </div>
+</div>
 <div class="avmodal hidden" id="miniModal" role="dialog" aria-modal="true" aria-label="每日一關">
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem" id="mnIcon">🎲</div><div><b id="mnTitle">每日一關</b><div class="hint" id="mnSub"></div></div><button type="button" class="avx" id="mnClose" aria-label="關閉">✕</button></div>
@@ -1052,6 +1067,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   <div id="rBoss" class="hidden"></div>
   <div class="score"><span class="big" id="rScore"></span><span id="rDetail"></span></div>
   <div class="upload" id="rUpload" role="status"></div>
+  <div id="rSquad" class="hidden" role="status"></div>
   <div id="rMini" class="hidden"></div>
   <div class="field hidden" id="rBadgesBox">
     <div class="label">我的徽章</div>
@@ -1118,7 +1134,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=5b1deb9b"></script>
+<script src="avatar.js?v=118d55f0"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2133,7 +2149,7 @@ function drawChallenge(before){
   $('survBtn').onclick = startSurv;
   if ($('restBuy')) $('restBuy').onclick = () => restDo('buy');
   if ($('restSave')) $('restSave').onclick = () => restDo('save');
-  drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); $('meAsk').classList.toggle('hidden', !j.play);
+  drawSquad(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); $('meAsk').classList.toggle('hidden', !j.play);
   if (before) {   // 剛交卷：新完成的挑戰給個慶祝
     const fresh = j.quests.filter((q, i) => q.val >= q.need && !(before.quests[i] && before.quests[i].val >= before.quests[i].need));
     if (fresh.length && !$('result').classList.contains('hidden')) {
@@ -3606,11 +3622,11 @@ function drawBossOne(b){
 }
 // 遺忘幽靈：跟伺服器要這個人還沒會的字，再到題庫裡找題目
 let MINE = null;
-function minePool(){
-  if (!MINE || MINE.seat !== $('seat').value) return [];
+function minePool(){ return MINE && MINE.seat === $('seat').value ? poolOf(MINE.words) : []; }
+function poolOf(words){   // 每個字找出現在可以考的句子
   const by = {}, t = todayIdx();   // 只用已經教到的天數和段考範圍內的句子
   DATA.bank.forEach((q, qi) => { if (q.k === 'jt' ? q.u > JT_EXAM[1] : q.d > t) return; if (q.cn == null && q.k !== 'cap' && q.k !== 'tb' && q.w && !(q.k === 'jt' && q.j === 'g')) (by[q.w] = by[q.w] || []).push(qi); });
-  return MINE.words.map(w => {
+  return words.map(w => {
     const g = new Set(), qs = shuffle((by[w] || []).slice()).filter(qi => { const q = DATA.bank[qi], k = q.g + '|' + (q.j || ''); if (g.has(k)) return false; g.add(k); return true; });
     return {w, qs: qs.slice(0, 6), i: 0};
   }).filter(x => x.qs.length >= 2);
@@ -3946,6 +3962,74 @@ let MN = null;   // 正在玩的這一局：{g, t0, seed, over, timers, miss}
 const mnMine = {};   // 剛剛才過關、伺服器的快取還沒跟上的：{座號|星期: {玩法: 幾顆星}}
 function mnStar(){ const m = MNO(), k = $('seat').value + '|' + m.week, o = Object.assign({}, m.star); Object.entries(mnMine[k] || {}).forEach(([g, n]) => o[g] = Math.max(o[g] || 0, n)); return o; }
 const mnToday = () => { const m = MNO(), st = mnStar(); return m && (m.open.find(g => !st[g]) || ''); };   // 今天開著、還沒過的那一關
+
+// ===================== 小隊聯賽（12/28）：每週自動分隊，交卷就加分 =====================
+// 規則、分數都由伺服器算（Code.gs「小隊聯賽」）；網頁看不到 CH.squad 就全部不顯示。
+// 只顯示今天誰出動了（✨），不要列誰沒來，也不要列隊內誰幾分。
+let SQI = null;   // 要密碼的那一份：{seat, sos 隊友卡住的字, gift 隊友幫我救的字, five 擊過掌的人…}
+const SQD = () => (CH && CH.seat === $('seat').value && CH.squad) || null;
+const sqMine = () => { const q = SQD(); return q && q.me ? q.teams.find(t => t.id === q.me.t) : null; };
+function sqGap(t, q){   // 下一個目標
+  const L = q.teams, up = L.filter(x => x.p > t.p).pop(), dn = L.filter(x => x.id !== t.id && x.p <= t.p)[0];
+  return up ? `再 <b>${up.p - t.p + 1}</b> 分就超過 ${up.i} ${up.n}` : dn ? dn.p === t.p ? `和 ${dn.i} ${dn.n} 並列第一！` : `目前第一！領先 ${dn.i} ${dn.n} <b>${t.p - dn.p}</b> 分` : '目前第一！';
+}
+const sqTeam = (t, q) => { const n = t.today.n; return n >= 4 ? `今天 ${n} 個人出動，全隊 +10 拿到了！` : n === 3 ? '今天 3 個人出動，全隊 +5；再一個人就變 +10' : n ? `今天 ${n} 個人出動，再 ${3 - n} 個人，全隊就多 +5` : '今天還沒有人出動，當第一個吧！'; };
+function drawSquad(before){
+  const q = SQD(), el = $('sqCard'), t = sqMine(), r = $('rSquad'); if (!q || !q.teams.length) { el.classList.add('hidden'); r.classList.add('hidden'); return; }
+  el.style.setProperty('--sq', t ? t.c : '#c98a12');
+  el.innerHTML = t ? `<h3>🏁 小隊聯賽 <small>每週換隊友，交卷就加分</small></h3><div class="sqhead"><i>${t.i}</i><div><b>${esc(t.n)}</b> <small lang="en" style="white-space:nowrap">${esc(t.en)}</small><br>${sqGap(t, q)}</div><div class="sqpts"><b>${t.p}</b><small>第 ${t.r} / ${q.teams.length} 名</small></div></div><div class="hint" style="margin-top:6px">${sqTeam(t, q)}</div><div class="actions" style="margin-top:8px"><button type="button" class="minibtn" id="sqGo">看我的小隊</button></div>`
+    : `<h3>🏁 小隊聯賽 <small>每週換隊友，交卷就加分</small></h3><div>這星期有 ${q.teams.length} 隊在比。你還沒有小隊，交一次卷（10 題以上）就會自動加入。</div><div class="actions" style="margin-top:8px"><button type="button" class="ghostbtn" id="sqGo">看比分</button></div>`;
+  el.classList.remove('hidden'); $('sqGo').onclick = openSquad;
+  // 剛交完卷：告訴他這一份幫小隊加了幾分
+  const b0 = before && before.squad, was = b0 && b0.me ? b0.me.d : 0, add = t && before ? q.me.d - was : 0, ot = b0 && t && b0.teams.find(x => x.id === t.id), show = t && session && !session.duel && !$('result').classList.contains('hidden');
+  if (show && before) {
+    r.style.setProperty('--sq', t.c); const up = ot && ot.r > t.r;
+    r.innerHTML = add > 0 ? `<span class="big">${t.i} 你幫 ${esc(t.n)} +${add} 分！</span>${up ? ` 🎉 升到第 ${t.r} 名！` : ''}<br>${sqGap(t, q)}。${sqTeam(t, q)}` : `${t.i} 你今天的分數已經加滿了（練習 10 分${q.off ? '，放假日 20 分' : ''}）。${sqTeam(t, q)}`;
+    r.innerHTML += ` <button type="button" class="minibtn" id="rSqGo">看小隊</button>`; r.classList.remove('hidden'); $('rSqGo').onclick = openSquad; if (add > 0) burst(r);
+  } else if (!show) r.classList.add('hidden');
+  if (!$('squadModal').classList.contains('hidden')) drawSquadBody();
+  setTimeout(sqNotice, 2100);
+}
+function sqNotice(){   // 每個星期第一次看到新的小隊（還有上星期的結果），跳一次
+  const q = SQD(), t = sqMine(); if (!PIN_OK || !t || !$('result').classList.contains('hidden') || document.querySelector('.avmodal:not(.hidden)')) return;   // 正在看別的就先不跳，下次再說
+  const k = 'sqSeen|' + $('seat').value; try { if (localStorage.getItem(k) === q.w) return; localStorage.setItem(k, q.w); } catch (e) { return; }
+  chestQ.push({squad: 1}); if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
+}
+const sqBars = (L, mine) => { const mx = Math.max(1, ...L.map(t => t.p)); return `<div class="sqtb">${L.map(t => `<div class="sqr${mine(t) ? ' mine' : ''}"><b>${t.r}</b><i>${t.i}</i><div class="sqb"><em style="width:${Math.max(3, Math.round(t.p / mx * 100))}%;background:${t.c}"></em><span>${esc(t.n)}</span></div><u>${t.p}</u></div>`).join('')}</div>`; };
+function openSquad(){
+  if (!SQD()) return; $('squadModal').classList.remove('hidden'); drawSquadBody(); $('sqBody').scrollTop = 0; sqLoad();
+}
+$('sqClose').onclick = () => $('squadModal').classList.add('hidden');
+async function sqLoad(){
+  const seat = $('seat').value; if (!PIN_OK || !sqMine()) return;
+  const j = await postJ({type: 'squad', act: 'info'}); if (seat !== $('seat').value) return;
+  SQI = j.ok ? Object.assign(j, {seat}) : {seat, err: j.error || '連不上，請再試一次'}; if (!$('squadModal').classList.contains('hidden')) drawSquadBody();
+}
+function drawSquadBody(msg){
+  const q = SQD(), t = sqMine(), me = +$('seat').value, I = SQI && SQI.seat === $('seat').value && !SQI.err ? SQI : null, R = q.rule;
+  $('sqIcon').textContent = t ? t.i : '🏁'; $('sqTitle').innerHTML = t ? `${esc(t.n)} <span lang="en">${esc(t.en)}</span>` : '小隊聯賽'; $('sqSub').textContent = `${+q.w.slice(5, 7)}/${+q.w.slice(8)}（一）到 ${+q.to.slice(5, 7)}/${+q.to.slice(8)}（日）・星期一換新隊友`;
+  const pic = m => { const p = PLZ && PLZ.who.find(x => x.s === m.s), h = m.s === me && ME ? heroMe() : p; return h ? heroPic(h, {size: 96, mini: 1, label: m.n}) : `<span style="font-size:3.4rem;height:96px;display:grid;place-items:center">${t.i}</span>`; };
+  const five = I ? t.m.filter(m => m.s !== me && m.on && !I.five.includes(m.s)) : [], big = !I ? 0 : I.sos.length;
+  $('sqBody').innerHTML = `${t ? `<div class="sqmates">${t.m.slice().sort((a, b) => (b.s === me) - (a.s === me) || b.on - a.on).map(m => `<button type="button" data-sq="${m.s}" class="${m.s === me ? 'me' : ''}" aria-label="看${esc(m.n)}的角色">${pic(m)}<b>${m.on ? '<i title="今天出動了">✨</i>' : ''}${esc(m.n)}</b></button>`).join('')}</div><div>${sqGap(t, q)}。${sqTeam(t, q)}。</div><div class="hint">你今天幫小隊加了 ${q.me.d} 分，這星期一共 ${q.me.w} 分。</div>
+    ${I && I.gift.length ? `<div class="sqgift">🎁 <b>隊友幫你救了 ${I.gift.length} 個字</b>，換你自己答對，救援的人和小隊都會加分：<br>${I.gift.slice(0, 12).map(g => `<span><b lang="en">${esc(g.w)}</b> <small>${esc(g.by.join('、'))}</small></span>`).join('')}<br><button type="button" class="minibtn" id="sqBack">換我了，練這幾個字</button></div>` : ''}
+    <div class="sqact"><button type="button" id="sqSos" class="${I && !I.saved && big ? 'hot' : ''}" ${I && !I.saved && big >= 4 ? '' : 'disabled'}><i>🛟</i><b>救援隊友</b><small>${!I ? '看看隊友卡住哪些字…' : I.saved ? '今天救過了，明天再來' : big < 4 ? '隊友現在沒有卡住的字' : `做 10 題隊友卡住的字，答對一個 +1 分（最多 +5），他之後自己也答對再 +2`}</small></button>
+    <button type="button" id="sqFive" ${five.length ? '' : 'disabled'}><i>🙌</i><b>跟隊友擊掌</b><small>${!I ? '…' : five.length ? `一次跟今天出動的 ${five.length} 個隊友擊掌` : I.five.length ? '今天出動的隊友都擊過掌了' : '等別的隊友出動'}</small></button></div>` : '<div>你還沒有小隊，交一次卷（10 題以上）就會自動加入。</div>'}
+    <div class="hint" id="sqMsg" role="status">${msg || (SQI && SQI.err ? '⚠️ ' + esc(SQI.err) : '')}</div><h4 style="margin:12px 0 0">這星期的比分</h4>${sqBars(q.teams, x => t && x.id === t.id)}
+    <details><summary>怎麼加分？</summary><ul style="line-height:1.8;padding-left:1.3em;margin:6px 0"><li>交卷（10 題以上）+${R.come}，每答對 10 題 +1（最多 +${R.right}），未踏地探險每走對 5 題新的 +1（最多 +${R.expl}）。今日任務、BOSS、塔裡答的題都算。</li><li>一個人一天最多 10 分；<b>週末和放假日加倍</b>。所以隊友一起來，比一個人拚命有用。</li><li>同一天 3 個隊友出動，全隊 +5；4 個以上 +10。</li><li>人比較少的隊，總分會照人數補平。</li><li>星期日結算：第一名每人 ${R.pay[0]} 枚、第二名 ${R.pay[1]}、第三名 ${R.pay[2]}、其他 ${R.pay[3]}（有幫忙加過分就有）。</li></ul></details>
+    ${q.last ? `<h4 style="margin:12px 0 0">上星期的結果</h4><div class="hint">🏆 ${q.last.t.filter(x => x.r === 1).map(x => `${x.i} ${esc(x.n)}：${x.m.map(esc).join('、')}`).join('；')}</div>${sqBars(q.last.t, x => x.mine)}` : ''}`;
+  $('sqBody').querySelectorAll('[data-sq]').forEach(b => b.onclick = () => { if (+b.dataset.sq === me) openHero(); else if (PLZ && PLZ.who.some(x => x.s === +b.dataset.sq)) plSee(+b.dataset.sq); });
+  if ($('sqSos')) $('sqSos').onclick = () => sqStart(I.sos, 10, '小隊救援｜隊友卡住的字');
+  if ($('sqBack')) $('sqBack').onclick = () => sqStart(I.gift.map(g => g.w), 10, '隊友幫我準備的字');
+  if ($('sqFive')) $('sqFive').onclick = async () => { $('sqFive').disabled = true; const j = await postJ({type: 'squad', act: 'five'}); if (j.ok) { confetti(); if (I) I.five.push(...five.map(m => m.s)); } drawSquadBody(j.ok ? `🙌 跟${j.to.map(esc).join('、')}擊掌了！他們在園地會看到。` : '⚠️ ' + esc(j.error || '沒有送出去')); };
+}
+async function sqStart(words, n, title){
+  const say = x => { if ($('sqMsg')) $('sqMsg').textContent = x; }; if (!DATA || !DATA.bank || !DATA.bank.length) { say('題庫還在載入，等一下再按'); return; }
+  say('正在找題目…'); try { await loadJt(); } catch (e) {}
+  const P = poolOf(words), seen = EX.seen && EX.seat === $('seat').value ? EX.seen : new Set(), pick = x => x.qs.find(qi => !seen.has(qidOf(qi))) ?? x.qs[0], items = P.slice(0, n).map(pick);   // 優先出沒看過的句子
+  if (items.length < Math.min(4, words.length)) { say('這幾個字現在還沒有可以考的題目，明天再來看看'); return; }
+  $('squadModal').classList.add('hidden'); pendingQuiz = null; pendingMakeup = null; SQI = null; session_days = new Set(DATA.labels.map((_, i) => i).slice(0, todayIdx() + 1));
+  start(shuffle(items)); session.kind = 'all+jt'; session.rangeText = title;
+}
 
 // ---------- 首頁的卡片、成績頁的按鈕
 function mnBtn(g){ const m = MNO(), x = m.list.find(y => y.id === g); return `<button type="button" class="mngo" data-mn="${g}"><i>${x.icon}</i><span><b>${esc(x.name)}</b>${MNG[g].say}</span><em>開始 →</em></button>`; }
@@ -4762,7 +4846,7 @@ async function finishTeam(s){
 
 // ===================== 全校光榮榜 =====================
 let NEWS = [], NEWS_ALL = false;
-const NEWS_ICON = {team: '🤝', beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', ttl: '🎖️', lv: '⬆️'};
+const NEWS_ICON = {squad: '🏆', team: '🤝', beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', ttl: '🎖️', lv: '⬆️'};
 // 沒登入也看得到（唯讀、不能拍手）；登入後改用 POST，才會檢查自己的新成就、知道自己拍過哪些
 async function loadNewsPublic(pre){
   if (PIN_OK) return;
@@ -4955,6 +5039,14 @@ function nextChest(){
   $('chestNo').classList.add('hidden'); $('chestNo').textContent = '退回'; $('chestOk').textContent = '收下'; $('chestWear').textContent = '馬上戴上';
   $('chestOk').onclick = nextChest;
   if (t.bst) { bstChest(t.bst); return; }   // 班級聖獸
+  if (t.squad) {   // 這星期的新小隊
+    const q = SQD(), g = sqMine(); if (!g) { nextChest(); return; }
+    const l = q.last && q.last.t.find(x => x.mine), R = q.rule.pay;
+    $('chestPic').innerHTML = `<div style="font-size:5rem;line-height:1.1">${g.i}</div>`; $('chestTitle').textContent = `這星期你是「${g.n}」！`;
+    $('chestText').innerHTML = `${l ? `上星期你的 ${l.i} ${esc(l.n)} 拿到第 ${l.r} 名${l.r === 1 ? '，冠軍！🏆' : '。'}（${R[Math.min(l.r, R.length) - 1]} 🪙）<br>` : ''}隊友：${g.m.filter(m => m.s !== +$('seat').value).map(m => esc(m.n)).join('、')}<br>交卷就會幫小隊加分，隊友一起來加更多。`;
+    $('chestOk').textContent = '知道了'; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = '看我的小隊'; $('chestWear').onclick = () => { $('chest').classList.add('hidden'); openSquad(); };
+    $('chest').classList.remove('hidden'); return;
+  }
   if (t.hero) {   // 角色開張、升階
     const H = t.hero, p = heroMe(), j = H.j || 'free', r = H.up || 4;
     $('chestPic').innerHTML = H.up ? heroPic(p, {size: 190}) : `<div style="display:flex;justify-content:center">${['sword', 'mage', 'dragoon'].map(k => AV.hero(Object.assign({}, ME.a, {job: k}), {size: 130, mini: 1, rank: 3})).join('')}</div>`;
@@ -5357,6 +5449,7 @@ async function upload(){
     if (j.quiz === false) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但小考密碼不對（或已過了當天），這次沒有算成每日小考。'; }
     else if (j.retry) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但這次沒有寫完全部題目，不算每日小考，只算練習。'; }
     else { box.className = 'upload ok'; box.textContent = okMsg(j.score) + (j.counted != null && j.counted < j.right ? `・其中 ${j.right - j.counted} 題今天已經答對過，不重複計分` : '') + (j.quiz ? '・📝 已記錄為每日小考' : j.makeup ? `・📌 已記錄為補做 ${j.makeup.slice(5).replace('-', '/')} 的任務` : ''); }
+    if (j.saved) box.insertAdjacentHTML('beforeend', `<br>🛟 幫隊友救了 ${j.saved} 個字！等他自己也答對，小隊再加分`);
     if (j.fresh) box.insertAdjacentHTML('beforeend', `<br>🧭 第一次踏到就答對 ${j.fresh} 題，多拿 +${j.fresh} 🪙`);
     if (j.cont) box.insertAdjacentHTML('beforeend', `<br>🪙 接關 ${j.cont.n} 次，一共花了 ${j.cont.cost} 枚`);
     exDone(s);

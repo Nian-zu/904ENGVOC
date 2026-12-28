@@ -63,6 +63,7 @@ function doPost(e) {
     if (body.type === 'bossmine') return out_(bossMine_(seat));     // 遺忘幽靈：這個人還沒會的字
     if (body.type === 'boss') return out_(bossFight_(seat, body));
     if (body.type === 'hi') return out_(hi_(seat, body));           // 廣場：打招呼
+    if (body.type === 'squad') return out_(squad_(seat, body));     // 小隊聯賽：救援、擊掌
     if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
     if (body.type === 'mini') return out_(mini_(seat, body));       // 每日一關
     if (body.type === 'team') return out_(team_(seat, body));       // 三人團
@@ -196,12 +197,14 @@ function doPost(e) {
     } finally {
       lock.releaseLock();
     }
+    let saved = 0;   // 小隊救援：幫隊友救了幾個字
+    if (!redo && range.indexOf(RSC) === 0) { try { saved = sqRescue_(seat, detail.filter(function (x) { return x[2]; }).map(function (x) { return String(x[1][1]).trim(); }).filter(function (w, i, a) { return a.indexOf(w) === i; }).slice(0, RSC_N)); } catch (e) {} }
     try { petGain_(seat, right); } catch (e) {}   // 答對的題數也讓正在帶的寵物長大
     if (tk.tok) CacheService.getScriptCache().put('tku|' + tk.tok, '1', 21600);   // 憑證用過就作廢
     let cnRes = null;
     try { cnRes = logBehavior_(seat, body, answered, right, tk.v); } catch (e) {}
     return out_({ ok: true, score: score, right: right, answered: answered, counted: counted, retry: retry || null,
-      ungraded: ungraded || null, fresh: fresh || null, cont: cont ? { n: cont, cost: contCost_(cont) } : null,
+      ungraded: ungraded || null, fresh: fresh || null, saved: saved || null, cont: cont ? { n: cont, cost: contCost_(cont) } : null,
       quiz: quiz ? true : (body.quiz && !retry ? false : null), makeup: makeup || null, cn: cnRes });
   } catch (err) {
     return out_({ ok: false, error: String(err) });
@@ -387,6 +390,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     battle: D.battle || null, wins: p.wins || 0, mvp: p.mvp || 0,
     play: Object.assign({}, p.play || playOf_(s, []).play, { beasts: beastLive_(D.beasts), authors: D.authors, rules: playRules_(), hunger: beastHunger_(), fed: beastFed_(s, Object.assign({ hits: D.hits }, D.fed)) }),
     mini: miniFor_(s, D.mini),   // 每日一關；網頁看到這個才顯示
+    squad: (function () { try { return sqFor_(s, fresh); } catch (e) { return null; } })(),   // 小隊聯賽；壞了也不能拖累今日挑戰
     tower: towerFor_(s, D.tower),   // 試煉之塔
     boss: bossToday_(),   // 今日懸賞；網頁看到這個才顯示首頁的 BOSS 卡片
     coins: { quest: p.qcoin || 0, streak: p.scoin || 0, goal: p.gcoin || 0, battle: p.bcoin || 0 }, clearDays: p.clear || 0 };
@@ -417,7 +421,7 @@ function boot_(seat) {
   return out;
 }
 function newsC_() { return cachedSoft_('news0', 21600, 180, function () { return news_(0, false); }); }
-function badgesC_() { return cachedSoft_('badges3|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 240, badges_); }
+function badgesC_() { return cachedSoft_('badges4|' + Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), 21600, 240, badges_); }
 function ver_() { return CacheService.getScriptCache().get('ver') || '0'; }
 function bump_() { CacheService.getScriptCache().put('ver', Date.now() + '.' + Math.floor(Math.random() * 1e6), 21600); }
 // 排行榜這類「大家都在看、晚一分鐘也沒關係」的資料：有人交卷後，舊結果最多再用 stale 秒才重算，
@@ -1105,6 +1109,9 @@ const BADGE_DEFS = [
   { id: 'pets3', icon: '🐣', name: '熱鬧的家', desc: '有 3 隻寵物都養到 Lv.5' },
   { id: 'bug1', icon: '🐞', name: '抓蟲高手', desc: '回報的題目查證後真的有錯' },
   { id: 'ask1', icon: '✍️', name: '小小出題者', desc: '自己出的題目被採用' },
+  { id: 'squad1', icon: '🏆', name: '聯賽冠軍', desc: '和隊友拿下一次小隊聯賽冠軍' },
+  { id: 'squad4', icon: '🧩', name: '可靠的隊友', desc: '有 4 個星期幫小隊加過分' },
+  { id: 'resc30', icon: '🛟', name: '救援隊員', desc: '幫隊友救援 30 個字' },
   // sec：還沒拿到的時候，網頁只顯示提示（hint）
   { id: 's100', icon: '🎲', name: '剛剛好', desc: '某一天不多不少，剛好作答 100 題', sec: 1, hint: '不多也不少' },
   { id: 'shat', icon: '🎩', name: '帽子戲法', desc: '同一天有 3 次測驗全對（10 題以上）', sec: 1, hint: '好事成三，而且要在同一天' },
@@ -1121,7 +1128,7 @@ const BADGE_SERIES = [
   ['題型大師', '🧩', [['word300', 'word1000'], ['verb200', 'verb600'], ['prep200', 'prep600'], ['cloze85', 'cloze200', 'cloze500'], ['sense100', 'sense300'], ['phrase100', 'phrase300'], ['cap80', 'cap200'], ['allkind']]],
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
   ['探索', '🗺️', [['cover50', 'cover100', 'cover183'], ['land500', 'land2000', 'land5000']]],
-  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
+  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
   ['角色', '🦸', [['hex30', 'hex50'], ['peak75'], ['pledge1', 'pledge5'], ['turn1', 'turn5']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
@@ -1213,7 +1220,7 @@ function improveEver_(rows, today) {
 
 // 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
 function newPlay_() {
-  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0 }; };
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0 }; };
   const safe = function (f) { try { f(); } catch (e) {} };
   safe(function () {
     const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
@@ -1240,6 +1247,8 @@ function newPlay_() {
   });
   safe(function () { ledger_().forEach(function (x) { if (x.item === '聖獸裝飾') T(x.seat).pal++; }); });
   safe(function () { const P = pledges_(); Object.keys(P).forEach(function (s) { T(s).pl = P[s].filter(function (p) { return p.st === 'won'; }).length; }); });
+  safe(function () { ledger_().forEach(function (x) { if (x.item === '小隊聯賽') { const t = T(x.seat); t.sq++; if (/\|1$/.test(x.ref)) t.sqw++; } }); });
+  safe(function () { rscRows_().forEach(function (x) { T(x.by).rs++; }); });
   safe(function () { asks_().forEach(function (a) { if (a.st === '採用') T(a.seat).ask++; }); });
   safe(function () {
     const sh = ss_().getSheetByName(HI_NAME), n = sh ? sh.getLastRow() - 1 : 0;
@@ -1402,10 +1411,11 @@ function badges_() {
     if (gt.sent >= 10) ids.push('gift10');
     if (Object.keys(gt.from).filter(function (k) { return +k !== +seat; }).length >= 5) ids.push('friends5');
     // ---- 12/26 加的 ----
-    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0 }, cnt = function (x) { return Object.keys(x).length; };
+    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     [[cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
+     [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
      [Math.min.apply(null, minis), [[1, 'mini5'], [3, 'mini15']]], [Object.keys(np.mwk).filter(function (w) { return cnt(np.mwk[w]) >= MINI_NEED; }).length, [[4, 'miniw4']]],
      [np.land, [[500, 'land500'], [2000, 'land2000'], [5000, 'land5000']]], [low6, [[30, 'hex30'], [50, 'hex50']]], [Math.max.apply(null, s6.slice(0, 4)), [[75, 'peak75']]],
@@ -2764,7 +2774,7 @@ function bossFight_(seat, b) {
 // 只放最近 14 天有練習的人，所以不會有人被看到「都沒來」；也不寫誰幾天沒來。
 // 打招呼只有固定的幾個圖案，不能打字，也不能選會被拿來笑人的圖案。同一個人一天一次、一天最多 HI_MAX 個人。
 // 收到幾個只有本人看得到，不要拿來排名（那會變成比人緣）。
-const HI = ['👋', '👏', '🔥', '⭐'], HI_MAX = 10, HI_NAME = '打招呼', PLAZA_DAYS = 14;
+const FIVE = '🙌', HI = ['👋', '👏', '🔥', '⭐'], HI_MAX = 10, HI_NAME = '打招呼', PLAZA_DAYS = 14;
 function hiSheet_() {
   const ss = ss_();
   let sh = ss.getSheetByName(HI_NAME);
@@ -2794,7 +2804,7 @@ function hi_(seat, b) {
   const lock = LockService.getScriptLock();
   lock.waitLock(15000);
   try {
-    const mine = hiRows_().filter(function (r) { return r.from === seat && r.d === today; });
+    const mine = hiRows_().filter(function (r) { return r.from === seat && r.d === today && r.e !== FIVE; });   // 小隊擊掌不佔打招呼的名額
     if (mine.some(function (r) { return r.to === to; })) return { ok: false, error: '今天跟他打過招呼了' };
     if (mine.length >= HI_MAX) return { ok: false, error: '今天已經跟 ' + HI_MAX + ' 個人打過招呼了，明天再來' };
     hiSheet_().appendRow([new Date(), seat, to, e]);
@@ -2803,6 +2813,184 @@ function hi_(seat, b) {
   } finally { lock.releaseLock(); }
 }
 
+
+// ===================== 小隊聯賽（12/28） =====================
+// 每星期一系統自動分隊（跨班、實力平均、每週換隊友），不用邀人。交卷就自動幫小隊加分，不用另外進來玩。
+// 為什麼這樣做：上線一個月的紀錄，要邀請、要等對方的玩法幾乎沒人用（單字對戰 5 週 47 場、三人團一半湊不滿），
+// 不用約人、做一下就有貢獻的（餵聖獸）一天最多 20 人。
+//   個人每天：交卷 3 分＋每答對 10 題 1 分（最多 4）＋探險新題每 5 題 1 分（最多 3），所以一個人扛不動整隊；週末和放假日加倍
+//   同一天 3 個隊友出動 +5、4 個以上 +10。人比較少的隊，總分照人數補平；星期一以後才來的人直接加進人最少的隊，只會加分不會扣分
+//   救援：做隊友卡住的字，答對一個 1 分（一天最多 5 分）；之後那位隊友自己也答對了，再 +2 分
+// 只顯示「今天誰出動了」，不要顯示誰沒來、也不要排隊內的名次。
+const SQ_NAME = '小隊', SQ_HEAD = ['星期一', '隊', '隊員', '後來加入', '名次', '分數', '座號（系統用）', '後來加入的座號（系統用）'];
+const RSC_NAME = '救援', RSC = '小隊救援', RSC_N = 10;
+const SQ = { size: 6, min: 8, come: 3, right: 4, expl: 3, save: 5, saved: 2, team: [[4, 10], [3, 5]], pay: [60, 40, 30, 20] };
+const SQUADS = [['fox', '紅狐隊', 'Red Foxes', '🦊', '#d9573f'], ['whale', '藍鯨隊', 'Blue Whales', '🐳', '#3b7fc4'], ['frog', '綠蛙隊', 'Green Frogs', '🐸', '#3f9a5a'], ['bee', '蜜蜂隊', 'Busy Bees', '🐝', '#c9931a'],
+  ['owl', '夜鴞隊', 'Night Owls', '🦉', '#7a5ac8'], ['panda', '熊貓隊', 'Cool Pandas', '🐼', '#4a4f5c'], ['tiger', '猛虎隊', 'Brave Tigers', '🐯', '#e07a1f'], ['crab', '螃蟹隊', 'Crazy Crabs', '🦀', '#c43c62'],
+  ['duck', '鴨子隊', 'Lucky Ducks', '🦆', '#2f8a8a'], ['koala', '無尾熊隊', 'Sleepy Koalas', '🐨', '#6f7f95']];
+function sqRows_() {
+  const sh = ss_().getSheetByName(SQ_NAME), n = sh ? sh.getLastRow() - 1 : 0, J = function (x) { try { return JSON.parse(String(x) || '[]'); } catch (e) { return []; } };
+  return n < 1 ? [] : sh.getRange(2, 1, n, 8).getValues().map(function (r, i) { return { row: i + 2, w: dstr_(r[0]).slice(0, 10), id: String(r[1]).split(' ')[0], rank: Number(r[4]) || 0, pts: Number(r[5]) || 0, core: J(r[6]), late: J(r[7]) }; });
+}
+function rscRows_() {
+  const sh = ss_().getSheetByName(RSC_NAME), n = sh ? sh.getLastRow() - 1 : 0;
+  return n < 1 ? [] : sh.getRange(2, 1, n, 4).getValues().map(function (r) { return { d: dstr_(r[0]).slice(0, 10), by: Number(r[1]), w: String(r[2]), to: Number(r[3]) }; });
+}
+function badAll_() {   // 每個人現在還沒會的字：{座號: [字]}（字越後面＝越最近錯的）
+  const sh = ss_().getSheetByName(BAD_NAME), o = {};
+  if (sh && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn()).getValues().forEach(function (r) {
+    const t = r.slice(1).map(function (x) { return String(x).slice(1); }).join(''); if (r[0]) o[r[0]] = t ? t.split('|') : [];
+  });
+  return o;
+}
+// 一段日子裡每個人每天幾分：{座號: {日期: 分}}
+function sqDays_(from, to) {
+  const x = {}, o = {}; offLoad_();
+  readRows_().forEach(function (r) {
+    if (r.d < from || r.d > to || r.seat === TEST_SEAT) return;
+    const a = x[r.seat] = x[r.seat] || {}, p = a[r.d] = a[r.d] || { n: 0, r: 0, e: 0 };
+    p.n = Math.max(p.n, r.answered); p.r += r.right; p.e += r.expl;
+  });
+  Object.keys(x).forEach(function (s) { o[s] = {}; Object.keys(x[s]).forEach(function (d) { const p = x[s][d]; if (p.n >= 10) o[s][d] = (SQ.come + Math.min(SQ.right, Math.floor(p.r / 10)) + Math.min(SQ.expl, Math.floor(p.e / 5))) * (offDay(d) ? 2 : 1); }); });
+  return o;
+}
+// 分隊：照前兩週的分數排好，每一輪每隊拿一個人（同一輪裡面打散），所以每隊都有強有弱
+function sqDeal_(w) {
+  const D = sqDays_(shift_(w, -14), shift_(w, -1)), ro = roster_(), L = Object.keys(D).filter(function (s) { return ro[s] && Object.keys(D[s]).length >= 2; })
+    .map(function (s) { return { s: +s, p: Object.keys(D[s]).reduce(function (a, d) { return a + D[s][d]; }, 0) }; }).sort(function (a, b) { return b.p - a.p || a.s - b.s; });
+  if (L.length < SQ.min) return null;
+  const T = Math.max(2, Math.min(SQUADS.length, Math.round(L.length / SQ.size))), out = [];
+  for (let i = 0; i < T; i++) out.push({ seats: [], p: 0 });
+  for (let i = 0; i < L.length; i += T) {   // 這一輪最強的給目前最弱的隊
+    const g = L.slice(i, i + T), ord = out.slice().sort(function (a, b) { return a.p - b.p; });
+    if (!i) for (let k = g.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)), t = g[k]; g[k] = g[j]; g[j] = t; }
+    g.forEach(function (x, k) { ord[k].seats.push(x.s); ord[k].p += x.p; });
+  }
+  const at = Math.round(Date.parse(w + 'T00:00:00Z') / 6048e5) * 3;   // 隊名每週輪
+  return out.map(function (t, i) { return { id: SQUADS[(at + i) % SQUADS.length][0], seats: t.seats }; });
+}
+// 某一週的比分（分隊和救援紀錄都給進來，歷史週也能重算）
+function sqScore_(w, teams, rsc, bad) {
+  const D = sqDays_(w, shift_(w, 6)), nMax = Math.max.apply(null, teams.map(function (t) { return t.core.length; }).concat([1])), R = {}, done = {};
+  rsc.filter(function (x) { return x.d >= w && x.d <= shift_(w, 6); }).forEach(function (x) {
+    const k = x.by + '|' + x.d; (R[k] = R[k] || {})[x.w] = 1;
+    if ((bad[x.to] || []).indexOf(x.w) < 0) done[x.by + '|' + x.d + '|' + x.to + '|' + x.w] = 1;
+  });
+  return teams.map(function (t) {
+    const all = t.core.concat(t.late), per = {}, day = {};
+    for (let i = 0; i < 7; i++) {
+      const d = shift_(w, i); let sum = 0, n = 0;
+      all.forEach(function (s) {
+        const own = (D[s] || {})[d] || 0, res = Math.min(SQ.save, Object.keys(R[s + '|' + d] || {}).length), ok = Object.keys(done).filter(function (k) { return k.indexOf(s + '|' + d + '|') === 0; }).length * SQ.saved;
+        if (own) n++;
+        const p = per[s] = per[s] || { d: {}, w: 0 }; if (own + res + ok) p.d[d] = own + res + ok; p.w += own + res + ok; sum += own + res + ok;
+      });
+      const b = (SQ.team.filter(function (x) { return n >= x[0]; })[0] || [0, 0])[1];
+      if (sum) day[d] = { n: n, b: b, p: sum + b };
+    }
+    const raw = Object.keys(day).reduce(function (a, d) { return a + day[d].p; }, 0);
+    return { id: t.id, core: t.core, late: t.late, per: per, day: day, k: nMax / Math.max(1, t.core.length), pts: Math.round(raw * nMax / Math.max(1, t.core.length)) };
+  });
+}
+const sqRank_ = function (S) { S.forEach(function (t) { t.rank = 1 + S.filter(function (x) { return x.pts > t.pts; }).length; }); return S; };
+// 換週：先結算上一週（名次、代幣、光榮榜），再分新的隊。每次載入都會來看一下，一週只有第一個人會真的寫
+function sqSettle_(w) {
+  let rows = sqRows_();
+  if (rows.some(function (r) { return r.w === w; })) return rows;
+  if (!rows.length && (new Date(Date.now() + 288e5).getUTCDay() + 6) % 7 >= 4) return rows;   // 第一次上線如果是星期五以後，下星期一再開始
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(8000)) return rows;
+  try {
+    rows = sqRows_(); if (rows.some(function (r) { return r.w === w; })) return rows;
+    const ro = roster_(), nm = function (s) { return s + ' ' + (ro[s] ? givenName(ro[s]) : ''); };
+    let sh = ss_().getSheetByName(SQ_NAME);
+    if (!sh) { sh = ss_().insertSheet(SQ_NAME); sh.getRange(1, 1, 1, SQ_HEAD.length).setValues([SQ_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+    const open = rows.filter(function (r) { return !r.rank; }), old = open.length ? open[open.length - 1].w : '';
+    if (old) {
+      const T = open.filter(function (r) { return r.w === old; }), S = sqRank_(sqScore_(old, T, rscRows_(), badAll_()));
+      S.forEach(function (t, i) {
+        sh.getRange(T[i].row, 5, 1, 2).setValues([[t.rank, t.pts]]);
+        const win = t.rank === 1 && t.pts > 0, inn = Object.keys(t.per).filter(function (s) { return t.per[s].w > 0; });
+        inn.forEach(function (s) { ledgerAdd_(+s, '小隊聯賽', -SQ.pay[Math.min(t.rank, SQ.pay.length) - 1], old + '|' + t.id + '|' + t.rank); });
+        if (win && inn.length) { try { newsAdd_(+inn[0], 'squad', old, '和' + inn.slice(1).map(function (s) { return ro[s] ? givenName(ro[s]) : ''; }).filter(Boolean).join('、') + '拿下小隊聯賽冠軍 🏆', '', false); } catch (e) {} }
+      });
+    }
+    const N = sqDeal_(w);
+    if (N) append_(sh, N.map(function (t) { const q = SQUADS.filter(function (x) { return x[0] === t.id; })[0]; return ["'" + w, t.id + ' ' + q[1], t.seats.map(nm).join('、'), '', '', '', JSON.stringify(t.seats), '[]']; }));
+    if (old || N) bump_();
+    return sqRows_();
+  } finally { lock.releaseLock(); }
+}
+function sqAll_() {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), w = mondayOf_(today), ro = roster_();
+  let rows = sqSettle_(w), T = rows.filter(function (r) { return r.w === w; });
+  if (!T.length) return null;
+  // 這星期有交卷、但還沒有隊的人：加進人最少的隊
+  const inn = {}; T.forEach(function (t) { t.core.concat(t.late).forEach(function (s) { inn[s] = 1; }); });
+  const D = sqDays_(w, today), add = Object.keys(D).filter(function (s) { return !inn[s] && ro[s] && Object.keys(D[s]).length; });
+  if (add.length) {
+    const lock = LockService.getScriptLock();
+    if (lock.tryLock(5000)) try {
+      T = sqRows_().filter(function (r) { return r.w === w; }); const sh = ss_().getSheetByName(SQ_NAME), has = {}; T.forEach(function (t) { t.core.concat(t.late).forEach(function (s) { has[s] = 1; }); });
+      add.filter(function (s) { return !has[s]; }).forEach(function (s) { const t = T.slice().sort(function (a, b) { return a.core.length + a.late.length - b.core.length - b.late.length; })[0]; t.late.push(+s); t.dirty = 1; });
+      T.filter(function (t) { return t.dirty; }).forEach(function (t) { sh.getRange(t.row, 4).setValue(t.late.map(function (s) { return s + ' ' + (ro[s] ? givenName(ro[s]) : ''); }).join('、')); sh.getRange(t.row, 8).setValue(JSON.stringify(t.late)); });
+    } finally { lock.releaseLock(); }
+  }
+  const S = sqRank_(sqScore_(w, T, rscRows_(), badAll_())), per = {}, info = function (id) { const q = SQUADS.filter(function (x) { return x[0] === id; })[0]; return { id: id, n: q[1], en: q[2], i: q[3], c: q[4] }; };
+  const teams = S.map(function (t) {
+    const all = t.core.concat(t.late); all.forEach(function (s) { const p = t.per[s]; per[s] = { t: t.id, d: p.d[today] || 0, w: Math.round(p.w), days: Object.keys(p.d).length }; });
+    return Object.assign(info(t.id), { p: t.pts, r: t.rank, k: Math.round(t.k * 100) / 100, today: t.day[today] || { n: 0, b: 0, p: 0 }, m: all.map(function (s) { return { s: s, n: ro[s] ? givenName(ro[s]) : '', c: classOf_(s), on: D[s] && D[s][today] ? 1 : 0 }; }) });
+  }).sort(function (a, b) { return a.r - b.r; });
+  const lw = rows.filter(function (r) { return r.rank && r.w < w; }).map(function (r) { return r.w; }).sort().pop();
+  return { w: w, to: shift_(w, 6), off: offDay(today) ? 1 : 0, teams: teams, per: per, last: lw ? { w: lw, t: rows.filter(function (r) { return r.w === lw; }).map(function (r) { return Object.assign(info(r.id), { p: r.pts, r: r.rank, s: r.core.concat(r.late), m: r.core.concat(r.late).map(function (s) { return ro[s] ? givenName(ro[s]) : ''; }) }); }).sort(function (a, b) { return a.r - b.r; }) } : null };
+}
+function sqC_(fresh) { return fresh ? sqAll_() : cachedSoft_('squad1', 21600, 90, sqAll_); }
+function sqFor_(seat, fresh) {
+  const A = sqC_(fresh); if (!A) return null;
+  return { w: A.w, to: A.to, off: A.off, me: A.per[seat] || null, last: A.last ? { w: A.last.w, t: A.last.t.map(function (t) { return { id: t.id, n: t.n, en: t.en, i: t.i, c: t.c, p: t.p, r: t.r, m: t.m, mine: t.s.indexOf(seat) >= 0 ? 1 : 0 }; }) } : null, rule: SQ, teams: A.teams };
+}
+// 要密碼的部分：救援的字、隊友幫我救了哪些、擊掌
+function squad_(seat, b) {
+  const act = String(b.act || ''), today = fmt_(new Date(), 'yyyy-MM-dd'), A = sqC_(false), me = A && A.per[seat], T = me && A.teams.filter(function (t) { return t.id === me.t; })[0];
+  if (!T) return { ok: false, error: '你這星期還沒有小隊，交一次卷（10 題以上）就會加入' };
+  const mates = T.m.map(function (x) { return x.s; }).filter(function (s) { return s !== seat; });
+  if (act === 'five') {   // 一次跟今天出動的隊友擊掌；寫在「打招呼」分頁，對方在園地看得到
+    const lock = LockService.getScriptLock(); lock.waitLock(15000);
+    try {
+      const did = {}; hiRows_().forEach(function (r) { if (r.from === seat && r.d === today && r.e === FIVE) did[r.to] = 1; });
+      const to = T.m.filter(function (x) { return x.s !== seat && x.on && !did[x.s]; });
+      if (!to.length) return { ok: false, error: Object.keys(did).length ? '今天出動的隊友都擊過掌了' : '今天還沒有別的隊友出動，晚點再來' };
+      append_(hiSheet_(), to.map(function (x) { return [new Date(), seat, x.s, FIVE]; }));
+      CacheService.getScriptCache().remove('plaza1');
+      return { ok: true, to: to.map(function (x) { return x.n; }) };
+    } finally { lock.releaseLock(); }
+  }
+  const mine = badFor_(seat), bad = badAll_(), rsc = rscRows_().filter(function (x) { return x.d >= A.w; }), ro = roster_(), cnt = {}, got = {}, my = {};
+  mine.forEach(function (w) { my[w] = 1; });
+  rsc.forEach(function (x) { got[x.to + '|' + x.w] = 1; });
+  mates.forEach(function (s) { (bad[s] || []).slice(-60).forEach(function (w) { if (!got[s + '|' + w]) cnt[w] = (cnt[w] || 0) + 1; }); });
+  const forMe = {}; rsc.forEach(function (x) { if (x.to === seat) (forMe[x.w] = forMe[x.w] || []).push(ro[x.by] ? givenName(ro[x.by]) : ''); });
+  return { ok: true, sos: Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a] || Math.random() - .5; }).slice(0, 60),   // 不說是誰的，只說「隊友卡住的字」
+    saved: rsc.some(function (x) { return x.by === seat && x.d === today; }) ? 1 : 0, five: hiRows_().filter(function (r) { return r.from === seat && r.d === today && r.e === FIVE; }).map(function (r) { return r.to; }),
+    gift: Object.keys(forMe).filter(function (w) { return my[w]; }).map(function (w) { return { w: w, by: forMe[w] }; }), back: Object.keys(forMe).filter(function (w) { return !my[w]; }).length,
+    done: rsc.filter(function (x) { return x.by === seat && (bad[x.to] || []).indexOf(x.w) < 0; }).length };
+}
+// 交完「小隊救援」的卷：答對的字，記成幫哪些隊友救的。一天只算第一份
+function sqRescue_(seat, words) {
+  const A = sqC_(false), me = A && A.per[seat]; if (!me) return 0;
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), T = A.teams.filter(function (t) { return t.id === me.t; })[0], bad = badAll_(), old = rscRows_().filter(function (x) { return x.d >= A.w; }), has = {}, out = [], hit = {};
+  if (old.some(function (x) { return x.by === seat && x.d === today; })) return 0;
+  old.forEach(function (x) { has[x.to + '|' + x.w] = 1; });
+  T.m.forEach(function (x) { if (x.s !== seat) words.forEach(function (w) { if ((bad[x.s] || []).indexOf(w) >= 0 && !has[x.s + '|' + w]) { out.push(["'" + today, seat, "'" + w, x.s]); hit[w] = 1; } }); });
+  if (!out.length) return 0;
+  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  try {
+    let sh = ss_().getSheetByName(RSC_NAME);
+    if (!sh) { sh = ss_().insertSheet(RSC_NAME); sh.getRange(1, 1, 1, 4).setValues([['日期', '誰去救', '字', '幫誰']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+    append_(sh, out); bump_();
+  } finally { lock.releaseLock(); }
+  return Object.keys(hit).length;
+}
 
 // ===================== 試煉之塔（個人挑戰） =====================
 // 一個人往上爬：每層 4 題，過一層選一個祝福，每 5 層有守門層（錯一題少兩顆心）。每星期一換規則、樓層重新算，所以中段的學生每星期都有新的紀錄可以破。
