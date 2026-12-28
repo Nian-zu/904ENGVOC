@@ -881,9 +881,9 @@ function detailSheet_() {
 // 只留名字、去掉姓氏（複姓去兩字）；英文或其他寫法照原樣
 function givenName(n) {
   n = String(n || '').trim();
-  // 30 號以後是老師／來賓帳號：名單上怎麼寫就怎麼顯示（不去掉姓）
+  // 31 號以後是老師／來賓帳號：名單上怎麼寫就怎麼顯示（不去掉姓）。30 號是學生（2026-12-28 學生發現只有他露出全名，這裡以前寫成 30）
   const ro = roster_();
-  if (Object.keys(ro).some(function (k) { return +k >= 30 && +k < 100 && ro[k] === n; })) return n;
+  if (Object.keys(ro).some(function (k) { return isStaff_(+k) && ro[k] === n; })) return n;
   if (!/^[\u4e00-\u9fff]{3,5}$/.test(n)) return n;   // 兩個字的名字整個顯示
   const two = ['歐陽', '司馬', '諸葛', '上官', '張簡', '范姜', '端木', '皇甫', '司徒', '東方', '公孫', '令狐', '夏侯', '慕容', '尉遲', '長孫', '宇文', '軒轅', '單于', '呼延'];
   const cut = (n.length >= 4 || (n.length === 3 && two.indexOf(n.slice(0, 2)) >= 0)) ? 2 : 1;
