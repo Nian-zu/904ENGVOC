@@ -665,6 +665,13 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .arena.d3{padding:0 0 8px;grid-template-columns:minmax(0,1fr);overflow:hidden}.arena.d3 #ar3d{grid-area:1/1;height:270px;position:relative;overflow:hidden;border-radius:16px 16px 0 0;background:#8fd0f0}.s3c{position:absolute;inset:0;width:100%;height:100%;display:block}
 .arena.d3 .pic,.arena.d3 .ahero{display:none}.arena.d3 .inf{grid-area:1/1;align-self:start;z-index:1;padding:8px 12px 10px;background:linear-gradient(rgba(10,14,34,.72),rgba(10,14,34,.42) 62%,transparent);text-shadow:0 1px 3px rgba(0,0,0,.8)}.arena.d3.hasme .say{padding-right:0;min-height:0}.arena.d3 .mech,.arena.d3 #arSkBox{grid-column:1;padding-left:12px;padding-right:12px}.arena.d3 .say small{display:none}
 .s3n{position:absolute;transform:translate(-50%,-50%);font:900 1.9rem/1 var(--font-body);color:#fff;text-shadow:0 0 5px #c8102e,0 2px 0 #c8102e,0 0 12px #c8102e;pointer-events:none;white-space:nowrap;animation:s3up 1.1s ease-out forwards}.s3n.no{font-size:1.6rem}@keyframes s3up{0%{scale:.4;opacity:0}18%{scale:1.25;opacity:1}100%{translate:0 -54px;scale:1;opacity:0}}
+.s3n.big{font-size:2.5rem}.s3n.crit{font-size:3.4rem;color:#fff6c9;text-shadow:0 0 6px #ff7a1a,0 3px 0 #d8430f,0 0 18px #ff9d3c}
+.s3w{position:absolute;left:50%;top:60%;translate:-50% -50%;max-width:96%;font:900 italic 2.3rem/1 var(--font-body);letter-spacing:.01em;color:#fff;-webkit-text-stroke:7px #c33a0c;paint-order:stroke fill;text-shadow:0 4px 14px rgba(0,0,0,.45);white-space:nowrap;pointer-events:none;animation:s3slam 1.15s cubic-bezier(.2,1.4,.4,1) forwards}.s3w.ko{font-size:3rem;-webkit-text-stroke-color:#1b2a6b;color:#ffe27a;animation-duration:1.5s}
+@keyframes s3slam{0%{scale:3.2;opacity:0;rotate:-14deg}16%{scale:1;opacity:1;rotate:-6deg}78%{scale:1.04;opacity:1;rotate:-6deg}100%{scale:1.25;opacity:0;rotate:-6deg}}
+.s3v{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 46px 14px rgba(214,30,40,.75);animation:s3fade .62s ease-out forwards}@keyframes s3fade{to{opacity:0}}
+.s3l{position:absolute;inset:-30%;pointer-events:none;background:repeating-conic-gradient(rgba(255,255,255,.62) 0 1.1deg,transparent 1.1deg 6.5deg);-webkit-mask:radial-gradient(closest-side,transparent 42%,#000 72%);mask:radial-gradient(closest-side,transparent 42%,#000 72%);animation:s3line .42s ease-out forwards}.s3l.soft{opacity:.5;animation-duration:.43s}@keyframes s3line{0%{scale:1.5;opacity:.9}100%{scale:1;opacity:0;rotate:3deg}}
+.s3cb{position:absolute;right:10px;bottom:8px;display:grid;justify-items:end;line-height:1;color:#fff;pointer-events:none;text-shadow:0 2px 4px rgba(0,0,0,.6);animation:s3pop .3s cubic-bezier(.2,1.8,.4,1)}.s3cb b{font:900 italic 2rem/.95 var(--font-body)}.s3cb i{font:800 italic .66rem/1.1 var(--font-body);letter-spacing:.08em}.s3cb em{font:900 italic .82rem/1.2 var(--font-body);color:#ffe27a}.s3cb.k2 b{font-size:2.6rem;color:#ffd23f}.s3cb.k3 b{font-size:3.1rem;color:#ff9d3c;text-shadow:0 0 12px #ff5a1a,0 2px 4px rgba(0,0,0,.6)}.s3cb.off{transition:.35s;opacity:0;translate:0 26px;rotate:14deg}@keyframes s3pop{0%{scale:1.9}100%{scale:1}}
+.s3c{transition:filter .6s}.s3c.lose{filter:grayscale(.85) brightness(.6)}
 @media (max-width:420px){.arena.d3 #ar3d{height:216px}}
 /* ===== 小隊聯賽 ===== */
 .sqcard{border-color:var(--sq,#c98a12)}.sqhead{display:flex;align-items:center;gap:12px}.sqhead>i{font-style:normal;font-size:2.6rem;line-height:1}.sqhead b{font-size:1.15rem}.sqhead>div{flex:1;min-width:0;line-height:1.55}
@@ -1713,7 +1720,7 @@ function answerCloze(oi){
     (B.why ? `<span class="why">詳解：${mdb(B.why)}</span>` : '') +
     (last && P.zh ? `<div class="trans"><b>全文翻譯</b><br>${esc(P.zh)}</div>` : '');
   $('qProg').textContent = progText(s);
-  const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : (last ? '下一題' : '下一格'); nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && ok)});
+  const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : (last ? '下一題' : '下一格'); nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && (ok || v3Live()))});
   fxAnswer(ok);
 }
 // ===== 回報題目：看到答案或詳解怪怪的就按，記在老師的試算表，下次更新題庫時檢查 =====
@@ -1804,7 +1811,7 @@ function answer(oi, ev){
           : (q.z ? `<span class="zh">中文：${esc(q.z)}</span>` : '') + `<span class="hint">📘 ${jtInfo(q)}</span>`);
     ttsAuto(q);
     $('qProg').textContent = progText(s);
-    const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : '下一題'; nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && ok)});
+    const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : '下一題'; nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && (ok || v3Live()))});
     fxAnswer(ok);
     return;
   }
@@ -1821,7 +1828,7 @@ function answer(oi, ev){
     moreHTML(q);
   ttsAuto(q);
   $('qProg').textContent = progText(s);
-  const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : '下一題'; nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && ok)});
+  const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : '下一題'; nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && (ok || v3Live()))});
   fxAnswer(ok);
 }
 function survAfter(){
@@ -3796,7 +3803,7 @@ function bossAnswer(s, ok, oi){
   let ms = G.frozen != null ? G.frozen : Math.max(0, Date.now() - G.t0);   // 時間暫停：停住以後的時間不算
   if (R.rule === 'spell') { $('qOpts').classList.remove('spl'); const z = $('qOpts').querySelector('.splbox'); if (z) z.remove(); G.spHint = G.spKey = null; }
   if (oi < 0 && R.rule === 'clock') ms = Math.max(ms, Math.ceil(Q.t * 1000));   // 時間到：確定兩邊都算成歸零
-  const w = cur.w ? cur.w.w : typeof cur.st === 'number' ? DATA.bank[cur.st].w : '';
+  const w = cur.w ? cur.w.w : typeof cur.st === 'number' ? DATA.bank[cur.st].w : ''; G.lw = ok ? w : '';
   G.log.push([id, oi, ms, cur.x]);
   bossStep(b, S, {ok, ms, q: id, w, x: cur.x});
   if (G.tm) tmStep(s);
@@ -3817,7 +3824,11 @@ function bossFx(s, ok, was){
   const {S, b} = s.bs, pic = $('arPic'), ev = S.ev; if (!pic) return;
   const d = document.createElement('span'), lost = was.hp - S.hp;
   d.className = 'dmg' + (lost > 0 ? '' : ' no'); d.textContent = lost > 0 ? '−' + lost : ev.back ? '🔁' : ev.cold ? '❄️ −' + ((b.ph ? b.ph[S.k] : b).loss || 0) + ' 秒' : lost < 0 ? '+' + -lost : !ok || ev.slam ? '💥' : ev.shield ? '🛡️' : b.rule === 'greed' ? '🪙' : '喀！';
-  if ($('ar3d') && V3 === 2) { try { S3.fx(lost > 0 ? 'hit' : !ok || ev.slam ? ev.block ? 'block' : 'bite' : 'hit', d.textContent); } catch (e) {} }
+  s.bs.fxMs = 0;
+  if ($('ar3d') && V3 === 2) {
+    const r = $('ar3d').getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) $('ar3d').scrollIntoView({block: 'nearest'});   // 按最下面的選項時，舞台可能已經捲出畫面
+    try { s.bs.fxMs = S3.fx(lost > 0 ? 'hit' : ev.slam ? 'bite' : ok ? ev.shield ? 'guard' : 'tap' : ev.block ? 'block' : 'bite', d.textContent, {job: heroOn() ? heroMe().a.job : '', run: S.run, big: !!(ev.crash || ev.cut || ev.up || ev.shift || ev.weak || lost >= 4), back: ev.block && lost > 0, boss: s.bs.tw ? twGuard(Math.max(0, S.lv - (ev.up ? 1 : 0))) : b.id, word: s.bs.lw}) || 0; } catch (e) { console.error('[3D]', e); }
+  }
   pic.appendChild(d); setTimeout(() => d.remove(), 1000);
   if (s.bs.tm && s.bs.tm.extra) { const x = document.createElement('span'); x.className = 'dmg combo'; x.textContent = '合體技 −' + s.bs.tm.extra; setTimeout(() => { pic.appendChild(x); setTimeout(() => x.remove(), 1600); }, 500); }
   pic.classList.remove('hit', 'bite'); void pic.offsetWidth; pic.classList.add(ok ? 'hit' : 'bite');
@@ -3826,7 +3837,7 @@ function bossFx(s, ok, was){
 }
 function bossAfter(s, ok){
   if (session !== s || !s.answered) return;
-  const G = s.bs, {b, S, R} = G, ev = S.ev, fb = $('qFb'), nb = $('nextBtn'), top = (t, good) => fb.insertAdjacentHTML('afterbegin', `<b class="survend${good ? ' good' : ''}">${t}</b>`), look = () => (nb.classList.contains('hidden') ? fb.firstElementChild : nb).scrollIntoView({block: 'nearest'});   // 手機上按鈕可能在畫面外
+  const G = s.bs, {b, S, R} = G, ev = S.ev, fb = $('qFb'), nb = $('nextBtn'), top = (t, good) => fb.insertAdjacentHTML('afterbegin', `<b class="survend${good ? ' good' : ''}">${t}</b>`), at = s.i, look = () => { const go = () => { if (session === s && s.i === at && s.answered) (nb.classList.contains('hidden') ? fb.firstElementChild : nb).scrollIntoView({block: 'nearest'}); }; if (G.fxMs) setTimeout(go, G.fxMs); else go(); };   // 手機上按鈕可能在畫面外。3D 的時候等招式演完再捲下去
   $('qProg').textContent = progText(s); nb.textContent = '下一題';
   if (G.bt) { bstAfter(s, ok, top, look); return; }
   if (G.tm && S.over) {   // 三人團：打完這一次
@@ -3854,10 +3865,10 @@ function bossAfter(s, ok){
   if (ev.weak) top(`🎯 打中破綻！−${b.weak} 滴`, 1);
   if (ev.back) top('🔁 先不扣心。這題等一下會彈回來，把詳解看懂！');
   if (R.rule === 'page' && S.n % 5 === 0) { top(ev.page ? `📖 整篇補好了！多打 ${b.bonus} 滴` : '📖 這篇補完了，還有錯的格子', ev.page); nb.textContent = '翻下一頁'; look(); return; }
-  if (!ok || ev.slam) return;
+  if (!ok || ev.slam) { if (v3Live()) look(); return; }
   const stop = () => clearTimeout(G.auto);   // 想看詳解的人點一下就會停住，不會自動跳題
   fb.onpointerdown = stop;
-  G.auto = setTimeout(() => { if (session === s && s.answered && !fb.querySelector('.repform')) next(); }, 1100);
+  G.auto = setTimeout(() => { if (session === s && s.answered && !fb.querySelector('.repform')) next(); }, Math.max(1100, G.fxMs || 0));
 }
 function bossNext(s){
   bossStop(s);
@@ -3869,18 +3880,31 @@ function bossNext(s){
 // 舞台本身在 docs/stage3d.js（原始檔 tools/stage3d/stage3d.src.js，改完跑 tools/stage3d/build.sh）。
 try { const m = /[?&]3d=([01])/.exec(location.search); if (m) localStorage.setItem('v3', m[1]); } catch (e) {}
 const V3ON = () => { try { return localStorage.getItem('v3') === '1'; } catch (e) { return false; } };
-const V3V = 'b93eeac8';
+const V3V = '2a09eaf2';
 let V3 = 0;   // 0 還沒載、1 載入中、2 可以用、-1 這台不能用
 function v3Load(then){
   if (V3) return; V3 = 1; const x = document.createElement('script'); x.src = 'stage3d.js?v=' + V3V; x.onload = () => { V3 = window.S3 ? 2 : -1; then(); }; x.onerror = () => { V3 = 0; }; document.head.appendChild(x);
 }
+// 3D 舞台的音效：跟著右上角的喇叭開關（預設是關的）。全部用程式合成，沒有音檔
+const V3S = {n: null, noise(t0, dur, f0, f1, vol, type){ try { const c = SND.ctx, t = c.currentTime + t0; if (!this.n) { this.n = c.createBuffer(1, c.sampleRate, c.sampleRate); const d = this.n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; } const b = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(); b.buffer = this.n; b.loop = true; f.type = type || 'lowpass'; f.frequency.setValueAtTime(f0, t); f.frequency.exponentialRampToValueAtTime(f1, t + dur); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0008, t + dur); b.connect(f); f.connect(g); g.connect(c.destination); b.start(t); b.stop(t + dur + .03); } catch (e) {} },
+  slide(t0, dur, f0, f1, vol, type){ try { const c = SND.ctx, t = c.currentTime + t0, o = c.createOscillator(), g = c.createGain(); o.type = type || 'sine'; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dur); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0008, t + dur); o.connect(g); g.connect(c.destination); o.start(t); o.stop(t + dur + .03); } catch (e) {} }};
+function v3Snd(k, p){
+  if (!SND.on) return; SND.init(); if (!SND.ctx) return;
+  if (k === 'hit') { V3S.noise(0, .12, 2600, 400, .13 + .04 * p); V3S.slide(0, .14, 190, 60, .2); }
+  else if (k === 'boom') { V3S.noise(0, .5, 1400, 90, .24); V3S.slide(0, .42, 130, 34, .32); if (navigator.vibrate) try { navigator.vibrate(35); } catch (e) {} }
+  else if (k === 'whoosh') V3S.noise(0, .18, 500, 3200, .06, 'bandpass'); else if (k === 'zap') { V3S.slide(0, .16, 1900, 240, .06, 'sawtooth'); V3S.noise(0, .1, 5000, 1500, .06, 'highpass'); }
+  else if (k === 'charge') { V3S.slide(0, .43, 160, 880, .06, 'sawtooth'); V3S.slide(0, .43, 320, 1760, .04); } else if (k === 'roar') { V3S.slide(0, .4, 150, 52, .15, 'sawtooth'); V3S.noise(0, .4, 700, 160, .12); }
+  else if (k === 'block') { SND.tone(1240, 0, .22, 'triangle', .1); SND.tone(1860, .02, .26, 'sine', .07); } else if (k === 'note') SND.tone([523, 587, 659, 784, 880, 1047][p % 6], 0, .16, 'triangle', .07);
+  else if (k === 'ko') { V3S.slide(0, .7, 300, 1500, .08); [784, 1047, 1319].forEach((f, i) => SND.tone(f, .1 + i * .09, .3, 'square', .045)); } else if (k === 'lose') [392, 330, 262].forEach((f, i) => SND.tone(f, i * .16, .3, 'triangle', .09));
+}
+const v3Live = () => V3 === 2 && !!$('ar3d');   // 3D 舞台正在用：答完先不要捲畫面，等招式演完
 function v3Off(){ const el = $('bossBar'); el.classList.remove('d3'); const b = $('ar3d'); if (b) b.remove(); }
 function v3Draw(s, o){
   const G = s.bs, b = G.b; if (!V3ON() || V3 < 0 || G.bt || b.rule === 'page' || !window.AV) return;
   if (V3 < 2) { v3Load(() => { if (session === s && s.bs) drawArena(s); }); return; }
   const el = $('bossBar'); let x = $('ar3d'); if (!x) { x = document.createElement('div'); x.id = 'ar3d'; el.prepend(x); } el.classList.add('d3');
   const id = G.tw ? twGuard(G.S.over ? Math.max(0, G.S.lv - (G.S.over === 'win')) : G.S.lv) : b.id, me = heroOn() ? heroMe() : null, sz = b.rule === 'combo' ? .72 + Math.max(0, G.S.hp) / G.S.max * .28 : 1;
-  try { S3.mount(x, {run: G.v3 = G.v3 || Date.now(), id: b.id, tower: !!G.tw, lv: G.S.lv, tint: (BSX[b.id] || {c: []}).c[1], boss: AV.boss(id, 300, o), bossKey: id + JSON.stringify(o) + (b.rule === 'race' ? JSON.stringify(ME && ME.a) : ''), hero: me ? heroPic(me, {mini: 1, size: 300}) : '', heroKey: me ? JSON.stringify([me.a, me.petLv]) : '', size: sz, over: G.S.over || '', lost: () => { V3 = -1; v3Off(); }}); }
+  try { S3.mount(x, {run: G.v3 = G.v3 || Date.now(), id: b.id, tower: !!G.tw, lv: G.S.lv, tint: (BSX[b.id] || {c: []}).c[1], boss: AV.boss(id, 300, o), bossKey: id + JSON.stringify(o) + (b.rule === 'race' ? JSON.stringify(ME && ME.a) : ''), hero: me ? heroPic(me, {mini: 1, size: 300}) : '', heroKey: me ? JSON.stringify([me.a, me.petLv]) : '', size: sz, rage: o.m === 1 && b.rule !== 'greed', snd: v3Snd, over: G.S.over || '', lost: () => { V3 = -1; v3Off(); }}); }
   catch (e) { V3 = -1; try { S3.stop(); } catch (er) {} v3Off(); }
 }
 // ---------- 戰鬥畫面上方：牠、血條、這一隻自己的機制
