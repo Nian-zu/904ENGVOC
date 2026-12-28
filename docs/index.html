@@ -5742,19 +5742,6 @@ $('sname').oninput = () => { saveStudent(); update(); };
 
 // Google Apps Script 網頁應用程式網址（部署後貼在這裡）
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-MCnfhSmSvT_dsNoOeQFE-9og2788WmtwD9MBYwVMQJoD9fNaQ/exec';
-// 伺服器把 30 號當成老師帳號，回傳時沒有去掉姓（2026-12-28）。Code.gs 已經改好，老師重新部署之前先在這裡處理；部署後這段不會做任何事，可以拿掉
-{
-  const raw = window.fetch; let full = '';
-  const fix = (t, u) => {
-    const m = /"(?:seat|s)":30,"(?:given|n)":"([\u4e00-\u9fff]{3,4})"/.exec(t) || (/[?&]seat=30(?!\d)/.test(u) && /^\{"ok":true,"given":"([\u4e00-\u9fff]{3,4})"/.exec(t));
-    if (m) full = m[1];
-    return full ? t.split(full).join(givenName(full)) : t;
-  };
-  window.fetch = async (u, o) => {
-    const r = await raw.call(window, u, o); if (!String(u).startsWith(SHEET_URL)) return r;
-    const text = r.text.bind(r); r.text = async () => fix(await text(), String(u)); r.json = async () => JSON.parse(await r.text()); return r;
-  };
-}
 
 // ---- 成績補送佇列：送不出去的成績先存在這台裝置，之後自動補送 ----
 // 伺服器本來就會用 tok 去重（重送只會回「這份成績已經交過了」），所以重送是安全的。
