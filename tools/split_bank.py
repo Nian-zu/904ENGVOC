@@ -67,6 +67,8 @@ def main():
     lp = os.path.join(DOCS, 'land.json')
     json.dump({'jt': jt, 'cloze': cz}, open(lp, 'w', encoding='utf-8'), separators=(',', ':'))
     print(f'land.json {os.path.getsize(lp) / 1024:.0f} KB')
+    import chain_words
+    print(f'chain.json：單字接龍可以接 {len(chain_words.main())} 個字')
     if extra:
         print('meta 另外帶了這些欄位：', extra)
     hp = os.path.join(DOCS, 'index.html')

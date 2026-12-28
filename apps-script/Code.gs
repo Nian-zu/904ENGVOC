@@ -64,6 +64,8 @@ function doPost(e) {
     if (body.type === 'boss') return out_(bossFight_(seat, body));
     if (body.type === 'hi') return out_(hi_(seat, body));           // 廣場：打招呼
     if (body.type === 'squad') return out_(squad_(seat, body));     // 小隊聯賽：救援、擊掌
+    if (body.type === 'chain') return out_(chain_(seat, body));     // 單字接龍
+    if (body.type === 'arena') return out_(arena_(seat, body));     // 擂台
     if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
     if (body.type === 'mini') return out_(mini_(seat, body));       // 每日一關
     if (body.type === 'team') return out_(team_(seat, body));       // 三人團
@@ -391,6 +393,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     play: Object.assign({}, p.play || playOf_(s, []).play, { beasts: beastLive_(D.beasts), authors: D.authors, rules: playRules_(), hunger: beastHunger_(), fed: beastFed_(s, Object.assign({ hits: D.hits }, D.fed)) }),
     mini: miniFor_(s, D.mini),   // 每日一關；網頁看到這個才顯示
     squad: (function () { try { return sqFor_(s, fresh); } catch (e) { return null; } })(),   // 小隊聯賽；壞了也不能拖累今日挑戰
+    tog: (function () { try { return togFor_(s); } catch (e) { return null; } })(),   // 單字接龍、擂台
     tower: towerFor_(s, D.tower),   // 試煉之塔
     boss: bossToday_(),   // 今日懸賞；網頁看到這個才顯示首頁的 BOSS 卡片
     coins: { quest: p.qcoin || 0, streak: p.scoin || 0, goal: p.gcoin || 0, battle: p.bcoin || 0 }, clearDays: p.clear || 0 };
@@ -1115,6 +1118,11 @@ const BADGE_DEFS = [
   { id: 'squad1', icon: '🏆', name: '聯賽冠軍', desc: '和隊友拿下一次小隊聯賽冠軍' },
   { id: 'squad4', icon: '🧩', name: '可靠的隊友', desc: '有 4 個星期幫小隊加過分' },
   { id: 'resc30', icon: '🛟', name: '救援隊員', desc: '幫隊友救援 30 個字' },
+  { id: 'chain10', icon: '🔗', name: '接龍好手', desc: '單字接龍接過 10 個字' },
+  { id: 'chain60', icon: '⛓️', name: '接龍達人', desc: '單字接龍接過 60 個字' },
+  { id: 'arena3', icon: '🏟️', name: '擂台主', desc: '擺的擂台有 3 個人來挑戰' },
+  { id: 'arena8', icon: '🛡️', name: '人氣擂主', desc: '同一座擂台有 8 個人來挑戰' },
+  { id: 'dojo10', icon: '🥋', name: '踢館高手', desc: '一次過關 10 座擂台' },
   // sec：還沒拿到的時候，網頁只顯示提示（hint）
   { id: 's100', icon: '🎲', name: '剛剛好', desc: '某一天不多不少，剛好作答 100 題', sec: 1, hint: '不多也不少' },
   { id: 'shat', icon: '🎩', name: '帽子戲法', desc: '同一天有 3 次測驗全對（10 題以上）', sec: 1, hint: '好事成三，而且要在同一天' },
@@ -1136,7 +1144,7 @@ const BADGE_SERIES = [
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
   ['收藏', '🛍️', [['shop5', 'shop15']]],
-  ['友誼', '🎁', [['gift1', 'gift10'], ['friends5'], ['hi10'], ['bug1'], ['ask1']]],
+  ['友誼', '🎁', [['gift1', 'gift10'], ['friends5'], ['hi10'], ['chain10', 'chain60'], ['arena3', 'arena8'], ['dojo10'], ['bug1'], ['ask1']]],
   ['對戰與寵物', '🤺', [['duel1', 'duel30'], ['duelwin10'], ['pet5', 'pet10', 'pet20', 'pet30'], ['pets3']]],
   ['秘密', '🔮', [['s100'], ['shat'], ['smix'], ['salmost'], ['snew']]]
 ];
@@ -1223,7 +1231,7 @@ function improveEver_(rows, today) {
 
 // 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
 function newPlay_() {
-  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0 }; };
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0 }; };
   const safe = function (f) { try { f(); } catch (e) {} };
   safe(function () {
     const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
@@ -1252,6 +1260,7 @@ function newPlay_() {
   safe(function () { const P = pledges_(); Object.keys(P).forEach(function (s) { T(s).pl = P[s].filter(function (p) { return p.st === 'won'; }).length; }); });
   safe(function () { ledger_().forEach(function (x) { if (x.item === '小隊聯賽') { const t = T(x.seat); t.sq++; if (/\|1$/.test(x.ref)) t.sqw++; } }); });
   safe(function () { rscRows_().forEach(function (x) { T(x.by).rs++; }); });
+  safe(function () { const G = togTotals_(); Object.keys(G).forEach(function (s) { const t = T(s); t.ch = G[s].ch; t.ah = G[s].host; t.aw = G[s].win1; }); });
   safe(function () { asks_().forEach(function (a) { if (a.st === '採用') T(a.seat).ask++; }); });
   safe(function () {
     const sh = ss_().getSheetByName(HI_NAME), n = sh ? sh.getLastRow() - 1 : 0;
@@ -1414,12 +1423,12 @@ function badges_() {
     if (gt.sent >= 10) ids.push('gift10');
     if (Object.keys(gt.from).filter(function (k) { return +k !== +seat; }).length >= 5) ids.push('friends5');
     // ---- 12/26 加的 ----
-    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0 }, cnt = function (x) { return Object.keys(x).length; };
+    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     const H6 = ['siren', 'blade', 'twins', 'sphinx', 'meteor', 'chronos'], has = function (o, L) { return L.filter(function (k) { return o[k]; }).length; };   // 寫死六隻，以後再加也不會收回
     [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
-     [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]],
+     [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.aw, [[10, 'dojo10']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
      [Math.min.apply(null, minis), [[1, 'mini5'], [3, 'mini15']]], [Object.keys(np.mwk).filter(function (w) { return cnt(np.mwk[w]) >= MINI_NEED; }).length, [[4, 'miniw4']]],
      [np.land, [[500, 'land500'], [2000, 'land2000'], [5000, 'land5000']]], [low6, [[30, 'hex30'], [50, 'hex50']]], [Math.max.apply(null, s6.slice(0, 4)), [[75, 'peak75']]],
@@ -1996,9 +2005,10 @@ function profiles_() {
   });
   const CR = L.coin || { right: 1, quiz: 20, badge: 20 };
   const G = giftTotals_();
-  let DT = {}, PA = {}, last = {}, BT = {}, LT = {}, PL = {}, BS = {};
+  let DT = {}, PA = {}, last = {}, BT = {}, LT = {}, PL = {}, BS = {}, TG = {};
   try { LT = ledgerTotals_(); PL = pledges_(); BS = beasts_(); } catch (e) {}
   try { DT = duelTotals_(); } catch (e) {}
+  try { TG = togTotals_(); } catch (e) {}
   try { BT = bossTotals_(); } catch (e) {}
   try { PA = petAll_(); } catch (e) {}
   readRows_().forEach(function (r) { if (!last[r.seat] || r.d > last[r.seat]) last[r.seat] = r.d; });
@@ -2027,7 +2037,7 @@ function profiles_() {
     const owned = (own[k] || []).concat(g.items.concat(bt.drops).filter(function (x, i, a) { return (own[k] || []).indexOf(x) < 0 && a.indexOf(x) === i; }));
     res[k] = { xp: xp, lv: lv, right: o.right, quiz: o.quiz, days: days, a: av[k] || null, tr: tr,
       own: owned, earn: earn, spent: spent[k] || 0, giftIn: g.recv, giftOut: g.cost,
-      coin: Math.max(0, earn + g.recv - g.cost - (spent[k] || 0) + ((DT[k] || {}).coin || 0) + bt.coin + (LT[k] || 0)),   // LT：代幣帳，花掉的是負的
+      coin: Math.max(0, earn + g.recv - g.cost - (spent[k] || 0) + ((DT[k] || {}).coin || 0) + bt.coin + (LT[k] || 0) + ((TG[k] || {}).coin || 0)),   // LT：代幣帳，花掉的是負的
       fl: flameOf_(PL[k], W0), bst: (BS[classOf_(k)] || {}).max || 0,
       duel: DT[k] || { coin: 0, win: 0, n: 0 },
       pets: PA[k] || {}, petXp: ((PA[k] || {})[(av[k] || {}).pet] || 0), petLv: petLv_((PA[k] || {})[(av[k] || {}).pet] || 0),
@@ -3024,6 +3034,153 @@ function sqRescue_(seat, words) {
   } finally { lock.releaseLock(); }
   return Object.keys(hit).length;
 }
+
+// ===================== 一起玩：單字接龍、擂台（12/28） =====================
+// 都不用約人，也不用同時在線上：接龍是「上一個人接完就換下一個人」，擂台是「先擺好，誰來都可以打」。
+// 接龍：全校接同一條。打得出單字、選得對中文才接得上；不能連續接兩次，所以一定要有別人。每星期一重新開始。
+//   下一個字要用上一個字的最後一個字母開頭；那個字母剩不到 3 個字可以接，就往前一個字母（不然 e、y 開頭的字兩天就用完）
+//   可以接的字在 docs/chain.json（網頁和這裡讀同一份），由 tools/chain_words.py 產生
+const CHN_NAME = '接龍', CHN_HEAD = ['星期一', '時間', '座號', '姓名', '字', '代幣'], KEY_CHN_URL = 'https://nian-zu.github.io/904ENGVOC/chain.json';
+const CHN = { day: 10, pay: 3, hot: 6, box: 25, boxPay: 30, low: 3, goal: [[50, 20], [100, 30], [200, 50]] };   // 一天幾個字、一個字幾枚、⭐字幾枚、第幾個字是寶箱、全校目標（個字, 每個接過的人幾枚）
+function chnDict_() { return JSON.parse(fetchKeyOrThrow_(CacheService.getScriptCache(), 'chain', KEY_CHN_URL)); }
+function chnRows_() {
+  const sh = ss_().getSheetByName(CHN_NAME), n = sh ? sh.getLastRow() - 1 : 0;
+  return n < 1 ? [] : sh.getRange(2, 1, n, 6).getValues().map(function (r) { return { w: dstr_(r[0]).slice(0, 10), d: dstr_(r[1]).slice(0, 10), s: Number(r[2]) || 0, x: dstr_(r[4]).toLowerCase(), c: Number(r[5]) || 0 }; });
+}
+const chnDay_ = function (d) { return Math.round((Date.parse(d) - Date.parse('2026-11-13')) / 864e5); };   // 每日單字的第幾天（0 起算），和網頁的 todayIdx 一樣
+// 上一個字是 w，下一個要用什麼字母開頭。l 是空的＝什麼都可以
+function chnNeed_(dict, used, w) {
+  const left = {}; Object.keys(dict).forEach(function (x) { if (!used[x]) left[x[0]] = (left[x[0]] || 0) + 1; });
+  for (let i = w.length - 1; i >= 0; i--) if ((left[w[i]] || 0) >= CHN.low) return { l: w[i], i: i, k: left[w[i]] };
+  return { l: '', i: -1, k: 0 };
+}
+function chnSeed_(w, dict) {   // 每星期的第一個字：星期一教的字裡挑一個，結尾字母要好接
+  const n = {}, d = chnDay_(w); Object.keys(dict).forEach(function (x) { n[x[0]] = (n[x[0]] || 0) + 1; });
+  return Object.keys(dict).filter(function (x) { return dict[x][1] === d; }).sort(function (a, b) { return (n[b[b.length - 1]] || 0) - (n[a[a.length - 1]] || 0) || (a < b ? -1 : 1); })[0] || 'start';
+}
+function chnAll_() {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), w = mondayOf_(today), dict = chnDict_(), all = chnRows_(), by = {};
+  let L = all.filter(function (r) { return r.w === w; }); if (!L.length) L = [{ w: w, d: today, s: 0, x: chnSeed_(w, dict), c: 0 }];
+  all.forEach(function (r) { if (r.s && r.w < w) by[r.w] = (by[r.w] || 0) + 1; });
+  const used = {}; L.forEach(function (r) { used[r.x] = 1; });
+  return { w: w, L: L.map(function (r) { return [r.x, r.s, r.d === today ? 1 : 0, r.c]; }), need: chnNeed_(dict, used, L[L.length - 1].x), rec: Math.max.apply(null, [0].concat(Object.keys(by).map(function (k) { return by[k]; }))), day: today };
+}
+function chnC_() {
+  const c = CacheService.getScriptCache(), hit = c.get('chain1'), today = fmt_(new Date(), 'yyyy-MM-dd');
+  if (hit) try { const v = JSON.parse(hit); if (v.day === today) return v; } catch (e) {}
+  const v = chnAll_(); try { c.put('chain1', JSON.stringify(v), 90); } catch (e) {}   // 只存 90 秒：剛好有人同時在讀舊的，最多錯 90 秒
+  return v;
+}
+function chnFor_(seat, S, full) {   // full：整條都給；首頁只要最後幾個
+  const ro = roster_(), n = S.L.length - (S.L[0][1] ? 0 : 1), who = {}, my = { d: 0, w: 0, c: 0 }; let fol = null;
+  S.L.forEach(function (x, i) { if (x[1]) who[x[1]] = 1; if (x[1] !== seat) return; my.w++; my.d += x[2]; my.c += x[3]; const y = S.L[i + 1]; if (y) fol = { x: x[0], nx: y[0], by: ro[y[1]] ? givenName(ro[y[1]]) : '' }; });
+  return { w: S.w, n: n, ppl: Object.keys(who).length, need: S.need, my: my, fol: fol, rec: S.rec, rule: CHN, u: chnExam_(), at: full ? 0 : Math.max(0, S.L.length - 6),
+    L: (full ? S.L : S.L.slice(-6)).map(function (x) { return [x[0], x[1], x[1] ? (ro[x[1]] ? givenName(ro[x[1]]) : '同學') : '']; }) };
+}
+function chnExam_() { const b = BOSSES.filter(function (x) { return x.id === 'chaos'; })[0]; return b && b.u || [21, 30]; }   // 段考範圍跟混沌魔王用同一個，換範圍只要改那裡
+function chain_(seat, b) {
+  const E = function (t, S, x) { return Object.assign({ ok: false, error: t }, S ? { chain: chnFor_(seat, S, true) } : {}, x || {}); };
+  let dict;
+  try { if (b.act !== 'put') return { ok: true, chain: chnFor_(seat, chnC_(), true) }; dict = chnDict_(); } catch (e) { return E('單字表暫時讀不到，等一下再接'); }
+  const x = String(b.w || '').trim().toLowerCase();
+  if (!Object.prototype.hasOwnProperty.call(dict, x)) return E('「' + x.slice(0, 20) + '」不在可以接的單字裡');
+  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  try {
+    const S = chnAll_(), last = S.L[S.L.length - 1], n = S.L.length - (S.L[0][1] ? 0 : 1) + 1, today = S.day;
+    if (last[1] === seat) return E('上一個字是你接的，要等別人接了才能再接', S);
+    if (S.L.some(function (y) { return y[0] === x; })) return E('「' + x + '」這星期已經有人用過了', S, { race: 1 });
+    if (S.need.l && x[0] !== S.need.l) return E('晚了一步！剛剛有人接了「' + last[0] + '」，現在要接 ' + S.need.l + ' 開頭的字', S, { race: 1 });
+    if (S.L.filter(function (y) { return y[1] === seat && y[2]; }).length >= CHN.day) return E('你今天已經接了 ' + CHN.day + ' 個字，明天再來', S);
+    const tag = dict[x][1], d = chnDay_(today), u = chnExam_(), un = /^u\d+$/.test(tag) ? +String(tag).slice(1) : 0, hot = typeof tag === 'number' && tag <= d && tag > d - 7 || un >= u[0] && un <= u[1] ? 1 : 0;
+    const box = n % CHN.box === 0 ? 1 : 0, coin = (hot ? CHN.hot : CHN.pay) + (box ? CHN.boxPay : 0), goal = CHN.goal.filter(function (g) { return g[0] === n; })[0] || null;
+    if (seat !== TEST_SEAT) {   // 測試帳號可以試接，不留紀錄
+      let sh = ss_().getSheetByName(CHN_NAME);
+      if (!sh) { sh = ss_().insertSheet(CHN_NAME); sh.getRange(1, 1, 1, CHN_HEAD.length).setValues([CHN_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+      const at = fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), R = [["'" + S.w, "'" + at, seat, givenName(roster_()[seat] || ''), "'" + x, coin]];
+      if (S.L.length === 1 && !last[1]) R.unshift(["'" + S.w, "'" + at, 0, '（開頭的字）', "'" + last[0], 0]);
+      append_(sh, R);
+      CacheService.getScriptCache().remove('chain1');
+      if (goal) { try { newsAdd_(seat, 'chain', S.w + '|' + n, '接上了第 ' + n + ' 個字「' + x + '」！全校單字接龍達成，這星期接過的人都多 ' + goal[1] + ' 枚', '', false); } catch (e) {} bump_(); }
+    }
+    S.L.push([x, seat, 1, coin]); const used = {}; S.L.forEach(function (y) { used[y[0]] = 1; }); S.need = chnNeed_(dict, used, x);
+    return { ok: true, put: { x: x, n: n, coin: coin, hot: hot, box: box, goal: goal }, chain: chnFor_(seat, S, true) };
+  } finally { lock.releaseLock(); }
+}
+
+// 擂台：從題庫挑 5 題，自己先全對才能擺出來（跟「自己設計的關卡要先自己過關」一樣），開 7 天，誰都可以來挑戰，一天一次
+//   擂主的獎勵看「多少人來」，不看「考倒多少人」，所以不會有人故意擺沒人想打的題目。
+//   只列一次過關的人和過關的人；沒過的只算人數，不要列名字。名稱是選的，不能打字。
+const ARN_NAME = '擂台', ARN_HEAD = ['編號', '擺出來的日子', '座號', '姓名', '名稱', '題號'], ARP_NAME = '擂台挑戰', ARP_HEAD = ['時間', '擂台編號', '座號', '姓名', '答對', '秒數'];
+const ARN = { n: 5, days: 7, win: 15, again: 5, host: 3, max: 20, wall: [5, 40] };   // 題數、開幾天、一次過關、之後才過關、每來一個人擂主幾枚、最多算幾人、鐵壁（至少幾人來、一次過關率低於幾 %）
+const ARN_T = [['🪤', '小心陷阱'], ['🤔', '沒那麼簡單'], ['🍬', '送分題（才怪）'], ['👑', '魔王關卡'], ['🧊', '冷靜再冷靜'], ['🔍', '看清楚再選'], ['😅', '我自己也錯過'], ['🚪', '歡迎來踢館'], ['📝', '段考會考喔'], ['🧠', '腦袋暖身操'], ['⚡', '三十秒解決'], ['🎯', '一題都不能錯']];
+function arnRows_() {
+  const rd = function (nm, k) { const sh = ss_().getSheetByName(nm), n = sh ? sh.getLastRow() - 1 : 0; return n < 1 ? [] : sh.getRange(2, 1, n, k).getValues(); };
+  const A = {}, L = rd(ARN_NAME, 6).map(function (r) { let q = []; try { q = JSON.parse(String(r[5])); } catch (e) {} const a = { id: Number(r[0]) || 0, d: dstr_(r[1]).slice(0, 10), s: Number(r[2]) || 0, t: String(r[4]), qs: q, p: {} }; A[a.id] = a; return a; }).filter(function (a) { return a.id && a.qs.length === ARN.n; });
+  rd(ARP_NAME, 6).forEach(function (r) { const a = A[Number(r[1])], s = Number(r[2]); if (a && s) (a.p[s] = a.p[s] || []).push([dstr_(r[0]).slice(0, 10), Number(r[4]) || 0]); });   // p：座號 → 每次 [哪一天, 對幾題]
+  return L;
+}
+const arnWin_ = function (P) { return P.findIndex(function (x) { return x[1] === ARN.n; }); };   // 第幾次過關（0＝一次過關、-1＝還沒過）
+function arnC_() {
+  const c = CacheService.getScriptCache(), hit = c.get('arena1'), today = fmt_(new Date(), 'yyyy-MM-dd');
+  if (hit) try { const v = JSON.parse(hit); if (v.day === today) return v; } catch (e) {}
+  const v = { day: today, L: arnRows_().filter(function (a) { return shift_(a.d, ARN.days) > today; }) }; try { c.put('arena1', JSON.stringify(v), 90); } catch (e) {}
+  return v;
+}
+function arnFor_(seat, A) {
+  const ro = roster_(), nm = function (s) { return ro[s] ? givenName(ro[s]) : '同學'; };
+  return { rule: ARN, t: ARN_T, L: A.L.map(function (a) {
+    const S = Object.keys(a.p), one = S.filter(function (s) { return arnWin_(a.p[s]) === 0; }), later = S.filter(function (s) { return arnWin_(a.p[s]) > 0; }), P = a.p[seat] || [];
+    return { id: a.id, s: a.s, n: nm(a.s), c: classOf_(a.s), t: a.t, qs: a.qs, left: Math.round((Date.parse(shift_(a.d, ARN.days)) - Date.parse(A.day)) / 864e5), ch: S.length, one: one.length, w1: one.map(nm), w2: later.map(nm),
+      me: a.s === seat ? 1 : 0, my: { n: P.length, win: arnWin_(P), today: P.some(function (x) { return x[0] === A.day; }) ? 1 : 0 } };
+  }) };
+}
+function arena_(seat, b) {
+  const cache = CacheService.getScriptCache(), today = fmt_(new Date(), 'yyyy-MM-dd'), key = b.act === 'new' || b.act === 'play' ? loadKey_() : null;
+  const right = function (qs) { const m = {}; (Array.isArray(b.answers) ? b.answers : []).forEach(function (x) { if (m[x[0]] == null) m[x[0]] = parseInt(x[1], 10); }); return qs.filter(function (q) { return key[q] && m[q] === key[q][0]; }).length; };
+  const mk = function (nm, head) { let sh = ss_().getSheetByName(nm); if (!sh) { sh = ss_().insertSheet(nm); sh.getRange(1, 1, 1, head.length).setValues([head]).setFontWeight('bold'); sh.setFrozenRows(1); } return sh; };
+  if (b.act === 'new') {
+    const qs = (Array.isArray(b.qs) ? b.qs : []).map(function (x) { return parseInt(x, 10); }).filter(function (x, i, L) { return x >= 0 && L.indexOf(x) === i && !(x > 6060 && x < 40000) && !(x >= 60000 && x < 70000) && key[x]; }), t = ARN_T.filter(function (x) { return x[1] === String(b.t || ''); })[0];
+    if (qs.length !== ARN.n || !t) return { ok: false, error: '題目不完整，請重新挑一次' };
+    if (right(qs) !== ARN.n) return { ok: false, error: '自己要先 ' + ARN.n + ' 題全對，才能擺出來' };
+    const lock = LockService.getScriptLock(); lock.waitLock(15000);
+    try {
+      const all = arnRows_(), id = all.reduce(function (m, a) { return Math.max(m, a.id); }, 0) + 1;
+      if (all.some(function (a) { return a.s === seat && shift_(a.d, ARN.days) > today; })) return { ok: false, error: '你的擂台還開著，結束之後才能再擺一座' };
+      if (seat !== TEST_SEAT) {
+        append_(mk(ARN_NAME, ARN_HEAD), [[id, "'" + today, seat, givenName(roster_()[seat] || ''), t[1], JSON.stringify(qs)]]); cache.remove('arena1');
+        try { newsAdd_(seat, 'arena', String(id), '擺了一座擂台「' + t[1] + '」，歡迎來踢館！', '', false); } catch (e) {}
+      }
+      return { ok: true, id: id, arena: arnFor_(seat, arnC_()) };
+    } finally { lock.releaseLock(); }
+  }
+  if (b.act === 'play') {
+    const lock = LockService.getScriptLock(); lock.waitLock(15000);
+    try {
+      const a = arnRows_().filter(function (x) { return x.id === parseInt(b.id, 10); })[0];
+      if (!a || shift_(a.d, ARN.days) <= today) return { ok: false, error: '這座擂台已經結束了' };
+      if (a.s === seat) return { ok: false, error: '這是你自己的擂台' };
+      const P = a.p[seat] || [];
+      if (arnWin_(P) >= 0) return { ok: false, error: '你已經過關了' };
+      if (P.some(function (x) { return x[0] === today; })) return { ok: false, error: '今天挑戰過了，明天可以再來' };
+      const r = right(a.qs), win = r === ARN.n;
+      if (seat !== TEST_SEAT) { append_(mk(ARP_NAME, ARP_HEAD), [["'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), a.id, seat, givenName(roster_()[seat] || ''), r, Math.max(1, Math.min(3600, parseInt(b.secs, 10) || 0))]]); cache.remove('arena1'); bump_(); }
+      return { ok: true, right: r, win: win ? 1 : 0, first: P.length ? 0 : 1, coin: win ? P.length ? ARN.again : ARN.win : 0, arena: arnFor_(seat, arnC_()) };
+    } finally { lock.releaseLock(); }
+  }
+  return { ok: true, arena: arnFor_(seat, arnC_()) };
+}
+// 兩種玩法的代幣和徽章要的數字：{座號: {coin, ch 接過幾個字, host 最多人來的擂台有幾人, win1 一次過關幾座}}
+function togTotals_() {
+  const o = {}, T = function (s) { return o[s] = o[s] || { coin: 0, ch: 0, host: 0, win1: 0 }; }, W = {};
+  chnRows_().forEach(function (r) { if (!r.s) return; const t = T(r.s), w = W[r.w] = W[r.w] || { n: 0, s: {} }; t.coin += r.c; t.ch++; w.n++; w.s[r.s] = 1; });
+  Object.keys(W).forEach(function (w) { CHN.goal.forEach(function (g) { if (W[w].n >= g[0]) Object.keys(W[w].s).forEach(function (s) { T(s).coin += g[1]; }); }); });
+  arnRows_().forEach(function (a) {
+    const S = Object.keys(a.p), h = T(a.s); h.host = Math.max(h.host, S.length); h.coin += Math.min(ARN.max, S.length) * ARN.host;
+    S.forEach(function (s) { const k = arnWin_(a.p[s]); if (k < 0) return; T(s).coin += k ? ARN.again : ARN.win; if (!k) T(s).win1++; });
+  });
+  return o;
+}
+function togFor_(seat) { return { chain: chnFor_(seat, chnC_(), false), arena: arnFor_(seat, arnC_()) }; }
 
 // ===================== 試煉之塔（個人挑戰） =====================
 // 一個人往上爬：每層 4 題，過一層選一個祝福，每 5 層有守門層（錯一題少兩顆心）。每星期一換規則、樓層重新算，所以中段的學生每星期都有新的紀錄可以破。

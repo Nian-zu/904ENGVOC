@@ -687,6 +687,26 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .sqact{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:10px 0}.sqact button{font:inherit;text-align:left;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:10px 12px;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:center;min-height:64px}.sqact button>i{font-style:normal;font-size:1.8rem;grid-row:1/3}.sqact button small{color:var(--muted);line-height:1.45}.sqact button.hot{border-color:#c98a12}.sqact button:disabled{opacity:.65;cursor:default}
 .sqgift{border:1px dashed #c98a12;border-radius:12px;padding:9px 12px;margin:8px 0;line-height:1.7}.sqgift span{display:inline-block;margin-right:10px}
 #rSquad{border:2px solid var(--sq,#c98a12);border-radius:14px;padding:10px 14px;margin:10px 0;line-height:1.7}#rSquad .big{font-size:1.25rem;font-weight:800}
+/* ===== 一起玩：單字接龍、擂台 ===== */
+.tgcard{border-color:#7a5ac8}
+.lt{display:inline-grid;place-items:center;background:#f6dfa4;color:#3d2a08;border-radius:7px;box-shadow:0 2px 0 #b98f3a;font-weight:800;line-height:1;min-width:1.35em;height:1.45em;padding:0 .18em;margin:0 1px}
+.lt.big{font-size:2.7rem;border-radius:14px;box-shadow:0 4px 0 #b98f3a}.lt.mid{font-size:1.75rem;border-radius:10px;box-shadow:0 3px 0 #b98f3a}
+.tgrow{font:inherit;width:100%;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;display:grid;grid-template-columns:3rem minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;margin-top:8px;min-height:64px;line-height:1.5}.tgrow>i{font-style:normal;font-size:2rem;text-align:center;line-height:1}.tgrow>.lt{justify-self:center}.tgrow small{color:var(--muted)}.tgrow em{font-style:normal;font-weight:800;color:#5b3fb0;white-space:nowrap}@media (max-width:560px){.tgrow{gap:4px 10px}.tgrow em{grid-column:2;justify-self:end}}
+.cntop{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;line-height:1.6}.cntop .hint{line-height:1.5}
+.cnform{display:flex;gap:8px;margin:12px 0 4px}.cnform input{flex:1;min-width:0;font:inherit;font-size:1.35rem;font-weight:700;letter-spacing:.03em;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}.cnform input:focus{outline:3px solid #7a5ac8;outline-offset:1px}.cnform .primary{padding:10px 18px}
+.cnmsg{min-height:1.7em;line-height:1.6;margin-top:8px}.cnmsg.good{font-weight:700}
+.cnzh{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px 0}.cnzh button{font:inherit;font-weight:700;min-height:52px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;padding:6px 8px}.cnzh button:disabled{opacity:.45;text-decoration:line-through}
+.cnbar{position:relative;height:14px;border-radius:99px;background:var(--line);margin:12px 0 28px}.cnbar i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:#7a5ac8;transition:width .5s}.cnbar b{position:absolute;top:17px;transform:translateX(-50%);font-size:.8rem;white-space:nowrap;font-weight:700}.cnbar b:last-child{transform:translateX(-100%)}.cnbar b::before{content:'';position:absolute;left:50%;top:-17px;width:2px;height:14px;background:var(--ink);opacity:.35}.cnbar b:last-child::before{left:100%}
+.cnline{display:flex;flex-wrap:wrap;gap:8px 4px;align-items:center;margin:8px 0}.cnw{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:99px;background:var(--card);padding:3px 11px 3px 4px;min-height:40px}.cnw>span{line-height:1.2;font-weight:700;font-size:1.02rem}.cnw small{display:block;font-weight:400;font-size:.74rem;color:var(--muted)}.cnw.me{border:2px solid #7a5ac8}.cnw.seed{padding-left:12px}.cnw .lt{font-size:.95em;height:1.3em;min-width:1.1em}.cnline>i{font-style:normal;opacity:.45;font-size:.85rem}.cnh{flex:0 0 32px;width:32px;height:32px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#d8ccf5;color:#34206e;font-weight:800;font-size:.85rem}
+.cnnew{animation:cnnew .55s cubic-bezier(.2,1.6,.4,1)}@keyframes cnnew{from{transform:scale(.3) rotate(-8deg);opacity:0}}
+.arn{border:2px solid var(--line);border-radius:16px;background:var(--card);padding:11px 13px;margin:9px 0;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 12px;line-height:1.55}.arn .cnh{width:52px;height:52px;flex:none;font-size:1.2rem}.arn h4{margin:0;font-size:1.08rem}.arn.todo{border-color:#7a5ac8}.arn .in2{grid-column:1/-1}.arn .wins{font-size:.88rem;color:var(--muted)}.arn .wall{background:#3f4a63;color:#fff;border-radius:99px;font-size:.78rem;padding:1px 9px;font-weight:700;white-space:nowrap}
+.arbar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:5px 0}.arbar i{display:block;height:100%;background:#2f8a5f}
+.arpk{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.arpk button{font:inherit;font-weight:700;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:6px 11px;min-height:44px;cursor:pointer;text-align:left;line-height:1.25}.arpk button small{display:block;font-weight:400;color:var(--muted);font-size:.78rem}.arpk button[aria-expanded="true"]{border-color:#7a5ac8;outline:2px solid #7a5ac8}
+#arQs{scroll-margin-top:92px}.arq{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:7px 0;line-height:1.6;background:var(--card);display:grid;gap:5px}.arq ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:3px 14px;font-size:.93rem}.arq li.ok{font-weight:800;color:var(--ok)}.arq .minibtn{justify-self:start}
+.arsel{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line);padding:6px 0 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.arsel button.x{font:inherit;font-weight:700;border:0;border-radius:99px;background:#e6dcfb;color:#34206e;padding:6px 12px;min-height:38px;cursor:pointer}
+.arnm{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:8px;margin:10px 0}.arnm button{font:inherit;font-weight:700;min-height:54px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;padding:6px}.arnm button[aria-pressed="true"]{border-color:#7a5ac8;background:#e6dcfb;color:#34206e}
+#rTog{border:2px solid #7a5ac8;border-radius:14px;padding:10px 14px;margin:10px 0;line-height:1.7}#rTog .big{font-size:1.25rem;font-weight:800}
+@media (prefers-reduced-motion:reduce){.cnnew{animation:none}.cnbar i{transition:none}}
 /* ===== 每日一關 ===== */
 .mncard{border-color:#3f9fb8}
 .mngo{font:inherit;width:100%;text-align:left;border:0;border-radius:14px;color:#fff;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;background:linear-gradient(120deg,#17505f,#2b7f94)}
@@ -852,6 +872,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <div id="oweList" class="owelist"></div>
   </div>
   <div class="chcard sqcard hidden" id="sqCard"></div>
+  <div class="chcard tgcard hidden" id="tgCard"></div>
   <div class="chcard pzcard hidden" id="pzCard"></div>
   <div class="chcard mncard hidden" id="mnCard"></div>
   <div class="chcard twcard hidden" id="twCard"></div>
@@ -997,6 +1018,18 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <div class="gfbody" id="sqBody"></div>
   </div>
 </div>
+<div class="avmodal hidden" id="chainModal" role="dialog" aria-modal="true" aria-label="單字接龍">
+  <div class="avbox bsbox">
+    <div class="avtop"><div style="font-size:2rem">🔗</div><div><b>單字接龍</b><div class="hint" id="cnSub"></div></div><button type="button" class="avx" id="cnClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="gfbody" id="cnBody"></div>
+  </div>
+</div>
+<div class="avmodal hidden" id="arenaModal" role="dialog" aria-modal="true" aria-label="擂台">
+  <div class="avbox bsbox">
+    <div class="avtop"><div style="font-size:2rem">🏟️</div><div><b id="arnTitle">擂台</b><div class="hint" id="arnSub"></div></div><button type="button" class="avx" id="arnClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="gfbody" id="arnBody"></div>
+  </div>
+</div>
 <div class="avmodal hidden" id="miniModal" role="dialog" aria-modal="true" aria-label="每日一關">
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem" id="mnIcon">🎲</div><div><b id="mnTitle">每日一關</b><div class="hint" id="mnSub"></div></div><button type="button" class="avx" id="mnClose" aria-label="關閉">✕</button></div>
@@ -1086,6 +1119,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   <div class="score"><span class="big" id="rScore"></span><span id="rDetail"></span></div>
   <div class="upload" id="rUpload" role="status"></div>
   <div id="rSquad" class="hidden" role="status"></div>
+  <div id="rTog" class="hidden" role="status"></div>
   <div id="rMini" class="hidden"></div>
   <div class="field hidden" id="rBadgesBox">
     <div class="label">我的徽章</div>
@@ -1152,7 +1186,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=96746a28"></script>
+<script src="avatar.js?v=29da351c"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -1867,6 +1901,7 @@ function finish(){
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
   if (s.duel && s.log.length) setTimeout(() => finishDuel(s), 300);
+  $('rTog').classList.add('hidden'); if (s.arena) setTimeout(() => finishArena(s), 300);
   $('rBoss').classList.add('hidden'); document.querySelector('#result .score').classList.toggle('hidden', !!s.bs); $('againBtn').textContent = s.bs ? s.bs.tm ? '回到三人團' : s.bs.bt ? '回到聖獸' : s.bs.tw ? '再爬一次' : '回到 BOSS 圖鑑' : '同範圍再測一次';
   if (s.bs) {
     bossStop(s); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length;
@@ -2167,7 +2202,7 @@ function drawChallenge(before){
   $('survBtn').onclick = startSurv;
   if ($('restBuy')) $('restBuy').onclick = () => restDo('buy');
   if ($('restSave')) $('restSave').onclick = () => restDo('save');
-  drawSquad(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); $('meAsk').classList.toggle('hidden', !j.play);
+  drawSquad(before); drawTog(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); $('meAsk').classList.toggle('hidden', !j.play);
   if (before) {   // 剛交卷：新完成的挑戰給個慶祝
     const fresh = j.quests.filter((q, i) => q.val >= q.need && !(before.quests[i] && before.quests[i].val >= before.quests[i].need));
     if (fresh.length && !$('result').classList.contains('hidden')) {
@@ -2181,7 +2216,7 @@ function drawChallenge(before){
 // 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
 const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
 const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
-function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
+function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
 document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
 ['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
 async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
@@ -4147,6 +4182,197 @@ async function sqStart(words, n, title){
   start(shuffle(items)); session.kind = 'all+jt'; session.rangeText = title;
 }
 
+// ===================== 一起玩：單字接龍、擂台（規則和代幣由伺服器給，見 Code.gs「一起玩」）=====================
+// 都不用約人。伺服器還是舊版時 CH.tog 沒有東西，這一塊就不會出現。
+const TOG = () => (CH && CH.seat === $('seat').value && CH.tog) || null;
+const tgHead = (s, n) => { const a = s === +$('seat').value && ME ? ME.a : ((PLZ && PLZ.who.find(x => x.s === s)) || {}).a; return `<span class="cnh" aria-hidden="true">${a && window.AV && AV.items ? AV.svg(a, {size: 52}).replace(/width="52" height="52"/, 'width="100%" height="100%"') : esc(String(n || '？').slice(-1))}</span>`; };
+const tgTile = (l, c) => `<span class="lt ${c || ''}" lang="en">${l ? esc(l) : '★'}</span>`;
+const cnNext = N => N.l ? `<b lang="en">${N.l}</b> 開頭` : '任何一個';
+const arTodo = A => A.L.filter(a => !a.me && a.my.win < 0 && !a.my.today);
+const arRate = a => a.ch ? Math.round(a.one / a.ch * 100) : 0;
+const arIcon = t => ((TOG() || {arena: {t: []}}).arena.t.find(x => x[1] === t) || ['🏟️'])[0];
+function drawTog(before){
+  const T = TOG(), el = $('tgCard'), r = $('rTog'); if (!T) { el.classList.add('hidden'); return; }
+  const C = T.chain, A = T.arena, me = +$('seat').value, last = C.L[C.L.length - 1], mine = last[1] === me, todo = arTodo(A), my = A.L.find(a => a.me), full = C.my.d >= C.rule.day;
+  el.innerHTML = `<h3>🤝 一起玩 <small>不用約人，想到就來</small></h3>
+    <button type="button" class="tgrow" id="tgChain">${tgTile(C.need.l, 'mid')}<span><b>單字接龍</b>・${C.n ? `全校接到第 ${C.n} 個字` : '這星期還沒有人接'}<br><small>${mine ? `你剛接了 <b lang="en">${esc(last[0])}</b>，等別人接下去` : full ? `你今天接滿 ${C.rule.day} 個了，明天再來` : `${last[2] ? esc(last[2]) + '接了' : '開頭的字是'} <b lang="en">${esc(last[0])}</b>，換你接 ${cnNext(C.need)}的字`}</small></span><em>${mine || full ? '看一下' : '接下去'} →</em></button>
+    ${C.fol ? `<div class="hint" style="margin:5px 4px 0">你接的 <b lang="en">${esc(C.fol.x)}</b> 被${esc(C.fol.by)}用 <b lang="en">${esc(C.fol.nx)}</b> 接走了</div>` : ''}
+    <button type="button" class="tgrow" id="tgArena"><i>🏟️</i><span><b>擂台</b>・${A.L.length ? `${A.L.length} 座開著${todo.length ? `，${todo.length} 座你還沒過關` : ''}` : '現在沒有人擺'}<br><small>${my ? `你的「${esc(my.t)}」：${my.ch ? `${my.ch} 個人來過，${my.one} 個一次過關` : '還沒有人來，等等看'}` : todo.length ? `${todo.slice(0, 3).map(a => `${esc(a.n)}的「${esc(a.t)}」`).join('、')}` : '挑 5 題考別人，自己要先全對'}</small></span><em>${todo.length ? '去踢館' : my ? '看一下' : '擺一座'} →</em></button>`;
+  el.classList.remove('hidden'); $('tgChain').onclick = openChain; $('tgArena').onclick = () => openArena();
+  // 交完卷順手接一個字：今天還沒接過、而且輪得到我才問
+  if (before && session && !session.arena && !session.duel && !$('result').classList.contains('hidden') && !mine && !C.my.d) {
+    r.innerHTML = `🔗 順手接一個字？全校接到第 ${C.n} 個，現在要接 ${tgTile(C.need.l)} 開頭的字。 <button type="button" class="minibtn" id="rTogGo">接一個</button>`; r.classList.remove('hidden'); $('rTogGo').onclick = openChain;
+  }
+  if (!$('chainModal').classList.contains('hidden') && !(CN && CN.busy)) cnDraw();
+  setTimeout(togNotice, 2300);
+}
+function togNotice(){   // 新玩法只介紹一次
+  if (!PIN_OK || !TOG() || !$('result').classList.contains('hidden') || document.querySelector('.avmodal:not(.hidden)')) return;
+  const k = 'togV1|' + $('seat').value; try { if (localStorage.getItem(k)) return; localStorage.setItem(k, '1'); } catch (e) { return; }
+  chestQ.push({tog: 1}); if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
+}
+
+// ---------- 單字接龍
+let CN = null, CND = null, cnTimer = 0;   // CN：{seat, c 整條, w 打好等選中文的字, all 看整條, fresh 剛接上的第幾個}；CND：可以接的字 {字: [中文, 第幾天或 u單元]}
+async function openChain(){
+  if (!TOG()) return; CN = {seat: $('seat').value, c: TOG().chain, part: 1}; $('chainModal').classList.remove('hidden'); cnDraw(); $('cnBody').scrollTop = 0;
+  if (!CND) try { CND = await fetch('chain.json').then(r => { if (!r.ok) throw 0; return r.json(); }); } catch (e) { cnSay('⚠️ 單字表載入失敗，請重新整理頁面'); }
+  cnLoad();
+}
+function cnClose(){ $('chainModal').classList.add('hidden'); clearTimeout(cnTimer); CN = null; drawTog(); }
+$('cnClose').onclick = cnClose;
+async function cnLoad(){   // 開著的時候每 20 秒看一次別人有沒有接；放著 5 分鐘沒動就停
+  clearTimeout(cnTimer); const c = CN; if (!c || !PIN_OK) return; if (!c.at) c.at = Date.now();
+  if (!document.hidden && !c.busy) { const j = await postJ({type: 'chain', act: 'info'}); if (CN !== c) return; if (j.ok) cnSet(j.chain); else if (c.part) cnSay('⚠️ ' + esc(j.error || '連不上，請再試一次')); }
+  if (Date.now() - c.at < 3e5) cnTimer = setTimeout(cnLoad, 20000);
+}
+function cnSet(C, by){   // 換成最新的一條。別人剛接上去的要說出來，我正在打的字也要看還能不能用
+  const old = CN.c, was = old.at + old.L.length, now = C.at + C.L.length, last = C.L[C.L.length - 1]; CN.c = C; CN.part = 0; if (TOG()) TOG().chain = Object.assign({}, C, {L: C.L.slice(-6), at: Math.max(0, C.L.length - 6)});
+  if (now === was && old.at === C.at && !by) return;
+  if (now > was) CN.fresh = was;
+  const typed = $('cnIn') ? $('cnIn').value : '', on = document.activeElement === $('cnIn'); if (CN.w && C.need.l && CN.w[0] !== C.need.l) CN.w = '';
+  cnDraw(); if ($('cnIn') && typed && !by) { $('cnIn').value = typed; if (on) $('cnIn').focus(); }
+  if (now > was && !by && last[1] !== +CN.seat) { cnSay(`${esc(last[2])}剛剛接了 <b lang="en">${esc(last[0])}</b>${(CND || {})[last[0]] ? '（' + esc(CND[last[0]][0]) + '）' : ''}，現在接 ${cnNext(C.need)}的字`); SND.ok(0); }
+}
+const cnSay = (t, good) => { const m = $('cnMsg'); if (m) { m.innerHTML = t; m.classList.toggle('good', !!good); } };
+function cnWord(C, i){   // 一節：接下去用到的那個字母做成字母牌
+  const [w, s, n] = C.L[i], nx = C.L[i + 1], at = nx ? w.lastIndexOf(nx[0][0]) : C.need.i, me = s === +$('seat').value;
+  const t = at < 0 ? esc(w) : esc(w.slice(0, at)) + tgTile(w[at]) + esc(w.slice(at + 1));
+  return `<span class="cnw${me ? ' me' : ''}${s ? '' : ' seed'}${CN.fresh != null && C.at + i >= CN.fresh ? ' cnnew' : ''}">${s ? tgHead(s, n) : ''}<span lang="en">${t}<small lang="zh-Hant">${s ? me ? '我' : esc(n) : '開頭的字'}${(C.at + i) % C.rule.box === 0 && s ? ' 🎁' : ''}</small></span></span>`;
+}
+function cnDraw(){
+  const C = CN.c, R = C.rule, me = +$('seat').value, last = C.L[C.L.length - 1], mine = last[1] === me, full = C.my.d >= R.day, top = R.goal[R.goal.length - 1][0], nx = R.goal.find(g => C.n < g[0]), box = R.box - C.n % R.box;
+  const show = CN.all ? C.L.map((_, i) => i) : C.L.map((_, i) => i).slice(-12), z = CND && CND[last[0]] ? CND[last[0]][0] : '';
+  $('cnSub').textContent = '全校接同一條，每星期一重新開始';
+  $('cnBody').innerHTML = `<div><div class="cntop">${tgTile(C.need.l, 'big')}<div>${mine ? '你接了' : last[2] ? esc(last[2]) + '接了' : '開頭的字是'} <b lang="en" style="font-size:1.2rem">${esc(last[0])}</b>${z ? ' ' + esc(z) : ''}<br>${mine ? `等別人接 ${cnNext(C.need)}的字` : `下一個要接 ${cnNext(C.need)}的字`}${C.need.l && C.need.i < last[0].length - 1 ? `<div class="hint">${esc(last[0].slice(-1))} 開頭的字快用完了，所以改用前面的字母</div>` : ''}</div></div>
+    ${mine || full ? `<div class="cnmsg" id="cnMsg" role="status">${mine ? '不能自己接自己的，找個同學來接吧。' : `今天接滿 ${R.day} 個字了，明天再來！`}</div>` : `<form class="cnform" id="cnForm"><input id="cnIn" lang="en" type="text" maxlength="16" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="${C.need.l || ''}…" aria-label="輸入 ${C.need.l} 開頭的英文單字"><button type="submit" class="primary">接</button></form>
+    <div class="cnmsg" id="cnMsg" role="status"></div><div id="cnPick"></div><button type="button" class="minibtn" id="cnHint">💡 想不到，給我提示</button>`}
+    <div class="cnbar" role="img" aria-label="這星期接了 ${C.n} 個字，目標 ${top} 個"><i style="width:${Math.min(100, C.n / top * 100)}%"></i>${R.goal.map(g => `<b style="left:${g[0] / top * 100}%">${C.n >= g[0] ? '✅ ' : ''}${g[0]}</b>`).join('')}</div>
+    <div>這星期 <b>${C.n}</b> 個字、<b>${C.ppl}</b> 個人接過${C.rec ? `，最高紀錄 ${C.rec} 個` : ''}。${nx ? `再 ${nx[0] - C.n} 個字，接過的人都多 ${nx[1]} 🪙。` : '全校目標都達成了！'}${box <= 5 ? `<b>再 ${box} 個就是寶箱字 🎁</b>` : ''}</div>
+    <div class="hint">你今天接了 ${C.my.d} / ${R.day} 個，這星期 ${C.my.w} 個。</div>
+    <div class="cnline">${show.map(i => cnWord(C, i)).join('<i>▸</i>')}</div>${!CN.all && (C.L.length > 12 || C.at) ? `<button type="button" class="ghostbtn" id="cnAll">看整條（${C.at + C.L.length} 個）</button>` : ''}
+    <details><summary>怎麼玩？</summary><ul style="line-height:1.8;padding-left:1.3em;margin:6px 0"><li>用上一個字的最後一個字母，想一個單字接上去，再選對中文就成功。</li><li>不能連續接兩次，要等別人接。這星期用過的字不能再用。</li><li>接一個字 +${R.pay} 🪙；這幾天教的字、寂天 U${C.u[0]}–U${C.u[1]} 的字 +${R.hot} 🪙。每第 ${R.box} 個字是寶箱，再多 ${R.boxPay} 🪙。</li><li>用原形，不加 -s、-ed、-ing；3 個字母以上，人名地名不算。</li></ul></details></div>`;
+  if ($('cnAll')) $('cnAll').onclick = () => { CN.all = 1; cnDraw(); if (C.at) cnLoad(); };
+  if ($('cnForm')) { $('cnForm').onsubmit = e => { e.preventDefault(); cnTry(); }; $('cnHint').onclick = cnHint; if (matchMedia('(hover: hover)').matches) $('cnIn').focus({preventScroll: true}); }
+  if (CN.w) cnAsk(CN.w);
+}
+const cnFree = l => { const u = new Set(CN.c.L.map(x => x[0])); return Object.keys(CND).filter(w => (!l || w[0] === l) && !u.has(w)); };
+const cnTaught = w => { const t = CND[w][1]; return typeof t === 'number' ? t <= todayIdx() : /^u/.test(t) && +t.slice(1) <= JT_EXAM[1]; };
+const cnHot = w => { const t = CND[w][1]; return typeof t === 'number' ? t <= todayIdx() && t > todayIdx() - 7 : /^u/.test(t) && +t.slice(1) >= CN.c.u[0] && +t.slice(1) <= CN.c.u[1]; };
+function cnNear(a, b){   // 只差一個字母（多打、少打、打錯、順序反了）
+  if (a === b || Math.abs(a.length - b.length) > 1) return false; let i = 0; while (i < a.length && a[i] === b[i]) i++;
+  return a.slice(i + 1) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i) || a.slice(i) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+}
+function cnTry(){
+  const C = CN.c, w = $('cnIn').value.trim().toLowerCase(), l = C.need.l; CN.at = Date.now(); CN.w = ''; $('cnPick').innerHTML = ''; if (!CND) { cnSay('單字表還在載入，等一下再按'); return; } if (!w) return;
+  const by = C.L.find(x => x[0] === w), base = ['s', 'es', 'ed', 'd', 'ing', 'ies', 'ied'].map(x => w.endsWith(x) ? w.slice(0, -x.length) + (x[0] === 'i' && x !== 'ing' ? 'y' : '') : '').find(x => x && CND[x]);
+  if (!/^[a-z]+$/.test(w)) cnSay('只能打英文字母'); else if (l && w[0] !== l) cnSay(`要用 ${tgTile(l)} 開頭`); else if (by) cnSay(`這星期用過了（${esc(by[2] || '開頭的字')}），換一個字`);
+  else if (w.length < 3) cnSay('要 3 個字母以上'); else if (Object.prototype.hasOwnProperty.call(CND, w)) { cnAsk(w); return; }
+  else if (base) cnSay(`要用原形，試試看 <b lang="en">${esc(base)}</b>`); else if (cnFree(l).some(x => x.length > 3 && cnNear(w, x))) cnSay('差一點點！檢查一下拼字'); else cnSay('這個字不在我們的單字表裡，換一個試試');
+  SND.bad();
+}
+function cnAsk(w){   // 拼對了，再選中文
+  CN.w = w; if (!CN.opt || CN.opt.w !== w) { const z = CND[w][0], bad = shuffle(Object.keys(CND).filter(x => cnTaught(x))).map(x => CND[x][0]).filter((x, i, L) => x !== z && !x.includes(z) && !z.includes(x) && ![...z].some(c => !'的地得；、'.includes(c) && x.includes(c)) && L.indexOf(x) === i).slice(0, 3); CN.opt = {w, o: shuffle([z, ...bad]), no: []}; }
+  if ($('cnIn')) $('cnIn').value = w;
+  cnSay(`${cnHot(w) ? '⭐ ' : ''}<b lang="en">${esc(w)}</b> 是什麼意思？`); $('cnPick').innerHTML = `<div class="cnzh">${CN.opt.o.map((x, i) => `<button type="button" data-z="${i}" ${CN.opt.no.includes(i) ? 'disabled' : ''}>${esc(x)}</button>`).join('')}</div>`;
+  $('cnPick').querySelectorAll('[data-z]').forEach(b => b.onclick = () => { CN.at = Date.now(); if (CN.opt.o[+b.dataset.z] !== CND[w][0]) { CN.opt.no.push(+b.dataset.z); b.disabled = true; cnSay('不是這個，再想想看'); SND.bad(); return; } cnPut(w); });
+}
+async function cnPut(w){
+  const c = CN; if (c.busy) return; c.busy = 1; $('cnPick').querySelectorAll('button').forEach(b => b.disabled = true); cnSay('接上去…');
+  const j = await postJ({type: 'chain', act: 'put', w}); c.busy = 0; if (CN !== c) { if (j.ok) drawMe(); return; }
+  if (!j.ok) { c.w = ''; if (j.chain) cnSet(j.chain, 1); else $('cnPick').innerHTML = ''; cnSay('⚠️ ' + esc(j.error || '沒有接上，再試一次')); if (j.race) SND.bad(); return; }
+  c.w = ''; c.opt = null; const P = j.put; if (ME && ME.coin != null) { ME.coin += P.coin; drawMe(); } cnSet(j.chain, 1);
+  cnSay(`${P.box ? '🎁 寶箱字！' : '接上了！'}<b lang="en">${esc(P.x)}</b> 是第 ${P.n} 個字，+${P.coin} 🪙${P.hot ? '（⭐ 正在學的字）' : ''}${P.goal ? `<br>🎉 全校達成 ${P.goal[0]} 個字，接過的人都多 ${P.goal[1]} 🪙！` : ''}<br>下一個人要接 ${cnNext(j.chain.need)}的字。`, 1);
+  SND.ok(P.box || P.goal ? 5 : 1); if (P.box || P.goal) confetti(); else burst($('cnMsg')); if (TTS.auto) TTS.say(P.x);
+  if (CND[P.x]) c.at = Date.now();
+}
+function cnHint(){
+  if (!CND) return; CN.at = Date.now(); const L = shuffle(cnFree(CN.c.need.l)), P = [...L.filter(cnHot), ...L.filter(w => cnTaught(w) && !cnHot(w)), ...L.filter(w => !cnTaught(w))].filter(w => !(CN.hint || []).includes(w)).slice(0, 3); CN.hint = (CN.hint || []).concat(P);
+  if (!P.length) { CN.hint = []; cnSay('提示用完了，再按一次從頭來'); return; }
+  cnSay(P.map(w => `${cnHot(w) ? '⭐ ' : ''}${esc(CND[w][0])}：<b lang="en" style="letter-spacing:.12em">${w[0]}${'_'.repeat(w.length - 1)}</b>（${w.length} 個字母）`).join('<br>'));
+}
+
+// ---------- 擂台
+let ARN = null;   // {seat, step 'list'|'pick'|'name', ws 這批字, pk 挑好的題（bank 位置）, open 打開哪個字, t 名稱}
+const arA = () => (TOG() || {}).arena;
+function openArena(){ if (!arA()) return; ARN = {seat: $('seat').value, step: 'list', pk: [], t: ''}; $('arenaModal').classList.remove('hidden'); arDraw(); $('arnBody').scrollTop = 0; arLoad(); }
+$('arnClose').onclick = () => { $('arenaModal').classList.add('hidden'); ARN = null; drawTog(); };
+async function arLoad(){ const c = ARN; if (!PIN_OK) return; const j = await postJ({type: 'arena', act: 'info'}); if (ARN !== c || !TOG()) return; if (j.ok) { TOG().arena = j.arena; if (c.step === 'list') arDraw(); } }
+const arSay = t => { const m = $('arnMsg'); if (m) m.innerHTML = t; };
+function arCard(a){
+  const R = arA().rule, wall = a.ch >= R.wall[0] && arRate(a) <= R.wall[1], did = a.my.win >= 0, hrs = a.left <= 1 ? '今天最後一天' : `還有 ${a.left} 天`;
+  return `<div class="arn${!a.me && !did && !a.my.today ? ' todo' : ''}">${tgHead(a.s, a.n)}<div><h4>${arIcon(a.t)} ${esc(a.t)} ${wall ? '<span class="wall">🛡️ 鐵壁</span>' : ''}</h4><small>${a.me ? '我的擂台' : esc(a.n) + (a.c ? `（${a.c}）` : '')}・${hrs}</small></div>
+    <div class="in2">${a.ch ? `<div class="arbar" aria-hidden="true"><i style="width:${arRate(a)}%"></i></div>${a.ch} 個人來過，${a.one} 個一次過關（${arRate(a)}%）` : a.me ? '還沒有人來，等等看' : '還沒有人來挑戰，當第一個吧'}${a.w1.length || a.w2.length ? `<div class="wins">${a.w1.length ? `🥇 一次過關：${a.w1.map(esc).join('、')}` : ''}${a.w2.length ? `${a.w1.length ? '<br>' : ''}✅ 後來也過關：${a.w2.map(esc).join('、')}` : ''}</div>` : ''}
+    <div class="actions" style="margin-top:6px">${a.me ? `<span class="hint">目前拿到 ${Math.min(a.ch, R.max) * R.host} 🪙，每來一個人 +${R.host}</span>` : did ? '<b>✅ 你過關了</b>' : a.my.today ? '<span class="hint">今天挑戰過了，明天可以再來</span>' : `<button type="button" class="minibtn" data-go="${a.id}">⚔️ ${a.my.n ? '再挑戰一次' : '挑戰'}（+${a.my.n ? R.again : R.win} 🪙）</button>`}</div></div></div>`;
+}
+function arDraw(msg){
+  const A = arA(), R = A.rule, S = ARN, el = $('arnBody'), my = A.L.find(a => a.me); $('arnTitle').textContent = S.step === 'list' ? '擂台' : '擺一座擂台';
+  $('arnSub').textContent = S.step === 'list' ? `${R.n} 題全對才過關，一天一次` : S.step === 'pick' ? '第 1 步：挑題目' : '第 2 步：取名字，自己先過關';
+  if (S.step === 'list') {
+    const rank = a => a.me ? 3 : a.my.win >= 0 ? 2 : a.my.today ? 1 : 0, L = A.L.slice().sort((a, b) => rank(a) - rank(b) || b.id - a.id);
+    el.innerHTML = `<div><div class="actions" style="margin:4px 0 6px">${my ? '' : '<button type="button" class="primary" id="arNew">＋ 擺一座我的擂台</button>'}</div><div class="hint" id="arnMsg" role="status">${msg || ''}</div>${L.map(arCard).join('') || '<div>現在沒有開著的擂台。挑 5 題你覺得別人會錯的，當第一個擂主吧！</div>'}
+      <details><summary>怎麼玩？</summary><ul style="line-height:1.8;padding-left:1.3em;margin:6px 0"><li>${R.n} 題全對才算過關。第一次就過關 +${R.win} 🪙，之後才過關 +${R.again} 🪙。</li><li>沒過的話，每天可以再挑戰一次。沒過的人只算人數，不會列出名字。</li><li>擺擂台：從學過的字挑 ${R.n} 題，自己先全對才能擺出來。開 ${R.days} 天，一次一座。</li><li>每來一個人挑戰，擂主就 +${R.host} 🪙（最多算 ${R.max} 個人）。${R.wall[0]} 個人以上來過、一次過關的不超過 ${R.wall[1]}%，就是「鐵壁」擂台。</li></ul></details></div>`;
+    if ($('arNew')) $('arNew').onclick = arPickStart; el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => arGo(A.L.find(a => a.id === +b.dataset.go), b)); return;
+  }
+  const chips = `<div class="arsel"><b>${S.pk.length} / ${R.n} 題</b>${S.pk.map((qi, i) => `<button type="button" class="x" data-x="${i}" lang="en" aria-label="拿掉 ${esc(DATA.bank[qi].w)}">${esc(DATA.bank[qi].w)} ✕</button>`).join('')}${S.step === 'pick' ? `<button type="button" class="primary" id="arOk" style="padding:8px 14px;font-size:.95rem;margin-left:auto" ${S.pk.length === R.n ? '' : 'disabled'}>下一步</button>` : ''}</div>`;
+  if (S.step === 'pick') {
+    const o = S.open && S.ws.find(x => x.w === S.open);
+    el.innerHTML = `<div>${chips}<div style="margin-top:8px">點一個字，看看它有哪些題目，挑最容易騙到人的放進去。</div><div class="arpk">${S.ws.map(x => `<button type="button" data-w="${esc(x.w)}" aria-expanded="${x.w === S.open}"><span lang="en">${esc(x.w)}</span><small>${esc(arZh(x.w))}</small></button>`).join('')}</div>
+      <div class="actions"><button type="button" class="ghostbtn" id="arMore">🔄 換一批字</button><button type="button" class="ghostbtn" id="arBad" ${S.bad && S.bad.length ? '' : 'hidden'}>我自己錯過的字</button><button type="button" class="ghostbtn" id="arBack">不擺了</button></div><div class="hint" id="arnMsg" role="status">${msg || ''}</div>
+      <div id="arQs">${o ? o.qs.slice(0, 5).map(qi => arQ(qi, S.pk.includes(qi))).join('') : ''}</div></div>`;
+    el.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { S.open = S.open === b.dataset.w ? '' : b.dataset.w; const y = el.scrollTop; arDraw(); el.scrollTop = y; if (S.open) $('arQs').scrollIntoView({block: 'start', behavior: RM() ? 'auto' : 'smooth'}); });
+    el.querySelectorAll('[data-q]').forEach(b => b.onclick = () => { const qi = +b.dataset.q, k = S.pk.findIndex(x => DATA.bank[x].w === DATA.bank[qi].w); if (k >= 0) S.pk[k] = qi; else if (S.pk.length >= R.n) { arSay(`已經挑滿 ${R.n} 題了，先拿掉一題`); return; } else S.pk.push(qi); S.open = ''; arDraw(k >= 0 ? '同一個字只放一題，換成這一題了' : S.pk.length === R.n ? '挑好了，按「下一步」' : ''); el.scrollTop = 0; });
+    $('arMore').onclick = () => { S.ws = arWords(); S.open = ''; arDraw(); }; $('arBad').onclick = () => { S.ws = poolOf(shuffle(S.bad.slice()).slice(0, 12)); S.open = ''; arDraw(S.ws.length ? '' : '這些字現在沒有可以考的題目'); };
+    $('arBack').onclick = () => { S.step = 'list'; arDraw(); }; if ($('arOk')) $('arOk').onclick = () => { S.step = 'name'; arDraw(); el.scrollTop = 0; };
+  } else {
+    el.innerHTML = `<div>${chips}<div style="margin-top:8px"><b>幫擂台選一個名字</b></div><div class="arnm">${A.t.map(x => `<button type="button" data-t="${esc(x[1])}" aria-pressed="${S.t === x[1]}">${x[0]} ${esc(x[1])}</button>`).join('')}</div><div>最後一關：你自己要先 <b>${R.n} 題全對</b>，擂台才會開。沒全對可以重來，不限次數。</div>
+      <div class="actions" style="margin-top:8px"><button type="button" class="primary" id="arTry" ${S.t && S.pk.length === R.n ? '' : 'disabled'}>我先來過關</button><button type="button" class="ghostbtn" id="arPrev">回去換題目</button></div><div class="hint" id="arnMsg" role="status">${msg || ''}</div></div>`;
+    el.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { S.t = b.dataset.t; const y = el.scrollTop; arDraw(); el.scrollTop = y; });
+    $('arPrev').onclick = () => { S.step = 'pick'; arDraw(); }; $('arTry').onclick = () => arStart(S.pk, {make: 1, t: S.t}, '擂台｜自己先過關', '🏟️ 自己的擂台：全部答對才能擺出來');
+  }
+  el.querySelectorAll('[data-x]').forEach(b => b.onclick = () => { S.pk.splice(+b.dataset.x, 1); if (S.step === 'name') S.step = 'pick'; arDraw(); });
+}
+const arZh = w => { const q = JT && JT.idx.map(i => DATA.bank[i]).find(q => q.w === w && q.zh); return DATA.gl[w] ? mnZh(w) : q ? q.zh : ''; };
+function arQ(qi, on){   // 一題長什麼樣子（擂主看得到答案）
+  const q = DATA.bank[qi], e = q.k === 'jt' && q.j === 'e', c = q.k === 'jt' && q.j === 'c';
+  return `<div class="arq"><div lang="${c ? 'zh-Hant' : 'en'}">${e ? `<b>${esc(q.w)}</b> <span lang="zh-Hant">的中文是？</span>` : c ? `「${esc(q.zh)}」的英文是？` : qHTML(q)}</div><ul>${q.o.map((x, i) => `<li class="${i === q.c ? 'ok' : ''}">${i === q.c ? '✓ ' : ''}${esc(x)}</li>`).join('')}</ul><button type="button" class="minibtn" data-q="${qi}" ${on ? 'disabled' : ''}>${on ? '已經放進去了' : '放進擂台'}</button></div>`;
+}
+function arWords(){   // 一批 12 個字：單字書學過的 8 個、段考範圍 4 個；先出還沒看過的
+  const seen = ARN.seen = ARN.seen || new Set(), main = [...new Set(DATA.words.slice(0, todayIdx() + 1).flat())], jt = JT ? [...new Set(JT.idx.map(i => DATA.bank[i]).filter(q => q.u >= JT_EXAM[0] && q.u <= JT_EXAM[1]).map(q => q.w))] : [];
+  const take = (L, n) => { const F = L.filter(w => !seen.has(w)); return poolOf(shuffle(F.length > n * 2 ? F : L.slice()).slice(0, n * 2)).slice(0, n); }, out = shuffle([...take(main, 8), ...take(jt, 4)].filter((x, i, L) => L.findIndex(y => y.w === x.w) === i)); out.forEach(x => seen.add(x.w)); return out;
+}
+async function arPickStart(){
+  const c = ARN; if (!DATA || !DATA.bank || !DATA.bank.length) { arSay('題庫還在載入，等一下再按'); return; }
+  arSay('正在拿題目…'); try { await loadJt(); } catch (e) {} if (ARN !== c) return;
+  c.step = 'pick'; c.ws = arWords(); arDraw(); $('arnBody').scrollTop = 0;
+  const j = await postJ({type: 'bossmine'}); if (ARN === c && j.ok && (j.words || []).length >= 4) { c.bad = j.words; if ($('arBad')) $('arBad').hidden = false; }   // 自己錯過的字：最知道哪裡容易錯
+}
+async function arGo(a, b){
+  b.disabled = true; arSay('正在開門…'); if (!DATA || !DATA.bank || !DATA.bank.length) { b.disabled = false; arSay('題庫還在載入，等一下再按'); return; }
+  if (a.qs.some(x => x >= 50000 && x < 60000)) { try { await loadJt(); } catch (e) {} } qiOf.m = null;
+  const items = a.qs.map(qiOf); if (items.some(x => x == null)) { arSay('這座擂台有題目更新過，暫時不能打'); return; }
+  arStart(items, {id: a.id, n: a.n, t: a.t}, `擂台｜${a.n}的「${a.t}」`, `🏟️ ${a.n}的擂台「${a.t}」：${a.qs.length} 題全對才過關`);
+}
+function arStart(items, info, title, top){
+  $('arenaModal').classList.add('hidden'); pendingQuiz = null; pendingMakeup = null; session_days = new Set(DATA.labels.map((_, i) => i).slice(0, todayIdx() + 1));
+  start(shuffle(items.slice())); session.arena = Object.assign({qs: items.slice(), ids: items.map(qidOf), t0: Date.now()}, info, info.make ? {name: info.t} : {}); session.kind = 'all+jt'; session.rangeText = title.slice(0, 110);
+  $('qQuiz').textContent = top; $('qQuiz').classList.remove('hidden');
+}
+async function finishArena(s, again){
+  const G = s.arena, r = $('rTog'), R = (arA() || {rule: {n: 5}}).rule, n = s.right, all = n === G.ids.length, answers = s.log.map(x => [x[0], x[1]]), show = h => { if (session !== s) return; r.innerHTML = h; r.classList.remove('hidden'); };
+  const open = () => { back(); openArena(); }, bind = (id, f) => { if (session === s && $(id)) $(id).onclick = f; };
+  if (!answers.length) return;
+  if (G.make && !all) { show(`<span class="big">差 ${G.ids.length - n} 題就過關了</span><br>自己要先全對，擂台才會開。看一下下面的詳解，再試一次！ <button type="button" class="minibtn" id="rArA">再試一次</button> <button type="button" class="ghostbtn" id="rArB">換題目</button>`);
+    bind('rArA', () => arStart(G.qs, {make: 1, t: G.name}, '擂台｜自己先過關', '🏟️ 自己的擂台：全部答對才能擺出來')); bind('rArB', () => { back(); openArena(); Object.assign(ARN, {pk: G.qs.slice(), t: G.name}); arPickStart(); }); return; }
+  show('🏟️ 擂台成績送出中…');
+  const j = await postJ(G.make ? {type: 'arena', act: 'new', qs: G.ids, t: G.name, answers} : {type: 'arena', act: 'play', id: G.id, answers, secs: Math.round((Date.now() - G.t0) / 1000)});
+  if (!j.ok) { show(`⚠️ ${esc(j.error || '沒有送出去')} <button type="button" class="minibtn" id="rArA">再送一次</button>`); bind('rArA', () => finishArena(s, 1)); return; }
+  if (TOG()) TOG().arena = j.arena; drawTog(); const a = j.arena.L.find(x => x.id === (G.make ? j.id : G.id)) || {ch: 0, one: 0};
+  if (G.make) show(`<span class="big">🏟️ 你的擂台「${esc(G.name)}」開張了！</span><br>開 ${R.days} 天，每來一個人挑戰你就 +${R.host} 🪙。首頁看得到有多少人來。 <button type="button" class="minibtn" id="rArA">看擂台</button>`);
+  else show(j.win ? `<span class="big">${j.first ? '🥇 一次過關！' : '✅ 過關了！'}+${j.coin} 🪙</span><br>${esc(G.n)}的「${esc(G.t)}」一共 ${a.ch} 個人來過，${a.one} 個一次過關。 <button type="button" class="minibtn" id="rArA">看其他擂台</button>` : `<span class="big">🛡️ 差 ${G.ids.length - j.right} 題！擂台守住了</span><br>看一下下面的詳解，明天可以再來挑戰一次。 <button type="button" class="minibtn" id="rArA">看其他擂台</button>`);
+  bind('rArA', open); if ((G.make || j.win) && session === s) { confetti(); burst(r); } if (j.coin && ME && ME.coin != null) { ME.coin += j.coin; drawMe(); }
+}
+
 // ---------- 首頁的卡片、成績頁的按鈕
 function mnBtn(g){ const m = MNO(), x = m.list.find(y => y.id === g); return `<button type="button" class="mngo" data-mn="${g}"><i>${x.icon}</i><span><b>${esc(x.name)}</b>${MNG[g].say}</span><em>開始 →</em></button>`; }
 function mnStamps(){
@@ -4981,7 +5207,7 @@ async function finishTeam(s){
 
 // ===================== 全校光榮榜 =====================
 let NEWS = [], NEWS_ALL = false;
-const NEWS_ICON = {squad: '🏆', team: '🤝', beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', ttl: '🎖️', lv: '⬆️'};
+const NEWS_ICON = {chain: '🔗', arena: '🏟️', squad: '🏆', team: '🤝', beast: '🐉', pledge: '🔥', drop: '👹', boss: '⚔️', tr: '💎', badge: '🏅', ttl: '🎖️', lv: '⬆️'};
 // 沒登入也看得到（唯讀、不能拍手）；登入後改用 POST，才會檢查自己的新成就、知道自己拍過哪些
 async function loadNewsPublic(pre){
   if (PIN_OK) return;
@@ -5180,6 +5406,12 @@ function nextChest(){
     $('chestPic').innerHTML = `<div style="font-size:5rem;line-height:1.1">${g.i}</div>`; $('chestTitle').textContent = `這星期你是「${g.n}」！`;
     $('chestText').innerHTML = `${l ? `上星期你的 ${l.i} ${esc(l.n)} 拿到第 ${l.r} 名${l.r === 1 ? '，冠軍！🏆' : '。'}（${R[Math.min(l.r, R.length) - 1]} 🪙）<br>` : ''}隊友：${g.m.filter(m => m.s !== +$('seat').value).map(m => esc(m.n)).join('、')}<br>交卷就會幫小隊加分，隊友一起來加更多。`;
     $('chestOk').textContent = '知道了'; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = '看我的小隊'; $('chestWear').onclick = () => { $('chest').classList.add('hidden'); openSquad(); };
+    $('chest').classList.remove('hidden'); return;
+  }
+  if (t.tog) {   // 單字接龍、擂台開張
+    $('chestPic').innerHTML = `<div style="display:flex;gap:7px;justify-content:center;padding:14px 0" lang="en">${[...'word'].map(c => `<span class="lt big">${c}</span>`).join('')}</div>`; $('chestTitle').textContent = '🤝 兩種一起玩的新玩法！';
+    $('chestText').innerHTML = '<b>單字接龍</b>：全校接同一條，用上一個字的最後一個字母接下去。<br><b>擂台</b>：挑 5 題，自己先全對，就能擺出來考別人。<br>都不用約人，想到就來。';
+    $('chestOk').textContent = '等等再看'; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = '去接一個字'; $('chestWear').onclick = () => { $('chest').classList.add('hidden'); openChain(); };
     $('chest').classList.remove('hidden'); return;
   }
   if (t.hero) {   // 角色開張、升階

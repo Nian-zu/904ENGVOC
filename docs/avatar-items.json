@@ -3468,6 +3468,32 @@
       "boss15"
      ],
      "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "chainer",
+     "name": "接龍之心",
+     "en": "The Missing Link",
+     "r": 2,
+     "t": "ttl:chainer",
+     "need": [
+      "chain60",
+      "hi10",
+      "squad4"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "gatekeep",
+     "name": "鐵壁擂主",
+     "en": "The Gatekeeper",
+     "r": 2,
+     "t": "ttl:gatekeep",
+     "need": [
+      "arena8",
+      "dojo10",
+      "ask1"
+     ],
+     "how": "集滿 3 個徽章"
     }
    ]
   }
