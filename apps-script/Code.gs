@@ -1825,12 +1825,19 @@ function settings_() {
   if (sh && sh.getLastRow() >= 1) {
     sh.getRange(1, 1, sh.getLastRow(), 2).getValues().forEach(function (r) {
       const k = String(r[0]).trim();
-      if (k) o[k] = typeof r[1] === 'string' ? r[1] : (r[1] == null ? '' : String(r[1]));
+      // 老師打 2027-03-12，試算表會自己變成日期格式；直接轉文字會變成「Fri Mar 12 2027」，停課日就認不得
+      if (k) o[k] = typeof r[1] === 'string' ? r[1] : (r[1] == null ? '' : r[1] instanceof Date && r[1].getFullYear() > 1950 ? fmt_(r[1], 'yyyy-MM-dd') : String(r[1]));
     });
   }
   return (SETTINGS_ = o);
 }
 function setting_(name) { const v = settings_()[name]; return v == null ? '' : v; }
+// 每次開頁都要看的設定放快取一分鐘，不然每個人登入都為了這兩格去開一次試算表。密碼那些不放進快取
+const SETC = ['停課日', '夜賊'];
+function settingC_(name) {
+  const c = CacheService.getScriptCache(), h = c.get('setc1'); if (h) return JSON.parse(h)[name] || '';
+  const o = {}; SETC.forEach(function (k) { o[k] = String(setting_(k)); }); c.put('setc1', JSON.stringify(o), 60); return o[name] || '';
+}
 // 7:50、07:50、時間格式的儲存格 → "07:50"；看不懂就回空字串
 function hhmm_(v) {
   if (v instanceof Date) return Utilities.formatDate(v, 'Asia/Taipei', 'HH:mm');
@@ -2131,7 +2138,7 @@ function profilesSoft_() { return cachedSoft_('profS', 21600, 45, profiles_); }
 function profile_(seat, fresh) {
   const s = parseInt(seat, 10);
   let p = (fresh ? profiles_() : profilesSoft_())[s];
-  if (!p && roster_()[s]) { bump_(); p = profiles_()[s]; }   // 名單剛新增的人：等級資料還沒算到，重算一次
+  if (!p && roster_()[s] && s !== TEST_SEAT) { bump_(); p = profiles_()[s]; }   // 名單剛新增的人：等級資料還沒算到，重算一次
   if (!p) return { ok: false, error: '找不到這個座號' };
   const L = avItems_().levels;
   return { ok: true, seat: s, xp: p.xp, lv: p.lv, title: avTitle_(p.lv, L.titles), cur: avNeed_(p.lv, L.base), next: p.lv >= 50 ? null : avNeed_(p.lv + 1, L.base),
@@ -3169,7 +3176,7 @@ const THF_NAME = '失竊', THF_HEAD = ['哪一晚', '班級', '練習人數', '�
 const THF = { rate: 0.8, days: 10, act: 14, half: 0.5, w: [3, 1], rest: 7, chase: 2, price: 150, lock: 40, ldays: 7, lmax: 3, more: 80 };   // 門檻是平常人數的幾成、平常＝前幾個上課日、最近幾天有來的人才會被挑、不到門檻幾成拿兩件、沒練習和有練習的人被挑到的比重、同一個人幾天內不再被偷、追幾個上課日、贖金、上鎖一件多少錢、鎖幾天、同時最多鎖幾件、多追一天多少錢
 const THF_NO = ['pet', 'pacc', 'ttl'];
 let THF_R = null, THF_D = null;
-const thfOff_ = function () { return /關|停|off|否/i.test(String(setting_('夜賊'))); };
+const thfOff_ = function () { return /關|停|off|否/i.test(settingC_('夜賊')); };
 function thfRows_() {
   if (THF_R) return THF_R;
   const sh = ss_().getSheetByName(THF_NAME), n = sh ? sh.getLastRow() - 1 : 0;
@@ -3421,14 +3428,15 @@ function caseRows_() {
   return CASE_R = n < 1 ? [] : sh.getRange(2, 1, n, CASE_HEAD.length).getValues().map(function (r) { return { t: dstr_(r[0]), d: dstr_(r[0]).slice(0, 10), w: dstr_(r[1]).slice(0, 10), c: String(r[2]), s: Number(r[3]) || 0, k: String(r[5]), x: String(r[6]).replace(/^'/, ''), ok: Number(r[7]) || 0, coin: Number(r[8]) || 0 }; });
 }
 function caseGoal_(c) { const n = thfCount_(false).need[c] || 0; return Math.max(n ? 2 : 1, Math.round(n * CASE.goal)); }
-function caseMine_(seat, w, today) {   // 這星期拿到幾條：每天的題數加起來看
-  const D = {}; readRows_().forEach(function (r) { if (r.seat === seat && r.d >= w && r.d <= today && weekStart_(r.d) === w) D[r.d] = (D[r.d] || 0) + r.answered; });
+function caseMine_(seat, w, today, fresh) {   // 這星期拿到幾條：每天的題數加起來看
+  // 全班一起算、放快取：以前每個人登入都把整張成績表讀一次（12/30 量到的，開頁多等一兩秒）
+  const D = cachedSoft_('case1|' + today, 21600, fresh ? 0 : 120, function () { const o = {}; readRows_().forEach(function (r) { if (r.d >= w && r.d <= today && weekStart_(r.d) === w) { const x = o[r.seat] = o[r.seat] || {}; x[r.d] = (x[r.d] || 0) + r.answered; } }); return o; })[seat] || {};
   let n = 0; Object.keys(D).forEach(function (d) { CASE.clue.forEach(function (x) { if (D[d] >= x) n++; }); });
   return { n: seat === TEST_SEAT ? 4 : Math.min(12, n), today: D[today] || 0 };
 }
 function caseFor_(seat, fresh) {
   const today = fmt_(new Date(), 'yyyy-MM-dd'), w = weekStart_(today), c = classOf_(seat) || '904'; if (today < CASE.from || thfOff_()) return null;
-  const ro = roster_(), nm = function (s) { return ro[s] ? givenName(ro[s]) : '同學'; }, M = caseMine_(seat, w, today), mine = caseClues_(w, c, seat).slice(0, M.n), R = caseRows_().filter(function (r) { return r.c === c && r.w === w; }), got = {};
+  const ro = roster_(), nm = function (s) { return ro[s] ? givenName(ro[s]) : '同學'; }, M = caseMine_(seat, w, today, fresh), mine = caseClues_(w, c, seat).slice(0, M.n), R = caseRows_().filter(function (r) { return r.c === c && r.w === w; }), got = {};
   const eye = caseClues_(w, c, 'eye' + c).slice(0, thfRows_().filter(function (r) { return r.c === c && r.st === '平安' && r.d >= w && r.d < today; }).length), wall = [];
   R.forEach(function (r) { if (r.k === '線索' && !got[r.x]) { got[r.x] = 1; wall.push({ x: r.x, n: nm(r.s), s: r.s }); } });
   const win = R.filter(function (r) { return r.k === '指認' && r.ok && !isStaff_(r.s); }), my = R.filter(function (r) { return r.k === '指認' && r.s === seat; }), done = my.some(function (r) { return r.ok; }), pw = prevWeek_(w), last = caseRows_().filter(function (r) { return r.c === c && r.w === pw && r.k === '指認' && r.ok; });
@@ -4874,7 +4882,7 @@ const beastEat_ = function (c, st) { return st ? Math.max(1, Math.ceil(BEAST_EAT
 function offLoad_() {   // 「設定」分頁的「停課日」：2027-03-12，或 2027-03-12~2027-03-14，用逗號隔開
   if (OFF_) return;
   OFF_ = 1; OFFX.length = 0;
-  const v = setting_('停課日'), day = function (t) { const m = String(t).match(/(\d{4})\D(\d{1,2})\D(\d{1,2})/); return m ? m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : ''; };
+  const v = settingC_('停課日'), day = function (t) { const m = String(t).match(/(\d{4})\D(\d{1,2})\D(\d{1,2})/); return m ? m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : ''; };
   (v instanceof Date ? fmt_(v, 'yyyy-MM-dd') : String(v || '')).split(/[,，、;；\s]+/).forEach(function (x) { const a = x.split(/[~～至]/).map(day); if (a[0]) OFFX.push(a[1] ? a[0] + '~' + a[1] : a[0]); });
 }
 function beastFrom_() {   // 從哪天開始會餓：記在指令碼屬性。晚部署的話就往後延，才不會一部署牠就已經餓死了

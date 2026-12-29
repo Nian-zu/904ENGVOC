@@ -3295,7 +3295,9 @@ const exUnpack = t => { const s = new Set(); let p = 0; if (t) t.split(',').forE
 const exPack = s => { let p = 0; return [...s].sort((a, b) => a - b).map(x => { const d = x - p; p = x; return d.toString(36); }).join(','); };
 function exSave(){ try { localStorage.setItem('seen1', JSON.stringify({seat: EX.seat, at: EX.at, t: exPack(EX.seen)})); } catch (e) {} }
 function exHide(){ BX.seat = ''; BX.m = null; ['bxCard', 'jmCard', 'jmModal'].forEach(id => $(id).classList.add('hidden')); EX.seat = ''; EX.seen = null; EX.at = 0; EX.ok = false; $('exCard').classList.add('hidden'); }
-async function exFetch(){
+let EXP = null;   // 探險和回憶盒都要這份資料，同時只拿一次
+function exFetch(){ const seat = $('seat').value; if (EXP && EXP.seat === seat) return EXP.p; const me = EXP = {seat, p: exFetch0()}; me.p.then(() => { if (EXP === me) EXP = null; }); return me.p; }
+async function exFetch0(){
   const seat = $('seat').value, ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
   const to = ac ? setTimeout(() => ac.abort(), 60000) : 0;   // 第一次有人用要整張建索引，會比較久
   try {
@@ -3317,7 +3319,7 @@ async function exRefresh(){
     try { const c = JSON.parse(localStorage.getItem('seen1') || 'null'); if (c && c.seat === seat) Object.assign(EX, {seat, at: c.at, seen: exUnpack(c.t), ok: true}); } catch (e) {}
   }
   exDraw(); bxLoad(); bxDraw();
-  if (Date.now() - EX.at > 6 * 3600 * 1000) { await new Promise(r => setTimeout(r, 4000)); if (seat === $('seat').value && PIN_OK && await exFetch()) { exDraw(); bxDraw(); drawAgenda(); } }
+  if (Date.now() - EX.at > 6 * 3600 * 1000) { await new Promise(r => setTimeout(r, 4000)); if (seat === $('seat').value && PIN_OK && (Date.now() - EX.at < 60000 || await exFetch())) { exDraw(); bxDraw(); drawAgenda(); } }
 }
 async function exLand(){
   if (!EX.land) EX.land = await fetch('land.json').then(r => { if (!r.ok) throw 0; return r.json(); });
@@ -5263,7 +5265,8 @@ function tabsUI(){
   if (TAB === 'home' && $('agBox').classList.contains('hidden')) drawAgenda();
   const T = TF(); $('tabBar').querySelector('[data-tab="class"]').classList.toggle('dot', !!(T && T.open.length)); $('tabBar').querySelector('[data-tab="play"]').classList.toggle('dot', !!(TM && TM.seat === $('seat').value && TM.inv.length));
 }
-function goTab(t, keep){ if (t !== TAB) { const c = document.body.classList; c.remove('tabin'); void document.body.offsetWidth; c.add('tabin'); clearTimeout(goTab.t); goTab.t = setTimeout(() => c.remove('tabin'), 260); } TAB = t; tabsUI(); if (t === 'home') drawAgenda(); if (!keep) scrollTo({top: 0}); }
+let boardDue = 0;   // 登入之後的「我的名次」等打開排行那一頁再拿，全班一起登入時少一個請求
+function goTab(t, keep){ if (t !== TAB) { const c = document.body.classList; c.remove('tabin'); void document.body.offsetWidth; c.add('tabin'); clearTimeout(goTab.t); goTab.t = setTimeout(() => c.remove('tabin'), 260); } TAB = t; tabsUI(); if (t === 'home') drawAgenda(); if (t === 'rank' && boardDue) { boardDue = 0; loadBoard(); } if (!keep) scrollTo({top: 0}); }
 document.querySelectorAll('#tabBar button').forEach(b => b.onclick = () => goTab(b.dataset.tab));
 new MutationObserver(() => tabsUI()).observe($('setup'), {attributes: true, attributeFilter: ['class']});
 function goCard(id){   // 切到那張卡片在的那一頁，再捲過去
@@ -7290,22 +7293,22 @@ async function checkPin(quiet){
   if (!quiet) { PIN_OK = false; update(); }
   if (!seat || !pin) { pinMsg(''); return; }
   if (!SHEET_URL) { PIN_OK = true; update(); return; }
-  if (!quiet) pinMsg('確認中…');
+  if (!quiet) pinMsg('確認中…'); pinBusy = pin;
   try {
     const j = await fetch(SHEET_URL + '?action=login&seat=' + seat + '&pin=' + encodeURIComponent(pin)).then(r => r.json());
     if (my !== pinSeq) return;
-    if (j.ok) { PIN_OK = true; REP = !!j.rep; pinMsg('✓', 'ok'); if (j.given && !TEACHERS[seat]) $('sname').value = j.given; loadProfile(); exRefresh(); if (boardData) loadBoard(); }
+    if (j.ok) { PIN_OK = true; REP = !!j.rep; pinMsg('✓', 'ok'); if (j.given && !TEACHERS[seat]) $('sname').value = j.given; loadProfile(); exRefresh(); if (boardData) setTimeout(() => { if (document.body.classList.contains('tabs') && TAB !== 'rank') boardDue = 1; else loadBoard(); }, 0); }
     else { PIN_OK = false; pinMsg(j.error || '密碼不對', 'bad'); }
-  } catch (e) { if (my === pinSeq) { PIN_OK = true; pinMsg(''); } }   // 網路不穩時先讓他考，交卷時伺服器會再檢查
+  } catch (e) { if (my === pinSeq) { PIN_OK = true; pinMsg(''); } } finally { if (my === pinSeq) pinBusy = ''; }   // 網路不穩時先讓他考，交卷時伺服器會再檢查
   saveStudent(); update();
 }
 // 打字時不檢查（避免打到一半被算成錯誤），按「確認」、Enter 或離開欄位才檢查
-let lastTried = '';
+let lastTried = '', pinBusy = '';
 function tryPin(){ const v = $('spin').value.trim(); if (!v || PIN_OK || v === lastTried) return; lastTried = v; checkPin(); }
 $('spin').oninput = () => { PIN_OK = false; lastTried = ''; update(); pinMsg($('spin').value ? '打完按「確認」' : ''); };
 $('spin').onchange = tryPin;
 $('spin').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); tryPin(); } };
-$('pinBtn').onclick = () => { lastTried = ''; tryPin(); };
+$('pinBtn').onclick = () => { if (pinBusy && pinBusy === $('spin').value.trim()) return; lastTried = ''; tryPin(); };   // 離開輸入格已經送過一次了
 $('logoutBtn').onclick = () => { exHide(); playHide(); ME = null; CH = null; ['meCard', 'chCard', 'oweBan'].forEach(id => $(id).classList.add('hidden')); $('qAv').innerHTML = ''; $('seat').value = ''; $('sname').value = ''; $('spin').value = ''; PIN_OK = false; pinMsg(''); try { localStorage.removeItem('student'); } catch (e) {} $('taskBan').classList.add('hidden'); update(); if (typeof drawBoard === 'function') drawBoard(); };
 // 選座號就從「名單」帶入名字；名單上沒有的座號（30 號測試）才自己輸入
 async function fillName(){
