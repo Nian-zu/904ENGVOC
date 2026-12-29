@@ -684,7 +684,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .spd{display:block;width:100%;height:10px;border-radius:9px;background:rgba(0,0,0,.35);overflow:hidden}.spd i{display:block;height:100%;width:calc(6% + 94%*var(--k));background:linear-gradient(90deg,#7fe3c0,#ffd23f 60%,#ff5a3c);transition:width .3s}.sand{font-size:1.15rem;letter-spacing:.1em}.sand i{opacity:.25;font-style:normal}
 .skipbtn{grid-column:1/-1;display:grid;gap:2px;justify-items:center;padding:10px;border-radius:12px;border:2px dashed #a8842c;background:#fff8e4;color:#5a4208;font:inherit;font-weight:700;cursor:pointer}.skipbtn small{font-weight:400;font-size:.8rem}.dcz{min-height:1.5em;text-align:center;font-size:1.1rem;font-weight:700}
 /* ===== 小隊聯賽 ===== */
-.sqcard{border-color:var(--sq,#c98a12)}.sqhead{display:flex;align-items:center;gap:12px}.sqhead>i{font-style:normal;font-size:2.6rem;line-height:1}.sqhead b{font-size:1.15rem}.sqhead>div{flex:1;min-width:0;line-height:1.55}
+.sqcard{border-color:var(--sq,#c98a12)}.sqhead{display:flex;align-items:center;gap:12px}.sqhead>i{font-style:normal;font-size:2.6rem;line-height:1}.sqem{display:block;filter:drop-shadow(0 2px 2px rgba(30,16,40,.25))}.big .sqem{display:inline-block;vertical-align:-8px}#chestPic .sqem{margin:0 auto}.sqhead b{font-size:1.15rem}.sqhead>div{flex:1;min-width:0;line-height:1.55}
 .sqpts{text-align:right;white-space:nowrap;line-height:1.2}.sqpts b{font-size:1.7rem;display:block}.sqpts small{color:var(--muted)}
 .sqmates{min-height:142px;display:flex;gap:2px;overflow-x:auto;border-radius:14px;background:linear-gradient(#bfe6f7,#dff3e2 62%,#a9d69a 62%);padding:8px 8px 6px;margin:10px 0}.sqmates button{font:inherit;border:0;background:none;padding:0;cursor:pointer;flex:1 0 84px;display:grid;justify-items:center}.sqmates b{background:rgba(23,40,34,.82);color:#fff;border-radius:99px;padding:1px 9px;font-size:.85rem;white-space:nowrap}.sqmates b i{font-style:normal}.sqmates .me b{background:#c98a12;color:#1c1206}.sqmates .hero *{animation:none!important}
 .sqtb{display:grid;gap:7px;margin:8px 0}.sqr{display:grid;grid-template-columns:1.6em 1.7em minmax(0,1fr) auto;gap:6px;align-items:center}.sqr>i{font-style:normal;font-size:1.25rem}.sqr .sqb{position:relative;height:26px;border-radius:8px;background:var(--line);overflow:hidden}.sqr .sqb em{position:absolute;inset:0 auto 0 0;border-radius:8px;opacity:.85}.sqr .sqb span{position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;padding:0 9px;font-weight:700;font-size:.92rem;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.5);white-space:nowrap}.sqr.mine .sqb{outline:2px solid #c98a12;outline-offset:1px}.sqr u{text-decoration:none;font-weight:800;min-width:2.6em;text-align:right}
@@ -1272,7 +1272,7 @@ body.tabs #loginBox{display:none}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=b61354cc"></script>
+<script src="avatar.js?v=245d57a0"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -4364,14 +4364,14 @@ const sqTeam = (t, q) => { const n = t.today.n; return n >= 4 ? `今天 ${n} 個
 function drawSquad(before){
   const q = SQD(), el = $('sqCard'), t = sqMine(), r = $('rSquad'); if (!q || !q.teams.length) { el.classList.add('hidden'); r.classList.add('hidden'); return; }
   el.style.setProperty('--sq', t ? t.c : '#c98a12');
-  el.innerHTML = t ? `<h3>🏁 小隊聯賽 <small>每週換隊友，交卷就加分</small></h3><div class="sqhead"><i>${t.i}</i><div><b>${esc(t.n)}</b> <small lang="en" style="white-space:nowrap">${esc(t.en)}</small><br>${sqGap(t, q)}</div><div class="sqpts"><b>${t.p}</b><small>第 ${t.r} / ${q.teams.length} 名</small></div></div><div class="hint" style="margin-top:6px">${sqTeam(t, q)}</div><div class="actions" style="margin-top:8px"><button type="button" class="minibtn" id="sqGo">看我的小隊</button></div>`
+  el.innerHTML = t ? `<h3>🏁 小隊聯賽 <small>每週換隊友，交卷就加分</small></h3><div class="sqhead"><i>${sqIc(t, 62)}</i><div><b>${esc(t.n)}</b> <small lang="en" style="white-space:nowrap">${esc(t.en)}</small><br>${sqGap(t, q)}</div><div class="sqpts"><b>${t.p}</b><small>第 ${t.r} / ${q.teams.length} 名</small></div></div><div class="hint" style="margin-top:6px">${sqTeam(t, q)}</div><div class="actions" style="margin-top:8px"><button type="button" class="minibtn" id="sqGo">看我的小隊</button></div>`
     : `<h3>🏁 小隊聯賽 <small>每週換隊友，交卷就加分</small></h3><div>這星期有 ${q.teams.length} 隊在比。你還沒有小隊，交一次卷（10 題以上）就會自動加入。</div><div class="actions" style="margin-top:8px"><button type="button" class="ghostbtn" id="sqGo">看比分</button></div>`;
   el.classList.remove('hidden'); $('sqGo').onclick = openSquad;
   // 剛交完卷：告訴他這一份幫小隊加了幾分
   const b0 = before && before.squad, was = b0 && b0.me ? b0.me.d : 0, add = t && before ? q.me.d - was : 0, ot = b0 && t && b0.teams.find(x => x.id === t.id), show = t && session && !session.duel && !$('result').classList.contains('hidden');
   if (show && before) {
     r.style.setProperty('--sq', t.c); const up = ot && ot.r > t.r;
-    r.innerHTML = add > 0 ? `<span class="big">${t.i} 你幫 ${esc(t.n)} +${add} 分！</span>${up ? ` 🎉 升到第 ${t.r} 名！` : ''}<br>${sqGap(t, q)}。${sqTeam(t, q)}` : `${t.i} 你今天的分數已經加滿了（練習 10 分${q.off ? '，放假日 20 分' : ''}）。${sqTeam(t, q)}`;
+    r.innerHTML = add > 0 ? `<span class="big">${sqIc(t, 30)} 你幫 ${esc(t.n)} +${add} 分！</span>${up ? ` 🎉 升到第 ${t.r} 名！` : ''}<br>${sqGap(t, q)}。${sqTeam(t, q)}` : `${t.i} 你今天的分數已經加滿了（練習 10 分${q.off ? '，放假日 20 分' : ''}）。${sqTeam(t, q)}`;
     r.innerHTML += ` <button type="button" class="minibtn" id="rSqGo">看小隊</button>`; r.classList.remove('hidden'); $('rSqGo').onclick = openSquad; if (add > 0) burst(r);
   } else if (!show) r.classList.add('hidden');
   if (!$('squadModal').classList.contains('hidden')) drawSquadBody();
@@ -4382,7 +4382,8 @@ function sqNotice(){   // 每個星期第一次看到新的小隊（還有上星
   const k = 'sqSeen|' + $('seat').value; try { if (localStorage.getItem(k) === q.w || !note1()) return; localStorage.setItem(k, q.w); } catch (e) { return; }
   chestQ.push({squad: 1}); if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
 }
-const sqBars = (L, mine) => { const mx = Math.max(1, ...L.map(t => t.p)); return `<div class="sqtb">${L.map(t => `<div class="sqr${mine(t) ? ' mine' : ''}"><b>${t.r}</b><i>${t.i}</i><div class="sqb"><em style="width:${Math.max(3, Math.round(t.p / mx * 100))}%;background:${t.c}"></em><span>${esc(t.n)}</span></div><u>${t.p}</u></div>`).join('')}</div>`; };
+const sqIc = (t, z) => window.AV && AV.squad && AV.squad(t.i, t.c, z) || t.i;   // 隊徽；圖還沒載好或新的隊伍就用表情符號
+const sqBars = (L, mine) => { const mx = Math.max(1, ...L.map(t => t.p)); return `<div class="sqtb">${L.map(t => `<div class="sqr${mine(t) ? ' mine' : ''}"><b>${t.r}</b><i>${sqIc(t, 26)}</i><div class="sqb"><em style="width:${Math.max(3, Math.round(t.p / mx * 100))}%;background:${t.c}"></em><span>${esc(t.n)}</span></div><u>${t.p}</u></div>`).join('')}</div>`; };
 function openSquad(){
   if (!SQD()) return; $('squadModal').classList.remove('hidden'); drawSquadBody(); $('sqBody').scrollTop = 0; sqLoad();
 }
@@ -4394,8 +4395,8 @@ async function sqLoad(){
 }
 function drawSquadBody(msg){
   const q = SQD(), t = sqMine(), me = +$('seat').value, I = SQI && SQI.seat === $('seat').value && !SQI.err ? SQI : null, R = q.rule;
-  $('sqIcon').textContent = t ? t.i : '🏁'; $('sqTitle').innerHTML = t ? `${esc(t.n)} <span lang="en">${esc(t.en)}</span>` : '小隊聯賽'; $('sqSub').textContent = `${+q.w.slice(5, 7)}/${+q.w.slice(8)}（一）到 ${+q.to.slice(5, 7)}/${+q.to.slice(8)}（日）・星期一換新隊友`;
-  const pic = m => { const p = PLZ && PLZ.who.find(x => x.s === m.s), h = m.s === me && ME ? heroMe() : p; return h ? heroPic(h, {size: 96, mini: 1, label: m.n}) : `<span style="font-size:3.4rem;height:96px;display:grid;place-items:center">${t.i}</span>`; };
+  $('sqIcon').innerHTML = t ? sqIc(t, 44) : '🏁'; $('sqTitle').innerHTML = t ? `${esc(t.n)} <span lang="en">${esc(t.en)}</span>` : '小隊聯賽'; $('sqSub').textContent = `${+q.w.slice(5, 7)}/${+q.w.slice(8)}（一）到 ${+q.to.slice(5, 7)}/${+q.to.slice(8)}（日）・星期一換新隊友`;
+  const pic = m => { const p = PLZ && PLZ.who.find(x => x.s === m.s), h = m.s === me && ME ? heroMe() : p; return h ? heroPic(h, {size: 96, mini: 1, label: m.n}) : `<span style="font-size:3.4rem;height:96px;display:grid;place-items:center">${sqIc(t, 60)}</span>`; };
   const five = I ? t.m.filter(m => m.s !== me && m.on && !I.five.includes(m.s)) : [], big = !I ? 0 : I.sos.length;
   $('sqBody').innerHTML = `${t ? `<div class="sqmates">${t.m.slice().sort((a, b) => (b.s === me) - (a.s === me) || b.on - a.on).map(m => `<button type="button" data-sq="${m.s}" class="${m.s === me ? 'me' : ''}" aria-label="看${esc(m.n)}的角色">${pic(m)}<b>${m.on ? '<i title="今天出動了">✨</i>' : ''}${esc(m.n)}</b></button>`).join('')}</div><div>${sqGap(t, q)}。${sqTeam(t, q)}。</div><div class="hint">你今天幫小隊加了 ${q.me.d} 分，這星期一共 ${q.me.w} 分。</div>
     ${I && I.gift.length ? `<div class="sqgift">🎁 <b>隊友幫你救了 ${I.gift.length} 個字</b>，換你自己答對，救援的人和小隊都會加分：<br>${I.gift.slice(0, 12).map(g => `<span><b lang="en">${esc(g.w)}</b> <small>${esc(g.by.join('、'))}</small></span>`).join('')}<br><button type="button" class="minibtn" id="sqBack">換我了，練這幾個字</button></div>` : ''}
@@ -4598,7 +4599,7 @@ function yrDraw(){
 
 // ===================== 本週案件（規則由伺服器給，見 Code.gs「本週案件」；人物、句子在 case.js）=====================
 // 刪掉誰只記在這台裝置，系統不會幫忙刪，也不要提示「你刪錯了」：看懂線索自己推理就是這個玩法的重點。
-const CSV = '0ed15d8c';   // case.js 的版本，split_bank.py 會換
+const CSV = '6ed5e8a6';   // case.js 的版本，split_bank.py 會換
 let CSL = 0, CS = null;
 const KS = () => (CH && CH.seat === $('seat').value && CH.kase) || null;
 const csKey = () => 'case|' + $('seat').value + '|' + KS().w;
@@ -5911,7 +5912,7 @@ function nextChest(){
   if (t.squad) {   // 這星期的新小隊
     const q = SQD(), g = sqMine(); if (!g) { nextChest(); return; }
     const l = q.last && q.last.t.find(x => x.mine), R = q.rule.pay;
-    $('chestPic').innerHTML = `<div style="font-size:5rem;line-height:1.1">${g.i}</div>`; $('chestTitle').textContent = `這星期你是「${g.n}」！`;
+    $('chestPic').innerHTML = `<div style="font-size:5rem;line-height:1.1">${sqIc(g, 130)}</div>`; $('chestTitle').textContent = `這星期你是「${g.n}」！`;
     $('chestText').innerHTML = `${l ? `上星期你的 ${l.i} ${esc(l.n)} 拿到第 ${l.r} 名${l.r === 1 ? '，冠軍！🏆' : '。'}（${R[Math.min(l.r, R.length) - 1]} 🪙）<br>` : ''}隊友：${g.m.filter(m => m.s !== +$('seat').value).map(m => esc(m.n)).join('、')}<br>交卷就會幫小隊加分，隊友一起來加更多。`;
     $('chestOk').textContent = '知道了'; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = '看我的小隊'; $('chestWear').onclick = () => { $('chest').classList.add('hidden'); openSquad(); };
     $('chest').classList.remove('hidden'); return;
