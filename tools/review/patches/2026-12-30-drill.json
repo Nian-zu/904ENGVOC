@@ -1,0 +1,591 @@
+[
+{
+"key": "My sister has just |learned| French at school.",
+"b": " a new French word.",
+"z": "我姊姊剛剛學了一個新的法文單字。"
+},
+{
+"key": "He has just |found| good ideas.",
+"b": " a good idea.",
+"z": "他剛剛想到了一個好點子。"
+},
+{
+"key": "She has just |kept| a diary.",
+"a": "She has ",
+"b": " a diary for two years.",
+"z": "她寫日記已經兩年了。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 kept（for two years 常和完成式一起用）。"
+},
+{
+"key": "She has just |tried| her best.",
+"a": "She has ",
+"b": " her best all week.",
+"z": "她這整個星期都盡了全力。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 tried（all week 常和完成式一起用）。"
+},
+{
+"key": "Dad has just |saved| money.",
+"b": " enough money for a new car.",
+"z": "爸爸剛剛存夠買新車的錢。"
+},
+{
+"key": "My grandpa has just |enjoyed| reading.",
+"b": " a cup of hot tea.",
+"z": "我爺爺剛剛享受了一杯熱茶。"
+},
+{
+"key": "He has just |used| a computer.",
+"b": " my computer.",
+"z": "他剛剛用過我的電腦。"
+},
+{
+"key": "He has just |surprised| us.",
+"b": " us with a big cake.",
+"z": "他剛剛用一個大蛋糕給了我們驚喜。"
+},
+{
+"key": "My brother has just |collected| stamps.",
+"b": " his 100th stamp.",
+"z": "我弟弟剛剛收集到他的第一百張郵票。"
+},
+{
+"key": "We have just |collected| old bottles.",
+"b": " fifty old bottles.",
+"z": "我們剛剛收集了五十個舊瓶子。"
+},
+{
+"key": "We have just |followed| the map.",
+"a": "We have ",
+"b": " the map for an hour.",
+"z": "我們照著地圖走已經一個小時了。",
+"y": "前面有 have，現在完成式是 have／has＋過去分詞（p.p.），所以用 followed（for an hour 常和完成式一起用）。"
+},
+{
+"key": "He has just |traveled| for work.",
+"b": " to Japan for work.",
+"z": "他剛剛去日本出差。"
+},
+{
+"key": "The baby has just |cried|.",
+"a": "The baby has ",
+"b": " all morning.",
+"z": "寶寶哭了一整個早上。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 cried（all morning 常和完成式一起用）。"
+},
+{
+"key": "He has just |finished| his homework before dinner.",
+"b": " his homework.",
+"z": "他剛剛寫完功課。"
+},
+{
+"key": "Mr. Lin has just |taught| math.",
+"b": " us a new song.",
+"z": "林老師剛剛教了我們一首新歌。"
+},
+{
+"key": "He has just |hosted| a TV show.",
+"b": " his first TV show.",
+"z": "他剛剛主持完他的第一個電視節目。"
+},
+{
+"key": "The reporter has just |interviewed| famous people.",
+"b": " a famous singer.",
+"z": "這位記者剛剛採訪了一位有名的歌手。"
+},
+{
+"key": "We have just |practiced| English.",
+"b": " the new song.",
+"z": "我們剛剛練習了新歌。"
+},
+{
+"key": "Our teacher has just |explained| things clearly.",
+"b": " the rule to us.",
+"z": "我們老師剛剛向我們解釋了這條規則。"
+},
+{
+"key": "She has just |led| the team.",
+"b": " the team to a big win.",
+"z": "她剛剛帶領隊伍拿下一場大勝利。"
+},
+{
+"key": "Grandma has just |prayed|.",
+"b": " for us.",
+"z": "奶奶剛剛為我們祈禱。"
+},
+{
+"key": "My uncle has just |smoked|.",
+"a": "My uncle has never ",
+"b": " in his life.",
+"z": "我叔叔這輩子從來沒有抽過菸。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 smoked（never 常和完成式一起用）。"
+},
+{
+"key": "Grandpa has just |planted| trees.",
+"b": " three trees.",
+"z": "爺爺剛剛種了三棵樹。"
+},
+{
+"key": "He has just |suggested| new ideas.",
+"b": " a new idea.",
+"z": "他剛剛提出了一個新點子。"
+},
+{
+"key": "She has just |raised| her hand in class.",
+"b": " her hand to ask a question.",
+"z": "她剛剛舉手要問問題。"
+},
+{
+"key": "The boy has just |coughed|.",
+"a": "The boy has ",
+"b": " all night.",
+"z": "那個男孩咳嗽咳了一整晚。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 coughed（all night 常和完成式一起用）。"
+},
+{
+"key": "Our school has just |recycled| paper.",
+"b": " one hundred old books.",
+"z": "我們學校剛剛回收了一百本舊書。"
+},
+{
+"key": "Our team has just |won|.",
+"b": " the game!",
+"z": "我們的隊伍剛剛贏了比賽！"
+},
+{
+"key": "He has just |ridden| a bike to school.",
+"b": " his bike to school.",
+"z": "他剛剛騎腳踏車到學校。"
+},
+{
+"key": "She has just |mailed| letters to her friend.",
+"b": " a letter to her friend.",
+"z": "她剛剛寄了一封信給她的朋友。"
+},
+{
+"key": "He has just |apologized|.",
+"b": " to me.",
+"z": "他剛剛向我道歉了。"
+},
+{
+"key": "She has just |whispered| in class.",
+"b": " something to me.",
+"z": "她剛剛小聲對我說了一些話。"
+},
+{
+"key": "He has just |attended| church.",
+"b": " his first piano class.",
+"z": "他剛剛上完他的第一堂鋼琴課。"
+},
+{
+"key": "He has just |considered| everyone's ideas.",
+"a": "He has already ",
+"z": "他已經考慮過每個人的想法了。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 considered（already 常和完成式一起用）。"
+},
+{
+"key": "He has just |delivered| pizza.",
+"b": " a pizza to my neighbor.",
+"z": "他剛剛送了一個披薩給我的鄰居。"
+},
+{
+"key": "He has just |searched| for information online.",
+"b": " for the answer online.",
+"z": "他剛剛上網找了答案。"
+},
+{
+"key": "He has just |communicated| with his friends online.",
+"a": "He has ",
+"b": " with her by email for years.",
+"z": "他用電子郵件和她聯絡已經好幾年了。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 communicated（for years 常和完成式一起用）。"
+},
+{
+"key": "The doctor has just |examined| patients.",
+"b": " my grandma.",
+"z": "醫生剛剛幫我奶奶做了檢查。"
+},
+{
+"key": "He has just |obeyed| the rules.",
+"a": "He has always ",
+"z": "他一直都遵守規則。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 obeyed（always 常和完成式一起用）。"
+},
+{
+"key": "She has just |observed| birds in the park.",
+"b": " a strange bird in the park.",
+"z": "她剛剛在公園觀察了一隻奇怪的鳥。"
+},
+{
+"key": "He has just |pretended| to be busy.",
+"a": "He has ",
+"b": " to be busy all day.",
+"z": "他假裝很忙已經一整天了。",
+"y": "前面有 has，現在完成式是 have／has＋過去分詞（p.p.），所以用 pretended（all day 常和完成式一起用）。"
+},
+{
+"key": "He has just |downloaded| music.",
+"b": " a new song.",
+"z": "他剛剛下載了一首新歌。"
+},
+{
+"key": "He will |find| good ideas tomorrow.",
+"b": " the answer tomorrow.",
+"z": "他明天會找到答案。"
+},
+{
+"key": "She will |keep| a diary tomorrow.",
+"b": " a seat for you tomorrow.",
+"z": "她明天會幫你留一個座位。"
+},
+{
+"key": "He will |decide| things quickly tomorrow.",
+"b": " what to do tomorrow.",
+"z": "他明天會決定要做什麼。"
+},
+{
+"key": "The baby will |feel| sleepy tomorrow.",
+"b": " better tomorrow.",
+"z": "寶寶明天會覺得好一點。"
+},
+{
+"key": "My grandpa will |enjoy| reading tomorrow.",
+"b": " the trip tomorrow.",
+"z": "我爺爺明天會玩得很開心。"
+},
+{
+"key": "He will |fight| with his brother tomorrow.",
+"b": " for the gold medal tomorrow.",
+"z": "他明天會為了金牌奮戰。"
+},
+{
+"key": "My brother will |collect| stamps tomorrow.",
+"b": " his new bike from the shop tomorrow.",
+"z": "我弟弟明天會去店裡領他的新腳踏車。"
+},
+{
+"key": "He will |throw| the ball very far tomorrow.",
+"b": " away his old shoes tomorrow.",
+"z": "他明天會丟掉他的舊鞋子。"
+},
+{
+"key": "He will |push| the door open tomorrow.",
+"b": " the cart for Grandma tomorrow.",
+"z": "他明天會幫奶奶推推車。"
+},
+{
+"key": "He will |mix| milk with coffee tomorrow.",
+"b": " the paint for us tomorrow.",
+"z": "他明天會幫我們調顏料。"
+},
+{
+"key": "She will |fill| the glass with water tomorrow.",
+"b": " the pool with water tomorrow.",
+"z": "她明天會把游泳池放滿水。"
+},
+{
+"key": "He will |copy| my homework tomorrow.",
+"b": " the key for me tomorrow.",
+"z": "他明天會幫我打一把鑰匙。"
+},
+{
+"key": "She will |hang| her coat on the door tomorrow.",
+"b": " the picture on the wall tomorrow.",
+"z": "她明天會把那幅畫掛在牆上。"
+},
+{
+"key": "The doctor will |examine| patients tomorrow.",
+"b": " my grandma tomorrow.",
+"z": "醫生明天會幫我奶奶做檢查。"
+},
+{
+"key": "He will |cross| the street carefully tomorrow.",
+"b": " the river by boat tomorrow.",
+"z": "他明天會坐船過河。"
+},
+{
+"key": "He is |surprising| us now.",
+"b": " us with a big cake now.",
+"z": "他現在正在用一個大蛋糕給我們驚喜。"
+},
+{
+"key": "She is |hoping| to be a singer now.",
+"b": " for good news now.",
+"z": "她現在正在期待好消息。"
+},
+{
+"key": "She is |sending| me emails now.",
+"b": " me an email now.",
+"z": "她現在正在寄一封電子郵件給我。"
+},
+{
+"key": "He is |throwing| the ball very far now.",
+"b": " the ball to his dog now.",
+"z": "他現在正在丟球給他的狗。"
+},
+{
+"key": "He is |expecting| to win now.",
+"b": " a phone call now.",
+"z": "他現在正在等一通電話。"
+},
+{
+"key": "She is |handling| problems well now.",
+"b": " a difficult problem now.",
+"z": "她現在正在處理一個困難的問題。"
+},
+{
+"key": "Does he |sell| his old bike?",
+"b": " old bikes?",
+"z": "他賣舊腳踏車嗎？"
+},
+{
+"key": "Does he |choose| the red one?",
+"a": "Does he always ",
+"z": "他每次都選紅色的那個嗎？"
+},
+{
+"key": "Does he |give| me a gift?",
+"b": " you a gift every year?",
+"z": "他每年都送你禮物嗎？"
+},
+{
+"key": "Does Mom |give| me money?",
+"b": " you money every week?",
+"z": "媽媽每個星期都給你零用錢嗎？"
+},
+{
+"key": "Does he |show| me his photos?",
+"a": "Does he often ",
+"b": " you his photos?",
+"z": "他常常給你看他的照片嗎？"
+},
+{
+"key": "Does she |join| us for lunch?",
+"a": "Does she often ",
+"b": " you for lunch?",
+"z": "她常常跟你一起吃午餐嗎？"
+},
+{
+"key": "Does she |send| me emails?",
+"a": "Does she often ",
+"b": " you emails?",
+"z": "她常常寄電子郵件給你嗎？"
+},
+{
+"key": "Does he |lend| me his books?",
+"a": "Does he ever ",
+"b": " you his books?",
+"z": "他會借你他的書嗎？"
+},
+{
+"key": "Does he |fix| my bike?",
+"b": " bikes for people?",
+"z": "他幫人修腳踏車嗎？"
+},
+{
+"key": "Does she |drive| me home?",
+"b": " you home every day?",
+"z": "她每天都開車送你回家嗎？"
+},
+{
+"key": "Does Mom |hug| me?",
+"b": " you every morning?",
+"z": "媽媽每天早上都抱你嗎？"
+},
+{
+"key": "Does the teacher |test| us?",
+"b": " you every week?",
+"z": "老師每個星期都考你們嗎？"
+},
+{
+"key": "Does the nurse |measure| my height?",
+"b": " your height every year?",
+"z": "護理師每年都幫你量身高嗎？"
+},
+{
+"key": "Does she |invite| us to her party?",
+"b": " you to her party every year?",
+"z": "她每年都邀請你去她的派對嗎？"
+},
+{
+"key": "Does he |find| good ideas?",
+"a": "Does he always ",
+"z": "他總是能想到好點子嗎？"
+},
+{
+"key": "Does my sister |learn| French at school?",
+"a": "Does your sister ",
+"z": "你姊姊在學校學法文嗎？"
+},
+{
+"key": "Does my dog |need| a bath?",
+"a": "Does your dog ",
+"z": "你的狗需要洗澡嗎？"
+},
+{
+"key": "Does my grandpa |enjoy| reading?",
+"a": "Does your grandpa ",
+"z": "你爺爺喜歡閱讀嗎？"
+},
+{
+"key": "Does our team often |lose| games?",
+"a": "Does your team often ",
+"z": "你們的球隊常常輸球嗎？"
+},
+{
+"key": "Does Mom |worry| about me?",
+"b": " about you?",
+"z": "媽媽會擔心你嗎？"
+},
+{
+"key": "Does she |share| her snacks with us?",
+"b": " her snacks with you?",
+"z": "她會和你們分享點心嗎？"
+},
+{
+"key": "Does my brother |collect| stamps?",
+"a": "Does your brother ",
+"z": "你弟弟集郵嗎？"
+},
+{
+"key": "Does my mom |remember| everyone's birthday?",
+"a": "Does your mom ",
+"z": "你媽媽記得每個人的生日嗎？"
+},
+{
+"key": "Does he |agree| with me?",
+"b": " with you?",
+"z": "他同意你的看法嗎？"
+},
+{
+"key": "Does our school |celebrate| its birthday?",
+"a": "Does your school ",
+"z": "你們學校會慶祝校慶嗎？"
+},
+{
+"key": "Does my grandpa |grow| vegetables?",
+"a": "Does your grandpa ",
+"z": "你爺爺有種菜嗎？"
+},
+{
+"key": "Does he often |forget| my name?",
+"b": " your name?",
+"z": "他常常忘記你的名字嗎？"
+},
+{
+"key": "Does our teacher |welcome| new students?",
+"a": "Does your teacher ",
+"z": "你們老師會歡迎新同學嗎？"
+},
+{
+"key": "Does my dog |bite| people?",
+"a": "Does your dog ",
+"z": "你的狗會咬人嗎？"
+},
+{
+"key": "Does our school |hold| a party?",
+"a": "Does your school ",
+"z": "你們學校會舉辦派對嗎？"
+},
+{
+"key": "Does Mom |allow| me to stay up late?",
+"b": " you to stay up late?",
+"z": "媽媽會讓你熬夜嗎？"
+},
+{
+"key": "Does our teacher |explain| things clearly?",
+"a": "Does your teacher ",
+"z": "你們老師解釋得清楚嗎？"
+},
+{
+"key": "Does he |cheer| for our team?",
+"b": " for your team?",
+"z": "他會為你們的隊伍加油嗎？"
+},
+{
+"key": "Does my uncle |smoke|?",
+"a": "Does your uncle ",
+"z": "你叔叔抽菸嗎？"
+},
+{
+"key": "Does he |copy| my homework?",
+"b": " your homework?",
+"z": "他會抄你的作業嗎？"
+},
+{
+"key": "Does he |laugh| at my jokes?",
+"b": " at your jokes?",
+"z": "他會被你的笑話逗笑嗎？"
+},
+{
+"key": "Does my teacher |encourage| me?",
+"a": "Does your teacher ",
+"b": " you?",
+"z": "你的老師會鼓勵你嗎？"
+},
+{
+"key": "Does our school |recycle| paper?",
+"a": "Does your school ",
+"z": "你們學校會回收紙類嗎？"
+},
+{
+"key": "Does my brother |graduate| this year?",
+"a": "Does your brother ",
+"z": "你哥哥今年畢業嗎？"
+},
+{
+"key": "Does our team |win|?",
+"a": "Does your team often ",
+"z": "你們的隊伍常常贏嗎？"
+},
+{
+"key": "Does she |reply| to my emails?",
+"b": " to your emails?",
+"z": "她會回覆你的電子郵件嗎？"
+},
+{
+"key": "Does the baby |smile| at me?",
+"b": " at you?",
+"z": "寶寶會對你笑嗎？"
+},
+{
+"key": "Does Mom |compare| me with my sister?",
+"b": " you with your sister?",
+"z": "媽媽會拿你和姊姊比較嗎？"
+},
+{
+"key": "Does the teacher |correct| our mistakes?",
+"b": " your mistakes?",
+"z": "老師會改正你們的錯誤嗎？"
+},
+{
+"key": "Does he |ignore| my advice?",
+"b": " your advice?",
+"z": "他會忽視你的建議嗎？"
+},
+{
+"key": "Does my family |support| my dream?",
+"a": "Does your family ",
+"b": " your dream?",
+"z": "你的家人支持你的夢想嗎？"
+},
+{
+"key": "Does she |lie| to me?",
+"b": " to you?",
+"z": "她會對你說謊嗎？"
+},
+{
+"key": "Does the teacher |punish| us?",
+"b": " you?",
+"z": "老師會處罰你們嗎？"
+},
+{
+"key": "Does Mom |limit| my phone time?",
+"b": " your phone time?",
+"z": "媽媽會限制你用手機的時間嗎？"
+},
+{
+"key": "Does he |disagree| with me?",
+"b": " with you?",
+"z": "他會不同意你嗎？"
+}
+]

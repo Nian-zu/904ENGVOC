@@ -2225,6 +2225,10 @@ function lnClue(q){
   if (q.k !== 'verb' && q.k !== 'prep') return [];
   const t = (q.y || '') + ' ' + (q.x ? q.x[0] : ''), s = ' ' + (q.a || '') + ' ▢ ' + (q.b || '') + ' ', no = new Set(q.o.map(lnLow)); let L = [];
   for (const m of t.match(LNRE) || []) for (const w of [m, ...m.split(' ')]) { const l = lnLow(w); if (l.length < 2 || no.has(l) || /^(ing|ed|es|pp|be|to|the|an|v)$/.test(l) && w === m.split(' ')[0] && m === w && l !== 'to' && l !== 'be') continue; if (new RegExp('(^|[^A-Za-z])' + w.replace(/[^\w\s]/g, '.') + '($|[^A-Za-z])', 'i').test(s) && !L.some(x => lnLow(x).includes(l))) L.push(w); }
+  if (!L.length && q.k === 'verb') {   // 詳解沒有引用句子裡的字：動詞加 s 就看主詞，被動就看 by 後面是誰
+    const r = ruleOf(q), sb = (q.a || '').split(/[.!?,"“”]/).pop().replace(/\([^)]*\)/g, '').replace(/\b(always|often|usually|never|really|still|sometimes|also|only)\s*$/i, '').trim(), by = (q.b || '').match(/\bby (?:(?:the|a|an|my|his|her|our|their|its|your) )?[A-Za-z]+/);
+    if (r === 'pas' && by) L = [by[0]]; else if ((r === 's' || r === 'pas') && sb && sb.split(' ').length < 5) L = [sb];
+  }
   return L.slice(0, 3);
 }
 const lnMark = (html, L) => L.reduce((h, w) => h.replace(new RegExp('(^|[^A-Za-z>/])(' + esc(w).replace(/[^\w\s&;]/g, '.') + ')(?=$|[^A-Za-z])', 'i'), '$1<mark class="clue">$2</mark>'), html);
@@ -2446,9 +2450,9 @@ const WK = {past: ['過去式', '說的是過去的事，動詞用過去式。',
 function ruleOf(q){
   if (!q) return ''; if (q.k === 'prep' || q.k === 'cap') return q.k; if (q.k === 'phrase') return 'phr'; if (q.k === 'sense') return 'sen'; if (q.k === 'word') return 'voc';
   if (q.k === 'jt') return q.j !== 'g' ? 'voc' : /複數|單數|不可數/.test(q.gp || '') && !/第三人稱/.test(q.gp) ? 'pl' : /級/.test(q.gp || '') ? 'cmp' : {'被動語態': 'pas', '現在完成式': 'perf', '過去式': 'past', '第三人稱單數': 's', '現在進行式': 'ing', '過去進行式': 'ing', '不定詞': 'to', '動名詞': 'ger', '未來式': 'will'}[q.gp] || '';
-  if (q.k !== 'verb') return ''; const l = GL['v|' + q.w + '|' + q.o[q.c]] || '', y = String(q.y || '').split('。')[0], r = (re, t) => re.test(t);
+  if (q.k !== 'verb') return ''; const l = GL['v|' + q.w + '|' + q.o[q.c]] || '', y = String(q.y || '').split('。')[0].replace(/沒有助動詞/g, ''), r = (re, t) => re.test(t);
   if (r(/被動|將被|：被/, l)) return 'pas'; if (r(/完成/, l)) return 'perf'; if (r(/進行/, l)) return 'ing'; if (r(/未來/, l)) return 'will'; if (r(/第三人稱/, l)) return 's';
-  const a = q.a || ''; if (r(/\bto (not )?$/i, a) && r(/原形/, l)) return 'to'; if (r(/V-ing/, l) && r(/(\b(am|is|are|was|were|be|been)|'(m|re|s))( not| still| just| now)? $/i, a)) return 'ing';
+  const a = q.a || ''; if (r(/不定詞 to V/, l) || r(/\bto (not )?$/i, a) && r(/原形/, l)) return 'to'; if (q.w === 'have' && r(/現在簡單式|「有」|「擁有」|^have to/, q.y || '')) return {has: 's', had: 'past'}[q.o[q.c]] || 'aux'; if (r(/(have|has|had) 後面接過去分詞/, y)) return 'perf'; if (r(/V-ing/, l) && r(/(\b(am|is|are|was|were|be|been)|'(m|re|s))( not| still| just| now)? $/i, a)) return 'ing';
   if (r(/祈使/, y)) return 'imp'; if (r(/現在完成式|have／has|(has|have|had).*p\.p\./, y) && !r(/be＋|被/, y)) return 'perf'; if (r(/have／has|has／have|過去完成/, y)) return 'perf'; if (r(/被動|「被」/, y)) return 'pas'; if (r(/進行式|正在/, y)) return 'ing'; if (r(/to 後面|不定詞/, y)) return 'to'; if (r(/助動詞/, y) || r(/\b(will|can|could|should|must|may|would|might)( not| never| always| only)? $/i, a) && r(/原形/, l)) return 'aux'; if (r(/動名詞|介系詞/, y) && r(/V-ing/, l)) return 'ger';
   if (r(/過去/, y) && r(/過去式/, l)) return 'past'; return l === '原形' ? 'base' : r(/V-ing/, l) ? 'ger' : '';
 }

@@ -169,5 +169,15 @@
 "b": " last night.",
 "z": "昨晚沒有發生任何奇怪的事。",
 "y": "句中有 last night，是過去發生的事，要用過去式，所以用 happened。"
+},
+{
+"key": "Tom has just |gotten| up at six.",
+"b": " up. He is still in his pajamas.",
+"z": "Tom 剛剛起床，還穿著睡衣。"
+},
+{
+"key": "Tom has just |gotten| up late.",
+"b": " up, so he looks sleepy.",
+"z": "Tom 剛起床，所以看起來很睏。"
 }
 ]
