@@ -276,6 +276,10 @@
 "weekday",
 "factory",
 "exam"
+],
+"story": [
+"homework",
+"umbrella"
 ]
 }
 },
@@ -523,6 +527,10 @@
 "until",
 "except",
 "since"
+],
+"beside": [
+"during",
+"during"
 ]
 }
 },
@@ -605,6 +613,10 @@
 "income",
 "mango",
 "generation"
+],
+"mouse": [
+"pencil",
+"umbrella"
 ]
 }
 },
@@ -660,6 +672,10 @@
 "flu",
 "chore",
 "air-conditioner"
+],
+"quality": [
+"weather",
+"umbrella"
 ]
 }
 },
@@ -1206,6 +1222,10 @@
 "purpose",
 "trick",
 "resource"
+],
+"hospital": [
+"opinion",
+"umbrella"
 ]
 }
 },
@@ -2265,6 +2285,10 @@
 "fault",
 "reason",
 "glasses"
+],
+"team": [
+"scissors",
+"umbrella"
 ]
 }
 },
@@ -2391,6 +2415,10 @@
 "conversation",
 "modern",
 "seat"
+],
+"foreigner": [
+"vacation",
+"umbrella"
 ]
 }
 },
@@ -2691,5 +2719,988 @@
 "ans": "Halloween",
 "a": "The shop starts selling candy a week before ",
 "z": "那家店從萬聖節前一個星期就開始賣糖果。"
+},
+{
+"key": "He looked |bored| in class.",
+"k": "word",
+"o": {
+"scared": [
+"delicious",
+"delicious"
+]
+}
+},
+{
+"key": "Is there a bank |near| here?",
+"k": "word",
+"o": {
+"right": [
+"quite",
+"quite"
+]
+}
+},
+{
+"key": "I got a(n) |email| from my English teacher.",
+"k": "word",
+"o": {
+"mail": [
+"knowledge",
+"umbrella"
+]
+}
+},
+{
+"key": "I met my new |neighbor| today.",
+"k": "word",
+"o": {
+"fan": [
+"kitchen",
+"umbrella"
+]
+}
+},
+{
+"key": "She is |able| to speak French.",
+"k": "word",
+"o": {
+"lucky": [
+"cloudy",
+"cloudy"
+]
+}
+},
+{
+"key": "After swimming for an hour, the children were very |hungry| .",
+"k": "word",
+"o": {
+"upset": [
+"snowy",
+"snowy"
+]
+}
+},
+{
+"key": "The movie |theater| is next to the mall.",
+"k": "word",
+"o": {
+"center": [
+"weather",
+"umbrella"
+]
+}
+},
+{
+"key": "The Grinch (鬼靈精) was |selfish| at first.",
+"k": "word",
+"o": {
+"humorous": [
+"windy",
+"windy"
+]
+}
+},
+{
+"key": "The coach noticed that his best player was |absent| again.",
+"k": "word",
+"o": {
+"dizzy": [
+"delicious",
+"delicious"
+]
+}
+},
+{
+"key": "Baymax (杯麵) is big but |gentle|.",
+"k": "word",
+"o": {
+"stupid": [
+"cloudy",
+"cloudy"
+]
+}
+},
+{
+"key": "We have to write a(n) |report| about our trip.",
+"k": "word",
+"o": {
+"record": [
+"bridge",
+"umbrella"
+]
+}
+},
+{
+"key": "The class chose one |activity| for the open day.",
+"k": "word",
+"o": {
+"material": [
+"throat",
+"umbrella"
+]
+}
+},
+{
+"key": "The Mad Hatter (瘋帽子) is a little |mad|.",
+"k": "word",
+"o": {
+"warm": [
+"rainy",
+"rainy"
+]
+}
+},
+{
+"key": "This is a(n) |fast| train.",
+"k": "word",
+"o": {
+"last": [
+"sour",
+"sour"
+]
+}
+},
+{
+"key": "Our teacher is |humorous|. He always makes us laugh.",
+"k": "word",
+"o": {
+"cheerful": [
+"cloudy",
+"cloudy"
+]
+}
+},
+{
+"key": "I saw a(n) |plane| in the sky.",
+"k": "word",
+"o": {
+"planet": [
+"kitchen",
+"umbrella"
+]
+}
+},
+{
+"key": "The ice is too |thin| to walk on.",
+"k": "word",
+"o": {
+"dangerous": [
+"honest",
+"cloudy"
+]
+}
+},
+{
+"key": "The rain came through the |roof|.",
+"k": "word",
+"o": {
+"gate": [
+"homework",
+"umbrella"
+]
+}
+},
+{
+"key": "Three |generations| live in this house.",
+"k": "word",
+"o": {
+"rabbits": [
+"noises",
+"umbrella"
+]
+}
+},
+{
+"key": "Totoro (龍貓) is big but very |kind|.",
+"k": "word",
+"o": {
+"anxious": [
+"cloudy",
+"cloudy"
+]
+}
+},
+{
+"key": "Excuse me, which |direction| is the station?",
+"k": "word",
+"o": {
+"floor": [
+"breakfast",
+"umbrella"
+]
+}
+},
+{
+"key": "It's |crazy| to swim in winter.",
+"k": "word",
+"o": {
+"boring": [
+"thirsty",
+"cloudy"
+]
+}
+},
+{
+"key": "He |swept| the leaves in the yard.",
+"k": "word",
+"o": {
+"put": [
+"borrowed",
+"borrowed"
+]
+}
+},
+{
+"key": "You did a(n) |excellent| job!",
+"k": "word",
+"o": {
+"useful": [
+"cloudy",
+"cloudy"
+]
+}
+},
+{
+"key": "Phones have gone through |rapid| changes in the last ten years.",
+"k": "word",
+"o": {
+"sharp": [
+"thirsty",
+"thirsty"
+]
+}
+},
+{
+"key": "The weather turned |awful| just before the picnic.",
+"k": "word",
+"o": {
+"wonderful": [
+"generous",
+"generous"
+]
+}
+},
+{
+"key": "You should |exercise| for at least thirty minutes a day.",
+"k": "word",
+"o": {
+"pray": [
+"borrow",
+"borrow"
+]
+}
+},
+{
+"key": "The |truth| is that I forgot.",
+"k": "word",
+"o": {
+"news": [
+"mountain",
+"umbrella"
+]
+}
+},
+{
+"key": "Don't |mix| the red and white clothes.",
+"k": "word",
+"o": {
+"hold": [
+"invite",
+"invite"
+]
+}
+},
+{
+"key": "You look |tired|. Go to bed.",
+"k": "word",
+"o": {
+"bored": [
+"cheap",
+"cheap"
+]
+}
+},
+{
+"key": "A strong wind blew sand across the whole |beach|.",
+"k": "word",
+"o": {
+"route": [
+"opinion",
+"umbrella"
+]
+}
+},
+{
+"key": "Most people don't like rain, but I |actually| like rainy days.",
+"k": "word",
+"o": {
+"usually": [
+"carefully",
+"carefully"
+]
+}
+},
+{
+"key": "HAL 9000 is a talking |computer| in an old space movie.",
+"k": "word",
+"o": {
+"spirit": [
+"sandwich",
+"umbrella"
+]
+}
+},
+{
+"key": "He kept his |belief| even when others laughed.",
+"k": "word",
+"o": {
+"schedule": [
+"umbrella",
+"umbrella"
+]
+}
+},
+{
+"key": "Our |flight| was delayed.",
+"k": "word",
+"o": {
+"search": [
+"furniture",
+"umbrella"
+]
+}
+},
+{
+"key": "He returned to school to finish his |education|.",
+"k": "word",
+"o": {
+"semester": [
+"weather",
+"umbrella"
+]
+}
+},
+{
+"key": "My brother and I often |fight| over the TV.",
+"k": "word",
+"o": {
+"laugh": [
+"cook",
+"cook"
+]
+}
+},
+{
+"key": "I often |dream| about traveling around the world.",
+"k": "word",
+"o": {
+"pray": [
+"borrow",
+"borrow"
+]
+}
+},
+{
+"key": "Ninth graders feel a lot of |pressure| before the CAP (國中會考).",
+"k": "word",
+"o": {
+"heat": [
+"furniture",
+"umbrella"
+]
+}
+},
+{
+"key": "The two sisters look very |similar|.",
+"k": "word",
+"o": {
+"familiar": [
+"difficult",
+"difficult"
+]
+}
+},
+{
+"key": "It's |important| to eat breakfast every day.",
+"k": "word",
+"o": {
+"popular": [
+"lazy",
+"lazy"
+]
+}
+},
+{
+"key": "Don't feel |lonely|. I'm here.",
+"k": "word",
+"o": {
+"tired": [
+"expensive",
+"expensive"
+]
+}
+},
+{
+"key": "A single |mosquito| kept me awake the whole night.",
+"k": "word",
+"o": {
+"bee": [
+"umbrella",
+"umbrella"
+]
+}
+},
+{
+"key": "There's a(n) |convenience| store on every corner.",
+"k": "word",
+"o": {
+"comic": [
+"mountain",
+"umbrella"
+]
+}
+},
+{
+"key": "The baby dropped her |spoon| on the floor.",
+"k": "word",
+"o": {
+"knife": [
+"dentist",
+"umbrella"
+]
+}
+},
+{
+"key": "He worked hard. |Therefore|, he passed.",
+"k": "word",
+"o": {
+"Yesterday": [
+"However",
+"However"
+]
+}
+},
+{
+"key": "People all over the world hope for |peace| .",
+"k": "word",
+"o": {
+"magic": [
+"furniture",
+"umbrella"
+]
+}
+},
+{
+"key": "Please |sweep| the leaves in the yard.",
+"k": "word",
+"o": {
+"keep": [
+"invite",
+"invite"
+]
+}
+},
+{
+"key": "They don't |accept| credit cards here.",
+"k": "word",
+"o": {
+"hold": [
+"invite",
+"invite"
+]
+}
+},
+{
+"key": "Nobody expects a |perfect| first attempt.",
+"k": "word",
+"o": {
+"weak": [
+"thirsty",
+"thirsty"
+]
+}
+},
+{
+"key": "Pinocchio (小木偶) wanted to be a(n) |real| boy.",
+"k": "word",
+"o": {
+"young": [
+"cloudy",
+"cloudy"
+]
+}
+},
+{
+"key": "The |windy| weather blew my hat away.",
+"k": "word",
+"o": {
+"amazing": [
+"delicious",
+"delicious"
+]
+}
+},
+{
+"key": "Can I have one more |cookie|?",
+"k": "word",
+"o": {
+"choice": [
+"mountain",
+"umbrella"
+]
+}
+},
+{
+"key": "After the show, we waited outside to take photos with the main |actor| .",
+"k": "word",
+"o": {
+"boss": [
+"weather",
+"umbrella"
+]
+}
+},
+{
+"key": "The boat drifted |toward| the rocky shore.",
+"k": "word",
+"o": {
+"beside": [
+"during",
+"during"
+]
+}
+},
+{
+"key": "Hang your |coat| on the door.",
+"k": "word",
+"o": {
+"ticket": [
+"river",
+"umbrella"
+]
+}
+},
+{
+"key": "I didn't know the answer, so I had to |guess| .",
+"k": "word",
+"o": {
+"pray": [
+"melt",
+"melt"
+]
+}
+},
+{
+"key": "The dragon flew |toward| the castle.",
+"k": "word",
+"o": {
+"outside": [
+"during",
+"during"
+]
+}
+},
+{
+"key": "The |concert| tickets are sold out.",
+"k": "word",
+"o": {
+"contest": [
+"mountain",
+"umbrella"
+]
+}
+},
+{
+"key": "The class was so |boring|.",
+"k": "word",
+"o": {
+"young": [
+"cheap",
+"cheap"
+]
+}
+},
+{
+"key": "She writes to one |grandparent| every single month.",
+"k": "word",
+"o": {
+"citizen": [
+"furniture",
+"umbrella"
+]
+}
+},
+{
+"key": "Draw a(n) |line| under the word.",
+"k": "word",
+"o": {
+"mark": [
+"weather",
+"umbrella"
+]
+}
+},
+{
+"key": "What |club| are you in?",
+"k": "word",
+"o": {
+"bedroom": [
+"vegetable",
+"umbrella"
+]
+}
+},
+{
+"key": "He left his |homework| on the kitchen table.",
+"k": "word",
+"o": {
+"prize": [
+"accident",
+"umbrella"
+]
+}
+},
+{
+"key": "The nurse spoke in a(n) |gentle| voice to the scared child.",
+"k": "word",
+"o": {
+"sharp": [
+"sour",
+"sour"
+]
+}
+},
+{
+"key": "That plant keeps most |insect| away.",
+"k": "word",
+"ans": "insects",
+"o": {
+"victory": [
+"victories"
+],
+"robot": [
+"robots"
+],
+"freedom": [
+"freedoms"
+]
+}
+},
+{
+"key": "This recipe has passed down three |generation|.",
+"k": "word",
+"ans": "generations",
+"a": "This recipe has been passed down for three ",
+"o": {
+"doorbell": [
+"doorbells"
+],
+"budget": [
+"budgets"
+],
+"voice": [
+"voices"
+]
+}
+},
+{
+"key": "The small town fills with |tourist| in July.",
+"k": "word",
+"ans": "tourists",
+"o": {
+"geography": [
+"umbrellas"
+],
+"solution": [
+"solutions"
+],
+"audience": [
+"audiences"
+]
+}
+},
+{
+"key": "She buys |vegetable| at the morning market.",
+"k": "word",
+"ans": "vegetables",
+"o": {
+"opportunity": [
+"opportunities"
+],
+"belief": [
+"beliefs"
+],
+"symbol": [
+"symbols"
+]
+}
+},
+{
+"key": "They ate thirty |dumpling| between the three of them.",
+"k": "word",
+"ans": "dumplings",
+"o": {
+"decision": [
+"decisions"
+],
+"vehicle": [
+"vehicles"
+],
+"education": [
+"umbrellas"
+]
+}
+},
+{
+"key": "He returned six |bottle| and got the deposit back.",
+"k": "word",
+"ans": "bottles",
+"o": {
+"garbage": [
+"umbrellas"
+],
+"memory": [
+"memories"
+],
+"ruler": [
+"rulers"
+]
+}
+},
+{
+"key": "The garden welcomes |visitor| until five.",
+"k": "word",
+"ans": "visitors",
+"o": {
+"cough": [
+"coughs"
+],
+"magic": [
+"umbrellas"
+],
+"factory": [
+"factories"
+]
+}
+},
+{
+"key": "The bus leaves every twenty |minute|.",
+"k": "word",
+"ans": "minutes",
+"o": {
+"sock": [
+"socks"
+],
+"service": [
+"services"
+]
+}
+},
+{
+"key": "He is two |centimeter| taller than his twin.",
+"k": "word",
+"ans": "centimeters",
+"o": {
+"church": [
+"churches"
+],
+"ocean": [
+"oceans"
+],
+"visitor": [
+"visitors"
+]
+}
+},
+{
+"key": "She soaked the dried |bean| overnight in cold water.",
+"k": "word",
+"ans": "beans",
+"o": {
+"career": [
+"careers"
+],
+"thousand": [
+"thousands"
+]
+}
+},
+{
+"key": "She read the words without moving her |lip|.",
+"k": "word",
+"ans": "lips",
+"o": {
+"textbook": [
+"textbooks"
+],
+"resource": [
+"resources"
+],
+"ocean": [
+"oceans"
+]
+}
+},
+{
+"key": "He does not like the smell of boiled |bean|.",
+"k": "word",
+"ans": "beans",
+"o": {
+"career": [
+"careers"
+],
+"thousand": [
+"thousands"
+]
+}
+},
+{
+"key": "She cooked the |noodle| for exactly three minutes.",
+"k": "word",
+"ans": "noodles",
+"o": {
+"valentine": [
+"valentines"
+],
+"flu": [
+"umbrellas"
+]
+}
+},
+{
+"key": "His |grandparent| taught him to fold paper cranes.",
+"k": "word",
+"ans": "grandparents",
+"a": "His ",
+"o": {
+"vegetable": [
+"vegetables"
+],
+"citizen": [
+"citizens"
+],
+"lecture": [
+"lectures"
+]
+}
+},
+{
+"key": "Music can change your |emotion| in a minute.",
+"k": "word",
+"ans": "emotions",
+"o": {
+"schedule": [
+"schedules"
+],
+"pumpkin": [
+"pumpkins"
+],
+"case": [
+"cases"
+]
+}
+},
+{
+"key": "She hid her |emotion| behind a quiet smile.",
+"k": "word",
+"ans": "emotions",
+"o": {
+"schedule": [
+"schedules"
+],
+"pumpkin": [
+"pumpkins"
+],
+"case": [
+"cases"
+]
+}
+},
+{
+"key": "The soup is mostly |vegetable| and water.",
+"k": "word",
+"ans": "vegetables",
+"o": {
+"opportunity": [
+"opportunities"
+],
+"belief": [
+"beliefs"
+],
+"symbol": [
+"symbols"
+]
+}
+},
+{
+"key": "They collected |material| for the stage set.",
+"k": "word",
+"ans": "materials",
+"o": {
+"weekday": [
+"weekdays"
+],
+"mood": [
+"moods"
+]
+}
+},
+{
+"key": "She has no |relative| living in this city.",
+"k": "word",
+"ans": "relatives",
+"o": {
+"stranger": [
+"strangers"
+],
+"notebook": [
+"notebooks"
+],
+"media": [
+"umbrellas"
+]
+}
+},
+{
+"key": "What is your |height| ? I'm 160 centimeters.",
+"k": "word",
+"b": "? I'm 160 centimeters tall."
+},
+{
+"key": "My father always |boil| the soup slowly for two hours.",
+"k": "word",
+"ans": "boils",
+"o": {
+"measure": [
+"measures"
+],
+"spell": [
+"spells"
+],
+"advertise": [
+"advertises"
+]
+}
+},
+{
+"key": "You should |treat| others the way you want.",
+"k": "verb",
+"b": " others the way you want to be treated."
+},
+{
+"key": "The old man |nod| slowly and closed his eyes again.",
+"k": "word",
+"ans": "nodded",
+"o": {
+"advertise": [
+"borrowed"
+],
+"measure": [
+"invited"
+],
+"boil": [
+"boiled"
+]
+}
 }
 ]

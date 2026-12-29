@@ -24,6 +24,10 @@ def key(q): return '%s|%s|%s' % (q.get('a', ''), q['o'][q['c']], q.get('b', ''))
 PROPER = {'easter': 'Easter', 'halloween': 'Halloween', 'mrt': 'MRT', 'new year': 'New Year', 'christmas': 'Christmas', 'internet': 'Internet'}
 
 
+def p_noun(x, bank):   # 這個字在題目裡是當名詞的複數，還是動詞加 s：看同一題答案前面是不是 he／always 這種
+    q = next(q for q in bank if x in q['o']); return not re.search(r'\b(he|she|it|always|often|usually|never|father|mother) $', q.get('a', ''), re.I)
+
+
 def tidy(bank):   # 每一題都做，跟內容無關：標點前面多的空格、空格在句首的時候選項要大寫。答案位置不動
     n = 0
     for q in bank:
@@ -64,7 +68,13 @@ def main():
     t = tidy(bank)
     for q in bank:   # 大寫的選項也要查得到中文
         for x in q['o']:
-            if q['k'] in ('word', 'prep') and x not in G and x.lower() in G: G[x] = G[x.lower()]
+            if q['k'] not in ('word', 'prep') or x in G: continue
+            if x.lower() in G: G[x] = G[x.lower()]; continue
+            for b in (x[:-1], x[:-2], x[:-3] + 'y'):   # 換成複數、第三人稱的字：照原來的字寫中文
+                if not x.endswith('s') or b not in G: continue
+                gn = re.search(r'\(n\.\)[^(]*', G[b]); gv = re.search(r'\(v\.\)[^(]*', G[b])
+                if gn or gv: G[x] = gn.group(0).rstrip('； ') + '（複數）' if gn and p_noun(x, bank) else (gv or gn).group(0).rstrip('； '); break
+    G.setdefault('nodded', '(v.) 點頭')
     if pairs: d['gl'] = [[k, v] for k, v in G.items()] if len(G) != len(gl) else gl
     json.dump(d, open(BANK, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('patch_items：改了 %d 題（%d 句）；標點、大小寫整理了 %d 題' % (n, len(P), t))
