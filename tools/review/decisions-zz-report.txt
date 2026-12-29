@@ -87,6 +87,384 @@ da1badc8be|beautiful,late,poor
 872683af63|jackets,secrets
 a9eac48484|about,online,probably
 7b6dabe3d1|singer
+73ebd844f7|wish
+34da48e451|besides
+4f5bc7a257|indeed,luckily
+7fe4648102|habit,hope,hurry|What do you like to do in your free time? What's your ____?
+d5b0e777ea|feeling,honor,hope
+eeefa39261|activity,hope,practice
+fb8fb8ae3a|hope,host
+2f96e42804|textbook
+d451599cce|away,fast,together
+2971590997|hang
+7bac4844a8|dry
+2041f64740|breads,excuses,pasts
+bd86674b88|pay,stay,travel
+6213ed1ac7|clean,crowded,exciting|The sun is shining, and all my friends are here. What a(n) ____ day!
+3b19b25bab|cover
+e904c031af|grape,tomato
+05360943c8|huge,hurt
+3bbb293edd|send
+1031e51dfa|spring
+a5ed481cdb|mask,promise|What's that ____? I can't sleep!
+dcb2f3865b|often,still
+7c18fc4081|grow,wake
+17f499390a|selfish,strange
+6adbe1e700|hard,whole,wonderful
+4015fc2b00|even,soon|He is almost sure about it, so he will ____ come.
+821c078952|hardly
+0f7d7b6882|challenge,conversation|I don't want to talk about school. Let's change the ____.
+25893c2547|right,sad
+d13c8d58a7|fair
+592eb6c4e4|begin
+cf29edaa15|proud,thin
+5cb4f8c0a6|host
+9140ef7f6e|hang,pack,start,throw||v
+7aa12db67f|tonight
+bd21529b6b|dry,living,strange
+7a15bbca8a|lamp
+9557339022|fruit,secret
+c33e1e32c6|embarrassed,formal,sad,strange
+5694801f22|competition
+610a2cb113|destroy,feel
+c94feef887|party
+43d9e30905|across,past,through
+0f8626c721|disappointed,mad,nervous
+3abf58ca22|failure|"Thanks for helping me." "It's my ____."
+ba9e43aacc|chore
+ad0abda29e|blow,expect,treat
+8f462c277d|hug,lose
+fb98238c8e|bring
+66a18af90a|surprised
+ddbec2c10e|deep,low
+cf65430d14|datas,parks
+8c49b0c377|change
+f0a5668829|describe,report
+f8cea7bd3b|dry,report,sign,spell
+0f02840d69|agree,calculate,fail,pay,return
+815190e340|busy,fun,wild
+95243251d4|brave,dirty,generous,lazy
+21722a472f|safe
+d193f4b4ce|hard,square,thin
+7e5692400e|dress,push,smell,suggest
+54ce11a749|cheap,fun,perfect,traditional|Everyone had a great time and didn't want to leave. The party was very ____.
+9d57c07d4f|dirty,dry
+bc3bc8804f|interesting
+264f5e97e8|jacket,size|Don't feel bad about it. It's not your ____.
+575de81c3c|data,eraser,event,seat,snack,textbook
+5574c3bfd3|tired
+8319b41171|careless,clever,huge,sharp,tired
+f2a19c11e2|fun,heavy,mad
+d651e338c5|average,busy,fast,unhappy
+55e618d91a|besides,indeed,somewhere,tonight
+d4011a50b6|besides,maybe,perhaps
+c88dcf2b62|fight
+77b5bdac47|race
+980ab735a9|end,hold,keep,offer,turn||v
+dc7de1cb26|modern
+49ff669026|instead,tomorrow
+6fc1349825|early,online,slowly
+9704945122|crazy,simple
+83715feedb|perhaps,slowly,still
+399aef2263|suddenly
+710c2423c0|abroad,alone,somewhere
+bf41dcb1cb|ahead,alone,enough,finally,often
+4098fcb1c5|wake
+421619a3c8|custom,decision|You look sad. What's the ____?
+fcf390670f|require|Don't worry about the money. It doesn't ____.
+4f2f8014c2|pull
+28924129ad|look,return
+131304047c|drop,soon,stay
+0acfa5e269|borrow,deliver,describe
+aedae490f5|mark
+4882589740|avoid
+1edc463bac|impossible
+aa0b901c6f|awful,blind,terrible
+1d9bbc70b2|interesting,surprised,worried
+306bcda09b|curious
+96d802f186|active,alone,grateful,kind,lazy,ordinary
+6fec3bf331|blind,lucky,perfect,unhappy,wonderful
+f7479cf268|surprised
+1601642881|weight|Tom is 170 cm tall, and so is his brother. They are the same ____.
+c878dfd46a|boring,generous,rich,selfish,wonderful
+cdf11e8436|careful,illegal,positive
+33dc0e3420|comfortable
+73a1a98b7c|healthy,ordinary
+4d095d4137|loud|You left your bag on the bus again! Don't be so ____.
+058bc06a20|independent
+4a3cc5aaf3|anxious,cross,nervous,serious
+7deb5e2c64|finger,nurse,receipt
+8ebbcf5a17|jealous,quick
+fc5391f9b9|crazy
+7094abbce7|knifes
+f847431dd0|newses,rices,sceneries
+0ded816b58|mops,towels
+fe24e90ad4|coach,laugh,player
+104e4e2d29|party
+6c193ae550|strawberry,umbrella
+c0371e75bc|dentist
+2e7a837dec|nurse
+9656a58f79|garbages,stories
+e6083eafc1|bean,strawberry
+8ab47d969c|beans
+b282dbbf1e|beans
+8aa63b41fb|dinings,fruits,gates
+0947b6aeb6|dessert
+a14541de74|gloves,tomatos
+3f6f9dc0ca|change,exercise
+152f5d6bc5|movies
+015f55a19e|coffee
+dff0df305c|garden,steak|I'd like to order some food. Can I see the ____?
+29c1062511|place,ruler
+2bbcc8b905|iron
+3d4df6a9fc|dry,expensive
+319db8345d|hard,yummy
+fb2533899f|excellent
+5413d1bbec|excellent
+ea8bd5b5ff|fine,simple
+90768390fd|blanket
+52998974e3|caps,clocks,furnitures,newses|I walked in the rain, and now my shoes and ____ are wet.
+7ad635028e|coat,fork,iron,mask
+b48033e27f|jacket,sweater
+073a2d2aed|coupon
+61486a91d8|prize,value,voice
+4ee6dc3f3c|bedroom
+c65a9f88f2|iron
+8885a845e9|bowl,bridge
+5d78f2fce7|website|It's so hot in here! The ____ is broken.
+5719dd4c14|clear,terrible
+8e1cc06a9d|area
+d3d277289e|elevator,playground
+c521b51cb0|language,service
+5dbad5f38b|review,test,view
+a02fb23622|gift,mango
+55bd7cc932|suitcase
+d76a141744|case,furniture
+00b02a0e7b|autumn
+e69952fe52|baseball,chess
+25e7ba7d25|piano
+572dfd88df|dance
+46e5d1dbee|church,concert,math
+69dd6688cd|courages,knifes,reports
+734b398221|note
+83072dac93|dining
+e4c7226a43|dining,history
+a601b4090c|music
+0afdd0d0be|cover,sweater
+096a48f0ee|destination
+e8a2e36704|crosswalk,soldier
+f5c3540e38|noise,show
+6765105931|center,lion
+02a811c4ae|firefighter,manager,soldier
+4d25b59075|player,tourist
+aafbe968f1|dentist
+e7e0a5fdc6|dentist,pilot
+4fc966b3ae|great,interesting
+a06aa6e4d0|excellent,familiar,safe,ugly
+4794f359f4|awful,comfortable,dangerous,warm,wild
+d08a07ec98|amazing,cloudy,crazy,windy
+18dbd90c21|highway
+89646561da|bridge
+f347f03b38|truck
+04314956fb|heats,mouses
+2c06daf712|fishings,guests,mouses
+03b3405786|robot
+591d0b3f2c|relative,robot
+ffaba3c6cc|soldier
+4b8b44eeaa|elephants
+89dbb790a4|singer
+01374ff1c3|tourist
+d8c7c05adb|deaths,heats,monkeys,seas|Swimmers are afraid of ____ in the sea.
+c8bd9707c7|report,souvenir
+26bf7652e4|alone,once
+4c60f0784c|alone,near,once,private
+894b3048c6|alone,once
+ca0be4a69f|crowd,planet,train,view,voice
+6c1203d25c|church,vacation
+2148bc72ec|begin,cheer,repeat
+2ca8b1bf25|calendar,neighbor
+34815692a3|communicate,swim
+2a0539bfe7|reward
+85f758694d|decorate,enter,ignore,refuse
+beb6578003|answer,email,report
+c9eba24411|badmintons,inventions
+97e5a641f9|sound
+9d811d87f6|conversation
+2f64f22988|hold,mail,search
+76144203f0|available,fine,perfect,successful
+884cdf8f5e|fair,familiar
+c1b4465387|ignore,record||v
+ae51ca47d6|damage,mention
+6dc93a33e7|change
+77a1404674|fair,regular
+7bef5b135c|grateful,online,polite
+f9bf2b3f61|hurt,record,test
+a18b63b51c|creative,easy,natural,similar|This song sounds ____. I think I heard it before.
+b8fea4bd1e|future,nature
+464f15b081|earth,tradition
+017dcb43fe|huge,necessary,real
+ca06cdf5f7|different,free,strange,traditional
+d30257a464|newses,symbols
+a5da3381fc|delay,mystery,project,smell
+5f427cc2b7|control,express
+133053db3f|experience,magazine,technology,test
+79063611ff|search
+610831c48d|disaster
+418139841f|discover,punish,warm
+2a0061690e|observe
+f62aa98a2f|improve
+5734a35512|large,lonely
+709d3dd1aa|alone,anxious,lazy,valuable
+6d60249c64|smile
+a555c0c7f9|break
+3c1b308495|national
+a8ddc93ecc|national
+e669025869|produce,replace
+ff0adea73e|healthy,traditional
+33eaaa945d|accident,museum,video
+29a336812f|expensive,natural
+01e475c460|ignore
+6c4e71b56f|inform,support
+9a422d85e7|build,damage,record
+66719a75bc|hear
+d95ffec032|require,use
+2950902750|care,spirit
+f85fd09686|cool,count
+08cd732650|correct,fair,useful|Everyone makes mistakes. Nobody is ____.
+2c14e2325a|necessary
+4daeb3aa29|clean,fun,ready
+a96b495171|correct,gentle,traditional
+c0abd24fc4|popular
+96007a5b46|available,familiar
+04ad2fc1c8|cute,generous,lonely
+debc6dc08c|pressure
+5c11013a69|product
+d7d95e8937|magazine
+a84aa6e878|example,principal
+b71975d7bf|grandparent
+2c11ceb445|beach,disaster
+564eb23d3c|exactly
+e3a7040aba|about,indeed,rather
+580b2cf3ca|perhaps|Please speak louder. I can ____ hear you.
+d1198f2605|often
+641d701489|indeed,together
+e426f9daf3|characters,competitions,customers,geographies,partners
+5b1e8380b0|audience
+c27e993ede|answer,give,hire,punish|He lied to me again. I'll never ____ him.
+cfd4615904|activity,mind,quality
+faf8673aab|attack,handle,ignore,surprise,teach,test
+b7a0021d02|bitter,fit,honest
+6d4ceb9545|advertisement,bottle,news,partner
+9c04d2adc0|design,support
+89535fb614|baseball,club
+afaeb277bc|diet,journey
+bc7a02b08e|project,test
+a60cd0a35b|break,forgive,move,push
+4ca9ea2a4e|guest,letter
+1346c73599|computer,contest,event
+daeb275c85|material
+c67f2bf052|lectures,norths,postcards
+e6dc34fb15|destination,hobby
+e1ecef38ed|business,search
+518b1d9494|mails,sleeps,weathers
+61059638ae|deals
+92dfd063e9|assignment,tradition
+2506a44beb|preview,search
+6bd3db284a|exam
+cd42a7289c|neighbor
+d314980ae1|autumn,paint
+a9cf4b782e|audiences,classmates,midnights,sciences
+3cc3574b48|fast,generous
+c842dead20|interesting,ordinary,special,wise
+de86643a65|fine,healthy,responsible,smart
+3a746526a8|crazy
+7b7ea98f1f|humorous
+b18b449fa4|patience
+cec653138f|audience,candy
+c11ae595dd|medias,situations,societies,vehicles
+d85d9adb97|envelope
+31d58dbe06|effort,nature
+689f02e6ef|steak
+d0ac023566|history,partner,product
+e1cd7a9104|contest,story|Our team won! The ____ made us happy.
+de81028375|attract,destroy,expect,handle
+bc8591e92e|become
+15fce27456|communicate,publish,record,review
+a71229e613|brush,escape,hit
+c790b34742|leave,stay|Stop running around! Please ____!
+74f7f8bd14|announce,include
+29d9a27bd1|replace
+3a30764099|gather
+7b67df5cb4|cheerful,scared,thirsty,unhappy|I feel ____ today. I think I'm sick.
+ecf1916653|awful,human
+18441fb3c2|amazing,future,traditional
+379c382b44|familiar|Mario (瑪利歐) and Luigi (路易吉) look ____. Both of them have a hat and a big nose.
+16d168b4d3|local,record,tour
+0fbcfc4cb6|beside,without
+51e609f3b2|beside,beyond,outside,toward
+9b2f159fb9|finally,otherwise,perhaps|I don't like this coat. ____, it's too expensive.
+fbdaabdcb5|across,against,beside,near
+05c6d2f63d|outside,past,without
+2f3b40af5a|across,against,beside,beyond,outside,through|He walked ____ the station and got there in ten minutes.
+d13380a1a1|about,beside,past
+ac464db1e1|across,against,outside|Please stay ____ the yellow line. Don't go out.
+1e22bb68c7|past
+6d08325dd9|together
+5649572e59|alone,already
+7b84a7b09f|hardly,indeed
 3606f62da8||Can you ____ your name for me? Is it L-I-N or L-I-M?
 3c2e724087||How do you ____ that word? Does it have one L or two?
 f3bbae211d||OK, I'll take it for 100 dollars. It's a(n) ____.
+52acdb889c||Blue skies, green trees, and kind people. What a(n) ____ world!
+24b91e3597||What ____ are you in at school, seventh or eighth?
+198d834826||You're late again! Tell me the ____.
+27cacacdc1||Paddington Bear (柏靈頓熊) always says "please" and "thank you." He is very ____.
+4700c25868||The window is broken! Whose ____ was it?
+8a76c9d9e1||I broke your cup. I'm sorry. It's my ____.
+0635d10421||Work hard and believe in yourself. Nothing is ____.
+47324fd391||The police will give you a ticket. It's ____ to park here.
+b44103c0b7||Prince Charming (白馬王子) has a perfect face. No man is more ____ than him.
+8f2e5fbf57||Nobita (大雄) always forgets his homework. He is very ____.
+a521de4f53|worried|You haven't smiled all day. Why are you so ____?
+a96c11383b||Eeyore (屹耳) never smiles. He always looks ____.
+a7002a49de|soccers|We all have ten ____ on our hands.
+5f9d94fd44||The ____ is yellow and sweet. Monkeys love it.
+6b3584f964||What's your favorite ____? Mine is apples.
+c04879a858||He dropped his ____, so he asked for a new one to eat his steak.
+eaa8b8d421||This ____ is too small for me. I can't wear it.
+40383c1fc2|dress,mask|It's raining. Don't forget your ____.
+c8ddcb436a||We're going swimming. Don't forget your ____!
+e8bcd67b66||When will you ____ from junior high school?
+a5e4980c5f||I wrote the wrong word. I need a(n) ____.
+7196d6aa25||I didn't write down the homework. Can I see your ____?
+898a5c0004||That's a good ____. Let me think about the answer.
+e47a26e9a0||Do you have any ____? Please raise your hand.
+984c30fe80||Let's take the ____ to Taipei Main Station.
+42903b67d3||Always use the ____ when you go across the street.
+651e323c28|bridge|There is no ____ here, so it's dangerous to go across the road.
+373e73736a||You need it to fly to Japan, so don't lose your ____.
+729b6ff065||We have too much ____. The car is full of bags.
+05372339e1||There's no ____ here. We have to leave the car on the next street.
+532e721ef4|storm|A(n) ____ is coming. We should stay home.
+017ca12948|geographies,jeanses|Taiwan has many ____. Sometimes the buildings shake.
+c2bf5fe05d||The ____ woke me up. My bed was shaking!
+8baedc9f9c|fishings|How many ____ go around the sun?
+4eea1ef19a|shortses|I'm afraid of ____ because they are long and have no legs.
+ffe2eab10e|later,outside|It was cold ____, but it's warm today.
+94527e383d||Joy (樂樂) always thinks good things will happen. She is very ____.
+434a1810ef||I prefer ____ books. I can read them on my phone.
+cc0877c0ec||This is a(n) ____! Call the doctor now!
+d1a299dfff||"Thank you so much!" "Don't ____ it."
+1c9c1de73a||Do ghosts ____? No one has ever taken a photo of one.
+1cbebe734d||Do dragons ____, or are they only in stories?
+5f9403d82d||Do you think aliens ____, or are we alone?
+c133221196|honest,responsible|Elsa (艾莎) is strong and ____. She can live by herself.
+659f0927db||I have a good ____ to this problem.
+ee7c4066e9||Yes, that's ____ what Conan (柯南) said.
+9ba4a8562e||"I don't like bugs." "Me ____."
+c4ce96ef1d||"Sorry, I can't help you." "Thanks ____."
+1ef9f9799b||Did you get your ____? How was your math grade?
+452754adf0||Deadpool (死侍) always makes people laugh. He is very ____.
+8b0d63a03b||Don't lie to me. Please tell me the ____.
+a027269174||Is it the ____, or are you lying?
+6e2c6505ab||The food is 1,000 dollars and the drinks are 200, so the ____ is 1,200 dollars.

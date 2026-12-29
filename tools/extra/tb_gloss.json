@@ -325,6 +325,7 @@
  "planted": "(n.) 植物；(v.) 種植",
  "pointed": "(n.) 點；重點；(v.) 指",
  "pointing": "(n.) 點；重點；(v.) 指",
+ "postcards": "(n.) 明信片",
  "pot": "(n.) 鍋子",
  "pots": "(n.) 鍋子",
  "practices": "(v.) 練習；(n.) 練習",
@@ -416,6 +417,7 @@
  "smiling": "(v.) 微笑；(n.) 微笑",
  "smoked": "(v.) 抽菸；(n.) 煙",
  "smoking": "(v.) 抽菸；(n.) 煙",
+ "so": "(adv.) 這麼；如此",
  "sold": "(v.) 賣",
  "solved": "(v.) 解決",
  "spends": "(v.) 花費(時間/錢)",
@@ -450,6 +452,7 @@
  "tire": "(v.) 使疲倦",
  "to tire": "不定詞 to＋原形 tire（使疲倦）",
  "tomatoes": "(n.) 番茄",
+ "too": "(adv.) 太；也",
  "took": "(v.) 拿；搭乘；花(時間)",
  "tool": "(n.) 工具",
  "tools": "(n.) 工具",
@@ -464,6 +467,7 @@
  "uploaded": "(v.) 上傳",
  "uploads": "(v.) 上傳",
  "uses": "(v.) 使用；(n.) 用途",
+ "very": "(adv.) 非常",
  "volunteered": "(n.) 志工；(v.) 自願",
  "waited": "(v.) 等待",
  "waiting": "(v.) 等待",
@@ -486,8 +490,5 @@
  "wore": "(v.) 穿；戴",
  "worn": "(v.) 穿；戴",
  "worries": "(v.) 擔心",
- "worrying": "(v.) 擔心",
- "so": "(adv.) 這麼；如此",
- "very": "(adv.) 非常",
- "too": "(adv.) 太；也"
+ "worrying": "(v.) 擔心"
 }
