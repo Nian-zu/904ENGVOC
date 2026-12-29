@@ -38,6 +38,10 @@ def tidy(bank):   # 每一題都做，跟內容無關：標點前面多的空格
             q['o'] = [PROPER.get(x, x) for x in q['o']]
             a = q.get('a', '')
             if not a.strip() or re.search(r'(?<![A-Z.]{3})[.!?]["”]?\s*$', a): q['o'] = [x[:1].upper() + x[1:] for x in q['o']]
+        m = re.match(r'句中有 ([A-Za-z][^，]*?)，', q.get('y') or '')   # 詳解引用句子裡的字，大小寫照句子（when i was → when I was）
+        if m and m.group(1) not in (t := q.get('a', '') + ' ' + q.get('b', '')):
+            i = t.lower().find(m.group(1).lower())
+            if i >= 0: q['y'] = q['y'].replace(m.group(1), t[i:i + len(m.group(1))], 1)
         n += was != json.dumps(q, ensure_ascii=False)
     return n
 
