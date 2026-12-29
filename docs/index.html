@@ -944,6 +944,8 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 .lnq{font-family:var(--font-en);font-size:1.3rem;line-height:1.55;text-wrap:pretty}.lnw{display:block;text-align:center;font-size:1.7rem;font-weight:800}.lnw[lang]{font-family:var(--font-en)}
 .lno{display:grid;gap:8px}.lno button{font:inherit;font-family:var(--font-en);font-size:1.08rem;text-align:left;display:flex;gap:11px;align-items:center;min-height:50px;padding:8px 13px;border:2px solid #dccf9f;border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}.lno button:hover:not(:disabled){border-color:#c98a12;background:#fffaf0}.lno .key{flex:none;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:#fff1c2;font-size:.85rem;font-weight:800;font-family:var(--font-body)}.lno .ok{border-color:#2f8f5b;background:#e6f6ec}.lno .ok .key{background:#2f8f5b;color:#fff}.lno .bad{border-color:#cf4b3f;background:#fdebe8}
 .lnm:not(:empty){display:grid;gap:3px;justify-items:start}.lnm .y{color:#1c7a47;font-size:1.12rem}.lnm .n{color:#b5352a}.lnm span{font-size:.95rem}.lnm .linkbtn{font-size:.86rem;color:#4b5a55}
+.rdb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0 2px}.rdb button{border:2px solid #9cc4ec;background:var(--card);color:var(--ink);border-radius:99px;font:inherit;font-weight:700;padding:7px 16px;cursor:pointer;min-height:42px}.rdb button.on{background:#2c6fb0;color:#fff;border-color:#2c6fb0}.rdb small{color:var(--muted)}
+.rs{border-radius:6px;transition:background .2s;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:2px 0}.rs.on{background:#fff0a8;color:#3a2d00;box-shadow:0 0 0 3px #fff0a8}.rs .lna{color:#1c7a47;text-decoration:underline;text-underline-offset:3px}.rs.on .lna{color:#14603a}
 .gmcard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;width:100%;text-align:left;font:inherit;border:0;border-radius:18px;padding:14px 16px;cursor:pointer;color:#fff;background:radial-gradient(120% 140% at 100% 0,#3f7f6c,transparent 60%),linear-gradient(135deg,#1f3d33,#2f6152);box-shadow:inset 0 0 0 4px #a8743c,0 3px 10px rgba(20,40,30,.18)}.gmcard.hidden{display:none}.gmcard h3{margin:0;color:#fff;font-size:1.12rem;display:flex;gap:8px;align-items:center}.gmcard small{color:#cfe3da;font-size:.92rem;line-height:1.45;display:block;margin-top:2px}.gmcard>b{color:#f2c94c;white-space:nowrap}.gmcard .gb{display:grid;gap:2px;justify-items:start}.gmcard .gb i{font:italic 700 1.02rem/1.25 var(--font-en);color:#fff;opacity:.95;transform:rotate(-3deg)}.gmcard .gb i:nth-child(2){color:#ffd98a;margin-left:12px}.gmcard .gb i:nth-child(3){color:#9fe0c4;margin-left:4px}
 @media (max-width:460px){.gmcard{grid-template-columns:auto minmax(0,1fr)}.gmcard>b{display:none}}
 #gmBody{padding:14px 16px 20px;display:block}.gmh{margin:0 0 8px;font-size:1.1rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.gmh small{font-weight:500;color:var(--muted);font-size:.9rem}.gmma+.gmh,.gmls~.gmh{margin-top:20px}
@@ -2056,6 +2058,7 @@ function answerCloze(oi){
   fb.className = 'feedback ' + (ok ? 'ok' : 'bad');
   fb.innerHTML = `<b>${ok ? '答對了！' : (oi < 0 ? '⏱ 時間到！正確答案是 ' : '答錯了，正確答案是 ') + esc(B.o[B.c])}</b>` + (TTS.ok ? `<span class="tts">${sayBtn(B.o[B.c], '答案')}</span>` : '') +
     (B.why ? `<span class="why">詳解：${mdb(B.why)}</span>` : '') +
+    (last && TTS.ok ? '<div class="rdb"><button type="button" data-rd="0.92">🔊 聽整篇</button><button type="button" data-rd="0.68">🐢 慢慢唸</button><small>唸到哪裡，文章就亮到哪裡</small></div>' : '') +
     (last && P.zh ? `<div class="trans"><b>全文翻譯</b><br>${esc(P.zh)}</div>` : '');
   $('qProg').textContent = progText(s);
   const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : (last ? '下一題' : '下一格'); nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && (ok || v3Live()))});
@@ -2323,7 +2326,23 @@ document.addEventListener('click', ev => { if (!ev.target.closest('#lkPop')) lkH
 function lkTip(fb){ let n = 9; try { n = +(localStorage.getItem('lkn') || 0); } catch (e) {} if (n > 2 || !fb || fb.querySelector('.lktip') || !session || (session.wt && session.wt !== session.i + 1) || session.bs || session.surv) return; session.wt = session.i + 1; lkLoad(); const z = fb.querySelector('.lnsz') || fb.querySelector('.lnse'); (z || fb).insertAdjacentHTML(z ? 'afterend' : 'beforeend', '<span class="hint lktip">👆 看不懂的英文字，點一下就有中文</span>'); }
 // 成績頁：這次點過的字
 function lkList(s){ const b = $('rLk'); if (!b) return; const L = s.lk ? [...s.lk.values()].slice(0, 12) : []; b.classList.toggle('hidden', !L.length); b.innerHTML = L.length ? `<h3>🔎 這次查過的字</h3><p class="hint">再看一眼，下次就不用查了。</p><div class="lkl">${L.map(([w, z]) => `<button type="button" data-say="${esc(w)}"><b lang="en">${esc(w)}</b><span>${esc(z)}</span></button>`).join('')}</div>` : ''; }
-function lnClean(){ lkHide(); $('quiz').classList.remove('lnon', 'lnrd'); document.querySelectorAll('.lngo').forEach(b => b.remove()); if (session) session.lnGo = session.lnB = null; }
+// ── 克漏字做完：整篇唸一次，唸到哪一句就亮哪一句（邊聽邊看，把剛剛填的字放回文章裡）
+let RD = 0;
+function rdSplit(t){   // 切成句子；Mr.、Dr. 後面不算句尾
+  const L = []; let a = 0; const re = /[.!?]+["”’']?\s+(?=["“‘'(]?[A-Z0-9])/g; let m;
+  while (m = re.exec(t)) { const w = t.slice(a, m.index).match(/([A-Za-z.]+)$/); if (w && /^(Mr|Mrs|Ms|Dr|St|No|vs|[A-Z]|[a-z]\.m|U\.S)$/.test(w[1]) && t[m.index] === '.') continue; L.push(t.slice(a, m.index + m[0].length)); a = m.index + m[0].length; }
+  if (a < t.length) L.push(t.slice(a)); return L;
+}
+function rdStop(){ RD++; if (TTS.ok) speechSynthesis.cancel(); document.querySelectorAll('.rs.on').forEach(x => x.classList.remove('on')); document.querySelectorAll('.rdb button').forEach(b => { b.classList.remove('on'); b.textContent = +b.dataset.rd > .8 ? '🔊 聽整篇' : '🐢 慢慢唸'; }); }
+function rdPlay(btn){
+  const was = btn.classList.contains('on'); rdStop(); if (was || !session) return; const st = session.items[session.i]; if (typeof st !== 'object') return;
+  const P = clozeOf(st), id = RD, S = rdSplit(anFix(P.text.replace(/\{(\d)\}/g, (_, n) => '\u0001' + P.blanks[n - 1].o[P.blanks[n - 1].c] + '\u0002')).replace(/\b([Aa])\(n\)(\s+\u0001?)([A-Za-z]+)/g, (m, a, g, w) => anFix(`${a}(n) ${w}`).split(' ')[0] + g + w)), T = $('qText');
+  T.innerHTML = S.map(x => `<span class="rs">${esc(x).replace(/\u0001/g, '<b class="lna">').replace(/\u0002/g, '</b>')}</span>`).join(''); const E = [...T.querySelectorAll('.rs')]; btn.classList.add('on'); btn.textContent = '⏹ 停'; T.scrollIntoView({block: 'nearest'});
+  S.forEach((x, i) => { const u = new SpeechSynthesisUtterance(x.replace(/[\u0001\u0002]/g, '').trim()); u.lang = 'en-US'; u.rate = +btn.dataset.rd; const v = TTS.voice || TTS.pick(); if (v) u.voice = v;
+    u.onstart = () => { if (id !== RD) return; E.forEach((e, k) => e.classList.toggle('on', k === i)); E[i].scrollIntoView({block: 'nearest', behavior: RM() ? 'auto' : 'smooth'}); }; u.onend = () => { if (id === RD && i === S.length - 1) rdStop(); }; speechSynthesis.speak(u); });
+}
+$('qFb').addEventListener('click', e => { const b = e.target.closest('[data-rd]'); if (b) rdPlay(b); });
+function lnClean(){ if (document.querySelector('.rdb .on')) rdStop(); lkHide(); $('quiz').classList.remove('lnon', 'lnrd'); document.querySelectorAll('.lngo').forEach(b => b.remove()); if (session) session.lnGo = session.lnB = null; }
 // 答對了，但其實是猜的：自己按，一樣可以弄懂
 function lnGuess(s, st, oi){
   const fb = $('qFb'), q = lnQ(st); if (!lnCan(s) || !q || q.cn != null || fb.querySelector('.lngs')) return;
@@ -2423,13 +2442,14 @@ function wkStart(k, pool){   // 專練同一條規則 10 題，沒做過的先�
 const GMV = 'c0e91c88', GMK = ['s', 'ing', 'past', 'will', 'perf', 'aux', 'pas', 'to', 'ger', 'imp', 'base', 'cmp', 'pl', 'prep']; let GML = 0;
 const gmGet = () => { try { return JSON.parse(localStorage.getItem('gm|' + $('seat').value) || '{}') || {}; } catch (e) { return {}; } };
 function gmNote(q, ok){ const k = ruleOf(q); if (!GMK.includes(k)) return; const g = gmGet(); g[k] = ((g[k] || '') + (ok ? 1 : 0)).slice(-20); try { localStorage.setItem('gm|' + $('seat').value, JSON.stringify(g)); } catch (e) {} }
-function openGm(k){ if (window.GRAM) { GRAM.open(k); return; } if (GML === 1) return; GML = 1; const x = document.createElement('script'); x.src = 'grammar.js?v=' + GMV; x.onload = () => { GML = 2; GRAM.open(k); }; x.onerror = () => { GML = 0; tip('⚠️ 文法小教室載入失敗，再按一次試試看'); }; document.head.append(x); }
+function gmSeen(){ const g = gmGet(); g._d = twToday(); try { localStorage.setItem('gm|' + $('seat').value, JSON.stringify(g)); } catch (e) {} }   // 今天看過了
+function openGm(k){ gmSeen(); if (window.GRAM) { GRAM.open(k); return; } if (GML === 1) return; GML = 1; const x = document.createElement('script'); x.src = 'grammar.js?v=' + GMV; x.onload = () => { GML = 2; GRAM.open(k); }; x.onerror = () => { GML = 0; tip('⚠️ 文法小教室載入失敗，再按一次試試看'); }; document.head.append(x); }
 function drawGm(){
   const el = $('gmCard'); if (!PIN_OK || !DATA) { el.classList.add('hidden'); return; } const g = gmGet(), L = GMK.filter(k => (g[k] || '').length >= 4).map(k => [k, [...g[k]].filter(x => x === '1').length / g[k].length]).sort((a, b) => a[1] - b[1]), lo = L.filter(x => x[1] < .8).slice(0, 2);
   el.innerHTML = `<span class="gb" lang="en" aria-hidden="true"><i>eat</i><i>ate</i><i>eaten</i></span><span class="gt"><h3>📐 文法小教室</h3><small>${lo.length ? `最近比較常錯：${lo.map(x => WK[x[0]][0]).join('、')}` : '動詞為什麼要變？自己動手換一次就懂了'}</small></span><b>打開 →</b>`; el.onclick = () => openGm(); el.classList.remove('hidden');
 }
 $('qFb').addEventListener('click', e => { const b = e.target.closest('[data-gm]'); if (b) openGm(b.dataset.gm); });
-$('gmClose').onclick = () => { $('gmModal').classList.add('hidden'); drawGm(); };
+$('gmClose').onclick = () => { $('gmModal').classList.add('hidden'); drawGm(); drawAgenda(); };
 function lnOther(st, U){   // 同一個字的另一題（真的換句子），找不到才用原題
   const q = lnQ(st), X = lnIdx(), f = L => { const a = (L || []).filter(i => i !== st && !U.has(i)), t = a.filter(lnTaught), P = t.length ? t : a, F = P.filter(i => !(EX.seen && EX.seen.has(qidOf(i)))), Z = F.length ? F : P; if (!Z.length) return null; const i = Z[Math.floor(Math.random() * Z.length)]; U.add(i); return i; };
   if (typeof st === 'object') return f(X.use.get(lnLow(q.o[q.c]))) ?? st;
@@ -3763,7 +3783,7 @@ document.addEventListener('keydown', e => {
   if (session.veil && !session.answered) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); wayOpen(); } return; }
   if (session.bs && session.bs.veil && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); bossUnveil(); return; }
   if (session.answered && session.lnB) { const b = session.lnB[map[k]]; if (b && !e.repeat && Date.now() - KEY_AT > 500) { e.preventDefault(); b.click(); } return; }
-  if (session.answered && session.lnGo && e.key === 'Enter' && !(e.target.closest && e.target.closest('[data-say],.repbtn,[data-gm]'))) { e.preventDefault(); if (!session.lnGo.disabled && !e.repeat) { KEY_AT = Date.now(); session.lnGo.click(); } return; }
+  if (session.answered && session.lnGo && e.key === 'Enter' && !(e.target.closest && e.target.closest('[data-say],.repbtn,[data-gm],[data-rd]'))) { e.preventDefault(); if (!session.lnGo.disabled && !e.repeat) { KEY_AT = Date.now(); session.lnGo.click(); } return; }
   if (k in map && !session.answered){ const btn = $('qOpts').children[map[k]]; if (btn) { KEY_TRUST = e.isTrusted; KEY_AT = Date.now(); btn.click(); } }
   else if (session.answered && !e.repeat && /^[1-9]$/.test(e.key) && Date.now() - KEY_AT > 600) { const b = [...$('qFb').querySelectorAll(PICKS)].filter(x => x.offsetHeight)[e.key - 1]; if (b && !b.disabled) { e.preventDefault(); b.click(); } }   // 祝福、招式、寶箱、補給站。剛按完答案手還在鍵盤上，所以隔一下才算
   else if (e.key === 'Enter' && session.answered && !(e.target.closest && e.target.closest('.greed,.moves,.twpick'))){ e.preventDefault(); if (!$('nextBtn').classList.contains('hidden')) next(); }
@@ -5308,6 +5328,7 @@ function drawAgenda(){
   if (MNO()) add('🎲', '每日一關', g ? ((MNO().list.find(y => y.id === g) || {}).name || '一兩分鐘') + (mnVi(g) ? '・' + mnV(g).n : '') : '今天過關了', () => g ? openMini(g) : goCard('mnCard'), !g);
   if (O) { const C = O.chain, me = C.L[C.L.length - 1][1] === +s; add('🔗', '單字接龍', me ? '等別人接你的字' : `接 ${C.need.l || '任何'} 開頭的字`, openChain, C.my.d > 0 || me); const l = arTodo(O.arena).length; if (O.arena.L.length) add('🏟️', '擂台', l ? `${l} 座還沒過關` : '都打過了', () => openArena(), !l); }
   if (CH.box && BX.m && BX.seat === s && EX.land && EX.land.jw) { const J = jmAll(); if (J.t) add('🗺️', '段考地圖', `答對過 ${Math.round(J.a / J.t * 100)}%`, () => goCard('jmCard'), J.b === J.t); }
+  { const g = gmGet(), w = GMK.filter(k => (g[k] || '').length >= 4).map(k => [k, [...g[k]].filter(x => x === '1').length / g[k].length]).sort((a, b) => a[1] - b[1])[0]; if (w && w[1] < .75) add('📐', '文法小教室', `最近常錯：${WK[w[0]][0]}`, () => openGm(w[0]), g._d === twToday()); }
   if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
   if (KS()) { const K = KS(), n = K.mine.length + K.eye.length; add('🔍', '本週案件', K.who >= 0 ? '你破案了' : K.now ? '今天指認過了，明天再來' : K.mine.length >= K.rule.need ? `${n} 條線索，可以指認` : `${n} 條線索，練習就會再拿到`, openCase, K.who >= 0 || K.now); }
   if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(sqIc(t, 32), '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
