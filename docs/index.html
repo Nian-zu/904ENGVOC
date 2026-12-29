@@ -5265,7 +5265,8 @@ function tabsUI(){
   if (TAB === 'home' && $('agBox').classList.contains('hidden')) drawAgenda();
   const T = TF(); $('tabBar').querySelector('[data-tab="class"]').classList.toggle('dot', !!(T && T.open.length)); $('tabBar').querySelector('[data-tab="play"]').classList.toggle('dot', !!(TM && TM.seat === $('seat').value && TM.inv.length));
 }
-let boardDue = 0;   // 登入之後的「我的名次」等打開排行那一頁再拿，全班一起登入時少一個請求
+let boardDue = 0;   // 登入、交卷之後的排行榜，等打開排行那一頁再拿：全班一起登入、一起交卷時少一個請求
+function boardSoon(){ if (document.body.classList.contains('tabs') && TAB !== 'rank') boardDue = 1; else loadBoard(); }
 function goTab(t, keep){ if (t !== TAB) { const c = document.body.classList; c.remove('tabin'); void document.body.offsetWidth; c.add('tabin'); clearTimeout(goTab.t); goTab.t = setTimeout(() => c.remove('tabin'), 260); } TAB = t; tabsUI(); if (t === 'home') drawAgenda(); if (t === 'rank' && boardDue) { boardDue = 0; loadBoard(); } if (!keep) scrollTo({top: 0}); }
 document.querySelectorAll('#tabBar button').forEach(b => b.onclick = () => goTab(b.dataset.tab));
 new MutationObserver(() => tabsUI()).observe($('setup'), {attributes: true, attributeFilter: ['class']});
@@ -7297,7 +7298,7 @@ async function checkPin(quiet){
   try {
     const j = await fetch(SHEET_URL + '?action=login&seat=' + seat + '&pin=' + encodeURIComponent(pin)).then(r => r.json());
     if (my !== pinSeq) return;
-    if (j.ok) { PIN_OK = true; REP = !!j.rep; pinMsg('✓', 'ok'); if (j.given && !TEACHERS[seat]) $('sname').value = j.given; loadProfile(); exRefresh(); if (boardData) setTimeout(() => { if (document.body.classList.contains('tabs') && TAB !== 'rank') boardDue = 1; else loadBoard(); }, 0); }
+    if (j.ok) { PIN_OK = true; REP = !!j.rep; pinMsg('✓', 'ok'); if (j.given && !TEACHERS[seat]) $('sname').value = j.given; loadProfile(); exRefresh(); if (boardData) setTimeout(boardSoon, 0); }
     else { PIN_OK = false; pinMsg(j.error || '密碼不對', 'bad'); }
   } catch (e) { if (my === pinSeq) { PIN_OK = true; pinMsg(''); } } finally { if (my === pinSeq) pinBusy = ''; }   // 網路不穩時先讓他考，交卷時伺服器會再檢查
   saveStudent(); update();
@@ -7415,7 +7416,7 @@ async function upload(){
     if (j.cn) box.insertAdjacentHTML('beforeend', `<br>🔒 盲測題：${j.cn.ok ? '答對了！' : '答錯了'}正確答案是「${esc(j.cn.ans)}」`);
     if (j.makeup) { const t = OWE.find(x => x.date === j.makeup); if (t && j.score >= t.pass && s.log.length >= t.n) { MADE_UP.add(j.makeup); drawOwe(OWE); } }
     setTimeout(() => loadProfile(true), 400);
-    loadBoard();
+    if (PIN_OK && TAB !== 'rank') boardDue = 1; else loadBoard();
   } catch (e) {
     if (e instanceof TypeError) {
       // 讀不到回應（瀏覽器限制）時，改用不讀回應的方式送出
