@@ -946,6 +946,9 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 .lnm:not(:empty){display:grid;gap:3px;justify-items:start}.lnm .y{color:#1c7a47;font-size:1.12rem}.lnm .n{color:#b5352a}.lnm span{font-size:.95rem}.lnm .linkbtn{font-size:.86rem;color:#4b5a55}
 @media (max-width:460px){.lnvs b.lg{font-size:.9rem!important;letter-spacing:-.02em}}
 .pts{display:flex;flex-wrap:wrap;align-items:stretch;gap:4px;margin:8px 0 2px}.pts>span{display:grid;justify-items:center;align-content:start;background:#e8f1fc;color:#1b4675;border-radius:10px;padding:5px 11px 6px;line-height:1.25;max-width:190px;text-align:center}.pts>.af{background:#fdeed6;color:#7a4300}.pts b{font-family:var(--font-en);font-size:1.02rem}.pts small{font-size:.8rem;opacity:.95}.pts>i{align-self:center;font-style:normal;font-weight:900;color:var(--muted)}#scModal .pts{justify-content:center}#lkPop .pts{margin-top:8px}#lkPop .pts>i{color:#b9d6cb}#lkPop .pts b,#lkPop .pts small{margin:0;display:block}#lkPop .pts>span{display:grid}#lkPop .pts b{font-size:.98rem}#lkPop .pts small{font-size:.76rem;font-family:var(--font-body)}#lkPop .pts>.af,#lkPop .pts>.af small{color:#7a4300}#lkPop .pts>span:not(.af) small{color:#1b4675}
+#rWrong .later{display:none}#rWAll{margin-top:10px}.bdgd summary{cursor:pointer;font-weight:700;padding:6px 0}.bdgd[open] summary{margin-bottom:8px}
+#result>.actions{position:sticky;bottom:0;z-index:20;background:linear-gradient(transparent,var(--card) 14px);margin:0 -4px;padding:20px 4px 10px}
+@media (max-width:560px){#result>.actions{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,auto);gap:7px}#result>.actions button{padding:11px 8px;font-size:.93rem;line-height:1.25;white-space:normal}}
 .rdb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0 2px}.rdb button{border:2px solid #9cc4ec;background:var(--card);color:var(--ink);border-radius:99px;font:inherit;font-weight:700;padding:7px 16px;cursor:pointer;min-height:42px}.rdb button.on{background:#2c6fb0;color:#fff;border-color:#2c6fb0}.rdb small{color:var(--muted)}
 .rs{border-radius:6px;transition:background .2s;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:2px 0}.rs.on{background:#fff0a8;color:#3a2d00;box-shadow:0 0 0 3px #fff0a8}.rs .lna{color:#1c7a47;text-decoration:underline;text-underline-offset:3px}.rs.on .lna{color:#14603a}
 .frl,.frr{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);align-content:start;min-width:0}.frl>.chcard{margin:0}.frr{border:2px solid var(--line);border-radius:18px;padding:16px;background:var(--card)}.frr>h3{margin:0;font-size:1.12rem}.frr>.summary{margin:0}.frjump{justify-self:start;border:0;background:none;color:var(--ok);font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:4px 0;cursor:pointer}
@@ -1412,6 +1415,11 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   <div class="upload" id="rUpload" role="status"></div>
   <div id="rLearn" class="hidden"></div>
   <div id="rWk" class="hidden"></div>
+  <div id="rWrongBox" class="field">
+    <div class="label">答錯的題目</div>
+    <ul class="wrong" id="rWrong"></ul>
+    <button type="button" class="ghostbtn hidden" id="rWAll"></button>
+  </div>
   <div id="rLk" class="hidden"></div>
   <div id="rTrip" class="hidden"></div>
   <div id="rWay" class="hidden" role="status"></div>
@@ -1422,15 +1430,10 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   <div id="rTog" class="hidden" role="status"></div>
   <div id="rMini" class="hidden"></div>
   <div class="field hidden" id="rBadgesBox">
-    <div class="label">我的徽章</div>
     <div class="newbadge" id="rNew"></div>
     <div class="newbadge" id="rTtl"></div>
     <div class="newbadge" id="rCh"></div>
-    <div class="badges" id="rBadges"></div>
-  </div>
-  <div id="rWrongBox" class="field">
-    <div class="label">答錯的題目</div>
-    <ul class="wrong" id="rWrong"></ul>
+    <details class="bdgd"><summary id="rBSum">我的徽章</summary><div class="badges" id="rBadges"></div></details>
   </div>
   <div class="actions">
     <button class="ghost" id="backBtn">回到設定</button>
@@ -2570,6 +2573,7 @@ function finish(){ $('backBtn').textContent = session.wd === 2 ? '📖 回到故
     ul.appendChild(li);
   });
   s.wrong.forEach((w, i) => { byLine(ul.children[i], w.st); repMount(ul.children[i], w.st, w.pick); }); lnResult(s); wkResult(s); lkList(s);
+  { const n = ul.children.length, b = $('rWAll'); [...ul.children].forEach((li, i) => li.classList.toggle('later', i >= 3)); b.classList.toggle('hidden', n <= 3); b.textContent = `看全部 ${n} 題 ↓`; b.onclick = () => { ul.querySelectorAll('.later').forEach(li => li.classList.remove('later')); b.classList.add('hidden'); }; }
   session.last = s.items;
   drawMini();
   if (s.log.length) upload(); else { $('rUpload').className = 'upload'; $('rUpload').textContent = '沒有作答，不上傳成績。'; }
@@ -2774,6 +2778,7 @@ async function renderBadges(){
   try { old = JSON.parse(localStorage.getItem('badges_' + seat) || '[]'); } catch (e) {}
   const fresh = mine.filter(id => !old.includes(id));
   try { localStorage.setItem('badges_' + seat, JSON.stringify(mine)); } catch (e) {}
+  $('rBSum').textContent = `我的徽章 ${mine.length} 個`;
   $('rBadges').innerHTML = mine.map(id => defs[id] ? `<span class="badge${fresh.includes(id) ? ' new' : ''}" title="${esc(defs[id].desc)}">${defs[id].icon} ${esc(defs[id].name)}</span>` : '').join('');
   $('rNew').innerHTML = fresh.length ? `🎉 獲得新徽章！<div class="nwbd">${fresh.filter(id => defs[id]).slice(0, 6).map((id, i) => `<span style="--i:${i}">${bkPic(defs[id].icon, defs[id].tier || 2, 84)}<b>${esc(defs[id].name)}</b></span>`).join('')}</div>${fresh.length > 6 ? `還有 ${fresh.length - 6} 個，到徽章圖鑑看` : ''}` : '';
   if (fresh.length && !$('result').classList.contains('hidden')) { burst($('rNew')); SND.win(false); }
