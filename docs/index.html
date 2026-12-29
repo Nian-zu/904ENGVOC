@@ -4802,7 +4802,7 @@ function tfChest([k, x]){
 
 // ===================== 年度回顧（12/31–1/10，見 Code.gs「年度回顧」）=====================
 // 只給本人看，只說做到的事；沒做過的那一頁直接不出現，不要寫「你還沒打過 BOSS」。
-let YR = null, YRB = false;
+let YR = null;
 function drawYear(){
   const el = $('yrCard'); if (!CH || !CH.year || CH.seat !== $('seat').value) { el.classList.add('hidden'); return; }
   el.innerHTML = `<i aria-hidden="true">🎆</i><span><b>${CH.year} 年度回顧</b><small>看看你這一年和英文做了多少事</small></span><b aria-hidden="true">→</b>`; el.classList.remove('hidden'); el.onclick = openYear; setTimeout(yrNotice, 1800);
@@ -4816,11 +4816,22 @@ function yrChest(){
   const W = $('chestWear'); $('chestPic').innerHTML = '<div style="font-size:5.5rem;line-height:1.2">🎆</div>'; $('chestTitle').textContent = `你的 ${CH.year} 年度回顧做好了！`; $('chestText').innerHTML = '這一年你寫了幾題、打敗了哪些字？一分鐘看完，最後還有一張可以存起來的海報。';
   $('chestOk').textContent = '晚點再看'; W.classList.remove('hidden'); W.textContent = '現在看'; W.onclick = () => { $('chest').classList.add('hidden'); openYear(); }; $('chest').classList.remove('hidden');
 }
+let YRS = 0, YRC = '';   // YRS 第幾次打開（關掉再開，舊的那次就不理）；YRC 哪一天已經叫過背景重算
 async function openYear(){
-  if (YRB) return; YRB = true; $('yearModal').classList.remove('hidden'); $('yrBody').innerHTML = '<button type="button" class="yrx" id="yrX" aria-label="關閉">✕</button><div class="yrp" style="--a:#1b2350;--b:#4a2a6e"><div style="font-size:4rem">🎆</div><p>正在整理你的一年…<br><small>第一個打開的人要等十幾秒</small></p></div>'; $('yrX').onclick = yrClose;
-  const s = $('seat').value, j = await postJ({type: 'year'}); YRB = false; if ($('yearModal').classList.contains('hidden') || s !== $('seat').value) return;
+  const my = ++YRS, s = $('seat').value, t0 = Date.now(), on = () => my === YRS && !$('yearModal').classList.contains('hidden') && s === $('seat').value, ask = x => postJ(Object.assign({type: 'year', v: 2}, x));
+  $('yearModal').classList.remove('hidden'); $('yrBody').innerHTML = '<button type="button" class="yrx" id="yrX" aria-label="關閉">✕</button><div class="yrp" style="--a:#1b2350;--b:#4a2a6e"><div style="font-size:4rem">🎆</div><p>正在整理你的一年…<br><small id="yrWait" role="status"></small></p></div>'; $('yrX').onclick = yrClose;
+  const tk = setInterval(() => { if (!on() || !$('yrWait')) { clearInterval(tk); return; } const n = Math.round((Date.now() - t0) / 1000); if (n >= 5) $('yrWait').textContent = `等了 ${n} 秒。今天第一次整理要把全部的紀錄看一遍，可能要一兩分鐘。可以先關掉去做別的事，等一下再打開。`; }, 1000);
+  let j, run = null;
+  for (;;) {
+    j = await ask(); if (!on()) return;
+    if (!j.ok || !j.wait) break;
+    if (!run) { run = ask({act: 'calc'}); } if (Date.now() - t0 > 240000) { j = {ok: false, error: '還在整理，請過幾分鐘再打開'}; break; }
+    await new Promise(r => setTimeout(r, 5000)); if (!on()) return;
+  }
+  clearInterval(tk);
   if (!j.ok || !j.me) { $('yrBody').querySelector('p').innerHTML = j.ok ? '這一年你還沒寫滿 50 題，<br>明年這個時候再來看！' : '⚠️ ' + esc(j.error || '連不上，請再試一次'); return; }
-  YR = {i: 0, y: j.y, m: j.me, L: yrPages(j.y, j.me)}; yrDraw();
+  const put = m => { YR = {i: 0, y: j.y, m, L: yrPages(j.y, m)}; yrDraw(); }; put(j.me);
+  if (j.old && YRC !== twToday()) { YRC = twToday(); ask({act: 'calc'}).then(async d => { if (!d.ok || !d.done || !on() || !YR || YR.i) return; const k = await ask(); if (k.ok && k.me && on() && YR && !YR.i) { j.y = k.y; put(k.me); } }); }   // 先看上次算好的，背景更新；還停在第一頁就換成新的
 }
 function yrClose(){ $('yearModal').classList.add('hidden'); YR = null; }
 const yrN = n => Number(n).toLocaleString(), yrD = d => `${+d.slice(5, 7)}/${+d.slice(8)}`;

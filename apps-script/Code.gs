@@ -67,7 +67,7 @@ function doPost(e) {
     if (body.type === 'thief') return out_(thief_(seat, body));     // 守夜：看狀態、從黑市贖回寶物
     if (body.type === 'saw') return out_(saw_(seat, body));       // 看過的通知，換裝置才不會重跳
     if (body.type === 'case') return out_(case_(seat, body));       // 本週案件：貼線索、指認
-    if (body.type === 'year') return out_(year_(seat));             // 年度回顧
+    if (body.type === 'year') return out_(year_(seat, body));             // 年度回顧
     if (body.type === 'chain') return out_(chain_(seat, body));     // 單字接龍
     if (body.type === 'arena') return out_(arena_(seat, body));     // 擂台
     if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
@@ -3304,11 +3304,14 @@ function yearCalc_() {
     if (r.d > end || !ok(r.seat)) return; const t = T(r.seat);
     t.n += r.answered; t.r += r.right; t.t++; t.D[r.d] = (t.D[r.d] || 0) + r.answered; t.H[r.h] = (t.H[r.h] || 0) + r.answered; if (r.answered >= 10 && r.raw === r.answered) t.pf++;
   });
-  detailValues_().forEach(function (r) {
-    const s = parseInt(r[1], 10), w = String(r[5]).trim(); if (!o[s] || dstr_(r[0]).slice(0, 10) > end) return;
-    const k = String(r[6]); o[s].K[k] = (o[s].K[k] || 0) + 1; if (!w || k === '會考文法') return;
-    const x = o[s].W[w] = o[s].W[w] || [0, 0, 0]; x[0]++; x[2] = Number(r[7]) === 1 ? 1 : 0; if (!x[2]) x[1]++;   // 遇到幾次、錯幾次、最後一次對不對
-  });
+  // 明細有十幾萬列、12 欄，整張讀要很久。這裡只要座號、單字、題型、答對四欄；過完年才需要看日期，有無效紀錄才需要看交卷時間
+  const sh = ss_().getSheetByName(DETAIL_NAME), nd = sh ? sh.getLastRow() - 1 : 0, inv = invStamps_(), col = function (c, m) { return nd > 0 ? sh.getRange(2, c, nd, m).getValues() : []; };
+  const cs = col(2, 1), cw = col(6, 3), cd = fmt_(new Date(), 'yyyy-MM-dd') > end ? col(1, 1) : null, ck = inv.n ? col(11, 1) : null;
+  for (let i = 0; i < cs.length; i++) {
+    const s = parseInt(cs[i][0], 10), t = o[s]; if (!t || (cd && dstr_(cd[i][0]).slice(0, 10) > end) || (ck && inv.s[s + '|' + String(ck[i][0])])) continue;
+    const w = String(cw[i][0]).trim(), k = String(cw[i][1]); t.K[k] = (t.K[k] || 0) + 1; if (!w || k === '會考文法') continue;
+    const x = t.W[w] = t.W[w] || [0, 0, 0]; x[0]++; x[2] = Number(cw[i][2]) === 1 ? 1 : 0; if (!x[2]) x[1]++;   // 遇到幾次、錯幾次、最後一次對不對
+  }
   const real = {}; BOSSES.forEach(function (b) { real[b.id] = b.name; });
   try { bossRows_().forEach(function (r) { if (!o[r.seat] || r.day > end) return; const t = o[r.seat]; if (r.boss === 'tower') t.tw = Math.max(t.tw, r.star); else if (r.win && real[r.boss]) t.b[r.boss] = (t.b[r.boss] || 0) + 1; }); } catch (e) {}
   try { teamRows_().forEach(function (t) { if (t.st === TEAM_WON) teamSeats_(t).forEach(function (s) { if (o[s]) o[s].team++; }); }); } catch (e) {}
@@ -3325,21 +3328,30 @@ function yearCalc_() {
   });
   return out;
 }
-function year_(seat) {
+// 每天會重算一次（到 1/1 為止），但是**打開的人不用等**：先給上一次算好的，網頁再在背景叫一次 act: 'calc'，同一時間只有一個人真的在算。
+// 12/29 第一版是「誰打開誰算」，老師等很久都沒出來；如果 12/31 早上全班一起打開，會變成每個人都在掃整張明細
+function year_(seat, b) {
   if (!yearOn_(seat)) return { ok: false, error: '年度回顧還沒開放' };
-  const P = PropertiesService.getScriptProperties(), today = fmt_(new Date(), 'yyyy-MM-dd'), end = YEAR.y + '-12-31', ss = ss_();
-  const read = function () { const sh = ss.getSheetByName(YEAR_NAME), n = sh ? sh.getLastRow() - 1 : 0, m = {}; if (n > 0) sh.getRange(2, 1, n, 3).getValues().forEach(function (r) { try { m[parseInt(r[0], 10)] = JSON.parse(String(r[2])); } catch (e) {} }); return n > 0 ? m : null; };
-  let at = P.getProperty('YEAR_AT') || '', M = read();
-  if (!M || (at <= end && at < today)) {   // 還沒算過，或是上次算的時候這一年還沒過完
-    const X = yearCalc_(), rows = Object.keys(X).map(function (s) { return [+s, "'" + (roster_()[s] || ''), JSON.stringify(X[s])]; }), lock = LockService.getScriptLock();
-    if (rows.length && lock.tryLock(5000)) try {
-      let sh = ss.getSheetByName(YEAR_NAME); if (!sh) sh = ss.insertSheet(YEAR_NAME); else sh.clearContents();
-      if (rows.length + 1 > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), rows.length); sh.getRange(1, 1, 1, 3).setValues([['座號', '姓名', '年度回顧（系統用，請勿修改）']]).setFontWeight('bold'); sh.getRange(2, 1, rows.length, 3).setValues(rows); P.setProperty('YEAR_AT', today);
-    } finally { lock.releaseLock(); }
-    M = X;
+  const P = PropertiesService.getScriptProperties(), c = CacheService.getScriptCache(), today = fmt_(new Date(), 'yyyy-MM-dd'), end = YEAR.y + '-12-31';
+  const read = function () { const sh = ss_().getSheetByName(YEAR_NAME), n = sh ? sh.getLastRow() - 1 : 0, m = {}; if (n > 0) sh.getRange(2, 1, n, 3).getValues().forEach(function (r) { try { m[parseInt(r[0], 10)] = JSON.parse(String(r[2])); } catch (e) {} }); return n > 0 ? m : null; };
+  const at = P.getProperty('YEAR_AT') || ''; let M = read(); const old = !M || (at <= end && at < today);   // 還沒算過，或是上次算的時候這一年還沒過完
+  if (b.act === 'calc' || (!M && b.v !== 2)) {   // 沒帶 v 的是還開著舊網頁的人：舊網頁不會等，只好當場算
+    if (!old) return { ok: true, done: 1 };
+    if (b.act === 'calc' && c.get('yearBusy')) return { ok: true, busy: 1 };
+    c.put('yearBusy', '1', 300);
+    try { M = yearCalc_(); yearSave_(M); P.setProperty('YEAR_AT', today); } finally { c.remove('yearBusy'); }
+    if (b.act === 'calc') return { ok: true, done: 1 };
   }
+  if (!M) return { ok: true, y: YEAR.y, wait: 1 };
   const demo = { n: 2345, r: 2010, t: 96, pf: 14, d: 38, from: '2026-11-14', best: ['2026-12-05', 220], hr: 20, run: 12, w: 412, hard: [['because', 6], ['quite', 4], ['borrow', 3]], met: ['important', 17], kind: '單字', bw: 5, bn: 9, bb: '史萊姆王', tw: 12, team: 2, gs: 4, gr: 6, gf: '同學', pct: 12, demo: 1 };
-  return { ok: true, y: YEAR.y, me: M[seat] || (isStaff_(seat) ? demo : null) };
+  return { ok: true, y: YEAR.y, me: M[seat] || (isStaff_(seat) ? demo : null), old: old ? 1 : 0 };
+}
+function yearSave_(X) {   // 直接蓋過去，不先清空：正好有人在讀的時候才不會看到空的
+  const rows = Object.keys(X).map(function (s) { return [+s, "'" + (roster_()[s] || ''), JSON.stringify(X[s])]; }), ss = ss_(); if (!rows.length) return;
+  let sh = ss.getSheetByName(YEAR_NAME); if (!sh) sh = ss.insertSheet(YEAR_NAME);
+  const had = sh.getLastRow(); if (rows.length + 1 > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), rows.length);
+  sh.getRange(1, 1, rows.length + 1, 3).setValues([['座號', '姓名', '年度回顧（系統用，請勿修改）']].concat(rows)); sh.getRange(1, 1, 1, 3).setFontWeight('bold');
+  if (had > rows.length + 1) sh.getRange(rows.length + 2, 1, had - rows.length - 1, 3).clearContent();
 }
 
 // ===================== 本週案件（12/29） =====================
