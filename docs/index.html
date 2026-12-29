@@ -129,10 +129,12 @@ input[type=text]{flex:1;min-width:200px}
 .repform .do button{padding:8px 16px;min-height:40px}
 .actions{display:flex;justify-content:flex-end;gap:10px;margin-top:16px;flex-wrap:wrap}
 /* result */
-.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-.score .big{font-size:3.2rem;font-weight:900;color:var(--board);font-variant-numeric:tabular-nums;line-height:1}
-:root[data-theme="dark"] .score .big{color:var(--chalk)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .score .big{color:var(--chalk)}}
+.score{--c1:#e9f3ff;--c2:#c9e0f8;--ac:#3f8fd0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;border-radius:20px;padding:14px 16px 0;background:radial-gradient(90% 130% at 100% 0,rgba(255,255,255,.75),transparent 60%),linear-gradient(135deg,var(--c1),var(--c2));color:#1c2321;overflow:hidden;min-height:138px}.score.hidden{display:none}
+.score.sc-s{--c1:#fff3c4;--c2:#ffd87a;--ac:#e09a12}.score.sc-a{--c1:#e2f7e6;--c2:#b4e4c0;--ac:#2f9e5b}.score.sc-c{--c1:#f1ebff;--c2:#d9ccf6;--ac:#8a63cf}
+.scring{position:relative;width:112px;height:112px;margin-bottom:14px}.scring svg{width:100%;height:100%;transform:rotate(-90deg)}.scring circle{fill:rgba(255,255,255,.8);stroke:rgba(0,0,0,.09);stroke-width:11}#scArc{fill:none;stroke:var(--ac);stroke-linecap:round;transition:stroke-dasharray .8s cubic-bezier(.2,.8,.3,1)}
+.score .big{position:absolute;inset:0;display:grid;place-items:center;font-size:1.7rem;font-weight:900;color:#1c2321;font-variant-numeric:tabular-nums;line-height:1;white-space:nowrap}
+.sctx{display:grid;gap:2px;padding-bottom:14px;line-height:1.4}.sctx b{font-family:var(--font-en);font-size:1.4rem;line-height:1.2}.sctx em{font-style:normal;font-weight:700}#rDetail{font-size:.92rem;color:#46524d}#scMe svg{display:block;margin-bottom:-6px}
+@media (max-width:420px){.score{gap:10px;padding:12px 10px 0 12px}.scring{width:96px;height:96px}.score .big{font-size:1.45rem}.sctx b{font-size:1.18rem}.sctx em,#rDetail{font-size:.86rem}#scMe svg{height:auto;width:78px}}
 .wrong{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .wrong li{border:1px solid var(--line);border-left:4px solid var(--bad);border-radius:8px;padding:10px 12px;background:var(--card)}
 .wrong .s{font-family:var(--font-en)}
@@ -929,6 +931,9 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 .lnq{font-family:var(--font-en);font-size:1.3rem;line-height:1.55;text-wrap:pretty}.lnw{display:block;text-align:center;font-size:1.7rem;font-weight:800}.lnw[lang]{font-family:var(--font-en)}
 .lno{display:grid;gap:8px}.lno button{font:inherit;font-family:var(--font-en);font-size:1.08rem;text-align:left;display:flex;gap:11px;align-items:center;min-height:50px;padding:8px 13px;border:2px solid #dccf9f;border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}.lno button:hover:not(:disabled){border-color:#c98a12;background:#fffaf0}.lno .key{flex:none;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:#fff1c2;font-size:.85rem;font-weight:800;font-family:var(--font-body)}.lno .ok{border-color:#2f8f5b;background:#e6f6ec}.lno .ok .key{background:#2f8f5b;color:#fff}.lno .bad{border-color:#cf4b3f;background:#fdebe8}
 .lnm:not(:empty){display:grid;gap:3px;justify-items:start}.lnm .y{color:#1c7a47;font-size:1.12rem}.lnm .n{color:#b5352a}.lnm span{font-size:.95rem}.lnm .linkbtn{font-size:.86rem;color:#4b5a55}
+#rWk{border-radius:18px;padding:14px 16px;display:grid;gap:10px;border:2px solid #a9c8e6;background:radial-gradient(110% 100% at 100% 0,#dcecfb,transparent 60%),#f7fbff;--ink:#1c2321;--muted:#566370;--card:#fff;color:var(--ink)}#rWk.hidden{display:none}#rWk h3{margin:0;font-size:1.08rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}#rWk small{color:var(--muted);font-size:.84rem}#rWk .primary{justify-self:start}
+.wkbars{display:grid;gap:6px}.wkbars>div{display:grid;grid-template-columns:minmax(0,11em) 1fr auto;gap:8px;align-items:center;font-size:.92rem}.wkbars i{height:12px;border-radius:9px;background:#b9cfe4}.wkbars .on i{background:linear-gradient(90deg,#3f8fd0,#5fb0ea)}.wkbars .on span{font-weight:700}.wkbars b{font-variant-numeric:tabular-nums}
+.wkrule{background:var(--card);border-radius:14px;padding:12px 14px;display:grid;gap:6px;box-shadow:0 1px 5px rgba(30,60,90,.12)}.wkrule>b{font-size:1.14rem}.wkrule p{margin:0}.wkcl{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.wkcl span{background:#fff0a8;color:#4a3800;border-radius:8px;padding:2px 9px;font-family:var(--font-en);font-weight:700;font-size:.95rem}.wkcl small{flex-basis:100%}.wkex{font-family:var(--font-en);font-size:1.12rem;line-height:1.5;border-top:1px dashed #c9d6e2;padding-top:8px}#rWk .wkex .lna{color:#1c7a47}
 #rLearn{border-radius:18px;padding:14px 16px;display:grid;gap:10px;background:radial-gradient(110% 100% at 0 0,#fff2bd,transparent 55%),#fffaf0;border:2px solid #ecd48a;--ink:#1c2321;--muted:#5d6664;--line:#e3d8b8;--card:#fff;--paper:#fffdf6;color:var(--ink)}#rLearn.hidden{display:none}#rLearn>small{color:var(--muted);line-height:1.5}#rLearn .primary{justify-self:start}
 .lnr{display:flex;gap:14px;align-items:center}.lnr b{font-size:1.1rem}.lnws{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.lnws span{font-family:var(--font-en);font-size:.92rem;border-radius:99px;padding:1px 10px;background:#fff;border:1px solid #e3cf95}.lnws .y{background:#e2f4e8;border-color:#9fd3b3}.lndots{display:flex;gap:6px;margin-top:6px}.lndots i{width:22px;height:6px;border-radius:9px;background:#eadfb9}.lndots .d{background:#58ad7c}.lndots .c{background:#f0b429}
 .lnbox.feedback{margin:0;background:#fff6f4}
@@ -1336,9 +1341,10 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 
 <section id="result" class="panel hidden">
   <div id="rBoss" class="hidden"></div>
-  <div class="score"><span class="big" id="rScore"></span><span id="rDetail"></span></div>
+  <div class="score"><div class="scring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="51"/><circle id="scArc" cx="60" cy="60" r="51" pathLength="100"/></svg><span class="big" id="rScore"></span></div><div class="sctx"><b id="scSay" lang="en"></b><em id="scZh"></em><span id="rDetail"></span></div><div id="scMe" aria-hidden="true"></div></div>
   <div class="upload" id="rUpload" role="status"></div>
   <div id="rLearn" class="hidden"></div>
+  <div id="rWk" class="hidden"></div>
   <div id="rTrip" class="hidden"></div>
   <div id="rWay" class="hidden" role="status"></div>
   <div id="rBx" class="hidden" role="status"></div>
@@ -2243,6 +2249,36 @@ function lnResult(s){
     $('lnTry').onclick = () => { $('lnTry').remove(); const h = r.querySelector('.lnbox'); h.className = 'lnbox'; lnCard(h, w.st, w.pick, y => { if (y) ok++; k++; const b = document.createElement('button'); b.type = 'button'; b.className = 'primary'; b.textContent = k < W.length ? `下一個（${k + 1} / ${W.length}）` : '完成'; b.onclick = () => { if (k < W.length) draw(); else { r.innerHTML = `<div class="lnr"><span class="lnb big">💡</span><div><b>弄懂了 ${ok} 題！</b><small>下次再碰到就不怕了。</small></div></div>`; if (ok) confetti(); } }; r.append(b); b.focus({preventScroll: true}); b.scrollIntoView({block: 'nearest'}); }); };
   }; draw();
 }
+// ===== 這次卡在哪裡（12/30）：把錯的題目照「規則」分類。一題一題看只知道這題錯，看不出來「我每次都錯在 have 後面」=====
+// 規則、線索字、怎麼判斷。單字不熟的交給上面那張「弄懂」，這裡只講文法和用法；加新的規則要在 ruleOf 補怎麼認
+const WK = {past: ['過去式', '說的是過去的事，動詞用過去式。', ['yesterday', 'last week', 'two days ago', 'in 2010']], perf: ['have ＋ p.p.（現在完成式）', '「已經、曾經、從以前到現在」：have／has 後面接過去分詞。', ['since', 'for two years', 'already', 'yet', 'ever', 'so far']],
+  ing: ['be ＋ V-ing（進行式）', '那一刻正在做：be 動詞後面接 V-ing。', ['now', 'right now', 'Look!', 'Listen!']], will: ['will ＋ 原形（未來式）', '還沒發生的事：will 後面接原形。', ['tomorrow', 'next week', 'soon']],
+  s: ['主詞是 he／she／it，動詞加 s', '平常的習慣用現在式。主詞是一個人、一樣東西的時候，動詞要加 s。', ['every day', 'always', 'usually', 'often']], aux: ['助動詞後面用原形', 'can、will、must、do／does／did 出現了，後面的動詞就用原形，時態交給前面那個字。', ['can', 'should', "don't", 'Did … ?', 'Does … ?']],
+  to: ['to ＋ 原形', 'to 後面接原形動詞。', ['want to', 'need to', 'decide to', 'too … to']], ger: ['V-ing 當名詞用', '介系詞後面、還有 enjoy、finish、keep 後面，動詞要用 V-ing。', ['for', 'after', 'without', 'enjoy', 'finish', 'keep']],
+  imp: ['祈使句用原形', '一開頭就叫別人做事，用原形；叫別人不要做，前面加 Don\'t。', ['Please …', "Don't …", "Let's …"]], pas: ['be ＋ p.p.（被動）', '主詞是「被」做的，不是自己做的：be 動詞後面接過去分詞。', ['by …', 'was made', 'is called']],
+  base: ['這裡要用原形', 'let、make、help ＋ 某人，後面的動詞用原形。主詞是 I、you 或兩個人以上，現在式也用原形。', ['let', 'make', 'help']], pl: ['單數還是複數', '看前面的字：兩個以上要加 s；不可數的名詞不加。', ['two', 'many', 'some', 'these', 'a lot of']], cmp: ['比較級、最高級', '兩個比用 -er 或 more；全部裡面最……用 the -est 或 the most。', ['than', 'the … in', 'of all']],
+  prep: ['介系詞', '時間點用 at、哪一天用 on、月份和年份用 in；固定搭配就整組一起記。', ['at 7:00', 'on Monday', 'in May', 'good at']], phr: ['片語', '整組一起記，不要一個字一個字翻。先看整句在說什麼，再挑意思。', []], sen: ['一個字很多意思', '同一個字放在不同句子意思不一樣，要看它前後的字。', []], voc: ['單字的意思', '', []]};
+function ruleOf(q){
+  if (!q) return ''; if (q.k === 'prep') return 'prep'; if (q.k === 'phrase') return 'phr'; if (q.k === 'sense') return 'sen'; if (q.k === 'word') return 'voc';
+  if (q.k === 'jt') return q.j !== 'g' ? 'voc' : /複數|單數|不可數/.test(q.gp || '') && !/第三人稱/.test(q.gp) ? 'pl' : /級/.test(q.gp || '') ? 'cmp' : {'被動語態': 'pas', '現在完成式': 'perf', '過去式': 'past', '第三人稱單數': 's', '現在進行式': 'ing', '過去進行式': 'ing', '不定詞': 'to', '動名詞': 'ger', '未來式': 'will'}[q.gp] || '';
+  if (q.k !== 'verb') return ''; const l = GL['v|' + q.w + '|' + q.o[q.c]] || '', y = String(q.y || '').split('。')[0], r = (re, t) => re.test(t);
+  if (r(/被動|將被|：被/, l)) return 'pas'; if (r(/完成/, l)) return 'perf'; if (r(/進行/, l)) return 'ing'; if (r(/未來/, l)) return 'will'; if (r(/第三人稱/, l)) return 's';
+  const a = q.a || ''; if (r(/\bto (not )?$/i, a) && r(/原形/, l)) return 'to'; if (r(/V-ing/, l) && r(/(\b(am|is|are|was|were|be|been)|'(m|re|s))( not| still| just| now)? $/i, a)) return 'ing';
+  if (r(/祈使/, y)) return 'imp'; if (r(/現在完成式|have／has|(has|have|had).*p\.p\./, y) && !r(/be＋|被/, y)) return 'perf'; if (r(/have／has|has／have|過去完成/, y)) return 'perf'; if (r(/被動|「被」/, y)) return 'pas'; if (r(/進行式|正在/, y)) return 'ing'; if (r(/to 後面|不定詞/, y)) return 'to'; if (r(/助動詞/, y) || r(/\b(will|can|could|should|must|may|would|might)( not| never| always| only)? $/i, a) && r(/原形/, l)) return 'aux'; if (r(/動名詞|介系詞/, y) && r(/V-ing/, l)) return 'ger';
+  if (r(/過去/, y) && r(/過去式/, l)) return 'past'; return l === '原形' ? 'base' : r(/V-ing/, l) ? 'ger' : '';
+}
+function wkResult(s){
+  const r = $('rWk'); r.classList.add('hidden'); r.innerHTML = ''; if (s.bs || s.duel || s.arena || s.quiz && s.quiz.cn) return;
+  const W = s.wrong.filter((w, i, a) => typeof w.st === 'number' && !isCn(w.st) && a.findIndex(x => x.st === w.st) === i), M = new Map(); W.forEach(w => { const k = ruleOf(DATA.bank[w.st]); if (k) M.set(k, (M.get(k) || []).concat(w)); });
+  const L = [...M].sort((a, b) => b[1].length - a[1].length), top = L.find(x => x[0] !== 'voc'); if (!top) return;
+  const [k, T] = top, R = WK[k], w = T.reduce((a, b) => { const len = x => (DATA.bank[x.st].a || '').length + (DATA.bank[x.st].b || '').length; return len(b) < len(a) ? b : a; }), q = DATA.bank[w.st], mx = L[0][1].length;
+  const pool = DATA.bank.map((x, i) => i).filter(i => { const x = DATA.bank[i]; return x.cn == null && !s.items.includes(i) && (x.k === 'jt' ? x.u <= JT_EXAM[1] : x.k !== 'tb' && x.d <= todayIdx()) && ruleOf(x) === k; }), nw = pool.filter(i => !(EX.seen && EX.seen.has(qidOf(i))));
+  r.innerHTML = `<h3>🔍 這次卡在哪裡 <small>錯的 ${W.length} 題，照規則分</small></h3>` + (L.length > 1 ? `<div class="wkbars">${L.slice(0, 4).map(([id, x]) => `<div class="${id === k ? 'on' : ''}"><span>${WK[id][0]}</span><i style="width:${Math.max(12, x.length / mx * 100)}%"></i><b>${x.length}</b></div>`).join('')}</div>` : '') +
+    `<div class="wkrule"><b>${R[0]}</b><p>${R[1]}</p>${R[2].length ? `<div class="wkcl"><small>看到這些字就要想到</small>${R[2].map(x => `<span lang="en">${esc(x)}</span>`).join('')}</div>` : ''}<div class="wkex" lang="en">${lnMark(lnFill(q), lnClue(q))}</div>${q.z ? `<small>${esc(q.z)}</small>` : ''}</div>` +
+    (pool.length >= 5 ? `<button type="button" class="primary" id="wkGo">專練這一種，${Math.min(10, pool.length)} 題</button>` : '');
+  r.classList.remove('hidden');
+  if ($('wkGo')) $('wkGo').onclick = () => { const A = shuffle(nw).slice(0, 10), B = A.concat(shuffle(pool.filter(i => !A.includes(i))).slice(0, 10 - A.length)); pendingQuiz = null; pendingMakeup = null; session_days = new Set(DATA.labels.map((_, i) => i).slice(0, todayIdx() + 1)); start(shuffle(B)); session.kind = 'all+jt'; session.rangeText = `專練｜${R[0]}`; scrollTo({top: 0}); };
+}
 function lnOther(st, U){   // 同一個字的另一題（真的換句子），找不到才用原題
   const q = lnQ(st), X = lnIdx(), f = L => { const a = (L || []).filter(i => i !== st && !U.has(i)), t = a.filter(lnTaught), P = t.length ? t : a, F = P.filter(i => !(EX.seen && EX.seen.has(qidOf(i)))), Z = F.length ? F : P; if (!Z.length) return null; const i = Z[Math.floor(Math.random() * Z.length)]; U.add(i); return i; };
   if (typeof st === 'object') return f(X.use.get(lnLow(q.o[q.c]))) ?? st;
@@ -2310,7 +2346,7 @@ function finish(){ $('backBtn').textContent = session.wd === 2 ? '📖 回到故
   const total = s.items.filter(x => !isCn(x)).length;
   $('quiz').classList.add('hidden'); $('result').classList.remove('hidden'); $('board').classList.remove('hidden');
   const pct = Math.round(s.right / total * 100);
-  countUp($('rScore'), pct);
+  countUp($('rScore'), pct); scoreArt(pct);
   $('rDetail').textContent = s.surv ? `💀 生存挑戰：撐過 ${s.right} 題` + (s.surv.cont ? `（接關 ${s.surv.cont} 次，一命到底 ${s.surv.solo} 題）` : '') + (CH && (s.surv.solo ?? s.right) > (CH.survBest || 0) ? '・🎉 刷新個人最佳！' : '')
     : (pct === 100 ? '🏆 ' : pct >= 90 ? '🎉 ' : pct >= 60 ? '💪 ' : '📚 ') + `答對 ${s.right} 題，共 ${total} 題`;
   if (!s.bs) { if (pct === 100 && total >= 5) confetti(); SND.win(pct === 100); }
@@ -2348,7 +2384,7 @@ function finish(){ $('backBtn').textContent = session.wd === 2 ? '📖 回到故
       ttsBar(q) + `<div class="a">${lab(q.d)}・你選 <s>${esc(q.o[w.pick] ?? '（超時）')}</s>${gloss(q, w.pick) ? '（' + esc(gloss(q, w.pick)) + '）' : ''}，正確是 <b>${esc(q.o[q.c])}</b>${gloss(q, q.c) ? '（' + esc(gloss(q, q.c)) + '）' : ''}</div>`;
     ul.appendChild(li);
   });
-  s.wrong.forEach((w, i) => { byLine(ul.children[i], w.st); repMount(ul.children[i], w.st, w.pick); }); lnResult(s);
+  s.wrong.forEach((w, i) => { byLine(ul.children[i], w.st); repMount(ul.children[i], w.st, w.pick); }); lnResult(s); wkResult(s);
   session.last = s.items;
   drawMini();
   if (s.log.length) upload(); else { $('rUpload').className = 'upload'; $('rUpload').textContent = '沒有作答，不上傳成績。'; }
@@ -2427,6 +2463,12 @@ function fxAnswer(ok){
     b.classList.remove('hidden'); b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
   } else b.classList.add('hidden');
   if (ok) { burst(document.querySelector('#qOpts .opt.ok')); SND.ok(s.streak); const q = $('qAv'); q.classList.remove('jump'); void q.offsetWidth; q.classList.add('jump'); } else SND.bad();
+}
+// 成績最上面：分數的圈圈、自己的角色照分數做動作、一句英文
+function scoreArt(p){
+  const T = p >= 100 ? ['s', 'Perfect!', '全對！', 'dance'] : p >= 90 ? ['s', 'Excellent!', '太強了', 'dance'] : p >= 80 ? ['a', 'Great job!', '做得很好', 'bounce'] : p >= 60 ? ['b', 'Nice try!', '把錯的弄懂就更穩了', 'sway'] : ['c', 'Keep going!', '錯的地方，就是會進步的地方', 'sway'], box = $('scSay').closest('.score');
+  box.className = 'score sc-' + T[0] + (box.classList.contains('hidden') ? ' hidden' : ''); $('scSay').textContent = T[1]; $('scZh').textContent = T[2]; const a = $('scArc'); a.style.strokeDasharray = RM() ? `${p} 100` : '0 100'; if (!RM()) setTimeout(() => { a.style.strokeDasharray = `${p} 100`; }, 40);
+  $('scMe').innerHTML = heroOn() ? heroPic(heroMe(Object.assign({}, ME.a, {pose: T[3]})), {size: 128, mini: 1}) : '';
 }
 function countUp(el, to){
   el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
