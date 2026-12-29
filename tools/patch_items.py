@@ -9,7 +9,7 @@
 He ____ my name from across the street.（shouted／shouts 都通），學生只能用猜的，詳解又說「敘述已發生的事」。
 題目散在 bank_base.json、u5／u6 好幾個來源，題號又是照原來的句子記的；在這裡統一改，題號才不會跑掉。
 """
-import glob, json, os, sys
+import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import inflect
 
@@ -18,6 +18,23 @@ BANK = os.path.join(ROOT, 'docs', 'bank.json')
 
 
 def key(q): return '%s|%s|%s' % (q.get('a', ''), q['o'][q['c']], q.get('b', ''))
+
+
+# 節日、捷運這些字，單字表是小寫，放進句子要大寫（The mrt runs… 學生會以為可以這樣寫）
+PROPER = {'easter': 'Easter', 'halloween': 'Halloween', 'mrt': 'MRT', 'new year': 'New Year', 'christmas': 'Christmas', 'internet': 'Internet'}
+
+
+def tidy(bank):   # 每一題都做，跟內容無關：標點前面多的空格、空格在句首的時候選項要大寫。答案位置不動
+    n = 0
+    for q in bank:
+        was = json.dumps(q, ensure_ascii=False)
+        if q['k'] in ('word', 'prep', 'verb') and q.get('m') is None:
+            q['b'] = re.sub(r'^\s+(?=[.,;!?])', '', q.get('b', ''))
+            q['o'] = [PROPER.get(x, x) for x in q['o']]
+            a = q.get('a', '')
+            if not a.strip() or re.search(r'(?<![A-Z.]{3})[.!?]["”]?\s*$', a): q['o'] = [x[:1].upper() + x[1:] for x in q['o']]
+        n += was != json.dumps(q, ensure_ascii=False)
+    return n
 
 
 def main():
@@ -44,9 +61,13 @@ def main():
         if 'ans' in p: q['o'][q['c']] = p['ans']   # 一字多義、片語：正確選項的中文寫得更貼切
     miss = set(P) - hit
     if miss: sys.exit('對不到的句子（來源改過了？）：\n' + '\n'.join(sorted(miss)[:20]))
+    t = tidy(bank)
+    for q in bank:   # 大寫的選項也要查得到中文
+        for x in q['o']:
+            if q['k'] in ('word', 'prep') and x not in G and x.lower() in G: G[x] = G[x.lower()]
     if pairs: d['gl'] = [[k, v] for k, v in G.items()] if len(G) != len(gl) else gl
     json.dump(d, open(BANK, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print('patch_items：改了 %d 題（%d 句）' % (n, len(P)))
+    print('patch_items：改了 %d 題（%d 句）；標點、大小寫整理了 %d 題' % (n, len(P), t))
 
 
 if __name__ == '__main__': main()

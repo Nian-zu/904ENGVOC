@@ -1,0 +1,2695 @@
+[
+{
+"key": "The |early| bus is always less crowded.",
+"k": "word",
+"o": {
+"local": [
+"selfish",
+"nowadays",
+"especially"
+]
+}
+},
+{
+"key": "What's your |score|?",
+"k": "word",
+"o": {
+"opinion": [
+"tiger",
+"noon",
+"ocean"
+]
+}
+},
+{
+"key": "She kept every |valentine| in a tin box.",
+"k": "word",
+"o": {
+"invitation": [
+"destination",
+"chopsticks",
+"air-conditioner"
+]
+}
+},
+{
+"key": "He gets a good |salary| from his job.",
+"k": "word",
+"o": {
+"deal": [
+"thunder",
+"rabbit",
+"noodle"
+]
+}
+},
+{
+"key": "He |hit| the ball over the fence.",
+"k": "word",
+"o": {
+"put": [
+"wait",
+"turn",
+"cross"
+]
+}
+},
+{
+"key": "She picked up the |language| from her neighbors.",
+"k": "word",
+"o": {
+"prize": [
+"toe",
+"thousand",
+"chess"
+]
+}
+},
+{
+"key": "Don't stand on the |swing|; it's dangerous.",
+"k": "word",
+"o": {
+"bridge": [
+"salary",
+"destroy",
+"begin"
+]
+}
+},
+{
+"key": "The |party| starts at seven.",
+"k": "word",
+"o": {
+"fight": [
+"grape",
+"air-conditioner",
+"engineer"
+],
+"heat": [
+"scenery",
+"strawberry",
+"stranger"
+]
+}
+},
+{
+"key": "One |spoon| was missing from the set.",
+"k": "word",
+"o": {
+"glove": [
+"advice",
+"museum",
+"limit"
+]
+}
+},
+{
+"key": "A moment |ago| the street was completely empty.",
+"k": "word",
+"o": {
+"later": [
+"downtown",
+"outside",
+"somewhere"
+]
+}
+},
+{
+"key": "The school spent three |hundred| dollars on new basketballs.",
+"k": "word",
+"o": {
+"thousand": [
+"drawer",
+"point",
+"park"
+]
+}
+},
+{
+"key": "I go to school on |weekdays|.",
+"k": "word",
+"o": {
+"weekends": [
+"comics",
+"foreigners",
+"members"
+]
+}
+},
+{
+"key": "He kept the |award| on the shelf above his desk.",
+"k": "word",
+"o": {
+"receipt": [
+"behavior",
+"weekend",
+"pilot"
+]
+}
+},
+{
+"key": "I was |terrified| when the earthquake started.",
+"k": "word",
+"o": {
+"present": [
+"illegal",
+"real",
+"such"
+]
+}
+},
+{
+"key": "She |hung| the wet clothes outside to dry.",
+"k": "word",
+"o": {
+"put": [
+"whispered",
+"described",
+"guessed"
+]
+}
+},
+{
+"key": "My sister has long, |straight| black hair.",
+"k": "word",
+"o": {
+"thick": [
+"possible",
+"every",
+"few"
+]
+}
+},
+{
+"key": "Each |grandparent| gets a seat in the front row.",
+"k": "word",
+"o": {
+"citizen": [
+"risk",
+"sneakers",
+"progress"
+]
+}
+},
+{
+"key": "The cat is sitting on the |roof| .",
+"k": "word",
+"o": {
+"sofa": [
+"technology",
+"plan",
+"strawberry"
+]
+}
+},
+{
+"key": "The |fan| is too loud.",
+"k": "word",
+"o": {
+"kitchen": [
+"favor",
+"exam",
+"chocolate"
+]
+}
+},
+{
+"key": "Let's |tidy| up the classroom before we go home.",
+"k": "word",
+"o": {
+"mop": [
+"graduate",
+"cheat",
+"waste"
+]
+}
+},
+{
+"key": "It's a(n) |risk|, but let's try.",
+"k": "word",
+"o": {
+"trouble": [
+"ambulance",
+"sneakers",
+"energy"
+]
+}
+},
+{
+"key": "She |forgot| her umbrella on the bus.",
+"k": "word",
+"o": {
+"put": [
+"became",
+"bit",
+"grew"
+]
+}
+},
+{
+"key": "The school has a new English |program|.",
+"k": "word",
+"o": {
+"department": [
+"envelope",
+"geography",
+"math"
+]
+}
+},
+{
+"key": "The |service| at this restaurant is great.",
+"k": "word",
+"o": {
+"rice": [
+"mosquito",
+"newspaper",
+"scientist"
+]
+}
+},
+{
+"key": "Thor (雷神索爾) can make a(n) |storm|.",
+"k": "word",
+"o": {
+"sound": [
+"weekday",
+"factory",
+"exam"
+]
+}
+},
+{
+"key": "Harry ran |through| the wall at Platform 9¾ (九又四分之三月台).",
+"k": "word",
+"o": {
+"along": [
+"since",
+"without",
+"during"
+]
+}
+},
+{
+"key": "The old |calendar| still hangs by the kitchen door.",
+"k": "word",
+"o": {
+"sweater": [
+"opportunity",
+"solution",
+"businessman"
+]
+}
+},
+{
+"key": "There was no |power| after the typhoon.",
+"k": "word",
+"o": {
+"trouble": [
+"lemon",
+"sock",
+"new year"
+]
+}
+},
+{
+"key": "There is a new |law| about scooters.",
+"k": "word",
+"o": {
+"product": [
+"lip",
+"passenger",
+"land"
+]
+}
+},
+{
+"key": "The |climate| here is hot and wet.",
+"k": "word",
+"o": {
+"spring": [
+"knowledge",
+"fireworks",
+"joy"
+]
+}
+},
+{
+"key": "He finished |check-in| and went to find coffee.",
+"k": "word",
+"o": {
+"dessert": [
+"headline",
+"rumor",
+"danger"
+]
+}
+},
+{
+"key": "I have used this |wallet| for more than fifteen years.",
+"k": "word",
+"o": {
+"program": [
+"danger",
+"check-in",
+"knee"
+]
+}
+},
+{
+"key": "Food is a big part of our |culture|.",
+"k": "word",
+"o": {
+"diet": [
+"difference",
+"dining",
+"music"
+]
+}
+},
+{
+"key": "I can't see |without| my glasses.",
+"k": "word",
+"o": {
+"past": [
+"among",
+"since",
+"during"
+]
+}
+},
+{
+"key": "We |pray| at the temple during New Year.",
+"k": "word",
+"o": {
+"stay": [
+"cost",
+"hope",
+"apologize"
+]
+}
+},
+{
+"key": "One new |skill| a month adds up fast.",
+"k": "word",
+"o": {
+"record": [
+"ambulance",
+"fear",
+"bakery"
+]
+}
+},
+{
+"key": "My dad likes to |jog| in the park every morning.",
+"k": "word",
+"o": {
+"pray": [
+"arrange",
+"hear",
+"pay"
+]
+}
+},
+{
+"key": "Lions |hunt| in groups in The Lion King (獅子王).",
+"k": "word",
+"o": {
+"rest": [
+"require",
+"guess",
+"examine"
+]
+}
+},
+{
+"key": "We bought a new |sofa| for our apartment.",
+"k": "word",
+"o": {
+"mirror": [
+"sea",
+"trouble",
+"past"
+]
+}
+},
+{
+"key": "Squidward (章魚哥) tries to |ignore| SpongeBob.",
+"k": "word",
+"o": {
+"stop": [
+"decide",
+"spend",
+"laugh"
+]
+}
+},
+{
+"key": "You will be a(n) |adult| soon.",
+"k": "word",
+"o": {
+"visitor": [
+"sweater",
+"neck",
+"sugar"
+]
+}
+},
+{
+"key": "Don't forget to |bring| your textbook.",
+"k": "word",
+"o": {
+"sign": [
+"support",
+"admire",
+"sleep"
+]
+}
+},
+{
+"key": "I bought a(n) |souvenir| for my friend on my trip.",
+"k": "word",
+"o": {
+"knife": [
+"injury",
+"christmas",
+"decision"
+],
+"mirror": [
+"shoulder",
+"hill",
+"speech"
+]
+}
+},
+{
+"key": "Let's take a(n) |photo| together.",
+"k": "word",
+"o": {
+"trip": [
+"shoulder",
+"autumn",
+"thunder"
+]
+}
+},
+{
+"key": "His |math| improved after he practiced daily.",
+"k": "word",
+"o": {
+"sight": [
+"taxi",
+"lion",
+"emergency"
+]
+}
+},
+{
+"key": "Red is considered a |lucky| color in many Asian countries.",
+"k": "word",
+"o": {
+"major": [
+"jealous",
+"careful",
+"recent"
+]
+}
+},
+{
+"key": "The path continues |beyond| those tall dark trees.",
+"k": "word",
+"o": {
+"through": [
+"until",
+"except",
+"since"
+]
+}
+},
+{
+"key": "Where is the car |key|?",
+"k": "word",
+"o": {
+"factory": [
+"chore",
+"mango",
+"fear"
+]
+}
+},
+{
+"key": "I |preview| my lessons every night.",
+"k": "word",
+"o": {
+"review": [
+"travel",
+"argue",
+"reply"
+]
+}
+},
+{
+"key": "In Inside Out (腦筋急轉彎), each |memory| is a little ball.",
+"k": "word",
+"o": {
+"story": [
+"advantage",
+"damage",
+"easter"
+]
+}
+},
+{
+"key": "Ant-Man (蟻人) can change his |height|.",
+"k": "word",
+"o": {
+"weight": [
+"picnic",
+"parking",
+"bookstore"
+]
+}
+},
+{
+"key": "Ethan Hunt |carefully| climbed the tall building in Mission: Impossible (不可能的任務).",
+"k": "word",
+"o": {
+"almost": [
+"away",
+"luckily",
+"maybe"
+],
+"hardly": [
+"abroad",
+"together",
+"neither"
+]
+}
+},
+{
+"key": "Her |basketball| team lost by only two points.",
+"k": "word",
+"o": {
+"volleyball": [
+"vegetable",
+"guest",
+"university"
+]
+}
+},
+{
+"key": "The |noise| kept me awake all night.",
+"k": "word",
+"o": {
+"police": [
+"income",
+"mango",
+"generation"
+]
+}
+},
+{
+"key": "It |seldom| snows in Taipei.",
+"k": "word",
+"o": {
+"suddenly": [
+"abroad",
+"besides",
+"away"
+]
+}
+},
+{
+"key": "He left the |assignment| at home by mistake.",
+"k": "word",
+"o": {
+"passport": [
+"attitude",
+"eraser",
+"behavior"
+]
+}
+},
+{
+"key": "My little brother bought a cute |eraser| shaped like a cat.",
+"k": "word",
+"o": {
+"knife": [
+"success",
+"health",
+"science"
+]
+}
+},
+{
+"key": "Tony Stark (東尼史塔克) is a great |engineer|.",
+"k": "word",
+"o": {
+"player": [
+"knee",
+"soccer",
+"jeans"
+]
+}
+},
+{
+"key": "What |subject| do you like the most?",
+"k": "word",
+"o": {
+"project": [
+"flu",
+"chore",
+"air-conditioner"
+]
+}
+},
+{
+"key": "This table has a very |smooth| top.",
+"k": "word",
+"o": {
+"narrow": [
+"nervous",
+"grateful",
+"own"
+]
+}
+},
+{
+"key": "My family likes to |hike| in the forest on Sundays.",
+"k": "word",
+"o": {
+"pray": [
+"become",
+"win",
+"quarrel"
+]
+}
+},
+{
+"key": "|although| the soup was cold, he finished every drop.",
+"k": "word",
+"o": {
+"while": [
+"than",
+"whether"
+]
+}
+},
+{
+"key": "The host |introduced| the next singer, and everyone clapped.",
+"k": "word",
+"o": {
+"hugged": [
+"disappeared",
+"cried",
+"painted"
+]
+}
+},
+{
+"key": "The |flu| spreads fast in a crowded room.",
+"k": "word",
+"o": {
+"cough": [
+"grape",
+"noon",
+"clerk"
+]
+}
+},
+{
+"key": "This T-shirt is too |large| for me.",
+"k": "word",
+"o": {
+"cute": [
+"angry",
+"excellent",
+"confident"
+]
+}
+},
+{
+"key": "That is a |personal| question, and he may not answer.",
+"k": "word",
+"o": {
+"serious": [
+"salty",
+"sour",
+"available"
+]
+}
+},
+{
+"key": "Totoro (龍貓) is Satsuki and Mei's |neighbor|.",
+"k": "word",
+"o": {
+"boss": [
+"crosswalk",
+"chore",
+"screen"
+]
+}
+},
+{
+"key": "Every |relative| brought one dish to share.",
+"k": "word",
+"o": {
+"stranger": [
+"health",
+"scissors",
+"fireworks"
+]
+}
+},
+{
+"key": "My parents are |proud| of me.",
+"k": "word",
+"o": {
+"terrified": [
+"nervous",
+"confident",
+"huge"
+]
+}
+},
+{
+"key": "A |hard-working| team beat a more talented one.",
+"k": "word",
+"o": {
+"confident": [
+"possible",
+"loud",
+"late"
+]
+}
+},
+{
+"key": "She is the most |hard-working| student in the class.",
+"k": "word",
+"o": {
+"confident": [
+"total",
+"wrong",
+"glad"
+],
+"satisfied": [
+"solar",
+"entire",
+"spicy"
+]
+}
+},
+{
+"key": "Jack Skellington is very |thin| in The Nightmare Before Christmas (聖誕夜驚魂).",
+"k": "word",
+"o": {
+"stupid": [
+"sunny",
+"cloudy",
+"impossible"
+]
+}
+},
+{
+"key": "She shared her |snack| with the new student.",
+"k": "word",
+"o": {
+"textbook": [
+"midnight",
+"grape",
+"lion"
+]
+}
+},
+{
+"key": "My sister likes to |bake| in her free time.",
+"k": "word",
+"o": {
+"pray": [
+"include",
+"describe",
+"obey"
+]
+}
+},
+{
+"key": "She wrote a short |grateful| note to the nurse.",
+"k": "word",
+"o": {
+"bitter": [
+"rapid",
+"worth",
+"able"
+],
+"curious": [
+"absent",
+"popular",
+"same"
+]
+}
+},
+{
+"key": "There is no |parking| in front of the school gate.",
+"k": "word",
+"o": {
+"traffic": [
+"importance",
+"fault",
+"attitude"
+]
+}
+},
+{
+"key": "Please |inform| us if you can't come.",
+"k": "word",
+"o": {
+"ignore": [
+"blow",
+"sell",
+"delay"
+],
+"support": [
+"escape",
+"fail",
+"choose"
+]
+}
+},
+{
+"key": "A bowl of warm |rice| costs very little.",
+"k": "word",
+"o": {
+"soup": [
+"basketball",
+"rest",
+"exercise"
+]
+}
+},
+{
+"key": "As a(n) |result|, he missed the bus.",
+"k": "word",
+"o": {
+"adult": [
+"height",
+"volleyball",
+"tea"
+]
+}
+},
+{
+"key": "This |postcard| has a picture of the beach.",
+"k": "word",
+"o": {
+"mirror": [
+"truth",
+"spring",
+"budget"
+]
+}
+},
+{
+"key": "Snow had covered the whole |sidewalk| by morning.",
+"k": "word",
+"o": {
+"roof": [
+"partner",
+"talent",
+"guitar"
+],
+"station": [
+"spirit",
+"mango",
+"headline"
+]
+}
+},
+{
+"key": "I didn't sleep |enough| last night.",
+"k": "word",
+"o": {
+"through": [
+"likely",
+"rather",
+"favorite"
+]
+}
+},
+{
+"key": "There is an old |temple| in my town.",
+"k": "word",
+"o": {
+"couple": [
+"value",
+"size",
+"check-in"
+]
+}
+},
+{
+"key": "She wants to be a(n) |engineer|.",
+"k": "word",
+"o": {
+"actor": [
+"pressure",
+"attention",
+"homeroom"
+]
+}
+},
+{
+"key": "Can you |finish| Super Mario Bros. (超級瑪利歐兄弟) in one day?",
+"k": "word",
+"o": {
+"handle": [
+"breathe",
+"camp",
+"require"
+]
+}
+},
+{
+"key": "Optimus Prime (柯博文) can turn into a(n) |truck|.",
+"k": "word",
+"o": {
+"ship": [
+"knowledge",
+"fishing",
+"north"
+]
+}
+},
+{
+"key": "The shop sells |foreign| magazines and maps.",
+"k": "word",
+"o": {
+"independent": [
+"sick",
+"least",
+"worth"
+],
+"major": [
+"angry",
+"hard-working",
+"satisfied"
+]
+}
+},
+{
+"key": "The movie 2012 is about a big |disaster|.",
+"k": "word",
+"o": {
+"project": [
+"health",
+"medicine",
+"custom"
+]
+}
+},
+{
+"key": "Few families cook three meals a day |nowadays| .",
+"k": "word",
+"o": {
+"together": [
+"hardly",
+"quite",
+"especially"
+]
+}
+},
+{
+"key": "Santa (聖誕老人) lands on the |roof| with his reindeer.",
+"k": "word",
+"o": {
+"road": [
+"strawberry",
+"uniform",
+"progress"
+]
+}
+},
+{
+"key": "A |foreign| coin turned up in the change.",
+"k": "word",
+"o": {
+"strange": [
+"embarrassed",
+"awful",
+"honest"
+]
+}
+},
+{
+"key": "A good friendship always needs |trust| .",
+"k": "word",
+"o": {
+"courage": [
+"furniture",
+"pick",
+"carry"
+]
+}
+},
+{
+"key": "She drove |carefully| in the rain.",
+"k": "word",
+"o": {
+"alone": [
+"indeed",
+"either",
+"luckily"
+]
+}
+},
+{
+"key": "The lake is very |deep|. Don't swim there.",
+"k": "word",
+"o": {
+"narrow": [
+"successful",
+"right",
+"mad"
+]
+}
+},
+{
+"key": "The river was |dirty| , so nobody swam in it.",
+"k": "word",
+"o": {
+"narrow": [
+"satisfied",
+"able",
+"far"
+]
+}
+},
+{
+"key": "Don't be |sad|. I'll be back soon.",
+"k": "word",
+"o": {
+"shy": [
+"traditional",
+"famous",
+"responsible"
+]
+}
+},
+{
+"key": "Hermione (妙麗) can |spell| every hard word.",
+"k": "word",
+"o": {
+"guess": [
+"ride",
+"preview",
+"arrange"
+]
+}
+},
+{
+"key": "The |brave| firefighter saved the cat.",
+"k": "word",
+"o": {
+"last": [
+"cheap",
+"fair",
+"expensive"
+]
+}
+},
+{
+"key": "My |elder| sister is a nurse.",
+"k": "word",
+"o": {
+"half": [
+"available",
+"humorous",
+"rude"
+]
+}
+},
+{
+"key": "She leads the recycling |project| this term.",
+"k": "word",
+"o": {
+"department": [
+"distance",
+"plane",
+"host"
+]
+}
+},
+{
+"key": "Grandma gave me a red |envelope|.",
+"k": "word",
+"o": {
+"dress": [
+"honor",
+"neighbor",
+"past"
+]
+}
+},
+{
+"key": "Nothing but sea lies |beyond| that rocky point.",
+"k": "word",
+"o": {
+"below": [
+"during",
+"except",
+"despite"
+]
+}
+},
+{
+"key": "In Jurassic Park (侏儸紀公園), the dinosaurs were very |dangerous|.",
+"k": "word",
+"o": {
+"different": [
+"main",
+"dizzy",
+"enough"
+]
+}
+},
+{
+"key": "It's hard to |communicate| with him.",
+"k": "word",
+"o": {
+"complain": [
+"afford",
+"attract",
+"whisper"
+]
+}
+},
+{
+"key": "Climbing in the dark is a real |risk|.",
+"k": "word",
+"o": {
+"headache": [
+"lamp",
+"comment",
+"market"
+],
+"skill": [
+"meter",
+"plane",
+"bathroom"
+]
+}
+},
+{
+"key": "A narrow path leads around the small |mountain|.",
+"k": "word",
+"o": {
+"island": [
+"purpose",
+"trick",
+"resource"
+]
+}
+},
+{
+"key": "The old |air-conditioner| makes a loud noise all night.",
+"k": "word",
+"o": {
+"playground": [
+"advantage",
+"disaster",
+"opinion"
+],
+"refrigerator": [
+"knowledge",
+"weekend",
+"rice"
+]
+}
+},
+{
+"key": "They fixed the |air-conditioner| just before the hot season.",
+"k": "word",
+"o": {
+"refrigerator": [
+"dozen",
+"bicycle",
+"mail"
+]
+}
+},
+{
+"key": "We have |homeroom| at 7:30.",
+"k": "word",
+"o": {
+"homework": [
+"kilogram",
+"air-conditioner",
+"scientist"
+]
+}
+},
+{
+"key": "My |report card| is not good this time.",
+"k": "word",
+"o": {
+"mark": [
+"dozen",
+"thousand",
+"ruler"
+],
+"salary": [
+"village",
+"badminton",
+"island"
+]
+}
+},
+{
+"key": "The |hard-working| farmer gets up at five.",
+"k": "word",
+"o": {
+"young": [
+"used",
+"important",
+"terrible"
+]
+}
+},
+{
+"key": "Everyone wore |formal| clothes to the Yule Ball (聖誕舞會).",
+"k": "word",
+"o": {
+"different": [
+"able",
+"pleased",
+"thankful"
+]
+}
+},
+{
+"key": "Mulan (花木蘭) was a(n) |hard-working| soldier.",
+"k": "word",
+"o": {
+"human": [
+"delicious",
+"least",
+"sour"
+]
+}
+},
+{
+"key": "She practiced every morning. |therefore| , she won the contest.",
+"k": "word",
+"o": {
+"tonight": [
+"seldom",
+"either",
+"carefully"
+]
+}
+},
+{
+"key": "Olaf (雪寶) is a(n) |cheerful| snowman.",
+"k": "word",
+"o": {
+"wonderful": [
+"windy",
+"worth",
+"patient"
+]
+}
+},
+{
+"key": "She exercises every day to stay |slim|.",
+"k": "word",
+"o": {
+"warm": [
+"national",
+"humorous",
+"used"
+]
+}
+},
+{
+"key": "Doraemon (哆啦A夢) has a(n) |extra| pocket.",
+"k": "word",
+"o": {
+"cool": [
+"calm",
+"disappointed",
+"handsome"
+]
+}
+},
+{
+"key": "He carved a funny face into the |pumpkin|.",
+"k": "word",
+"o": {
+"mask": [
+"kilogram",
+"tennis",
+"stair"
+]
+}
+},
+{
+"key": "We |collected| shells on the beach last summer.",
+"k": "word",
+"o": {
+"put": [
+"guessed",
+"reminded",
+"pretended"
+]
+}
+},
+{
+"key": "My |eraser| is on the floor.",
+"k": "word",
+"o": {
+"drawer": [
+"opportunity",
+"tourist",
+"lecture"
+]
+}
+},
+{
+"key": "A free |lawyer| helped the family keep their home.",
+"k": "word",
+"o": {
+"citizen": [
+"pleasure",
+"basketball",
+"reason"
+]
+}
+},
+{
+"key": "There's an old |piano| in the school hall.",
+"k": "word",
+"o": {
+"mirror": [
+"vacation",
+"weight",
+"desert"
+]
+}
+},
+{
+"key": "I live on a(n) |noisy| street.",
+"k": "word",
+"o": {
+"friendly": [
+"bored",
+"cheerful",
+"scared"
+],
+"snowy": [
+"thirsty",
+"alive",
+"next"
+]
+}
+},
+{
+"key": "The village got the |internet| only last year.",
+"k": "word",
+"o": {
+"subway": [
+"centimeter",
+"weekday",
+"chess"
+]
+}
+},
+{
+"key": "We won a big |victory|.",
+"k": "word",
+"o": {
+"award": [
+"bridge",
+"app",
+"hero"
+]
+}
+},
+{
+"key": "The school gives one |award| to each class.",
+"k": "word",
+"o": {
+"receipt": [
+"nature",
+"shorts",
+"pressure"
+]
+}
+},
+{
+"key": "People |carry| their phones every day.",
+"k": "word",
+"o": {
+"drop": [
+"attract",
+"attend",
+"wait"
+]
+}
+},
+{
+"key": "The |science| room smells of vinegar.",
+"k": "word",
+"o": {
+"garbage": [
+"tooth",
+"businessman",
+"value"
+]
+}
+},
+{
+"key": "She hid the |report card| under her mattress.",
+"k": "word",
+"o": {
+"wallet": [
+"tennis",
+"dozen",
+"half"
+]
+}
+},
+{
+"key": "The school will |hold| a sports day.",
+"k": "word",
+"o": {
+"host": [
+"pay",
+"burn",
+"manage"
+]
+}
+},
+{
+"key": "He dropped one of his |chopsticks| under the table.",
+"k": "word",
+"o": {
+"sneakers": [
+"fault",
+"front",
+"assignment"
+]
+}
+},
+{
+"key": "She wrote about the |journey| in a small notebook.",
+"k": "word",
+"o": {
+"rumor": [
+"height",
+"seafood",
+"limit"
+]
+}
+},
+{
+"key": "From the |hill| you can see the whole bay.",
+"k": "word",
+"o": {
+"temple": [
+"behavior",
+"mystery",
+"trouble"
+]
+}
+},
+{
+"key": "|Imagine| having a dragon as a pet!",
+"k": "word",
+"o": {
+"Forget": [
+"iron",
+"guess",
+"feel"
+]
+}
+},
+{
+"key": "|Society| is changing quickly.",
+"k": "word",
+"o": {
+"Soccer": [
+"discount",
+"vehicle",
+"type"
+]
+}
+},
+{
+"key": "He became a |singer| after years of practice.",
+"k": "word",
+"o": {
+"farmer": [
+"cash",
+"nature",
+"video"
+]
+}
+},
+{
+"key": "Adam |saves| five thousand dollars every month.",
+"k": "word",
+"o": {
+"collects": [
+"belongs",
+"hopes",
+"exists"
+]
+}
+},
+{
+"key": "One |relative| travelled from the south for it.",
+"k": "word",
+"o": {
+"stranger": [
+"dumpling",
+"size",
+"fun"
+]
+}
+},
+{
+"key": "Please check the |size| on the label before you buy it.",
+"k": "word",
+"o": {
+"risk": [
+"stomach",
+"audience",
+"knee"
+]
+}
+},
+{
+"key": "The first |term| at Hogwarts starts on September 1.",
+"k": "word",
+"o": {
+"test": [
+"hobby",
+"taxi",
+"artist"
+]
+}
+},
+{
+"key": "Give me a(n) |example| of a fruit.",
+"k": "word",
+"o": {
+"taste": [
+"player",
+"uniform",
+"contest"
+]
+}
+},
+{
+"key": "Mr. McGregor (麥奎格先生) is a(n) |farmer| in Peter Rabbit (彼得兔).",
+"k": "word",
+"o": {
+"engineer": [
+"blackboard",
+"soccer",
+"christmas"
+]
+}
+},
+{
+"key": "Notre-Dame (巴黎聖母院) is a famous |church| in Paris.",
+"k": "word",
+"o": {
+"university": [
+"chore",
+"knowledge",
+"opinion"
+]
+}
+},
+{
+"key": "You need |patience| to teach kids.",
+"k": "word",
+"o": {
+"science": [
+"airport",
+"classmate",
+"taxi"
+]
+}
+},
+{
+"key": "Santa Claus (聖誕老人) is very |busy| on Christmas Eve.",
+"k": "word",
+"o": {
+"sweet": [
+"narrow",
+"hard-working",
+"independent"
+]
+}
+},
+{
+"key": "Reading can |develop| your imagination.",
+"k": "word",
+"o": {
+"explore": [
+"brush",
+"hang",
+"hurry"
+]
+}
+},
+{
+"key": "My sister wants to be a(n) |artist|.",
+"k": "word",
+"o": {
+"reporter": [
+"corner",
+"assignment",
+"news"
+]
+}
+},
+{
+"key": "Her uncle works at the small island |airport|.",
+"k": "word",
+"o": {
+"museum": [
+"photo",
+"safety",
+"interview"
+]
+}
+},
+{
+"key": "It's wrong to |cheat| in the Triwizard Tournament (三巫鬥法大賽).",
+"k": "word",
+"o": {
+"lie": [
+"attract",
+"admire",
+"spell"
+]
+}
+},
+{
+"key": "He hid the |candy| in his coat pocket.",
+"k": "word",
+"o": {
+"scissors": [
+"career",
+"volunteer",
+"classmate"
+]
+}
+},
+{
+"key": "Garfield (加菲貓) is a(n) |lazy| cat.",
+"k": "word",
+"o": {
+"brave": [
+"convenient",
+"exciting",
+"sore"
+],
+"stupid": [
+"clear",
+"ready",
+"own"
+]
+}
+},
+{
+"key": "|Pollution| is a big problem in the city.",
+"k": "word",
+"o": {
+"Fear": [
+"strawberry",
+"group",
+"homework"
+]
+}
+},
+{
+"key": "What's the |temperature| today?",
+"k": "word",
+"o": {
+"balance": [
+"badminton",
+"volunteer",
+"foreigner"
+]
+}
+},
+{
+"key": "This |suitcase| is too heavy to carry.",
+"k": "word",
+"o": {
+"knife": [
+"fishing",
+"classroom",
+"bookstore"
+]
+}
+},
+{
+"key": "He wore his |favorite| shirt to the interview.",
+"k": "word",
+"o": {
+"perfect": [
+"rapid",
+"responsible",
+"terrified"
+]
+}
+},
+{
+"key": "Even Godzilla (哥吉拉) needs a(n) |dentist|.",
+"k": "word",
+"o": {
+"scientist": [
+"kilogram",
+"noon",
+"discipline"
+]
+}
+},
+{
+"key": "There are trees |along| the road.",
+"k": "word",
+"o": {
+"across": [
+"despite",
+"toward",
+"about"
+]
+}
+},
+{
+"key": "She didn't buy the red one. She chose the blue one |instead| .",
+"k": "word",
+"o": {
+"anyway": [
+"neither",
+"besides",
+"tomorrow"
+]
+}
+},
+{
+"key": "|Preview| the new lesson at home.",
+"k": "word",
+"o": {
+"View": [
+"push",
+"jog",
+"waste"
+]
+}
+},
+{
+"key": "The |businessman| signed the papers without reading them.",
+"k": "word",
+"o": {
+"neighbor": [
+"mango",
+"message",
+"music"
+]
+}
+},
+{
+"key": "He bought a small |calendar| for his desk.",
+"k": "word",
+"o": {
+"dictionary": [
+"disease",
+"peace",
+"typhoon"
+]
+}
+},
+{
+"key": "She sliced the |tomato| and put it on the bread.",
+"k": "word",
+"o": {
+"butter": [
+"receipt",
+"lion",
+"host"
+]
+}
+},
+{
+"key": "The coach cares about |attitude| more than speed.",
+"k": "word",
+"o": {
+"height": [
+"vehicle",
+"fault",
+"sentence"
+]
+}
+},
+{
+"key": "Snorlax (卡比獸) likes to |sleep| all day.",
+"k": "word",
+"o": {
+"laugh": [
+"borrow",
+"bottle",
+"bedroom"
+]
+}
+},
+{
+"key": "We sat in a(n) |circle|.",
+"k": "word",
+"o": {
+"theater": [
+"skill",
+"energy",
+"police"
+]
+}
+},
+{
+"key": "Don't |shout|. The baby is sleeping.",
+"k": "word",
+"o": {
+"leave": [
+"describe",
+"arrange",
+"inform"
+]
+}
+},
+{
+"key": "We walked |past| the old temple on our way home.",
+"k": "word",
+"o": {
+"toward": [
+"during",
+"date",
+"honor"
+]
+}
+},
+{
+"key": "Owls look |wise|.",
+"k": "word",
+"o": {
+"excited": [
+"salty",
+"sunny",
+"necessary"
+]
+}
+},
+{
+"key": "My grandpa was a(n) |farmer|.",
+"k": "word",
+"o": {
+"lawyer": [
+"prize",
+"trouble",
+"sea"
+]
+}
+},
+{
+"key": "Woody (胡迪) was |upset| when Buzz came.",
+"k": "word",
+"o": {
+"glad": [
+"delicious",
+"modern",
+"likely"
+]
+}
+},
+{
+"key": "The island has very little |transportation|.",
+"k": "word",
+"o": {
+"communication": [
+"midnight",
+"sock",
+"failure"
+]
+}
+},
+{
+"key": "The |curious| cat climbed into the bag to look around.",
+"k": "word",
+"o": {
+"wet": [
+"necessary",
+"positive",
+"valuable"
+]
+}
+},
+{
+"key": "She's a(n) |responsible| student who always finishes her work.",
+"k": "word",
+"o": {
+"sharp": [
+"impossible",
+"few",
+"last"
+]
+}
+},
+{
+"key": "In Hotel Transylvania (尖叫旅社), Dracula runs a(n) |hotel|.",
+"k": "word",
+"o": {
+"business": [
+"traffic",
+"advertisement",
+"benefit"
+]
+}
+},
+{
+"key": "It was |wise| of you to bring an umbrella.",
+"k": "word",
+"o": {
+"polite": [
+"low",
+"nervous",
+"thirsty"
+]
+}
+},
+{
+"key": "She was |nervous| on her first day at school.",
+"k": "word",
+"o": {
+"late": [
+"solar",
+"main",
+"traditional"
+]
+}
+},
+{
+"key": "The Flash (閃電俠) is very |quick|.",
+"k": "word",
+"o": {
+"cool": [
+"sunny",
+"terrified",
+"sure"
+]
+}
+},
+{
+"key": "He is a(n) |careful| driver.",
+"k": "word",
+"o": {
+"awful": [
+"complex",
+"last",
+"enough"
+],
+"different": [
+"fresh",
+"extra",
+"selfish"
+]
+}
+},
+{
+"key": "She studies |business| at a university abroad.",
+"k": "word",
+"o": {
+"culture": [
+"importance",
+"method",
+"area"
+]
+}
+},
+{
+"key": "The long |holiday| ended far too quickly.",
+"k": "word",
+"o": {
+"tradition": [
+"guest",
+"talent",
+"badminton"
+]
+}
+},
+{
+"key": "It's raining, but let's go |anyway|.",
+"k": "word",
+"o": {
+"away": [
+"rather",
+"therefore",
+"either"
+]
+}
+},
+{
+"key": "He returned the |scissors| to the top drawer.",
+"k": "word",
+"o": {
+"chopsticks": [
+"mountain",
+"minute",
+"gas station"
+]
+}
+},
+{
+"key": "It's your |choice|.",
+"k": "word",
+"o": {
+"chance": [
+"desert",
+"earth",
+"heat"
+]
+}
+},
+{
+"key": "It's |rather| cold today.",
+"k": "word",
+"o": {
+"indeed": [
+"nowadays",
+"straight",
+"carefully"
+]
+}
+},
+{
+"key": "The Matrix (駭客任務) has a(n) |complex| story.",
+"k": "word",
+"o": {
+"complete": [
+"solar",
+"snowy",
+"available"
+]
+}
+},
+{
+"key": "It's |necessary| to bring a passport when you go abroad.",
+"k": "word",
+"o": {
+"natural": [
+"recent",
+"fat",
+"able"
+]
+}
+},
+{
+"key": "Genie (精靈) lived in a lamp, not a(n) |bottle|.",
+"k": "word",
+"o": {
+"bowl": [
+"thunder",
+"news",
+"invitation"
+]
+}
+},
+{
+"key": "He was |upset| about his grades.",
+"k": "word",
+"o": {
+"right": [
+"deep",
+"smooth",
+"early"
+]
+}
+},
+{
+"key": "My cat |ignores| me when I call her name.",
+"k": "word",
+"o": {
+"hugs": [
+"delivers",
+"allows",
+"sells"
+]
+}
+},
+{
+"key": "I'm reading a(n) |history| book.",
+"k": "word",
+"o": {
+"mystery": [
+"pork",
+"furniture",
+"quiz"
+]
+}
+},
+{
+"key": "The Little Mermaid (小美人魚) had a(n) |chance| to become human.",
+"k": "word",
+"o": {
+"choice": [
+"flu",
+"risk",
+"system"
+]
+}
+},
+{
+"key": "Can you |afford| that phone?",
+"k": "word",
+"o": {
+"win": [
+"stay",
+"mean",
+"invent"
+]
+}
+},
+{
+"key": "Too much |chocolate| is bad for dogs.",
+"k": "word",
+"o": {
+"seafood": [
+"symbol",
+"channel",
+"trick"
+]
+}
+},
+{
+"key": "We got to the |airport| two hours early.",
+"k": "word",
+"o": {
+"hotel": [
+"internet",
+"weekend",
+"challenge"
+]
+}
+},
+{
+"key": "The road to the |airport| was closed by snow.",
+"k": "word",
+"o": {
+"museum": [
+"snack",
+"soldier",
+"taxi"
+]
+}
+},
+{
+"key": "The |smart| answer is not always the right one.",
+"k": "word",
+"o": {
+"familiar": [
+"rainy",
+"every",
+"thankful"
+]
+}
+},
+{
+"key": "The |clever| bird used a stick to reach the food.",
+"k": "word",
+"o": {
+"curious": [
+"basic",
+"total",
+"valuable"
+]
+}
+},
+{
+"key": "Coco (可可夜總會) is a movie about |music| and family.",
+"k": "word",
+"o": {
+"magic": [
+"route",
+"whale",
+"lake"
+]
+}
+},
+{
+"key": "There is a cat on the |roof|.",
+"k": "word",
+"o": {
+"road": [
+"north",
+"product",
+"dream"
+]
+}
+},
+{
+"key": "The new |term| starts in September.",
+"k": "word",
+"o": {
+"test": [
+"fault",
+"reason",
+"glasses"
+]
+}
+},
+{
+"key": "I had |bread| and milk for breakfast.",
+"k": "word",
+"o": {
+"pork": [
+"shorts",
+"towel",
+"refrigerator"
+]
+}
+},
+{
+"key": "She was |glad| to hear the news.",
+"k": "word",
+"o": {
+"anxious": [
+"absent",
+"confident",
+"used"
+],
+"mad": [
+"direct",
+"strange",
+"warm"
+]
+}
+},
+{
+"key": "That long |advertisement| before the film annoyed everyone.",
+"k": "word",
+"o": {
+"conversation": [
+"juice",
+"tennis",
+"pollution"
+]
+}
+},
+{
+"key": "The |modern| building looks odd beside the temple.",
+"k": "word",
+"o": {
+"narrow": [
+"direct",
+"yummy",
+"few"
+]
+}
+},
+{
+"key": "I bought some |souvenirs| for my family.",
+"k": "word",
+"o": {
+"notebooks": [
+"typhoons",
+"headlines",
+"mistakes"
+]
+}
+},
+{
+"key": "She |laid| the baby gently on the bed.",
+"k": "word",
+"o": {
+"put": [
+"melted",
+"taught",
+"continued"
+]
+}
+},
+{
+"key": "They set one small |goal| for each week.",
+"k": "word",
+"o": {
+"limit": [
+"receipt",
+"victory",
+"partner"
+]
+}
+},
+{
+"key": "Her |opinion| changed after she visited the farm.",
+"k": "word",
+"o": {
+"interest": [
+"fishing",
+"decision",
+"mistake"
+]
+}
+},
+{
+"key": "|Maybe| he is at home now.",
+"k": "word",
+"o": {
+"Luckily": [
+"either",
+"exactly",
+"outside"
+]
+}
+},
+{
+"key": "What's the |weight| of this box?",
+"k": "word",
+"o": {
+"height": [
+"decision",
+"belt",
+"shelf"
+]
+}
+},
+{
+"key": "No |human| had ever walked on that quiet island.",
+"k": "word",
+"o": {
+"animal": [
+"conversation",
+"modern",
+"seat"
+]
+}
+},
+{
+"key": "She kept smiling |although| her knee hurt badly.",
+"k": "word",
+"o": {
+"while": [
+"than",
+"whether"
+]
+}
+},
+{
+"key": "Her |natural| voice carries across the whole hall.",
+"k": "word",
+"o": {
+"famous": [
+"late",
+"blind",
+"responsible"
+],
+"thin": [
+"enough",
+"patient",
+"sore"
+]
+}
+},
+{
+"key": "The Fellowship went on a long |trip| to destroy the ring.",
+"k": "word",
+"o": {
+"holiday": [
+"ability",
+"mind",
+"solution"
+]
+}
+},
+{
+"key": "A warm breakfast gives her |energy| for the morning.",
+"k": "word",
+"o": {
+"joy": [
+"environment",
+"plastic",
+"limit"
+]
+}
+},
+{
+"key": "The sun can |harm| your eyes.",
+"k": "word",
+"o": {
+"warm": [
+"swim",
+"cough",
+"place"
+]
+}
+},
+{
+"key": "The windows look |dirty| in the morning light.",
+"k": "word",
+"o": {
+"clean": [
+"necessary",
+"available",
+"basic"
+]
+}
+},
+{
+"key": "A row of old lamps stands |along| the narrow sidewalk.",
+"k": "word",
+"o": {
+"behind": [
+"until",
+"despite",
+"about"
+]
+}
+},
+{
+"key": "It |usually| snows in the mountains in winter.",
+"k": "word",
+"o": {
+"actually": [
+"either",
+"somewhere",
+"maybe"
+]
+}
+},
+{
+"key": "The girl took out some candy from her |pocket|.",
+"k": "word",
+"o": {
+"basket": [
+"journey",
+"surprise",
+"piano"
+]
+}
+},
+{
+"key": "OK, I'll take it for 100 dollars. It's a(n) |deal|.",
+"k": "word",
+"o": {
+"steal": [
+"thunder",
+"avoid",
+"tiger"
+]
+}
+},
+{
+"key": "Kids are more |active| than adults.",
+"k": "word",
+"o": {
+"creative": [
+"deep",
+"late",
+"early"
+]
+}
+},
+{
+"key": "Everything you need is |within| this box.",
+"k": "word",
+"o": {
+"below": [
+"along",
+"among",
+"beside"
+]
+}
+},
+{
+"key": "The whole team practiced |except| the injured goalkeeper.",
+"k": "word",
+"o": {
+"besides": [
+"toward",
+"along",
+"across"
+]
+}
+},
+{
+"key": "Sending a letter |abroad| costs more than you think.",
+"k": "word",
+"o": {
+"somewhere": [
+"else",
+"ever",
+"quite"
+]
+}
+},
+{
+"key": "He hopes to work |abroad| after he graduates.",
+"k": "word",
+"o": {
+"somewhere": [
+"therefore",
+"indeed",
+"otherwise"
+]
+}
+},
+{
+"key": "She was |anxious| about her exam results.",
+"k": "word",
+"o": {
+"serious": [
+"smooth",
+"complex",
+"dirty"
+]
+}
+},
+{
+"key": "She was |anxious| about her mom.",
+"k": "word",
+"o": {
+"curious": [
+"narrow",
+"formal",
+"likely"
+]
+}
+},
+{
+"key": "WALL-E (瓦力) felt |lonely| on Earth.",
+"k": "word",
+"o": {
+"special": [
+"direct",
+"glad",
+"rainy"
+]
+}
+},
+{
+"key": "I'm |tired| of eating fast food.",
+"k": "word",
+"o": {
+"bored": [
+"poor",
+"free",
+"shy"
+]
+}
+},
+{
+"key": "Bring a(n) |extra| shirt in case you get wet.",
+"k": "word",
+"o": {
+"thick": [
+"possible",
+"worried",
+"available"
+]
+}
+},
+{
+"key": "You should |exercise| at least three times a week.",
+"k": "word",
+"o": {
+"call": [
+"achieve",
+"greet",
+"moment"
+]
+}
+},
+{
+"key": "He is |probably| at home now.",
+"k": "word",
+"o": {
+"therefore": [
+"else",
+"downtown",
+"tomorrow"
+]
+}
+},
+{
+"key": "Have you made a(n) |decision|?",
+"k": "word",
+"o": {
+"design": [
+"semester",
+"noon",
+"farmer"
+]
+}
+},
+{
+"key": "A young |reporter| asked him three questions.",
+"k": "word",
+"o": {
+"volunteer": [
+"note",
+"circle",
+"question"
+]
+}
+},
+{
+"key": "Make a(n) |wish| before you blow out the candles.",
+"k": "word",
+"o": {
+"order": [
+"talent",
+"scientist",
+"butter"
+]
+}
+},
+{
+"key": "He sent one card on |valentine| Day.",
+"k": "word",
+"ans": "Valentine",
+"b": "'s Day."
+},
+{
+"key": "The bakery sells heart cakes before |valentine|.",
+"k": "word",
+"ans": "Valentine",
+"b": "'s Day."
+},
+{
+"key": "The shop sells candy from early |halloween|.",
+"k": "word",
+"ans": "Halloween",
+"a": "The shop starts selling candy a week before ",
+"z": "那家店從萬聖節前一個星期就開始賣糖果。"
+}
+]
