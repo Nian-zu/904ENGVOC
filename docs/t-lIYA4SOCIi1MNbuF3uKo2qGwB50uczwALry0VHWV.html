@@ -179,6 +179,15 @@ details.t-def ul{font-size:var(--t-small);color:var(--color-fg-muted);line-heigh
 .an-btn button{font-size:13px;padding:4px 10px;border-radius:8px;border:1px solid #ccc;background:#fff;cursor:pointer}
 .an-btn button.bad{border-color:#d33;color:#b00}
 </style>
+<style>
+.lr-t{width:100%;border-collapse:collapse;font-size:15px}.lr-t th{font-size:13px;color:#555;text-align:left;font-weight:600;padding:4px 8px}.lr-t td{padding:6px 8px;border-top:1px solid #0001}.lr-t td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.lr-b{display:inline-block;height:10px;border-radius:6px;background:#58ad7c;vertical-align:middle;margin-right:8px}.lr-t tr.low .lr-b{background:#e08a3c}.lr-t tr.low td.n b{color:#b0540f}
+</style>
+<section class="tk" id="lrSec" style="display:none">
+  <div class="tk-head"><h2>💡 答錯之後有沒有弄懂</h2><span class="mut" id="lrRange"></span></div>
+  <p class="tk-rule">一般測驗答錯，要先看對的句子、再用另一句選一次，才能做下一題。「看詳解」是答錯之後平均停幾秒（改版前大家平均 3.4 秒，等於沒看）；「弄懂」是再選一次的時候選對的比例。停最短的排前面，5 秒以下標成橘色。期間跟著下面的「統計期間」。</p>
+  <div id="lrBody"></div>
+</section>
 <section class="tk" id="wqSec">
   <div class="tk-head"><h2>📕 錯題本</h2><span class="mut" id="wqRange"></span></div>
   <p class="tk-rule">選一位學生，看他答錯過的題目、選了什麼、正確答案，以及之後有沒有訂正答對（還沒訂正的排前面，最多 150 題）。期間跟著下面的「統計期間」；選「全部」時顯示最近 30 天。</p>
@@ -872,6 +881,11 @@ function wqRows(items, onlyOpen){
   const AN_IC = {bot: '🦾', canary: '🔒', even: '⏲', blocked: '🚫', same: '🤖', burst: '⏱', fast: '⚡', quiz: '🔁', jump: '📈', random: '🎲'};
   const AN_TX = {bot: '有非真人的點選（可能用程式作答）', canary: '盲測題答不出來（可能讀網頁答案）', even: '每題作答秒數太平均', blocked: '假交卷被擋下', same: '重複送出同一份結果', burst: '短時間大量交卷', fast: '作答速度異常快', quiz: '每日小考一直重開', jump: '答對率突然暴增', random: '疑似亂猜'};
   const aesc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  function drawLearn(L, f, t){   // 伺服器還是舊版、或還沒有資料的時候整塊不顯示
+    const sec = document.getElementById('lrSec'); L = (L || []).filter(x => x.again > 0).sort((a, b) => a.sec - b.sec); sec.style.display = L.length ? '' : 'none'; if (!L.length) return;
+    document.getElementById('lrRange').textContent = f.slice(5).replace('-', '/') + ' ～ ' + t.slice(5).replace('-', '/'); const mx = Math.max(10, ...L.map(x => x.sec));
+    document.getElementById('lrBody').innerHTML = `<table class="lr-t"><thead><tr><th>學生</th><th>看詳解</th><th>弄懂</th><th>份數</th></tr></thead><tbody>${L.map(x => `<tr class="${x.sec < 5 ? 'low' : ''}"><td>${aesc(x.cls)} ${x.seat % 100} 號 ${aesc(x.name)}</td><td class="n"><span class="lr-b" style="width:${Math.max(3, x.sec / mx * 90)}px"></span><b>${x.sec}</b> 秒</td><td class="n">${Math.round(x.got / x.again * 100)}%（${x.got} / ${x.again} 題）</td><td class="n">${x.n}</td></tr>`).join('')}</tbody></table>`;
+  }
   async function loadAnom(){
     const box = document.getElementById('anomBody');
     let f = T904.FROM, t = T904.TO;
@@ -880,6 +894,7 @@ function wqRows(items, onlyOpen){
     try {
       const j = await fetch(SHEET_URL + '?action=anomaly&key=' + encodeURIComponent(k.value || '') + '&from=' + f + '&to=' + t).then(r => r.json());
       if (!j.ok) { box.textContent = j.error ? '⚠ ' + j.error : '需要更新成績程式後才能使用。'; return; }
+      drawLearn(j.learn, f, t);
       if (!j.items.length) { box.innerHTML = '✅ 這段期間沒有發現可疑作答。'; return; }
       box.classList.remove('mut');
       box.innerHTML = j.items.map(x => `<div class="an-row" data-k="${aesc(x.k)}"><div class="an-ic">${AN_IC[x.type] || '⚠️'}</div><div class="an-main"><b>${aesc(x.cls)} ${x.seat % 100} 號 ${aesc(x.name)}</b>・${x.d.slice(5).replace('-', '/')}・${AN_TX[x.type] || x.type}<div class="an-ev">${aesc(x.ev)}</div></div><div class="an-btn">${x.range && /^(same|burst|fast|bot|even)$/.test(x.type) ? '<button class="bad" data-act="invalid">標成無效</button>' : ''}<button data-act="ok">沒問題</button></div></div>`).join('');

@@ -5371,14 +5371,16 @@ function anomalies_(from, to) {
     add('blocked', +p[0], p[1], '交卷被系統擋下 ' + o.n + ' 次：' + Object.keys(o.why).map(function (w) { return w.replace(/[，。].*$/, '') + ' ×' + o.why[w]; }).join('、'));
   });
   // 作答行為：非真人點擊、每題秒數太平均、盲測題（讀網頁答案作弊的程式答不出來）
+  const learn = {};
   const hsh = ss_().getSheetByName('作答行為');
   if (hsh && hsh.getLastRow() > 1) {
     const bot = {}, even = {}, cnS = {};
-    hsh.getRange(2, 1, hsh.getLastRow() - 1, 11).getValues().forEach(function (r) {
+    hsh.getRange(2, 1, hsh.getLastRow() - 1, 14).getValues().forEach(function (r) {
       if (!(r[0] instanceof Date)) return;
       const seat = parseInt(r[1], 10), d = Utilities.formatDate(r[0], tz, 'yyyy-MM-dd');
       if (!stu(seat) || d < from || d > to || invMatch_(seat, r[2], d)) return;
       const n = Number(r[3]) || 0, ok = Number(r[4]) || 0, ut = Number(r[6]) || 0, mean = Number(r[7]), cv = Number(r[8]);
+      if (r[13] !== '' && Number(r[11]) > 0) { const o = learn[seat] = learn[seat] || [0, 0, 0, 0]; o[0]++; o[1] += Number(r[11]); o[2] += Number(r[12]) || 0; o[3] += Number(r[13]) || 0; }   // 答錯之後有沒有弄懂（第 41 節）
       if (ut > 0) { const o = bot[seat + '|' + d] = bot[seat + '|' + d] || { ut: 0, ev: 0, k: 0, range: String(r[2]) }; o.ut += ut; o.ev += Number(r[5]) || 0; o.k++; }
       if (n >= 10 && r[8] !== '' && cv < 0.2 && mean > 0 && mean < 5 && ok / n >= 0.9) { const o = even[seat + '|' + d] = even[seat + '|' + d] || { k: 0, mean: mean, cv: cv, range: String(r[2]) }; o.k++; }
       if (r[9] !== '' && r[9] != null) { const o = cnS[seat] = cnS[seat] || { n: 0, ok: 0, a: 0, r: 0, d: d }; o.n++; o.ok += Number(r[10]) || 0; o.a += n; o.r += ok; if (d > o.d) o.d = d; }
@@ -5395,7 +5397,8 @@ function anomalies_(from, to) {
   if (dn > 0) dsh.getRange(2, 1, dn, 2).getValues().forEach(function (r) { done[String(r[0])] = String(r[1]); });
   const order = { bot: 0, canary: 1, blocked: 2, same: 3, even: 4, burst: 5, fast: 6, quiz: 7, jump: 8, random: 9 };
   const list = items.filter(function (x) { return !done[x.k]; }).sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : order[a.type] - order[b.type]; });
-  return { ok: true, from: from, to: to, items: list };
+  // learn：每個人幾份、答錯後再選一次幾題、弄懂幾題、看詳解平均幾秒
+  return { ok: true, from: from, to: to, items: list, learn: Object.keys(learn).map(function (k) { const o = learn[k]; return { seat: +k, cls: classOf_(+k) || '', name: ro[+k] || '', n: o[0], again: o[1], got: o[2], sec: Math.round(o[3] / o[0] * 10) / 10 }; }) };
 }
 function anomalyAct_(k, act) {
   k = String(k || ''); const p = k.split('|');
