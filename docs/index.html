@@ -723,6 +723,8 @@ body.tabs #loginBox{display:none}
 .tfmk{border:1px dashed #a0672a;border-radius:14px;padding:9px 12px;margin:8px 0}.tfrow{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;margin-top:7px}.tfrow small{display:block;color:var(--muted)}.tfrow.mine{outline:2px solid #a0672a;outline-offset:3px;border-radius:10px}.tfrow .sure{background:#c2412d;color:#fff}
 #rBx{border:2px solid #2f8a72;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.6}.bxup{display:flex;flex-wrap:wrap;gap:6px;margin:5px 0}.bxup span{border:1px solid var(--line);border-radius:99px;padding:3px 11px;background:var(--card);white-space:nowrap}
 .bxcard{border-color:#2f8a72}.bxbtn{background:#2f7a66}.bxbtn:hover{background:#235f4f}.bxs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:end;text-align:center;margin:8px 0;line-height:1.3;font-size:1.25rem}.bxs span{display:grid;justify-items:center;gap:2px}.bxs b{font-size:1rem}.bxs i{display:block;width:70%;max-width:46px;background:#7cc4ae;border-radius:6px 6px 0 0}.bxs small{font-size:.74rem;color:var(--muted)}
+.jmcard{border-color:#5b7fc4}.jmg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:8px 0}@media (max-width:420px){.jmg{gap:4px}.jmg button{padding:7px 4px!important}}.jmg button{font:inherit;color:var(--ink);cursor:pointer;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:7px 8px;display:grid;gap:4px;text-align:center;line-height:1.25;min-height:62px}.jmg small{font-size:.78rem;color:var(--muted)}.jmg .full{border:2px solid #2f7a66}.jmg .full small{color:#2f7a66;font-weight:700}.jmb{position:relative;display:block;height:9px;border-radius:9px;background:var(--line);overflow:hidden}.jmb i{position:absolute;inset:0 auto 0 0;background:#a9c4ec}.jmb .d{background:#3f69b8}.jmbtn{background:#3f69b8}.jmbtn:hover{background:#32549a}
+.jmw{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:6px}.jmw>div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:9px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:6px 10px;line-height:1.35}.jmw i{font-style:normal;font-size:1.25rem}.jmw small{display:block;color:var(--muted)}.jmw .no{border-color:#e0b04a;background:var(--paper)}
 #rCs{border:2px solid #b8862b;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.6}#rTf{border:2px solid #3f4f8f;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.7}#rTf .big{font-size:1.2rem;font-weight:800}
 .trmany{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:330px;margin:0 auto}
 /* ===== 一起玩：單字接龍、擂台 ===== */
@@ -947,6 +949,7 @@ body.tabs #loginBox{display:none}
   </div>
   <div class="tp" data-tab="free">
   <div class="chcard bxcard hidden" id="bxCard"></div>
+  <div class="chcard jmcard hidden" id="jmCard"></div>
   <div class="chcard excard hidden" id="exCard"></div>
   <div class="field">
     <div class="label">教材</div>
@@ -1089,6 +1092,12 @@ body.tabs #loginBox{display:none}
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem">🔗</div><div><b>單字接龍</b><div class="hint" id="cnSub"></div></div><button type="button" class="avx" id="cnClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
     <div class="gfbody" id="cnBody"></div>
+  </div>
+</div>
+<div class="avmodal hidden" id="jmModal" role="dialog" aria-modal="true" aria-label="段考地圖">
+  <div class="avbox bsbox">
+    <div class="avtop"><div style="font-size:2rem">🗺️</div><div><b id="jmTitle"></b><div class="hint" id="jmSub"></div></div><button type="button" class="avx" id="jmClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="gfbody" id="jmBody"></div>
   </div>
 </div>
 <div class="avmodal hidden" id="yearModal" role="dialog" aria-modal="true" aria-label="年度回顧"><div class="yr" id="yrBody"></div></div>
@@ -2722,7 +2731,7 @@ const EX = {seat: '', seen: null, at: 0, land: null, ok: false};
 const exUnpack = t => { const s = new Set(); let p = 0; if (t) t.split(',').forEach(x => { p += parseInt(x, 36); s.add(p); }); return s; };
 const exPack = s => { let p = 0; return [...s].sort((a, b) => a - b).map(x => { const d = x - p; p = x; return d.toString(36); }).join(','); };
 function exSave(){ try { localStorage.setItem('seen1', JSON.stringify({seat: EX.seat, at: EX.at, t: exPack(EX.seen)})); } catch (e) {} }
-function exHide(){ BX.seat = ''; BX.m = null; $('bxCard').classList.add('hidden'); EX.seat = ''; EX.seen = null; EX.at = 0; EX.ok = false; $('exCard').classList.add('hidden'); }
+function exHide(){ BX.seat = ''; BX.m = null; ['bxCard', 'jmCard', 'jmModal'].forEach(id => $(id).classList.add('hidden')); EX.seat = ''; EX.seen = null; EX.at = 0; EX.ok = false; $('exCard').classList.add('hidden'); }
 async function exFetch(){
   const seat = $('seat').value, ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
   const to = ac ? setTimeout(() => ac.abort(), 60000) : 0;   // 第一次有人用要整張建索引，會比較久
@@ -2836,7 +2845,7 @@ function bxDraw(){
   el.innerHTML = `<h3>📦 回憶盒 <small>快忘記的時候再碰一次，才會真的記住</small></h3><div>你碰過 <b>${n}</b> 個字${c[5] ? `，其中 <b>${c[5]}</b> 個記牢了 💎` : ''}。隔一段時間還答對，就升一級；答錯就從頭開始。</div>
     <div class="bxs" role="img" aria-label="${BXN.map((x, i) => x + ' ' + c[i] + ' 個').join('、')}">${[1, 2, 3, 4, 5].map(i => `<span><b>${c[i]}</b><i style="height:${Math.round(6 + c[i] / mx * 46)}px"></i>${BXI[i]}<small>${BXN[i]}</small></span>`).join('')}</div>
     <div class="survbox"><button type="button" class="survbtn bxbtn" id="bxBtn">📦 ${done ? '再來 10 個' : '今天的 10 個字'}</button><small>用你沒看過的句子考。快忘記的字想起來，一個字多 1 枚 🪙。</small></div><div class="hint" id="bxMsg" role="status"></div>`;
-  el.classList.remove('hidden'); $('bxBtn').onclick = startBox;
+  el.classList.remove('hidden'); $('bxBtn').onclick = startBox; drawJm();
 }
 async function startBox(){
   const msg = t => { if ($('bxMsg')) $('bxMsg').textContent = t; if (t && document.body.classList.contains('tabs') && TAB !== 'free') toast({type: 'warn', given: '📦 回憶盒', cls: '老師', text: '：' + t}); };
@@ -2854,11 +2863,47 @@ function bxDone(s){   // 每一份考卷都會更新等級；從回憶盒開始�
   const r = $('rBx'); r.classList.add('hidden'); if (!BX.m || BX.seat !== $('seat').value || s.bs || s.duel || s.arena || !s.log.length) return;
   const by = new Map(), d = bxToday(); s.items.forEach(st => { if (isCn(st)) return; const o = typeof st === 'object', q = o ? clozeOf(st).blanks[st.b] : DATA.bank[st]; if (q && (o || (q.w && q.k !== 'cap'))) by.set(o ? q.id : qidOf(st), [o ? q.o[q.c] : q.w, q.c]); });
   const up = new Map(); s.log.forEach(a => { const q = by.get(a[0]); if (!q) return; const x = BX.m.get(q[0]), y = bxStep(x, a[1] === q[1], d); if (!up.has(q[0])) up.set(q[0], [x ? x[0] : 0]); up.get(q[0])[1] = y[0]; BX.m.delete(q[0]); BX.m.set(q[0], y); });
-  if (s.box) {
-    BX.day = d; const L = [...up], U = L.filter(([w, x]) => x[1] > x[0]), F = L.filter(([w, x]) => x[1] < x[0] || !x[1]), gem = U.filter(([w, x]) => x[1] === 5);
+  if (s.box || s.jm) {
+    if (s.box) BX.day = d; const L = [...up], U = L.filter(([w, x]) => x[1] > x[0]), F = L.filter(([w, x]) => x[1] < x[0] || !x[1]), gem = U.filter(([w, x]) => x[1] === 5);
     r.innerHTML = `📦 <b>${U.length ? `${U.length} 個字升級了${gem.length ? `，其中 ${gem.length} 個記牢了！` : '！'}` : '這幾個字還要再碰幾次'}</b><div class="bxup">${U.map(([w, x]) => `<span><b lang="en">${esc(w)}</b> ${BXI[x[0]]}→${BXI[x[1]]}</span>`).join('')}</div>${F.length ? `<small>忘記的 ${F.length} 個字，明天會再出現：<span lang="en">${F.map(([w]) => esc(w)).join(', ')}</span></small>` : ''}`; r.classList.remove('hidden');
   }
   bxSave(); setTimeout(bxDraw, 0);
+}
+
+// ===== 🗺️ 段考地圖：段考範圍每個單元的字，哪些還不熟（12/29）=====
+// 等級直接用回憶盒的（BX.m），單字表在 land.json 的 jw。換段考範圍只要改 JT_EXAM。
+// 淺色＝答對過，深色＝隔幾天還會（第 2 級以上）。只給自己看，不要做成全班比較。
+const jmU = () => Array.from({length: JT_EXAM[1] - JT_EXAM[0] + 1}, (_, i) => JT_EXAM[0] + i);
+const jmLv = w => { const x = BX.m && BX.m.get(w); return x ? x[0] : -1; };
+const jmOf = u => { const W = (EX.land.jw || {})[u] || []; return {t: W.length, a: W.filter(w => jmLv(w) >= 1).length, b: W.filter(w => jmLv(w) >= 2).length}; };
+const jmAll = () => jmU().map(jmOf).reduce((s, x) => ({t: s.t + x.t, a: s.a + x.a, b: s.b + x.b}), {t: 0, a: 0, b: 0});
+async function drawJm(){
+  const el = $('jmCard'); if (!BX.m || BX.seat !== $('seat').value) { el.classList.add('hidden'); return; }
+  try { await exLand(); } catch (e) { return; } if (!EX.land.jw || !BX.m) { el.classList.add('hidden'); return; }
+  const A = jmAll(), pc = x => Math.round(x / Math.max(1, A.t) * 100);
+  el.innerHTML = `<h3>🗺️ 段考地圖 <small>U${JT_EXAM[0]}–U${JT_EXAM[1]}</small></h3><div><b>${A.t}</b> 個字，答對過 <b>${pc(A.a)}%</b>，隔幾天還記得 <b>${pc(A.b)}%</b>。點一個單元看哪些字還不熟。</div>
+    <div class="jmg">${jmU().map(u => { const x = jmOf(u); return `<button type="button" data-jm="${u}" class="${x.b === x.t ? 'full' : ''}" aria-label="第 ${u} 單元，${x.t} 個字，答對過 ${x.a} 個，記得 ${x.b} 個"><b>U${u}</b><span class="jmb"><i style="width:${x.a / x.t * 100}%"></i><i class="d" style="width:${x.b / x.t * 100}%"></i></span><small>${x.b === x.t ? '✓ 完成' : `${x.a} / ${x.t}`}</small></button>`; }).join('')}</div>
+    <div class="survbox"><button type="button" class="survbtn jmbtn" id="jmGo">先練不熟的 20 題</button><small>整個段考範圍，沒碰過的、上次答錯的先出。</small></div><div class="hint" id="jmMsg" role="status"></div>`;
+  el.classList.remove('hidden'); el.querySelectorAll('[data-jm]').forEach(b => b.onclick = () => openJm(+b.dataset.jm)); $('jmGo').onclick = () => startJm(0);
+}
+async function openJm(u){
+  const x = jmOf(u); $('jmTitle').textContent = `U${u}`; $('jmSub').textContent = `${x.t} 個字，答對過 ${x.a} 個`; $('jmBody').innerHTML = '<div class="hint">讀取中…</div>'; $('jmModal').classList.remove('hidden');
+  if (!DATA || !DATA.bank || !DATA.bank.length) { $('jmBody').innerHTML = '<div class="hint">題庫還在載入，等一下再開</div>'; return; }
+  try { await loadJt(); } catch (e) {} if (!JT || $('jmModal').classList.contains('hidden')) return;
+  const zh = {}; JT.idx.forEach(qi => { const q = DATA.bank[qi]; if (q.u === u && q.zh && !zh[q.w]) zh[q.w] = (q.p ? q.p + ' ' : '') + q.zh; });
+  $('jmTitle').textContent = `U${u} ${JT.units[u] || ''}`; const W = EX.land.jw[u].slice().sort((a, b) => jmLv(a) - jmLv(b));
+  $('jmBody').innerHTML = `<button type="button" class="primary" id="jmUGo" style="min-height:46px">練這個單元（不熟的先出）</button><div class="jmw">${W.map(w => { const l = jmLv(w); return `<div class="${l < 1 ? 'no' : ''}"><i title="${l < 0 ? '還沒碰過' : BXN[l]}">${l < 0 ? '⬜' : BXI[l]}</i><span><b lang="en">${esc(w)}</b><small>${esc(zh[w] || '')}</small></span>${TTS.ok ? `<button type="button" class="minibtn" data-jsay="${esc(w)}" aria-label="唸 ${esc(w)}">🔊</button>` : ''}</div>`; }).join('')}</div><div class="hint">⬜ 還沒碰過　${BXI.map((x, i) => x + ' ' + BXN[i]).join('　')}</div>`;
+  $('jmUGo').onclick = () => { $('jmModal').classList.add('hidden'); startJm(u); }; $('jmBody').querySelectorAll('[data-jsay]').forEach(b => b.onclick = () => TTS.say(b.dataset.jsay)); $('jmBody').scrollTop = 0;
+}
+$('jmClose').onclick = () => $('jmModal').classList.add('hidden');
+async function startJm(u){   // u：第幾單元；0＝整個段考範圍
+  const say = t => { if ($('jmMsg')) $('jmMsg').textContent = t; }; if (!PIN_OK || !BX.m) return; if (!DATA || !DATA.bank || !DATA.bank.length) { say('題庫還在載入，等一下再按'); return; }
+  say('正在找題目…'); try { await loadJt(); } catch (e) {} if (!JT) { say('題庫載入失敗，請重新整理頁面再試。'); return; }
+  const U = u ? [u] : jmU(), d = bxToday(), rank = w => { const x = BX.m.get(w); return !x ? 0 : !x[0] ? 1 : bxDue(x, d) ? 2 + x[0] : 9 + x[0]; };   // 沒碰過 → 上次答錯 → 該複習的 → 其他
+  const W = shuffle([...new Set(U.flatMap(k => EX.land.jw[k]))]).sort((a, b) => rank(a) - rank(b)), by = {}; JT.idx.forEach(qi => { const q = DATA.bank[qi]; if (U.includes(q.u) && q.j !== 'g') (by[q.w] = by[q.w] || []).push(qi); });
+  const n = u ? Math.min(15, W.length) : 20, items = W.filter(w => by[w]).slice(0, n).map(w => { const L = shuffle(by[w]), f = jmLv(w) < 1 ? L.filter(qi => DATA.bank[qi].j !== 's') : L.filter(qi => DATA.bank[qi].j === 's'), P = f.length ? f : L; return P.find(qi => !(EX.seen && EX.seen.has(qidOf(qi)))) ?? P[0]; });   // 還不熟的先考中英對照，熟的考句子
+  say(''); if (!items.length) return; pendingQuiz = null; pendingMakeup = null; session_days = new Set();
+  start(shuffle(items)); session.jm = u || 0.5; session.kind = 'jt'; session.rangeText = u ? `段考地圖｜U${u} 不熟的先練` : `段考地圖｜U${JT_EXAM[0]}–U${JT_EXAM[1]} 不熟的先練`;
 }
 
 // 今日任務：老師在試算表「每日任務」設定；範圍、題數要完全照任務才算數
@@ -3184,7 +3229,7 @@ function doQuit(){
 function back(){ $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); }
 $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
-$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.box) { back(); startBox(); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
+$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.jm) { const u = session.jm; back(); startJm(u >= 1 ? u : 0); return; } if (session.box) { back(); startBox(); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
 document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   if (session && session.bs && session.bs.spKey && !session.answered) { if (/^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); session.bs.spKey(e.key.toLowerCase()); } return; }
@@ -4404,6 +4449,7 @@ function drawAgenda(){
   if (B && P.fed) { const h = B.need ? `${B.ate || 0} / ${B.need} 人餵過` : B.name; add('🍖', '餵聖獸', P.fed.today ? `今天餵了 ${P.fed.today} 枚` : h, () => goCard('bstCard'), P.fed.today > 0); }
   if (MNO()) add('🎲', '每日一關', g ? g.name || (MNG[g.id] || {}).name || '一兩分鐘' : '今天過關了', () => g ? openMini(g.id) : goCard('mnCard'), !g);
   if (O) { const C = O.chain, me = C.L[C.L.length - 1][1] === +s; add('🔗', '單字接龍', me ? '等別人接你的字' : `接 ${C.need.l || '任何'} 開頭的字`, openChain, C.my.d > 0 || me); const l = arTodo(O.arena).length; if (O.arena.L.length) add('🏟️', '擂台', l ? `${l} 座還沒過關` : '都打過了', () => openArena(), !l); }
+  if (CH.box && BX.m && BX.seat === s && EX.land && EX.land.jw) { const J = jmAll(); if (J.t) add('🗺️', '段考地圖', `答對過 ${Math.round(J.a / J.t * 100)}%`, () => goCard('jmCard'), J.b === J.t); }
   if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
   if (KS()) { const K = KS(), n = K.mine.length + K.eye.length; add('🔍', '本週案件', K.who >= 0 ? '你破案了' : K.now ? '今天指認過了，明天再來' : K.mine.length >= K.rule.need ? `${n} 條線索，可以指認` : `${n} 條線索，練習就會再拿到`, openCase, K.who >= 0 || K.now); }
   if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(t.i, '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
