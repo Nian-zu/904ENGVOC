@@ -397,6 +397,11 @@ else: warns.append('沒有 node，這次沒有檢查造型的圖（tools/check_a
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from split_bank import stamp as _stamp
 if 'src="avatar.js?v=%s"' % _stamp() not in _web: errs.append('avatar.js 或 avatar-items.json 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
+# 網頁送的 type，伺服器都要認得，而且只能有一個地方處理。12/29 把「探險」的 seen 改名改錯，新裝置的探險卡片整個消失，沒有任何錯誤訊息
+_want = set(_re.findall(r"[{(]\s*type: '([a-z]+)'", _web)) - {'warn'}
+_have = _re.findall(r"body\.type === '([a-z]+)'", _gs)
+for _t in sorted(_want - set(_have)): errs.append("網頁會送 type: '%s'，Code.gs 沒有處理" % _t)
+for _t in sorted({x for x in _have if _have.count(x) > 1}): errs.append("Code.gs 有兩個地方處理 type '%s'，後面那個永遠不會執行" % _t)
 # 單字接龍的字表：網頁和 Apps Script 都讀這一份
 from chain_words import words as _chain
 _ch = json.load(open(os.path.join(ROOT, 'docs', 'chain.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'docs', 'chain.json')) else {}

@@ -73,7 +73,7 @@ function doPost(e) {
     if (body.type === 'mini') return out_(mini_(seat, body));       // 每日一關
     if (body.type === 'team') return out_(team_(seat, body));       // 三人團
     if (body.type === 'news') return out_(news_(seat, !!body.check));
-    if (body.type === 'saw') return out_({ ok: true, seen: seenPack_(Object.keys(seenFor_(seat))) });   // 未踏地探險：這個人做過哪些題
+    if (body.type === 'seen') return out_({ ok: true, seen: seenPack_(Object.keys(seenFor_(seat))) });   // 未踏地探險：這個人做過哪些題
     if (body.type === 'report') return out_(report_(seat, body));
     if (body.type === 'pledge') return out_(pledge_(seat, body));   // 押自己
     if (body.type === 'rest') return out_(rest_(seat, body));       // 休息券、救回連續天數
