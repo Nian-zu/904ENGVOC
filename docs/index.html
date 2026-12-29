@@ -936,13 +936,15 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 @media (max-width:420px){.lnvs{gap:5px}.lnvs>div{padding:7px 9px}.lnvs b{font-size:1.05rem}.lnq{font-size:1.18rem}.lnck{padding:13px 12px}}
 @media (prefers-reduced-motion:no-preference){.lnck{animation:lnflip .42s cubic-bezier(.2,.9,.3,1.1)}@keyframes lnflip{from{transform:perspective(900px) rotateX(-68deg);opacity:0;transform-origin:50% 0}}.lnm .y{animation:okpop .45s cubic-bezier(.34,1.56,.64,1)}.lnr .lnb.big{animation:lnglow 2.4s ease-in-out infinite}@keyframes lnglow{50%{box-shadow:0 0 0 9px rgba(255,212,77,.16)}}}
 /* 故事卡片 */
+.feedback.haspic{position:relative}.feedback.haspic>b:first-of-type{padding-right:88px}.feedback>.wpic{position:absolute;right:12px;top:10px;font-size:2.3rem;line-height:1;letter-spacing:-.12em;padding-right:.12em}.lnvs .wpic{position:absolute;right:9px;top:7px;font-size:1.35rem;line-height:1;letter-spacing:-.1em}.lnvs .no .wpic{opacity:.75}.mnpair button.pc.up,.mnpair button.pc.ok{font-size:1.9rem;letter-spacing:-.08em}
+@media (prefers-reduced-motion:no-preference){.feedback>.wpic{animation:okpop .45s cubic-bezier(.34,1.56,.64,1)}}
 /* 圖示：.ico 是 avatar.js 的 AV.ico */
 .ico{display:inline-block;vertical-align:-.28em;flex:none}h2>.ico,.tb-text>b>.ico,.plrow b>.ico,.twpick>b>.ico{margin-right:6px}i>.ico{display:block;margin:auto}
 /* 今天那一頁最上面的校園 */
 #topBan{position:relative;height:184px;border-radius:20px;overflow:hidden;margin:0 0 14px;background:#9ad6f7;box-shadow:0 2px 12px rgba(20,40,60,.16);isolation:isolate}#topBan .campus{position:absolute;inset:0;width:100%;height:100%}
 .tbme{position:absolute;left:4%;bottom:2px;border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:flex-end;z-index:1}.tbme .petpic{margin:0 0 2px -26px}.tbme svg{display:block}#topBan.n .tbme svg{filter:brightness(.9)}.tbme:focus-visible,.tbtree:focus-visible,.tbsay:focus-visible{outline:3px solid var(--chalk);outline-offset:2px;border-radius:14px}
 .tbsay{position:absolute;left:12px;top:12px;max-width:min(66%,340px);border:0;font:inherit;text-align:left;cursor:pointer;background:rgba(255,255,255,.95);color:#22302b;border-radius:16px 16px 16px 5px;padding:8px 14px;box-shadow:0 3px 10px rgba(0,0,0,.16);z-index:2;line-height:1.35}.tbsay b{display:block;font-family:var(--font-en);font-size:1.08rem}.tbsay small{color:#5a6a63;font-size:.82rem}
-.tbtree{position:absolute;border:0;background:none;padding:0;cursor:pointer;z-index:1}.tbtree i{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);white-space:nowrap;font-style:normal;font-size:.82rem;background:#22302b;color:#fff;border-radius:99px;padding:3px 11px}
+.tbtree{position:absolute;border:0;background:none;padding:0;cursor:pointer;z-index:2}
 .tbch{position:absolute;right:10px;bottom:10px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;z-index:2}.tbch span{background:rgba(20,30,44,.74);color:#fff;border-radius:99px;padding:3px 11px;font-size:.88rem;font-weight:700;font-variant-numeric:tabular-nums;display:inline-flex;gap:5px;align-items:center}
 @media (min-width:760px){#topBan{height:212px}.tbme{left:9%}.tbsay{left:22px;top:18px}}
 @media (prefers-reduced-motion:no-preference){.cpcl{animation:cpcl 46s ease-in-out infinite alternate;animation-delay:var(--d)}@keyframes cpcl{from{transform:translateX(-26px)}to{transform:translateX(34px)}}.cptr{transform-box:fill-box;transform-origin:50% 100%;animation:cptr 5s ease-in-out infinite alternate}@keyframes cptr{from{transform:rotate(-.9deg)}to{transform:rotate(1.1deg)}}.cpst{animation:cpst 2.6s ease-in-out infinite alternate}@keyframes cpst{to{opacity:.15}}.cpli{animation:cpst 1.6s ease-in-out infinite alternate;animation-delay:calc(var(--d)*.4s)}.cpfw{animation:cpfw 3.6s ease-out infinite;animation-delay:var(--d)}@keyframes cpfw{0%{transform:scale(0);opacity:0}14%{opacity:1}55%{transform:scale(1.5);opacity:.9}80%,100%{transform:scale(1.7);opacity:0}}.tbsay.pop{animation:okpop .4s cubic-bezier(.34,1.56,.64,1)}}
@@ -1410,7 +1412,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=997ff08a"></script>
+<script src="avatar.js?v=d2945be9"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2082,7 +2084,7 @@ function answer(oi, ev){
     fb.innerHTML = `<b>${ok ? '答對了！' : (oi < 0 ? '⏱ 時間到！正確答案是 ' : '答錯了，正確答案是 ') + br(q.o[q.c])}</b>` + ttsBar(q) +
       (kb ? (q.y ? `<span class="why">💡 ${esc(q.y)}</span>` : '') + (q.z && q.j !== 's' && q.j !== 't' ? `<span class="why">💡 ${esc(q.z)}</span>` : q.j === 'e' || q.j === 'c' ? `<span class="zh">${esc(q.w)} ${esc(q.p || '')} ${esc(q.zh || '')}</span>` : '') + `<span class="hint">📙 課本 L${q.u} ${esc(KB && KB.units[q.u] || '')}・${esc(q.p || '')}</span>`
           : (q.z ? `<span class="zh">中文：${esc(q.z)}</span>` : '') + `<span class="hint">📘 ${jtInfo(q)}</span>`);
-    ttsAuto(q);
+    picPut(q); ttsAuto(q);
     $('qProg').textContent = progText(s);
     const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : '下一題'; nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && (ok || v3Live()))});
     fxAnswer(ok);
@@ -2099,7 +2101,7 @@ function answer(oi, ev){
      : q.k === 'sense' || q.k === 'phrase' ? `<span class="hint">${esc(q.w)} 的意思：${sensesOf(q).map(esc).join('／')}</span>`
      : `<span class="hint">單字：${esc(q.w)}${q.k === 'verb' && GL['v|' + q.w] ? ' ' + esc(GL['v|' + q.w]) : ''}</span>`) +
     moreHTML(q);
-  ttsAuto(q);
+  picPut(q); ttsAuto(q);
   $('qProg').textContent = progText(s);
   const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : '下一題'; nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && (ok || v3Live()))});
   fxAnswer(ok);
@@ -2174,7 +2176,7 @@ function lnAsk(st, pick){
 }
 // 比一比：放在詳解最上面
 function lnVs(st, pick, full){
-  const q = lnQ(st), zh = q.k === 'sense' || q.k === 'phrase' || (q.k === 'jt' && q.j === 'e'), cell = (i, c, t) => `<div class="${c}"><small>${t}</small><b${zh ? '' : ' lang="en"'}>${i < 0 ? '⏱ 沒有選' : br(q.o[i])}</b>${lnGl(q, i) ? `<span>${esc(lnGl(q, i))}</span>` : ''}</div>`;
+  const q = lnQ(st), zh = q.k === 'sense' || q.k === 'phrase' || (q.k === 'jt' && q.j === 'e'), cell = (i, c, t) => `<div class="${c}"><small>${t}</small><b${zh ? '' : ' lang="en"'}>${i < 0 ? '⏱ 沒有選' : br(q.o[i])}</b>${i < 0 || q.k === 'verb' || q.k === 'cap' || q.k === 'prep' || typeof st === 'object' ? '' : wpic(zh ? i === q.c ? picQ(q) : '' : q.o[i])}${lnGl(q, i) ? `<span>${esc(lnGl(q, i))}</span>` : ''}</div>`;
   if (full && q.k === 'jt' && !jtSent(q)) { const L = (lnIdx().word.get(lnLow(q.w)) || []).map(i => DATA.bank[i]).filter(x => lnFits(x.z, q.zh)).sort((a, b) => (a.a + a.b).length - (b.a + b.b).length); if (L[0]) full = L[Math.floor(Math.random() * Math.min(3, L.length))]; }
   const u = lnUse(q, pick, st), ex = full && full.o ? full : null, se = ex ? lnFill(ex) : full ? typeof st === 'object' ? (([a, b]) => anFix(esc(a) + `<b class="lna">${esc(q.o[q.c])}</b>` + esc(b)))(lnSent(st)) : q.k === 'jt' && !jtSent(q) ? '' : q.nb ? br(q.a) : lnFill(q) : '';
   return (se ? `<div class="lnse" lang="en">${typeof st === 'object' ? se : lnMark(se, lnClue(q))}</div>` + ((ex || q).z && typeof st !== 'object' ? `<div class="lnsz">${lnZh((ex || q).z, ex ? q.zh : lnGl(q, q.c))}</div>` : '') : '') +
@@ -4881,7 +4883,8 @@ const MNG = {   // 每種玩法有三種變化（12/29），每星期換一種�
   pair: {run: mnPair, v: [
     {n: '原味', say: '翻開兩張，把英文和中文配成一對', tip: '★★★ 翻 11 次以內、★★ 15 次以內'},
     {n: '用聽的', ear: 1, say: '英文那張只有聲音，聽到哪個字就找它的中文', tip: '★★★ 翻 13 次以內、★★ 18 次以內'},
-    {n: '大牌桌', say: '16 張牌、8 對，記得住嗎？', tip: '★★★ 翻 17 次以內、★★ 23 次以內'}]},
+    {n: '大牌桌', say: '16 張牌、8 對，記得住嗎？', tip: '★★★ 翻 17 次以內、★★ 23 次以內'},
+    {n: '看圖', say: '把英文和圖配成一對，不看中文', tip: '★★★ 翻 11 次以內、★★ 15 次以內'}]},
   tf: {run: mnTf, v: [
     {n: '原味', say: '英文配中文，對還是錯？6 秒內判斷', tip: '★★★ 12 題全對、★★ 錯 2 題以內、★ 對 6 題'},
     {n: '越來越快', say: '答對一題就快一點，最快 3 秒。答錯會慢回來', tip: '★★★ 錯 1 題以內、★★ 錯 3 題以內、★ 對 6 題'},
@@ -4900,7 +4903,7 @@ const MNG = {   // 每種玩法有三種變化（12/29），每星期換一種�
     {n: '長單字', say: '7 到 9 個字母，給你中文和第一個字母', tip: '★★★ 3 次以內猜到、★★ 5 次以內'}]}
 };
 // 這星期輪到哪一種：每星期往下一種，五關錯開，同一個星期才不會全部都是原味
-function mnVi(g){ const m = MNO(), w = Math.round(Date.parse((m ? m.week : '2026-12-28') + 'T00:00:00Z') / 6048e5) - 2974, v = (((w + ({pair: 0, tf: 0, spell: 1, pop: 2, code: 1}[g] || 0)) % 3) + 3) % 3; return MNG[g].v[v].ear && !TTS.ok ? 0 : v; }
+function mnVi(g){ const m = MNO(), n = MNG[g].v.length, w = Math.round(Date.parse((m ? m.week : '2026-12-28') + 'T00:00:00Z') / 6048e5) - 2974, v = (((w + ({pair: 0, tf: 0, spell: 1, pop: 2, code: 1}[g] || 0)) % n) + n) % n; return MNG[g].v[v].ear && !TTS.ok ? 0 : v; }
 const mnV = (g, v) => MNG[g].v[v == null ? mnVi(g) : v];
 const MNO = () => (CH && CH.seat === $('seat').value && CH.mini && window.AV && AV.boss && CH.mini) || null;
 let MN = null;   // 正在玩的這一局：{g, t0, seed, over, timers, miss}
@@ -5048,6 +5051,16 @@ function drawWd(msg){
   el.innerHTML = `<span class="wdme">${heroPic(heroMe(), {size: 104, mini: 1, still: 1})}</span><span class="wdtx"><b>🏝️ 單字島${S.d ? '' : ' <i>NEW</i>'}</b><small>${esc(t)}</small></span>`; el.classList.remove('hidden'); el.onclick = () => openWorld(sea ? 'pier' : '');
 }
 
+// ===== 看得到的字（12/30）：看得到、摸得到的字配一張小圖，答案出來之後跟字一起出現，圖和字一起記比較牢 =====
+// 只放一看就懂的；抽象的字、一字多義、會考題不要硬配，配錯比沒有更糟。答題前不可以出現（會洩漏答案）。加新的：英文:圖，用 | 隔開
+const PICS = Object.fromEntries('accident:🚗💥|advertisement:📢|afraid:😨|air-conditioner:❄️🌬️|airport:✈️🏢|alone:🧍|ambulance:🚑|angry:😠|announce:📢|anxious:😰|apartment:🏢|apologize:🙇|app:📱|aquarium:🐠|argue:🗣️💢|argument:🗣️💢|army:🎖️|arrive:🛬|artist:🧑‍🎨|attack:⚔️|attention:👀|audience:👥👏|autumn:🍁|bacteria:🦠|badminton:🏸|bake:👩‍🍳🍞|bakery:🥐|balance:⚖️|balcony:🏠🌇|banana:🍌|bank:🏦|baseball:⚾|basketball:🏀|bathroom:🚽|beach:🏖️|bedroom:🛏️|bee:🐝|beef:🥩|beetle:🐞|bicycle:🚲|bill:🧾|bite:🦷|blood:🩸|blow:🌬️|boil:🍲♨️|bookstore:📚🏪|bored:🥱|boring:🥱|borrow:🤲📕|bottle:🍼|bowl:🥣|brain:🧠|bread:🍞|break:💔|breakfast:🍳🥛|breathe:🌬️👃|bridge:🌉|bright:🔆|brush:🖌️|building:🏢|burn:🔥|bush:🌿|businessman:👨‍💼|butter:🧈|cabbage:🥬|café:☕🏪|calculate:🧮|calendar:📅|camp:🏕️|candle:🕯️|candy:🍬|cap:🧢|carrot:🥕|carry:🧳🚶|cash:💵|catch:🧤⚾|cave:🕳️🦇|celebrate:🎉|cellphone:📱|cemetery:⚰️🌳|chart:📊|chase:🏃💨🐕|cheap:💲👇|cheer:📣|cheerful:😄|chef:👨‍🍳|chemical:🧪|chess:♟️|chocolate:🍫|chopsticks:🥢|christmas:🎄|church:⛪|circle:⭕|classroom:🏫|clean:🧹✨|clerk:🧑‍💼|clever:🧠💡|climb:🧗|clock:🕒|clothing:👚👖|cloudy:☁️|coat:🧥|coffee:☕|coin:🪙|colorful:🌈|comic:💬📖|computer:💻|concert:🎤🎶|cook:👨‍🍳|cookie:🍪|cool:🍃|corn:🌽|cough:😷💨|count:🔢|couple:👫|crack:🥚💥|crazy:🤪|creative:🎨💡|creature:🐾|cross:🚶‍♂️🛣️|crosswalk:🚸|crowd:👥👥|crowded:👥👥👥|cruise:🛳️|cry:😭|curious:🤔🔍|curry:🍛|cute:🥰|damage:🏚️|dance:💃|danger:⚠️|dangerous:⚠️|dead:💀|decorate:🎀🎄|delicious:😋|deliver:📦🚚|delivery:📦🚚|dentist:🦷👨‍⚕️|desert:🏜️|dessert:🍰|diary:📔✏️|dictionary:📖🔤|dining:🍽️|direction:🧭|dirty:💩|disappointed:😞|discount:🏷️|disease:🤒|disgusting:🤢|dive:🤿|dizzy:😵|dollar:💵|doorbell:🔔🚪|download:⬇️💾|dozen:🥚×12|dragon:🐉|draw:✍️🖼️|dream:💤💭|dress:👗|drive:🚗|dry:🏜️|dumpling:🥟|early:🌅|earn:💰|earth:🌍|earthquake:🏚️〰️|easter:🐣|edible:🍽️✅|electricity:⚡🔌|elephant:🐘|email:📧|embarrassed:😳|energy:⚡|engine:⚙️🚂|engineer:👷⚙️|envelope:✉️|eraser:🧽|escape:🏃🚪|exam:📝💯|excited:🤩|exercise:🏋️|expensive:💎💰|experiment:🧪|explode:💥|factory:🏭|famous:⭐📸|farmer:👨‍🌾|fast:💨|fear:😱|feed:🐦🍞|festival:🎊|fever:🤒🌡️|fight:🥊|finger:👆|fire:🔥|fire service:🚒|firefighter:👨‍🚒|firework:🎆|fireworks:🎆|fishing:🎣|fix:🔧|flight:✈️|float:🛟🌊|flood:🌊🏠|floor:🏢|flowerpot:🌱🏺|flu:🤧|fold:📄✂️|football:🏈⚽|forest:🌲🌲|forgive:🙏❤️|fork:🍴|free:🆓|friendship:👭|fright:😱|frightening:👻|fruit:🍎🍇|fry:🍳|funeral:⚰️|furious:🤬|furniture:🛋️|garbage:🗑️|garden:🌷🏡|gas station:⛽|gate:🚪|gift:🎁|glad:😊|glasses:👓|global:🌐|glove:🧤|goal:⚽🥅|goalkeeper:🧤🥅|goddess:👸|goods:📦|graduate:🎓|grandparent:👴👵|grape:🍇|graph:📈|greet:👋|grocery:🛒🥬|grow:🌱🌳|guide:🗺️🚩|guitar:🎸|gym:🏋️|halloween:🎃|handsome:🤵|hang:🧺👕|hatch:🐣|headache:🤕|headline:📰|health:💪🍎|healthy:💪🍎|hear:👂|heat:🌡️🔥|heaven:☁️👼|heavy:🏋️|height:📏🧍|helmet:⛑️|hero:🦸|hide:🙈|highway:🛣️🚗|hike:🥾|hill:⛰️|history:🏛️📜|hive:🐝🏠|holiday:🏖️📅|homework:📚✏️|honeybee:🐝|hospital:🏥|hotel:🏨|hug:🤗|huge:🐋|hundred:💯|hungry:😋🍽️|hunt:🏹|hurry:🏃💨|hurt:🤕|idea:💡|ill:🤒|image:🖼️|infection:🦠|information:ℹ️|injury:🩹|insect:🐜🦗|internet:🌐|interview:🎙️|invasion:👾|invent:💡🔧|invention:💡🔧|invitation:💌|invite:💌|iron:👕♨️|island:🏝️|jacket:🧥|jealous:😒|jeans:👖|job:💼|jog:🏃|journey:🧳🗺️|joy:😊|joyful:😄|judge:👨‍⚖️|juice:🧃|ketchup:🍅🍟|key:🔑|kick:🦵⚽|kitchen:🍳🏠|kite:🪁|kitten:🐱|knee:🦵|kneel:🧎|knife:🔪|lake:🏞️|lamp:💡|language:🗣️🌐|lantern:🏮|laugh:😂|laundry:🧺|law:⚖️|lawyer:👩‍⚖️💼|lazy:🛋️😴|lecture:👨‍🏫|lemon:🍋|letter:✉️|lettuce:🥬|library:📚🏛️|lie:🤥|lift:🏋️|light:💡|lion:🦁|lip:👄|local:📍|location:📍|lonely:😔🧍|lose:❌🏆|loud:🔊|luck:🍀|lucky:🍀|luggage:🧳|lunchtime:🍱|machine:⚙️🤖|mad:😡|magazine:📰|magic:🎩✨|mail:📬|mango:🥭|map:🗺️|market:🛒🥕|marry:💍|mask:😷|math:➗✖️|meal:🍱|measure:📏|medal:🏅|medicine:💊|melt:🍦💧|menu:📋🍽️|message:💬|midnight:🕛🌙|mirror:🪞|miserable:😩|mistake:❌|mix:🥣|monkey:🐒|moon:🌕|mop:🧹💦|mosquito:🦟|mountain:⛰️|mouse:🐭|movie:🎬|mrt:🚇|muscle:💪|museum:🏛️|music:🎵|mystery:🕵️❓|nature:🌿|needle:🧵|neighbor:🏠🏠|nervous:😬|nest:🐣|new year:🎆|newspaper:📰|noise:📢|noisy:📢🙉|noodle:🍜|noon:🕛☀️|north:🧭⬆️|note:📝|notebook:📓|nurse:👩‍⚕️|nut:🥜|ocean:🌊|office:🏢💼|onion:🧅|outdoors:🏕️|oval:🥚|oxygen:O₂|pack:🎒|pain:🤕|paint:🎨|painting:🖼️|pair:🧦|pandemic:🦠🌍|paper:📄|park:🏞️|parking:🅿️|party:🥳|passenger:💺|passport:🛂|path:🛤️|pay:💳|peace:🕊️|peaceful:🕊️|peach:🍑|peanut:🥜|pear:🍐|pencil:✏️|pepper:🌶️|performer:🎭|pet:🐶🐱|photo:📷|photography:📷|piano:🎹|picnic:🧺🌳|pilot:👨‍✈️|plane:✈️|planet:🪐|plant:🌱|plate:🍽️|playground:🎠|point:👉|police:👮|pollution:🏭💨|pork:🐖🥩|portrait:🖼️👩|post:📮|postcard:🏞️✉️|pray:🙏|present:🎁|pressure:😫|principal:👨‍💼🏫|prize:🏆|profile:👤|project:📋|promise:🤙|protect:🛡️|proud:😤|public:👥|pumpkin:🎃|puppy:🐶|quarantine:🏠😷|quarrel:🗣️💢|question:❓|quiet:🤫|quiz:📝❓|rabbit:🐰|race:🏁|radio:📻|rainbow:🌈|rainy:🌧️|raise:🙋|read:📖|ready:👍|receipt:🧾|recipe:📖🍳|record:🎙️⏺️|recycle:♻️|refrigerator:🧊🥛|relax:🛀|remember:🧠✅|remind:⏰|repeat:🔁|report:📄|report card:📄💯|reporter:🎤📰|research:🔬📚|restaurant:🍽️🏠|rice:🍚|rich:🤑|ride:🚴|right:✅|risk:🎲⚠️|river:🏞️|road:🛣️|robot:🤖|rock climbing:🧗|roof:🏠⬆️|rotten:🤢🍎|ruler:📏|rumor:🗣️👂|run:🏃|sad:😢|safe:🔒|sail:⛵|salary:💰📅|sale:🏷️|salty:🧂|sand:🏖️|sandwich:🥪|save:🐷💰|scared:😱|schedule:📅🕒|science:🔬|scientist:🧑‍🔬|scissors:✂️|scooter:🛵|scream:😱|screen:🖥️|sea:🌊|seafood:🦞|search:🔍|seat:💺|secret:🤫|sell:🏷️💵|semester:📅🏫|send:📤|shark:🦈|sharp:🔪|shelf:📚|ship:🚢|shock:😲|shopkeeper:🏪🙋|shorts:🩳|shoulder:💪|shout:🗣️❗|shy:🙈|sick:🤒|sign:🪧|silent:🤫|silver:🥈|sing:🎤|singer:👩‍🎤|skeleton:💀|skirt:👗|sleep:😴|slice:🍕|slowly:🐢|smart:🤓|smell:👃|smile:😄|smoke:💨|snack:🍿|snake:🐍|sneakers:👟|snowy:🌨️|soccer:⚽|social distancing:🧍↔️🧍|sock:🧦|sofa:🛋️|soft:🧸|solar:☀️|soldier:💂|solve:🧩|sore:🤕|sound:🔊|soup:🍲|sour:🍋😖|souvenir:🎁🗼|space:🚀|speech:🎤🧑‍💼|speed:💨|spell:🔤|spicy:🌶️🥵|spin:🌀|spoon:🥄|spread:🧈🍞|spring:🌸|square:⬜|station:🚉|statue:🗽|steak:🥩|steal:🦹💰|stem:🌱|stop:🛑|storm:⛈️|story:📖|stranger:👤❓|strawberry:🍓|street:🛣️|stressful:😫|strong:💪|struggle:😣|subway:🚇|success:🏆|sugar:🍬|suitcase:🧳|summit:🏔️🚩|sunny:☀️|supermarket:🛒|surprise:🎁😲|surprised:😲|swallow:💊👄|sweater:🧶👕|sweep:🧹|sweet:🍬|swim:🏊|table tennis:🏓|taste:👅|tasty:😋|taxi:🚕|tea:🍵|teach:👩‍🏫|team:👥🏅|technology:💻🤖|teenager:🧒📱|temperature:🌡️|temple:🛕|tennis:🎾|tent:⛺|terrified:😱|test:📝|textbook:📚|theater:🎭|thirsty:🥤|thought:💭|throw:🤾|thunder:⛈️|ticket:🎫|tidy:🧹|tiger:🐯|tiny:🐜|tired:😩|toe:🦶|together:👫|tomato:🍅|tooth:🦷|touch:👆|tour:🗺️🚌|tourist:📸🧳|towel:🧖|tower:🗼|toxic:☠️|traffic:🚦🚗|train:🚆|transportation:🚌🚲|trap:🪤|trash:🗑️|travel:✈️🧳|treat:🍽️🤝|trick:🃏|trip:🧳|truck:🚚|trust:🤝|turtle:🐢|typhoon:🌀|umbrella:☂️|undersea:🌊🐠|unhappy:☹️|uniform:👔|university:🎓🏫|upset:😟|upstairs:⬆️🏠|vacation:🏖️|valentine:💘|valuable:💎|vegetable:🥦🥕|vehicle:🚗🚌|victory:✌️🏆|view:🏞️👀|village:🏘️|virus:🦠|visitor:🚪👋|vitamin:💊🍊|volleyball:🏐|volunteer:🙋❤️|vote:🗳️|wait:⏳|waiter:🤵🍽️|wake:⏰😪|wall:🧱|wallet:👛💵|war:⚔️💣|warm:🧣|wash:🧼|waste:🚮|weather:🌦️|wedding:💒👰|weep:😭|weigh:⚖️|weight:⚖️|welcome:🙌🚪|wet:💦|whale:🐋|whisper:🤫👂|wild:🦁🌿|win:🏆|windy:🌬️🍃|wing:🦋|wise:🦉|wish:🌠|worried:😟|worry:😟|wrong:❌|yoga:🧘|young:👶|yummy:😋|zoo:🦁🦒'.split('|').map(x => { const i = x.indexOf(':'); return [x.slice(0, i), x.slice(i + 1)]; }));
+function picOf(w){
+  w = String(w || '').toLowerCase().trim(); if (!/^[a-z][a-z' -]*$/.test(w)) return ''; const T = [w], a = (re, r) => { if (re.test(w)) T.push(w.replace(re, r)); };
+  a(/s$/, ''); a(/es$/, ''); a(/ies$/, 'y'); a(/ed$/, ''); a(/d$/, ''); a(/ied$/, 'y'); a(/ing$/, ''); a(/ing$/, 'e'); a(/(.)\1ed$/, '$1'); a(/(.)\1ing$/, '$1'); for (const x of T) if (Object.prototype.hasOwnProperty.call(PICS, x)) return PICS[x]; return '';
+}
+const wpic = (w, c) => { const p = picOf(w); return p ? `<span class="wpic${c ? ' ' + c : ''}" aria-hidden="true">${p}</span>` : ''; };
+const picQ = q => q.k === 'word' || q.k === 'verb' || (q.k === 'jt' && q.j !== 'g') ? q.k === 'word' ? q.o[q.c] : q.w : '';
+function picPut(q){ const g = wpic(picQ(q)), fb = $('qFb'); fb.querySelectorAll(':scope>.wpic').forEach(x => x.remove()); fb.classList.toggle('haspic', !!g); if (g) fb.insertAdjacentHTML('beforeend', g); }
 // 自己畫的圖示（avatar.js 的 AV.ico）。寫程式的時候照樣寫表情符號就好：標題第一個字、分頁、按鈕會自動換成圖，沒畫過的就維持原樣
 const ICOM = {'🏠': 'home', '⚔': 'swords', '🏫': 'school', '📖': 'book', '🏆': 'trophy', '🌙': 'moon', '🎯': 'target', '🎲': 'dice', '🔗': 'chain', '🏟': 'arena', '🗺': 'map', '📦': 'box', '🔍': 'loupe', '⛵': 'boat', '🎨': 'palette', '🎁': 'gift', '🛒': 'cart', '💝': 'heart', '🎖': 'medal', '✍': 'pen', '🤺': 'duel', '🔥': 'fire', '✨': 'spark', '🤝': 'people', '🏁': 'check', '🧭': 'compass', '👹': 'foe', '📋': 'note', '📌': 'pin', '📝': 'pen',
   '🃏': 'cards', '⚡': 'bolt', '🔤': 'abc', '🫧': 'bubble', '🔐': 'lock', '📣': 'horn', '🗼': 'tower', '⏳': 'glass', '✂': 'scissors', '🔄': 'swap', '🧊': 'ice', '🙈': 'hide', '⭐': 'star', '💀': 'skull', '⏰': 'clock', '👂': 'ear', '🌱': 'plant'};
@@ -5057,8 +5070,9 @@ function icoH(el){   // 標題開頭的表情符號換成圖
   if (g) { t.nodeValue = t.nodeValue.slice(m[0].length); el.insertAdjacentHTML('afterbegin', g); }
 }
 const ICH = 'h2,h3,.tb-text>b,.plrow b,.twpick>b', icoI = i => { const t = i.firstElementChild ? '' : i.textContent.trim(); if (!t || t.length > 3) return; const g = ico(t, Math.round((parseFloat(getComputedStyle(i).fontSize) || 20) * 1.28)); if (g !== t) i.innerHTML = g; };
-function icoIn(x){ if (x.matches(ICH)) icoH(x); else if (x.tagName === 'I') icoI(x); if (!x.firstElementChild) return; x.querySelectorAll(ICH).forEach(icoH); x.querySelectorAll('i').forEach(icoI); }
-icoIn(document.body); new MutationObserver(L => { for (const m of L) for (const x of m.addedNodes) if (x.nodeType === 1 && x.namespaceURI === 'http://www.w3.org/1999/xhtml') icoIn(x); }).observe(document.body, {childList: true, subtree: true});
+const ICW = '.avtop>div:first-child';   // 視窗左上角的圖
+function icoIn(x){ if (x.matches(ICH)) icoH(x); else if (x.tagName === 'I') icoI(x); if (!x.firstElementChild) return; x.querySelectorAll(ICH).forEach(icoH); x.querySelectorAll('i,' + ICW).forEach(icoI); }
+icoIn(document.body); new MutationObserver(L => { for (const m of L) for (const x of m.addedNodes) if (x.nodeType === 1 && x.namespaceURI === 'http://www.w3.org/1999/xhtml') icoIn(x); else if (x.nodeType === 3 && x.parentNode && x.parentNode.nodeType === 1 && x.parentNode.matches(ICW)) icoI(x.parentNode); }).observe(document.body, {childList: true, subtree: true});
 // 今天那一頁最上面：看現在幾點、幾月的校園，自己的角色站在那裡說一句英文。點一下換下一句（會唸），點樹會說是什麼樹
 const HI = {a: [['Rise and shine!', '起床囉，新的一天開始了'], ['The early bird catches the worm.', '早起的鳥兒有蟲吃'], ['Did you have breakfast?', '吃早餐了嗎？']],
   m: [['Let\'s make today a good day.', '今天也要好好過'], ['Small steps every day.', '每天一小步就好'], ['Stay curious.', '保持好奇心'], ['You can do this.', '你做得到的']],
@@ -5078,9 +5092,9 @@ function drawTop(){
   el.className = C.t; el.innerHTML = C.svg + `<button type="button" class="tbtree" aria-label="這是什麼樹？"></button><button type="button" class="tbme" aria-label="我的角色">${heroPic(heroMe(), {size: big ? 172 : 124, mini: 1})}${ME.a.pet && ME.a.pet !== 'none' && AV.petPic ? AV.petPic(ME.a.pet, ME.petLv, ME.petXp, ME.a.pacc, big ? 84 : 62) : ''}</button><button type="button" class="tbsay" aria-live="polite"><b lang="en"></b><small></small></button><div class="tbch"><span>Lv.${ME.lv}</span>${ME.coin != null ? `<span>🪙 ${ME.coin}</span>` : ''}${n > 0 ? `<span>${ico('🔥', 18)}${n} 天</span>` : ''}</div>`;
   const say = el.querySelector('.tbsay'), put = () => { say.querySelector('b').textContent = L[i % L.length][0]; say.querySelector('small').textContent = L[i % L.length][1]; }; put();
   say.onclick = () => { i++; put(); say.classList.remove('pop'); void say.offsetWidth; say.classList.add('pop'); TTS.say(L[i % L.length][0]); }; el.querySelector('.tbme').onclick = () => openHero();
-  // 樹的位置：畫面是 1000×240 的圖靠下、置中裁切
-  const tr = el.querySelector('.tbtree'), W = el.clientWidth || 360, H = el.clientHeight || 184, z = Math.max(W / 1000, H / 240), px = x => (x - 500) * z + W / 2, X = big ? 832 : 300, Y = big ? 184 : 180, s = z * 74; tr.style.cssText = `left:${px(X) - s / 2}px;bottom:${(240 - Y) * z}px;width:${s}px;height:${z * 92}px`;
-  tr.onclick = () => { tr.innerHTML = `<i lang="en">${esc(T[1])} ${esc(T[2])}</i>`; TTS.say(T[1]); clearTimeout(tr.t); tr.t = setTimeout(() => { tr.innerHTML = ''; }, 3200); };
+  // 樹在 1000×240 的圖裡的 (458, 183)；圖靠下、置中裁切。點了在對話框裡說這是什麼樹
+  const tr = el.querySelector('.tbtree'), W = el.clientWidth || 360, H = el.clientHeight || 184, z = Math.max(W / 1000, H / 240), w = z * 56; tr.style.cssText = `left:${(458 - 500) * z + W / 2 - w / 2}px;bottom:${57 * z}px;width:${w}px;height:${z * 90}px`;
+  tr.onclick = () => { const t = `Look! ${/^[aeiou]/.test(T[1]) ? 'An' : 'A'} ${T[1]}.`; say.querySelector('b').textContent = t; say.querySelector('small').textContent = `${T[2]}，這個月看得到`; say.classList.remove('pop'); void say.offsetWidth; say.classList.add('pop'); TTS.say(t); };
 }
 function drawAgenda(){
   drawTop(); drawWd(); drawStory();
@@ -5563,7 +5577,7 @@ function openMini(g, v){
   $('mnIcon').textContent = x ? x.icon : '🎲'; $('mnTitle').textContent = x ? x.name : '每日一關'; $('mnSub').textContent = x ? '選一種玩法' : '每天換一種玩法，考最近幾天的單字';
   if (!x) { const t = mnToday(); $('mnBody').innerHTML = `${t ? mnBtn(t) : ''}${mnStamps()}<div class="hint">${mnGoal()}</div>`; $('mnBody').querySelectorAll('[data-mn]').forEach(b => b.onclick = () => openMini(b.dataset.mn)); return; }
   const wk = mnVi(g), at = v == null ? wk : v, V = MNG[g].v[at];
-  $('mnBody').innerHTML = `<div class="mnvs" role="group" aria-label="玩法">${MNG[g].v.map((y, i) => y.ear && !TTS.ok ? '' : `<button type="button" data-v="${i}" aria-pressed="${i === at}">${i === wk ? '<em>這星期</em>' : ''}${y.n}</button>`).join('')}</div><div class="mnend"><p>${V.say}。</p><p class="hint">${V.tip}。三種玩法的星星一起算，過關之後還可以再玩。</p><p class="hint">★ ${m.coin[1]}・★★ ${m.coin[2]}・★★★ ${m.coin[3]} 🪙（一星期領一次，之後星星變多會補差額）</p><button type="button" class="primary" id="mnStart">開始</button></div>`;
+  $('mnBody').innerHTML = `<div class="mnvs" role="group" aria-label="玩法">${MNG[g].v.map((y, i) => y.ear && !TTS.ok ? '' : `<button type="button" data-v="${i}" aria-pressed="${i === at}">${i === wk ? '<em>這星期</em>' : ''}${y.n}</button>`).join('')}</div><div class="mnend"><p>${V.say}。</p><p class="hint">${V.tip}。這幾種玩法的星星一起算，過關之後還可以再玩。</p><p class="hint">★ ${m.coin[1]}・★★ ${m.coin[2]}・★★★ ${m.coin[3]} 🪙（一星期領一次，之後星星變多會補差額）</p><button type="button" class="primary" id="mnStart">開始</button></div>`;
   $('mnBody').querySelectorAll('[data-v]').forEach(b => b.onclick = () => openMini(g, +b.dataset.v)); $('mnStart').onclick = () => mnPlay(g, at); $('mnStart').focus({preventScroll: true});
 }
 $('mnClose').onclick = () => { mnStop(); MN = null; $('miniModal').classList.add('hidden'); drawMini(); };
@@ -5588,10 +5602,10 @@ const mnClash = (a, b) => a === b || DATA.gl[a].includes(mnZh(b)) || DATA.gl[b].
 const mnTop = (l, r) => `<div class="mntop"><span>${l}</span><span>${r}</span></div>`;
 
 function mnPair(G, el){
-  const N = G.v === 2 ? 8 : 6, ear = G.v === 1, A = [[11, 15], [13, 18], [17, 23]][G.v], ws = G.mix(mnPool(18, w => w.length <= 11 && mnZh(w).length <= 6)).slice(0, N), C = G.mix(ws.flatMap(w => [{w, t: w, en: 1}, {w, t: mnZh(w)}])); let up = [], turns = 0, left = N, lock = 0;
+  const N = G.v === 2 ? 8 : 6, ear = G.v === 1, pc = G.v === 3, A = [[11, 15], [13, 18], [17, 23], [11, 15]][G.v], seen = new Set(), ws = G.mix(mnPool(18, w => w.length <= 11 && mnZh(w).length <= 6 && (!pc || (picOf(w) && !seen.has(picOf(w)) && seen.add(picOf(w)))))).slice(0, N), C = G.mix(ws.flatMap(w => [{w, t: w, en: 1}, {w, t: pc ? picOf(w) : mnZh(w), pc}])); let up = [], turns = 0, left = N, lock = 0;
   el.innerHTML = `<div id="mnTop"></div><div class="mnbar"><i></i></div><div class="mnpair">${C.map((c, i) => `<button type="button" data-i="${i}" aria-label="第 ${i + 1} 張，蓋著">？</button>`).join('')}</div><div class="mnmsg" role="status"></div>`;
   const B = [...el.querySelectorAll('.mnpair button')], top = () => { $('mnTop').innerHTML = mnTop(`還有 ${left} 對`, `翻了 ${turns} 次`); el.querySelector('.mnbar i').style.width = (N - left) / N * 100 + '%'; };
-  const flip = (i, on) => { const c = C[i], hid = ear && c.en && !c.ok; if (on && hid) TTS.say(c.w); B[i].textContent = on ? hid ? '🔊' : c.t : '？'; B[i].classList.toggle('up', !!on); B[i].lang = on && c.en ? 'en' : 'zh-Hant'; B[i].setAttribute('aria-label', on ? hid ? '聲音' : c.t : `第 ${i + 1} 張，蓋著`); };
+  const flip = (i, on) => { const c = C[i], hid = ear && c.en && !c.ok; if (on && hid) TTS.say(c.w); B[i].textContent = on ? hid ? '🔊' : c.t : '？'; B[i].classList.toggle('up', !!on); if (c.pc) B[i].classList.add('pc'); B[i].lang = on && c.en ? 'en' : 'zh-Hant'; B[i].setAttribute('aria-label', on ? hid ? '聲音' : c.pc ? mnZh(c.w) : c.t : `第 ${i + 1} 張，蓋著`); };
   top();
   B.forEach((b, i) => b.onclick = () => {
     if (ear && C[i].en && !G.over && !lock && (C[i].ok || up.includes(i))) TTS.say(C[i].w);   // 再按一次可以再聽
@@ -5792,7 +5806,7 @@ const heroMe = a => ({a: a || ME.a, st: ME.st, lv: ME.lv, title: ME.title, name:
 function heroAct(el, k, ms){ const v = el && el.querySelector('.hero'); if (!v) return; v.classList.remove('h-atk', 'h-ouch', 'h-win'); /* 前面加 h-：聖獸的攻勢條也叫 .atk，會撞到 */ void v.getBoundingClientRect(); v.classList.add('h-' + k); clearTimeout(el._t); el._t = setTimeout(() => v.classList.remove('h-' + k), ms || 700); }
 
 // ---------- 首頁上方的橫幅
-function drawHero(){
+function drawHero(){ drawTop();
   drawWd(); drawStory();
   const el = $('meHero'); if (!heroOn()) { el.classList.add('hidden'); return; }
   AV.me = ME.a;
