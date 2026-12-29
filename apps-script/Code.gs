@@ -3477,6 +3477,14 @@ function saw_(seat, b) {
 //   可以接的字在 docs/chain.json（網頁和這裡讀同一份），由 tools/chain_words.py 產生
 const CHN_NAME = '接龍', CHN_HEAD = ['星期一', '時間', '座號', '姓名', '字', '代幣'], KEY_CHN_URL = 'https://nian-zu.github.io/904ENGVOC/chain.json';
 const CHN = { day: 10, pay: 3, hot: 6, box: 25, boxPay: 30, low: 3, goal: [[50, 20], [100, 30], [200, 50]] };   // 一天幾個字、一個字幾枚、⭐字幾枚、第幾個字是寶箱、全校目標（個字, 每個接過的人幾枚）
+// 每天一個加分條件（12/29）：不然每天都在接最短、最好想的字。星期一到五輪五種，週末一種。只影響代幣，接不接得上跟以前一樣
+const CHN_DAY = [
+  ['有 7 個以上的字母', function (x) { return x.length >= 7; }], ['有兩個一樣的字母連在一起，像 ll、ee', function (x) { return /(.)\1/.test(x); }],
+  ['有 4 個以上的母音（a、e、i、o、u）', function (x) { return x.replace(/[^aeiou]/g, '').length >= 4; }], ['有 j、k、v、w、x、z 其中一個', function (x) { return /[jkvwxz]/.test(x); }],
+  ['有 7 個以上不一樣的字母', function (x) { return x.split('').filter(function (c, i, L) { return L.indexOf(c) === i; }).length >= 7; }], ['開頭和結尾是同一個字母', function (x) { return x[0] === x[x.length - 1]; }]
+];
+const CHN_UP = 4;
+const chnBonus_ = function (d) { return CHN_DAY[Math.min(6, weekday_(d)) - 1]; };
 function chnDict_() { return JSON.parse(fetchKeyOrThrow_(CacheService.getScriptCache(), 'chain', KEY_CHN_URL)); }
 function chnRows_() {
   const sh = ss_().getSheetByName(CHN_NAME), n = sh ? sh.getLastRow() - 1 : 0;
@@ -3509,7 +3517,7 @@ function chnC_() {
 function chnFor_(seat, S, full) {   // full：整條都給；首頁只要最後幾個
   const ro = roster_(), n = S.L.length - (S.L[0][1] ? 0 : 1), who = {}, my = { d: 0, w: 0, c: 0 }; let fol = null;
   S.L.forEach(function (x, i) { if (x[1]) who[x[1]] = 1; if (x[1] !== seat) return; my.w++; my.d += x[2]; my.c += x[3]; const y = S.L[i + 1]; if (y) fol = { x: x[0], nx: y[0], by: ro[y[1]] ? givenName(ro[y[1]]) : '' }; });
-  return { w: S.w, n: n, ppl: Object.keys(who).length, need: S.need, my: my, fol: fol, rec: S.rec, rule: CHN, u: chnExam_(), at: full ? 0 : Math.max(0, S.L.length - 6),
+  return { w: S.w, n: n, ppl: Object.keys(who).length, need: S.need, my: my, fol: fol, rec: S.rec, today: { t: chnBonus_(S.day)[0], c: CHN_UP }, rule: CHN, u: chnExam_(), at: full ? 0 : Math.max(0, S.L.length - 6),
     L: (full ? S.L : S.L.slice(-6)).map(function (x) { return [x[0], x[1], x[1] ? (ro[x[1]] ? givenName(ro[x[1]]) : '同學') : '']; }) };
 }
 function chnExam_() { const b = BOSSES.filter(function (x) { return x.id === 'chaos'; })[0]; return b && b.u || [21, 30]; }   // 段考範圍跟混沌魔王用同一個，換範圍只要改那裡
@@ -3527,7 +3535,7 @@ function chain_(seat, b) {
     if (S.need.l && x[0] !== S.need.l) return E('晚了一步！剛剛有人接了「' + last[0] + '」，現在要接 ' + S.need.l + ' 開頭的字', S, { race: 1 });
     if (S.L.filter(function (y) { return y[1] === seat && y[2]; }).length >= CHN.day) return E('你今天已經接了 ' + CHN.day + ' 個字，明天再來', S);
     const tag = dict[x][1], d = chnDay_(today), u = chnExam_(), un = /^u\d+$/.test(tag) ? +String(tag).slice(1) : 0, hot = typeof tag === 'number' && tag <= d && tag > d - 7 || un >= u[0] && un <= u[1] ? 1 : 0;
-    const box = n % CHN.box === 0 ? 1 : 0, coin = (hot ? CHN.hot : CHN.pay) + (box ? CHN.boxPay : 0), goal = CHN.goal.filter(function (g) { return g[0] === n; })[0] || null;
+    const box = n % CHN.box === 0 ? 1 : 0, up = chnBonus_(today)[1](x) ? CHN_UP : 0, coin = (hot ? CHN.hot : CHN.pay) + up + (box ? CHN.boxPay : 0), goal = CHN.goal.filter(function (g) { return g[0] === n; })[0] || null;
     if (seat !== TEST_SEAT) {   // 測試帳號可以試接，不留紀錄
       let sh = ss_().getSheetByName(CHN_NAME);
       if (!sh) { sh = ss_().insertSheet(CHN_NAME); sh.getRange(1, 1, 1, CHN_HEAD.length).setValues([CHN_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
@@ -3538,19 +3546,20 @@ function chain_(seat, b) {
       if (goal) { try { newsAdd_(seat, 'chain', S.w + '|' + n, '接上了第 ' + n + ' 個字「' + x + '」！全校單字接龍達成，這星期接過的人都多 ' + goal[1] + ' 枚', '', false); } catch (e) {} bump_(); }
     }
     S.L.push([x, seat, 1, coin]); const used = {}; S.L.forEach(function (y) { used[y[0]] = 1; }); S.need = chnNeed_(dict, used, x);
-    return { ok: true, put: { x: x, n: n, coin: coin, hot: hot, box: box, goal: goal }, chain: chnFor_(seat, S, true) };
+    return { ok: true, put: { x: x, n: n, coin: coin, hot: hot, up: up, box: box, goal: goal }, chain: chnFor_(seat, S, true) };
   } finally { lock.releaseLock(); }
 }
 
 // 擂台：從題庫挑 5 題，自己先全對才能擺出來（跟「自己設計的關卡要先自己過關」一樣），開 7 天，誰都可以來挑戰，一天一次
 //   擂主的獎勵看「多少人來」，不看「考倒多少人」，所以不會有人故意擺沒人想打的題目。
 //   只列一次過關的人和過關的人；沒過的只算人數，不要列名字。名稱是選的，不能打字。
-const ARN_NAME = '擂台', ARN_HEAD = ['編號', '擺出來的日子', '座號', '姓名', '名稱', '題號'], ARP_NAME = '擂台挑戰', ARP_HEAD = ['時間', '擂台編號', '座號', '姓名', '答對', '秒數'];
-const ARN = { n: 5, days: 7, win: 15, again: 5, host: 3, max: 20, wall: [5, 40] };   // 題數、開幾天、一次過關、之後才過關、每來一個人擂主幾枚、最多算幾人、鐵壁（至少幾人來、一次過關率低於幾 %）
+const ARN_NAME = '擂台', ARN_HEAD = ['編號', '擺出來的日子', '座號', '姓名', '名稱', '題號', '規則'], ARP_NAME = '擂台挑戰', ARP_HEAD = ['時間', '擂台編號', '座號', '姓名', '答對', '秒數'];
+const ARN_R = [['', '一般', '照平常的方式'], ['fast', '⏱️ 十秒', '每題只有 10 秒，時間到算錯'], ['dark', '🙈 蒙眼', '選項先蓋住，想好才能打開']];   // 擂主選的規則（12/29）：擂主自己也要用這個規則先過關。只有網頁照著做，伺服器照樣只看對幾題
+const ARN = { n: 5, days: 7, win: 15, again: 5, host: 3, max: 20, wall: [5, 40], rules: ARN_R };   // 題數、開幾天、一次過關、之後才過關、每來一個人擂主幾枚、最多算幾人、鐵壁（至少幾人來、一次過關率低於幾 %）
 const ARN_T = [['🪤', '小心陷阱'], ['🤔', '沒那麼簡單'], ['🍬', '送分題（才怪）'], ['👑', '魔王關卡'], ['🧊', '冷靜再冷靜'], ['🔍', '看清楚再選'], ['😅', '我自己也錯過'], ['🚪', '歡迎來踢館'], ['📝', '段考會考喔'], ['🧠', '腦袋暖身操'], ['⚡', '三十秒解決'], ['🎯', '一題都不能錯']];
 function arnRows_() {
   const rd = function (nm, k) { const sh = ss_().getSheetByName(nm), n = sh ? sh.getLastRow() - 1 : 0; return n < 1 ? [] : sh.getRange(2, 1, n, k).getValues(); };
-  const A = {}, L = rd(ARN_NAME, 6).map(function (r) { let q = []; try { q = JSON.parse(String(r[5])); } catch (e) {} const a = { id: Number(r[0]) || 0, d: dstr_(r[1]).slice(0, 10), s: Number(r[2]) || 0, t: String(r[4]), qs: q, p: {} }; A[a.id] = a; return a; }).filter(function (a) { return a.id && a.qs.length === ARN.n; });
+  const A = {}, L = rd(ARN_NAME, 7).map(function (r) { let q = []; try { q = JSON.parse(String(r[5])); } catch (e) {} const a = { id: Number(r[0]) || 0, d: dstr_(r[1]).slice(0, 10), s: Number(r[2]) || 0, t: String(r[4]), qs: q, r: (ARN_R.filter(function (x) { return x[0] && x[1] === String(r[6]); })[0] || [''])[0], p: {} }; A[a.id] = a; return a; }).filter(function (a) { return a.id && a.qs.length === ARN.n; });
   rd(ARP_NAME, 6).forEach(function (r) { const a = A[Number(r[1])], s = Number(r[2]); if (a && s) (a.p[s] = a.p[s] || []).push([dstr_(r[0]).slice(0, 10), Number(r[4]) || 0]); });   // p：座號 → 每次 [哪一天, 對幾題]
   return L;
 }
@@ -3565,7 +3574,7 @@ function arnFor_(seat, A) {
   const ro = roster_(), nm = function (s) { return ro[s] ? givenName(ro[s]) : '同學'; };
   return { rule: ARN, t: ARN_T, L: A.L.map(function (a) {
     const S = Object.keys(a.p), one = S.filter(function (s) { return arnWin_(a.p[s]) === 0; }), later = S.filter(function (s) { return arnWin_(a.p[s]) > 0; }), P = a.p[seat] || [];
-    return { id: a.id, s: a.s, n: nm(a.s), c: classOf_(a.s), t: a.t, qs: a.qs, left: Math.round((Date.parse(shift_(a.d, ARN.days)) - Date.parse(A.day)) / 864e5), ch: S.length, one: one.length, w1: one.map(nm), w2: later.map(nm),
+    return { id: a.id, s: a.s, n: nm(a.s), c: classOf_(a.s), t: a.t, qs: a.qs, r: a.r || '', left: Math.round((Date.parse(shift_(a.d, ARN.days)) - Date.parse(A.day)) / 864e5), ch: S.length, one: one.length, w1: one.map(nm), w2: later.map(nm),
       me: a.s === seat ? 1 : 0, my: { n: P.length, win: arnWin_(P), today: P.some(function (x) { return x[0] === A.day; }) ? 1 : 0 } };
   }) };
 }
@@ -3574,7 +3583,7 @@ function arena_(seat, b) {
   const right = function (qs) { const m = {}; (Array.isArray(b.answers) ? b.answers : []).forEach(function (x) { if (m[x[0]] == null) m[x[0]] = parseInt(x[1], 10); }); return qs.filter(function (q) { return key[q] && m[q] === key[q][0]; }).length; };
   const mk = function (nm, head) { let sh = ss_().getSheetByName(nm); if (!sh) { sh = ss_().insertSheet(nm); sh.getRange(1, 1, 1, head.length).setValues([head]).setFontWeight('bold'); sh.setFrozenRows(1); } return sh; };
   if (b.act === 'new') {
-    const qs = (Array.isArray(b.qs) ? b.qs : []).map(function (x) { return parseInt(x, 10); }).filter(function (x, i, L) { return x >= 0 && L.indexOf(x) === i && !(x > 6060 && x < 40000) && !(x >= 60000 && x < 70000) && key[x]; }), t = ARN_T.filter(function (x) { return x[1] === String(b.t || ''); })[0];
+    const qs = (Array.isArray(b.qs) ? b.qs : []).map(function (x) { return parseInt(x, 10); }).filter(function (x, i, L) { return x >= 0 && L.indexOf(x) === i && !(x > 6060 && x < 40000) && !(x >= 60000 && x < 70000) && key[x]; }), t = ARN_T.filter(function (x) { return x[1] === String(b.t || ''); })[0], ru = ARN_R.filter(function (x) { return x[0] === String(b.r || ''); })[0] || ARN_R[0];
     if (qs.length !== ARN.n || !t) return { ok: false, error: '題目不完整，請重新挑一次' };
     if (right(qs) !== ARN.n) return { ok: false, error: '自己要先 ' + ARN.n + ' 題全對，才能擺出來' };
     const lock = LockService.getScriptLock(); lock.waitLock(15000);
@@ -3582,7 +3591,8 @@ function arena_(seat, b) {
       const all = arnRows_(), id = all.reduce(function (m, a) { return Math.max(m, a.id); }, 0) + 1;
       if (all.some(function (a) { return a.s === seat && shift_(a.d, ARN.days) > today; })) return { ok: false, error: '你的擂台還開著，結束之後才能再擺一座' };
       if (seat !== TEST_SEAT) {
-        append_(mk(ARN_NAME, ARN_HEAD), [[id, "'" + today, seat, givenName(roster_()[seat] || ''), t[1], JSON.stringify(qs)]]); cache.remove('arena1');
+        const sh = mk(ARN_NAME, ARN_HEAD); if (ru[0] && sh.getRange(1, 7).getValue() !== ARN_HEAD[6]) sh.getRange(1, 7).setValue(ARN_HEAD[6]).setFontWeight('bold');   // 12/29 以前開的分頁沒有這一欄
+        append_(sh, [[id, "'" + today, seat, givenName(roster_()[seat] || ''), t[1], JSON.stringify(qs), ru[0] ? ru[1] : '']]); cache.remove('arena1');
         try { newsAdd_(seat, 'arena', String(id), '擺了一座擂台「' + t[1] + '」，歡迎來踢館！', '', false); } catch (e) {}
       }
       return { ok: true, id: id, arena: arnFor_(seat, arnC_()) };
