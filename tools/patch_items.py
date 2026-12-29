@@ -2,7 +2,7 @@
 """最後一關：把已經做好的題目改句子、改詳解、換誘答（題號和答案位置不變）。
 
 來源 tools/review/patches/*.json，每一筆：
-  {"key": "空格前|答案|空格後"（改之前的樣子）, "a": 新的空格前, "b": 新的空格後, "z": 新的中文, "y": 新的詳解, "yc": …, "tc": …, "o": {舊誘答: 新誘答，或是一串備案}}
+  {"key": "空格前|答案|空格後"（改之前的樣子）, "a": 新的空格前, "b": 新的空格後, "z": 新的中文, "y": 新的詳解, "yc": …, "tc": …, "ans": 正確選項的新文字（只給中文選項用）, "o": {舊誘答: 新誘答，或是一串備案}}
 "k" 是題型，沒寫就是動詞題（verb）。沒寫的欄位照舊。同一句如果在題庫裡出現兩次，兩題都會改。
 
 為什麼要有這一支（2026-12-30）：動詞題有一批「文法上兩個選項都對」的句子，例如
@@ -41,6 +41,7 @@ def main():
             new = next(n for n in (new if isinstance(new, list) else [new]) if n not in q['o']); q['o'][q['o'].index(old)] = new
             if q['k'] == 'verb': G.setdefault('v|%s|%s' % (q['w'], new), inflect.form_label(q['w'], new) or G.get(new, ''))
         assert q['o'][q['c']] == w0
+        if 'ans' in p: q['o'][q['c']] = p['ans']   # 一字多義、片語：正確選項的中文寫得更貼切
     miss = set(P) - hit
     if miss: sys.exit('對不到的句子（來源改過了？）：\n' + '\n'.join(sorted(miss)[:20]))
     if pairs: d['gl'] = [[k, v] for k, v in G.items()] if len(G) != len(gl) else gl

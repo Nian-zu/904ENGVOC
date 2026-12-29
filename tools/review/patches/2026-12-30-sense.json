@@ -1,0 +1,121 @@
+[
+{
+"key": "Could you |回答；回應| the phone for me?",
+"k": "sense",
+"ans": "接（電話）"
+},
+{
+"key": "I didn't |抓住| the ball.",
+"k": "sense",
+"o": {
+"接球": "發表"
+}
+},
+{
+"key": "Will you |設定| the table, please?",
+"k": "sense",
+"ans": "擺放（餐具）"
+},
+{
+"key": "The store had a \"Closed\" |標誌| on its door.",
+"k": "sense",
+"o": {
+"招牌": "盤子"
+}
+},
+{
+"key": "It's hard to find a parking |空地| in Taipei.",
+"k": "sense",
+"ans": "空位；空間"
+},
+{
+"key": "Why don't you |告訴| me about your trip to Japan?",
+"k": "sense",
+"o": {
+"講": "販售"
+}
+},
+{
+"key": "The temperature dropped |在…下方；低於| zero last night and froze the puddles.",
+"k": "sense",
+"o": {
+"在下面；以下": "沿著"
+}
+},
+{
+"key": "From the tall tower, the tiny cars moved slowly far |在下面；以下|.",
+"k": "sense",
+"o": {
+"在…下方；低於": "很快地"
+}
+},
+{
+"key": "The water |程度| rose after the heavy rain.",
+"k": "sense",
+"ans": "高度"
+},
+{
+"key": "He left a |筆記| on my desk.",
+"k": "sense",
+"ans": "紙條；便條"
+},
+{
+"key": "He is |聰明的| at learning new things.",
+"k": "sense",
+"o": {
+"快的": "便宜的"
+}
+},
+{
+"key": "Can you give me a |搭乘| home?",
+"k": "sense",
+"ans": "搭便車；載一程"
+},
+{
+"key": "The |搭乘| to the airport took an hour.",
+"k": "sense",
+"ans": "車程"
+},
+{
+"key": "The old fan makes noise |老是、每次都|.",
+"k": "phrase",
+"o": {
+"一直": "偶然"
+}
+},
+{
+"key": "He complains about the weather |老是、每次都|.",
+"k": "phrase",
+"o": {
+"一直": "偶然"
+}
+},
+{
+"key": "Do not |在附近逗留| the empty building.",
+"k": "phrase",
+"o": {
+"閒晃": "出國"
+}
+},
+{
+"key": "They |在附近逗留| the shop all afternoon.",
+"k": "phrase",
+"o": {
+"閒晃": "出國"
+}
+},
+{
+"key": "Can you |看出差別| between them?",
+"k": "phrase",
+"o": {
+"分辨": "做決定"
+}
+},
+{
+"key": "I cannot |看出差別| at all.",
+"k": "phrase",
+"o": {
+"分辨": "做決定"
+}
+}
+]

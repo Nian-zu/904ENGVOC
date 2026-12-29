@@ -1,0 +1,1022 @@
+[
+{
+"key": "I was disappointed |with| my test score.",
+"k": "prep",
+"o": {
+"at": "to"
+}
+},
+{
+"key": "We were disappointed |with| the hotel.",
+"k": "prep",
+"o": {
+"about": "to",
+"at": "on"
+}
+},
+{
+"key": "Are you satisfied |with| your new phone?",
+"k": "prep",
+"o": {
+"by": "to"
+}
+},
+{
+"key": "The customers are satisfied |with| the service.",
+"k": "prep",
+"o": {
+"by": "to"
+}
+},
+{
+"key": "I'm not satisfied |with| my score.",
+"k": "prep",
+"o": {
+"by": "at"
+}
+},
+{
+"key": "The teacher was pleased |with| our work.",
+"k": "prep",
+"o": {
+"by": "to"
+}
+},
+{
+"key": "What do you think |of| this new plan?",
+"k": "prep",
+"o": {
+"about": "to"
+}
+},
+{
+"key": "The floor was covered |with| fallen leaves.",
+"k": "prep",
+"o": {
+"by": "from"
+}
+},
+{
+"key": "She thought |about| it for a very long time.",
+"k": "prep",
+"o": {
+"of": "to"
+}
+},
+{
+"key": "She got |into| the car and drove away.",
+"k": "prep",
+"o": {
+"in": "at"
+}
+},
+{
+"key": "He left |without| saying goodbye to anyone.",
+"k": "prep",
+"o": {
+"before": "by"
+}
+},
+{
+"key": "She was the tallest |among| the three girls.",
+"k": "prep",
+"o": {
+"of": "at"
+}
+},
+{
+"key": "The red team will play |against| the blue team today.",
+"k": "prep",
+"o": {
+"with": "of"
+}
+},
+{
+"key": "Do not lean |against| the glass door.",
+"k": "prep",
+"o": {
+"on": "of"
+}
+},
+{
+"key": "Please wash your hands |before| every meal.",
+"k": "prep",
+"o": {
+"after": "from"
+}
+},
+{
+"key": "I will finish this report |by| Friday.",
+"k": "prep",
+"o": {
+"on": "since"
+}
+},
+{
+"key": "The library is closed |during| the summer.",
+"k": "prep",
+"o": {
+"in": "to"
+}
+},
+{
+"key": "His name is |below| mine on the name list.",
+"k": "prep",
+"o": {
+"under": "from"
+}
+},
+{
+"key": "The train goes |through| a long dark tunnel.",
+"k": "prep",
+"o": {
+"into": "from"
+}
+},
+{
+"key": "The children are excited |about| the trip.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "I am tired |of| eating the same lunch.",
+"k": "prep",
+"o": {
+"from": "to"
+}
+},
+{
+"key": "He got bored |with| the long slow movie.",
+"k": "prep",
+"o": {
+"of": "to"
+}
+},
+{
+"key": "His grandfather died |of| a heart problem.",
+"k": "prep",
+"o": {
+"from": "at"
+}
+},
+{
+"key": "May I speak |to| the manager, please?",
+"k": "prep",
+"o": {
+"with": "of"
+}
+},
+{
+"key": "The rain turned |into| snow that night.",
+"k": "prep",
+"o": {
+"to": "at"
+}
+},
+{
+"key": "She warned us |about| the slippery floor.",
+"k": "prep",
+"o": {
+"of": "at"
+}
+},
+{
+"key": "They complained |about| the noise upstairs.",
+"k": "prep",
+"o": {
+"of": "with"
+}
+},
+{
+"key": "Everyone agreed |to| the new plan.",
+"k": "prep",
+"o": {
+"with": "at",
+"on": "from"
+}
+},
+{
+"key": "They finally agreed |to| our new plan.",
+"k": "prep",
+"o": {
+"with": "in"
+}
+},
+{
+"key": "She pointed |at| the map on the wall.",
+"k": "prep",
+"o": {
+"to": "for"
+}
+},
+{
+"key": "She pointed |to| the right answer on the board.",
+"k": "prep",
+"o": {
+"at": "in"
+}
+},
+{
+"key": "The teacher pointed |at| the word on the blackboard.",
+"k": "prep",
+"o": {
+"to": "in"
+}
+},
+{
+"key": "She is very good |with| small children.",
+"k": "prep",
+"o": {
+"to": "on"
+}
+},
+{
+"key": "She compared the copy |with| the original page.",
+"k": "prep",
+"o": {
+"to": "at"
+}
+},
+{
+"key": "She asked |about| the price before buying it.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "Have you heard |about| the new teacher yet?",
+"k": "prep",
+"o": {
+"of": "to"
+}
+},
+{
+"key": "He told us |about| his long trip last night.",
+"k": "prep",
+"o": {
+"of": "at"
+}
+},
+{
+"key": "Please tell me |about| your new school soon.",
+"k": "prep",
+"o": {
+"of": "at"
+}
+},
+{
+"key": "Are you sure |about| the time of the test?",
+"k": "prep",
+"o": {
+"of": "to"
+}
+},
+{
+"key": "Water changes |into| ice at zero degrees.",
+"k": "prep",
+"o": {
+"to": "at"
+}
+},
+{
+"key": "The ball fell |into| the deep dark hole.",
+"k": "prep",
+"o": {
+"in": "on"
+}
+},
+{
+"key": "She went |into| the room without knocking.",
+"k": "prep",
+"o": {
+"to": "at",
+"in": "on"
+}
+},
+{
+"key": "The boys jumped |into| the cold river.",
+"k": "prep",
+"o": {
+"in": "at"
+}
+},
+{
+"key": "He was angry |at| the very slow service.",
+"k": "prep",
+"o": {
+"with": "to"
+}
+},
+{
+"key": "They met |at| the corner of the street.",
+"k": "prep",
+"o": {
+"on": "from"
+}
+},
+{
+"key": "She is weak |in| math but strong in English.",
+"k": "prep",
+"o": {
+"at": "to"
+}
+},
+{
+"key": "She is free |of| all worries now.",
+"k": "prep",
+"o": {
+"from": "with"
+}
+},
+{
+"key": "She looked |through| the magazine very quickly.",
+"k": "prep",
+"o": {
+"in": "of",
+"over": "by",
+"at": "from"
+}
+},
+{
+"key": "The cat jumped |over| the low fence.",
+"k": "prep",
+"o": {
+"on": "between"
+}
+},
+{
+"key": "The small shop is just |around| the corner.",
+"k": "prep",
+"o": {
+"on": "from"
+}
+},
+{
+"key": "Please put your bag |under| the seat.",
+"k": "prep",
+"o": {
+"on": "from"
+}
+},
+{
+"key": "Please turn |off| the television now.",
+"k": "prep",
+"o": {
+"down": "back"
+}
+},
+{
+"key": "Her parents were pleased |with| the report card.",
+"k": "prep",
+"o": {
+"at": "to"
+}
+},
+{
+"key": "Her parents were pleased |with| the honest answer.",
+"k": "prep",
+"o": {
+"by": "of"
+}
+},
+{
+"key": "Her parents were very pleased |with| the test results.",
+"k": "prep",
+"o": {
+"at": "on"
+},
+"y": "be pleased with＝對…滿意；be pleased to 後面接動詞。"
+},
+{
+"key": "She gave |away| her old clothes to charity.",
+"k": "prep",
+"o": {
+"out": "in"
+}
+},
+{
+"key": "Please give |out| these papers to the class.",
+"k": "prep",
+"o": {
+"away": "in"
+}
+},
+{
+"key": "Put the books |back| on the shelf, please.",
+"k": "prep",
+"o": {
+"away": "in"
+}
+},
+{
+"key": "The ink will wash |off| in cold water.",
+"k": "prep",
+"o": {
+"out": "in"
+}
+},
+{
+"key": "Please step |back| a little, I cannot see.",
+"k": "prep",
+"o": {
+"away": "in"
+}
+},
+{
+"key": "He works |at| night and sleeps by day.",
+"k": "prep",
+"o": {
+"by": "to"
+}
+},
+{
+"key": "He will arrive |at| half past four.",
+"k": "prep",
+"o": {
+"by": "for"
+}
+},
+{
+"key": "The mouse ran |into| the hole very quickly.",
+"k": "prep",
+"o": {
+"in": "on"
+}
+},
+{
+"key": "She walked |along| the long dark hall.",
+"k": "prep",
+"o": {
+"through": "of"
+}
+},
+{
+"key": "Please leave your wet umbrella |outside| the shop.",
+"k": "prep",
+"o": {
+"inside": "during",
+"at": "of"
+}
+},
+{
+"key": "The letter is |on| my desk somewhere.",
+"k": "prep",
+"o": {
+"in": "of",
+"by": "into"
+}
+},
+{
+"key": "They finished the whole work |on| time.",
+"k": "prep",
+"o": {
+"in": "of"
+}
+},
+{
+"key": "She earns a living |from| teaching music.",
+"k": "prep",
+"o": {
+"by": "to"
+}
+},
+{
+"key": "He spoke |about| his trip for ten minutes.",
+"k": "prep",
+"o": {
+"of": "at",
+"on": "by"
+}
+},
+{
+"key": "He was reading |during| the whole flight.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "Nothing at all happened |during| the first hour.",
+"k": "prep",
+"o": {
+"in": "to",
+"for": "of"
+}
+},
+{
+"key": "The letter finally arrived |on| Friday afternoon.",
+"k": "prep",
+"o": {
+"by": "to"
+}
+},
+{
+"key": "A cat is sleeping |under| the warm car.",
+"k": "prep",
+"o": {
+"on": "of"
+}
+},
+{
+"key": "He walked |into| the room without a word.",
+"k": "prep",
+"o": {
+"to": "at",
+"in": "on"
+}
+},
+{
+"key": "The small boat passed |under| the narrow bridge.",
+"k": "prep",
+"o": {
+"through": "of"
+}
+},
+{
+"key": "They live just |across| the river from us.",
+"k": "prep",
+"o": {
+"over": "to"
+}
+},
+{
+"key": "She lives |across| the street from me.",
+"k": "prep",
+"o": {
+"over": "to"
+}
+},
+{
+"key": "The cat jumped |onto| the kitchen table.",
+"k": "prep",
+"o": {
+"over": "of"
+}
+},
+{
+"key": "Do not cry |over| a broken plastic toy.",
+"k": "prep",
+"o": {
+"about": "to"
+}
+},
+{
+"key": "The angry workers fought |against| the new rule.",
+"k": "prep",
+"o": {
+"for": "of",
+"with": "at"
+}
+},
+{
+"key": "She looked |through| the old photo album slowly.",
+"k": "prep",
+"o": {
+"over": "from"
+}
+},
+{
+"key": "This warm soup tastes |like| fresh tomatoes.",
+"k": "prep",
+"o": {
+"of": "to"
+}
+},
+{
+"key": "She waved |to| us from the upstairs window.",
+"k": "prep",
+"o": {
+"at": "of"
+}
+},
+{
+"key": "She was angry |at| her own careless mistake.",
+"k": "prep",
+"o": {
+"with": "to"
+}
+},
+{
+"key": "Our new neighbor is friendly |to| everyone here.",
+"k": "prep",
+"o": {
+"with": "of"
+}
+},
+{
+"key": "These short notes are helpful |to| new students.",
+"k": "prep",
+"o": {
+"for": "of"
+}
+},
+{
+"key": "Your own health is important |to| your family.",
+"k": "prep",
+"o": {
+"for": "of"
+}
+},
+{
+"key": "The whole kitchen smelled |of| burning toast.",
+"k": "prep",
+"o": {
+"like": "to"
+}
+},
+{
+"key": "The empty old house was surrounded |by| tall trees.",
+"k": "prep",
+"o": {
+"with": "from"
+}
+},
+{
+"key": "She asked |about| the price of the small room.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "He dived |into| the deep end of the pool.",
+"k": "prep",
+"o": {
+"in": "for"
+}
+},
+{
+"key": "He failed |in| his very first attempt.",
+"k": "prep",
+"o": {
+"on": "to",
+"at": "of"
+}
+},
+{
+"key": "They moved |into| the new flat in June.",
+"k": "prep",
+"o": {
+"to": "at",
+"in": "of"
+}
+},
+{
+"key": "Only two members voted |against| the whole plan.",
+"k": "prep",
+"o": {
+"for": "with"
+}
+},
+{
+"key": "She works |with| three other young designers.",
+"k": "prep",
+"o": {
+"for": "of"
+}
+},
+{
+"key": "The children got bored |with| the long slow film.",
+"k": "prep",
+"o": {
+"by": "at"
+}
+},
+{
+"key": "He was disappointed |with| his own poor result.",
+"k": "prep",
+"o": {
+"by": "on"
+}
+},
+{
+"key": "The students are excited |about| the field trip.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "She was tired |from| the long walk home.",
+"k": "prep",
+"o": {
+"of": "on"
+}
+},
+{
+"key": "They visit their grandmother |on| the weekend.",
+"k": "prep",
+"o": {
+"at": "of"
+}
+},
+{
+"key": "She reached her goal |by| the end of the second year.",
+"k": "prep",
+"o": {
+"at": "to"
+}
+},
+{
+"key": "They agreed |on| a date for the meeting.",
+"k": "prep",
+"o": {
+"to": "with"
+}
+},
+{
+"key": "These animals live |on| grass and leaves.",
+"k": "prep",
+"o": {
+"in": "of"
+}
+},
+{
+"key": "Please sit |beside| the window if you feel sick.",
+"k": "prep",
+"o": {
+"under": "of"
+}
+},
+{
+"key": "Our team plays |against| the city champions tomorrow.",
+"k": "prep",
+"o": {
+"for": "at",
+"with": "of"
+}
+},
+{
+"key": "He shut |down| the computer and left.",
+"k": "prep",
+"o": {
+"off": "in"
+}
+},
+{
+"key": "The dog slept |beside| the warm fireplace.",
+"k": "prep",
+"o": {
+"in": "to"
+}
+},
+{
+"key": "The tired old dog sat |on| my school bag.",
+"k": "prep",
+"o": {
+"in": "of"
+}
+},
+{
+"key": "They sailed |across| the narrow bay in an hour.",
+"k": "prep",
+"o": {
+"through": "of",
+"over": "to"
+}
+},
+{
+"key": "They headed |for| the station after lunch.",
+"k": "prep",
+"o": {
+"to": "at"
+}
+},
+{
+"key": "A narrow path runs |behind| the two old houses.",
+"k": "prep",
+"o": {
+"from": "of"
+}
+},
+{
+"key": "The dog ran |through| the fence and escaped.",
+"k": "prep",
+"o": {
+"over": "of"
+}
+},
+{
+"key": "This slow bus stops |at| every small village.",
+"k": "prep",
+"o": {
+"in": "to"
+}
+},
+{
+"key": "We waited |for| the elevator for almost five minutes.",
+"k": "prep",
+"o": {
+"at": "on"
+}
+},
+{
+"key": "She felt sad |about| the broken blue vase.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "The temperature went |down| sharply after sunset.",
+"k": "prep",
+"o": {
+"up": "in"
+}
+},
+{
+"key": "The bus drove slowly |around| the whole island.",
+"k": "prep",
+"o": {
+"through": "of",
+"over": "to"
+}
+},
+{
+"key": "They stayed |at| a small hotel near the beach.",
+"k": "prep",
+"o": {
+"in": "to"
+}
+},
+{
+"key": "Could you look |after| my dog this weekend?",
+"k": "prep",
+"o": {
+"at": "on"
+}
+},
+{
+"key": "She was anxious |about| her mom.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "The keys fell |between| the sofa cushions.",
+"k": "prep",
+"o": {
+"under": "of"
+}
+},
+{
+"key": "Please cross |out| the wrong answer.",
+"k": "prep",
+"o": {
+"off": "in"
+}
+},
+{
+"key": "Please describe the whole place |to| me.",
+"k": "prep",
+"o": {
+"for": "in"
+}
+},
+{
+"key": "Please stand |behind| the yellow line and wait.",
+"k": "prep",
+"o": {
+"on": "of",
+"at": "during",
+"over": "to"
+}
+},
+{
+"key": "A brand new problem came |up| this morning.",
+"k": "prep",
+"o": {
+"out": "in"
+}
+},
+{
+"key": "She chatted |with| her neighbor for a whole hour.",
+"k": "prep",
+"o": {
+"to": "at"
+}
+},
+{
+"key": "Mom is worried |about| my grandpa's health.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "She is worried |about| her little brother.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "She feels confident |about| the final test now.",
+"k": "prep",
+"o": {
+"of": "to",
+"for": "at"
+}
+},
+{
+"key": "He was upset |about| his grades.",
+"k": "prep",
+"o": {
+"by": "to"
+}
+},
+{
+"key": "Only three people turned |up| for practice.",
+"k": "prep",
+"o": {
+"out": "in"
+}
+},
+{
+"key": "We will meet |at| the end of the month.",
+"k": "prep",
+"o": {
+"by": "of"
+}
+},
+{
+"key": "The cat ran |under| the table and hid.",
+"k": "prep",
+"o": {
+"over": "of"
+}
+},
+{
+"key": "He has to get |up| early tomorrow morning.",
+"k": "prep",
+"o": {
+"out": "in"
+}
+},
+{
+"key": "Could you turn |on| the light, please?",
+"k": "prep",
+"o": {
+"up": "of"
+}
+},
+{
+"key": "Don't play tricks |on| your classmates.",
+"k": "prep",
+"o": {
+"with": "to"
+}
+},
+{
+"key": "They were happy |with| the simple warm meal.",
+"k": "prep",
+"o": {
+"for": "at"
+}
+},
+{
+"key": "He does not care |about| money at all.",
+"k": "prep",
+"o": {
+"for": "to"
+}
+},
+{
+"key": "She was named |after| her kind grandmother.",
+"k": "prep",
+"o": {
+"for": "of"
+}
+},
+{
+"key": "She paid |in| cash at the counter.",
+"k": "prep",
+"o": {
+"with": "of"
+}
+},
+{
+"key": "Put the milk |in| the fridge, please.",
+"k": "prep",
+"o": {
+"on": "to"
+}
+},
+{
+"key": "The children are playing |outside| right now.",
+"k": "prep",
+"a": "It's sunny, so the children are playing ",
+"b": " right now.",
+"z": "天氣很晴朗，所以孩子們現在正在外面玩。",
+"y": "outside＝在外面。前面說天氣晴朗（sunny），所以是在外面玩；inside 是「在裡面」。"
+},
+{
+"key": "Keep these scissors |out| the reach of small children.",
+"k": "prep",
+"b": " of the reach of small children."
+}
+]
