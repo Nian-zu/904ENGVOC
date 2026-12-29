@@ -779,6 +779,10 @@ body.tabs #loginBox{display:none}
 .mnbub{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.mnbub button{font:700 1.1rem/1.2 var(--font-en);min-width:118px;min-height:64px;padding:8px 16px;border-radius:99px;border:2px solid #e9fbff;background:radial-gradient(ellipse 26% 20% at 24% 24%,#fff,transparent),radial-gradient(circle at 50% 40%,rgba(255,255,255,.96),rgba(214,243,252,.94) 60%,rgba(150,216,238,.96));box-shadow:0 4px 12px rgba(4,40,70,.35),inset 0 -5px 10px rgba(40,130,170,.35);color:#0f3341;cursor:pointer}.mnbub button.no{border-color:#d9463c;background:#fbd9d5}.mnbub button.pop{opacity:0;transform:scale(1.35)}
 .mnwd{display:grid;gap:5px;justify-content:center;margin:6px 0 10px}.mnwd div{display:flex;gap:5px}.mnwd i{font:800 1.45rem/1 var(--font-en);text-transform:uppercase;width:44px;height:44px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center}
 .mnwd i.g,.mnkb button.g{background:#2f8f5b;border-color:#2f8f5b;color:#fff}.mnwd i.y,.mnkb button.y{background:#f2c94c;border-color:#c98a12;color:#3d2212;border-style:dashed}.mnwd i.x,.mnkb button.x{background:#6b7370;border-color:#6b7370;color:#fff}.mnkb button.x{opacity:.45}
+.mnwd.sm div{gap:3px}.mnwd.sm i{width:32px;height:38px;font-size:1.15rem}
+.mnvs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:7px;margin-bottom:6px}.mnvs button{font:inherit;font-weight:700;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;line-height:1.3;padding:5px 4px}.mnvs button[aria-pressed="true"]{border-color:#3f9fb8;background:#e2f3f7;color:#12404d}.mnvs em{display:block;font-style:normal;font-size:.7rem;color:#b06a00}.mnvt{display:inline-block;font-size:.76rem;font-weight:800;background:#ffd75e;color:#3d2212;border-radius:99px;padding:1px 9px;vertical-align:2px}
+.mnfk{display:grid;gap:9px}.mnfk button{font:inherit;min-height:58px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;padding:8px 14px;text-align:left}.mnfk b{font:700 1.15rem/1.2 var(--font-en)}.mnfk button.hit{border-color:#d9463c;background:#fdebe8;color:#7a1f16}.mnfk button.no{opacity:.5}
+.mnpool.rise{height:330px;padding:0}.mnpool.rise .mnbub{position:absolute;inset:0;display:block}.mnpool.rise button{position:absolute;top:0;min-width:0;width:29%;min-height:54px;padding:6px 4px;font-size:.98rem;touch-action:manipulation}.mnpool.rise button{animation:none;transition:none}.mnpool.rise button.pop{opacity:0}
 .mnkb{display:grid;gap:5px}.mnkb div{display:flex;gap:4px;justify-content:center}.mnkb button{font:700 1.1rem/1 var(--font-en);flex:1 1 0;max-width:46px;height:46px;padding:0;border:0;border-radius:8px;background:#dfe6e2;color:#1c2321;cursor:pointer}.mnkb button.w{max-width:74px;flex-grow:1.7;font-size:.95rem;font-family:var(--font-body)}
 .mnlist{list-style:none;padding:0;margin:8px 0;display:grid;gap:4px}.mnlist li{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:5px 0}.mnlist b{font-family:var(--font-en)}.mnlist .ghostbtn{margin-left:auto}
 .mnend{text-align:center;line-height:1.7}.mnend .st{font-size:2.4rem;color:#e0a81a}.mnend .st i{color:var(--line)}.mnact{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
@@ -872,6 +876,21 @@ body.tabs #loginBox{display:none}
 .hpick .hero,.hjobs button:not([aria-pressed="true"]) .hero *{animation-play-state:running}
 }
 .nmhero[data-hero]{cursor:pointer}.twpick button{color:#1c2321}
+.exmap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}.exmap button{font:inherit;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:0 0 7px;cursor:pointer;overflow:hidden;display:grid;gap:1px;line-height:1.35}.exmap button:disabled{opacity:.55;cursor:default}.exmap button.rec{border:2px solid #e0931a}.exmap .sc{position:relative;display:block;height:70px;margin-bottom:4px;background:#8fc7e8 50% 60%/cover}.exmap .sc i{position:absolute;right:6px;bottom:2px;font-style:normal;font-size:1.5rem;line-height:1;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}.exmap .sc em{position:absolute;left:5px;top:5px;font-style:normal;font-size:.7rem;font-weight:800;background:#ffd23f;color:#3d2212;border-radius:99px;padding:1px 8px}.exmap b,.exmap small,.exmap .qbar{margin:0 9px}.exmap b{font-size:.96rem}.exmap small{font-size:.76rem;color:var(--muted)}.exmap .qbar{height:6px;display:block;background:var(--line);border-radius:99px;overflow:hidden}.exmap .qbar i{display:block;height:100%}
+@media (max-width:640px){.exmap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 旅程條：一般測驗的進度條變成一段路（trp-） */
+.trpbox{position:relative;display:flex;align-items:center;gap:8px}.trpbox .bar{flex:1}#tripBtn{font:inherit;font-size:1rem;line-height:1;width:38px;height:32px;padding:0;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:inherit;cursor:pointer}#tripBtn.hidden{display:none}.trip-on #tripBtn{position:absolute;top:5px;right:5px;z-index:5;background:rgba(255,255,255,.72);border-color:transparent;opacity:.85}
+.trip{position:relative;flex:1;min-width:0;height:98px;border-radius:14px;overflow:hidden;margin:0 0 10px;background:#8fd0f0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}.trip.hidden{display:none}#quiz.trip-on #qAv{display:none}#quiz.trip-on .bar{display:none}
+.trp-w{position:absolute;inset:0 auto 0 0;transform:translateX(var(--cam,0px))}.trp-bg{position:absolute;inset:0;display:flex}.trp-bg i{flex:none;height:100%;background-size:100% 100%}.trp-bg i:nth-child(even){transform:scaleX(-1)}
+.trp-d{position:absolute;bottom:3px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:rgba(255,255,255,.72);box-shadow:0 0 0 1.5px rgba(20,30,50,.3)}.trp-d.r{background:#ffd23f}.trp-d.w{background:#b9c0c8}
+.trp-me,.trp-f,.trp-g{position:absolute;bottom:9px;transform:translateX(-50%);display:grid;justify-items:center;line-height:0}.trp-me{z-index:3}.trp-f{z-index:2;bottom:15px}.trp-g{z-index:1;bottom:12px}
+.trp-b{position:absolute;left:50%;bottom:calc(100% - 6px);transform:translateX(-50%);background:#fff;color:#1c2321;font:700 .74rem/1.25 var(--font-en);padding:3px 8px;border-radius:10px;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.25);opacity:0;transition:opacity .25s;z-index:4}.trp-f.on .trp-b{opacity:1}
+.trp-f .trp-b{bottom:auto;top:-24px}.trp-f.hi{z-index:4}
+@media (max-height:640px){.trip{height:78px}}
+@media (prefers-reduced-motion:no-preference){.trp-w{transition:transform .6s ease-out}.trp-me{transition:left .6s ease-out}.trp-me.hop>*{animation:trphop .3s ease-out 2}.trp-me.run>*{animation:trphop .2s ease-out 3}.trp-me.oops>*{animation:trpoops .5s ease-out}.trp-g.in>*{animation:trphop .35s ease-out 4}.trp-f.on>svg,.trp-f.on>.trp-p{animation:trphop .35s ease-out 2}
+@keyframes trphop{50%{transform:translateY(-9px)}}@keyframes trpoops{30%{transform:rotate(12deg)}60%{transform:rotate(-7deg)}}
+.trp-me.run::after{content:'✦ ✧';position:absolute;right:88%;bottom:26px;font:700 .9rem/1 sans-serif;color:#fff;text-shadow:0 0 5px #ffb400;white-space:nowrap;animation:trpsp .7s ease-out both}@keyframes trpsp{to{opacity:0;transform:translateX(-22px)}}}
+.rtrip{border-radius:16px;overflow:hidden;margin:4px 0;background:#14233c;color:#fff}.rtrip .pic{position:relative;min-height:140px;display:grid;align-items:end}.rtrip .scn{position:absolute;inset:0;width:100%;height:100%}.rtrip .grp{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:2px;padding:14px 8px 8px;line-height:0}.rtrip .grp button{font:inherit;border:0;background:none;padding:0;cursor:pointer;line-height:0}.rtrip p{margin:0;padding:7px 12px;font-size:.92rem;line-height:1.5;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;justify-content:space-between}.rtrip .minibtn{margin-left:6px;padding:2px 10px;min-height:32px}
 /* 手感：按下去會縮一點、視窗彈出來、換頁淡入、代幣會跳。都很短，設定「減少動態」的人全部沒有 */
 @media (prefers-reduced-motion:no-preference){
 .primary,.minibtn,.ghostbtn,.opt,.bscard,.twgo,.tgrow,.yrcard,.survbtn,.aggrid button,.avgrid button,.seg button,#tabBar button,.sqact button,.mnpick button{transition:transform .12s ease-out,background-color .15s}
@@ -1197,7 +1216,7 @@ body.tabs #loginBox{display:none}
       <div class="row"><span class="chip" id="qDay"></span><span class="chip k" id="qKind"></span><span class="chip streak hidden" id="qStreak"></span><span class="chip quizchip hidden" id="qQuiz">📝 每日小考（寫完全部題目才算，可以重考）</span></div>
       <div class="row"><span class="qav" id="qAv"></span><span class="hint" id="qProg"></span><button id="ttsBtn" type="button" aria-pressed="false" title="作答後自動朗讀單字和句子">🗣️ 自動朗讀</button><button id="sndBtn" type="button" aria-pressed="false" title="音效開關" aria-label="音效開關">🔇</button><button id="v3Btn" class="hidden" type="button" aria-pressed="true" title="換成平面">3D</button></div>
     </div>
-    <div class="bar"><span id="qBar"></span></div>
+    <div class="trpbox"><div class="bar"><span id="qBar"></span></div><div id="trip" class="trip hidden" aria-hidden="true"></div><button id="tripBtn" class="hidden" type="button" aria-pressed="true" aria-label="顯示旅程" title="收起旅程">🚶</button></div>
     <div id="bossBar" class="arena hidden"></div>
     <p class="ask" id="qAsk">＿＿＿ 處適合填入何者？</p>
     <div id="qGloss" class="cgloss hidden"></div>
@@ -1215,6 +1234,7 @@ body.tabs #loginBox{display:none}
   <div id="rBoss" class="hidden"></div>
   <div class="score"><span class="big" id="rScore"></span><span id="rDetail"></span></div>
   <div class="upload" id="rUpload" role="status"></div>
+  <div id="rTrip" class="hidden"></div>
   <div id="rBx" class="hidden" role="status"></div>
   <div id="rTf" class="hidden" role="status"></div>
   <div id="rCs" class="hidden" role="status"></div>
@@ -1624,7 +1644,7 @@ function start(items){
     log: [], t0: Date.now(), planned: items.length, rangeText: rangeText(), quiz: pendingQuiz, makeup: pendingMakeup, kind: kindCode()};
   pendingQuiz = null; pendingMakeup = null; $('qQuiz').classList.toggle('hidden', !session.quiz); $('qQuiz').textContent = '📝 每日小考（寫完全部題目才算，可以重考）';
   session.asked = new Set(items.filter(x => typeof x === 'object').map(x => x.u + '-' + x.p + '-' + x.b));
-  getTok(session);
+  getTok(session); { const s0 = session; setTimeout(() => { if (session === s0) tripStart(s0); }, 0); }   // 等呼叫的人把 duel、explore 這些標記補上去
   $('setup').classList.add('hidden'); $('result').classList.add('hidden'); $('quiz').classList.remove('hidden'); $('board').classList.add('hidden');
   show();
 }
@@ -1716,7 +1736,7 @@ async function startSurv(){
   show();
 }
 function alertMsg(t){ const h = $('chMsg'); if (h) { h.textContent = t; } }
-function show(){ showQ(); if (session.bs) bossShow(session); }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
+function show(){ showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) bossShow(session); }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
 function showQ(){
   const s = session, st = s.items[s.i];
   s.answered = false; s.shownAt = Date.now();
@@ -1925,7 +1945,7 @@ function answer(oi, ev){
   const s = session; if (s.answered || (s.bs && s.bs.veil && oi >= 0) || (s.bs && s.bs.sk && skRetry(s, oi))) return; s.answered = true;
   (s.tm = s.tm || []).push(Math.max(0, Date.now() - (s.shownAt || Date.now())));
   if (ev) { s.ev = (s.ev || 0) + 1; if (!(ev.isTrusted || KEY_TRUST)) s.ut = (s.ut || 0) + 1; }
-  KEY_TRUST = false;
+  KEY_TRUST = false; setTimeout(() => tripStep(s), 0);
   if (s.qt) { clearInterval(s.qt.timer); s.qt.left = null; $('qProg').classList.remove('hurry'); }
   if (typeof s.items[s.i] === 'object') { answerCloze(oi); repMount($('qFb'), s.items[s.i], oi); return; }
   const q0 = DATA.bank[s.items[s.i]];
@@ -1998,7 +2018,7 @@ function next(){
   s.i++; if (s.i >= s.items.length) finish(); else show();
 }
 function finish(){
-  const s = session; bxDone(s);
+  const s = session; bxDone(s); tripEnd(s);
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
   if (s.duel && s.log.length) setTimeout(() => finishDuel(s), 300);
@@ -2782,6 +2802,22 @@ function exOpen(){   // 目前開放的題號：{main, jt, cloze: [{u, p, id}]}
   for (let u = 1; u <= JT_EXAM[1]; u++) { let p = 0; (L.jt[u] || []).forEach(d => { p += d; jt.add(p); }); add('JT' + u); }
   return {main, jt, cloze};
 }
+// 八個地區（12/29）：同一批沒做過的題，照題型分開，想去哪就去哪；旅程條也會換成那裡的場景。只有這裡的分法，伺服器照題號算，不用知道
+const EXR = [
+  {id: 'meadow', n: '單字草原', d: '單字填空', k: ['word']}, {id: 'volcano', n: '動詞火山', d: '動詞變化、介系詞', k: ['verb', 'prep']},
+  {id: 'castle', n: '片語城堡', d: '片語、一字多義', k: ['phrase', 'sense']}, {id: 'galaxy', n: '會考星空', d: '會考真題', k: ['cap']},
+  {id: 'sea', n: '寂天海底', d: '寂天前半', u: [1, 15]}, {id: 'snow', n: '寂天雪山', d: '寂天後半', u: [16, 99]},
+  {id: 'forest', n: '故事森林', d: '單字書克漏字', c: 1}, {id: 'sakura', n: '故事神社', d: '寂天克漏字', c: 2}];
+function exAreas(O){   // 每個地區一共幾題、走過幾題、哪幾題
+  const has = x => EX.seen.has(x), kind = new Map(); if (!EX.kind) { DATA.bank.forEach((q, i) => { if (q.k !== 'jt' && q.k !== 'tb' && q.cn == null) kind.set(qidOf(i), q.k); }); EX.kind = kind; }
+  const un = {}; for (let u = 1; u <= JT_EXAM[1]; u++) { let p = 0; (EX.land.jt[u] || []).forEach(d => { p += d; un[p] = u; }); }
+  return EXR.map(r => {
+    let ids = []; if (r.k) O.main.forEach(x => { if (r.k.includes(EX.kind.get(x))) ids.push(x); }); else if (r.u) O.jt.forEach(x => { if (un[x] >= r.u[0] && un[x] <= r.u[1]) ids.push(x); });
+    const cl = r.c ? O.cloze.filter(c => /^JT/.test(c.u) === (r.c === 2)) : []; cl.forEach(c => { for (let k = 0; k < 5; k++) ids.push(c.id + k); });
+    return Object.assign({ids: new Set(ids), cl, all: ids.length, done: ids.filter(has).length}, r);
+  });
+}
+const exFlag = p => p >= 100 ? '👑' : p >= 50 ? '🏰' : p >= 25 ? '⛺' : p >= 5 ? '🚩' : '';   // 走到 5%、25%、50%、全部，地圖上插的東西
 async function exDraw(){
   if (!EX.ok || !EX.seen || !DATA || !DATA.bank || !DATA.bank.length) return;
   try { await exLand(); } catch (e) { return; }
@@ -2790,14 +2826,14 @@ async function exDraw(){
   let done = 0, all = O.main.size + O.jt.size + O.cloze.length * 5;
   O.main.forEach(x => { if (has(x)) done++; }); O.jt.forEach(x => { if (has(x)) done++; });
   O.cloze.forEach(c => { for (let k = 0; k < 5; k++) if (has(c.id + k)) done++; });
-  const pc = all ? done / all * 100 : 0;
+  const pc = all ? done / all * 100 : 0, AR = exAreas(O), open = AR.map((r, i) => [i, r.all ? r.done / r.all : 1]).filter(x => AR[x[0]].all - AR[x[0]].done >= 10).sort((a, b) => a[1] - b[1]).slice(0, 4), rec = open.length ? open[(+twDay().day) % open.length][0] : -1;   // 推薦走得最少的那幾個，每天換一個
   $('exCard').innerHTML = `<h3>🧭 未踏地探險 <small>已經走過 ${pc.toFixed(1)}%</small></h3>` +
     `<div class="chline">你走過 <b>${done.toLocaleString()}</b> 題，還有 <b>${(all - done).toLocaleString()}</b> 題從來沒去過<div class="qbar" role="progressbar" aria-label="探索進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pc.toFixed(1)}"><i style="width:${done ? Math.max(1, pc) : 0}%"></i></div></div>` +
-    `<div class="survbox"><button type="button" class="survbtn exbtn" id="exBtn"${all > done ? '' : ' disabled'}>🧭 出發探險</button><small>只出你從沒做過的題：單字書到今天＋寂天 U1–U${JT_EXAM[1]}，每天會再多開一天份。<br>第一次遇到就答對，代幣雙倍（1 題 2 枚 🪙）。</small><span class="hint" id="exMsg" role="status"></span></div>`;
+    `<div class="exmap" role="group" aria-label="想去哪個地區">${AR.map((r, i) => { const p = r.all ? r.done / r.all * 100 : 0, f = exFlag(p); return `<button type="button" data-ex="${i}" ${r.all > r.done ? '' : 'disabled'} class="${i === rec ? 'rec' : ''}"><span class="sc" data-sc="${r.id}">${f ? `<i>${f}</i>` : ''}${i === rec ? '<em>今天推薦</em>' : ''}</span><b>${r.n}</b><small>${r.d}</small><span class="qbar"><i style="width:${r.done ? Math.max(2, p) : 0}%"></i></span><small>${r.all > r.done ? `走過 ${p < 10 ? p.toFixed(1) : Math.round(p)}%` : r.all ? '全部走過了' : '還沒開放'}</small></button>`; }).join('')}</div><div class="survbox"><button type="button" class="survbtn exbtn" id="exBtn"${all > done ? '' : ' disabled'}>🧭 到處走走</button><small>點一個地區就出發，或到處走走（混合）。只出你從沒做過的題，每天會再多開一天份。<br>第一次遇到就答對，代幣雙倍（1 題 2 枚 🪙）。</small><span class="hint" id="exMsg" role="status"></span></div>`;
   $('exCard').classList.remove('hidden');
-  $('exBtn').onclick = startExplore;
+  $('exBtn').onclick = () => startExplore(); $('exCard').querySelectorAll('[data-sc]').forEach(x => { if (AV.scene) x.style.backgroundImage = trpBg(x.dataset.sc); }); $('exCard').querySelectorAll('[data-ex]').forEach(b => b.onclick = () => startExplore(+b.dataset.ex));
 }
-async function startExplore(){
+async function startExplore(at){   // at：第幾個地區；沒給就是混合
   const msg = t => { if ($('exMsg')) $('exMsg').textContent = t; }, btn = $('exBtn');
   if (!PIN_OK || !$('sname').value.trim()) { msg('請先填座號和密碼'); return; }
   btn.disabled = true;
@@ -2808,28 +2844,28 @@ async function startExplore(){
     await loadJt();
     if (!JT) throw new Error('jt');
     if (seat !== $('seat').value || !EX.seen) return;
-    const O = exOpen(), has = x => EX.seen.has(x), items = [];
+    const O = exOpen(), has = x => EX.seen.has(x), items = [], A = at >= 0 ? exAreas(O)[at] : null, my = A ? A.ids : null;
     // 每 20 題配一篇克漏字；做到一半的文章只出還沒做過的那幾格
-    const ps = shuffle(O.cloze.filter(c => [0, 1, 2, 3, 4].some(k => !has(c.id + k)))).slice(0, num >= 15 ? Math.max(1, Math.round(num / 20)) : 0);
+    const ps = shuffle((A ? A.cl : O.cloze).filter(c => [0, 1, 2, 3, 4].some(k => !has(c.id + k)))).slice(0, A ? A.c ? Math.max(1, Math.round(num / 5)) : 0 : num >= 15 ? Math.max(1, Math.round(num / 20)) : 0);
     if (ps.length) {
       msg('載入克漏字…');
       try { await loadCloze([...new Set(ps.map(c => c.u))]); } catch (e) { ps.length = 0; }
     }
     const blocks = ps.map(c => [0, 1, 2, 3, 4].filter(b => !has(c.id + b)).map(b => ({u: c.u, p: c.p, b})));
     const m = num - blocks.flat().length;
-    const jt = JT.idx.filter(qi => O.jt.has(qidOf(qi)) && !has(qidOf(qi)));
-    const main = [...new Set(DATA.days.slice(0, todayIdx() + 1).flat())].filter(qi => !has(qidOf(qi)));
+    const jt = JT.idx.filter(qi => O.jt.has(qidOf(qi)) && !has(qidOf(qi)) && (!my || my.has(qidOf(qi))));
+    const main = [...new Set(DATA.days.slice(0, todayIdx() + 1).flat())].filter(qi => !has(qidOf(qi)) && (!my || A.k && A.k.includes(DATA.bank[qi].k) && my.has(qidOf(qi))));
     const take = (list, n) => { if (n <= 0) return; const w = new Set(items.map(qi => DATA.bank[qi].w)), id = new Set(items.map(qidOf));
       items.push(...pickItems(list.filter(qi => !w.has(DATA.bank[qi].w) && !id.has(qidOf(qi))), n)); };
     take(jt, Math.round(m * 0.4)); take(main, m - items.length); take(jt, m - items.length);   // 哪邊快走完了就由另一邊補
     items.forEach(qi => blocks.push([qi]));
-    if (!blocks.length) { msg('太強了，目前開放的地方全部走過了！明天會再開一天份。'); return; }
+    if (!blocks.length) { msg(A ? A.c && !ps.length ? '文章載入失敗，請檢查網路後再試一次。' : '這裡全部走過了，換一個地區吧！' : '太強了，目前開放的地方全部走過了！明天會再開一天份。'); return; }
     msg('');
     pendingQuiz = null; pendingMakeup = null;
     session_days = new Set(DATA.labels.map((_, i) => i).slice(0, todayIdx() + 1));
     start(shuffle(blocks).flat());
-    session.explore = true; session.kind = 'all+jt';
-    session.rangeText = `未踏地探險｜${lab(0)}–${lab(todayIdx())}＋寂天 U1–U${JT_EXAM[1]}`;
+    session.explore = true; session.exAt = A ? at : -1; if (A) session.scn = A.id; session.kind = 'all+jt';
+    session.rangeText = `未踏地探險｜${A ? A.n + '｜' : ''}${lab(0)}–${lab(todayIdx())}＋寂天 U1–U${JT_EXAM[1]}`;
   } catch (e) { msg('題庫載入失敗，請重新整理頁面再試。'); }
   finally { btn.disabled = false; }
 }
@@ -3241,10 +3277,10 @@ function doQuit(){
   if (session && session.surv) clearInterval(session.surv.timer);
   if (session && session.bs) { bossStop(session); if (!session.log.length) { $('quiz').classList.remove('survmode'); bossClean(); } }
   if (session.i === 0 && !session.answered) { back(); return; } session.items = session.items.slice(0, session.i + (session.answered?1:0)); finish(); }
-function back(){ $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); }
+function back(){ tripOff(); $('rTrip').classList.add('hidden'); $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); }
 $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
-$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.jm) { const u = session.jm; back(); startJm(u >= 1 ? u : 0); return; } if (session.box) { back(); startBox(); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
+$('againBtn').onclick = () => { if (session.explore) { const a = session.exAt; back(); startExplore(a); return; } if (session.jm) { const u = session.jm; back(); startJm(u >= 1 ? u : 0); return; } if (session.box) { back(); startBox(); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
 document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   if (session && session.bs && session.bs.spKey && !session.answered) { if (/^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); session.bs.spKey(e.key.toLowerCase()); } return; }
@@ -4357,15 +4393,85 @@ async function finishBoss(s){
 $('meBoss').onclick = () => openBoss();
 $('meHero').onclick = () => openHero(jobOf(ME && ME.a) === 'free' ? 'job' : 'st');
 
+// ===================== 旅程條（12/29） =====================
+// 上課日 25 個人以上都會交今日任務，但打 BOSS、玩每日一關的只有一半。所以把變化放進大家本來就會做的那一份：
+// 進度條換成一段路，自己的角色答一題走一步，每一份換一個場景，路上會遇到同學（最近有練習的人）和夥伴聖獸，班上的聖獸在終點等。
+// 只有畫面：不影響計分、不給代幣（不然會變成一直開新的一份來刷）。右上角 🚶 可以收起來，記在這台裝置。
+let TRIP = null; const TRPKEY = 'tripOff', trpHid = () => { try { return localStorage.getItem(TRPKEY) === '1'; } catch (e) { return false; } };
+const trpCan = s => !!(s && !s.surv && !s.bs && !s.duel && !s.arena && s.items.length >= 5 && PIN_OK && heroOn() && AV.scenes && AV.map.scene);
+const trpUri = {};   // 場景先轉成一張圖：在測驗裡一直移動，用圖比用一大堆 SVG 省力
+function trpBg(id){ return trpUri[id] = trpUri[id] || 'url("data:image/svg+xml,' + encodeURIComponent(AV.scene(id).replace(/<g style="animation-delay[^>]*>.*?<\/g>/g, '').replace(/<svg [^>]*>/, '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 142 400 128" preserveAspectRatio="none" width="800" height="256">')) + '")'; }
+function tripStart(s){
+  tripOff(); $('rTrip').classList.add('hidden'); const can = trpCan(s); $('tripBtn').classList.toggle('hidden', !can); if (!can) return;
+  let n = 0; try { const k = 'tripN', o = JSON.parse(localStorage.getItem(k) || '{}'), d = twToday(); n = o.d === d ? o.n + 1 : 0; localStorage.setItem(k, JSON.stringify({d, n})); } catch (e) { n = Math.floor(Math.random() * 14); }
+  const t = twDay(), L = AV.scenes, sc = s.scn || L[((+t.day) * 5 + (+t.month) * 3 + n) % L.length], me = +$('seat').value;
+  // 遇到誰：今天練過的優先；再加一隻夥伴聖獸
+  const pool = shuffle((PLZ && PLZ.who || []).filter(p => p.s !== me && p.st)).sort((a, b) => (b.on ? 1 : 0) - (a.on ? 1 : 0)).slice(0, 8), who = pool.length ? pool[Math.floor(Math.random() * Math.min(pool.length, 6))] : null;
+  const pals = Object.keys(PALSAY).filter(k => AV.pal && AV.pal(k, 10)), pal = pals.length ? pals[Math.floor(Math.random() * pals.length)] : '', two = Math.random() < .5;
+  const F = []; if (who) F.push({p: who, at: two ? .34 : .68}); if (pal) F.push({pal, at: two ? .7 : .36});
+  TRIP = {s, sc, F, met: [], right: 0, run: 0}; $('tripBtn').setAttribute('aria-pressed', String(!trpHid())); if (trpHid()) return; trpDraw();
+}
+function trpDraw(){
+  const T = TRIP, el = $('trip'), B = PLAY() && PLAY().beasts && bstMine(); if (!T) return;
+  const f = x => x.p ? `<div class="trp-f" data-at="${x.at}" style="left:${7 + x.at * 84}%"><span class="trp-b" lang="en">${esc((AV.map.say[x.p.a && x.p.a.say] || {name: 'Hi!'}).name)}</span>${heroPic(Object.assign({}, x.p, {a: Object.assign({}, x.p.a, {pet: 'none'})}), {size: 66, mini: 1, still: 1})}</div>`
+    : `<div class="trp-f" data-at="${x.at}" style="left:${7 + x.at * 84}%"><span class="trp-b" lang="en">${esc(PALSAY[x.pal][0])}</span><span class="trp-p">${AV.pal(x.pal, 58)}</span></div>`;
+  el.innerHTML = `<div class="trp-w"><div class="trp-bg"></div><div class="trp-ds"></div>${T.F.map(f).join('')}<div class="trp-g" style="left:95.5%"><span>${B ? bstPic(B, 60) : '<span style="font-size:2.2rem;line-height:1">🏁</span>'}</span></div><div class="trp-me">${heroPic(heroMe(), {size: 78, mini: 1, still: 1})}</div></div>`;
+  el.classList.remove('hidden'); $('quiz').classList.add('trip-on'); trpFit(); trpMove(0);
+}
+function trpFit(){
+  const T = TRIP, el = $('trip'), w = el.clientWidth, h = el.clientHeight; if (!T || !w) return; T.w = w; T.ww = Math.round(w * (w < 560 ? 1.7 : 1.25));
+  const one = Math.round(h * 400 / 128), k = Math.ceil(T.ww / one), W = el.firstChild, bg = trpBg(T.sc); W.style.width = T.ww + 'px';
+  W.querySelector('.trp-bg').innerHTML = Array.from({length: k}, () => `<i style="width:${one}px"></i>`).join(''); W.querySelectorAll('.trp-bg i').forEach(i => { i.style.backgroundImage = bg; });
+}
+function trpMove(ok){   // ok：1 答對、-1 答錯、0 剛開始
+  const T = TRIP, el = $('trip'); if (!T || el.classList.contains('hidden') || !T.w) return; const s = T.s, n = s.items.length, done = s.i, x = Math.min(1, done / n), X = (7 + x * 84) / 100 * T.ww, me = el.querySelector('.trp-me');
+  me.style.left = X + 'px'; el.firstChild.style.setProperty('--cam', -Math.max(0, Math.min(T.ww - T.w, X - T.w * .38)) + 'px');
+  if (n <= 60) el.querySelector('.trp-ds').innerHTML = Array.from({length: n}, (_, i) => `<i class="trp-d${i < done ? T.log && T.log[i] ? ' r' : ' w' : ''}" style="left:${7 + (i + 1) / n * 84}%"></i>`).join('');
+  me.classList.remove('hop', 'run', 'oops'); void me.offsetWidth; if (ok) me.classList.add(ok < 0 ? 'oops' : T.run && T.run % 3 === 0 ? 'run' : 'hop');
+  el.querySelectorAll('.trp-f').forEach((f, i) => { const near = done > 0 && x >= +f.dataset.at - .03 && x <= +f.dataset.at + Math.max(.09, 1.2 / n); f.classList.toggle('on', near); if (x >= +f.dataset.at - .03 && done && !T.met.includes(T.F[i])) T.met.push(T.F[i]); });
+  el.querySelector('.trp-g').classList.toggle('in', x >= 1);
+}
+function tripStep(s){
+  const T = TRIP; if (!T || T.s !== s || session !== s) return; const ok = s.right > T.right; T.right = s.right; T.run = ok ? T.run + 1 : 0; (T.log = T.log || [])[s.i] = ok; T.ok = ok ? 1 : -1; const me = $('trip').querySelector('.trp-me'); if (me) { me.classList.remove('hop', 'run', 'oops'); void me.offsetWidth; me.classList.add(ok ? 'hop' : 'oops'); }
+}
+function tripOff(){ $('trip').classList.add('hidden'); $('trip').innerHTML = ''; $('quiz').classList.remove('trip-on'); }
+function tripEnd(s){   // 成績頁：走過哪裡、遇到誰（有同學的話可以去打招呼）
+  const T = TRIP, r = $('rTrip'); tripOff(); $('tripBtn').classList.add('hidden'); TRIP = null; r.classList.add('hidden'); if (!T || T.s !== s || trpHid() || s.log.length < 5) return;
+  const P = T.met.find(x => x.p), L = T.met.find(x => x.pal), nm = (AV.map.scene[T.sc] || {}).name || '', pn = L && (AV.items.beast.items.find(x => x.id === 'pal:' + L.pal) || {}).name;
+  r.innerHTML = `<div class="rtrip"><div class="pic">${AV.scene(T.sc)}<div class="grp">${P ? `<button type="button" id="rTripP" aria-label="看${esc(P.p.n)}的角色">${heroPic(Object.assign({}, P.p, {a: Object.assign({}, P.p.a, {pet: 'none'})}), {size: 104, mini: 1})}</button>` : ''}${heroPic(heroMe(), {size: 118, mini: 1})}${L ? AV.pal(L.pal, 84) : ''}</div></div><p><span>🚶 你走過了「${esc(nm)}」${P || L ? `，路上遇到${[P && `<b>${esc(P.p.n)}</b>`, L && esc(pn || '')].filter(Boolean).join('和')}` : ''}。</span>${P ? '<button type="button" class="minibtn" id="rTripH">👋 打招呼</button>' : ''}</p></div>`;
+  r.classList.remove('hidden'); if (P) { const go = () => plSee(P.p.s); $('rTripP').onclick = go; $('rTripH').onclick = go; }
+}
+$('tripBtn').onclick = () => { const h = !trpHid(); try { localStorage.setItem(TRPKEY, h ? '1' : '0'); } catch (e) {} $('tripBtn').setAttribute('aria-pressed', String(!h)); $('tripBtn').title = h ? '顯示旅程' : '收起旅程'; if (h) tripOff(); else trpDraw(); };
+addEventListener('resize', () => { if (TRIP && !$('trip').classList.contains('hidden')) { trpFit(); trpMove(0); } });
+
 // ===================== 每日一關 =====================
 // 一兩分鐘的小遊戲，考最近幾天的單字。伺服器說今天開哪一種（CH.mini），沒有就整塊不出現。伺服器那邊的說明在 Code.gs「每日一關」。
-const MNG = {   // 每種玩法：一句話、幾顆星的標準（tip）、開始玩（run）
-  pair: {say: '翻開兩張，把英文和中文配成一對', tip: '★★★ 翻 11 次以內、★★ 15 次以內', run: mnPair},
-  tf: {say: '英文配中文，對還是錯？6 秒內判斷', tip: '★★★ 12 題全對、★★ 錯 2 題以內、★ 對 6 題', run: mnTf},
-  spell: {say: '把打散的字母照順序點回去', tip: '★★★ 點錯 1 次以內、★★ 4 次以內', run: mnSpell},
-  pop: {say: '看中文，戳破對的那顆英文泡泡', tip: '★★★ 60 秒內戳完 14 顆、最多錯 1 次；★★ 時間內戳完；★ 戳破 7 顆', run: mnPop},
-  code: {say: '猜出藏起來的單字，6 次機會', tip: '★★★ 3 次以內猜到、★★ 5 次以內', run: mnCode}
+const MNG = {   // 每種玩法有三種變化（12/29），每星期換一種當「這星期的」，其他兩種想玩也可以。n 名字、say 一句話、tip 幾顆星的標準、ear 要能發音的裝置才有
+  // 伺服器只收「哪一關、幾顆星」，所以變化只在網頁，加新的不用重新部署。三種的難度要差不多，不然大家只會挑最簡單的
+  pair: {run: mnPair, v: [
+    {n: '原味', say: '翻開兩張，把英文和中文配成一對', tip: '★★★ 翻 11 次以內、★★ 15 次以內'},
+    {n: '用聽的', ear: 1, say: '英文那張只有聲音，聽到哪個字就找它的中文', tip: '★★★ 翻 13 次以內、★★ 18 次以內'},
+    {n: '大牌桌', say: '16 張牌、8 對，記得住嗎？', tip: '★★★ 翻 17 次以內、★★ 23 次以內'}]},
+  tf: {run: mnTf, v: [
+    {n: '原味', say: '英文配中文，對還是錯？6 秒內判斷', tip: '★★★ 12 題全對、★★ 錯 2 題以內、★ 對 6 題'},
+    {n: '越來越快', say: '答對一題就快一點，最快 3 秒。答錯會慢回來', tip: '★★★ 錯 1 題以內、★★ 錯 3 題以內、★ 對 6 題'},
+    {n: '抓假的', say: '三組裡面有一組配錯了，把它抓出來', tip: '★★★ 10 題全對、★★ 錯 2 題以內、★ 對 5 題'}]},
+  spell: {run: mnSpell, v: [
+    {n: '原味', say: '把打散的字母照順序點回去', tip: '★★★ 點錯 1 次以內、★★ 4 次以內'},
+    {n: '混進來的字母', say: '多了兩個不該在這裡的字母，別被騙了', tip: '★★★ 點錯 2 次以內、★★ 5 次以內'},
+    {n: '聽寫', ear: 1, say: '只有聲音，聽到什麼就拼什麼。想不起來可以看中文', tip: '★★★ 點錯 2 次以內、★★ 5 次以內'}]},
+  pop: {run: mnPop, v: [
+    {n: '原味', say: '看中文，戳破對的那顆英文泡泡', tip: '★★★ 60 秒內戳完 14 顆、最多錯 1 次；★★ 時間內戳完；★ 戳破 7 顆'},
+    {n: '反過來', say: '看英文，戳破對的那顆中文泡泡', tip: '★★★ 60 秒內戳完 14 顆、最多錯 1 次；★★ 時間內戳完；★ 戳破 7 顆'},
+    {n: '往上飄', say: '泡泡會一直往上飄，飄走之前戳破對的那顆', tip: '★★★ 80 秒內戳完 14 顆、最多錯 2 次；★★ 時間內戳完；★ 戳破 7 顆'}]},
+  code: {run: mnCode, v: [
+    {n: '原味', say: '猜出藏起來的單字，6 次機會', tip: '★★★ 3 次以內猜到、★★ 5 次以內'},
+    {n: '先看中文', say: '一開始就給中文，但是只有 4 次機會', tip: '★★★ 2 次以內猜到、★★ 3 次以內'},
+    {n: '長單字', say: '7 到 9 個字母，給你中文和第一個字母', tip: '★★★ 3 次以內猜到、★★ 5 次以內'}]}
 };
+// 這星期輪到哪一種：每星期往下一種，五關錯開，同一個星期才不會全部都是原味
+function mnVi(g){ const m = MNO(), w = Math.round(Date.parse((m ? m.week : '2026-12-28') + 'T00:00:00Z') / 6048e5) - 2974, v = (((w + ({pair: 0, tf: 0, spell: 1, pop: 2, code: 1}[g] || 0)) % 3) + 3) % 3; return MNG[g].v[v].ear && !TTS.ok ? 0 : v; }
+const mnV = (g, v) => MNG[g].v[v == null ? mnVi(g) : v];
 const MNO = () => (CH && CH.seat === $('seat').value && CH.mini && window.AV && AV.boss && CH.mini) || null;
 let MN = null;   // 正在玩的這一局：{g, t0, seed, over, timers, miss}
 const mnMine = {};   // 剛剛才過關、伺服器的快取還沒跟上的：{座號|星期: {玩法: 幾顆星}}
@@ -4470,7 +4576,7 @@ function drawAgenda(){
   if (T && !T.off) { const l = Math.max(0, T.need - T.n); add(T.open.length ? AV.thief(38) : '🌙', T.open.length && l ? '抓夜賊' : '守夜', T.me ? `你是第 ${T.me} 個${l ? `，還差 ${l} 人` : ''}` : l ? `還差 ${l} 人，練習就算` : `${T.n} 人，今晚安全`, () => goCard('tfCard'), T.me && (!T.open.length || !l), T.open.length && l); }
   add('🎯', '今日挑戰', n === 3 ? '三項都完成了' : `完成 ${n} / 3`, () => goCard('chCard'), n === 3);
   if (B && P.fed) { const h = B.need ? `${B.ate || 0} / ${B.need} 人餵過` : B.name; add(bstPic(B, 40), '餵聖獸', P.fed.today ? `今天餵了 ${P.fed.today} 枚` : h, () => goCard('bstCard'), P.fed.today > 0); }
-  if (MNO()) add('🎲', '每日一關', g ? g.name || (MNG[g.id] || {}).name || '一兩分鐘' : '今天過關了', () => g ? openMini(g.id) : goCard('mnCard'), !g);
+  if (MNO()) add('🎲', '每日一關', g ? ((MNO().list.find(y => y.id === g) || {}).name || '一兩分鐘') + (mnVi(g) ? '・' + mnV(g).n : '') : '今天過關了', () => g ? openMini(g) : goCard('mnCard'), !g);
   if (O) { const C = O.chain, me = C.L[C.L.length - 1][1] === +s; add('🔗', '單字接龍', me ? '等別人接你的字' : `接 ${C.need.l || '任何'} 開頭的字`, openChain, C.my.d > 0 || me); const l = arTodo(O.arena).length; if (O.arena.L.length) add('🏟️', '擂台', l ? `${l} 座還沒過關` : '都打過了', () => openArena(), !l); }
   if (CH.box && BX.m && BX.seat === s && EX.land && EX.land.jw) { const J = jmAll(); if (J.t) add('🗺️', '段考地圖', `答對過 ${Math.round(J.a / J.t * 100)}%`, () => goCard('jmCard'), J.b === J.t); }
   if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
@@ -4896,7 +5002,7 @@ async function finishArena(s, again){
 }
 
 // ---------- 首頁的卡片、成績頁的按鈕
-function mnBtn(g){ const m = MNO(), x = m.list.find(y => y.id === g); return `<button type="button" class="mngo" data-mn="${g}"><i>${x.icon}</i><span><b>${esc(x.name)}</b>${MNG[g].say}</span><em>開始 →</em></button>`; }
+function mnBtn(g){ const m = MNO(), x = m.list.find(y => y.id === g); return `<button type="button" class="mngo" data-mn="${g}"><i>${x.icon}</i><span><b>${esc(x.name)}${mnVi(g) ? ` <span class="mnvt">${mnV(g).n}</span>` : ''}</b>${mnV(g).say}</span><em>開始 →</em></button>`; }
 function mnStamps(){
   const m = MNO(), st = mnStar();
   return `<div class="mnst">${m.list.map((x, i) => { const n = st[x.id] || 0, on = m.open.includes(x.id); return `<button type="button" data-mn="${x.id}" class="${n ? 'got' : ''}${on && !n ? ' now' : ''}"${on ? '' : ' disabled'} aria-label="${esc(x.name)}，${n ? n + ' 顆星' : on ? '今天可以玩' : '還沒開'}"><i>${x.icon}</i><small>${esc(x.name)}</small>${n ? starsOf(n) : `<small>${on ? '可以玩' : '週' + '一二三四五'[i]}</small>`}</button>`; }).join('')}</div>`;
@@ -4922,22 +5028,23 @@ function mnNotice(){   // 開張通知，每個人一次
 
 // ---------- 開一局
 function mnStop(){ if (MN) { MN.over = 1; MN.timers.forEach(t => { clearInterval(t); clearTimeout(t); }); } }
-function openMini(g){
+function openMini(g, v){
   const m = MNO(); if (!m) return;
   mnStop(); MN = null; $('miniModal').classList.remove('hidden');
   const x = m.list.find(y => y.id === g);
-  $('mnIcon').textContent = x ? x.icon : '🎲'; $('mnTitle').textContent = x ? x.name : '每日一關'; $('mnSub').textContent = x ? MNG[g].say : '每天換一種玩法，考最近幾天的單字';
+  $('mnIcon').textContent = x ? x.icon : '🎲'; $('mnTitle').textContent = x ? x.name : '每日一關'; $('mnSub').textContent = x ? '選一種玩法' : '每天換一種玩法，考最近幾天的單字';
   if (!x) { const t = mnToday(); $('mnBody').innerHTML = `${t ? mnBtn(t) : ''}${mnStamps()}<div class="hint">${mnGoal()}</div>`; $('mnBody').querySelectorAll('[data-mn]').forEach(b => b.onclick = () => openMini(b.dataset.mn)); return; }
-  $('mnBody').innerHTML = `<div class="mnend"><p>${MNG[g].say}。</p><p class="hint">${MNG[g].tip}。過關之後還可以再玩。</p><p class="hint">★ ${m.coin[1]}・★★ ${m.coin[2]}・★★★ ${m.coin[3]} 🪙（一星期領一次，之後星星變多會補差額）</p><button type="button" class="primary" id="mnStart">開始</button></div>`;
-  $('mnStart').onclick = () => mnPlay(g); $('mnStart').focus({preventScroll: true});
+  const wk = mnVi(g), at = v == null ? wk : v, V = MNG[g].v[at];
+  $('mnBody').innerHTML = `<div class="mnvs" role="group" aria-label="玩法">${MNG[g].v.map((y, i) => y.ear && !TTS.ok ? '' : `<button type="button" data-v="${i}" aria-pressed="${i === at}">${i === wk ? '<em>這星期</em>' : ''}${y.n}</button>`).join('')}</div><div class="mnend"><p>${V.say}。</p><p class="hint">${V.tip}。三種玩法的星星一起算，過關之後還可以再玩。</p><p class="hint">★ ${m.coin[1]}・★★ ${m.coin[2]}・★★★ ${m.coin[3]} 🪙（一星期領一次，之後星星變多會補差額）</p><button type="button" class="primary" id="mnStart">開始</button></div>`;
+  $('mnBody').querySelectorAll('[data-v]').forEach(b => b.onclick = () => openMini(g, +b.dataset.v)); $('mnStart').onclick = () => mnPlay(g, at); $('mnStart').focus({preventScroll: true});
 }
 $('mnClose').onclick = () => { mnStop(); MN = null; $('miniModal').classList.add('hidden'); drawMini(); };
-function mnPlay(g){
-  mnStop();
+function mnPlay(g, v){
+  mnStop(); v = v == null ? mnVi(g) : v; { const x = MNO().list.find(y => y.id === g); $('mnTitle').textContent = x.name + (v ? '・' + MNG[g].v[v].n : ''); $('mnSub').textContent = MNG[g].v[v].say; }
   const first = !mnStar()[g] && !(mnPlay.did || {})[$('seat').value + g + twToday()]; (mnPlay.did = mnPlay.did || {})[$('seat').value + g + twToday()] = 1;
   let h = 2166136261; for (const c of twToday() + g + (first ? '' : Math.random())) h = Math.imul(h ^ c.charCodeAt(0), 16777619);   // 第一次玩：全校同一批字，可以一起討論；再玩就換一批
   const rnd = () => { h = h + 0x6D2B79F5 | 0; let t = Math.imul(h ^ h >>> 15, 1 | h); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
-  const G = MN = {g, t0: Date.now(), over: 0, timers: [], miss: [], mix: a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }, rnd};
+  const G = MN = {g, v, t0: Date.now(), over: 0, timers: [], miss: [], mix: a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }, rnd};
   $('mnBody').parentNode.scrollTop = 0; MNG[g].run(G, $('mnBody'));
 }
 const mnLater = (G, f, ms) => G.timers.push(setTimeout(() => { if (MN === G && !G.over) f(); }, ms));
@@ -4953,44 +5060,61 @@ const mnClash = (a, b) => a === b || DATA.gl[a].includes(mnZh(b)) || DATA.gl[b].
 const mnTop = (l, r) => `<div class="mntop"><span>${l}</span><span>${r}</span></div>`;
 
 function mnPair(G, el){
-  const ws = G.mix(mnPool(18, w => w.length <= 11 && mnZh(w).length <= 6)).slice(0, 6), C = G.mix(ws.flatMap(w => [{w, t: w, en: 1}, {w, t: mnZh(w)}])); let up = [], turns = 0, left = 6, lock = 0;
+  const N = G.v === 2 ? 8 : 6, ear = G.v === 1, A = [[11, 15], [13, 18], [17, 23]][G.v], ws = G.mix(mnPool(18, w => w.length <= 11 && mnZh(w).length <= 6)).slice(0, N), C = G.mix(ws.flatMap(w => [{w, t: w, en: 1}, {w, t: mnZh(w)}])); let up = [], turns = 0, left = N, lock = 0;
   el.innerHTML = `<div id="mnTop"></div><div class="mnbar"><i></i></div><div class="mnpair">${C.map((c, i) => `<button type="button" data-i="${i}" aria-label="第 ${i + 1} 張，蓋著">？</button>`).join('')}</div><div class="mnmsg" role="status"></div>`;
-  const B = [...el.querySelectorAll('.mnpair button')], top = () => { $('mnTop').innerHTML = mnTop(`還有 ${left} 對`, `翻了 ${turns} 次`); el.querySelector('.mnbar i').style.width = (6 - left) / 6 * 100 + '%'; };
-  const flip = (i, on) => { const c = C[i]; B[i].textContent = on ? c.t : '？'; B[i].classList.toggle('up', !!on); B[i].lang = on && c.en ? 'en' : 'zh-Hant'; B[i].setAttribute('aria-label', on ? c.t : `第 ${i + 1} 張，蓋著`); };
+  const B = [...el.querySelectorAll('.mnpair button')], top = () => { $('mnTop').innerHTML = mnTop(`還有 ${left} 對`, `翻了 ${turns} 次`); el.querySelector('.mnbar i').style.width = (N - left) / N * 100 + '%'; };
+  const flip = (i, on) => { const c = C[i], hid = ear && c.en && !c.ok; if (on && hid) TTS.say(c.w); B[i].textContent = on ? hid ? '🔊' : c.t : '？'; B[i].classList.toggle('up', !!on); B[i].lang = on && c.en ? 'en' : 'zh-Hant'; B[i].setAttribute('aria-label', on ? hid ? '聲音' : c.t : `第 ${i + 1} 張，蓋著`); };
   top();
   B.forEach((b, i) => b.onclick = () => {
+    if (ear && C[i].en && !G.over && !lock && (C[i].ok || up.includes(i))) TTS.say(C[i].w);   // 再按一次可以再聽
     if (G.over || lock || C[i].ok || up.includes(i)) return;
     flip(i, 1); up.push(i); if (up.length < 2) return;
     turns++; const [a, z] = up;
-    if (C[a].w === C[z].w) { [a, z].forEach(k => { C[k].ok = 1; B[k].classList.add('ok'); }); up = []; left--; mnTone(1); if (TTS.auto) TTS.say(C[a].w); el.querySelector('.mnmsg').innerHTML = `✅ <b lang="en">${esc(C[a].w)}</b> ${esc(DATA.gl[C[a].w])}`; top(); if (!left) mnLater(G, () => mnEnd(G, turns <= 11 ? 3 : turns <= 15 ? 2 : 1, `6 對都找到了，一共翻了 ${turns} 次`, ws), 900); return; }
+    if (C[a].w === C[z].w) { [a, z].forEach(k => { C[k].ok = 1; B[k].classList.add('ok'); B[k].textContent = C[k].t; }); up = []; left--; mnTone(1); if (TTS.auto) TTS.say(C[a].w); el.querySelector('.mnmsg').innerHTML = `✅ <b lang="en">${esc(C[a].w)}</b> ${esc(DATA.gl[C[a].w])}`; top(); if (!left) mnLater(G, () => mnEnd(G, turns <= A[0] ? 3 : turns <= A[1] ? 2 : 1, `${N} 對都找到了，一共翻了 ${turns} 次`, ws), 900); return; }
     lock = 1; [a, z].forEach(k => B[k].classList.add('no')); top();
     mnLater(G, () => { [a, z].forEach(k => { flip(k, 0); B[k].classList.remove('no'); }); up = []; lock = 0; }, 1000);
   });
 }
+function mnFake(G, el){   // 抓假的：三組配對，一組是錯的
+  const P = mnPool(30), ws = G.mix(P); let i = 0, right = 0;
+  const ask = () => {
+    if (i >= 10) { mnEnd(G, right === 10 ? 3 : right >= 8 ? 2 : right >= 5 ? 1 : 0, `10 題抓到 ${right} 個`, G.miss); return; }
+    const T = [0, 1, 2].map(k => ws[(i * 3 + k) % ws.length]), bad = Math.floor(G.rnd() * 3), cand = G.mix(P.filter(x => !T.includes(x) && T.every(t => !mnClash(x, t)))), fake = mnZh(cand.find(x => mnPos(x) === mnPos(T[bad])) || cand[0]), t0 = Date.now(); let done = 0;
+    el.innerHTML = `${mnTop(`第 ${i + 1} / 10 題`, `抓到 ${right} 個`)}<div class="mnbar"><i style="width:100%"></i></div><div class="mnask" style="font-size:1.15rem">哪一組配錯了？</div><div class="mnfk">${T.map((w, k) => `<button type="button" data-k="${k}"><b lang="en">${esc(w)}</b><span>${esc(k === bad ? fake : mnZh(w))}</span></button>`).join('')}</div><div class="mnmsg" role="status"></div>`;
+    const bar = el.querySelector('.mnbar i'), end = k => {
+      if (done || G.over) return; done = 1; clearInterval(tk); const ok = k === bad, w = T[bad]; if (ok) right++; else G.miss.push(w); mnTone(ok);
+      el.querySelectorAll('.mnfk button').forEach((b, n) => { b.disabled = true; if (n === bad) { b.classList.add('hit'); b.querySelector('span').innerHTML = `<s>${esc(fake)}</s> ${esc(mnZh(w))}`; } else if (n === k) b.classList.add('no'); });
+      el.querySelector('.mnmsg').innerHTML = `${ok ? '✅ 抓到了' : k == null ? '⏱ 時間到' : '✗ 這組是對的'}　<b lang="en">${esc(w)}</b> ${esc(DATA.gl[w])}`; i++; mnLater(G, ask, ok ? 1100 : 2400);
+    }, tk = setInterval(() => { const l = 1 - (Date.now() - t0) / 12000; bar.style.width = Math.max(0, l) * 100 + '%'; bar.classList.toggle('low', l < .3); if (l <= 0) end(null); }, 100);
+    G.timers.push(tk); el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => end(+b.dataset.k));
+  };
+  ask();
+}
 function mnTf(G, el){
+  if (G.v === 2) return mnFake(G, el); let sec = 6; const fast = G.v === 1;
   const P = mnPool(24), ws = G.mix(P).slice(0, 12), yes = G.mix(ws.map((_, i) => i % 2 === 0)); let i = 0, right = 0;
   const ask = () => {
-    if (i >= ws.length) { mnEnd(G, right === 12 ? 3 : right >= 10 ? 2 : right >= 6 ? 1 : 0, `12 題對了 ${right} 題`, G.miss); return; }
+    if (i >= ws.length) { mnEnd(G, right >= (fast ? 11 : 12) ? 3 : right >= (fast ? 9 : 10) ? 2 : right >= 6 ? 1 : 0, `12 題對了 ${right} 題`, G.miss); return; }
     const w = ws[i], cand = G.mix(P.filter(x => !mnClash(x, w))), z = yes[i] ? mnZh(w) : mnZh(cand.find(x => mnPos(x) === mnPos(w)) || cand[0]), t0 = Date.now(); let done = 0;
-    el.innerHTML = `${mnTop(`第 ${i + 1} / 12 題`, `對 ${right} 題`)}<div class="mnbar"><i style="width:100%"></i></div><div class="mnask"><span lang="en">${esc(w)}</span><br>＝ ${esc(z)}？</div><div class="mntwo"><button type="button" data-a="1" style="background:#2f8f5b">⭕ 對</button><button type="button" data-a="0" style="background:#b8323f">❌ 不對</button></div><div class="mnmsg" role="status"></div>`;
+    el.innerHTML = `${mnTop(`第 ${i + 1} / 12 題${fast ? `・${+sec.toFixed(1)} 秒` : ''}`, `對 ${right} 題`)}<div class="mnbar"><i style="width:100%"></i></div><div class="mnask"><span lang="en">${esc(w)}</span><br>＝ ${esc(z)}？</div><div class="mntwo"><button type="button" data-a="1" style="background:#2f8f5b">⭕ 對</button><button type="button" data-a="0" style="background:#b8323f">❌ 不對</button></div><div class="mnmsg" role="status"></div>`;
     const bar = el.querySelector('.mnbar i'), end = a => {
-      if (done || G.over) return; done = 1; clearInterval(tk); const ok = a === yes[i]; if (ok) right++; else G.miss.push(w); mnTone(ok);
+      if (done || G.over) return; done = 1; clearInterval(tk); const ok = a === yes[i]; if (ok) right++; else G.miss.push(w); if (fast) sec = ok ? Math.max(3, sec - .4) : Math.min(6, sec + 1); mnTone(ok);
       el.querySelectorAll('.mntwo button').forEach(b => b.disabled = true);
       el.querySelector('.mnmsg').innerHTML = `${ok ? '✅ 答對了' : a == null ? '⏱ 時間到' : '✗ 看錯了'}　<b lang="en">${esc(w)}</b> ${esc(DATA.gl[w])}`;
       i++; mnLater(G, ask, ok ? 700 : 2200);
-    }, tk = setInterval(() => { const l = 1 - (Date.now() - t0) / 6000; bar.style.width = Math.max(0, l) * 100 + '%'; bar.classList.toggle('low', l < .35); if (l <= 0) end(null); }, 100);
+    }, ms = sec * 1000, tk = setInterval(() => { const l = 1 - (Date.now() - t0) / ms; bar.style.width = Math.max(0, l) * 100 + '%'; bar.classList.toggle('low', l < .35); if (l <= 0) end(null); }, 100);
     G.timers.push(tk); el.querySelectorAll('[data-a]').forEach(b => b.onclick = () => end(b.dataset.a === '1'));
   };
   ask();
 }
 function mnSpell(G, el){
-  const ws = G.mix(mnPool(18, w => /^[a-z]{4,10}$/.test(w))).slice(0, 6); let i = 0, bad = 0;
+  const ws = G.mix(mnPool(18, w => /^[a-z]{4,10}$/.test(w) && !(G.v === 2 && HOMO.has(w)))).slice(0, 6), more = G.v === 1, ear = G.v === 2, A = [[1, 4], [2, 5], [2, 5]][G.v]; let i = 0, bad = 0;
   const ask = () => {
-    if (i >= 6) { mnEnd(G, bad <= 1 ? 3 : bad <= 4 ? 2 : 1, `6 個字都拼好了，點錯 ${bad} 次`, G.miss.length ? G.miss : ws); return; }
-    const w = ws[i]; let L = G.mix([...w]), k = 0, slip = 0; for (let t = 0; t < 9 && L.join('') === w; t++) L = G.mix(L);
-    el.innerHTML = `<div id="mnTop"></div><div class="mnbar"><i style="width:${i / 6 * 100}%"></i></div><div class="mnask">${esc(mnZh(w))}<small>${esc(mnPos(w))}　${TTS.ok ? '<button type="button" class="ghostbtn" id="mnHear">🔊 聽發音</button>' : ''}</small></div><div class="mnslots">${L.map(() => '<i lang="en"></i>').join('')}</div><div class="mntiles">${L.map(c => `<button type="button" lang="en">${c}</button>`).join('')}</div><div class="mnmsg" role="status"></div>`;
+    if (i >= 6) { mnEnd(G, bad <= A[0] ? 3 : bad <= A[1] ? 2 : 1, `6 個字都拼好了，點錯 ${bad} 次`, G.miss.length ? G.miss : ws); return; }
+    const w = ws[i], xs = more ? G.mix([...'aeioubcdfghlmnprst'].filter(c => !w.includes(c))).slice(0, 2) : []; let L = G.mix([...w, ...xs]), k = 0, slip = 0; for (let t = 0; t < 9 && L.join('') === w; t++) L = G.mix(L);
+    el.innerHTML = `<div id="mnTop"></div><div class="mnbar"><i style="width:${i / 6 * 100}%"></i></div><div class="mnask">${ear ? '<span id="mnZhs">👂</span>' : esc(mnZh(w))}<small>${ear ? '' : esc(mnPos(w)) + '　'}${TTS.ok ? `<button type="button" class="ghostbtn" id="mnHear">🔊 ${ear ? '再聽一次' : '聽發音'}</button>` : ''}${ear ? ' <button type="button" class="ghostbtn" id="mnSee">看中文</button>' : ''}</small></div><div class="mnslots">${[...w].map(() => '<i lang="en"></i>').join('')}</div><div class="mntiles">${L.map(c => `<button type="button" lang="en">${c}</button>`).join('')}</div><div class="mnmsg" role="status"></div>`;
     const top = () => $('mnTop').innerHTML = mnTop(`第 ${i + 1} / 6 個字`, `點錯 ${bad} 次`), sl = el.querySelectorAll('.mnslots i'), msg = el.querySelector('.mnmsg'); top();
-    if ($('mnHear')) $('mnHear').onclick = () => TTS.say(w);
+    if ($('mnHear')) $('mnHear').onclick = () => TTS.say(w); if (ear) { TTS.say(w); $('mnSee').onclick = () => { $('mnZhs').textContent = mnZh(w); $('mnSee').remove(); }; }
     el.querySelectorAll('.mntiles button').forEach(b => b.onclick = () => {
       if (G.over || k >= w.length) return;
       if (b.textContent !== w[k]) {
@@ -5004,42 +5128,58 @@ function mnSpell(G, el){
   };
   ask();
 }
+function mnRise(G, el){   // 往上飄：六條水道，泡泡飄到頂就換一顆從下面上來。畫面上一定有要找的那一顆
+  const P = G.mix(mnPool(24, w => w.length <= 9)), Q = P.slice(0, 14), LEN = 80000; let k = 0, bad = 0, q = '', end = Date.now() + LEN, last = performance.now();
+  el.innerHTML = '<div id="mnTop"></div><div class="mnbar"><i></i></div><div class="mnask" aria-live="polite"></div><div class="mnpool rise"><div class="mnsea" aria-hidden="true">' + AV.scene('sea') + '</div><div class="mnbub"></div></div><div class="mnmsg" role="status"></div>';
+  const bar = el.querySelector('.mnbar i'), box = el.querySelector('.mnbub'), msg = el.querySelector('.mnmsg'), todo = new Set(Q), H = 330, B = [];
+  const top = () => $('mnTop').innerHTML = mnTop(`戳破 ${k} / 14 顆`, `錯 ${bad} 次`), on = () => B.map(b => b.w);
+  const fresh = b => { const free = P.filter(w => !on().includes(w)); b.w = !on().includes(q) && q ? q : free.find(w => todo.has(w) && G.rnd() < .6) || free[Math.floor(G.rnd() * free.length)]; const m = B.find(o => o !== b && o.c === b.c && o.w && !o.dead); b.y = Math.min(-64 - G.rnd() * 40, m ? m.y - 78 : 0); b.x = b.c * 32.6 + 1.5 + G.rnd() * 3; b.el.textContent = b.w; b.el.classList.remove('pop', 'no'); b.dead = 0; put(b); };
+  const put = b => { b.el.style.left = b.x + '%'; b.el.style.transform = `translateY(${(H - b.y - 60).toFixed(1)}px)`; };
+  const ask = () => { const vis = B.filter(b => !b.dead && b.y < H * .55 && todo.has(b.w)).sort((a, b) => a.y - b.y); q = vis.length ? vis[Math.floor(G.rnd() * vis.length)].w : [...todo][0]; if (!on().includes(q)) { const b = B.slice().sort((a, z) => z.y - a.y)[0]; fresh(b); } el.querySelector('.mnask').textContent = mnZh(q); top(); };
+  for (let i = 0; i < 6; i++) { const e = document.createElement('button'); e.type = 'button'; e.lang = 'en'; box.appendChild(e); const b = {el: e, c: i % 3, w: '', v: [34, 42, 38][i % 3]}; B.push(b); fresh(b); b.y = [20, 60, 0][i % 3] + (i < 3 ? 170 : 0); put(b);   // 同一條水道速度一樣，才不會疊在一起
+    e.onpointerdown = e.onclick = ev => { if (ev.type === 'click' && ev.detail) return; if (G.over || b.dead) return; const w = b.w;   // 會動的東西用按下去的那一刻算，不然常常點不到
+      if (w !== q) { bad++; end -= 3000; if (!G.miss.includes(q)) G.miss.push(q); mnTone(0); e.classList.add('no'); setTimeout(() => e.classList.remove('no'), 400); msg.innerHTML = `少 3 秒。<b lang="en">${esc(w)}</b> 是「${esc(mnZh(w))}」`; top(); return; }
+      k++; todo.delete(w); mnTone(1); b.dead = 1; e.classList.add('pop'); msg.innerHTML = `✅ <b lang="en">${esc(w)}</b> ${esc(DATA.gl[w])}`; if (!todo.size) { top(); mnEnd(G, bad <= 2 ? 3 : 2, `14 顆都戳破了，錯 ${bad} 次，還剩 ${Math.ceil((end - Date.now()) / 1000)} 秒`, G.miss); return; } ask(); mnLater(G, () => fresh(b), 260); }; }
+  ask(); const tick = now => { if (G.over || MN !== G) return; const d = Math.min(80, now - last) / 1000; last = now; B.forEach(b => { if (b.dead) return; b.y += b.v * d; if (b.y > H) { fresh(b); } else put(b); }); requestAnimationFrame(tick); }; requestAnimationFrame(tick);
+  G.timers.push(setInterval(() => { if (G.over) return; const l = (end - Date.now()) / LEN; bar.style.width = Math.max(0, l) * 100 + '%'; bar.classList.toggle('low', l < .25); if (l <= 0) mnEnd(G, k >= 7 ? 1 : 0, `時間到，戳破了 ${k} 顆`, G.miss); }, 100));
+}
 function mnPop(G, el){
-  const P = G.mix(mnPool(24, w => w.length <= 14)), Q = P.slice(0, 14); let show = P.slice(0, 8), k = 0, bad = 0, end = Date.now() + 60000;
+  if (G.v === 2 && !RM()) return mnRise(G, el);   // 設定「減少動態」的人玩原味
+  const rev = G.v === 1, face = w => rev ? mnZh(w) : w, P = G.mix(mnPool(24, w => w.length <= 14 && (!rev || mnZh(w).length <= 7))), Q = P.slice(0, 14); let show = P.slice(0, 8), k = 0, bad = 0, end = Date.now() + 60000;
   el.innerHTML = '<div id="mnTop"></div><div class="mnbar"><i></i></div><div class="mnask" aria-live="polite"></div><div class="mnpool"><div class="mnsea" aria-hidden="true">' + (window.AV && AV.scene ? AV.scene('sea') : '') + '</div><div class="mnbub"></div></div><div class="mnmsg" role="status"></div>';
   const bar = el.querySelector('.mnbar i'), box = el.querySelector('.mnbub'), msg = el.querySelector('.mnmsg');
   let q = '';
   const top = () => $('mnTop').innerHTML = mnTop(`戳破 ${k} / 14 顆`, `錯 ${bad} 次`), over = t => mnEnd(G, t ? (k >= 7 ? 1 : 0) : bad <= 1 ? 3 : 2, t ? `時間到，戳破了 ${k} 顆` : `14 顆都戳破了，錯 ${bad} 次，還剩 ${Math.ceil((end - Date.now()) / 1000)} 秒`, G.miss);
-  const todo = new Set(Q), ask = () => { q = G.mix(show.filter(w => todo.has(w)))[0]; el.querySelector('.mnask').textContent = mnZh(q); top(); };
-  const draw = () => { box.innerHTML = show.map(w => `<button type="button" lang="en">${esc(w)}</button>`).join(''); [...box.children].forEach((b, i) => b.onclick = () => {
+  const todo = new Set(Q), ask = () => { q = G.mix(show.filter(w => todo.has(w)))[0]; const A = el.querySelector('.mnask'); A.textContent = rev ? q : mnZh(q); A.lang = rev ? 'en' : 'zh-Hant'; top(); };
+  const draw = () => { box.innerHTML = show.map(w => `<button type="button" lang="${rev ? 'zh-Hant' : 'en'}">${esc(face(w))}</button>`).join(''); [...box.children].forEach((b, i) => b.onclick = () => {
     if (G.over || b.classList.contains('pop')) return; const w = show[i];
     if (w !== q) { bad++; end -= 3000; if (!G.miss.includes(q)) G.miss.push(q); mnTone(0); b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 400); msg.innerHTML = `少 3 秒。<b lang="en">${esc(w)}</b> 是「${esc(mnZh(w))}」`; top(); return; }
     k++; todo.delete(w); mnTone(1); b.classList.add('pop'); msg.innerHTML = `✅ <b lang="en">${esc(w)}</b> ${esc(DATA.gl[w])}`;
     if (!todo.size) { top(); over(0); return; }
     const nx = P.find(x => todo.has(x) && !show.includes(x)) || P.find(x => !todo.has(x) && !show.includes(x) && x !== w); show[i] = nx; ask();   // 換一顆新的泡泡上來
-    mnLater(G, () => { b.classList.remove('pop'); b.textContent = show[i]; }, 220);
+    mnLater(G, () => { b.classList.remove('pop'); b.textContent = face(show[i]); }, 220);
   }); };
   draw(); ask();
   G.timers.push(setInterval(() => { if (G.over) return; const l = (end - Date.now()) / 60000; bar.style.width = Math.max(0, l) * 100 + '%'; bar.classList.toggle('low', l < .25); if (l <= 0) over(1); }, 100));
 }
 function mnCode(G, el){
-  const w = G.mix(mnPool(10, x => /^[a-z]{4,6}$/.test(x)))[0], n = w.length, rows = [], key = {}; let cur = '';
+  const zh0 = G.v > 0, long = G.v === 2, MAX = G.v === 1 ? 4 : 6, A = [[3, 5], [2, 3], [3, 5]][G.v], w = G.mix(mnPool(10, x => (long ? /^[a-z]{7,9}$/ : /^[a-z]{4,6}$/).test(x)))[0], n = w.length, rows = [], key = {}; let cur = long ? w[0] : '';
   const KB = ['qwertyuiop', 'asdfghjkl', '+zxcvbnm-'];
   const mark = t => { const r = [...t].map((c, i) => c === w[i] ? 'g' : 'x'), pool = [...w].filter((c, i) => t[i] !== c); [...t].forEach((c, i) => { const j = pool.indexOf(c); if (r[i] === 'x' && j >= 0) { r[i] = 'y'; pool.splice(j, 1); } }); return r; };
   let note = '';
   const put = c => {
-    if (G.over || rows.length >= 6) return; note = '';
-    if (c === '-') cur = cur.slice(0, -1);
+    if (G.over || rows.length >= MAX) return; note = '';
+    if (c === '-') cur = long && cur.length <= 1 ? cur : cur.slice(0, -1);
     else if (c === '+') {
       if (cur.length < n) note = `要 ${n} 個字母`;
-      else { const m = mark(cur); rows.push([cur, m]); m.forEach((x, i) => { const o = key[cur[i]]; if (x === 'g' || (x === 'y' && o !== 'g') || !o) key[cur[i]] = x; }); const hit = cur === w; cur = ''; mnTone(hit);
-        if (hit || rows.length >= 6) { draw(); mnLater(G, () => mnEnd(G, hit && rows.length <= 3 ? 3 : hit && rows.length <= 5 ? 2 : 1, hit ? `第 ${rows.length} 次就猜到了` : '這次沒猜到，把它記起來就好', [w]), 900); G.lock = 1; return; } }
+      else { const m = mark(cur); rows.push([cur, m]); m.forEach((x, i) => { const o = key[cur[i]]; if (x === 'g' || (x === 'y' && o !== 'g') || !o) key[cur[i]] = x; }); const hit = cur === w; cur = long ? w[0] : ''; mnTone(hit);
+        if (hit || rows.length >= MAX) { cur = ''; draw(); mnLater(G, () => mnEnd(G, hit && rows.length <= A[0] ? 3 : hit && rows.length <= A[1] ? 2 : 1, hit ? `第 ${rows.length} 次就猜到了` : '這次沒猜到，把它記起來就好', [w]), 900); G.lock = 1; return; } }
     } else if (cur.length < n && !G.lock) cur += c;
     draw();
   };
   const draw = () => {
     const say = ['g', 'y', 'x'].map((c, i) => ['位置對', '有這個字母、位置不對', '沒有'][i]);
-    el.innerHTML = `${mnTop(`${n} 個字母的字`, `第 ${Math.min(6, rows.length + 1)} / 6 次`)}<div class="mnask" style="font-size:1.1rem">${rows.length >= 3 ? `提示：${esc(DATA.gl[w])}` : `<small>最近幾天的單字。猜 3 次以後會給中文提示</small>`}</div><div class="mnwd" lang="en">${Array.from({length: 6}, (_, i) => `<div>${Array.from({length: n}, (_, j) => { const r = rows[i], c = r ? r[0][j] : i === rows.length ? cur[j] || '' : ''; return `<i class="${r ? r[1][j] : ''}"${r ? ` aria-label="${c} ${say['gyx'.indexOf(r[1][j])]}"` : ''}>${c}</i>`; }).join('')}</div>`).join('')}</div><div class="mnkb">${KB.map(r => `<div>${[...r].map(c => c === '+' ? '<button type="button" class="w" data-c="+">送出</button>' : c === '-' ? '<button type="button" class="w" data-c="-" aria-label="刪掉一個字母">⌫</button>' : `<button type="button" lang="en" data-c="${c}" class="${key[c] || ''}">${c}</button>`).join('')}</div>`).join('')}</div><div class="mnmsg hint" role="status">${note || '綠色＝位置對；黃色虛線框＝有這個字母，位置不對；灰色＝沒有'}</div>`;
+    el.innerHTML = `${mnTop(`${n} 個字母的字`, `第 ${Math.min(MAX, rows.length + 1)} / ${MAX} 次`)}<div class="mnask" style="font-size:1.1rem">${zh0 || rows.length >= 3 ? `提示：${esc(DATA.gl[w])}` : `<small>最近幾天的單字。猜 3 次以後會給中文提示</small>`}</div><div class="mnwd${n > 6 ? ' sm' : ''}" lang="en">${Array.from({length: MAX}, (_, i) => `<div>${Array.from({length: n}, (_, j) => { const r = rows[i], c = r ? r[0][j] : i === rows.length ? cur[j] || '' : ''; return `<i class="${r ? r[1][j] : ''}"${r ? ` aria-label="${c} ${say['gyx'.indexOf(r[1][j])]}"` : ''}>${c}</i>`; }).join('')}</div>`).join('')}</div><div class="mnkb">${KB.map(r => `<div>${[...r].map(c => c === '+' ? '<button type="button" class="w" data-c="+">送出</button>' : c === '-' ? '<button type="button" class="w" data-c="-" aria-label="刪掉一個字母">⌫</button>' : `<button type="button" lang="en" data-c="${c}" class="${key[c] || ''}">${c}</button>`).join('')}</div>`).join('')}</div><div class="mnmsg hint" role="status">${note || '綠色＝位置對；黃色虛線框＝有這個字母，位置不對；灰色＝沒有'}</div>`;
     el.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { if (!G.lock) put(b.dataset.c); });
   };
   G.key = c => { if (!G.lock) put(c); }; draw();
@@ -5055,9 +5195,9 @@ document.addEventListener('keydown', e => {
 async function mnEnd(G, star, text, words){
   if (G.over) return; mnStop();
   const el = $('mnBody'), seat = $('seat').value, m = MNO(), k = seat + '|' + m.week, x = m.list.find(y => y.id === G.g), secs = Math.round((Date.now() - G.t0) / 1000), ws = [...new Set(words)];
-  const draw = body => { if (MN !== G) return; el.innerHTML = `<div class="mnend">${heroOn() ? `<div class="mnhero${star ? ' win' : ''}">${heroPic(heroMe(), {size: 126, mini: 1})}</div>` : ''}${starsOf(star)}<div><b>${text}</b></div><div role="status">${body}</div></div>${ws.length ? `<div class="hint" style="margin-top:10px">${G.miss.length ? '剛剛卡住的字' : '這一關的字'}</div><ul class="mnlist">${ws.map(w => `<li><b lang="en">${esc(w)}</b><span>${esc(DATA.gl[w])}</span>${TTS.ok ? `<button type="button" class="ghostbtn" data-w="${esc(w)}" aria-label="聽 ${esc(w)} 的發音">🔊</button>` : ''}</li>`).join('')}</ul>` : ''}<div class="mnact"><button type="button" class="primary" id="mnAgain">再玩一次${star && star < 3 ? '，拚三顆星' : ''}</button><button type="button" class="ghost" id="mnBack">看這星期的印章</button></div>`;
-    el.querySelectorAll('[data-w]').forEach(b => b.onclick = () => TTS.say(b.dataset.w)); $('mnAgain').onclick = () => mnPlay(G.g); $('mnBack').onclick = () => openMini(); };
-  if (!star) { draw(G.g === 'tf' ? '對 6 題就過關，再試一次！' : '戳破 7 顆就過關，再試一次！'); return; }
+  const draw = body => { if (MN !== G) return; el.innerHTML = `<div class="mnend">${heroOn() ? `<div class="mnhero${star ? ' win' : ''}">${heroPic(heroMe(), {size: 126, mini: 1})}</div>` : ''}${starsOf(star)}<div><b>${text}</b></div><div role="status">${body}</div></div>${ws.length ? `<div class="hint" style="margin-top:10px">${G.miss.length ? '剛剛卡住的字' : '這一關的字'}</div><ul class="mnlist">${ws.map(w => `<li><b lang="en">${esc(w)}</b><span>${esc(DATA.gl[w])}</span>${TTS.ok ? `<button type="button" class="ghostbtn" data-w="${esc(w)}" aria-label="聽 ${esc(w)} 的發音">🔊</button>` : ''}</li>`).join('')}</ul>` : ''}<div class="mnact"><button type="button" class="primary" id="mnAgain">再玩一次${star && star < 3 ? '，拚三顆星' : ''}</button><button type="button" class="ghost" id="mnOther">換一種玩法</button><button type="button" class="ghost" id="mnBack">看這星期的印章</button></div>`;
+    el.querySelectorAll('[data-w]').forEach(b => b.onclick = () => TTS.say(b.dataset.w)); $('mnAgain').onclick = () => mnPlay(G.g, G.v); $('mnBack').onclick = () => openMini(); $('mnOther').onclick = () => { const L = MNG[G.g].v.map((y, i) => i).filter(i => !(MNG[G.g].v[i].ear && !TTS.ok)); openMini(G.g, L[(L.indexOf(G.v) + 1) % L.length]); }; };
+  if (!star) { draw(G.g === 'tf' ? `對 ${G.v === 2 ? 5 : 6} 題就過關，再試一次！` : '戳破 7 顆就過關，再試一次！'); return; }
   SND.win(star === 3); if (star === 3) confetti();
   const send = async () => {
     draw('<span class="hint">記錄中…</span>');
