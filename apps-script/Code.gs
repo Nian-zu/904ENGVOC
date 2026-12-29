@@ -1119,6 +1119,9 @@ const BADGE_DEFS = [
   { id: 'myth1', icon: '🌠', name: '踏進星界', desc: '打倒隕星巨龍或時空之王' },
   { id: 'hard6', icon: '🪐', name: '六星連珠', desc: '深海歌姬、疾風劍聖、日月雙子、獅身人面獸、隕星巨龍、時空之王全部打倒' },
   { id: 'hard3s', icon: '💫', name: '無瑕', desc: '用三顆星打倒上面那六隻的其中一隻' },
+  { id: 'mod1', icon: '💔', name: '自己加難度', desc: '拿到第一枚挑戰獎章（打倒過的 BOSS，加條件再打贏一次）' },
+  { id: 'mod15', icon: '⛓️', name: '條件獵人', desc: '拿到 15 枚挑戰獎章' },
+  { id: 'mod40', icon: '🌋', name: '沒有什麼難得倒', desc: '拿到 40 枚挑戰獎章' },
   { id: 'bossw20', icon: '⚒️', name: '身經百戰', desc: '一共打贏 BOSS 20 次' },
   { id: 'boss3s', icon: '✨', name: '毫髮無傷', desc: '用三顆星打倒 5 隻不同的 BOSS' },
   { id: 'team1', icon: '🤜', name: '團結力量大', desc: '和隊友打倒一隻三人團 BOSS' },
@@ -1179,7 +1182,7 @@ const BADGE_SERIES = [
   ['題型大師', '🧩', [['word300', 'word1000'], ['verb200', 'verb600'], ['prep200', 'prep600'], ['cloze85', 'cloze200', 'cloze500'], ['sense100', 'sense300'], ['phrase100', 'phrase300'], ['cap80', 'cap200'], ['allkind']]],
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
   ['探索', '🗺️', [['cover50', 'cover100', 'cover183'], ['land500', 'land2000', 'land5000'], ['mem20', 'mem200']]],
-  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
+  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
   ['角色', '🦸', [['hex30', 'hex50'], ['peak75'], ['pledge1', 'pledge5'], ['turn1', 'turn5']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
@@ -1271,14 +1274,15 @@ function improveEver_(rows, today) {
 
 // 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
 function newPlay_() {
-  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0 }; };
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0 }; };
   const safe = function (f) { try { f(); } catch (e) {} };
   safe(function () {
     const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
     bossRows_().forEach(function (r) {
       if (!r.seat) return;
       const x = T(r.seat), g = miniId_(r);
-      if (r.boss === 'tower') { x.tw = Math.max(x.tw, r.star); if (r.star >= 10) x.twk[weekStart_(r.day)] = 1; }
+      if (r.md) x.md += r.md.length;
+      else if (r.boss === 'tower') { x.tw = Math.max(x.tw, r.star); if (r.star >= 10) x.twk[weekStart_(r.day)] = 1; }
       else if (g) { x.mi[g] = Math.max(x.mi[g] || 0, r.star); if (r.star) { const w = weekStart_(r.day); (x.mwk[w] = x.mwk[w] || {})[g] = 1; } }
       else if (r.win && real[r.boss]) { x.bw++; x.b[r.boss] = 1; if (r.star >= 3) x.b3[r.boss] = 1; }
     });
@@ -1468,10 +1472,10 @@ function badges_() {
     if (gt.sent >= 10) ids.push('gift10');
     if (Object.keys(gt.from).filter(function (k) { return +k !== +seat; }).length >= 5) ids.push('friends5');
     // ---- 12/26 加的 ----
-    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0 }, cnt = function (x) { return Object.keys(x).length; };
+    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     const H6 = ['siren', 'blade', 'twins', 'sphinx', 'meteor', 'chronos'], has = function (o, L) { return L.filter(function (k) { return o[k]; }).length; };   // 寫死六隻，以後再加也不會收回
-    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
+    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
      [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.cs, [[1, 'case1'], [5, 'case5']]], [np.ct, [[15, 'clue15']]], [np.mem, [[20, 'mem20'], [200, 'mem200']]], [np.aw, [[10, 'dojo10']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
@@ -2665,19 +2669,49 @@ function bossStep(B, S, h) {
     if (S.hp > 0 && S.part >= B.goal) { S.part = B.goal; S.over = 'lose'; }
   } else if (r === 'trial') {     // 時空之王：只有一顆心。x＝1 是時光倒流，跳過這一題，不算答錯，一共 pass 次
     if (h.ok) hit(1); else if (h.x === 1 && S.part < B.pass) { S.part++; S.wrong--; ev.skip = 1; } else hurt();
-  } else if (r === 'tower') {     // 試煉之塔：每層 per 題，lv＝過了幾層。每層第一題的 x 是剛選的祝福：1 補心、2 護盾（這兩個每 3 層才選得到，m.big）、5 捷徑（只要 2 題）、6 挑戰（全對多爬一層），其他只影響網頁
+  } else if (r === 'tower') {     // 試煉之塔：每層 per 題，lv＝過了幾層。每層第一題的 x 是剛選的祝福：1 補心、2 護盾（這兩個每 3 層才選得到，m.big）、5 捷徑（只要 2 題）、6 挑戰（全對多爬一層）、8 羽毛（守門層答錯只少 1 顆心，用一次）、10 繃帶（接下來兩層，每層全對就補一顆心），其他只影響網頁
+    const sky = S.lv >= B.top, gate = sky || (S.lv + 1) % (B.gate || 5) === 0, big = !sky && (S.m.big || (B.more && S.n === 1));   // 守門層，錯一題少 2 顆心；塔頂以上（雲外）每一層都是，而且補不了心。big＝補心、護盾選得到：每 3 層一次，還有出發前那一次
     if (!S.part) {
       S.m.cut = S.m.bet = S.m.bad = 0;
-      if (h.x === 1 && S.m.big) S.life = Math.min(B.cap, S.life + 1); else if (h.x === 2 && S.m.big) S.m.sh = 1; else if (h.x === 5) S.m.cut = 1; else if (h.x === 6) S.m.bet = 1;
+      if (h.x === 1 && big) S.life = Math.min(B.cap, S.life + 1); else if (h.x === 2 && big) S.m.sh = 1; else if (h.x === 5) S.m.cut = 1; else if (h.x === 6) S.m.bet = 1; else if (h.x === 8) S.m.fe = 1; else if (h.x === 10 && !sky) S.m.ban = 2;
     }
-    if (!h.ok) { S.m.bad = 1; if (S.m.sh) { S.m.sh--; ev.block = 1; } else { hurt(); if ((S.lv + 1) % 5 === 0) S.life--; } }   // 每 5 層是守門層，錯一題少 2 顆心
-    if (++S.part >= (S.m.cut ? 2 : B.per) && S.life > 0) { S.part = 0; S.lv++; ev.up = 1; S.m.fl = (S.m.fl || 0) + 1; S.m.big = S.m.fl % 3 ? 0 : 1; if (S.m.bet && !S.m.bad) { S.lv++; ev.jump = 1; } if (S.lv >= B.top) { S.lv = B.top; S.over = 'win'; } }
+    if (!h.ok) { S.m.bad = 1; if (S.m.sh) { S.m.sh--; ev.block = 1; } else { hurt(); if (gate) { if (S.m.fe) { S.m.fe = 0; ev.fe = 1; } else S.life--; } } }
+    else if (B.regen && !sky && S.run % B.regen === 0 && S.life < B.cap) { S.life++; ev.heal = 1; }   // 連擊週：連對 regen 題長回一顆心
+    if (++S.part >= (S.m.cut ? 2 : B.per) && S.life > 0) { S.part = 0; S.lv++; ev.up = 1; S.m.fl = (S.m.fl || 0) + 1; S.m.big = S.m.fl % 3 ? 0 : 1; if (S.m.ban) { S.m.ban--; if (!S.m.bad && !sky && S.life < B.cap) { S.life++; ev.heal = 1; } } if (S.m.bet && !S.m.bad) { S.lv++; ev.jump = 1; } if (B.sky && S.lv >= B.top && !S.m.crown) S.m.crown = ev.crown = 1; if (S.lv >= (B.sky || B.top)) { S.lv = B.sky || B.top; S.over = 'win'; } }   // 有 sky：登頂以後可以選擇繼續爬到 sky 層
   } else if (h.ok) hit(1); else hurt();   // 一般：答對 1 滴，答錯 1 顆心
   if (!S.over) { if (S.hp <= 0) S.over = 'win'; else if (B.life && S.life <= 0) S.over = 'lose'; }
   return S;
 }
 function bossStar(S) { return S.slip === 0 ? 3 : S.slip <= 2 ? 2 : 1; }
 function duelHit(B, S, stage, mul) { const d = B.hp - S.hp; return d ? Math.round(d * mul) + stage : 0; }   // 一次出擊算多少攻勢：打到的 × 還手加成，聖獸每高一階再多 1 點
+// ---------- 挑戰條件（12/29） ----------
+// 打倒過的 BOSS，下次開打前可以自己加條件，一次加幾個都可以；打贏，每個條件第一次拿一枚挑戰獎章。
+// bossMods：這一隻可以加哪些（沒有心的不能加「一顆心」，本來就越來越快的不能加「快手」…）。bossMod：把數字改成加了條件的樣子。
+const MODS = [['one', '一顆心', '💔', '只有一顆心，錯一題就結束'], ['fast', '快手', '⏩', '時間只剩六成'], ['tank', '厚血', '🛡️', '牠的血變多，差不多一倍半'], ['dark', '蒙眼', '🙈', '先想好答案才看得到選項，打開後 5 秒內選'], ['bare', '空手', '✊', '不能用角色的技能']];
+function bossMods(B) {
+  const any = function (s) { return s.split(' ').indexOf(B.rule) >= 0; };
+  return MODS.map(function (m) { return m[0]; }).filter(function (k) {
+    return k === 'one' ? B.life > 1 && !any('bet')
+      : k === 'fast' ? any('combo greed bounce mine ear swarm mist bet heads guard race clock spell dictate twin gates trial')
+      : k === 'tank' ? any('combo bounce armor ear page swarm mist bet heads guard race bomb clock spell dictate haste twin trial')
+      : k === 'dark' ? any('combo greed bounce mine armor swarm heads guard twin gates doom trial')
+      : !any('page');
+  });
+}
+function bossMod(B, M) {
+  if (!M || !M.length) return B;
+  const on = function (k) { return M.indexOf(k) >= 0; }, r = B.rule, b = Object.assign({}, B, { mod: M.slice() }), up = function (n) { return Math.ceil(n * 1.5); }, sum = function (L) { return L.reduce(function (a, x) { return a + x; }, 0); };
+  const cut = function (n) { return n ? Math.max(4, Math.round(n * 0.6)) : n; };
+  if (on('dark')) { b.dark = 5; b.think = Math.max(12, B.sec || 20); }
+  if (on('one')) b.life = 1;
+  if (on('fast')) { b.think = cut(b.think); if (r === 'clock') b.clock = cut(B.clock); else if (r !== 'mist') b.sec = cut(B.sec); if (B.secs) b.secs = B.secs.map(cut); }
+  if (on('tank')) {
+    if (r === 'race') { b.hp += 8; b.goal += 8; } else if (r === 'swarm' || r === 'page') b.hp += 4;   // 分身菇菇：一開始就長了很多朵。蛀書怪：一共只有 15 格，不能加太多
+    else if (B.heads) { b.heads = B.heads.map(up); b.hp = sum(b.heads); } else { b.hp = up(B.hp); if (r === 'bet') b.n = up(B.n); }
+  }
+  if (on('bare')) b.bare = 1;
+  return b;
+}
 // ---------- 三人團 ----------
 // 一次出戰走 bossStep 的 raid，傷害＝B.hp－S.hp。整隻還剩多少血每次都從頭算：log＝[{s 座號, j 位置, d 傷害, day 日期}]，照先後順序。
 function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日
@@ -2742,6 +2776,7 @@ function bossRows_() {
     const t = r[0] instanceof Date ? r[0] : new Date(String(r[0])), win = String(r[3]) === 'win', miss = Number(r[5]) || 0;
     return { day: isNaN(t) ? '' : fmt_(t, 'yyyy-MM-dd'), seat: parseInt(r[1], 10), boss: String(r[2]), win: win, drop: String(r[7] || ''), coin: Number(r[8]) || 0,
       star: Number(r[9]) || (win ? miss === 0 ? 3 : miss <= 2 ? 2 : 1 : 0),   // 以前沒有記星星，用答錯幾題換算
+      md: String(r[2]).indexOf('mod:') === 0 ? MODS.filter(function (m) { return String(r[10]).indexOf(m[1]) >= 0; }).map(function (m) { return m[0]; }) : null,   // 挑戰獎章：一列記這次新拿到哪幾枚
       help: String(r[10] || '').indexOf('來幫忙') >= 0 };                        // 三人團：這週領過獎勵還來幫忙的
   });
 }
@@ -2762,9 +2797,10 @@ function bossStars_(d) {
   return weekday_(d) >= 6 ? [o[k], o[(k + 2) % o.length]] : [o[k]];
 }
 function bossState_(seat, rows) {
-  const today = fmt_(new Date(), 'yyyy-MM-dd'), S = { beat: {}, star: {}, drops: [], dry: {}, spent: {}, used: 0, won: 0 };
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), S = { beat: {}, star: {}, drops: [], dry: {}, spent: {}, md: {}, used: 0, won: 0 };
   rows.forEach(function (r) {
     if (r.seat !== seat) return;
+    if (r.md) { const k = r.boss.slice(4); S.md[k] = (S.md[k] || []).concat(r.md); return; }
     if (r.win) { S.beat[r.boss] = (S.beat[r.boss] || 0) + 1; S.star[r.boss] = Math.max(S.star[r.boss] || 0, r.star); }
     if (r.win && r.coin) S.dry[r.boss] = (S.dry[r.boss] || 0) + (r.day < '2026-12-30' ? 2 : 1);   // 上次掉寶之後，又有幾次「有獎勵的勝利」。保底從 4 改成 8 那天以前的，一次算兩次，才不會白打
     if (r.drop && r.drop.indexOf(':') > 0) { S.drops.push(r.drop); S.dry[r.boss] = 0; }
@@ -2780,6 +2816,7 @@ function bossState_(seat, rows) {
 function bossUnlocked_(seat, B, S, stars) {
   return S.won >= BOSS_ZONES[B.zone - 1].need || !!S.beat[B.id] || (B.old && !!S.beat[B.old]) || stars.indexOf(B.id) >= 0 || seat === TEST_SEAT || isStaff_(seat);
 }
+function modCoin_(B) { return 5 + 5 * B.zone; }   // 一枚挑戰獎章多少代幣：每個條件一輩子一次，不佔一天 3 隻的名額
 const BOSS_OLD = { ok: false, error: 'BOSS 戰改版了，請重新整理網頁再打！' };   // 還開著舊網頁的人：舊網頁不懂新規則，打了會算錯
 function bossInfo_(seat, b) {
   if (!b || b.v !== 2) return BOSS_OLD;
@@ -2789,7 +2826,7 @@ function bossInfo_(seat, b) {
   return { ok: true, v: 2, day: today, star: stars, perDay: BOSS_PER_DAY, left: S.left, pityN: BOSS_PITY, zones: b.g >= 3 ? BOSS_ZONES : BOSS_ZONES.slice(0, 4), won: S.won,
     bosses: BOSSES.filter(function (x) { return !x.gen || b.g >= x.gen; }).map(function (x) {   // 還開著舊網頁的人看不到新的：舊網頁沒有牠的規則
       return Object.assign({}, x, { items: x.items.map(function (k) { return { key: k, got: S.drops.indexOf(k) >= 0 }; }),
-        beat: S.beat[x.id] || 0, best: S.star[x.id] || 0, spent: !!S.spent[x.id], kills: top[x.id] || 0, unlocked: bossUnlocked_(seat, x, S, stars), pity: BOSS_PITY - (S.dry[x.id] || 0) });
+        beat: S.beat[x.id] || 0, best: S.star[x.id] || 0, spent: !!S.spent[x.id], md: S.md[x.id] || [], mc: modCoin_(x), kills: top[x.id] || 0, unlocked: bossUnlocked_(seat, x, S, stars), pity: BOSS_PITY - (S.dry[x.id] || 0) });
     }) };
 }
 // 首頁的「今日懸賞」卡片用，不用另外讀試算表
@@ -2806,8 +2843,9 @@ function bossSrcOk_(B, q, e, today) {
 }
 function bossFight_(seat, b) {
   if (b.v !== 2) return BOSS_OLD;
-  const B = bossOf_(String(b.boss || ''));
-  if (!B) return { ok: false, error: '找不到這隻 BOSS' };
+  const B0 = bossOf_(String(b.boss || ''));
+  if (!B0) return { ok: false, error: '找不到這隻 BOSS' };
+  const can = bossMods(B0), M = (Array.isArray(b.mod) ? b.mod : []).map(String).filter(function (k, i, L) { return can.indexOf(k) >= 0 && L.indexOf(k) === i; }), B = bossMod(B0, M);   // 加了條件：數字跟著變，下面照變過的重打一次
   if (B.gen && !(b.g >= B.gen)) return BOSS_OLD;
   const log = (Array.isArray(b.log) ? b.log : []).slice(0, 300), id = function (a) { return parseInt(a[0], 10); };
   if (!log.length) return { ok: false, error: '沒有作答資料' };
@@ -2845,19 +2883,23 @@ function bossFight_(seat, b) {
       if (win && left.length && (Math.random() * 100 < P[1] * mul || (st.dry[B.id] || 0) + 1 >= BOSS_PITY)) drop = left[Math.floor(Math.random() * left.length)];
       else if (win && !left.length) { bonus = Math.round(coin / 2); coin += bonus; }   // 寶物都拿到了：多給一點代幣
     }
-    const note = took ? '帶走第 ' + took + ' 級' : win ? '' : B.rule === 'greed' ? '被咬' : '剩 ' + S.hp + ' 滴血';
+    const mn = function (L) { return L.map(function (k) { return MODS.filter(function (m) { return m[0] === k; })[0][1]; }).join('、'); };
+    const note = (took ? '帶走第 ' + took + ' 級' : win ? '' : B.rule === 'greed' ? '被咬' : '剩 ' + S.hp + ' 滴血') + (M.length ? '（條件：' + mn(M) + '）' : '');
     bossSheet_().appendRow([new Date(), seat, B.id, win ? 'win' : 'lose', S.right, S.wrong, secs, drop, coin, star || '', note]);
+    const had = st.md[B.id] || [], md = win && st.beat[B.id] ? M.filter(function (k) { return had.indexOf(k) < 0; }) : [], mc = md.length * modCoin_(B);   // 挑戰獎章：打倒過一次以後才開始算
+    if (md.length) bossSheet_().appendRow([new Date(), seat, 'mod:' + B.id, '獎章', '', '', '', '', mc, '', mn(md)]);
     const first = win && !st.beat[B.id], won = st.won + (first ? 1 : 0);
     // 全校動態：掉寶、第一次打倒第三區以後的 BOSS、第三區以後第一次三星
     try {
       if (drop) newsAdd_(seat, 'drop', drop + '@' + Date.now(), '打倒' + B.icon + B.name + '，掉落稀有' + (drop.indexOf('pet:') === 0 ? '寵物' : '寶物') + '「' + (avItemName_(drop) || drop) + '」！', drop);
       else if (first && B.zone >= 3) newsAdd_(seat, 'boss', B.id, '第一次打倒' + B.icon + B.name + '！', '');
+      else if (md.length && had.length + md.length >= can.length) newsAdd_(seat, 'boss', B.id + '*md', '拿到' + B.icon + B.name + '的全部挑戰獎章！', '');
       else if (star === 3 && B.zone >= 3 && (st.star[B.id] || 0) < 3) newsAdd_(seat, 'boss', B.id + '*3', '一題都沒錯，三星打倒' + B.icon + B.name + '！', '');
     } catch (e) {}
     bump_();
     const spent = coin || B.rule === 'greed' ? 1 : 0;
     return { ok: true, win: win, took: took, right: S.right, wrong: S.wrong, hp: S.hp, coin: coin, bonus: bonus, drop: drop, hot: hot, star: star, best: Math.max(star, st.star[B.id] || 0), record: star > (st.star[B.id] || 0),
-      first: first, why: why, left: Math.max(0, st.left - (coin ? 1 : 0)), spent: !!(st.spent[B.id] || spent),
+      first: first, md: md, mc: mc, why: why, left: Math.max(0, st.left - (coin ? 1 : 0)), spent: !!(st.spent[B.id] || spent),
       open: BOSS_ZONES.filter(function (z) { return z.need > st.won && z.need <= won; }).map(function (z) { return z.name; }) };
   } finally { lock.releaseLock(); }
 }
@@ -3577,17 +3619,21 @@ function togFor_(seat) { return { chain: chnFor_(seat, chnC_(), false), arena: a
 
 // ===================== 試煉之塔（個人挑戰） =====================
 // 一個人往上爬：每層 4 題，過一層選一個祝福，每 5 層有守門層（錯一題少兩顆心）。每星期一換規則、樓層重新算，所以中段的學生每星期都有新的紀錄可以破。
+// 12/29：第一個週末就有三個人登頂、之後沒事做，也有人打了 12 次都停在第 1 層。所以出發前先給一個祝福（more），登頂以後可以繼續往雲外爬（sky），每星期的規則從 3 種變 6 種、祝福從 7 種變 11 種。
 // 規則和 BOSS 一樣是 bossStep（rule: 'tower'），伺服器收到作答會從頭算一次，所以樓層可以排名（跟每日一關不一樣）。
 // 紀錄寫在「BOSS戰」分頁：BOSS 欄 tower、星星欄＝到第幾層。難度用 tools/tower_sim.js 看：中間的學生一半的時候到 9 層、運氣好 21 層。
-const TOWER = { id: 'tower', name: '試煉之塔', icon: '🗼', rule: 'tower', hp: 1, life: 3, cap: 5, per: 4, top: 30, sec: 16, low: 4, fast: .7, offer: 3, src: 'day', u: [1, 30], j: ['e', 'c', 's'], k: ['word'] };
-const TOWER_WEEK = [   // 每星期輪一種
+const TOWER = { id: 'tower', name: '試煉之塔', icon: '🗼', rule: 'tower', hp: 1, life: 3, cap: 5, per: 4, top: 30, sec: 16, low: 4, fast: .7, offer: 3, more: 1, sky: 50, src: 'day', u: [1, 30], j: ['e', 'c', 's'], k: ['word'] };
+const TOWER_WEEK = [   // 每星期輪一種，六種輪完再從頭。加新的加在最後面、把 towerWeek_ 的起點調一下，不然正在爬的那個星期會突然換規則
+  { id: 'echo', name: '回聲週', icon: '🔔', say: '英翻中的樓層只有聲音。聽不出來可以看字，但是那一題少 5 秒', b: { echo: 1 } },
+  { id: 'feast', name: '祝福週', icon: '🎁', say: '每次有 4 個祝福可以選', b: { offer: 4 } },
+  { id: 'gate', name: '守門週', icon: '🚪', say: '每 3 層就是一個守門層，但是一開始有 5 顆心', b: { gate: 3, life: 5 } },
   { id: 'fog', name: '濃霧週', icon: '🌫️', say: '雙數層的選項會被霧蓋住，先想好再打開', b: { fog: 1 } },
   { id: 'haste', name: '疾風週', icon: '🌪️', say: '每題少 3 秒，但是一開始就有 4 顆心', b: { sec: 13, life: 4 } },
-  { id: 'feast', name: '祝福週', icon: '🎁', say: '每次有 4 個祝福可以選', b: { offer: 4 } }
+  { id: 'chain', name: '連擊週', icon: '🔗', say: '一開始只有 2 顆心，但是每連對 8 題就長回一顆', b: { life: 2, regen: 8 } }
 ];
-const TOWER_PAY = [[3, 10], [6, 15], [10, 20], [15, 25], [20, 30], [30, 40]];   // 每星期第一次到這一層，幾枚
-const TOWER_GIFT = [[5, 'scene:gate'], [10, 'pose:climb'], [15, 'lay:tower'], [20, 'scene:skytower'], [30, 'pose:crown']];   // 這輩子第一次到這一層，送什麼（只有這裡有）
-function towerWeek_(W) { return TOWER_WEEK[(Math.round(Date.parse(W + 'T00:00:00Z') / 6048e5) % 3 + 3) % 3]; }
+const TOWER_PAY = [[3, 10], [6, 15], [10, 20], [15, 25], [20, 30], [30, 40], [40, 50]];   // 每星期第一次到這一層，幾枚
+const TOWER_GIFT = [[5, 'scene:gate'], [10, 'pose:climb'], [15, 'lay:tower'], [20, 'scene:skytower'], [30, 'pose:crown'], [40, 'scene:aurora']];   // 這輩子第一次到這一層，送什麼（只有這裡有）
+function towerWeek_(W) { const n = TOWER_WEEK.length; return TOWER_WEEK[(Math.round(Date.parse(W + 'T00:00:00Z') / 6048e5) % n + n) % n]; }
 function towerB_(W) { return Object.assign({}, TOWER, towerWeek_(W).b); }
 function towerAll_(today) {
   const W = weekStart_(today), o = { per: {}, top: [] }, ro = roster_();
@@ -3604,7 +3650,7 @@ function towerFor_(seat, D) {
   return { b: towerB_(W), w: { id: w.id, name: w.name, icon: w.icon, say: w.say }, week: W, best: me.best, mine: me.week, top: (D && D.top) || [], pay: TOWER_PAY, gift: TOWER_GIFT };
 }
 function tower_(seat, b) {
-  const log = (Array.isArray(b.log) ? b.log : []).slice(0, 200), id = function (a) { return parseInt(a[0], 10); }, today = fmt_(new Date(), 'yyyy-MM-dd'), W = weekStart_(today);
+  const log = (Array.isArray(b.log) ? b.log : []).slice(0, 260), id = function (a) { return parseInt(a[0], 10); }, today = fmt_(new Date(), 'yyyy-MM-dd'), W = weekStart_(today);
   if (!log.length) return { ok: false, late: 1, error: '沒有作答資料' };
   // 爬到一半跨過星期一：照開始那個星期的規則算，但是記在今天
   const B = towerB_(String(b.week || '') === shift_(W, -7) ? shift_(W, -7) : W), S = bossNew(B), done = {}, dayIdx = Math.round((Date.parse(today + 'T00:00:00Z') - Date.UTC(2026, 10, 13)) / 864e5);
@@ -4561,6 +4607,12 @@ const BEAST_OPEN = '2026-12-28', BEAST_HEART = 3;         // 最早從哪天開�
 const BEAST_EAT = [0, .17, .23, .28, .35, .42];           // 每個階段一天要幾成的人餵（904＝5、7、8、10、12 人）
 const BEAST_ROUND = 3, BEAST_REV = 1.5;                   // 每人每天最多出擊幾次；剛被打破防線的班，還手的傷害倍數
 const BEAST_RULE = { rule: 'duel', hp: 1000000, n: 10, life: 3, u: [1, 30], mv: [{ j: 'e', d: 1, pp: 5, sec: 12 }, { j: 'c', d: 2, pp: 4, sec: 15 }, { j: 's', d: 3, pp: 3, sec: 25 }] };   // 三招：英翻中、中翻英、例句；pp 一場最多用幾次
+// 今天的天氣：全校一樣，每天換，讓其中一招多 1 點（彩虹三招都多）。不然每天都出同樣的招。只改 mv 的 d，規則不用動，網頁照伺服器給的數字算
+const BEAST_SKY = [{ n: '晴天', icon: '☀️', up: [0] }, { n: '下雨', icon: '🌧️', up: [1] }, { n: '起風', icon: '🍃', up: [2] }, { n: '彩虹', icon: '🌈', up: [0, 1, 2] }];
+function beastRule_(d) {
+  const n = Math.floor(Date.parse(d + 'T00:00:00Z') / 864e5), s = BEAST_SKY[n % BEAST_SKY.length];
+  return Object.assign({}, BEAST_RULE, { sky: { n: s.n, icon: s.icon, up: s.up }, mv: BEAST_RULE.mv.map(function (m, i) { return s.up.indexOf(i) < 0 ? m : Object.assign({}, m, { d: m.d + 1 }); }) });
+}
 const BEAST_WILD = ['mimic', 'slime', 'echobat', 'tumbler', 'golem', 'bookworm', 'hydra'];   // 來偷飼料的野怪：打跑一隻換下一隻，沒有別班可以打的時候也有對手
 const DIARY_NAME = '聖獸日記', DIARY_HEAD = ['日期', '班級', '第幾代', '階段', '心', '要幾個人餵', '幾個人餵', '怎麼吃飽的', '被誰打破防線', '累積代幣', '紀事'];
 const WAR_NAME = '聖獸戰', WAR_HEAD = ['時間', '座號', '姓名', '班級', '打誰', '答對', '答錯', '傷害', '結果', '編號'], WAR_WIN = '打破防線';
@@ -4838,7 +4890,7 @@ function hitBeast_(seat, b) {
     else {
       const S = beasts_(), s = S[c];
       if ((S.hits[seat] || 0) >= BEAST_ROUND) return { ok: false, error: '你今天出擊 ' + BEAST_ROUND + ' 次了，這次不算', gone: 1, beast: beastPart_(seat) };
-      const B = BEAST_RULE, G = bossNew(B), done = {}, use = {};
+      const B = beastRule_(fmt_(new Date(), 'yyyy-MM-dd')), G = bossNew(B), done = {}, use = {};
       let ms = 0;
       for (let i = 0; i < log.length && !G.over; i++) {
         const q = id(log[i]), e = key[q], u = e && parseInt(String(e[2] || '').replace(/^U/, ''), 10), x = Math.max(0, Math.min(2, parseInt(log[i][3], 10) || 0)), m = Math.max(0, Math.min(600000, parseInt(log[i][2], 10) || 0));
@@ -4923,7 +4975,7 @@ function playOf_(seat, rows) {
 // 規則和價錢由伺服器給，網頁不要自己寫死一份
 function playRules_() {
   const u = weekday_(fmt_(new Date(), 'yyyy-MM-dd'));
-  return { u: u, open: u <= PLEDGE_BY, pledges: PLEDGES, stakes: PLEDGE_STAKES, rest: { cost: REST_COST, late: REST_LATE, max: REST_MAX, keep: REST_KEEP }, beast: { give: BEAST_GIVE, day: BEAST_DAY, form: BEAST_FORM, heart: BEAST_HEART, round: BEAST_ROUND, rev: BEAST_REV, duel: BEAST_RULE }, ask: { cost: ASK_COST, open: ASK_OPEN }, cont: CONT_COST };
+  return { u: u, open: u <= PLEDGE_BY, pledges: PLEDGES, stakes: PLEDGE_STAKES, rest: { cost: REST_COST, late: REST_LATE, max: REST_MAX, keep: REST_KEEP }, beast: { give: BEAST_GIVE, day: BEAST_DAY, form: BEAST_FORM, heart: BEAST_HEART, round: BEAST_ROUND, rev: BEAST_REV, duel: beastRule_(fmt_(new Date(), 'yyyy-MM-dd')) }, ask: { cost: ASK_COST, open: ASK_OPEN }, cont: CONT_COST };
 }
 function playFull_(seat) {
   return Object.assign(playOf_(seat, readRows_().filter(function (r) { return r.seat === seat; })).play, beastPart_(seat), { authors: authors_(), rules: playRules_() });

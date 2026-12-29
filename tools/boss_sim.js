@@ -1,13 +1,14 @@
 // 模擬每隻 BOSS 的勝率。改 apps-script/Code.gs 裡 BOSSES 的數字之前先跑這支：
 //   node tools/boss_sim.js            全部
 //   node tools/boss_sim.js golem hp=6 life=4   只看石像，並試改數字（不會寫回檔案）
+//   node tools/boss_sim.js mods              每一隻加上每個挑戰條件之後的勝率（空手不影響數字，不列）
 // 規則和設定直接從 Code.gs 讀，不用另外抄一份。
 // 四種學生的答對率來自 2026/12 的作答明細（作答 200 題以上的 38 人，第一次遇到和做過的題混合）：
 //   A＝後 1/4、B＝中間、C＝前 1/4、D＝最強的幾個。ts／te 是句子題／單字題的每題秒數中位數。
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const ctx = vm.createContext({console});
 vm.runInContext(fs.readFileSync(path.join(__dirname, '../apps-script/Code.gs'), 'utf8'), ctx);
-const {BOSSES, bossNew, bossStep, bossStar} = vm.runInContext('({BOSSES, bossNew, bossStep, bossStar})', ctx);
+const {BOSSES, bossNew, bossStep, bossStar, bossMods, bossMod, MODS} = vm.runInContext('({BOSSES, bossNew, bossStep, bossStar, bossMods, bossMod, MODS})', ctx);
 const P = {
   A: {e: .74, c: .82, s: .76, word: .80, prep: .68, verb: .76, g: .65, z: .66, m1: .60, m2: .78, te: 4.6, ts: 8},
   B: {e: .84, c: .90, s: .86, word: .87, prep: .78, verb: .84, g: .72, z: .78, m1: .70, m2: .86, te: 3.8, ts: 7},
@@ -43,6 +44,7 @@ function fight(B, p, f) {
     if (R.rule === 'haste') sec = Math.max(R.min, R.sec - R.step * S.run);
     let s = secOf(p, t), ok = Math.random() < (pr == null ? p[t] : pr);
     // 讀心狐狸：會的多半敢選「很確定」，不會的多半選「猜的」，但是都有看走眼的時候；多想一下
+    if (R.dark) sec = 0;                    // 蒙眼：想好才開
     if (R.rule === 'bet') { const u = Math.random(); h.x = ok ? (u < .5 ? 3 : u < .85 ? 2 : 1) : (u < .5 ? 1 : u < .8 ? 2 : 3); s += 1.5; sec = 0; }
     if (R.rule === 'guard') h.x = !S.part && S.n % R.every >= 1 ? 1 : 0;   // 熔岩犀牛：先打一下，還沒有盾就補盾
     if (sec && s > sec) { s = sec; ok = false; }
@@ -57,6 +59,11 @@ function fight(B, p, f) {
     if (R.rule === 'mine' && (!ok || S.m[h.w] < 2)) ghosts.push(h.w);
   }
   return {S, secs};
+}
+if (process.argv[2] === 'mods') {
+  const win = (B, k) => { let w = 0; for (let i = 0; i < 4000; i++) { const r = fight(B, P[k], F[k]); w += B.rule === 'greed' ? r.S.lv >= 3 : r.S.over === 'win'; } return String(Math.round(w / 40)).padStart(3); };
+  for (const B of BOSSES) { const L = [[]].concat(bossMods(B).filter(k => k !== 'bare').map(k => [k])); console.log((B.name + '　　　').slice(0, 6) + L.map(M => `｜${M.length ? MODS.find(m => m[0] === M[0])[1] : '原本'} ${['B', 'C', 'D'].map(k => win(bossMod(B, M), k)).join('／')}`).join('')); }
+  process.exit();
 }
 const N = 20000, args = process.argv.slice(2), only = args.filter(a => !a.includes('=')), set = args.filter(a => a.includes('=')).map(a => a.split('='));
 for (const B0 of BOSSES) {

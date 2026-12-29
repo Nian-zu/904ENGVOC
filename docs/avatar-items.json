@@ -2802,6 +2802,12 @@
      "how": "試煉之塔爬到第 20 層"
     },
     {
+     "id": "aurora",
+     "name": "雲外極光",
+     "b": "tower",
+     "how": "試煉之塔爬到第 40 層"
+    },
+    {
      "id": "starfall",
      "name": "流星墜落",
      "b": "meteor",
@@ -3563,6 +3569,32 @@
       "case5",
       "clue15",
       "hi10"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "asker",
+     "name": "自討苦吃",
+     "en": "Glutton for Punishment",
+     "r": 2,
+     "t": "ttl:asker",
+     "need": [
+      "mod15",
+      "boss10",
+      "tower10"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "nolimit",
+     "name": "極限玩家",
+     "en": "No Limits",
+     "r": 3,
+     "t": "ttl:nolimit",
+     "need": [
+      "mod40",
+      "myth1",
+      "tower20"
      ],
      "how": "集滿 3 個徽章"
     }
