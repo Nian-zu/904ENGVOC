@@ -232,7 +232,8 @@
 "ambulance",
 "sneakers",
 "energy"
-]
+],
+"opportunity": "customer"
 }
 },
 {
@@ -254,6 +255,11 @@
 "envelope",
 "geography",
 "math"
+],
+"topic": [
+"weather",
+"noodle",
+"pumpkin"
 ]
 }
 },
@@ -265,6 +271,11 @@
 "mosquito",
 "newspaper",
 "scientist"
+],
+"artist": [
+"weather",
+"typhoon",
+"noodle"
 ]
 }
 },
@@ -368,6 +379,10 @@
 "difference",
 "dining",
 "music"
+],
+"nature": [
+"uniform",
+"headache"
 ]
 }
 },
@@ -1019,6 +1034,11 @@
 "health",
 "medicine",
 "custom"
+],
+"disease": [
+"noodle",
+"pumpkin",
+"uniform"
 ]
 }
 },
@@ -1313,6 +1333,10 @@
 "delicious",
 "least",
 "sour"
+],
+"simple": [
+"digital",
+"salty"
 ]
 }
 },
@@ -1335,6 +1359,14 @@
 "windy",
 "worth",
 "patient"
+],
+"helpful": [
+"digital",
+"salty"
+],
+"careful": [
+"expensive",
+"ancient"
 ]
 }
 },
@@ -1527,6 +1559,10 @@
 "height",
 "seafood",
 "limit"
+],
+"courage": [
+"noodle",
+"pumpkin"
 ]
 }
 },
@@ -2016,6 +2052,14 @@
 "solar",
 "main",
 "traditional"
+],
+"jealous": [
+"salty",
+"delicious"
+],
+"mad": [
+"salty",
+"digital"
 ]
 }
 },
@@ -2098,7 +2142,12 @@
 "desert",
 "earth",
 "heat"
-]
+],
+"seat": [
+"typhoon",
+"thunder"
+],
+"end": "noodle"
 }
 },
 {
@@ -2175,6 +2224,11 @@
 "pork",
 "furniture",
 "quiz"
+],
+"story": [
+"noodle",
+"thunder",
+"pumpkin"
 ]
 }
 },
@@ -2489,6 +2543,10 @@
 "necessary",
 "available",
 "basic"
+],
+"boring": [
+"thirsty",
+"salty"
 ]
 }
 },
@@ -2577,7 +2635,8 @@
 "else",
 "ever",
 "quite"
-]
+],
+"downtown": "seldom"
 }
 },
 {
@@ -2632,6 +2691,11 @@
 "poor",
 "free",
 "shy"
+],
+"scared": [
+"digital",
+"convenient",
+"public"
 ]
 }
 },
@@ -2747,6 +2811,11 @@
 "mail": [
 "knowledge",
 "umbrella"
+],
+"exam": [
+"island",
+"earthquake",
+"earthquake"
 ]
 }
 },
@@ -2777,6 +2846,11 @@
 "upset": [
 "snowy",
 "snowy"
+],
+"unhappy": [
+"digital",
+"convenient",
+"delicious"
 ]
 }
 },
@@ -2857,6 +2931,14 @@
 "last": [
 "sour",
 "sour"
+],
+"strong": [
+"delicious",
+"polite"
+],
+"traditional": [
+"delicious",
+"thirsty"
 ]
 }
 },
@@ -3007,6 +3089,11 @@
 "hold": [
 "invite",
 "invite"
+],
+"fix": [
+"apologize",
+"breathe",
+"feed"
 ]
 }
 },
@@ -3017,6 +3104,11 @@
 "bored": [
 "cheap",
 "cheap"
+],
+"sad": [
+"digital",
+"salty",
+"public"
 ]
 }
 },
@@ -3237,6 +3329,10 @@
 "amazing": [
 "delicious",
 "delicious"
+],
+"wild": [
+"polite",
+"honest"
 ]
 }
 },
@@ -3317,6 +3413,11 @@
 "young": [
 "cheap",
 "cheap"
+],
+"dangerous": [
+"salty",
+"thirsty",
+"delicious"
 ]
 }
 },
@@ -3464,6 +3565,11 @@
 ],
 "ruler": [
 "rulers"
+],
+"umbrellas": [
+"earthquakes",
+"headaches",
+"typhoons"
 ]
 }
 },
@@ -3700,6 +3806,2022 @@
 ],
 "boil": [
 "boiled"
+]
+}
+},
+{
+"key": "Doraemon (哆啦A夢) was a(n) |comic| before it became a cartoon.",
+"k": "word",
+"o": {
+"success": [
+"typhoon",
+"headache"
+]
+}
+},
+{
+"key": "He is a(n) |regular| customer here.",
+"k": "word",
+"o": {
+"popular": [
+"delicious",
+"convenient",
+"salty"
+]
+}
+},
+{
+"key": "|Education| is very important for children.",
+"k": "word",
+"o": {
+"Vacation": [
+"Thunder",
+"Garbage",
+"Traffic"
+]
+}
+},
+{
+"key": "I've seen that man |somewhere| before.",
+"k": "word",
+"o": {
+"abroad": [
+"either",
+"seldom",
+"nowadays"
+]
+}
+},
+{
+"key": "He parked the scooter |beside| the back gate.",
+"k": "word",
+"o": {
+"beyond": [
+"during",
+"until"
+]
+}
+},
+{
+"key": "Nothing |special| happened, but it was a good afternoon.",
+"k": "word",
+"o": {
+"major": [
+"salty",
+"thirsty",
+"polite"
+]
+}
+},
+{
+"key": "In Minecraft (當個創世神), you can |build| anything you want.",
+"k": "word",
+"o": {
+"touch": [
+"apologize",
+"borrow"
+]
+}
+},
+{
+"key": "We enjoyed the beautiful |scenery| in Hualien.",
+"k": "word",
+"o": {
+"lake": [
+"noise",
+"traffic",
+"headache"
+]
+}
+},
+{
+"key": "Is there anything |special| about this place?",
+"k": "word",
+"o": {
+"recent": [
+"thirsty",
+"digital"
+]
+}
+},
+{
+"key": "She bought a(n) |cute| pencil case with rabbits on it.",
+"k": "word",
+"o": {
+"thick": [
+"nervous",
+"selfish",
+"polite"
+]
+}
+},
+{
+"key": "Let's take the kids to the |zoo|.",
+"k": "word",
+"o": {
+"market": [
+"uniform",
+"weather",
+"report"
+]
+}
+},
+{
+"key": "She wrote a(n) |article| for the school newspaper.",
+"k": "word",
+"o": {
+"speech": [
+"meal",
+"noodle",
+"pumpkin"
+]
+}
+},
+{
+"key": "Her father is a(n) |lawyer|.",
+"k": "word",
+"o": {
+"artist": [
+"island",
+"village",
+"desert"
+],
+"waiter": [
+"uniform",
+"typhoon",
+"noodle"
+]
+}
+},
+{
+"key": "Let's |explore| the forest.",
+"k": "word",
+"o": {
+"hunt": [
+"apologize",
+"repeat",
+"translate"
+]
+}
+},
+{
+"key": "The |robot| can talk to people.",
+"k": "word",
+"o": {
+"police": [
+"pumpkin",
+"noodle",
+"forest"
+]
+}
+},
+{
+"key": "He is always |polite| to old people.",
+"k": "word",
+"o": {
+"fair": [
+"delicious",
+"salty",
+"fresh"
+]
+}
+},
+{
+"key": "She |created| a beautiful song for her mother.",
+"k": "word",
+"o": {
+"uploaded": "recycled"
+}
+},
+{
+"key": "We like to |hike| in the mountains on weekends.",
+"k": "word",
+"o": {
+"hide": [
+"fail",
+"belong",
+"cost"
+]
+}
+},
+{
+"key": "What does this |term| mean?",
+"k": "word",
+"o": {
+"argument": [
+"pumpkin",
+"noodle",
+"insect"
+],
+"test": [
+"noodle",
+"pumpkin"
+]
+}
+},
+{
+"key": "Is my name on the |list|?",
+"k": "word",
+"o": {
+"post": [
+"river",
+"moon"
+]
+}
+},
+{
+"key": "Let's |create| a poster for the event.",
+"k": "word",
+"o": {
+"examine": [
+"apologize",
+"recycle",
+"breathe"
+]
+}
+},
+{
+"key": "The Internet is a(n) |global| network.",
+"k": "word",
+"o": {
+"total": [
+"salty",
+"thirsty"
+]
+}
+},
+{
+"key": "Elsa (艾莎) asked Anna to |forgive| her.",
+"k": "word",
+"o": {
+"hit": [
+"recycle",
+"upload",
+"repeat"
+]
+}
+},
+{
+"key": "We live in a modern |society|.",
+"k": "word",
+"o": {
+"century": [
+"noodle",
+"typhoon",
+"headache"
+]
+}
+},
+{
+"key": "What do you |usually| do on Sundays?",
+"k": "word",
+"o": {
+"exactly": "hardly"
+}
+},
+{
+"key": "Don't forget the |value| of friends.",
+"k": "word",
+"o": {
+"voice": [
+"uniform",
+"salary",
+"weather"
+]
+}
+},
+{
+"key": "The |death| of the old tree changed the yard.",
+"k": "word",
+"o": {
+"festival": [
+"speech",
+"noodle",
+"uniform"
+]
+}
+},
+{
+"key": "Clean water is the most important |resource| here.",
+"k": "word",
+"o": {
+"problem": [
+"neighbor",
+"holiday",
+"uniform"
+]
+}
+},
+{
+"key": "The principal will |announce| the winners.",
+"k": "word",
+"o": {
+"inform": [
+"recycle",
+"upload"
+]
+}
+},
+{
+"key": "I can't go to school because I'm |sick|.",
+"k": "word",
+"o": {
+"angry": [
+"digital",
+"convenient"
+]
+}
+},
+{
+"key": "She collects |postcards| from different cities.",
+"k": "word",
+"o": {
+"jackets": [
+"earthquakes",
+"headaches"
+]
+}
+},
+{
+"key": "Mother birds |protect| their babies.",
+"k": "word",
+"o": {
+"produce": [
+"translate",
+"recycle",
+"invite"
+]
+}
+},
+{
+"key": "Her advice turned out to be |valuable|.",
+"k": "word",
+"o": {
+"gentle": [
+"thirsty",
+"dizzy",
+"salty"
+],
+"direct": [
+"salty",
+"dizzy"
+]
+}
+},
+{
+"key": "Can you give me a(n) |example|?",
+"k": "word",
+"o": {
+"assignment": [
+"island",
+"typhoon",
+"forest"
+]
+}
+},
+{
+"key": "They found a(n) |ancient| coin.",
+"k": "word",
+"o": {
+"dangerous": [
+"nervous",
+"thirsty",
+"selfish"
+],
+"awful": "shy"
+}
+},
+{
+"key": "A |huge| wave broke over the low wall.",
+"k": "word",
+"o": {
+"wet": [
+"polite",
+"nervous",
+"jealous"
+]
+}
+},
+{
+"key": "The |media| reported the news quickly.",
+"k": "word",
+"o": {
+"manager": [
+"noodle",
+"uniform",
+"pumpkin"
+]
+}
+},
+{
+"key": "Can I have the |bill|, please?",
+"k": "word",
+"o": {
+"schedule": [
+"century",
+"typhoon",
+"society"
+]
+}
+},
+{
+"key": "The |baseball| field floods after every heavy rain.",
+"k": "word",
+"o": {
+"volleyball": [
+"typhoon",
+"headache",
+"century"
+]
+}
+},
+{
+"key": "She drew a |cute| face on the envelope.",
+"k": "word",
+"o": {
+"regular": [
+"thirsty",
+"delicious",
+"digital"
+]
+}
+},
+{
+"key": "The CAP (國中會考) |results| come out in June.",
+"k": "word",
+"o": {
+"reports": [
+"uniforms",
+"vegetables",
+"elevators"
+]
+}
+},
+{
+"key": "I feel |dizzy|. I need to sit down.",
+"k": "word",
+"o": {
+"sore": [
+"digital",
+"delicious",
+"convenient"
+]
+}
+},
+{
+"key": "I don't like our school |uniform|.",
+"k": "word",
+"o": {
+"record": [
+"century",
+"typhoon",
+"pumpkin"
+]
+}
+},
+{
+"key": "Grandma made me a warm |sweater|.",
+"k": "word",
+"o": {
+"towel": [
+"noodle",
+"typhoon",
+"promise"
+]
+}
+},
+{
+"key": "We swam |across| the river.",
+"k": "word",
+"o": {
+"against": [
+"during",
+"among"
+]
+}
+},
+{
+"key": "She heard the |news| from a neighbor.",
+"k": "word",
+"o": {
+"radio": [
+"weather",
+"uniform"
+]
+}
+},
+{
+"key": "She read three |recent| articles on the topic.",
+"k": "word",
+"o": {
+"famous": [
+"thirsty",
+"dizzy",
+"salty"
+]
+}
+},
+{
+"key": "Yoda (尤達大師) is old and |wise|.",
+"k": "word",
+"o": {
+"healthy": [
+"delicious",
+"digital",
+"convenient"
+]
+}
+},
+{
+"key": "The |fat| cat sleeps on the sofa all day.",
+"k": "word",
+"o": {
+"shy": [
+"digital",
+"convenient",
+"public"
+]
+}
+},
+{
+"key": "The |lion| at the zoo slept all afternoon in the shade.",
+"k": "word",
+"o": {
+"rabbit": [
+"uniform",
+"pumpkin",
+"ticket"
+]
+}
+},
+{
+"key": "Shaggy and Scooby-Doo (史酷比) are |scared| of ghosts.",
+"k": "word",
+"o": {
+"bored": [
+"digital",
+"convenient"
+]
+}
+},
+{
+"key": "She can speak three |foreign| languages.",
+"k": "word",
+"o": {
+"major": [
+"delicious",
+"thirsty",
+"dizzy"
+]
+}
+},
+{
+"key": "He cut the |steak| into small pieces for his grandmother.",
+"k": "word",
+"o": {
+"lemon": [
+"weather",
+"typhoon",
+"uniform"
+]
+}
+},
+{
+"key": "This cake has no |chocolate| in it at all.",
+"k": "word",
+"o": {
+"strawberry": [
+"weather",
+"uniform",
+"homework"
+]
+}
+},
+{
+"key": "A small house stood |among| the tall dark trees.",
+"k": "word",
+"o": {
+"beside": [
+"during",
+"until"
+]
+}
+},
+{
+"key": "A(n) |strange| man is standing outside.",
+"k": "word",
+"o": {
+"large": [
+"digital",
+"convenient",
+"delicious"
+]
+}
+},
+{
+"key": "We took a different |route| home.",
+"k": "word",
+"o": {
+"journey": [
+"uniform",
+"pumpkin",
+"typhoon"
+]
+}
+},
+{
+"key": "The |banana| turned brown in the hot kitchen.",
+"k": "word",
+"o": {
+"snack": [
+"weather",
+"holiday",
+"kitchen"
+]
+}
+},
+{
+"key": "This is a(n) |formal| party.",
+"k": "word",
+"o": {
+"personal": [
+"thirsty",
+"salty",
+"dizzy"
+]
+}
+},
+{
+"key": "The puppy seemed |nervous| in the new house.",
+"k": "word",
+"o": {
+"curious": [
+"digital",
+"convenient",
+"salty"
+]
+}
+},
+{
+"key": "Blue skies, green trees, and kind people. What a(n) |wonderful| world!",
+"k": "word",
+"o": {
+"cute": [
+"thirsty",
+"salty",
+"dizzy"
+]
+}
+},
+{
+"key": "The |truck| is carrying lots of boxes.",
+"k": "word",
+"o": {
+"bicycle": [
+"noodle",
+"weather",
+"century"
+],
+"machine": [
+"headache",
+"weather",
+"holiday"
+]
+}
+},
+{
+"key": "The shop is full of |customers| on weekends.",
+"k": "word",
+"o": {
+"snacks": [
+"typhoons",
+"earthquakes",
+"headaches"
+]
+}
+},
+{
+"key": "Every |actor| in the play is a student here.",
+"k": "word",
+"o": {
+"soldier": [
+"typhoon",
+"noodle",
+"headache"
+]
+}
+},
+{
+"key": "He is |indeed| a great player.",
+"k": "word",
+"o": {
+"rather": [
+"seldom",
+"besides",
+"except"
+]
+}
+},
+{
+"key": "Have you ever traveled |abroad|?",
+"k": "word",
+"o": {
+"somewhere": [
+"besides",
+"otherwise"
+]
+}
+},
+{
+"key": "Music can |express| feelings.",
+"k": "word",
+"o": {
+"handle": [
+"borrow",
+"recycle",
+"upload"
+]
+}
+},
+{
+"key": "The |taxi| waited outside with the engine off.",
+"k": "word",
+"o": {
+"owner": [
+"noodle",
+"typhoon",
+"headache"
+]
+}
+},
+{
+"key": "Ash wants to |complete| his Pokédex (寶可夢圖鑑).",
+"k": "word",
+"o": {
+"correct": [
+"apologize",
+"breathe",
+"whisper"
+]
+}
+},
+{
+"key": "I feel a lot of |pressure| at school.",
+"k": "word",
+"o": {
+"pleasure": [
+"pumpkin",
+"noodle",
+"furniture"
+]
+}
+},
+{
+"key": "Rome is a(n) |ancient| city.",
+"k": "word",
+"o": {
+"awful": [
+"thirsty",
+"shy"
+]
+}
+},
+{
+"key": "They value |freedom| more than comfort.",
+"k": "word",
+"o": {
+"effort": [
+"noodle",
+"pumpkin",
+"traffic"
+]
+}
+},
+{
+"key": "I was |surprised| to see him at the party.",
+"k": "word",
+"o": {
+"thankful": [
+"digital",
+"convenient",
+"salty"
+]
+}
+},
+{
+"key": "His face looks |familiar| to me.",
+"k": "word",
+"o": {
+"fine": [
+"salty",
+"thirsty",
+"public"
+],
+"huge": [
+"delicious",
+"available"
+],
+"similar": [
+"thirsty",
+"salty"
+]
+}
+},
+{
+"key": "From the |bridge| you can see the whole city at night.",
+"k": "word",
+"o": {
+"corner": [
+"weather",
+"pumpkin",
+"noodle"
+]
+}
+},
+{
+"key": "She shook with |fear|.",
+"k": "word",
+"o": {
+"fever": [
+"furniture",
+"homework",
+"pumpkin"
+]
+}
+},
+{
+"key": "She became more |independent| after moving away.",
+"k": "word",
+"o": {
+"bitter": [
+"digital",
+"delicious",
+"salty"
+]
+}
+},
+{
+"key": "They cancelled the match on that |rainy| day.",
+"k": "word",
+"o": {
+"bitter": [
+"thirsty",
+"polite",
+"selfish"
+]
+}
+},
+{
+"key": "He feels |confident| about the test.",
+"k": "word",
+"o": {
+"wonderful": [
+"digital",
+"thirsty",
+"salty"
+]
+}
+},
+{
+"key": "He found a folded |dollar| inside the old book.",
+"k": "word",
+"o": {
+"hundred": [
+"elephant",
+"headache",
+"typhoon"
+]
+}
+},
+{
+"key": "The |elevator| is full.",
+"k": "word",
+"o": {
+"movie": [
+"noodle",
+"pumpkin",
+"weather"
+]
+}
+},
+{
+"key": "|almost| every seat in the hall was taken.",
+"k": "word",
+"o": {
+"luckily": [
+"besides",
+"although",
+"however"
+]
+}
+},
+{
+"key": "My little sister is |scared| of the dark.",
+"k": "word",
+"o": {
+"bored": [
+"digital",
+"public",
+"convenient"
+]
+}
+},
+{
+"key": "Everyone was |friendly| to the new student.",
+"k": "word",
+"o": {
+"wonderful": [
+"salty",
+"digital",
+"thirsty"
+]
+}
+},
+{
+"key": "See you |later|.",
+"k": "word",
+"o": {
+"online": [
+"yesterday",
+"almost",
+"seldom"
+]
+}
+},
+{
+"key": "His |death| made everyone sad.",
+"k": "word",
+"o": {
+"dream": [
+"uniform",
+"noodle"
+]
+}
+},
+{
+"key": "The |lecture| was boring.",
+"k": "word",
+"o": {
+"budget": [
+"noodle",
+"pumpkin"
+]
+}
+},
+{
+"key": "Don't |cheat| in the game.",
+"k": "word",
+"o": {
+"steal": [
+"apologize",
+"breathe"
+]
+}
+},
+{
+"key": "Change the |channel|, please.",
+"k": "word",
+"o": {
+"route": [
+"pumpkin",
+"noodle"
+]
+}
+},
+{
+"key": "A |local| guide showed us the hidden path.",
+"k": "word",
+"o": {
+"wonderful": [
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "There is a(n) |church| on the hill.",
+"k": "word",
+"o": {
+"scooter": [
+"headache",
+"weather",
+"century"
+]
+}
+},
+{
+"key": "Her taste in |music| changed a lot this year.",
+"k": "word",
+"o": {
+"seafood": [
+"traffic",
+"weather",
+"typhoon"
+]
+}
+},
+{
+"key": "He grew less |selfish| after the trip.",
+"k": "word",
+"o": {
+"humorous": [
+"digital",
+"delicious",
+"convenient"
+]
+}
+},
+{
+"key": "He felt |lonely| during his first week abroad.",
+"k": "word",
+"o": {
+"scared": [
+"digital",
+"delicious",
+"convenient"
+]
+}
+},
+{
+"key": "He has a strong |character|.",
+"k": "word",
+"o": {
+"skill": [
+"pumpkin",
+"noodle",
+"weather"
+]
+}
+},
+{
+"key": "The old |library| keeps newspapers from a hundred years ago.",
+"k": "word",
+"o": {
+"village": [
+"typhoon",
+"noodle",
+"headache"
+]
+}
+},
+{
+"key": "The |entire| school came to the game.",
+"k": "word",
+"o": {
+"modern": [
+"thirsty",
+"salty"
+]
+}
+},
+{
+"key": "Is it |possible| to finish this today?",
+"k": "word",
+"o": {
+"right": [
+"delicious",
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "She goes to a(n) |private| school.",
+"k": "word",
+"o": {
+"great": [
+"thirsty",
+"dizzy",
+"salty"
+]
+}
+},
+{
+"key": "One |nurse| stayed with the child all night.",
+"k": "word",
+"o": {
+"passenger": [
+"typhoon",
+"pumpkin",
+"uniform"
+]
+}
+},
+{
+"key": "Many |foreigners| visit Taiwan every year.",
+"k": "word",
+"o": {
+"farmers": [
+"earthquakes",
+"headaches",
+"typhoons"
+]
+}
+},
+{
+"key": "He kept one small |turtle| in a tank.",
+"k": "word",
+"o": {
+"souvenir": [
+"headache",
+"weather",
+"holiday"
+]
+}
+},
+{
+"key": "I got a(n) |gift| from my teacher.",
+"k": "word",
+"o": {
+"order": [
+"island",
+"earthquake",
+"typhoon"
+]
+}
+},
+{
+"key": "There was a long |line| at the store.",
+"k": "word",
+"o": {
+"list": [
+"noodle",
+"typhoon",
+"headache"
+]
+}
+},
+{
+"key": "The |businessman| flew to three cities in one week.",
+"k": "word",
+"o": {
+"visitor": [
+"noodle",
+"pumpkin",
+"headache"
+]
+}
+},
+{
+"key": "He eats one |banana| before every morning practice.",
+"k": "word",
+"o": {
+"snack": [
+"typhoon",
+"headache",
+"village"
+]
+}
+},
+{
+"key": "Rain puts her in a quiet |mood|.",
+"k": "word",
+"o": {
+"spirit": [
+"noodle",
+"pumpkin",
+"uniform"
+]
+}
+},
+{
+"key": "His |mood| improved after a hot shower.",
+"k": "word",
+"o": {
+"spirit": [
+"noodle",
+"pumpkin",
+"uniform"
+]
+}
+},
+{
+"key": "His |recent| work is much stronger than before.",
+"k": "word",
+"o": {
+"famous": [
+"thirsty",
+"dizzy",
+"salty"
+]
+}
+},
+{
+"key": "My parents |worry| about me.",
+"k": "word",
+"o": {
+"shout": [
+"recycle",
+"upload",
+"repeat"
+]
+}
+},
+{
+"key": "What kind of |music| do you like?",
+"k": "word",
+"o": {
+"culture": [
+"weather",
+"headache",
+"traffic"
+]
+}
+},
+{
+"key": "He has played |baseball| since the third grade.",
+"k": "word",
+"o": {
+"volleyball": [
+"homework",
+"furniture",
+"weather"
+]
+}
+},
+{
+"key": "|Luckily|, nobody was hurt in the accident.",
+"k": "word",
+"o": {
+"Actually": [
+"Besides",
+"Otherwise"
+]
+}
+},
+{
+"key": "You can't eat on the |MRT|.",
+"k": "word",
+"o": {
+"taxi": [
+"headache",
+"noodle"
+]
+}
+},
+{
+"key": "The |unhappy| child cried all day.",
+"k": "word",
+"o": {
+"weak": [
+"digital",
+"public",
+"convenient"
+]
+}
+},
+{
+"key": "She walked |toward| the light at the end.",
+"k": "word",
+"o": {
+"beside": [
+"during",
+"until"
+]
+}
+},
+{
+"key": "Don't |worry|. Everything will be fine.",
+"k": "word",
+"o": {
+"hurry": [
+"borrow",
+"translate"
+]
+}
+},
+{
+"key": "The |math| problem had two correct answers.",
+"k": "word",
+"o": {
+"quiz": [
+"weather",
+"traffic",
+"furniture"
+]
+}
+},
+{
+"key": "The new |product| sold out in two days.",
+"k": "word",
+"o": {
+"souvenir": [
+"headache",
+"weather",
+"earthquake"
+]
+}
+},
+{
+"key": "Every |product| here is made by hand.",
+"k": "word",
+"o": {
+"souvenir": [
+"headache",
+"weather",
+"earthquake"
+]
+}
+},
+{
+"key": "The actor played a |handsome| but selfish prince.",
+"k": "word",
+"o": {
+"simple": [
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "The class will |begin| in five minutes.",
+"k": "word",
+"o": {
+"run": [
+"borrow",
+"translate",
+"recycle"
+]
+}
+},
+{
+"key": "I'm going to the |dentist| tomorrow.",
+"k": "word",
+"o": {
+"sale": [
+"weather",
+"headache"
+],
+"contest": [
+"weather",
+"headache"
+]
+}
+},
+{
+"key": "The cat |video| got ten million views.",
+"k": "word",
+"o": {
+"comic": "noodle"
+}
+},
+{
+"key": "They chose a |sunny| corner for the small table.",
+"k": "word",
+"o": {
+"lonely": [
+"thirsty",
+"digital"
+]
+}
+},
+{
+"key": "Don't be |anxious|. You'll do fine.",
+"k": "word",
+"o": {
+"serious": [
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "I like this |photo| of you.",
+"k": "word",
+"o": {
+"story": [
+"weather",
+"traffic",
+"headache"
+]
+}
+},
+{
+"key": "That old building is |ugly| and dirty.",
+"k": "word",
+"o": {
+"wet": "thirsty"
+}
+},
+{
+"key": "The clerk checked every |passport| carefully.",
+"k": "word",
+"o": {
+"uniform": [
+"weather",
+"headache",
+"noodle"
+]
+}
+},
+{
+"key": "The city has seen |rapid| changes.",
+"k": "word",
+"o": {
+"complex": [
+"thirsty",
+"salty"
+]
+}
+},
+{
+"key": "|nothing| in that old box was worth keeping.",
+"k": "word",
+"o": {
+"something": [
+"somewhere",
+"besides"
+]
+}
+},
+{
+"key": "It's |strange| that he didn't call.",
+"k": "word",
+"o": {
+"crazy": [
+"delicious",
+"salty",
+"empty"
+],
+"sure": "bitter"
+}
+},
+{
+"key": "He wrote a(n) |humorous| story.",
+"k": "word",
+"o": {
+"average": [
+"delicious",
+"salty"
+],
+"independent": [
+"thirsty",
+"salty"
+]
+}
+},
+{
+"key": "Joining the Avengers (復仇者聯盟) was a big |opportunity| for Spider-Man.",
+"k": "word",
+"o": {
+"matter": [
+"pumpkin",
+"noodle"
+]
+}
+},
+{
+"key": "She went |abroad| to study music.",
+"k": "word",
+"o": {
+"instead": [
+"suddenly",
+"noodle"
+]
+}
+},
+{
+"key": "Don't miss this |opportunity|.",
+"k": "word",
+"o": {
+"area": [
+"pumpkin",
+"noodle"
+]
+}
+},
+{
+"key": "Thank you for your |generous| gift.",
+"k": "word",
+"o": {
+"wonderful": [
+"angry",
+"tidy"
+]
+}
+},
+{
+"key": "Spider-Man (蜘蛛人) was |nervous| on his first day at school.",
+"k": "word",
+"o": {
+"generous": "digital",
+"jealous": [
+"salty",
+"delicious"
+],
+"serious": [
+"convenient",
+"expensive"
+],
+"wise": "delicious",
+"active": "digital"
+}
+},
+{
+"key": "A |basic| toolbox is enough for this small repair.",
+"k": "word",
+"o": {
+"convenient": [
+"jealous",
+"nervous"
+]
+}
+},
+{
+"key": "They put solar panels on the |roof|.",
+"k": "word",
+"o": {
+"road": [
+"rumor",
+"result",
+"risk"
+]
+}
+},
+{
+"key": "She left her glasses |somewhere| in the kitchen.",
+"k": "word",
+"o": {
+"carefully": [
+"besides",
+"anyway"
+]
+}
+},
+{
+"key": "You can order |anything| on the first page.",
+"k": "word",
+"o": {
+"something": [
+"nobody",
+"seldom"
+],
+"everything": "nowadays",
+"nothing": "otherwise"
+}
+},
+{
+"key": "This is a very |important| test.",
+"k": "word",
+"o": {
+"personal": [
+"delicious",
+"thirsty"
+]
+}
+},
+{
+"key": "Hercules (大力士) is very |strong|.",
+"k": "word",
+"o": {
+"hungry": [
+"digital",
+"convenient"
+]
+}
+},
+{
+"key": "It's not |polite| to point at people.",
+"k": "word",
+"o": {
+"interesting": [
+"delicious",
+"digital"
+]
+}
+},
+{
+"key": "The key is not here. |Perhaps| your brother took it.",
+"k": "word",
+"o": {
+"Anyway": [
+"Seldom",
+"Besides",
+"Although"
+]
+}
+},
+{
+"key": "Can you help me |find| my glasses?",
+"k": "word",
+"o": {
+"fit": "fry"
+}
+},
+{
+"key": "Her |careless| spelling lost her two marks.",
+"k": "word",
+"o": {
+"complex": "thirsty"
+}
+},
+{
+"key": "Aladdin (阿拉丁) was a(n) |poor| boy before he found the lamp.",
+"k": "word",
+"o": {
+"hungry": "digital",
+"blind": [
+"convenient",
+"crowded"
+]
+}
+},
+{
+"key": "After running, the kids were very |thirsty|.",
+"k": "word",
+"o": {
+"wet": [
+"convenient",
+"digital"
+]
+}
+},
+{
+"key": "He has |almost| finished painting the back fence.",
+"k": "word",
+"o": {
+"actually": [
+"tomorrow",
+"seldom"
+]
+}
+},
+{
+"key": "Garfield (加菲貓) is a(n) |fat| orange cat.",
+"k": "word",
+"o": {
+"fast": "digital"
+}
+},
+{
+"key": "This phone is very |slim| and light.",
+"k": "word",
+"o": {
+"thick": [
+"nervous",
+"honest"
+],
+"narrow": "polite"
+}
+},
+{
+"key": "The kids are very |noisy| today. They are shouting in the classroom.",
+"k": "word",
+"o": {
+"unhappy": [
+"salty",
+"delicious",
+"thick"
+]
+}
+},
+{
+"key": "The crowd was very |loud| at the baseball game.",
+"k": "word",
+"o": {
+"cool": [
+"delicious",
+"salty"
+]
+}
+},
+{
+"key": "The kids were too |excited| to sleep.",
+"k": "word",
+"o": {
+"angry": [
+"digital",
+"convenient"
+]
+}
+},
+{
+"key": "The |engineer| checked every pipe in the building.",
+"k": "word",
+"o": {
+"stranger": [
+"typhoon",
+"rainbow"
+]
+}
+},
+{
+"key": "The |hero| saved the city.",
+"k": "word",
+"o": {
+"monkey": [
+"receipt",
+"subject"
+]
+}
+},
+{
+"key": "The bank is |next| to the post office.",
+"k": "word",
+"o": {
+"near": "noon"
+}
+},
+{
+"key": "Some people are afraid of |snakes|.",
+"k": "word",
+"o": {
+"typhoons": [
+"noodles",
+"pencils",
+"erasers"
+]
+}
+},
+{
+"key": "A(n) |careless| driver hit my car.",
+"k": "word",
+"o": {
+"scared": [
+"delicious",
+"convenient"
+]
+}
+},
+{
+"key": "Be careful not to |burn| yourself.",
+"k": "word",
+"o": {
+"bite": [
+"borrow",
+"spell",
+"deliver"
+]
+}
+},
+{
+"key": "Pig-Pen in Peanuts (花生漫畫) is always |dirty|.",
+"k": "word",
+"o": {
+"active": [
+"delicious",
+"convenient"
+],
+"lonely": "expensive"
+}
+},
+{
+"key": "Do you want |beef| or chicken?",
+"k": "word",
+"o": {
+"bread": [
+"result",
+"route",
+"reason"
+]
+}
+},
+{
+"key": "The puppy |followed| me all the way home.",
+"k": "word",
+"o": {
+"attacked": [
+"borrowed",
+"invented"
+]
+}
+},
+{
+"key": "There was no |communication| between them.",
+"k": "word",
+"o": {
+"respect": [
+"pumpkin",
+"rainbow"
+]
+}
+},
+{
+"key": "He wore a |formal| jacket to the interview.",
+"k": "word",
+"o": {
+"slim": "thirsty"
+}
+},
+{
+"key": "The |clerk| put my things in a bag.",
+"k": "word",
+"o": {
+"adult": [
+"noodle",
+"weather",
+"pumpkin"
+]
+}
+},
+{
+"key": "Nothing |exciting| happens in that sleepy village.",
+"k": "word",
+"o": {
+"illegal": [
+"thirsty",
+"salty"
+]
+}
+},
+{
+"key": "Her |suitcase| would not close properly.",
+"k": "word",
+"o": {
+"textbook": [
+"weather",
+"homework"
+]
+}
+},
+{
+"key": "She met the |principal| about the new club.",
+"k": "word",
+"o": {
+"tourist": [
+"weather",
+"noodle"
+]
+}
+},
+{
+"key": "I always feel |nervous| before a test.",
+"k": "word",
+"o": {
+"fine": [
+"digital",
+"salty",
+"delicious"
+]
+}
+},
+{
+"key": "Pikachu (皮卡丘) always walks |beside| Ash.",
+"k": "word",
+"o": {
+"without": [
+"during",
+"until"
+]
+}
+},
+{
+"key": "The room is bright and |cheerful|.",
+"k": "word",
+"o": {
+"cool": [
+"thirsty",
+"salty"
+]
+}
+},
+{
+"key": "Christmas |spirit| is in the air.",
+"k": "word",
+"o": {
+"mood": [
+"noodle",
+"weather",
+"furniture"
+]
+}
+},
+{
+"key": "Online |check-in| saves you a long queue.",
+"k": "word",
+"o": {
+"schedule": [
+"weather",
+"headache"
+]
+}
+},
+{
+"key": "She drew a |complex| map of the whole route.",
+"k": "word",
+"o": {
+"traditional": [
+"thirsty",
+"salty"
+]
+}
+},
+{
+"key": "Calling someone |lazy| is easier than understanding them.",
+"k": "word",
+"o": {
+"thin": [
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "|Concentrate| on the road when you drive.",
+"k": "word",
+"o": {
+"Die": [
+"Borrow",
+"Invite"
+]
+}
+},
+{
+"key": "No one can |predict| the future.",
+"k": "word",
+"o": {
+"prevent": [
+"borrow",
+"recycle"
+]
+}
+},
+{
+"key": "I'll |search| online for a good recipe.",
+"k": "word",
+"o": {
+"hunt": [
+"borrow",
+"apologize"
+]
+}
+},
+{
+"key": "Don't use your |cellphone| in class.",
+"k": "word",
+"o": {
+"app": [
+"weather",
+"noodle"
+]
+}
+},
+{
+"key": "He passed the |exam| without any extra classes.",
+"k": "word",
+"o": {
+"quiz": [
+"weather",
+"noodle"
+]
+}
+},
+{
+"key": "The |slim| book fitted into her pocket.",
+"k": "word",
+"o": {
+"valuable": [
+"thirsty",
+"nervous"
+]
+}
+},
+{
+"key": "My teacher gave me good |advice|.",
+"k": "word",
+"o": {
+"coffee": [
+"weather",
+"furniture",
+"traffic"
+]
+}
+},
+{
+"key": "We live in a(n) |digital| world.",
+"k": "word",
+"o": {
+"physical": "thirsty"
+}
+},
+{
+"key": "I don't like |salty| food.",
+"k": "word",
+"o": {
+"party": [
+"weather",
+"holiday"
+]
+}
+},
+{
+"key": "Everyone has the right to |education|.",
+"k": "word",
+"o": {
+"vacation": [
+"noodle",
+"weather",
+"traffic"
+]
+}
+},
+{
+"key": "Please do not read my |personal| letters.",
+"k": "word",
+"o": {
+"recent": [
+"salty",
+"thirsty"
 ]
 }
 }

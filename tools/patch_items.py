@@ -17,7 +17,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANK = os.path.join(ROOT, 'docs', 'bank.json')
 
 
-def key(q): return '%s|%s|%s' % (q.get('a', ''), q['o'][q['c']], q.get('b', ''))
+def norm(k): return re.sub(r'\s+(?=[.,!?;:])', '', k).lower()   # 標點、大小寫是最後才整理的，比對的時候不看這兩樣
+def key(q): return norm('%s|%s|%s' % (q.get('a', ''), q['o'][q['c']], q.get('b', '')))
 
 
 # 節日、捷運這些字，單字表是小寫，放進句子要大寫（The mrt runs… 學生會以為可以這樣寫）
@@ -46,19 +47,20 @@ def main():
     P = {}
     for f in sorted(glob.glob(os.path.join(ROOT, 'tools', 'review', 'patches', '*.json'))):
         for p in json.load(open(f, encoding='utf-8')):
-            assert p['key'] not in P, '同一句改兩次：' + p['key']
-            P[p['key']] = p
+            assert norm(p['key']) not in P, '同一句改兩次：' + p['key']
+            P[norm(p['key'])] = p
     hit = set(); n = 0
     for q in bank:
         p = P.get(key(q))
         if not p or q['k'] != p.get('k', 'verb'): continue   # 同一句常常也有單字題版本（誘答不一樣），那一題不動
-        hit.add(p['key']); n += 1; w0 = q['o'][q['c']]
+        hit.add(norm(p['key'])); n += 1; w0 = q['o'][q['c']]
         for f in ('a', 'b', 'z', 'y', 'yc', 'tc', 'x', 'm'):
             if f in p:
                 if p[f] == '': q.pop(f, None)
                 else: q[f] = p[f]
         for old, new in p.get('o', {}).items():
-            if old not in q['o']: continue   # 同一句的另一個版本，本來就沒有這個誘答
+            old = next((x for x in q['o'] if x.lower() == old.lower()), None)
+            if old is None: continue   # 同一句的另一個版本，本來就沒有這個誘答
             new = next(n for n in (new if isinstance(new, list) else [new]) if n not in q['o']); q['o'][q['o'].index(old)] = new
             if q['k'] == 'verb': G.setdefault('v|%s|%s' % (q['w'], new), inflect.form_label(q['w'], new) or G.get(new, ''))
         assert q['o'][q['c']] == w0
