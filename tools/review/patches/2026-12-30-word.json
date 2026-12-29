@@ -2836,6 +2836,10 @@
 "lucky": [
 "cloudy",
 "cloudy"
+],
+"confident": [
+"delicious",
+"convenient"
 ]
 }
 },
@@ -3039,6 +3043,11 @@
 "useful": [
 "cloudy",
 "cloudy"
+],
+"special": [
+"empty",
+"angry",
+"thirsty"
 ]
 }
 },
@@ -3950,6 +3959,11 @@
 "uniform",
 "typhoon",
 "noodle"
+],
+"player": [
+"noodle",
+"weather",
+"pumpkin"
 ]
 }
 },
@@ -4415,6 +4429,10 @@
 "digital",
 "convenient",
 "delicious"
+],
+"ugly": [
+"digital",
+"delicious"
 ]
 }
 },
@@ -4712,7 +4730,8 @@
 "besides",
 "although",
 "however"
-]
+],
+"Actually": "Beside"
 }
 },
 {
@@ -4826,6 +4845,10 @@
 "o": {
 "humorous": [
 "digital",
+"delicious",
+"convenient"
+],
+"responsible": [
 "delicious",
 "convenient"
 ]
@@ -4959,6 +4982,10 @@
 "noodle",
 "pumpkin",
 "headache"
+],
+"neighbor": [
+"headache",
+"weather"
 ]
 }
 },
@@ -5067,6 +5094,10 @@
 "digital",
 "public",
 "convenient"
+],
+"bitter": [
+"digital",
+"convenient"
 ]
 }
 },
@@ -5172,6 +5203,11 @@
 "lonely": [
 "thirsty",
 "digital"
+],
+"favorite": [
+"digital",
+"salty",
+"nervous"
 ]
 }
 },
@@ -5231,6 +5267,10 @@
 "something": [
 "somewhere",
 "besides"
+],
+"Anything": [
+"Besides",
+"Although"
 ]
 }
 },
@@ -5257,6 +5297,10 @@
 "independent": [
 "thirsty",
 "salty"
+],
+"unhappy": [
+"delicious",
+"thirsty"
 ]
 }
 },
@@ -5652,6 +5696,10 @@
 "digital",
 "salty",
 "delicious"
+],
+"hungry": [
+"digital",
+"delicious"
 ]
 }
 },
@@ -5822,6 +5870,728 @@
 "recent": [
 "salty",
 "thirsty"
+]
+}
+},
+{
+"key": "Peter Rabbit (彼得兔) sneaks into Mr. McGregor's |garden|.",
+"k": "word",
+"o": {
+"gate": [
+"headache",
+"weather"
+]
+}
+},
+{
+"key": "Luffy (魯夫) ate the |whole| cake by himself.",
+"k": "word",
+"o": {
+"wrong": [
+"polite",
+"thirsty"
+]
+}
+},
+{
+"key": "Can you |draw| Pikachu (皮卡丘)?",
+"k": "word",
+"o": {
+"finish": [
+"borrow",
+"apologize"
+]
+}
+},
+{
+"key": "|Luckily|, Spider-Man (蜘蛛人) caught the falling bus.",
+"k": "word",
+"o": {
+"Maybe": [
+"Although",
+"Besides"
+]
+}
+},
+{
+"key": "My room is |clean| now.",
+"k": "word",
+"o": {
+"cheap": [
+"thirsty",
+"salty",
+"delicious"
+]
+}
+},
+{
+"key": "This is a(n) |simple| question.",
+"k": "word",
+"o": {
+"creative": [
+"thirsty",
+"salty",
+"hungry"
+]
+}
+},
+{
+"key": "The |wild| flowers are beautiful.",
+"k": "word",
+"o": {
+"private": [
+"polite",
+"angry",
+"honest"
+]
+}
+},
+{
+"key": "Is the fish still |alive|?",
+"k": "word",
+"o": {
+"active": [
+"salty",
+"digital",
+"public"
+]
+}
+},
+{
+"key": "The shelter charged us |nothing| for the stray cat.",
+"k": "word",
+"o": {
+"something": [
+"nobody",
+"seldom",
+"somewhere"
+]
+}
+},
+{
+"key": "There are many fun |activities| at the camp.",
+"k": "word",
+"o": {
+"photos": [
+"headaches",
+"noodles",
+"earthquakes"
+]
+}
+},
+{
+"key": "She is a(n) |successful| writer.",
+"k": "word",
+"o": {
+"bitter": [
+"digital",
+"salty",
+"crowded"
+]
+}
+},
+{
+"key": "The teacher wrote the answer on the |blackboard|.",
+"k": "word",
+"o": {
+"textbook": [
+"weather",
+"noodle",
+"headache"
+]
+}
+},
+{
+"key": "The kids wore animal |masks| for the school play.",
+"k": "word",
+"o": {
+"jackets": [
+"noodles",
+"headaches",
+"earthquakes"
+]
+}
+},
+{
+"key": "He trained as a |lawyer| before becoming a teacher.",
+"k": "word",
+"o": {
+"artist": [
+"noodle",
+"typhoon",
+"headache"
+]
+}
+},
+{
+"key": "Did we get any |mail| today?",
+"k": "word",
+"o": {
+"email": [
+"weather",
+"height",
+"courage"
+]
+}
+},
+{
+"key": "We visited the |temple| on New Year's Day.",
+"k": "word",
+"o": {
+"forest": [
+"headache",
+"noodle",
+"weather"
+]
+}
+},
+{
+"key": "Excuse me, where is the |bathroom|?",
+"k": "word",
+"o": {
+"laundry": [
+"weather",
+"headache",
+"holiday"
+],
+"machine": [
+"weather",
+"headache",
+"courage"
+],
+"bedroom": [
+"weather",
+"headache",
+"courage"
+]
+}
+},
+{
+"key": "The last person out locks the |classroom| door.",
+"k": "word",
+"o": {
+"homeroom": [
+"weather",
+"headache",
+"noodle"
+]
+}
+},
+{
+"key": "Don't get |upset|. It's only a game.",
+"k": "word",
+"o": {
+"rude": [
+"digital",
+"salty",
+"convenient"
+]
+}
+},
+{
+"key": "We bought a big |sofa| for the living room.",
+"k": "word",
+"o": {
+"safe": [
+"holiday",
+"headache",
+"typhoon"
+]
+}
+},
+{
+"key": "Can you |handle| this problem by yourself?",
+"k": "word",
+"o": {
+"judge": [
+"boil",
+"borrow"
+]
+}
+},
+{
+"key": "They walked along the empty |beach| at sunset.",
+"k": "word",
+"o": {
+"route": [
+"headache",
+"weather",
+"noodle"
+]
+}
+},
+{
+"key": "It's too |windy| to use an umbrella.",
+"k": "word",
+"o": {
+"wild": [
+"delicious",
+"polite"
+]
+}
+},
+{
+"key": "My brother collects old |coins| from different countries.",
+"k": "word",
+"o": {
+"spoons": [
+"headaches",
+"earthquakes"
+]
+}
+},
+{
+"key": "The teacher gave me |positive| comments on my essay.",
+"k": "word",
+"o": {
+"sharp": [
+"thirsty",
+"dizzy"
+]
+}
+},
+{
+"key": "Oil is a natural |resource|.",
+"k": "word",
+"o": {
+"reserve": [
+"headache",
+"uniform",
+"noodle"
+]
+}
+},
+{
+"key": "I don't like this |ugly| shirt.",
+"k": "word",
+"o": {
+"popular": [
+"thirsty",
+"polite",
+"hungry"
+]
+}
+},
+{
+"key": "Scouts learn how to |camp| in the mountains.",
+"k": "word",
+"o": {
+"paint": [
+"belong",
+"cost",
+"melt"
+]
+}
+},
+{
+"key": "Can you help me |move| this table?",
+"k": "word",
+"o": {
+"hang": [
+"boil",
+"translate",
+"spell"
+]
+}
+},
+{
+"key": "Do you want to join our |team|?",
+"k": "word",
+"o": {
+"magazine": [
+"weather",
+"headache",
+"noodle"
+]
+}
+},
+{
+"key": "What's the |point| of doing this?",
+"k": "word",
+"o": {
+"danger": [
+"weather",
+"noodle",
+"height"
+]
+}
+},
+{
+"key": "The |reporter| wrote the story in one hour.",
+"k": "word",
+"o": {
+"volunteer": [
+"typhoon",
+"noodle",
+"headache"
+]
+}
+},
+{
+"key": "The teacher walked |among| the rows of desks.",
+"k": "word",
+"o": {
+"beside": [
+"until",
+"during",
+"since"
+]
+}
+},
+{
+"key": "This is a(n) |modern| building with glass walls.",
+"k": "word",
+"o": {
+"ordinary": [
+"thirsty",
+"polite",
+"angry"
+]
+}
+},
+{
+"key": "It's |almost| nine. Hurry up!",
+"k": "word",
+"o": {
+"actually": "seldom"
+}
+},
+{
+"key": "The |view| from Taipei 101 is amazing.",
+"k": "word",
+"o": {
+"video": [
+"noodle",
+"courage",
+"headache"
+]
+}
+},
+{
+"key": "This is a(n) |public| park.",
+"k": "word",
+"o": {
+"important": [
+"thirsty",
+"hungry",
+"salty"
+]
+}
+},
+{
+"key": "Walk on the |sidewalk|, not on the road.",
+"k": "word",
+"o": {
+"yard": [
+"weather",
+"headache",
+"noodle"
+]
+}
+},
+{
+"key": "The family gave us a(n) |warm| welcome.",
+"k": "word",
+"o": {
+"polite": [
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "We heard a(n) |loud| noise from the kitchen.",
+"k": "word",
+"o": {
+"sharp": [
+"polite",
+"thirsty"
+]
+}
+},
+{
+"key": "He feels |lonely| because he has no friends here.",
+"k": "word",
+"o": {
+"anxious": [
+"delicious",
+"digital"
+]
+}
+},
+{
+"key": "Don't say |such| things to your sister.",
+"k": "word",
+"o": {
+"polite": [
+"delicious",
+"salty"
+]
+}
+},
+{
+"key": "A hard |baseball| broke our neighbor's window.",
+"k": "word",
+"o": {
+"volleyball": [
+"noodle",
+"headache",
+"weather"
+]
+}
+},
+{
+"key": "We're going to |camp| by the lake this weekend.",
+"k": "word",
+"o": {
+"paint": [
+"belong",
+"cost",
+"melt"
+]
+}
+},
+{
+"key": "Our |coach| makes us run every day.",
+"k": "word",
+"o": {
+"group": [
+"noodle",
+"weather",
+"pumpkin"
+]
+}
+},
+{
+"key": "I'm |curious| about how it works.",
+"k": "word",
+"o": {
+"nervous": [
+"delicious",
+"salty",
+"digital"
+]
+}
+},
+{
+"key": "What a |beautiful| voice that young singer has!",
+"k": "word",
+"o": {
+"valuable": [
+"thirsty",
+"dizzy"
+]
+}
+},
+{
+"key": "Ask a(n) |local| person for directions.",
+"k": "word",
+"o": {
+"famous": [
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "We watched |fireworks| on New Year's Eve.",
+"k": "word",
+"o": {
+"volleyball": [
+"headaches",
+"homework",
+"courage"
+]
+}
+},
+{
+"key": "Learn the |basic| rules of baseball before the game.",
+"k": "word",
+"o": {
+"ancient": [
+"thirsty",
+"nervous"
+]
+}
+},
+{
+"key": "It's |difficult| to learn a new language.",
+"k": "word",
+"o": {
+"perfect": [
+"thirsty",
+"salty",
+"hungry"
+]
+}
+},
+{
+"key": "My aunt will |marry| a doctor next month.",
+"k": "word",
+"o": {
+"interview": [
+"belong",
+"recycle"
+]
+}
+},
+{
+"key": "I went to bed |early| last night.",
+"k": "word",
+"o": {
+"unhappy": [
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "Food at Taiwan's night markets is |cheap|.",
+"k": "word",
+"o": {
+"beautiful": [
+"nervous",
+"jealous",
+"polite"
+]
+}
+},
+{
+"key": "Learning a song can be |fun| and useful.",
+"k": "word",
+"o": {
+"wise": [
+"thirsty",
+"nervous"
+]
+}
+},
+{
+"key": "This quiet corner is my |favorite| spot here.",
+"k": "word",
+"o": {
+"perfect": "thirsty"
+}
+},
+{
+"key": "The jar was |almost| empty by Sunday evening.",
+"k": "word",
+"o": {
+"actually": [
+"until",
+"toward"
+]
+}
+},
+{
+"key": "Can you give me some |advice|?",
+"k": "word",
+"o": {
+"service": [
+"weather",
+"furniture",
+"traffic"
+]
+}
+},
+{
+"key": "The hot weather made me |dizzy|.",
+"k": "word",
+"o": {
+"lazy": [
+"digital",
+"convenient"
+],
+"shy": [
+"digital",
+"salty"
+]
+}
+},
+{
+"key": "|Hang| the picture on the wall.",
+"k": "word",
+"o": {
+"Wash": "Borrow"
+}
+},
+{
+"key": "Master Shifu (師父) teaches |discipline| to his students.",
+"k": "word",
+"o": {
+"knowledge": [
+"traffic",
+"weather",
+"furniture"
+]
+}
+},
+{
+"key": "He looks too |young| to be a father.",
+"k": "word",
+"o": {
+"shy": "delicious"
+}
+},
+{
+"key": "The |farmer| sold all his vegetables before noon.",
+"k": "word",
+"o": {
+"clerk": [
+"noodle",
+"weather",
+"headache"
+]
+}
+},
+{
+"key": "The Premier12 (世界12強棒球賽) final was very |exciting|.",
+"k": "word",
+"o": {
+"crowded": [
+"delicious",
+"salty"
+]
+}
+},
+{
+"key": "I don't want to go. |Besides|, it's raining.",
+"k": "word",
+"o": {
+"Indeed": [
+"Seldom",
+"Although"
+]
+}
+},
+{
+"key": "The |beach| is cleaner since the volunteers came.",
+"k": "word",
+"o": {
+"route": [
+"headache",
+"noodle"
+]
+}
+},
+{
+"key": "The baby is sleeping under a(n) |blanket|.",
+"k": "word",
+"o": {
+"jacket": [
+"headache",
+"weather",
+"typhoon"
+]
+}
+},
+{
+"key": "I can |handle| it by myself.",
+"k": "word",
+"o": {
+"calculate": [
+"belong",
+"melt"
 ]
 }
 }
