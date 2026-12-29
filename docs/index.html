@@ -691,6 +691,24 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .sqact{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:10px 0}.sqact button{font:inherit;text-align:left;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:10px 12px;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:center;min-height:64px}.sqact button>i{font-style:normal;font-size:1.8rem;grid-row:1/3}.sqact button small{color:var(--muted);line-height:1.45}.sqact button.hot{border-color:#c98a12}.sqact button:disabled{opacity:.65;cursor:default}
 .sqgift{border:1px dashed #c98a12;border-radius:12px;padding:9px 12px;margin:8px 0;line-height:1.7}.sqgift span{display:inline-block;margin-right:10px}
 #rSquad{border:2px solid var(--sq,#c98a12);border-radius:14px;padding:10px 14px;margin:10px 0;line-height:1.7}#rSquad .big{font-size:1.25rem;font-weight:800}
+/* ===== 分頁（12/29）：首頁本來有 13 個手機畫面那麼長 ===== */
+.tp.off,#setup.norank{display:none!important}.tp>:last-child{margin-bottom:0}#setup>.tp{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}#setup>.tp:not(:has(>:not(.hidden))){display:none}#setup>.tp>.chcard,#setup>.tp>.taskban,#setup>.tp>.mecard{margin:0}
+#tabBar{position:sticky;top:0;z-index:40;display:flex;gap:6px;background:var(--paper);padding:8px 0;margin-bottom:10px}
+#tabBar button{flex:1;font:inherit;font-weight:700;line-height:1.2;min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;position:relative;display:flex;align-items:center;justify-content:center;gap:6px;padding:4px}
+#tabBar i{font-style:normal;font-size:1.25rem}#tabBar [aria-current]{background:var(--board);color:#fff;border-color:var(--board)}
+#tabBar .dot::after{content:'';position:absolute;top:6px;right:8px;width:10px;height:10px;border-radius:50%;background:#d8402f;border:2px solid var(--card)}
+#whoBar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-6px 0;color:var(--muted)}#whoBar b{color:var(--ink)}
+body.tabs #loginBox{display:none}
+@media (max-width:640px){
+  #tabBar{position:fixed;left:0;right:0;top:auto;bottom:0;margin:0;gap:2px;padding:5px 6px calc(5px + env(safe-area-inset-bottom));border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+  #tabBar button{flex-direction:column;gap:1px;border:0;background:none;font-size:.78rem;min-height:52px;color:var(--muted)}#tabBar i{font-size:1.4rem;line-height:1.1}#tabBar [aria-current]{background:none;color:var(--ink)}#tabBar [aria-current] i{background:#e6dcfb;border-radius:99px;padding:2px 14px}#tabBar .dot::after{right:calc(50% - 22px)}
+  body.tabs main{padding-bottom:86px}
+  body.tabs header.top h1{font-size:.98rem;letter-spacing:0}body.tabs header.top{padding:9px 16px}body.tabs header.top .wrap{flex-wrap:nowrap;align-items:center}body.tabs header.top .today{font-size:.82rem;white-space:nowrap}
+}
+.agcard{border-color:var(--board)}.aggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:8px;margin-top:4px}
+.aggrid button{font:inherit;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;padding:8px 10px;min-height:62px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 9px;align-items:center;line-height:1.35}.aggrid i{font-style:normal;font-size:1.6rem;line-height:1}.aggrid b{display:block;font-size:.98rem}.aggrid small{color:var(--muted);display:block;font-size:.8rem}
+@media (max-width:640px){.aggrid{grid-template-columns:1fr 1fr}.aggrid button{padding:7px 8px;gap:0 7px}.aggrid i{font-size:1.35rem}.aggrid b{font-size:.92rem}.aggrid small{font-size:.76rem}}
+.aggrid .hot{border:2px solid #d8402f}.aggrid .done{opacity:.72;border-style:dashed}.aggrid .done b::after{content:' ✓';color:var(--ok)}
 /* ===== 守夜和夜賊 ===== */
 .tfcard{border-color:#3f4f8f}.tfbar{position:relative;height:30px;border-radius:99px;background:#d9dcec;overflow:hidden;margin:6px 0}.tfbar i{position:absolute;inset:0 auto 0 0;background:#8fa0e6;border-radius:99px;transition:width .5s}.tfbar.ok i{background:#7fce9b}.tfbar b{position:absolute;inset:0;display:grid;place-items:center;color:#1c2321;font-size:.95rem}
 .tfwarn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:#2b3154;color:#fff;border-radius:14px;padding:9px 14px;margin:8px 0;line-height:1.55}.tfwarn small{color:#dfe3ff}
@@ -850,8 +868,16 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 </div></header>
 <main><div class="wrap">
 
+<nav id="tabBar" class="hidden" aria-label="分頁">
+  <button type="button" data-tab="home"><i>🏠</i>今天</button>
+  <button type="button" data-tab="play"><i>⚔️</i>挑戰</button>
+  <button type="button" data-tab="class"><i>🏫</i>班級</button>
+  <button type="button" data-tab="free"><i>📖</i>練習</button>
+  <button type="button" data-tab="rank"><i>🏆</i>排行</button>
+</nav>
 <section id="setup" class="panel" aria-label="測驗設定">
-  <div class="field">
+  <div id="whoBar" class="hidden"></div>
+  <div class="field" id="loginBox">
     <div class="label">學生資料</div>
     <div class="row">
       <label for="seat">座號</label><select id="seat"><option value="">請選擇</option></select>
@@ -860,6 +886,14 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     </div>
     <div class="hint">密碼就是你的校務帳號（例如 ntpc12345），輸入完按 Enter。交卷後成績會自動上傳給老師。這台裝置會記住你的座號和密碼，和別人共用的電腦考完請按「換人」。<button type="button" class="linkbtn" id="logoutBtn">換人</button></div>
   </div>
+  <div class="tp" data-tab="home">
+  <div class="taskban hidden" id="taskBan">
+    <div class="tb-text"><b>📋 今日任務</b><span id="tbRule"></span><span id="tbStat"></span></div>
+    <div class="tbpw hidden" id="tbPwShow" aria-live="polite"></div>
+    <div class="tb-act"><input type="text" id="tbPw" class="hidden" maxlength="20" autocomplete="off" placeholder="輸入今日小考密碼" aria-label="今日小考密碼">
+    <button class="primary" id="tbGo" type="button">開始今日任務</button></div>
+  </div>
+  <div class="chcard agcard hidden" id="agBox"></div>
   <div class="mecard hidden" id="meCard">
     <button type="button" class="mehero hidden" id="meHero"></button>
     <button type="button" class="meav" id="meAv" aria-label="換造型"></button>
@@ -871,27 +905,28 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
     <div class="mebtns"><button type="button" class="ghostbtn" id="meEdit">🎨 換造型</button><button type="button" class="ghostbtn" id="meTr">🎁 寶物</button><button type="button" class="ghostbtn" id="meShop">🛒 商店</button><button type="button" class="ghostbtn" id="meGift">💝 送禮物</button><button type="button" class="ghostbtn hidden" id="meTtl">🎖️ 稱號</button><button type="button" class="ghostbtn hidden" id="meAsk">✍️ 出題</button><button type="button" class="ghostbtn" id="meDuel">🤺 單字對戰</button><button type="button" class="ghostbtn" id="meBoss">👹 BOSS 戰</button></div>
       <div class="petbox hidden" id="petBox"></div>
   </div>
-  <div class="taskban hidden" id="taskBan">
-    <div class="tb-text"><b>📋 今日任務</b><span id="tbRule"></span><span id="tbStat"></span></div>
-    <div class="tbpw hidden" id="tbPwShow" aria-live="polite"></div>
-    <div class="tb-act"><input type="text" id="tbPw" class="hidden" maxlength="20" autocomplete="off" placeholder="輸入今日小考密碼" aria-label="今日小考密碼">
-    <button class="primary" id="tbGo" type="button">開始今日任務</button></div>
-  </div>
   <div class="taskban owe hidden" id="oweBan">
     <div class="tb-text"><b>📌 補做任務</b><span id="oweRule"></span></div>
     <div id="oweList" class="owelist"></div>
   </div>
+  </div>
+  <div class="tp" data-tab="play">
+  <div class="chcard hidden" id="chCard" aria-live="polite"></div>
+  <div class="chcard mncard hidden" id="mnCard"></div>
+  <div class="chcard bscardbox hidden" id="bsCard"></div>
+  <div class="chcard tmcard hidden" id="tmCard" aria-live="polite"></div>
+  <div class="chcard twcard hidden" id="twCard"></div>
+  <div class="chcard plcard hidden" id="plCard" aria-live="polite"></div>
+  </div>
+  <div class="tp" data-tab="class">
   <div class="chcard tfcard hidden" id="tfCard"></div>
+  <div class="chcard bstcard hidden" id="bstCard"></div>
   <div class="chcard sqcard hidden" id="sqCard"></div>
   <div class="chcard tgcard hidden" id="tgCard"></div>
   <div class="chcard pzcard hidden" id="pzCard"></div>
-  <div class="chcard mncard hidden" id="mnCard"></div>
-  <div class="chcard twcard hidden" id="twCard"></div>
-  <div class="chcard tmcard hidden" id="tmCard" aria-live="polite"></div>
-  <div class="chcard bstcard hidden" id="bstCard"></div>
-  <div class="chcard plcard hidden" id="plCard" aria-live="polite"></div>
-  <div class="chcard hidden" id="chCard" aria-live="polite"></div>
-  <div class="chcard bscardbox hidden" id="bsCard"></div>
+  <div class="chcard hidden" id="clsCard"></div>
+  </div>
+  <div class="tp" data-tab="free">
   <div class="chcard excard hidden" id="exCard"></div>
   <div class="field">
     <div class="label">教材</div>
@@ -979,6 +1014,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   <div class="summary">
     <div class="count" id="countLbl"></div>
     <button class="primary" id="startBtn">開始測驗</button>
+  </div>
   </div>
 </section>
 
@@ -1151,15 +1187,15 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   </div>
 </section>
 
-<section id="beastBox" class="panel hidden" aria-label="班級聖獸"></section>
+<section id="beastBox" data-tab="class" class="panel tp hidden" aria-label="班級聖獸"></section>
 
-<section id="newsBox" class="panel hidden" aria-label="全校光榮榜">
+<section id="newsBox" data-tab="rank" class="panel tp hidden" aria-label="全校光榮榜">
   <div class="row" style="justify-content:space-between"><h2>📣 全校光榮榜</h2><span class="hint">最近 3 天的稀有寶物、BOSS 掉寶、金／鑽石徽章和升級</span></div>
   <div id="newsList"></div>
 </section>
 <div id="toastBox" class="toastbox" aria-live="polite"></div>
 
-<section id="board" class="panel board" aria-label="排行榜">
+<section id="board" data-tab="rank" class="panel board tp" aria-label="排行榜">
   <div class="row" style="justify-content:space-between">
     <h2>排行榜</h2>
     <div class="seg" role="group" aria-label="期間">
@@ -1458,6 +1494,7 @@ function update(){
   const who = $('seat').value && $('sname').value.trim() && PIN_OK;
   $('startBtn').disabled = n === 0 || !who;
   $('startBtn').textContent = who ? '開始測驗' : '請先填座號和密碼';
+  tabsUI();
 }
 function setMode(m){
   mode = m;
@@ -2204,17 +2241,18 @@ function drawChallenge(before){
   const rows = j.quests.map(q => `<div class="qrow${q.val >= q.need ? ' done' : ''}"><span class="tier" title="難度">${stars(q.tier)}</span><span class="qt">${q.val >= q.need ? '✅ ' : ''}${esc(q.t)}</span><span class="qc">+${q.coin} 🪙</span><span class="qbar"><i style="width:${Math.round(q.val / q.need * 100)}%"></i></span></div>`).join('');
   const w = j.week, wp = Math.min(100, Math.round(w.total / w.goal * 100));
   const top = (j.survTop || []).slice(0, 3).map((x, i) => `${['🥇', '🥈', '🥉'][i]}${esc(x.given)} ${x.best}`).join('　');
-  $('chCard').innerHTML = `<h3>🎯 今日挑戰 <small>${all ? '🎉 全部完成！已領 +' + j.clear + ' 🪙' : `完成 ${done}/3・三項全完成再 +${j.clear} 🪙`}</small></h3>${rows}` +
+  const H = `<h3>🎯 今日挑戰 <small>${all ? '🎉 全部完成！已領 +' + j.clear + ' 🪙' : `完成 ${done}/3・三項全完成再 +${j.clear} 🪙`}</small></h3>${rows}` +
     `<div class="chline">🔥 連續交卷 <b>${j.streak}</b> 天・${j.doneToday ? `今天已領連續獎勵 +${j.streakCoin} 🪙` : `今天交卷可得 +${j.streakCoin} 🪙`}<small class="hint">（連續越多天越多，最多每天 +20）</small>${restHTML(j)}</div>` +
-    `<div class="chline">🏫 ${esc(w.cls || '')} 班本週目標：答對 <b>${w.total}</b> / ${w.goal} 題${w.total >= w.goal ? ' 🎉 達成！' : ''}<div class="qbar"><i style="width:${wp}%"></i></div>` +
+    `@@CLS@@<div class="chline">🏫 ${esc(w.cls || '')} 班本週目標：答對 <b>${w.total}</b> / ${w.goal} 題${w.total >= w.goal ? ' 🎉 達成！' : ''}<div class="qbar"><i style="width:${wp}%"></i></div>` +
     `<small class="hint">你本週作答 ${w.mine} 題${w.mine >= 50 ? '（✓ 有出力）' : '，作答 50 題才算有出力'}・達成時有出力的人各得 +50 🪙（目前 ${w.people} 人有出力）</small></div>` +
-    battleHTML(j) +
+    battleHTML(j) + '@@CLS@@' +
     `<div class="survbox"><button type="button" class="survbtn" id="survBtn">💀 生存挑戰</button><small>寂天段考範圍 U${JT_EXAM[0]}–U${JT_EXAM[1]}，3 條命。越撐越快：每題從 15 秒一路縮到 6 秒，後面還會出中翻英、例句和舊單元！<br>個人最佳 <b>${j.survBest}</b> 題・本週最佳 ${j.survWeek} 題${top ? '<br>本週前三：' + top : ''}</small><span class="hint" id="chMsg"></span></div>`;
+  { const P = H.split('@@CLS@@'); $('chCard').innerHTML = P[0] + P[2]; $('clsCard').innerHTML = `<h3>🏫 班級目標和對抗</h3>` + P[1]; $('clsCard').classList.remove('hidden'); }
   $('chCard').classList.remove('hidden');
   $('survBtn').onclick = startSurv;
   if ($('restBuy')) $('restBuy').onclick = () => restDo('buy');
   if ($('restSave')) $('restSave').onclick = () => restDo('save');
-  sawIn(); drawThief(before); drawSquad(before); drawTog(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); $('meAsk').classList.toggle('hidden', !j.play);
+  sawIn(); drawThief(before); drawSquad(before); drawTog(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); drawAgenda(); $('meAsk').classList.toggle('hidden', !j.play);
   if (before) {   // 剛交卷：新完成的挑戰給個慶祝
     const fresh = j.quests.filter((q, i) => q.val >= q.need && !(before.quests[i] && before.quests[i].val >= before.quests[i].need));
     if (fresh.length && !$('result').classList.contains('hidden')) {
@@ -2228,7 +2266,7 @@ function drawChallenge(before){
 // 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
 const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
 const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
-function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['tfCard', 'rTf', 'tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
+function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['agBox', 'clsCard', 'tfCard', 'rTf', 'tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
 document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
 ['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
 async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
@@ -2298,7 +2336,7 @@ $('plGo').onclick = async () => {
   $('plGo').disabled = true;
   const j = await spend({type: 'pledge', g: PLG, stake: PLS}, $('plMsg'));
   if (!j) { $('plGo').disabled = false; return; }
-  $('plModal').classList.add('hidden'); burst($('plCard')); $('plCard').scrollIntoView({block: 'nearest', behavior: 'smooth'});
+  $('plModal').classList.add('hidden'); burst($('plCard')); goCard('plCard');
 };
 // ---- 班級聖獸：不餵會餓死、可以和別班互打、可以打扮
 // 吃飽沒、剩幾顆心、攻勢多少都由伺服器算（Code.gs「班級聖獸」），這裡只負責畫。伺服器還是舊版（沒有 hunger）就只有原本的餵食。
@@ -2567,7 +2605,7 @@ function bstNews(){
 }
 function bstChest(t){
   const B = bstMine(), h = PLAY() && PLAY().hunger; if (!B || !h) { nextChest(); return; }
-  const go = (text, tab) => { $('chestOk').textContent = '知道了'; $('chestOk').onclick = nextChest; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = text; $('chestWear').onclick = () => { $('chest').classList.add('hidden'); if (tab) openBst(tab); else { if ($('setup').classList.contains('hidden')) back(); $('bstCard').scrollIntoView({behavior: 'smooth', block: 'center'}); } }; };
+  const go = (text, tab) => { $('chestOk').textContent = '知道了'; $('chestOk').onclick = nextChest; $('chestWear').classList.remove('hidden'); $('chestWear').textContent = text; $('chestWear').onclick = () => { $('chest').classList.add('hidden'); if (tab) openBst(tab); else goCard('bstCard'); }; };
   if (t.note) {
     $('chestPic').innerHTML = bstPic(B, 150, {m: 'sad', w: {}});
     $('chestTitle').textContent = `🐉 ${B.name}會肚子餓了！`;
@@ -2784,7 +2822,7 @@ async function loadTodayTask(tries, pre){
     if (me && me.passAt) { st.className = 'ok'; st.textContent = `✅ 已過關（${me.passAt.slice(11, 16)}，最高 ${me.best}%）`; }
     else if (me && me.attempts) { st.className = 'try'; st.textContent = `目前最高 ${me.best}%，再試一次！（已考 ${me.attempts} 次）` + (warn ? ' ' + warn : ''); }
     else if (warn) { st.className = 'try'; st.textContent = warn; }
-    else { st.className = ''; st.textContent = t.quiz ? '還沒考。輸入老師給的密碼，按「開始每日小考」，題數會自動設好。' : '還沒開始，按右邊按鈕就會自動設定好範圍和題數。'; }
+    else { st.className = ''; st.textContent = t.quiz ? '還沒考。輸入老師給的密碼，按「開始每日小考」，題數會自動設好。' : '還沒開始，按「開始今日任務」就會自動設定好範圍和題數。'; }
     $('taskBan').classList.toggle('done', !!(me && me.passAt));
     $('tbGo').textContent = t.quiz ? (me && me.passAt ? '再考一次小考' : '開始每日小考') : (me && me.passAt ? '再練習一次' : '開始今日任務');
     $('tbGo').disabled = false;
@@ -4241,6 +4279,45 @@ async function sqStart(words, n, title){
   start(shuffle(items)); session.kind = 'all+jt'; session.rangeText = title;
 }
 
+// ===================== 分頁和「今天可以做的事」（12/29） =====================
+// 首頁本來一張卡片接一張，手機上有 13 個畫面那麼長，「開始測驗」在第 8 個。登入後分成五頁；沒登入就跟以前一樣全部攤開。
+// 新的卡片放進 HTML 裡對應的 .tp（data-tab），要捲到某張卡片一律用 goCard，它會先切到那一頁。
+var TAB = 'home';
+function tabsUI(){
+  const on = !!PIN_OK && !!$('seat').value, home = !$('setup').classList.contains('hidden') || (on && TAB === 'rank' && $('quiz').classList.contains('hidden') && $('result').classList.contains('hidden'));
+  document.body.classList.toggle('tabs', on); $('tabBar').classList.toggle('hidden', !(on && home)); $('whoBar').classList.toggle('hidden', !on);
+  document.querySelectorAll('.tp').forEach(p => p.classList.toggle('off', on && !(home && p.dataset.tab === TAB)));
+  $('setup').classList.toggle('norank', on && TAB === 'rank');
+  document.querySelectorAll('#tabBar button').forEach(b => { if (b.dataset.tab === TAB) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+  if (!on) return;
+  { const c = +$('seat').value, w = `<span>👤 ${TEACHERS[c] ? '老師' : esc(c > 999 ? String(c).slice(0, 3) + ' 班 ' + +String(c).slice(3) + ' 號' : '904 班 ' + c + ' 號')} <b>${esc($('sname').value)}</b></span><button type="button" class="linkbtn" id="whoOut">換人</button>`; if ($('whoBar').dataset.w !== w) { $('whoBar').innerHTML = w; $('whoBar').dataset.w = w; $('whoOut').onclick = () => { TAB = 'home'; $('logoutBtn').click(); tabsUI(); }; } }
+  if (TAB === 'home' && $('agBox').classList.contains('hidden')) drawAgenda();
+  const T = TF(); $('tabBar').querySelector('[data-tab="class"]').classList.toggle('dot', !!(T && T.open.length)); $('tabBar').querySelector('[data-tab="play"]').classList.toggle('dot', !!(TM && TM.seat === $('seat').value && TM.inv.length));
+}
+function goTab(t, keep){ TAB = t; tabsUI(); if (t === 'home') drawAgenda(); if (!keep) scrollTo({top: 0}); }
+document.querySelectorAll('#tabBar button').forEach(b => b.onclick = () => goTab(b.dataset.tab));
+new MutationObserver(() => tabsUI()).observe($('setup'), {attributes: true, attributeFilter: ['class']});
+function goCard(id){   // 切到那張卡片在的那一頁，再捲過去
+  if ($('setup').classList.contains('hidden')) back(); const el = $(id), p = el.closest('.tp'); if (p && document.body.classList.contains('tabs')) goTab(p.dataset.tab, 1);
+  el.scrollIntoView({behavior: RM() ? 'auto' : 'smooth', block: 'center'});
+}
+function drawAgenda(){
+  const el = $('agBox'), s = $('seat').value; if (!PIN_OK || !CH || CH.seat !== s) { el.classList.add('hidden'); return; }
+  const A = [], add = (i, t, d, go, done, hot) => A.push({i, t, d, go, done: !!done, hot: !!hot});
+  const T = TF(), P = PLAY(), B = P && P.beasts && bstMine(), g = MNO() && mnToday(), O = TOG(), Q = SQD(), W = TWO(), ch = CH.quests, n = ch.filter(q => q.val >= q.need).length, D = CH.boss && CH.boss.star;
+  if (T && !T.off) { const l = Math.max(0, T.need - T.n); add(T.open.length ? '🦝' : '🌙', T.open.length && l ? '抓夜賊' : '守夜', T.me ? `你是第 ${T.me} 個${l ? `，還差 ${l} 人` : ''}` : l ? `還差 ${l} 人，練習就算` : `${T.n} 人，今晚安全`, () => goCard('tfCard'), T.me && (!T.open.length || !l), T.open.length && l); }
+  add('🎯', '今日挑戰', n === 3 ? '三項都完成了' : `完成 ${n} / 3`, () => goCard('chCard'), n === 3);
+  if (B && P.fed) { const h = B.need ? `${B.ate || 0} / ${B.need} 人餵過` : B.name; add('🍖', '餵聖獸', P.fed.today ? `今天餵了 ${P.fed.today} 枚` : h, () => goCard('bstCard'), P.fed.today > 0); }
+  if (MNO()) add('🎲', '每日一關', g ? g.name || (MNG[g.id] || {}).name || '一兩分鐘' : '今天過關了', () => g ? openMini(g.id) : goCard('mnCard'), !g);
+  if (O) { const C = O.chain, me = C.L[C.L.length - 1][1] === +s; add('🔗', '單字接龍', me ? '等別人接你的字' : `接 ${C.need.l || '任何'} 開頭的字`, openChain, C.my.d > 0 || me); const l = arTodo(O.arena).length; if (O.arena.L.length) add('🏟️', '擂台', l ? `${l} 座還沒過關` : '都打過了', () => openArena(), !l); }
+  if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(t.i, '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
+  if (D && D.length) add('👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
+  if (W) add('🗼', '試煉之塔', W.mine ? `這星期第 ${W.mine} 層` : '這星期還沒爬', () => goCard('twCard'));
+  A.sort((a, b) => a.done - b.done || b.hot - a.hot); const k = A.filter(x => x.done).length;
+  el.innerHTML = `<h3>✨ 今天可以做的事 <small>${k ? `做了 ${k} 件・` : ''}想到就做，不用全部做</small></h3><div class="aggrid">${A.map((x, i) => `<button type="button" data-ag="${i}" class="${x.done ? 'done' : ''}${x.hot ? ' hot' : ''}"><i>${x.i}</i><span><b>${esc(x.t)}</b><small>${esc(x.d)}</small></span></button>`).join('')}</div>`;
+  el.querySelectorAll('[data-ag]').forEach(b => b.onclick = () => A[+b.dataset.ag].go()); el.classList.remove('hidden');
+}
+
 // ===================== 守夜和夜賊（規則和人數由伺服器給，見 Code.gs「守夜和夜賊」）=====================
 // 只說幾個人、誰來了，不要列誰沒來。伺服器還是舊版時 CH.thief 沒有東西，這一塊就不會出現。
 const TF = () => (CH && CH.seat === $('seat').value && CH.thief) || null;
@@ -5366,7 +5443,7 @@ function drawNews(){
 function toast(n){
   const el = document.createElement('div'); el.className = 'toast';
   el.innerHTML = `<span class="ti">${NEWS_ICON[n.type] || '🎉'}</span><span>${esc(n.given)}（${n.cls === '老師' ? '老師' : n.cls + ' 班'}）${esc(n.text)}</span>`;
-  el.onclick = () => { $('newsBox').scrollIntoView({behavior: 'smooth'}); el.remove(); };
+  el.onclick = () => { goCard('newsBox'); el.remove(); };
   $('toastBox').appendChild(el);
   setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 450); }, 6000);
 }
@@ -5611,7 +5688,7 @@ function nextChest(){
   }
   if (t.teamInv) {   // 同學邀我組隊
     const L = t.teamInv.filter(x => TM && TM.inv.some(y => y.id === x.id)), d = L[0]; if (!d) { nextChest(); return; }
-    const by = tmPeople(d).find(p => p.seat === d.by) || tmPeople(d)[0], go = () => { $('chest').classList.add('hidden'); if ($('setup').classList.contains('hidden')) back(); $('tmCard').scrollIntoView({behavior: 'smooth', block: 'center'}); };
+    const by = tmPeople(d).find(p => p.seat === d.by) || tmPeople(d)[0], go = () => { $('chest').classList.add('hidden'); goCard('tmCard'); };
     $('chestPic').innerHTML = AV.boss(d.boss, 140);
     $('chestTitle').textContent = `🤝 ${by.given}找你一起打${tmB(d.boss).name}！`;
     $('chestText').textContent = (L.length > 1 ? `還有另外 ${L.length - 1} 團也在找你。` : '') + `三個人到齊就開打，不用同時在線上，${TM.days} 個上課日內打倒就好。`;
