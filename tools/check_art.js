@@ -86,4 +86,7 @@ for (const c of Object.keys(vm.runInNewContext('(' + num(gs, /const BEASTS = (\{
       [].concat(q.L || [], q.W || []).forEach(x => { if (Array.isArray(x)) { say(S.WHO[x[0]] && en(x[1]) && zh(x[2]), `${t}：「${x[1]}」少了人、英文或中文`); if (x[3]) say((flags[x[3].f] || []).includes(x[3].v), `${t}：「${x[1]}」看的選擇不存在`); } else { say(en(x.q) && zh(x.z) && x.o.length >= 2, `${t}：問題「${x.q}」不完整`); say(x.f || x.o.some(o => o[2]) , `${t}：「${x.q}」沒有正確答案`); x.o.forEach(o => say(en(o[0]) && zh(o[1]) && S.WHO[o[3]] && en(o[4]) && zh(o[5]), `${t}：選項「${o[0]}」不完整`)); } }); });
     C.L.forEach((o, k) => say(cov.has(k), `${T}的 ${o[0]} 一直是灰的，沒有一步會讓它恢復顏色`)); }
   for (const w of web.matchAll(/^  (snip|blink|muddle|mirra|smudge|blank): \{c:/gm)) flags['x' + w[1]] = 1; say(Object.keys(flags).filter(k => k[0] === 'x').length === 6, '故事的六隻 BOSS 在 BSX 沒有台詞'); }
+// 10) 圖示：ICOM 寫到的都要有圖；校園的四個時段、十二個月都畫得出來
+{ const m = web.match(/const ICOM = (\{[\s\S]*?\});/); say(m, '找不到 ICOM'); if (m) for (const [e, id] of Object.entries(vm.runInContext('(' + m[1] + ')', ctx))) say(AV.ico(id, 20) && !/undefined|NaN/.test(AV.ico(id, 20)), `圖示 ${e} ${id} 沒有圖`);
+  for (let mo = 1; mo <= 12; mo++) for (const h of [3, 6, 12, 18, 22]) say(!/undefined|NaN/.test(AV.campus({h, m: mo, d: 31}).svg), `校園 ${mo} 月 ${h} 點的圖裡有 undefined 或 NaN`); }
 console.log(JSON.stringify({bad, note: `造型 ${J.cats.reduce((a, c) => a + c.items.length, 0)} 件（商店 ${J.cats.reduce((a, c) => a + c.items.filter(i => i.s != null).length, 0)} 件）、寵物最高 ${need.length} 等、聖獸衣櫥 ${W.length} 件，圖都對得上`}));
