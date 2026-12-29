@@ -412,6 +412,13 @@ if "const CSV = '%s'" % _stamp(['case.js']) not in _web: errs.append('case.js �
 if "const WDV = '%s'" % _stamp(['world.js']) not in _web: errs.append('world.js 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 if "const ISV = '%s'" % _stamp(['isle.js']) not in _web: errs.append('isle.js 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 if "const V3V = '%s'" % _stamp(['stage3d.js']) not in _web: errs.append('stage3d.js 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
+for _v, _f in (('STV', 'story.js'), ('GMV', 'grammar.js'), ('LKV', 'dict.json')):
+    if "const %s = '%s'" % (_v, _stamp([_f])) not in _web: errs.append('%s 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py' % _f)
+# 選項會洗牌，詳解不可以講「選項 (A)」「答案 B」（12/30 課本有 6 題這樣寫）
+_let = _re.compile(r'(?:答案|故選|選項)\s*[（(]?[A-D](?![A-Za-z])|[（(][A-D][)）]')
+for _n, _L in (('題庫', bank), ('寂天', json.load(open(os.path.join(ROOT, 'docs', 'jitian.json'), encoding='utf-8'))['items']), ('課本', json.load(open(os.path.join(ROOT, 'docs', 'textbook.json'), encoding='utf-8'))['items'])):
+    for _q in _L:
+        if _let.search(_q.get('y') or ''): errs.append('%s 題號 %s 的詳解提到選項的字母，學生看到的順序不一樣：%s' % (_n, _q.get('r'), _q['y'][:40]))
 print('BOSS %d 隻＋三人團 %d 隻，規則兩邊一致' % (len(_boss), len(_raid)) if _rules(_gs) == _rules(_web) else 'BOSS 規則不一致')
 
 print(f'句子題 {len(bank)} 題；克漏字 {sum(units.values())} 篇（{len(units)} 回）')
