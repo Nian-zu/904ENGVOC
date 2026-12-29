@@ -431,7 +431,8 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
 #quiz.notime .bar{visibility:hidden}
 #quiz.bossmode .bar{margin-bottom:8px}#quiz.bossmode .bar span::after{content:none}
 .opts.mist{position:relative}.opts.mist .opt{visibility:hidden}
-.qway{margin:8px 0 2px;display:grid;gap:5px}.qway>span{font-size:.9rem;color:var(--mut,#667)}.qway>div[role]{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}.qway button{font:inherit;font-weight:700;font-size:.95rem;min-height:44px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;padding:4px}.qway button[aria-pressed="true"]{border-color:#c98a12;background:#fff4d6;color:#4a3205}.qway small{line-height:1.45}.wbar{position:relative;height:22px;border-radius:99px;background:rgba(120,110,80,.2);overflow:hidden}.wbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#f7b733,#ffe27a);animation:wbar linear forwards;transform-origin:left}.wbar.stop i{animation:none}.wbar b{position:absolute;right:10px;top:0;line-height:22px;font-size:.88rem}.wbar.got{box-shadow:0 0 0 2px #f5c542}@keyframes wbar{from{width:100%}to{width:0}}.rway{display:flex;gap:12px;align-items:center;border-radius:14px;padding:10px 14px;margin:10px 0;background:#fff4d6;color:#3d2c08}.rway i{font-style:normal;font-size:1.8rem}.rway b{display:block}
+.qway{margin:8px 0 2px;display:grid;gap:5px}.qway>span{font-size:.9rem;color:var(--mut,#667)}.qway>div[role]{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}.qway button{font:inherit;font-weight:700;font-size:.95rem;min-height:44px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;padding:4px}.qway button[aria-pressed="true"]{border-color:#c98a12;background:#fff4d6;color:#4a3205}.qway small{line-height:1.45}.wbar{position:relative;height:22px;border-radius:99px;background:rgba(120,110,80,.2);overflow:hidden}.wbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#f7b733,#ffe27a);animation:wbar linear forwards;transform-origin:left}.wbar.stop i{animation:none}.wbar b{position:absolute;right:10px;top:0;line-height:22px;font-size:.88rem}.wbar.got{box-shadow:0 0 0 2px #f5c542}@keyframes wbar{from{width:100%}to{width:0}}.albg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:8px 0 14px}.albc{margin:0;background:#fffdf6;color:#2b2417;border-radius:10px;padding:7px 7px 9px;box-shadow:0 1px 5px rgba(0,0,0,.22);display:grid;gap:5px;align-content:start}.albc img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:5px;display:block}.albc figcaption{display:grid;gap:2px;line-height:1.35}.albc figcaption span{font-size:.86rem;font-weight:700}.albc small{color:#6a5d45;font-size:.8rem}.albc.no,.albp .no{background:transparent;border:2px dashed var(--line);box-shadow:none;color:var(--muted);place-items:center;align-content:center;min-height:130px;text-align:center}.albc.no small,.albp .no small{color:var(--muted)}.albc.no i,.albp .no i{font:800 2rem/1 var(--font-en)}.albp{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin-top:8px}.albp>span{display:grid;justify-items:center;text-align:center;gap:2px;line-height:1.3;border:1px solid var(--line);border-radius:12px;padding:8px 6px}.albp .no{min-height:110px}.albp small{font-size:.78rem}
+.rway{display:flex;gap:12px;align-items:center;border-radius:14px;padding:10px 14px;margin:10px 0;background:#fff4d6;color:#3d2c08}.rway i{font-style:normal;font-size:1.8rem}.rway b{display:block}
 .veil{position:absolute;inset:0;border:0;border-radius:14px;cursor:pointer;font:inherit;color:#fff;display:grid;place-content:center;gap:4px;text-align:center;background:radial-gradient(60% 90% at 25% 30%,#8a74c8,transparent 70%),radial-gradient(70% 90% at 80% 75%,#6a55a8,transparent 70%),#2c2156}
 .veil b{font-size:1.2rem}.veil small{font-size:.9rem;opacity:.9}
 .earbox{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;font-family:var(--font-body);font-size:1rem}
@@ -1142,6 +1143,12 @@ body.tabs #loginBox{display:none}
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem">🔍</div><div><b id="csTitle" lang="en"></b><div class="hint" id="csSub"></div></div><button type="button" class="avx" id="csClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
     <div class="gfbody" id="csBody"></div>
+  </div>
+</div>
+<div class="avmodal hidden" id="albModal" role="dialog" aria-modal="true" aria-label="旅行相簿">
+  <div class="avbox bsbox">
+    <div class="avtop"><div style="font-size:2rem">📮</div><div><b>旅行相簿</b><div class="hint" id="albSub"></div></div><button type="button" class="avx" id="albClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="gfbody" id="albBody"></div>
   </div>
 </div>
 <div class="avmodal hidden" id="arenaModal" role="dialog" aria-modal="true" aria-label="擂台">
@@ -2854,6 +2861,7 @@ async function exDraw(){
   $('exCard').innerHTML = `<h3>🧭 未踏地探險 <small>已經走過 ${pc.toFixed(1)}%</small></h3>` +
     `<div class="chline">你走過 <b>${done.toLocaleString()}</b> 題，還有 <b>${(all - done).toLocaleString()}</b> 題從來沒去過<div class="qbar" role="progressbar" aria-label="探索進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pc.toFixed(1)}"><i style="width:${done ? Math.max(1, pc) : 0}%"></i></div></div>` +
     `<div class="exmap" role="group" aria-label="想去哪個地區">${AR.map((r, i) => { const p = r.all ? r.done / r.all * 100 : 0, f = exFlag(p); return `<button type="button" data-ex="${i}" ${r.all > r.done ? '' : 'disabled'} class="${i === rec ? 'rec' : ''}"><span class="sc" data-sc="${r.id}">${f ? `<i>${f}</i>` : ''}${i === rec ? '<em>今天推薦</em>' : ''}</span><b>${r.n}</b><small>${r.d}</small><span class="qbar"><i style="width:${r.done ? Math.max(2, p) : 0}%"></i></span><small>${r.all > r.done ? `走過 ${p < 10 ? p.toFixed(1) : Math.round(p)}%` : r.all ? '全部走過了' : '還沒開放'}</small></button>`; }).join('')}</div><div class="survbox"><button type="button" class="survbtn exbtn" id="exBtn"${all > done ? '' : ' disabled'}>🧭 到處走走</button><small>點一個地區就出發，或到處走走（混合）。只出你從沒做過的題，每天會再多開一天份。<br>第一次遇到就答對，代幣雙倍（1 題 2 枚 🪙）。</small><span class="hint" id="exMsg" role="status"></span></div>`;
+  if (AV.scene && AV.map.scene) { const [n, m] = albN(); $('exCard').insertAdjacentHTML('beforeend', `<button type="button" class="ghostbtn" id="exAlb" style="justify-self:start">📮 旅行相簿 ${n} / ${m}</button>`); $('exAlb').onclick = openAlb; }
   $('exCard').classList.remove('hidden');
   $('exBtn').onclick = () => startExplore(); $('exCard').querySelectorAll('[data-sc]').forEach(x => { if (AV.scene) x.style.backgroundImage = trpBg(x.dataset.sc); }); $('exCard').querySelectorAll('[data-ex]').forEach(b => b.onclick = () => startExplore(+b.dataset.ex));
 }
@@ -3461,7 +3469,7 @@ function sawOut(){   // 有新的就存到伺服器（等一下再送，一次�
   clearTimeout(SAWT); SAWT = setTimeout(async () => {
     const s = $('seat').value; if (!PIN_OK || !CH || CH.seat !== s || CH.seen === undefined || SAWOK !== s) return;
     try {
-      const g = k => localStorage.getItem(k + '|' + s), k = SAWK.filter(g), S = CH.seen || {k: [], tr: []}; if (g('sqSeen')) k.push('sq:' + g('sqSeen')); JSON.parse(g('tfSeen') || '[]').slice(-12).forEach(x => k.push('tf:' + x));
+      const g = k => localStorage.getItem(k + '|' + s), k = SAWK.filter(g), S = CH.seen || {k: [], tr: []}; AV.scenes.forEach(x => g('tp:' + x) && k.push('tp:' + x)); Object.keys(PALSAY).forEach(x => g('pl:' + x) && k.push('pl:' + x)); if (g('sqSeen')) k.push('sq:' + g('sqSeen')); JSON.parse(g('tfSeen') || '[]').slice(-12).forEach(x => k.push('tf:' + x));
       const tr = JSON.parse(localStorage.getItem('seenTr-' + s) || '[]'), t = JSON.stringify([k, tr]); if (t === SAWSENT || (k.every(x => S.k.includes(x)) && tr.every(x => S.tr.includes(x)) && CH.seen)) return;
       const j = await postJ({type: 'saw', k, tr}); if (j.ok) { SAWSENT = t; if (j.seen && CH && CH.seat === s) CH.seen = j.seen; }
     } catch (e) {}
@@ -4511,12 +4519,14 @@ function trpBg(id){ return trpUri[id] = trpUri[id] || 'url("data:image/svg+xml,'
 function tripStart(s){
   tripOff(); $('rTrip').classList.add('hidden'); const can = trpCan(s); $('tripBtn').classList.toggle('hidden', !can); if (!can) return;
   let n = 0; try { const k = 'tripN', o = JSON.parse(localStorage.getItem(k) || '{}'), d = twToday(); n = o.d === d ? o.n + 1 : 0; localStorage.setItem(k, JSON.stringify({d, n})); } catch (e) { n = Math.floor(Math.random() * 14); }
-  const t = twDay(), L = AV.scenes, sc = s.scn || L[((+t.day) * 5 + (+t.month) * 3 + n) % L.length], me = +$('seat').value;
+  const t = twDay(), me = +$('seat').value, L = AV.scenes, got = albGot('tp:', L), turn = L.map((_, i) => L[(i + me) % L.length]), left = turn.filter(x => !got.includes(x));   // 每個人的順序不一樣，才會想看別人去了哪裡
+  // 一天一張新的明信片（走到終點才算）；同一天之後的每一份還是換不同的風景，只是沒有明信片。探險照地區
+  const card = !s.scn && left.length && albDay() !== twToday(), sc = s.scn || (card ? left[0] : turn[((+t.day) * 5 + (+t.month) * 3 + n) % L.length]);
   // 遇到誰：今天練過的優先；再加一隻夥伴聖獸
   const pool = shuffle((PLZ && PLZ.who || []).filter(p => p.s !== me && p.st)).sort((a, b) => (b.on ? 1 : 0) - (a.on ? 1 : 0)).slice(0, 8), who = pool.length ? pool[Math.floor(Math.random() * Math.min(pool.length, 6))] : null;
   const pals = Object.keys(PALSAY).filter(k => AV.pal && AV.pal(k, 10)), pal = pals.length ? pals[Math.floor(Math.random() * pals.length)] : '', two = Math.random() < .5;
   const F = []; if (who) F.push({p: who, at: two ? .34 : .68}); if (pal) F.push({pal, at: two ? .7 : .36});
-  TRIP = {s, sc, F, met: [], right: 0, run: 0}; $('tripBtn').setAttribute('aria-pressed', String(!trpHid())); if (trpHid()) return; trpDraw();
+  TRIP = {s, sc, card: card || !!s.scn, F, met: [], right: 0, run: 0}; $('tripBtn').setAttribute('aria-pressed', String(!trpHid())); if (trpHid()) return; trpDraw();
 }
 function trpDraw(){
   const T = TRIP, el = $('trip'), B = PLAY() && PLAY().beasts && bstMine(); if (!T) return;
@@ -4542,10 +4552,31 @@ function tripStep(s){
   const T = TRIP; if (!T || T.s !== s || session !== s) return; const ok = s.right > T.right; T.right = s.right; T.run = ok ? T.run + 1 : 0; (T.log = T.log || [])[s.i] = ok; T.ok = ok ? 1 : -1; const me = $('trip').querySelector('.trp-me'); if (me) { me.classList.remove('hop', 'run', 'oops'); void me.offsetWidth; me.classList.add(ok ? 'hop' : 'oops'); }
 }
 function tripOff(){ $('trip').classList.add('hidden'); $('trip').innerHTML = ''; $('quiz').classList.remove('trip-on'); }
+// ---------- 旅行相簿：走到終點就拿到那裡的明信片，路上遇到的夥伴也記下來。只是收藏，沒有代幣
+// 記在「看過了」（tp:場景、pl:夥伴），換裝置還在。那一格最多 80 個代號，要再加別的收藏先算一下夠不夠
+const CARDS = {meadow: ['The grass is soft and the sky is blue. Come and lie down!', '草地軟軟的，天空好藍。來躺一下吧！'], dusk: ['School is over, but I want to stay a little longer.', '放學了，可是我還想多待一下。'], sakura: ['I caught a petal before it hit the ground. Good luck!', '花瓣落地之前被我接住了，會有好運！'],
+  snow: ['It is so cold that my words are frozen.', '冷到我說的話都結冰了。'], forest: ['Turn off your light. The fireflies will show you the way.', '把燈關掉，螢火蟲會帶路。'], sea: ['A fish looked at me and forgot my face.', '有一條魚看了我一眼，然後就忘記我了。'],
+  volcano: ['Do not touch anything. Everything here is hot!', '什麼都不要碰，這裡每樣東西都很燙！'], castle: ['Someone is playing the piano, but nobody lives here.', '有人在彈鋼琴，可是這裡沒有人住。'], galaxy: ['I can see our school from here. It is very small.', '從這裡看得到我們學校，好小喔。'],
+  shadow: ['My shadow waved at me. I did not wave first.', '我的影子向我揮手，但我沒有先揮。'], gate: ['The door is heavy. Push it with both hands.', '門很重，要用兩隻手推。'], skytower: ['Be careful! Do not drop your phone.', '小心！手機不要掉下去。'],
+  aurora: ['The sky is dancing tonight.', '今天晚上，天空在跳舞。'], starfall: ['I made ten wishes. One of them was about English.', '我許了十個願望，其中一個跟英文有關。'], newyear: ['Three, two, one… Happy New Year!', '三、二、一……新年快樂！']};
+const albGot = (p, L) => { const s = $('seat').value; try { return L.filter(x => localStorage.getItem(p + x + '|' + s)); } catch (e) { return []; } };
+const albDay = () => { try { return localStorage.getItem('tpDay|' + $('seat').value) || ''; } catch (e) { return ''; } };
+function albAdd(k){ const s = $('seat').value; try { if (localStorage.getItem(k + '|' + s)) return 0; localStorage.setItem(k + '|' + s, '1'); if (k.startsWith('tp:')) localStorage.setItem('tpDay|' + s, twToday()); return 1; } catch (e) { return 0; } }
+const albPic = id => 'data:image/svg+xml,' + encodeURIComponent(AV.scene(id).replace(/<svg /, '<svg xmlns="http://www.w3.org/2000/svg" '));   // 一次很多張：做成圖片，比放一堆 SVG 省力
+const albN = () => { const L = AV.scenes; return [albGot('tp:', L).length, L.length]; };
+function openAlb(){
+  const L = AV.scenes, P = Object.keys(PALSAY).filter(k => AV.pal && AV.pal(k, 10)), a = albGot('tp:', L), b = albGot('pl:', P), nm = x => (AV.map.scene[x] || {}).name || '', pn = k => (AV.items.beast.items.find(x => x.id === 'pal:' + k) || {}).name || '';
+  $('albSub').textContent = `明信片 ${a.length} / ${L.length}・遇到過的夥伴 ${b.length} / ${P.length}`;
+  $('albBody').innerHTML = `<div class="hint">做一份 10 題以上的練習，走到終點，就拿到那裡的明信片。每天第一份可以拿一張新的；探險的八個地區，去了就有。</div><div class="albg">${L.map(x => a.includes(x) ? `<figure class="albc"><img alt="${esc(nm(x))}" src="${albPic(x)}"><figcaption><b>${esc(nm(x))}</b><span lang="en">${esc((CARDS[x] || [''])[0])}</span><small>${esc((CARDS[x] || ['', ''])[1])}</small></figcaption></figure>` : '<figure class="albc no"><i>?</i><figcaption><small>還沒去過</small></figcaption></figure>').join('')}</div>
+    <b>遇到過的夥伴</b><div class="albp">${P.map(k => b.includes(k) ? `<span>${AV.pal(k, 74)}<b>${esc(pn(k))}</b><small lang="en">${esc(PALSAY[k][0])}</small></span>` : '<span class="no"><i>?</i><small>還沒遇到</small></span>').join('')}</div>`;
+  $('albModal').classList.remove('hidden'); $('albBody').scrollTop = 0;
+}
+$('albClose').onclick = () => $('albModal').classList.add('hidden'); $('albModal').addEventListener('click', e => { if (e.target === $('albModal')) $('albModal').classList.add('hidden'); });
 function tripEnd(s){   // 成績頁：走過哪裡、遇到誰（有同學的話可以去打招呼）
   const T = TRIP, r = $('rTrip'); tripOff(); $('tripBtn').classList.add('hidden'); TRIP = null; r.classList.add('hidden'); if (!T || T.s !== s || trpHid() || s.log.length < 5) return;
+  const long = s.planned >= 10, end = s.log.length >= s.planned, card = long && end && T.card ? albAdd('tp:' + T.sc) : 0; T.met.forEach(x => x.pal && albAdd('pl:' + x.pal)); sawOut(); const [an, al] = albN(), C = CARDS[T.sc];
   const P = T.met.find(x => x.p), L = T.met.find(x => x.pal), nm = (AV.map.scene[T.sc] || {}).name || '', pn = L && (AV.items.beast.items.find(x => x.id === 'pal:' + L.pal) || {}).name;
-  r.innerHTML = `<div class="rtrip"><div class="pic">${AV.scene(T.sc)}<div class="grp">${P ? `<button type="button" id="rTripP" aria-label="看${esc(P.p.n)}的角色">${heroPic(Object.assign({}, P.p, {a: Object.assign({}, P.p.a, {pet: 'none'})}), {size: 104, mini: 1})}</button>` : ''}${heroPic(heroMe(), {size: 118, mini: 1})}${L ? AV.pal(L.pal, 84) : ''}</div></div><p><span>🚶 你走過了「${esc(nm)}」${P || L ? `，路上遇到${[P && `<b>${esc(P.p.n)}</b>`, L && esc(pn || '')].filter(Boolean).join('和')}` : ''}。</span>${P ? '<button type="button" class="minibtn" id="rTripH">👋 打招呼</button>' : ''}</p></div>`;
+  r.innerHTML = `<div class="rtrip"><div class="pic">${AV.scene(T.sc)}<div class="grp">${P ? `<button type="button" id="rTripP" aria-label="看${esc(P.p.n)}的角色">${heroPic(Object.assign({}, P.p, {a: Object.assign({}, P.p.a, {pet: 'none'})}), {size: 104, mini: 1})}</button>` : ''}${heroPic(heroMe(), {size: 118, mini: 1})}${L ? AV.pal(L.pal, 84) : ''}</div></div><p><span>🚶 你走過了「${esc(nm)}」${P || L ? `，路上遇到${[P && `<b>${esc(P.p.n)}</b>`, L && esc(pn || '')].filter(Boolean).join('和')}` : ''}。</span>${P ? '<button type="button" class="minibtn" id="rTripH">👋 打招呼</button>' : ''}</p><p><span>${card ? `📮 <b>拿到「${esc(nm)}」的明信片！</b>${C ? `<br><span lang="en">${esc(C[0])}</span>` : ''}` : long && !end && T.card && !albGot('tp:', [T.sc]).length ? '📮 走到終點，就能拿到這裡的明信片。' : long && !T.card && !albGot('tp:', [T.sc]).length ? '📮 今天的明信片拿過了，明天可以再拿一張新的。' : `📮 旅行相簿 ${an} / ${al}`}</span><button type="button" class="minibtn" id="rTripA">看相簿</button></p></div>`; $('rTripA').onclick = openAlb;
   r.classList.remove('hidden'); if (P) { const go = () => plSee(P.p.s); $('rTripP').onclick = go; $('rTripH').onclick = go; }
 }
 $('tripBtn').onclick = () => { const h = !trpHid(); try { localStorage.setItem(TRPKEY, h ? '1' : '0'); } catch (e) {} $('tripBtn').setAttribute('aria-pressed', String(!h)); $('tripBtn').title = h ? '顯示旅程' : '收起旅程'; if (h) tripOff(); else trpDraw(); };
