@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANK = os.path.join(ROOT, 'docs', 'bank.json')
 
 
-def norm(k): return re.sub(r'\s+(?=[.,!?;:])', '', k).lower()   # 標點、大小寫是最後才整理的，比對的時候不看這兩樣
+def norm(k): return re.sub(r'  +', ' ', re.sub(r"\s+(?=[.,!?;:]|['’]s\b)", '', k)).lower()   # 標點、大小寫是最後才整理的，比對的時候不看這兩樣
 def key(q): return norm('%s|%s|%s' % (q.get('a', ''), q['o'][q['c']], q.get('b', '')))
 
 
@@ -33,8 +33,8 @@ def tidy(bank):   # 每一題都做，跟內容無關：標點前面多的空格
     n = 0
     for q in bank:
         was = json.dumps(q, ensure_ascii=False)
+        if q.get('m') is None and isinstance(q.get('b'), str): q['b'] = re.sub(r'^  +', ' ', re.sub(r"^\s+(?=[.,;:!?]|['’]s\b)", '', q['b']))
         if q['k'] in ('word', 'prep', 'verb') and q.get('m') is None:
-            q['b'] = re.sub(r'^\s+(?=[.,;!?])', '', q.get('b', ''))
             q['o'] = [PROPER.get(x, x) for x in q['o']]
             a = q.get('a', '')
             if not a.strip() or re.search(r'(?<![A-Z.]{3})[.!?]["”]?\s*$', a): q['o'] = [x[:1].upper() + x[1:] for x in q['o']]
