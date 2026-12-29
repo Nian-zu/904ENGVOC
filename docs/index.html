@@ -431,6 +431,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
 #quiz.notime .bar{visibility:hidden}
 #quiz.bossmode .bar{margin-bottom:8px}#quiz.bossmode .bar span::after{content:none}
 .opts.mist{position:relative}.opts.mist .opt{visibility:hidden}
+.qway{margin:8px 0 2px;display:grid;gap:5px}.qway>span{font-size:.9rem;color:var(--mut,#667)}.qway>div[role]{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}.qway button{font:inherit;font-weight:700;font-size:.95rem;min-height:44px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;padding:4px}.qway button[aria-pressed="true"]{border-color:#c98a12;background:#fff4d6;color:#4a3205}.qway small{line-height:1.45}.wbar{position:relative;height:22px;border-radius:99px;background:rgba(120,110,80,.2);overflow:hidden}.wbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#f7b733,#ffe27a);animation:wbar linear forwards;transform-origin:left}.wbar.stop i{animation:none}.wbar b{position:absolute;right:10px;top:0;line-height:22px;font-size:.88rem}.wbar.got{box-shadow:0 0 0 2px #f5c542}@keyframes wbar{from{width:100%}to{width:0}}.rway{display:flex;gap:12px;align-items:center;border-radius:14px;padding:10px 14px;margin:10px 0;background:#fff4d6;color:#3d2c08}.rway i{font-style:normal;font-size:1.8rem}.rway b{display:block}
 .veil{position:absolute;inset:0;border:0;border-radius:14px;cursor:pointer;font:inherit;color:#fff;display:grid;place-content:center;gap:4px;text-align:center;background:radial-gradient(60% 90% at 25% 30%,#8a74c8,transparent 70%),radial-gradient(70% 90% at 80% 75%,#6a55a8,transparent 70%),#2c2156}
 .veil b{font-size:1.2rem}.veil small{font-size:.9rem;opacity:.9}
 .earbox{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;font-family:var(--font-body);font-size:1rem}
@@ -1220,6 +1221,7 @@ body.tabs #loginBox{display:none}
     </div>
     <div class="trpbox"><div class="bar"><span id="qBar"></span></div><div id="trip" class="trip hidden" aria-hidden="true"></div><button id="tripBtn" class="hidden" type="button" aria-pressed="true" aria-label="顯示旅程" title="收起旅程">🚶</button></div>
     <div id="bossBar" class="arena hidden"></div>
+    <div id="qWay" class="qway hidden"></div>
     <p class="ask" id="qAsk">＿＿＿ 處適合填入何者？</p>
     <div id="qGloss" class="cgloss hidden"></div>
     <div class="sentence" id="qText"></div>
@@ -1237,6 +1239,7 @@ body.tabs #loginBox{display:none}
   <div class="score"><span class="big" id="rScore"></span><span id="rDetail"></span></div>
   <div class="upload" id="rUpload" role="status"></div>
   <div id="rTrip" class="hidden"></div>
+  <div id="rWay" class="hidden" role="status"></div>
   <div id="rBx" class="hidden" role="status"></div>
   <div id="rTf" class="hidden" role="status"></div>
   <div id="rCs" class="hidden" role="status"></div>
@@ -1683,6 +1686,7 @@ function survTick(){
   s.surv.left = left;
   $('qBar').style.width = Math.max(0, (s.surv.end - Date.now()) / ((s.surv.sec || SURV_SEC) * 1000) * 100) + '%';
   $('qProg').textContent = progText(s);
+  if (Date.now() >= s.surv.end && s.surv.ice) { s.surv.ice = 0; s.surv.end = Date.now() + 6000; tip('🧊 冰塊幫你多擋了 6 秒！'); return; }
   if (Date.now() >= s.surv.end) { clearInterval(s.surv.timer); answer(-1); }
 }
 // 每日小考：每題限時 30 秒（降低邊查邊寫），時間到算答錯
@@ -1709,7 +1713,7 @@ function survStart(){
   const k = survStage(s.i);
   s.surv.sec = SURV_STAGES[k][1];
   if (k + 1 > (s.surv.stage || 1)) { s.surv.stage = k + 1; $('qFb').innerHTML = `<b class="survend">⚡ 進入第 ${k + 1} 階！每題只剩 ${s.surv.sec} 秒</b>`; $('qFb').className = 'feedback'; }
-  const sec = s.surv.sec || SURV_SEC;
+  const sec = (s.surv.sec || SURV_SEC) + (s.surv.gear === s.i ? 0 : survGear(s)); s.surv.gear = s.i;
   s.surv.end = Date.now() + sec * 1000; s.surv.left = sec;
   s.surv.timer = setInterval(survTick, 200); survTick();
 }
@@ -1738,7 +1742,7 @@ async function startSurv(){
   show();
 }
 function alertMsg(t){ const h = $('chMsg'); if (h) { h.textContent = t; } }
-function show(){ showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) bossShow(session); }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
+function show(){ showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) { $('qWay').className = 'qway hidden'; session.veil = false; bossShow(session); } else if (session.i || session.wayOk) wayShow(session); else { const s = session; $('qWay').className = 'qway hidden'; setTimeout(() => { if (session === s && !s.bs && !s.i && !s.answered) { s.wayOk = 1; wayShow(s); } }, 0); } }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
 function showQ(){
   const s = session, st = s.items[s.i];
   s.answered = false; s.shownAt = Date.now();
@@ -1944,10 +1948,10 @@ function repMount(host, st, pick){
 // 防程式作弊：記下每題作答秒數，以及「不是真人點的」點擊（程式用 element.click() 或假造按鍵，瀏覽器會標成 isTrusted = false）
 let KEY_TRUST = false;
 function answer(oi, ev){
-  const s = session; if (s.answered || (s.bs && s.bs.veil && oi >= 0) || (s.bs && s.bs.sk && skRetry(s, oi))) return; s.answered = true;
+  const s = session; if (s.answered || (s.veil && oi >= 0) || (s.bs && s.bs.veil && oi >= 0) || (s.bs && s.bs.sk && skRetry(s, oi))) return; s.answered = true;
   (s.tm = s.tm || []).push(Math.max(0, Date.now() - (s.shownAt || Date.now())));
   if (ev) { s.ev = (s.ev || 0) + 1; if (!(ev.isTrusted || KEY_TRUST)) s.ut = (s.ut || 0) + 1; }
-  KEY_TRUST = false; setTimeout(() => tripStep(s), 0);
+  KEY_TRUST = false; setTimeout(() => { tripStep(s); wayStep(s); }, 0);
   if (s.qt) { clearInterval(s.qt.timer); s.qt.left = null; $('qProg').classList.remove('hurry'); }
   if (typeof s.items[s.i] === 'object') { answerCloze(oi); repMount($('qFb'), s.items[s.i], oi); return; }
   const q0 = DATA.bank[s.items[s.i]];
@@ -1997,7 +2001,24 @@ function answer(oi, ev){
 function survAfter(){
   const s = session; if (!s.surv) return;
   $('qProg').textContent = progText(s);
-  if (s.surv.lives <= 0) { $('nextBtn').textContent = '看成績'; const fb = $('qFb'); fb.insertAdjacentHTML('afterbegin', `<b class="survend">💀 ${s.surv.cont ? '命又用完了' : '三條命用完了'}！這次撐過 ${s.right} 題</b>`); contOffer(s); }
+  if (s.surv.lives > 0) { survStop(s); return; }
+  { $('nextBtn').textContent = '看成績'; const fb = $('qFb'); fb.insertAdjacentHTML('afterbegin', `<b class="survend">💀 ${s.surv.cont ? '命又用完了' : '三條命用完了'}！這次撐過 ${s.right} 題</b>`); contOffer(s); }
+}
+// 補給站（12/29）：每撐過 10 題選一個。以前從頭到尾都一樣，只有越來越快；177 題的紀錄也沒有人追得上。
+// 不可以送命：接了幾次關是伺服器用「答錯幾題」反推的（第 15 節），多一條命就會算錯代幣。
+const SVK = {time: ['⏳', '沙漏', '接下來 10 題，每題多 3 秒'], cut: ['✂️', '剪刀', '接下來 5 題，各刪掉一個選項'], swap: ['🔄', '換題', '不會的題可以換一題，用一次'], ice: ['🧊', '冰塊', '下一次時間到的時候，再給 6 秒']};
+function survStop(s){
+  const v = s.surv; if (s.duel || !s.right || s.right % 10 || v.stopAt === s.right) return; v.stopAt = s.right;
+  const fb = $('qFb'), nb = $('nextBtn'), L = shuffle(Object.keys(SVK).filter(k => !(k === 'ice' && v.ice))).slice(0, 3); nb.classList.add('hidden');
+  fb.insertAdjacentHTML('afterbegin', `<div class="twpick"><b>⛺ 撐過 ${s.right} 題！補給站：選一個帶走</b><div>${L.map(k => `<button type="button" data-k="${k}"><i>${SVK[k][0]}</i><b>${SVK[k][1]}</b><small>${SVK[k][2]}</small></button>`).join('')}</div></div>`);
+  fb.querySelectorAll('.twpick [data-k]').forEach(b => b.onclick = () => { const k = b.dataset.k; if (k === 'time') v.time = 10; else if (k === 'cut') v.cut = 5; else if (k === 'swap') v.swap = (v.swap || 0) + 1; else v.ice = 1; next(); });
+  fb.scrollIntoView({block: 'nearest'});
+}
+function survGear(s){   // 題目畫好之後：把帶著的東西用上
+  const v = s.surv, box = $('qOpts'), q = DATA.bank[s.items[s.i]]; if (s.duel || !q || q.cn != null) return 0;
+  const t = v.time > 0 ? 1 : 0, c = v.cut > 0 ? 1 : 0; v.time = (v.time || 0) - t; v.cut = (v.cut || 0) - c; if (c) skDrop(s, 1);
+  if (v.swap > 0) { const x = document.createElement('button'); x.type = 'button'; x.className = 'skipbtn'; x.innerHTML = `🔄 換一題<small>不會就換掉，不算錯・還有 ${v.swap} 次</small>`; x.onclick = () => { if (s.answered || session !== s) return; clearInterval(v.timer); v.swap--; v.time += t; v.cut += c; v.gear = -1; s.items.splice(s.i, 1); s.order.splice(s.i, 1); show(); }; box.appendChild(x); }
+  return t * 3;
 }
 // 接關：花代幣補 1 條命、從下一題繼續。第 1 次 30，之後加倍；交卷時才由伺服器一起扣，所以答題中不用等。
 function contOffer(s){
@@ -2020,7 +2041,7 @@ function next(){
   s.i++; if (s.i >= s.items.length) finish(); else show();
 }
 function finish(){
-  const s = session; bxDone(s); tripEnd(s);
+  const s = session; bxDone(s); tripEnd(s); wayEnd(s);
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
   if (s.duel && s.log.length) setTimeout(() => finishDuel(s), 300);
@@ -2321,7 +2342,7 @@ function drawChallenge(before){
     `@@CLS@@<div class="chline">🏫 ${esc(w.cls || '')} 班本週目標：答對 <b>${w.total}</b> / ${w.goal} 題${w.total >= w.goal ? ' 🎉 達成！' : ''}<div class="qbar"><i style="width:${wp}%"></i></div>` +
     `<small class="hint">你本週作答 ${w.mine} 題${w.mine >= 50 ? '（✓ 有出力）' : '，作答 50 題才算有出力'}・達成時有出力的人各得 +50 🪙（目前 ${w.people} 人有出力）</small></div>` +
     battleHTML(j) + '@@CLS@@' +
-    `<div class="survbox"><button type="button" class="survbtn" id="survBtn">💀 生存挑戰</button><small>寂天段考範圍 U${JT_EXAM[0]}–U${JT_EXAM[1]}，3 條命。越撐越快：每題從 15 秒一路縮到 6 秒，後面還會出中翻英、例句和舊單元！<br>個人最佳 <b>${j.survBest}</b> 題・本週最佳 ${j.survWeek} 題${top ? '<br>本週前三：' + top : ''}</small><span class="hint" id="chMsg"></span></div>`;
+    `<div class="survbox"><button type="button" class="survbtn" id="survBtn">💀 生存挑戰</button><small>寂天段考範圍 U${JT_EXAM[0]}–U${JT_EXAM[1]}，3 條命。越撐越快：每題從 15 秒一路縮到 6 秒，後面還會出中翻英、例句和舊單元！每撐過 10 題有一個補給站。<br>個人最佳 <b>${j.survBest}</b> 題・本週最佳 ${j.survWeek} 題${top ? '<br>本週前三：' + top : ''}</small><span class="hint" id="chMsg"></span></div>`;
   { const P = H.split('@@CLS@@'); $('chCard').innerHTML = P[0] + P[2]; $('clsCard').innerHTML = `<h3>🏫 班級目標和對抗</h3>` + P[1]; $('clsCard').classList.remove('hidden'); }
   $('chCard').classList.remove('hidden');
   $('survBtn').onclick = startSurv;
@@ -3287,6 +3308,7 @@ document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   if (session && session.bs && session.bs.spKey && !session.answered) { if (/^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); session.bs.spKey(e.key.toLowerCase()); } return; }
   const k = e.key.toUpperCase(); const map = {A:0,B:1,C:2,D:3,'1':0,'2':1,'3':2,'4':3};
+  if (session.veil && !session.answered) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); wayOpen(); } return; }
   if (session.bs && session.bs.veil && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); bossUnveil(); return; }
   if (k in map && !session.answered){ const btn = $('qOpts').children[map[k]]; if (btn) { KEY_TRUST = e.isTrusted; btn.click(); } }
   else if (e.key === 'Enter' && session.answered && !(e.target.closest && e.target.closest('.greed,.moves,.twpick'))){ e.preventDefault(); if (!$('nextBtn').classList.contains('hidden')) next(); }
@@ -4439,6 +4461,37 @@ async function finishBoss(s){
 }
 $('meBoss').onclick = () => openBoss();
 $('meHero').onclick = () => openHero(jobOf(ME && ME.a) === 'free' ? 'job' : 'st');
+
+// ===================== 作答方式（12/29） =====================
+// 今日任務、探險、練習都是同樣的四選一。第一題的上面可以換一種方式做同一份題目，選過的記在這台裝置。
+// 只換做法，不影響計分：先想再看＝選項蓋住，沒有時間限制；拚速度＝10 秒內答對拿一顆星，超過不扣分（不要改成超時算錯，那是今日任務，會影響過關）。
+const WAYS = [['n', '一般', ''], ['v', '🙈 先想再看', '選項先蓋起來，自己想好答案再打開。這樣記得最牢。'], ['s', '⭐ 拚速度', '10 秒內答對，拿一顆星。慢慢來也不扣分。']], WAY_SEC = 10;
+let WAY = 'n'; try { WAY = localStorage.getItem('qWay') || 'n'; } catch (e) {}
+const wayCan = s => !!(s && !s.surv && !s.bs && !s.duel && !s.arena && !s.quiz && s.items.length >= 5);
+function wayShow(s){
+  const el = $('qWay'), box = $('qOpts'), can = wayCan(s); s.veil = false; box.classList.remove('mist'); el.className = 'qway hidden';
+  if (!can) return;
+  const set = () => {
+    box.classList.remove('mist'); const o = box.querySelector('.veil'); if (o) o.remove(); s.veil = false; s.way = WAY; const c = typeof s.items[s.i] === 'object';
+    if (WAY === 'v' && !c) { s.veil = true; box.classList.add('mist'); const v = document.createElement('button'); v.type = 'button'; v.className = 'veil'; v.innerHTML = '<b>我想好了，打開選項</b><small>先在心裡說出答案，再按</small>'; v.onclick = wayOpen; box.appendChild(v); }
+    if (WAY === 's' && !c) { s.starN = (s.starN || 0) + (s.wayAt === s.i ? 0 : 1); s.wayAt = s.i; }
+    el.className = 'qway' + (s.i ? WAY === 's' && !c ? ' bar1' : ' hidden' : '');
+    el.innerHTML = (s.i ? '' : `<span>這次怎麼作答？</span><div role="group" aria-label="作答方式">${WAYS.map(x => `<button type="button" data-w="${x[0]}" aria-pressed="${x[0] === WAY}">${x[1]}</button>`).join('')}</div>${WAY === 'n' ? '' : `<small>${WAYS.find(x => x[0] === WAY)[2]}</small>`}`) + (WAY === 's' && !c ? `<div class="wbar"><i style="animation-duration:${WAY_SEC}s"></i><b>⭐ ${s.stars || 0}</b></div>` : '');
+    el.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { if (s.answered || session !== s) return; WAY = b.dataset.w; try { localStorage.setItem('qWay', WAY); } catch (e) {} s.shownAt = Date.now(); set(); const f = el.querySelector(`[data-w="${WAY}"]`); if (f) f.focus({preventScroll: true}); });
+  };
+  set();
+}
+function wayOpen(){ const s = session; if (!s || !s.veil) return; s.veil = false; s.veilN = (s.veilN || 0) + 1; const box = $('qOpts'); box.classList.remove('mist'); const v = box.querySelector('.veil'); if (v) v.remove(); }
+function wayStep(s){   // 拚速度：這一題有沒有拿到星星
+  if (session !== s || s.way !== 's' || !wayCan(s) || typeof s.items[s.i] === 'object') return; const ms = s.tm[s.tm.length - 1], ok = s.right > (s.wayR || 0), b = $('qWay').querySelector('.wbar'); s.wayR = s.right;
+  const got = ok && ms <= WAY_SEC * 1000; if (got) s.stars = (s.stars || 0) + 1; if (b) { b.classList.add('stop'); b.querySelector('i').style.width = Math.max(0, 100 - ms / WAY_SEC / 10) + '%'; b.querySelector('b').textContent = `⭐ ${s.stars || 0}`; if (got) b.classList.add('got'); }
+}
+function wayEnd(s){
+  const el = $('rWay'); s.veil = false; $('qOpts').classList.remove('mist'); $('qWay').className = 'qway hidden'; el.className = 'hidden'; if (!wayCan(s) || s.log.length < 5) return;
+  if (s.veilN >= 5) { el.className = 'rway'; el.innerHTML = `<i>🙈</i><span><b>有 ${s.veilN} 題是自己先想出答案的</b>先想再看比直接挑選項累，但是記得比較久。</span>`; return; }
+  if (s.way !== 's' || !(s.starN >= 5)) return; const n = s.stars || 0, p = Math.round(n / s.starN * 100), k = 'wayBest|' + $('seat').value; let was = 0; try { was = +localStorage.getItem(k) || 0; if (p > was) localStorage.setItem(k, p); } catch (e) {}
+  el.className = 'rway'; el.innerHTML = `<i>⭐</i><span><b>${s.starN} 題拿到 ${n} 顆星</b>${p > was ? was ? `比你之前最好的 ${was}% 還高，現在是 ${p}%！` : `10 秒內答對的有 ${p}%。下次試試看能不能更高。` : `這次 ${p}%，你最好的一次是 ${was}%。`}</span>`;
+}
 
 // ===================== 旅程條（12/29） =====================
 // 上課日 25 個人以上都會交今日任務，但打 BOSS、玩每日一關的只有一半。所以把變化放進大家本來就會做的那一份：
