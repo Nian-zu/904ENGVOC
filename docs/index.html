@@ -950,6 +950,15 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 /* 故事卡片 */
 .feedback.haspic{position:relative}.feedback.haspic>b:first-of-type{padding-right:88px}.feedback>.wpic{position:absolute;right:12px;top:10px;font-size:2.3rem;line-height:1;letter-spacing:-.12em;padding-right:.12em}.lnvs .wpic{position:absolute;right:9px;top:7px;font-size:1.35rem;line-height:1;letter-spacing:-.1em}.lnvs .no .wpic{opacity:.75}.mnpair button.pc.up,.mnpair button.pc.ok{font-size:1.9rem;letter-spacing:-.08em}
 @media (prefers-reduced-motion:no-preference){.feedback>.wpic{animation:okpop .45s cubic-bezier(.34,1.56,.64,1)}}
+/* 字卡 */
+.sccard{border-radius:18px;padding:12px 14px 14px;background:radial-gradient(120% 120% at 100% 0,#fff,transparent 60%),linear-gradient(135deg,#e6f0ff,#f3e9ff);color:#1c2321;margin:0 0 14px;border:1px solid #cfd9f2}.sccard.hidden{display:none}.sccard h3{margin:0 0 8px;font-size:1.05rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sccard h3 small{color:#55616e;font-size:.82rem;font-weight:600}.sccard h3 em{margin-left:auto;font-style:normal;font-size:.86rem;color:#1c7a47}
+.scrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}.scrow button{font:inherit;border:0;border-radius:13px;background:#fff;color:inherit;cursor:pointer;padding:9px 3px 8px;display:grid;justify-items:center;align-content:center;gap:3px;min-height:80px;box-shadow:0 2px 0 rgba(60,80,140,.16)}.scrow span{font-size:1.5rem;line-height:1.2;letter-spacing:-.32em;padding-right:.32em;white-space:nowrap}.scrow .lt{letter-spacing:0;padding:0;font-family:Georgia,serif;font-weight:700;color:var(--k);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 16%,#fff);font-size:1.2rem}.scrow b{font-family:var(--font-en);font-size:.9rem;line-height:1.15;overflow-wrap:anywhere;text-align:center;hyphens:auto}
+.scdots{display:flex;gap:6px;justify-content:center;margin:2px 0 12px}.scdots i{width:26px;height:7px;border-radius:9px;background:var(--line)}.scdots .d{background:#58ad7c}.scdots .c{background:#e0a21c}
+.scfc{border-radius:20px;border:2px solid #cfd9f2;background:radial-gradient(110% 80% at 50% 0,#fff,transparent 70%),linear-gradient(160deg,#eaf2ff,#f6ecff);color:#1c2321;--muted:#55616e;min-height:310px;padding:18px 16px;display:grid;gap:8px;align-content:center;justify-items:center;text-align:center;width:100%;font:inherit;cursor:pointer}.scfc.bk{background:#fff;align-content:start;cursor:default}.scfc .pc{font-size:4.6rem;line-height:1.1;letter-spacing:-.1em}.scfc.bk .pc{font-size:2.7rem}.scfc .wd{font-family:var(--font-en);font-size:2.3rem;font-weight:700;line-height:1.15;overflow-wrap:anywhere}.scfc .zh{font-size:1.25rem;font-weight:700}.scfc .fm{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;font-size:.9rem}.scfc .fm span{background:#eef3fb;border-radius:99px;padding:2px 11px}.scfc .fm b{display:inline;font-size:inherit;font-family:var(--font-en)}
+.scex{width:100%;text-align:left;display:grid;gap:8px;margin-top:4px}.scex>div{background:#f5f8fd;border-radius:14px;padding:9px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;align-items:center}.scex p{margin:0;font-family:var(--font-en);font-size:1.08rem;line-height:1.45}.scex p .lna{display:inline;font-size:inherit;color:#1c7a47}.scex small{grid-column:1;color:#55616e;font-size:.9rem}.scex button,.scsp{font:inherit;border:1px solid #cfd9f2;background:#fff;color:inherit;border-radius:50%;width:42px;height:42px;cursor:pointer;grid-row:1/3;grid-column:2}.scsp{border-radius:99px;width:auto;padding:0 18px}
+.scbt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.scbt.one{grid-template-columns:1fr}.scbt button{font:inherit;font-weight:700;min-height:52px;border-radius:14px;cursor:pointer;border:2px solid #e0a21c;background:#fff6dc;color:#4a3600}.scbt .y{border-color:#2f8f5b;background:#2f8f5b;color:#fff}
+@media (prefers-reduced-motion:no-preference){.scfc{animation:scin .26s ease-out}@keyframes scin{from{transform:translateX(26px);opacity:0}}.scfc.bk{animation:scfl .3s ease-out}@keyframes scfl{from{transform:rotateY(80deg)}}}
+@media (min-width:900px) and (max-height:760px){.scfc{min-height:250px}.scfc .pc{font-size:3.4rem}}
 /* 圖示：.ico 是 avatar.js 的 AV.ico */
 .ico{display:inline-block;vertical-align:-.28em;flex:none}h2>.ico,.tb-text>b>.ico,.plrow b>.ico,.twpick>b>.ico{margin-right:6px}i>.ico{display:block;margin:auto}
 /* 今天那一頁最上面的校園 */
@@ -1050,6 +1059,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
     <div class="tb-act"><input type="text" id="tbPw" class="hidden" maxlength="20" autocomplete="off" placeholder="輸入今日小考密碼" aria-label="今日小考密碼">
     <button class="primary" id="tbGo" type="button">開始今日任務</button></div>
   </div>
+  <div class="sccard hidden" id="scCard"></div>
   <button type="button" class="yrcard hidden" id="yrCard"></button>
   <div class="chcard agcard hidden" id="agBox"></div>
   <button type="button" class="wdcard hidden" id="wdCard"></button>
@@ -1246,6 +1256,12 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem">🔍</div><div><b id="csTitle" lang="en"></b><div class="hint" id="csSub"></div></div><button type="button" class="avx" id="csClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
     <div class="gfbody" id="csBody"></div>
+  </div>
+</div>
+<div class="avmodal hidden" id="scModal" role="dialog" aria-modal="true" aria-label="字卡">
+  <div class="avbox bsbox">
+    <div class="avtop"><div style="font-size:2rem">🃏</div><div><b id="scTitle">字卡</b><div class="hint" id="scSub"></div></div><button type="button" class="avx" id="scClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="gfbody" id="scBody"></div>
   </div>
 </div>
 <div class="avmodal hidden" id="albModal" role="dialog" aria-modal="true" aria-label="旅行相簿">
@@ -2256,6 +2272,48 @@ function lnResult(s){
     $('lnTry').onclick = () => { $('lnTry').remove(); const h = r.querySelector('.lnbox'); h.className = 'lnbox'; lnCard(h, w.st, w.pick, y => { if (y) ok++; k++; const b = document.createElement('button'); b.type = 'button'; b.className = 'primary'; b.textContent = k < W.length ? `下一個（${k + 1} / ${W.length}）` : '完成'; b.onclick = () => { if (k < W.length) draw(); else { r.innerHTML = `<div class="lnr"><span class="lnb big">💡</span><div><b>弄懂了 ${ok} 題！</b><small>下次再碰到就不怕了。</small></div></div>`; if (ok) confetti(); } }; r.append(b); b.focus({preventScroll: true}); b.scrollIntoView({block: 'nearest'}); }); };
   }; draw();
 }
+// ===== 字卡（12/30）：先看過再考 =====
+// 網站本來只有考試，沒有「先學」的地方，不會的字只能用猜的。一天 5 個字，一分鐘：先想意思，翻面看例句，不熟的最後再看一次，然後考 5 題。
+// 圖用 PICS，例句用題庫裡最短的兩句，動詞三態從選項的標籤來。看過沒有記在這台裝置（sc|座號|日期），不給代幣：不要變成隨便點完領獎。
+let SC = null, SCF = null; const SCK = ['#4f86d6', '#2f9a68', '#d9822b', '#9560c9', '#d1507e'];
+const scKey = () => 'sc|' + $('seat').value + '|' + twToday(), scSeen = () => { try { return !!localStorage.getItem(scKey()); } catch (e) { return false; } }, scZh = w => GL[w] || GL[String(w).toLowerCase()] || '';
+const scPic = (w, i) => picOf(w) ? `<span aria-hidden="true">${picOf(w)}</span>` : `<span class="lt" style="--k:${SCK[i % 5]}" aria-hidden="true">${esc(String(w)[0])}</span>`;
+function scForms(w){   // 動詞三態：只列規則看不出來的（break broke broken）
+  if (!SCF) { SCF = new Map(); for (const k in GL) if (k.startsWith('v|')) { const [, a, b] = k.split('|'); if (!b || / /.test(b)) continue; const o = SCF.get(a) || {}; if (/過去式/.test(GL[k]) && !o.ed) o.ed = b; if (/過去分詞/.test(GL[k]) && !o.pp) o.pp = b; SCF.set(a, o); } }
+  const o = SCF.get(String(w).toLowerCase()); return o && o.ed && !/ed$/.test(o.ed) ? o : null;
+}
+function scEx(w){ const L = (lnIdx().word.get(lnLow(w)) || []).map(i => DATA.bank[i]).filter(q => q.z).sort((a, b) => (a.a + a.b).length - (b.a + b.b).length), one = L.find(q => (q.a + q.b).length > 14) || L[0]; if (!one) return []; const two = L.find(q => q !== one && (q.a + q.b).length > (one.a + one.b).length + 8 && q.a.slice(0, 8) !== one.a.slice(0, 8)); return two ? [one, two] : [one]; }
+function drawSc(){
+  const el = $('scCard'); if (!PIN_OK || !DATA || !DATA.words || !DATA.bank || !DATA.bank.length) { el.classList.add('hidden'); return; }
+  const d = todayIdx(), W = DATA.words[d], k = d + '|' + scSeen() + '|' + $('seat').value; if (el.dataset.k === k) { el.classList.remove('hidden'); return; } el.dataset.k = k;
+  el.innerHTML = `<h3>🃏 今天的 ${W.length} 個字 <small>${esc(DATA.themes[d] || '')}・先看過再考，一分鐘</small>${scSeen() ? '<em>✓ 看過了</em>' : ''}</h3><div class="scrow">${W.map((w, i) => `<button type="button" data-i="${i}" aria-label="${esc(w)}">${scPic(w, i)}<b lang="en">${esc(w)}</b></button>`).join('')}</div>`;
+  el.querySelectorAll('[data-i]').forEach(b => b.onclick = () => scDay(d, +b.dataset.i)); el.classList.remove('hidden');
+}
+const scDay = (d, at) => scOpen({t: DATA.labels[d] === DATA.labels[todayIdx()] ? '今天的字' : `${DATA.labels[d]} 的字`, s: DATA.themes[d] || '', W: DATA.words[d], day: d, r: DATA.labels[d]}, at);
+function scOpen(o, at){ const W = o.W.slice(); SC = Object.assign({}, o, {q: at ? W.slice(at).concat(W.slice(0, at)) : W, n: W.length, ok: new Set(), re: new Map(), bk: 0}); $('scModal').classList.remove('hidden'); scDraw(); }
+function scDraw(){
+  const S = SC, b = $('scBody'), w = S.q[0]; $('scTitle').textContent = S.t; $('scSub').textContent = S.s;
+  const dots = `<div class="scdots" role="img" aria-label="${S.ok.size} / ${S.n}">${Array.from({length: S.n}, (_, i) => `<i class="${i < S.ok.size ? 'd' : i === S.ok.size && w ? 'c' : ''}"></i>`).join('')}</div>`;
+  if (!w) {
+    if (S.day === todayIdx()) { try { localStorage.setItem(scKey(), '1'); } catch (e) {} drawSc(); drawAgenda(); }
+    b.innerHTML = `${dots}<div class="scfc bk" style="min-height:0"><div class="wd" lang="en">Nice work!</div><div class="zh">${S.n} 個字都看過了${S.re.size ? `，有 ${S.re.size} 個多看了一次` : ''}</div><div class="fm">${S.W.map(x => `<span lang="en">${picOf(x)} <b>${esc(x)}</b></span>`).join('')}</div></div><div class="scbt${S.day > 0 ? '' : ' one'}">${S.day > 0 ? '<button type="button" id="scPrev">看前一天的字</button>' : ''}<button type="button" class="y" id="scGo">考考看，${S.n} 題</button></div>`;
+    if ($('scPrev')) $('scPrev').onclick = () => scDay(S.day - 1); $('scGo').onclick = scQuiz; $('scGo').focus({preventScroll: true}); return;
+  }
+  if (!S.bk) {
+    b.innerHTML = `${dots}<button type="button" class="scfc" id="scF">${picOf(w) ? `<span class="pc" aria-hidden="true">${picOf(w)}</span>` : ''}<span class="wd" lang="en">${esc(w)}</span><span class="hint">先想一想它是什麼意思，再翻面</span></button><div class="scbt">${TTS.ok ? `<button type="button" data-say="${esc(sayWord({w}))}">🔊 再聽一次</button>` : '<span></span>'}<button type="button" class="y" id="scT">翻面</button></div>`;
+    const go = () => { S.bk = 1; scDraw(); }; $('scF').onclick = go; $('scT').onclick = go; $('scT').focus({preventScroll: true}); TTS.say(sayWord({w})); return;
+  }
+  const f = scForms(w), M = (DATA.more || {})[String(w).toLowerCase()];
+  b.innerHTML = `${dots}<div class="scfc bk">${picOf(w) ? `<span class="pc" aria-hidden="true">${picOf(w)}</span>` : ''}<span class="wd" lang="en">${esc(w)}</span><span class="zh">${esc(S.zh && S.zh[w] || scZh(w))}</span>${f ? `<div class="fm"><span>過去式 <b lang="en">${esc(f.ed)}</b></span>${f.pp ? `<span>過去分詞 <b lang="en">${esc(f.pp)}</b></span>` : ''}</div>` : ''}${M ? `<div class="fm"><span>還有：${esc(M)}</span></div>` : ''}<div class="scex">${scEx(w).map(q => `<div><p lang="en">${lnFill(q)}</p>${TTS.ok ? `<button type="button" data-say="${esc(saySent(q))}" aria-label="唸這一句">🔊</button>` : ''}<small>${esc(q.z)}</small></div>`).join('')}</div></div><div class="scbt"><button type="button" id="scN">還不熟，等等再看</button><button type="button" class="y" id="scY">會了</button></div>`;
+  const nx = y => { const c = S.re.get(w) || 0; S.q.shift(); if (y || c > 1) S.ok.add(w); else { S.re.set(w, c + 1); S.q.push(w); } S.bk = 0; $('scBody').scrollTop = 0; scDraw(); };   // 不熟的排到最後，最多多看兩次
+  $('scY').onclick = () => nx(1); $('scN').onclick = () => nx(0); $('scY').focus({preventScroll: true});
+}
+function scQuiz(){   // 一個字一題，沒做過的先出
+  const S = SC, it = S.W.map(w => { const L = (lnIdx().word.get(lnLow(w)) || []).filter(i => S.day == null || DATA.bank[i].k === 'word'), n = shuffle(L.filter(i => !(EX.seen && EX.seen.has(qidOf(i))))); return n.length ? n[0] : shuffle(L.slice())[0]; }).filter(i => i != null); if (!it.length) return;
+  $('scModal').classList.add('hidden'); SC = null; pendingQuiz = null; pendingMakeup = null; session_days = new Set(DATA.labels.map((_, i) => i).slice(0, todayIdx() + 1)); start(shuffle(it)); session.kind = 'all+jt'; session.rangeText = `字卡｜${S.r}`; scrollTo({top: 0});
+}
+$('scClose').onclick = () => { $('scModal').classList.add('hidden'); SC = null; }; $('scModal').addEventListener('click', e => { if (e.target === $('scModal')) $('scClose').onclick(); });
+document.addEventListener('keydown', e => { if (!SC || $('scModal').classList.contains('hidden') || e.repeat || e.isComposing) return; const b = SC.bk ? e.key === 'ArrowLeft' ? $('scN') : e.key === 'ArrowRight' ? $('scY') : null : e.key === 'ArrowRight' ? $('scT') : null; if (b) { e.preventDefault(); b.click(); } });
 // ===== 這次卡在哪裡（12/30）：把錯的題目照「規則」分類。一題一題看只知道這題錯，看不出來「我每次都錯在 have 後面」=====
 // 規則、線索字、怎麼判斷。單字不熟的交給上面那張「弄懂」，這裡只講文法和用法；加新的規則要在 ruleOf 補怎麼認
 const WK = {past: ['過去式', '說的是過去的事，動詞用過去式。', ['yesterday', 'last week', 'two days ago', 'in 2010']], perf: ['have ＋ p.p.（現在完成式）', '「已經、曾經、從以前到現在」：have／has 後面接過去分詞。', ['since', 'for two years', 'already', 'yet', 'ever', 'so far']],
@@ -3273,8 +3331,8 @@ async function openJm(u){
   try { await loadJt(); } catch (e) {} if (!JT || $('jmModal').classList.contains('hidden')) return;
   const zh = {}; JT.idx.forEach(qi => { const q = DATA.bank[qi]; if (q.u === u && q.zh && !zh[q.w]) zh[q.w] = (q.p ? q.p + ' ' : '') + q.zh; });
   $('jmTitle').textContent = `U${u} ${JT.units[u] || ''}`; const W = EX.land.jw[u].slice().sort((a, b) => jmLv(a) - jmLv(b));
-  $('jmBody').innerHTML = `<button type="button" class="primary" id="jmUGo" style="min-height:46px">練這個單元（不熟的先出）</button><div class="jmw">${W.map(w => { const l = jmLv(w); return `<div class="${l < 1 ? 'no' : ''}"><i title="${l < 0 ? '還沒碰過' : BXN[l]}">${l < 0 ? '⬜' : BXI[l]}</i><span><b lang="en">${esc(w)}</b><small>${esc(zh[w] || '')}</small></span>${TTS.ok ? `<button type="button" class="minibtn" data-jsay="${esc(w)}" aria-label="唸 ${esc(w)}">🔊</button>` : ''}</div>`; }).join('')}</div><div class="hint">⬜ 還沒碰過　${BXI.map((x, i) => x + ' ' + BXN[i]).join('　')}</div>`;
-  $('jmUGo').onclick = () => { $('jmModal').classList.add('hidden'); startJm(u); }; $('jmBody').querySelectorAll('[data-jsay]').forEach(b => b.onclick = () => TTS.say(b.dataset.jsay)); $('jmBody').scrollTop = 0;
+  $('jmBody').innerHTML = `<button type="button" class="primary" id="jmUGo" style="min-height:46px">練這個單元（不熟的先出）</button> <button type="button" class="minibtn" id="jmSc" style="min-height:46px">🃏 看字卡</button><div class="jmw">${W.map(w => { const l = jmLv(w); return `<div class="${l < 1 ? 'no' : ''}"><i title="${l < 0 ? '還沒碰過' : BXN[l]}">${l < 0 ? '⬜' : BXI[l]}</i><span><b lang="en">${esc(w)}</b><small>${esc(zh[w] || '')}</small></span>${TTS.ok ? `<button type="button" class="minibtn" data-jsay="${esc(w)}" aria-label="唸 ${esc(w)}">🔊</button>` : ''}</div>`; }).join('')}</div><div class="hint">⬜ 還沒碰過　${BXI.map((x, i) => x + ' ' + BXN[i]).join('　')}</div>`;
+  $('jmUGo').onclick = () => { $('jmModal').classList.add('hidden'); startJm(u); }; $('jmSc').onclick = () => { $('jmModal').classList.add('hidden'); scOpen({t: `U${u} 字卡`, s: '先看最不熟的 8 個', W: W.slice(0, 8), zh, r: `寂天 U${u}`}); }; $('jmBody').querySelectorAll('[data-jsay]').forEach(b => b.onclick = () => TTS.say(b.dataset.jsay)); $('jmBody').scrollTop = 0;
 }
 $('jmClose').onclick = () => $('jmModal').classList.add('hidden');
 async function startJm(u){   // u：第幾單元；0＝整個段考範圍
@@ -5154,7 +5212,7 @@ function drawTop(){
   tr.onclick = () => { const t = `Look! ${/^[aeiou]/.test(T[1]) ? 'An' : 'A'} ${T[1]}.`; say.querySelector('b').textContent = t; say.querySelector('small').textContent = `${T[2]}，這個月看得到`; say.classList.remove('pop'); void say.offsetWidth; say.classList.add('pop'); TTS.say(t); };
 }
 function drawAgenda(){
-  drawTop(); drawWd(); drawStory();
+  drawTop(); drawSc(); drawWd(); drawStory();
   const el = $('agBox'), s = $('seat').value; if (!PIN_OK || !CH || CH.seat !== s) { el.classList.add('hidden'); return; }
   const A = [], add = (i, t, d, go, done, hot) => A.push({i, t, d, go, done: !!done, hot: !!hot});
   const T = TF(), P = PLAY(), B = P && P.beasts && bstMine(), g = MNO() && mnToday(), O = TOG(), Q = SQD(), W = TWO(), ch = CH.quests, n = ch.filter(q => q.val >= q.need).length, D = CH.boss && CH.boss.star;
