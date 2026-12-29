@@ -54,6 +54,7 @@ window.WORLD = (function () {
     mail: [110, 110, () => sh(40) + p('M-26 0 V-60 Q-26 -84 0 -84 Q26 -84 26 -60 V0Z', '#d9463c') + r(-32, -10, 64, 10, '#a8322c', 'rx="3"') + p('M-30 -62 Q-30 -92 0 -92 Q30 -92 30 -62Z', '#c23a32') + r(-16, -56, 32, 6, '#4a1512', 'rx="3"') + r(-14, -42, 28, 20, '#fff3da', 'rx="2"') + ln('M-14 -42 L0 -31 L14 -42', '#c9a869', 2) + p('M8 -58 L34 -70 L38 -58 L14 -48Z', '#fffaf0', 'stroke="#c9b48a" stroke-width="1.500"')],
     kase: [150, 140, () => sh(66) + bld(-58, -74, 116, 74, '#6f86b5', '#ffe9a0', '#34466e') + p('M-70 -72 L-46 -112 H46 L70 -72Z', '#34466e') + door(0, 28, 46, '#3a2a35') + ln('M38 -58 L56 -40', '#8a5f34', 8) + c(28, -68, 18, '#cfeefb', 'stroke="#ffd23f" stroke-width="6"') + ln('M20 -74 q5 -7 12 -5', '#fff', 3) + r(-50, -110, 12, 22, '#8a5f34')],
     arena: [230, 150, () => sh(108, 20) + p('M-104 -36 Q-104 -92 0 -92 Q104 -92 104 -36 V-14 Q104 20 0 20 Q-104 20 -104 -14Z', '#c9ae78', 'transform="translate(0 -10)"') + e(0, -58, 100, 34, '#e6d2a0') + e(0, -54, 78, 24, '#b9935a') + e(0, -50, 74, 20, '#f0dfb0') + ln('M-18 -58 L18 -42 M18 -58 L-18 -42', '#8791a2', 6) + c(-20, -59, 4, '#c98a12') + c(20, -59, 4, '#c98a12') + [-84, -56, -28, 28, 56, 84].map(x => { const y = -6 - Math.abs(x) * .1; return p(`M${x - 9} ${y} v-18 a9 9 0 0 1 18 0 v18Z`, '#7a5a34'); }).join('') + p('M-14 10 V-14 a14 14 0 0 1 28 0 V10Z', '#5a3a24') + flag(-88, -72, '#e2574c') + flag(88, -72, '#3f8fd0') + flag(-46, -88, '#ffd23f') + flag(46, -88, '#7ccf7a')],
+    pier: [250, 130, () => p('M-30 4 L-24 -112 H24 L30 4Z', '#b57a42') + Array.from({length: 10}, (_, i) => ln(`M${-25 - i * .5} ${-106 + i * 11.5} H${25 + i * .5}`, '#8a5630', 2)).join('') + [[-28, -4], [28, -4], [-26, -58], [26, -58], [-24, -108], [24, -108]].map(q => r(q[0] - 4, q[1] - 16, 8, 24, '#6e4222', 'rx="3"')).join('') + ln('M-28 -14 Q-32 -38 -26 -68 Q-30 -92 -24 -118 M28 -14 Q32 -38 26 -68 Q30 -92 24 -118', '#e8d9b0', 2.500) + e(82, 6, 50, 9, '#e6f8ff', 'opacity=".6"') + `<g class="wdbob">${p('M36 -22 H128 Q120 8 102 8 H60 Q42 6 36 -22Z', '#c8553d') + p('M36 -22 H128 L126 -14 H38Z', '#fff3da') + ln('M80 -22 V-104', '#6e4222', 5) + p('M85 -100 Q122 -74 118 -34 H85Z', '#fff') + p('M75 -92 L46 -34 H75Z', '#ffe08a') + p('M80 -104 l18 -7 l-18 -7Z', '#e2574c')}</g>` + r(-62, -30, 26, 24, '#c98a4a', 'rx="3"') + ln('M-62 -22 H-36 M-49 -30 V-6', '#8a5630', 2.500) + lantern(-24, -104, .8)],
     chain: [130, 120, () => sh(40, 7) + ln('M-26 0 V-60 M26 0 V-60', '#8a5f34', 7) + [['c', -36, -72, '#ffd166'], ['a', -12, -80, '#8fd8ff'], ['t', 12, -80, '#ff9dc4'], ['o', 36, -72, '#a5de8d']].map(q => r(q[1] - 13, q[2] - 15, 26, 28, q[3], 'rx="6" stroke="#6e4a2a" stroke-width="2"') + `<text x="${q[1]}" y="${q[2] + 7}" font-size="21" font-weight="800" text-anchor="middle" fill="#3d2a08" font-family="system-ui,sans-serif">${q[0]}</text>`).join('') + r(-36, -46, 72, 18, '#f6e6bd', 'rx="4" stroke="#8a5f34" stroke-width="2.500"') + [-20, -7, 6, 19].map(x => e(x, -37, 8, 5, 'none', 'stroke="#8791a2" stroke-width="3"')).join('')],
     boss: [230, 170, () => sh(106, 18) + p('M-108 0 Q-112 -54 -74 -74 Q-66 -122 -20 -124 Q10 -152 48 -122 Q84 -112 86 -74 Q114 -48 108 0Z', '#7d7690') + p('M48 -122 Q84 -112 86 -74 Q114 -48 108 0 H60 Q76 -60 48 -122Z', '#2a2338', 'opacity=".28"') + p('M-74 -74 Q-50 -84 -40 -70 M-20 -124 Q-6 -108 14 -114', 'none', 'stroke="#a59db8" stroke-width="5" stroke-linecap="round"') + p('M-46 0 V-38 Q-44 -84 2 -84 Q48 -84 50 -38 V0Z', '#1a1426') + glow(2, -30, 46, '#c83a5a', .55) + p('M-34 -78 l7 18 l8 -21Z M-8 -86 l7 20 l9 -20Z M24 -84 l6 18 l9 -14Z', '#cfc8dc') + [-66, 72].map(x => ln(`M${x} 0 V-34`, '#5a3a24', 6) + glow(x, -46, 24, '#ffb84a', .9) + p(`M${x} -62 q-10 12 0 20 q10 -8 0 -20Z`, '#ff8a2c') + p(`M${x} -54 q-5 6 0 11 q5 -5 0 -11Z`, '#fff3c4')).join('') + e(-86, -3, 9, 4, '#efe8d4') + c(-95, -4, 4, '#efe8d4')],
     meadow: [180, 190, () => sh(64) + p('M-28 0 L-19 -92 H19 L28 0Z', '#fff3da') + p('M-24 -88 Q0 -128 24 -88Z', '#c8553d') + door(0, 22, 36) + r(-8, -66, 16, 15, '#8fd0f7', 'rx="7"') + `<g class="wdmill">` + [0, 90, 180, 270].map(a => `<g transform="rotate(${a + 20} 0 -92)">${r(-3, -160, 6, 68, '#8a5f34')}${r(3, -158, 18, 52, '#fffaf0', 'stroke="#c9a869" stroke-width="2"')}${ln('M3 -145 h18 M3 -132 h18 M3 -119 h18', '#c9a869', 1.6)}</g>`).join('') + '</g>' + c(0, -92, 6, '#5a3a24') + [-74, -60, -46, 44, 58, 72].map((x, i) => ln(`M${x} 0 V-22`, '#c98a12', 3) + e(x, -27, 5, 10, i % 2 ? '#f2c94c' : '#e8b83a')).join('')],
@@ -67,7 +68,7 @@ window.WORLD = (function () {
   };
   // 樹一種只畫一張，放大縮小重複用
   const treePic = t => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -110 100 120" width="150" height="180">${vol(e(5, 1, 25, 7, '#1f3a2a', 'opacity=".25"') + tree([0, 0, 1, t]), .7)}</svg>`;
-  const sprite = (id, k) => { const [w, h, f] = ART[id]; return `<svg viewBox="${-w / 2} ${-h} ${w} ${h + 22}" width="${Math.round(w * (k || 1))}" height="${Math.round((h + 22) * (k || 1))}" aria-hidden="true">${vol(f(), .8).replace(/gw_/g, `gx${++gx}_`)}</svg>`; };
+  const sprite = (id, k) => pic(ART[id], k), pic = (A, k) => { const [w, h, f] = A; return `<svg viewBox="${-w / 2} ${-h} ${w} ${h + 22}" width="${Math.round(w * (k || 1))}" height="${Math.round((h + 22) * (k || 1))}" aria-hidden="true">${vol(f(), .8).replace(/gw_/g, `gx${++gx}_`)}</svg>`; };
   let gx = 0;
 
   // ---------- 有哪些地方。a：探險的地區；ok：這個人現在有沒有這個玩法；st：現在的狀況；go：按「進去」做什麼（先把地圖關掉）；stay：開在地圖上面，不用關
@@ -84,9 +85,10 @@ window.WORLD = (function () {
     {id: 'chain', x: 1094, y: 700, n: '接龍橋', d: '全校接同一條單字。', st: () => { const C = TOG().chain; return `這星期接了 ${C.n} 個，下一個要接 ${C.need.l || '任何'} 開頭的字`; }, b: '接一個字', go: () => openChain(), ok: () => !!TOG()},
     {id: 'tower', x: 1190, y: 478, n: '試煉之塔', d: '一個人往上爬，能到第幾層？', st: () => { const t = TWO(); return `${t.w.name}・${t.mine ? `這星期第 ${t.mine} 層` : '這星期還沒爬'}`; }, b: '去爬塔', go: () => goCard('twCard'), ok: () => !!TWO()},
     {id: 'boss', x: 1396, y: 610, n: 'BOSS 洞窟', d: '每一隻的打法都不一樣。', st: () => { const s = CH.boss.star || []; return s.length ? `今天懸賞：${s.map(b => b.name).join('、')}` : ''; }, b: '進洞窟', go: () => openBoss(), ok: () => !!(CH && CH.boss && AV.boss)},
+    {id: 'pier', x: 610, y: 1062, door: [668, 978], n: '碼頭', fn: () => pier(), d: '船開得到隱藏地圖，也開得到每個人的小島。', st: () => { const L = CH.isle; return L.open ? `霧散了！「${L.name}」開到 ${md(L.end)}` : `燈塔點了 ${L.n} / ${L.need} 盞，滿了霧就會散`; }, ok: () => !!(CH && CH.isle && AV.items && AV.items.isle)},
     {id: 'meadow', x: 230, y: 482, a: 1}, {id: 'volcano', x: 1418, y: 336, a: 1}, {id: 'castle', x: 330, y: 268, a: 1}, {id: 'galaxy', x: 700, y: 188, a: 1},
     {id: 'sea', x: 1300, y: 906, a: 1}, {id: 'snow', x: 1200, y: 218, a: 1}, {id: 'forest', x: 170, y: 748, a: 1}, {id: 'sakura', x: 410, y: 930, a: 1}];
-  const by = id => PL.find(q => q.id === id), size = q => q.id === 'tower' ? [120, 250] : ART[q.id], doorOf = q => [q.x + (q.x > 1300 ? -64 : 64), q.y + 28];   // 站在門旁邊，才不會蓋住地名
+  const by = id => PL.find(q => q.id === id), size = q => q.id === 'tower' ? [120, 250] : ART[q.id], doorOf = q => q.door || [q.x + (q.x > 1300 ? -64 : 64), q.y + 28];   // 站在門旁邊，才不會蓋住地名
 
   // ---------- 樹：[x, y, 大小, 種類]。種在路邊以外的地方，樹幹那一圈走不過去
   const TREES = [];
@@ -95,31 +97,34 @@ window.WORLD = (function () {
     for (let i = 0; i < 90; i++) put(1050 + rn(i + 201) * 330, 80 + rn(i + 251) * 210, .7 + rn(i + 9) * .3, 's');       // 雪山的松樹
     for (let i = 0; i < 120; i++) put(290 + rn(i + 301) * 290, 850 + rn(i + 351) * 170, .62 + rn(i + 9) * .2, 'k');      // 櫻花
     for (let i = 0; i < 260; i++) { const x = 130 + rn(i + 401) * 1340, y = 90 + rn(i + 461) * 900; if (x > 1040 && y < 300) continue; if (x > 1300 && y < 480) continue; if (x < 320 && y > 560) continue; put(x, y, .52 + rn(i + 9) * .22, x > 1080 && y > 740 ? 'p' : rn(i + 77) > .86 ? 'k' : 'g'); } }
-  // ---------- 哪裡走得過去：20 格一格，先算好；繞路用 A*
-  const C = 20, GW = W / C, GH = H / C, grid = new Uint8Array(GW * GH);
-  for (let j = 0; j < GH; j++) for (let i = 0; i < GW; i++) {
-    const x = i * C + C / 2, y = j * C + C / 2; let ok = inP(x, y, ISLP) && lineD(x, y, ISLP, 1) > 22;
-    if (ok && lineD(x, y, RIVP) < 40 && !BRG.some(b => Math.abs(y - b[1]) < 24 && Math.abs(x - b[0]) < 90)) ok = false;
-    if (ok && PL.some(q => { const w = size(q)[0] * .44; return Math.abs(x - q.x) < w && y > q.y - Math.max(34, size(q)[1] - 34) && y < q.y + 12; })) ok = false;
-    if (ok && TREES.some(t => Math.abs(x - t[0]) < 15 && y > t[1] - 26 && y < t[1] + 10)) ok = false;
-    grid[j * GW + i] = ok ? 1 : 0;
-  }
-  PL.forEach(q => { const [x, y] = doorOf(q); [-1, 0, 1].forEach(k => { const i = Math.floor(x / C) + k, j = Math.floor(y / C); if (i >= 0 && i < GW && j < GH) grid[j * GW + i] = 1; }); });
-  // 被樹或房子圍起來、從廣場走不到的小角落，一律當成不能走。不然字會放在那裡，學生怎麼點都走不過去
-  let lost = 0; { const seen = new Uint8Array(GW * GH), Q = [26 * GW + 35]; seen[Q[0]] = 1; while (Q.length) { const u = Q.pop(); [u - 1, u + 1, u - GW, u + GW].forEach(v => { if (v >= 0 && v < seen.length && grid[v] && !seen[v]) { seen[v] = 1; Q.push(v); } }); } for (let i = 0; i < seen.length; i++) if (grid[i] && !seen[i]) { grid[i] = 0; lost++; } }
-  const free = (x, y) => { const i = Math.floor(x / C), j = Math.floor(y / C); return i >= 0 && j >= 0 && i < GW && j < GH && grid[j * GW + i] === 1; };
-  const near = (x, y) => { if (free(x, y)) return [x, y]; let b = null, m = 1e9; for (let j = 0; j < GH; j++) for (let i = 0; i < GW; i++) if (grid[j * GW + i]) { const u = i * C + 10, v = j * C + 10, d = Math.hypot(u - x, v - y); if (d < m) { m = d; b = [u, v]; } } return b; };
-  const see = (a, b) => { const d = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.ceil(d / 6); for (let i = 1; i <= n; i++) if (!free(a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n)) return false; return true; };
-  function route(a, b) {   // 從 a 走到 b：回傳要經過的點（不含 a）；走不到就是空的
-    a = near(...a); b = near(...b); if (see(a, b)) return [b];
-    const id = q => Math.floor(q[1] / C) * GW + Math.floor(q[0] / C), s = id(a), t = id(b), g = new Float32Array(GW * GH).fill(1e9), from = new Int32Array(GW * GH).fill(-1), tx = t % GW, ty = (t / GW) | 0, open = [[0, s]]; g[s] = 0;
-    while (open.length) {
-      let m = 0; for (let i = 1; i < open.length; i++) if (open[i][0] < open[m][0]) m = i; const [, u] = open.splice(m, 1)[0]; if (u === t) break; const ux = u % GW, uy = (u / GW) | 0;
-      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { if (!dx && !dy) continue; const x = ux + dx, y = uy + dy, v = y * GW + x; if (x < 0 || y < 0 || x >= GW || y >= GH || !grid[v]) continue; if (dx && dy && (!grid[uy * GW + x] || !grid[y * GW + ux])) continue; const d = g[u] + (dx && dy ? 1.414 : 1); if (d < g[v] - 1e-4) { g[v] = d; from[v] = u; open.push([d + Math.hypot(x - tx, y - ty), v]); } }
+  // ---------- 哪裡走得過去：20 一格，先算好；繞路用 A*
+  const C = 20;
+  function field(o) {   // o：{W, H, ok(x, y) 這裡能不能站, doors 一定走得到的門口, start 從哪裡開始算}
+    const GW = Math.ceil(o.W / C), GH = Math.ceil(o.H / C), grid = new Uint8Array(GW * GH), at = (x, y) => Math.floor(y / C) * GW + Math.floor(x / C);
+    for (let j = 0; j < GH; j++) for (let i = 0; i < GW; i++) grid[j * GW + i] = o.ok(i * C + C / 2, j * C + C / 2) ? 1 : 0;
+    (o.doors || []).forEach(([x, y]) => { [-1, 0, 1].forEach(k => { const i = Math.floor(x / C) + k, j = Math.floor(y / C); if (i >= 0 && i < GW && j < GH) grid[j * GW + i] = 1; }); });
+    // 被樹或房子圍起來、從起點走不到的小角落，一律當成不能走。不然字會放在那裡，學生怎麼點都走不過去
+    let lost = 0; { let s0 = at(...o.start); if (!grid[s0]) { let m = 1e9; for (let i = 0; i < grid.length; i++) if (grid[i]) { const d = Math.hypot(i % GW * C + 10 - o.start[0], ((i / GW) | 0) * C + 10 - o.start[1]); if (d < m) { m = d; s0 = i; } } } const seen = new Uint8Array(GW * GH), Q = [s0]; seen[s0] = 1; while (Q.length) { const u = Q.pop(); [u - 1, u + 1, u - GW, u + GW].forEach(v => { if (v >= 0 && v < seen.length && grid[v] && !seen[v]) { seen[v] = 1; Q.push(v); } }); } for (let i = 0; i < seen.length; i++) if (grid[i] && !seen[i]) { grid[i] = 0; lost++; } }
+    const free = (x, y) => { const i = Math.floor(x / C), j = Math.floor(y / C); return i >= 0 && j >= 0 && i < GW && j < GH && grid[j * GW + i] === 1; };
+    const near = (x, y) => { if (free(x, y)) return [x, y]; let b = [x, y], m = 1e9; for (let j = 0; j < GH; j++) for (let i = 0; i < GW; i++) if (grid[j * GW + i]) { const u = i * C + 10, v = j * C + 10, d = Math.hypot(u - x, v - y); if (d < m) { m = d; b = [u, v]; } } return b; };
+    const see = (a, b) => { const d = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.ceil(d / 6); for (let i = 1; i <= n; i++) if (!free(a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n)) return false; return true; };
+    function route(a, b) {   // 從 a 走到 b：回傳要經過的點（不含 a）；走不到就是空的
+      a = near(...a); b = near(...b); if (see(a, b)) return [b];
+      const s = at(...a), t = at(...b), g = new Float32Array(GW * GH).fill(1e9), from = new Int32Array(GW * GH).fill(-1), tx = t % GW, ty = (t / GW) | 0, open = [[0, s]]; g[s] = 0;
+      while (open.length) {
+        let m = 0; for (let i = 1; i < open.length; i++) if (open[i][0] < open[m][0]) m = i; const [, u] = open.splice(m, 1)[0]; if (u === t) break; const ux = u % GW, uy = (u / GW) | 0;
+        for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { if (!dx && !dy) continue; const x = ux + dx, y = uy + dy, v = y * GW + x; if (x < 0 || y < 0 || x >= GW || y >= GH || !grid[v]) continue; if (dx && dy && (!grid[uy * GW + x] || !grid[y * GW + ux])) continue; const d = g[u] + (dx && dy ? 1.414 : 1); if (d < g[v] - 1e-4) { g[v] = d; from[v] = u; open.push([d + Math.hypot(x - tx, y - ty), v]); } }
+      }
+      if (from[t] < 0) return []; const P = [b]; for (let u = from[t]; u !== s && u >= 0; u = from[u]) P.unshift([u % GW * C + 10, ((u / GW) | 0) * C + 10]);
+      const r = []; let q = a, i = 0; while (i < P.length) { let k = P.length - 1; while (k > i && !see(q, P[k])) k--; r.push(P[k]); q = P[k]; i = k + 1; } return r;   // 看得到的地方直接走過去，不要一格一格轉彎
     }
-    if (from[t] < 0) return []; const P = [b]; for (let u = from[t]; u !== s && u >= 0; u = from[u]) P.unshift([u % GW * C + 10, ((u / GW) | 0) * C + 10]);
-    const o = []; let q = a, i = 0; while (i < P.length) { let k = P.length - 1; while (k > i && !see(q, P[k])) k--; o.push(P[k]); q = P[k]; i = k + 1; } return o;   // 看得到的地方直接走過去，不要一格一格轉彎
+    return {W: o.W, H: o.H, GW, GH, grid, lost, free, near, see, route};
   }
+  const F0 = field({W, H, start: [700, 520], doors: PL.map(doorOf), ok: (x, y) => {
+    if (!inP(x, y, ISLP) || lineD(x, y, ISLP, 1) <= 22) return false;
+    if (lineD(x, y, RIVP) < 40 && !BRG.some(b => Math.abs(y - b[1]) < 24 && Math.abs(x - b[0]) < 90)) return false;
+    if (PL.some(q => { const w = size(q)[0] * .44; return Math.abs(x - q.x) < w && y > q.y - Math.max(34, size(q)[1] - 34) && y < q.y + 12; })) return false;
+    return !TREES.some(t => Math.abs(x - t[0]) < 15 && y > t[1] - 26 && y < t[1] + 10); }}), {free, near, see, route} = F0;
   const len = (a, P) => P.reduce((s, q) => { const d = Math.hypot(q[0] - a[0], q[1] - a[1]); a = q; return s + d; }, 0);
 
 
@@ -147,7 +152,7 @@ body.wdon>header,body.wdon>main>.wrap,body.wdon #tabBar{visibility:hidden}body.w
 @media (prefers-reduced-motion:no-preference){.wdc{transition:transform var(--t,2s) linear}.wdc.go>.k,.wdh.go>.k{animation:wdstep .36s ease-in-out infinite}@keyframes wdstep{50%{translate:0 -6px;rotate:3deg}}.wdw>*{animation:wdhov 2.2s ease-in-out infinite}@keyframes wdhov{50%{translate:0 -5px}}.wdw>i{animation:none}.wdw.up{transition:transform .8s ease-in,opacity .8s;transform:translateY(-120px) scale(1.3);opacity:0}.wdw.mv{transition:left .9s ease-in-out,top .9s ease-in-out}.wdmill{transform-origin:0 -92px;animation:wdspin 16s steps(160) infinite}@keyframes wdspin{to{transform:rotate(360deg)}}.wdbob{animation:wdbb 3s steps(24) infinite}@keyframes wdbb{50%{transform:translateY(4px)}}.wdmk{animation:wdpp .7s ease-out infinite}@keyframes wdpp{from{scale:.5}to{scale:1.3;opacity:.2}}.wdg svg{animation:wdshk 2.4s ease-in-out infinite}@keyframes wdshk{0%,70%,100%{rotate:0deg}76%,88%{rotate:5deg}82%,94%{rotate:-5deg}}.wds{animation:wdup .22s ease-out}@keyframes wdup{from{translate:0 24px;opacity:0}}.wdmini i.me{animation:wdbl 1.6s steps(2) infinite}@keyframes wdbl{50%{opacity:.45}}}`;
   const seat = () => $('seat').value, KEY = () => 'wd|' + seat(), read = () => { try { return JSON.parse(localStorage.getItem(KEY()) || 'null') || {}; } catch (x) { return {}; } }, write = () => { if (G) try { localStorage.setItem(KEY(), JSON.stringify(G.S)); } catch (x) {} };
   const hash = t => { let h = 2166136261; for (const ch of String(t)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; }, mix = (L, k) => L.map((x, i) => [hash(k + '|' + (typeof x === 'object' ? i : x)), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
-  const NW = 5, REACH = 58, HS = 88; let G = null, IMG = null, CSSED = 0;   // IMG：地形的畫布，畫過就留著
+  const NW = 5, REACH = 58, HS = 88; let G = null, CSSED = 0;
   const cur = () => document.querySelector('.avmodal:not(.hidden)');
 
   // ---------- 今天的 5 個字：回憶盒裡快忘記的先，其他用最近教的。一天只挑一次
@@ -171,6 +176,7 @@ body.wdon>header,body.wdon>main>.wrap,body.wdon #tabBar{visibility:hidden}body.w
   const stOf = q => { try { return q.a ? (r => !r ? '' : r.done ? `走過 ${r.done.toLocaleString()} / ${r.all.toLocaleString()} 題` : '這一區你還沒去過')(ar(q)) : q.st() || ''; } catch (x) { return ''; } }, foggy = q => q.a && ar(q) && !ar(q).done && !(G.S.fog || []).includes(q.id);
   function sheet(h, keep){ const el = G.el.querySelector('.wds'); if (!h) { el.classList.add('hidden'); el.innerHTML = ''; G.sh = ''; run(); return el; } el.innerHTML = h + '<button type="button" class="c" aria-label="關掉說明">✕</button>'; el.classList.remove('hidden'); G.sh = keep || 'x'; run(); el.querySelector('.c').onclick = () => sheet(''); return el; }
   function place(q){
+    if (q.fn) { q.fn(q); return; }
     if (foggy(q) && Math.hypot(G.x - doorOf(q)[0], G.y - doorOf(q)[1]) > REACH + 40) { sheet(`<h4>☁️ 雲裡面有什麼？</h4><p class="st">這一區你還沒去過，走過去看看。</p>`, 'p:' + q.id); return; }
     const r = ar(q), p0 = r && r.all ? r.done / r.all * 100 : 0, st = stOf(q), x = q.a ? EXR[EXI(q.id)] : null, wait = q.a && !r, all = r && r.done >= r.all;
     const el = sheet(`<h4>${esc(nameOf(q))}${r ? ' ' + exFlag(p0) : ''}</h4><p>${esc(x ? x.d : q.d)}</p>${st ? `<p class="st">${esc(st)}</p>` : ''}${r ? `<div class="pr"><i style="width:${Math.max(r.done ? 2 : 0, p0).toFixed(1)}%"></i></div>` : ''}<div class="row"><button type="button" class="go" ${wait || all ? 'disabled' : ''}>${wait ? '看看你走過哪裡…' : all ? '這裡全部走過了 👑' : r ? '在這裡探險' : esc(q.b)}</button></div>`, 'p:' + q.id);
@@ -178,8 +184,8 @@ body.wdon>header,body.wdon>main>.wrap,body.wdon #tabBar{visibility:hidden}body.w
   }
   // 探險的 8 區要等「踏過的題」載好才知道走過多少；先把房子畫出來，資料到了再補進度和雲
   function regions(){
-    if (!G || G.AR) return; if (!EX.ok || !EX.seen || EX.seat !== seat() || !DATA.bank || !DATA.bank.length) { G.rg = setTimeout(regions, 500); return; }
-    exLand().then(() => { if (!G || G.AR || !EX.seen) return; G.AR = exAreas(exOpen()); G.PL.filter(foggy).forEach(q => { const d = document.createElement('div'); d.className = 'wdf'; d.dataset.f = q.id; d.style.cssText = `left:${q.x - 150}px;top:${q.y - 190}px;z-index:${Math.round(q.y) + 1}`; d.innerHTML = CLOUD; G.m.append(d); G.m.querySelector(`[data-k="p:${q.id}"]>b`).textContent = '？？？'; });
+    if (!G || G.AR || G.sc) return; if (!EX.ok || !EX.seen || EX.seat !== seat() || !DATA.bank || !DATA.bank.length) { G.rg = setTimeout(regions, 500); return; }
+    exLand().then(() => { if (!G || G.sc || G.AR || !EX.seen) return; G.AR = exAreas(exOpen()); G.PL.filter(foggy).forEach(q => { const d = document.createElement('div'); d.className = 'wdf'; d.dataset.f = q.id; d.style.cssText = `left:${q.x - 150}px;top:${q.y - 190}px;z-index:${Math.round(q.y) + 1}`; d.innerHTML = CLOUD; G.m.append(d); G.m.querySelector(`[data-k="p:${q.id}"]>b`).textContent = '？？？'; });
       const q = G.sh.startsWith('p:') && by(G.sh.slice(2)); if (q && q.a) place(q); }).catch(() => { if (G) G.rg = setTimeout(regions, 4000); });
   }
   const again = j => Promise.resolve(j).then(() => { if (session && !$('quiz').classList.contains('hidden')) session.wd = 1; });
@@ -187,14 +193,14 @@ body.wdon>header,body.wdon>main>.wrap,body.wdon #tabBar{visibility:hidden}body.w
 
   // ---------- 地上的字
   const left = () => G.S.w.filter(w => !G.S.got.includes(w)), pill = () => { const b = G.el.querySelector('.wdq'); b.textContent = left().length ? `📖 ${G.S.got.length} / ${G.S.w.length}` : G.S.pal ? '✓ 今天找齊了' : '🐾 找夥伴'; b.setAttribute('aria-label', left().length ? `地上的字撿了 ${G.S.got.length} 個，走到下一個` : b.textContent); };
-  function dots(){ G.el.querySelector('.wdmini').querySelectorAll('i:not(.me)').forEach(x => x.remove()); const add = (x, y, k) => { const i = document.createElement('i'); i.className = k; i.style.left = x / W * 100 + '%'; i.style.top = y / H * 100 + '%'; G.el.querySelector('.wdmini').append(i); }; G.W.forEach(o => add(o.x, o.y, 'w')); if (G.B) add(G.B.x, G.B.y, 'g'); }
+  function dots(){ G.el.querySelector('.wdmini').querySelectorAll('i:not(.me)').forEach(x => x.remove()); const add = (x, y, k) => { const i = document.createElement('i'); i.className = k; i.style.left = x / G.F.W * 100 + '%'; i.style.top = y / G.F.H * 100 + '%'; G.el.querySelector('.wdmini').append(i); }; G.W.forEach(o => add(o.x, o.y, 'w')); if (G.B) add(G.B.x, G.B.y, 'g'); }
   function word(o){
     if (o.busy) return; const w = o.w, opt = ask(w), el = sheet(`<h4><span class="w" lang="en">${esc(w)}</span>${TTS.ok ? '<button type="button" class="sp" aria-label="唸一次">🔊</button>' : ''}</h4><p class="st">這個字是什麼意思？</p><div class="row">${opt.map((x, i) => `<button type="button" class="go o" data-i="${i}">${esc(mnZh(x))}</button>`).join('')}</div>`, 'w:' + w);
     if (el.querySelector('.sp')) { el.querySelector('.sp').onclick = () => TTS.say(w); if (TTS.auto) TTS.say(w); }
     el.querySelectorAll('[data-i]').forEach(b => b.onclick = () => {
       const ok = opt[+b.dataset.i] === w, dom = o.el; el.querySelectorAll('[data-i]').forEach(x => { x.disabled = true; if (opt[+x.dataset.i] === w) x.classList.add('good'); }); if (!ok) b.classList.add('bad'); ok ? SND.ok(0) : SND.bad(); o.busy = 1;
-      if (ok) { G.S.got.push(w); G.W = G.W.filter(x => x !== o); dom.classList.add('up'); setTimeout(() => dom.remove(), 850); const n = left().length; el.querySelector('.st').textContent = n ? `撿到了！還有 ${n} 個在島上。` : '五個都撿到了！'; hop(); pill(); dots(); write(); if (!n) setTimeout(() => G && bush(1), 1100); }
-      else { G.S.mv[w] = (G.S.mv[w] || 0) + 1; el.querySelector('.st').textContent = `「${w}」是「${mnZh(w)}」。它跑走了，再去找它一次！`; write(); setTimeout(() => { if (!G) return; const [x, y] = spot(w, G.S.mv[w]); Object.assign(o, {x, y, busy: 0}); dom.classList.add('mv'); dom.style.left = x + 'px'; dom.style.top = y + 'px'; dom.style.zIndex = Math.round(y); dots(); }, RM() ? 0 : 700); }
+      if (ok) { G.S.got.push(w); G.W = G.W.filter(x => x !== o); dom.classList.add('up'); setTimeout(() => dom.remove(), 850); const n = left().length; el.querySelector('.st').textContent = n ? `撿到了！還有 ${n} 個在島上。` : '五個都撿到了！'; hop(); pill(); dots(); write(); if (!n) setTimeout(() => G && !G.sc && bush(1), 1100); }
+      else { G.S.mv[w] = (G.S.mv[w] || 0) + 1; el.querySelector('.st').textContent = `「${w}」是「${mnZh(w)}」。它跑走了，再去找它一次！`; write(); setTimeout(() => { if (!G || G.sc) return; const [x, y] = spot(w, G.S.mv[w]); Object.assign(o, {x, y, busy: 0}); dom.classList.add('mv'); dom.style.left = x + 'px'; dom.style.top = y + 'px'; dom.style.zIndex = Math.round(y); dots(); }, RM() ? 0 : 700); }
     });
   }
   function bush(tell){   // 五個字都撿到：有一隻夥伴躲在某個地區附近
@@ -210,42 +216,42 @@ body.wdon>header,body.wdon>main>.wrap,body.wdon #tabBar{visibility:hidden}body.w
   const hop = () => { const k = G.h.querySelector('.k'); if (!RM() && k.animate) k.animate([{translate: '0 0'}, {translate: '0 -26px'}, {translate: '0 0'}, {translate: '0 -12px'}, {translate: '0 0'}], {duration: 620}); };
 
   // ---------- 走路和鏡頭
-  const setH = () => { G.h.style.transform = `translate(${G.x.toFixed(1)}px,${G.y.toFixed(1)}px)`; G.h.style.zIndex = Math.round(G.y); const i = G.el.querySelector('.wdmini .me'); i.style.left = G.x / W * 100 + '%'; i.style.top = G.y / H * 100 + '%'; };
-  function cam(snap){ const vw = G.v.clientWidth, vh = G.v.clientHeight, s = G.s, cl = (a, m) => m <= 0 ? m / 2 : Math.max(0, Math.min(m, a)), tx = cl(G.x * s - vw / 2, W * s - vw), low = G.sh ? Math.min(SEA * s, G.el.querySelector('.wds').offsetHeight + 12) : 0, ty = Math.max(0, Math.min(H * s - vh + low, (G.y - 40) * s - (vh - low) / 2)); if (G.pan) { G.cx = cl(G.cx, W * s - vw); G.cy = Math.max(0, Math.min(H * s - vh + low, G.cy)); } else if (snap) { G.cx = tx; G.cy = ty; } else { G.cx += (tx - G.cx) * .14; G.cy += (ty - G.cy) * .14; } G.m.style.transform = `translate3d(${(-G.cx).toFixed(1)}px,${(-G.cy).toFixed(1)}px,0) scale(${s})`; return G.pan ? 0 : Math.hypot(tx - G.cx, ty - G.cy); }
+  const setH = () => { G.h.style.transform = `translate(${G.x.toFixed(1)}px,${G.y.toFixed(1)}px)`; G.h.style.zIndex = Math.round(G.y); const i = G.el.querySelector('.wdmini .me'); i.style.left = G.x / G.F.W * 100 + '%'; i.style.top = G.y / G.F.H * 100 + '%'; };
+  function cam(snap){ const {W, H} = G.F, vw = G.v.clientWidth, vh = G.v.clientHeight, s = G.s, cl = (a, m) => m <= 0 ? m / 2 : Math.max(0, Math.min(m, a)), tx = cl(G.x * s - vw / 2, W * s - vw), low = Math.min(SEA * s, G.sh ? G.el.querySelector('.wds').offsetHeight + 12 : G.sc && G.el.querySelector('.wdx') ? G.el.querySelector('.wdx').offsetHeight + 12 : 0), ty = Math.max(0, Math.min(H * s - vh + low, (G.y - 40) * s - (vh - low) / 2)); if (G.pan) { G.cx = cl(G.cx, W * s - vw); G.cy = Math.max(0, Math.min(H * s - vh + low, G.cy)); } else if (snap) { G.cx = tx; G.cy = ty; } else { G.cx += (tx - G.cx) * .14; G.cy += (ty - G.cy) * .14; } G.m.style.transform = `translate3d(${(-G.cx).toFixed(1)}px,${(-G.cy).toFixed(1)}px,0) scale(${s})`; return G.pan ? 0 : Math.hypot(tx - G.cx, ty - G.cy); }
   function run(){ if (!G || G.raf) return; G.t = 0; G.raf = requestAnimationFrame(tick); }
   function tick(t){
     if (!G) return; G.raf = 0; const dt = Math.min(.05, G.t ? (t - G.t) / 1000 : .016); G.t = t; let go = 0; const x0 = G.x;
-    if (G.keys.size) { let dx = 0, dy = 0; G.keys.forEach(k => { dx += KD[k][0]; dy += KD[k][1]; }); const l = Math.hypot(dx, dy); if (l) { go = 1; const v = 215 * dt / l, nx = G.x + dx * v, ny = G.y + dy * v; if (free(nx, ny)) { G.x = nx; G.y = ny; } else if (free(nx, G.y)) G.x = nx; else if (free(G.x, ny)) G.y = ny; } }
+    if (G.keys.size) { let dx = 0, dy = 0; G.keys.forEach(k => { dx += KD[k][0]; dy += KD[k][1]; }); const l = Math.hypot(dx, dy); if (l) { go = 1; const v = 215 * dt / l, nx = G.x + dx * v, ny = G.y + dy * v; const fr = G.F.free; if (fr(nx, ny)) { G.x = nx; G.y = ny; } else if (fr(nx, G.y)) G.x = nx; else if (fr(G.x, ny)) G.y = ny; } }
     else if (G.P.length) { go = 1; let v = (len([G.x, G.y], G.P) > 420 ? 330 : 235) * dt; while (v > 0 && G.P.length) { const q = G.P[0], d = Math.hypot(q[0] - G.x, q[1] - G.y); if (d <= v) { [G.x, G.y] = q; v -= d; G.P.shift(); } else { G.x += (q[0] - G.x) / d * v; G.y += (q[1] - G.y) / d * v; v = 0; } } }
     if (go) { if (Math.abs(G.x - x0) > .3) G.h.classList.toggle('lf', G.x < x0); G.h.classList.add('go'); setH(); } const mv = G.keys.size || G.P.length, far = cam();
     if (!mv && G.h.classList.contains('go')) { G.h.classList.remove('go'); arrive(); }
     if (G && (mv || far > .6)) G.raf = requestAnimationFrame(tick);
   }
-  function stop(){ if (!G) return; G.P = []; G.want = ''; G.keys.clear(); G.mk.classList.add('hidden'); }
+  function stop(){ if (!G) return; G.P = []; G.want = ''; G.then = null; G.keys.clear(); G.mk.classList.add('hidden'); }
   function arrive(){   // 停下來：看看旁邊有什麼
-    G.S.x = Math.round(G.x); G.S.y = Math.round(G.y); write(); G.mk.classList.add('hidden'); const d = (x, y) => Math.hypot(G.x - x, G.y - y), L = [...G.W.map(o => [d(o.x, o.y), 'w', o]), ...(G.B ? [[d(G.B.x, G.B.y), 'g']] : []), ...G.PL.map(q => [d(...doorOf(q)), 'p', q])].filter(a => a[0] < REACH).sort((a, b) => a[0] - b[0]);
-    const want = G.want; G.want = ''; if (!L.length) return; const [, k, o] = L.find(a => want && (a[1] === 'w' ? 'w:' + a[2].w : a[1] === 'p' ? 'p:' + a[2].id : 'g') === want) || L[0]; if (k === 'w') word(o); else if (k === 'g') meet(); else { if (o.a) lift(o); if (G.sh !== 'p:' + o.id || o.a) place(o); }
+    if (!G.sc) { G.S.x = Math.round(G.x); G.S.y = Math.round(G.y); write(); } G.mk.classList.add('hidden'); const d = (x, y) => Math.hypot(G.x - x, G.y - y), L = [...G.W.map(o => [d(o.x, o.y), 'w', o]), ...(G.B ? [[d(G.B.x, G.B.y), 'g']] : []), ...G.PL.map(q => [d(...doorOf(q)), 'p', q])].filter(a => a[0] < REACH).sort((a, b) => a[0] - b[0]);
+    if (G.then) { const f = G.then; G.then = null; f(); return; } const want = G.want; G.want = ''; if (!L.length) return; const [, k, o] = L.find(a => want && (a[1] === 'w' ? 'w:' + a[2].w : a[1] === 'p' ? 'p:' + a[2].id : 'g') === want) || L[0]; if (k === 'w') word(o); else if (k === 'g') meet(); else if (o.fn && G.sh) return; else { if (o.a) lift(o); if (G.sh !== 'p:' + o.id || o.a) place(o); }
   }
   function goTo(x, y, want){
-    G.pan = 0; G.want = want || ''; const P = route([G.x, G.y], [x, y]); if (!P.length) return; const [ex, ey] = P[P.length - 1];
+    G.pan = 0; G.then = typeof want === 'function' ? want : null; G.want = G.then ? '' : want || ''; const P = G.F.route([G.x, G.y], [x, y]); if (!P.length) return; const [ex, ey] = P[P.length - 1];
     if (RM()) { [G.x, G.y] = [ex, ey]; G.P = []; setH(); cam(1); arrive(); return; }
     G.mk.style.cssText = `left:${ex}px;top:${ey}px;z-index:${Math.round(ey) - 1}`; G.mk.classList.remove('hidden'); if (Math.hypot(ex - G.x, ey - G.y) < 3) { G.mk.classList.add('hidden'); arrive(); cam(); run(); return; } G.P = P; run();
   }
-  const side = o => { const L = [[-48, 4], [48, 4], [0, 32], [0, 8]].map(d => [o.x + d[0], o.y + d[1]]).filter(q => free(...q)); if (G.x > o.x && L.length > 1 && L[1][0] > o.x) L.shift(); return L[0] || [o.x, o.y]; };   // 站在旁邊，不要蓋到臉
+  const side = o => { const L = [[-48, 4], [48, 4], [0, 32], [0, 8]].map(d => [o.x + d[0], o.y + d[1]]).filter(q => G.F.free(...q)); if (G.x > o.x && L.length > 1 && L[1][0] > o.x) L.shift(); return L[0] || [o.x, o.y]; };   // 站在旁邊，不要蓋到臉
   const goPlace = q => { const [x, y] = doorOf(q); place(q); goTo(x, y, 'p:' + q.id); };
   function act(k, el){
-    const [a, b] = [k[0], k.slice(2)]; if (a === 'p') goPlace(by(b)); else if (a === 'w') { const o = G.W.find(x => x.w === b); if (o) { sheet(''); goTo(...side(o), k); } } else if (a === 'g') { if (G.B) { sheet(''); goTo(...side(G.B), 'g'); } } else if (a === 'm') bub(el, ...(PALSAY[G.met] || ['Hello!']));
+    const [a, b] = [k[0], k.slice(2)]; if (G.sc && G.sc.act && G.sc.act(a, b, el)) return; if (a === 'p') goPlace(G.PL.find(q => q.id === b)); else if (a === 'w') { const o = G.W.find(x => x.w === b); if (o) { sheet(''); goTo(...side(o), k); } } else if (a === 'g') { if (G.B) { sheet(''); goTo(...side(G.B), 'g'); } } else if (a === 'm') bub(el, ...(PALSAY[G.met] || ['Hello!']));
     else if (a === 'b') { const B = bstMine(); if (B) bub(el, ...(bstNew() ? BSTSAY[bstFeel(B)] : ['Hello!'])); } else if (a === 'c') mate(+b, el);
   }
   // ---------- 同學：最近有練習的人。位置是隨機的，不是他現在真的在那裡
   function mate(s, el){ const p = PLZ && PLZ.who.find(x => x.s === s); if (!p) return; const t = AV.map.say && AV.map.say[AV.norm(p.a).say]; bub(el, t ? t.name : 'Hello!'); sheet(`<h4>${esc(p.n)}${ttlTag(p.a)}</h4><p class="st">Lv.${p.lv}${p.on ? '・✨ 今天練過了' : ''}<br>站在哪裡是隨機的，不是他現在真的在這裡。</p><div class="row"><button type="button" class="go">看他的角色、打招呼</button></div>`, 'c').querySelector('.go').onclick = () => plSee(s); }
   function crowd(){
-    if (!PLZ || !G || !AV.hero) return; G.m.querySelectorAll('.wdc[data-s]').forEach(x => x.remove()); const me = +PLZ.seat, k = twToday() + new Date().getHours(), L = PLZ.who.filter(p => p.s !== me && p.a && p.st), on = mix(L.filter(p => p.on).map(p => p.s), k), off = mix(L.filter(p => !p.on).map(p => p.s), k), ids = [...on, ...off].slice(0, innerWidth < 600 ? 7 : 11), D = mix(G.PL.map(q => q.id), 'd' + k); G.C = [];
+    if (!PLZ || !G || G.sc || !AV.hero) return; G.m.querySelectorAll('.wdc[data-s]').forEach(x => x.remove()); const me = +PLZ.seat, k = twToday() + new Date().getHours(), L = PLZ.who.filter(p => p.s !== me && p.a && p.st), on = mix(L.filter(p => p.on).map(p => p.s), k), off = mix(L.filter(p => !p.on).map(p => p.s), k), ids = [...on, ...off].slice(0, innerWidth < 600 ? 7 : 11), D = mix(G.PL.map(q => q.id), 'd' + k); G.C = [];
     ids.forEach((s, i) => { const p = PLZ.who.find(x => x.s === s), [dx, dy] = doorOf(by(D[i % D.length])), [x, y] = near(dx + (hash('x' + s + k) - .5) * 170, dy + 62 + hash('y' + s + k) * 60), b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.className = 'wdc'; b.dataset.k = 'c:' + s; b.dataset.s = s; b.style.cssText = `transform:translate(${x}px,${y}px);z-index:${Math.round(y)}`; b.setAttribute('aria-label', p.n); b.innerHTML = `<span class="k">${plHero(p, {size: HS - 6, mini: 1, still: 1})}</span><b>${p.on ? '✨ ' : ''}${esc(p.n)}</b>`; G.m.append(b); G.C.push({x, y, hx: x, hy: y, el: b}); });
   }
   function wander(){
     if (!G || document.hidden || cur() || RM()) return; const L = (G.C || []).filter(o => !o.go); if (!L.length || G.C.length - L.length > 2) return; const o = L[Math.floor(Math.random() * L.length)];
-    for (let t = 0; t < 8; t++) { const a = Math.random() * 6.283, r0 = 50 + Math.random() * 110, x = o.hx + Math.cos(a) * r0, y = o.hy + Math.sin(a) * r0 * .7, d = Math.hypot(x - o.x, y - o.y); if (d < 40 || !free(x, y) || !see([o.x, o.y], [x, y])) continue; const T = d / 46; o.go = 1; o.el.classList.toggle('lf', x < o.x); o.el.classList.add('go'); o.el.style.setProperty('--t', T.toFixed(2) + 's'); o.el.style.transform = `translate(${x.toFixed(0)}px,${y.toFixed(0)}px)`; if (y > o.y) o.el.style.zIndex = Math.round(y); o.x = x; o.y = y; setTimeout(() => { o.go = 0; o.el.classList.remove('go'); o.el.style.zIndex = Math.round(o.y); }, T * 1000); return; }
+    for (let t = 0; t < 8; t++) { const a = Math.random() * 6.283, r0 = 50 + Math.random() * 110, x = o.hx + Math.cos(a) * r0, y = o.hy + Math.sin(a) * r0 * .7, d = Math.hypot(x - o.x, y - o.y); if (d < 40 || !G.F.free(x, y) || !G.F.see([o.x, o.y], [x, y])) continue; const T = d / 46; o.go = 1; o.el.classList.toggle('lf', x < o.x); o.el.classList.add('go'); o.el.style.setProperty('--t', T.toFixed(2) + 's'); o.el.style.transform = `translate(${x.toFixed(0)}px,${y.toFixed(0)}px)`; if (y > o.y) o.el.style.zIndex = Math.round(y); o.x = x; o.y = y; setTimeout(() => { o.go = 0; o.el.classList.remove('go'); o.el.style.zIndex = Math.round(o.y); }, T * 1000); return; }
   }
   function list(){
     const el = document.createElement('div'); el.className = 'wdl'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', '選一個地方'); const o = G.W[0];
@@ -256,38 +262,62 @@ body.wdon>header,body.wdon>main>.wrap,body.wdon #tabBar{visibility:hidden}body.w
   const KD = {arrowup: [0, -1], w: [0, -1], arrowdown: [0, 1], s: [0, 1], arrowleft: [-1, 0], a: [-1, 0], arrowright: [1, 0], d: [1, 0]};
   function key(ev){
     if (!G || cur()) { if (G) G.keys.clear(); return; } const k = ev.key.toLowerCase(), li = G.el.querySelector('.wdl');
-    if (ev.type === 'keydown' && k === 'escape') { ev.preventDefault(); if (li) li.querySelector('.x2').click(); else if (G.sh) sheet(''); else close(); return; }
-    if (li || ev.ctrlKey || ev.metaKey || ev.altKey || !KD[k]) return; ev.preventDefault(); if (ev.type === 'keyup') { G.keys.delete(k); return; } if (!G.keys.has(k)) { G.keys.add(k); G.P = []; G.pan = 0; G.mk.classList.add('hidden'); if (G.sh) sheet(''); run(); }
+    if (ev.type === 'keydown' && k === 'escape') { ev.preventDefault(); if (li) li.querySelector('.x2').click(); else if (G.sh) sheet(''); else if (G.sc) home(); else close(); return; }
+    if (li || G.edit || ev.ctrlKey || ev.metaKey || ev.altKey || !KD[k]) return; ev.preventDefault(); if (ev.type === 'keyup') { G.keys.delete(k); return; } if (!G.keys.has(k)) { G.keys.add(k); G.P = []; G.pan = 0; G.mk.classList.add('hidden'); if (G.sh) sheet(''); run(); }
   }
-  function fit(){ if (!G) return; const vw = G.v.clientWidth, vh = G.v.clientHeight; G.s = Math.max(vw / W, vh / H, vw < 520 ? .82 : 1); cam(1); }
+  function fit(){ if (!G) return; const vw = G.v.clientWidth, vh = G.v.clientHeight; G.s = Math.max(vw / G.F.W, vh / G.F.H, vw < 520 ? .82 : 1); cam(1); }
 
-  function open(){
+  const IM = {};   // 每張地圖的底圖，畫過就留著（主島＋最近一張，不然手機記憶體會爆）
+  function paint(key, w, h, svg){
+    const m = G.m, el = G.el, put = im => { if (!G || G.m !== m || m.querySelector('canvas')) return; const cv = document.createElement('canvas'); cv.width = im.width; cv.height = im.height; cv.style.cssText = `width:${w}px;height:${h + SEA}px`; cv.getContext('2d').drawImage(im, 0, 0); m.prepend(cv); const c2 = el.querySelector('.wdmini canvas'); c2.getContext('2d').drawImage(im, 0, 0, im.width, im.height * h / (h + SEA), 0, 0, c2.width, c2.height); const l = el.querySelector('.wdload'); if (l) l.classList.add('hidden'); };
+    if (IM[key]) { put(IM[key]); return; } el.querySelector('.wdload').classList.remove('hidden');
+    const im = new Image(), k = Math.min(1.5, Math.max(1, devicePixelRatio || 1)); im.onload = () => { const c0 = document.createElement('canvas'); c0.width = w * k; c0.height = (h + SEA) * k; c0.getContext('2d').drawImage(im, 0, 0, c0.width, c0.height); Object.keys(IM).forEach(x => { if (x !== 'main') delete IM[x]; }); IM[key] = c0; put(c0); }; im.src = 'data:image/svg+xml,' + encodeURIComponent(svg());
+  }
+  // 換一張地圖。sc 是空的＝主島；不然是 docs/isle.js 給的：{key, name, F, x, y, svg(), html, PL, bar 上面那排的按鈕, go(進來之後做什麼)}
+  function enter(sc){
+    const el = G.el, F = sc ? sc.F : F0; cancelAnimationFrame(G.raf); clearTimeout(G.rg); sheet(''); el.querySelectorAll('.wdl,.wdx').forEach(x => x.remove()); el.style.background = sc && sc.sea || '';
+    const m = document.createElement('div'); m.className = 'wdm'; m.style.cssText = `width:${F.W}px;height:${F.H}px`; G.v.replaceChildren(m); Object.assign(G, {m, sc: sc || null, F, P: [], W: [], C: [], B: null, AR: null, sh: '', pan: 0, raf: 0, want: '', edit: null}); G.keys.clear();
+    el.querySelector('h3').textContent = sc ? sc.name : '🏝️ 單字島'; el.querySelector('.wdq').classList.toggle('hidden', !!sc); el.querySelector('.wdpl').textContent = sc ? '⛵ 回單字島' : '地點'; el.querySelector('.wdmini').style.aspectRatio = `${F.W}/${F.H}`;
+    if (sc) { G.x = sc.x; G.y = sc.y; G.PL = sc.PL || []; [G.x, G.y] = F.near(G.x, G.y); } else mainIn();
+    m.insertAdjacentHTML('beforeend', (sc ? sc.html() : mainHtml()) + '<div class="wdmk hidden"></div><div class="wdh"><span class="k"></span><b>你</b></div>');
+    G.mk = m.querySelector('.wdmk'); G.h = m.querySelector('.wdh'); G.h.querySelector('.k').innerHTML = heroPic(heroMe(), {size: HS, mini: 1, still: 1}); paint(sc ? sc.key : 'main', F.W, F.H, sc ? sc.svg : terrain);
+    setH(); fit(); if (sc) { dots(); if (sc.go) sc.go(); } else mainGo(); G.v.focus({preventScroll: true});
+  }
+  function mainIn(){ const S = G.S, hr = new Date().getHours(); G.x = 700; G.y = 520; if (S.x && S.y) [G.x, G.y] = near(S.x, S.y); G.PL = live(); G.m.classList.toggle('eve', hr >= 18 || hr < 5); }
+  function mainHtml(){
+    const tu = {}; TREES.forEach(t => tu[t[3]] = tu[t[3]] || 'data:image/svg+xml,' + encodeURIComponent(treePic(t[3])));
+    return (G.m.classList.contains('eve') ? '<div class="wdn"></div>' : '') + TREES.map(([x, y, k, t]) => `<img class="wdt" alt="" src="${tu[t]}" style="left:${(x - 50 * k).toFixed(0)}px;top:${(y - 110 * k).toFixed(0)}px;width:${(100 * k).toFixed(0)}px;height:${(120 * k).toFixed(0)}px;z-index:${Math.round(y)}">`).join('') +
+      G.PL.map(q => { const h = size(q)[1], tw = q.id === 'tower' && AV.towerPic, W3 = TWO(), img = tw ? AV.towerPic(Math.min(W3.mine, W3.b.top), W3.b.top, 104) : sprite(q.id), boss = q.id === 'boss' && CH.boss.star && CH.boss.star[0] ? `<span class="wdt" style="left:50%;top:${h - 84}px;margin-left:-32px">${AV.boss(CH.boss.star[0].id, 66)}</span>` : '', hot = q.id === 'school' && TODAY_TASK || q.id === 'pier' && CH.isle.open && !CH.isle.got; return `<button type="button" tabindex="-1" class="wdp${hot ? ' dot' : ''}" data-k="p:${q.id}" aria-label="${esc(nameOf(q))}" style="left:${q.x}px;top:${q.y + 22}px;transform:translate(-50%,-100%);margin-top:18px;z-index:${Math.round(q.y)}">${img}${boss}<b>${esc(nameOf(q))}</b></button>`; }).join('');
+  }
+  function mainGo(){
+    const S = G.S, m = G.m; left().forEach(w => { const [x, y] = spot(w, S.mv[w] || 0), b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.className = 'wdw'; b.dataset.k = 'w:' + w; b.style.cssText = `left:${x}px;top:${y}px;z-index:${Math.round(y)}`; b.innerHTML = `<b lang="en">${esc(w)}</b><i></i>`; m.append(b); G.W.push({w, x, y, el: b}); });
+    const B = by('garden').ok() && bstMine(); if (B && B.stage) { const b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.dataset.k = 'b'; b.setAttribute('aria-label', B.name); b.style.cssText = `left:560px;top:616px;z-index:690`; b.innerHTML = bstPic(B, 92); m.append(b); }
+    pill(); dots(); crowd(); regions(); if (!left().length) bush(0); write();
+  }
+  // 碼頭：隱藏地圖和小島都在 docs/isle.js，按了才下載
+  function pier(){
+    const go = () => { sheet(''); ISLE.pier(); }; if (window.ISLE) { go(); return; } sheet('<h4>⛵ 船正在靠岸…</h4>');
+    const x = document.createElement('script'); x.src = 'isle.js?v=' + ISV; x.onload = () => { if (G) go(); }; x.onerror = () => { x.remove(); if (G) sheet('<h4>⛵ 船開不過來</h4><p>網路好像不太穩，再按一次碼頭試試看。</p>'); }; document.head.append(x);
+  }
+  function open(at0){   // at0：打開之後直接去哪裡（碼頭）
     if (G || !heroOn() || !PIN_OK) return; if (!CSSED) { CSSED = 1; const s = document.createElement('style'); s.textContent = CSS; document.head.append(s); }
     const el = $('worldModal'), S = read(), day = twToday(); if (S.d !== day || !S.w || !S.w.length) Object.assign(S, {d: day, w: pick(day), got: [], mv: {}, pal: 0});
-    el.innerHTML = `<div class="wdload">地圖打開中…</div><div class="wdv" tabindex="0" role="application" aria-label="單字島的地圖。點一個地方就走過去，也可以用方向鍵；按「地點」可以直接選。"><div class="wdm" style="width:${W}px;height:${H}px"></div></div><div class="wdt1"><h3>🏝️ 單字島</h3><span class="sp"></span><button type="button" class="wdq"></button><button type="button" class="wdpl">地點</button><button type="button" class="x" aria-label="離開單字島">✕</button></div><button type="button" class="wdmini" tabindex="-1" aria-label="小地圖"><canvas width="264" height="178"></canvas><i class="me"></i></button><div class="wds hidden" role="status"></div>`;
+    el.innerHTML = `<div class="wdload">地圖打開中…</div><div class="wdv" tabindex="0" role="application" aria-label="地圖。點一個地方就走過去，也可以用方向鍵；按「地點」可以直接選。"></div><div class="wdt1"><h3></h3><span class="sp"></span><button type="button" class="wdq"></button><button type="button" class="wdpl"></button><button type="button" class="x" aria-label="離開單字島">✕</button></div><button type="button" class="wdmini" tabindex="-1" aria-label="小地圖"><canvas width="264" height="178"></canvas><i class="me"></i></button><div class="wds hidden" role="status"></div>`;
     el.classList.remove('hidden'); document.body.style.overflow = 'hidden'; document.body.classList.add('wdon');
-    const m = el.querySelector('.wdm'), hr = new Date().getHours(); G = {el, m, v: el.querySelector('.wdv'), S, AR: null, x: 700, y: 520, P: [], W: [], keys: new Set(), sh: '', cx: 0, cy: 0, s: 1, C: [], pan: 0};
-    if (S.x && S.y) [G.x, G.y] = near(S.x, S.y); G.PL = live(); m.classList.toggle('eve', hr >= 18 || hr < 5);
-    const tu = {}; TREES.forEach(t => tu[t[3]] = tu[t[3]] || 'data:image/svg+xml,' + encodeURIComponent(treePic(t[3])));
-    m.innerHTML = (m.classList.contains('eve') ? '<div class="wdn"></div>' : '') + TREES.map(([x, y, k, t]) => `<img class="wdt" alt="" src="${tu[t]}" style="left:${(x - 50 * k).toFixed(0)}px;top:${(y - 110 * k).toFixed(0)}px;width:${(100 * k).toFixed(0)}px;height:${(120 * k).toFixed(0)}px;z-index:${Math.round(y)}">`).join('') +
-      G.PL.map(q => { const [w, h] = size(q), tw = q.id === 'tower' && AV.towerPic, W3 = TWO(), pic = tw ? AV.towerPic(Math.min(W3.mine, W3.b.top), W3.b.top, 104) : sprite(q.id), boss = q.id === 'boss' && CH.boss.star && CH.boss.star[0] ? `<span class="wdt" style="left:50%;top:${h - 84}px;margin-left:-32px">${AV.boss(CH.boss.star[0].id, 66)}</span>` : ''; return `<button type="button" tabindex="-1" class="wdp${q.id === 'school' && TODAY_TASK ? ' dot' : ''}" data-k="p:${q.id}" aria-label="${esc(nameOf(q))}" style="left:${q.x}px;top:${q.y + 22}px;transform:translate(-50%,-100%);margin-top:18px;z-index:${Math.round(q.y)}">${pic}${boss}<b>${esc(nameOf(q))}</b></button>`; }).join('') + '<div class="wdmk hidden"></div><div class="wdh"><span class="k"></span><b>你</b></div>';
-    G.mk = m.querySelector('.wdmk'); G.h = m.querySelector('.wdh'); G.h.querySelector('.k').innerHTML = heroPic(heroMe(), {size: HS, mini: 1, still: 1});
-    left().forEach(w => { const [x, y] = spot(w, S.mv[w] || 0), b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.className = 'wdw'; b.dataset.k = 'w:' + w; b.style.cssText = `left:${x}px;top:${y}px;z-index:${Math.round(y)}`; b.innerHTML = `<b lang="en">${esc(w)}</b><i></i>`; m.append(b); G.W.push({w, x, y, el: b}); });
-    const B = by('garden').ok() && bstMine(); if (B && B.stage) { const b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.dataset.k = 'b'; b.setAttribute('aria-label', B.name); b.style.cssText = `left:560px;top:616px;z-index:690`; b.innerHTML = bstPic(B, 92); m.append(b); }
-    // 地形：第一次要畫一下，之後留著
-    const paint = () => { const cv = document.createElement('canvas'); cv.width = IMG.width; cv.height = IMG.height; cv.style.cssText = `width:${W}px;height:${H + SEA}px`; cv.getContext('2d').drawImage(IMG, 0, 0); m.prepend(cv); el.querySelector('.wdmini canvas').getContext('2d').drawImage(IMG, 0, 0, IMG.width, IMG.height * H / (H + SEA), 0, 0, 264, 178); const l = el.querySelector('.wdload'); if (l) l.remove(); };
-    if (IMG) paint(); else { const im = new Image(), k = Math.min(1.5, Math.max(1, devicePixelRatio || 1)); im.onload = () => { const c0 = document.createElement('canvas'); c0.width = W * k; c0.height = (H + SEA) * k; c0.getContext('2d').drawImage(im, 0, 0, c0.width, c0.height); IMG = c0; if (G && G.el === el && !m.querySelector('canvas')) paint(); }; im.src = 'data:image/svg+xml,' + encodeURIComponent(terrain()); }
+    G = {el, m: null, v: el.querySelector('.wdv'), S, F: F0, keys: new Set(), sh: '', cx: 0, cy: 0, s: 1, C: [], P: [], W: []};
     const v = G.v; let D = null, moved = 0; v.onpointerdown = ev => { D = {x: ev.clientX, y: ev.clientY, cx: G.cx, cy: G.cy}; moved = 0; }; v.onpointermove = ev => { if (!D || !ev.buttons) return; const dx = ev.clientX - D.x, dy = ev.clientY - D.y; if (!moved && Math.hypot(dx, dy) < 9) return; moved = 1; G.pan = 1; G.cx = D.cx - dx; G.cy = D.cy - dy; cam(); }; v.onpointerup = v.onpointercancel = () => { D = null; };
-    v.onclick = ev => { if (moved) { moved = 0; return; } const t = ev.target.closest('[data-k]'); v.focus({preventScroll: true}); if (t) { act(t.dataset.k, t); return; } const b = v.getBoundingClientRect(); if (G.sh) sheet(''); goTo((ev.clientX - b.left + G.cx) / G.s, (ev.clientY - b.top + G.cy) / G.s); }; v.onscroll = () => { v.scrollLeft = v.scrollTop = 0; };
-    el.querySelector('.wdmini').onclick = ev => { const b = ev.currentTarget.getBoundingClientRect(); if (G.sh) sheet(''); goTo((ev.clientX - b.left) / b.width * W, (ev.clientY - b.top) / b.height * H); };
-    el.querySelector('.x').onclick = close; el.querySelector('.wdpl').onclick = list; el.querySelector('.wdq').onclick = next;
+    v.onclick = ev => { if (moved) { moved = 0; return; } const t = ev.target.closest('[data-k]'), b = v.getBoundingClientRect(), x = (ev.clientX - b.left + G.cx) / G.s, y = (ev.clientY - b.top + G.cy) / G.s; v.focus({preventScroll: true}); if (G.edit) { G.edit(x, y, t); return; } if (t) { act(t.dataset.k, t); return; } if (G.sh) sheet(''); goTo(x, y); }; v.onscroll = () => { v.scrollLeft = v.scrollTop = 0; };
+    el.querySelector('.wdmini').onclick = ev => { const b = ev.currentTarget.getBoundingClientRect(); if (G.edit) return; if (G.sh) sheet(''); goTo((ev.clientX - b.left) / b.width * G.F.W, (ev.clientY - b.top) / b.height * G.F.H); };
+    el.querySelector('.x').onclick = () => { if (!(G.sc && G.sc.out && G.sc.out() === false)) close(); }; el.querySelector('.wdpl').onclick = () => { if (!G.sc) list(); else home(); }; el.querySelector('.wdq').onclick = next;
     addEventListener('keydown', key); addEventListener('keyup', key); addEventListener('resize', fit); addEventListener('blur', still); G.tm = setInterval(wander, 900);
-    setH(); fit(); pill(); dots(); crowd(); regions(); if (!left().length) bush(0); write(); v.focus({preventScroll: true});
-    if (!S.hi) { S.hi = 1; write(); sheet('<h4>歡迎來到單字島 🏝️</h4><p>點哪裡就走到哪裡。每棟房子都是一種玩法，地上還有 5 個發光的字，走過去撿撿看。</p>'); }
+    enter(null);
+    if (at0) { act('p:' + at0); return; } if (!S.hi) { S.hi = 1; write(); sheet('<h4>歡迎來到單字島 🏝️</h4><p>點哪裡就走到哪裡。每棟房子都是一種玩法，地上還有 5 個發光的字，走過去撿撿看。</p>'); }
   }
+  const home = () => { if (G.sc && G.sc.out && G.sc.out() === false) return; enter(null); [G.x, G.y] = near(...doorOf(by('pier'))); setH(); cam(1); };   // 坐船回主島
   const still = () => { if (G) G.keys.clear(); };
-  function close(){ if (!G) return; clearInterval(G.tm); clearTimeout(G.rg); cancelAnimationFrame(G.raf); G.S.x = Math.round(G.x); G.S.y = Math.round(G.y); write(); removeEventListener('keydown', key); removeEventListener('keyup', key); removeEventListener('resize', fit); removeEventListener('blur', still); G.el.classList.add('hidden'); G.el.innerHTML = ''; document.body.style.overflow = ''; document.body.classList.remove('wdon'); G = null; if (typeof drawWd === 'function') drawWd(); }
+  function close(){ if (!G) return; clearInterval(G.tm); cancelAnimationFrame(G.raf); clearTimeout(G.rg); if (G.sc) { [G.S.x, G.S.y] = doorOf(by('pier')); } else { G.S.x = Math.round(G.x); G.S.y = Math.round(G.y); } write(); removeEventListener('keydown', key); removeEventListener('keyup', key); removeEventListener('resize', fit); removeEventListener('blur', still); G.el.classList.add('hidden'); G.el.innerHTML = ''; document.body.style.overflow = ''; document.body.classList.remove('wdon'); G = null; if (typeof drawWd === 'function') drawWd(); }
   const leftN = () => { const S = read(); return S.d === twToday() && S.w ? [S.got.length, S.w.length, S.pal] : [0, NW, 0]; };
 
-  return {W, H, PL, ART, lost, by, doorOf, sprite, treePic, terrain, free, near, see, route, TREES, grid, GW, GH, C, ISLP, open, close, leftN, crowd, on: () => !!G, get g(){ return G; }, goTo: (x, y, k) => goTo(x, y, k), act};
+  return {W, H, PL, ART, lost: F0.lost, by, doorOf, sprite, pic, tree, treePic, terrain, free, near, see, route, TREES, grid: F0.grid, GW: F0.GW, GH: F0.GH, C, ISLP, open, close, leftN, crowd, on: () => !!G, get g(){ return G; }, goTo: (x, y, k) => goTo(x, y, k), act,
+    kit: {field, cat, dp, inP, lineD, sh, door, flag, sign, enter, home, sheet, bub, hop, setH, cam, fit, dots, run, stop, side, hash, mix, write, SEA, HS}};   // docs/isle.js 用
 })();

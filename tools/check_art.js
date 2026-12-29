@@ -59,4 +59,13 @@ for (const c of Object.keys(vm.runInNewContext('(' + num(gs, /const BEASTS = (\{
   say(EX.every(r => L.some(q => q.a && q.id === r.id)) && L.filter(q => q.a).length === EX.length, '單字島的探險地區和 EXR 對不上'); say(!/undefined|NaN/.test(w.terrain()), '單字島的地形圖有 undefined 或 NaN');
   for (const q of L) say(q.id === 'tower' || w.ART[q.id] && !/undefined|NaN/.test(w.sprite(q.id)), `單字島的「${q.id}」沒有圖`);
   for (const q of L) say(w.free(...w.doorOf(q)), `單字島的「${q.id}」從廣場走不到`); }   // 看門口本身：route() 會自動換成最近走得到的地方，拿它檢查永遠會過（2026-12-29 反向測試才發現）
+// 8) 小島和隱藏地圖：清單和圖對得上；線索的地方走得到、不能站在起點就挖到、句子裡提到的東西真的在地圖上；四張地圖的寶物各四件；Code.gs 的地圖和地面跟這裡一樣
+{ vm.runInContext('var WORLD = window.WORLD;', ctx); vm.runInContext(read('docs', 'isle.js'), ctx); const S = ctx.window.ISLE, items = J.isle.items, id2 = {}, cats2 = J.isle.cats.map(c => c[0]);
+  for (const i of items) { say(!id2[i.id], `小島的 ${i.id} 重複了`); id2[i.id] = i; say(S.A[i.id], `小島的「${i.name}」沒有圖`); say(i.en && cats2.includes(i.c) && (i.m ? !i.s : i.s > 0), `小島的「${i.name}」少了英文、分類或價錢`); }
+  for (const k in S.A) { const g = S.pic(k); say(!/undefined|NaN/.test(g), `小島的 ${k} 圖裡有 undefined 或 NaN`); }
+  const gsMaps = [...(num(gs, /DIG_MAPS = (\[\[.*?\]\]);/) || '').matchAll(/\['(\w+)'/g)].map(m => m[1]); say(gsMaps.join() === Object.keys(S.MAPS).join(), 'Code.gs 的 DIG_MAPS 和 isle.js 的 MAPS 不一樣');
+  say(arr('ISL_G').slice().sort().join() === Object.keys(S.GR).sort().join() && Object.keys(S.GR).every(k => ctx.EXR.some(r => r.id === k)), '小島的地面和 ISL_G、EXR 不一樣'); say((num(gs, /land: \[([^\]]*)\]/) || '').split(',').length === S.LAND.length, '土地的級數兩邊不一樣');
+  for (const k in S.MAPS) { const M = S.MAPS[k], F = S.fieldOf(M.P, M.L, M.tree, M.at), d = (a, b, c, e) => Math.hypot(a - c, b - e); say(items.filter(i => i.m === k).length === 4, `隱藏地圖 ${k} 的寶物要四件`); say(M.q.length >= 6, `隱藏地圖 ${k} 的線索太少`); say(!/undefined|NaN/.test(S.terr({ col: M.col, P: M.P, R: M.R, sky: M.sky, dark: M.dark })), `隱藏地圖 ${k} 的地形有問題`);
+    for (const o of M.L) say(S.A[o[0]] && o[3] && o[4], `隱藏地圖 ${k} 的 ${o[0]} 少了圖或名字`);
+    for (const q of M.q) { const n = F.near(q[2], q[3]); say(d(n[0], n[1], q[2], q[3]) < 34, `隱藏地圖 ${k}：「${q[0]}」的地方走不到`); say(d(M.at[0], M.at[1], q[2], q[3]) > 100, `隱藏地圖 ${k}：「${q[0]}」站在起點就挖得到`); say(q[4].every(i => M.L[i] && q[0].toLowerCase().includes(M.L[i][3].split(' ').pop().replace('tree', 'tree'))), `隱藏地圖 ${k}：「${q[0]}」提到的東西對不上`); } } }
 console.log(JSON.stringify({bad, note: `造型 ${J.cats.reduce((a, c) => a + c.items.length, 0)} 件（商店 ${J.cats.reduce((a, c) => a + c.items.filter(i => i.s != null).length, 0)} 件）、寵物最高 ${need.length} 等、聖獸衣櫥 ${W.length} 件，圖都對得上`}));

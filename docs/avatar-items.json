@@ -4743,5 +4743,473 @@
     "n": "2026-12-29"
    }
   ]
+ },
+ "isle": {
+  "cats": [
+   [
+    "plant",
+    "🌳 植物"
+   ],
+   [
+    "house",
+    "🏠 房子"
+   ],
+   [
+    "path",
+    "🧱 路和水"
+   ],
+   [
+    "fun",
+    "🎠 好玩的"
+   ],
+   [
+    "gift",
+    "💎 寶物"
+   ],
+   [
+    "boss",
+    "🗿 雕像"
+   ],
+   [
+    "pet",
+    "🐾 寵物"
+   ]
+  ],
+  "items": [
+   {
+    "id": "tree",
+    "c": "plant",
+    "name": "大樹",
+    "en": "tree",
+    "s": 40
+   },
+   {
+    "id": "pine",
+    "c": "plant",
+    "name": "松樹",
+    "en": "pine tree",
+    "s": 40
+   },
+   {
+    "id": "sakura",
+    "c": "plant",
+    "name": "櫻花樹",
+    "en": "cherry tree",
+    "s": 70
+   },
+   {
+    "id": "palm",
+    "c": "plant",
+    "name": "椰子樹",
+    "en": "palm tree",
+    "s": 60
+   },
+   {
+    "id": "apple",
+    "c": "plant",
+    "name": "蘋果樹",
+    "en": "apple tree",
+    "s": 90
+   },
+   {
+    "id": "bush",
+    "c": "plant",
+    "name": "灌木叢",
+    "en": "bush",
+    "s": 20
+   },
+   {
+    "id": "flowers",
+    "c": "plant",
+    "name": "花圃",
+    "en": "flower bed",
+    "s": 30
+   },
+   {
+    "id": "sunflower",
+    "c": "plant",
+    "name": "向日葵",
+    "en": "sunflower",
+    "s": 40
+   },
+   {
+    "id": "cactus",
+    "c": "plant",
+    "name": "仙人掌",
+    "en": "cactus",
+    "s": 40
+   },
+   {
+    "id": "pumpkin",
+    "c": "plant",
+    "name": "南瓜田",
+    "en": "pumpkin patch",
+    "s": 60
+   },
+   {
+    "id": "bamboo",
+    "c": "plant",
+    "name": "竹子",
+    "en": "bamboo",
+    "s": 50
+   },
+   {
+    "id": "tent",
+    "c": "house",
+    "name": "帳篷",
+    "en": "tent",
+    "s": 150
+   },
+   {
+    "id": "cottage",
+    "c": "house",
+    "name": "小木屋",
+    "en": "cottage",
+    "s": 400
+   },
+   {
+    "id": "treehouse",
+    "c": "house",
+    "name": "樹屋",
+    "en": "tree house",
+    "s": 700
+   },
+   {
+    "id": "igloo",
+    "c": "house",
+    "name": "冰屋",
+    "en": "igloo",
+    "s": 500
+   },
+   {
+    "id": "stand",
+    "c": "house",
+    "name": "飲料攤",
+    "en": "drink stand",
+    "s": 350
+   },
+   {
+    "id": "greenhouse",
+    "c": "house",
+    "name": "溫室",
+    "en": "greenhouse",
+    "s": 600
+   },
+   {
+    "id": "windmill",
+    "c": "house",
+    "name": "風車",
+    "en": "windmill",
+    "s": 900
+   },
+   {
+    "id": "lighthouse",
+    "c": "house",
+    "name": "燈塔",
+    "en": "lighthouse",
+    "s": 800
+   },
+   {
+    "id": "clocktower",
+    "c": "house",
+    "name": "鐘樓",
+    "en": "clock tower",
+    "s": 750
+   },
+   {
+    "id": "castle",
+    "c": "house",
+    "name": "城堡",
+    "en": "castle",
+    "s": 1500
+   },
+   {
+    "id": "stone",
+    "c": "path",
+    "name": "石頭步道",
+    "en": "stepping stones",
+    "s": 10
+   },
+   {
+    "id": "brick",
+    "c": "path",
+    "name": "磚路",
+    "en": "brick path",
+    "s": 15
+   },
+   {
+    "id": "fence",
+    "c": "path",
+    "name": "柵欄",
+    "en": "fence",
+    "s": 20
+   },
+   {
+    "id": "hedge",
+    "c": "path",
+    "name": "樹籬",
+    "en": "hedge",
+    "s": 25
+   },
+   {
+    "id": "pond",
+    "c": "path",
+    "name": "池塘",
+    "en": "pond",
+    "s": 200
+   },
+   {
+    "id": "well",
+    "c": "path",
+    "name": "水井",
+    "en": "well",
+    "s": 180
+   },
+   {
+    "id": "fountain",
+    "c": "path",
+    "name": "噴水池",
+    "en": "fountain",
+    "s": 450
+   },
+   {
+    "id": "arch",
+    "c": "path",
+    "name": "花拱門",
+    "en": "archway",
+    "s": 200
+   },
+   {
+    "id": "bench",
+    "c": "fun",
+    "name": "長椅",
+    "en": "bench",
+    "s": 80
+   },
+   {
+    "id": "lamp",
+    "c": "fun",
+    "name": "路燈",
+    "en": "street lamp",
+    "s": 90
+   },
+   {
+    "id": "mailbox",
+    "c": "fun",
+    "name": "信箱",
+    "en": "mailbox",
+    "s": 60
+   },
+   {
+    "id": "flag",
+    "c": "fun",
+    "name": "旗子",
+    "en": "flag",
+    "s": 40
+   },
+   {
+    "id": "campfire",
+    "c": "fun",
+    "name": "營火",
+    "en": "campfire",
+    "s": 100
+   },
+   {
+    "id": "snowman",
+    "c": "fun",
+    "name": "雪人",
+    "en": "snowman",
+    "s": 120
+   },
+   {
+    "id": "scarecrow",
+    "c": "fun",
+    "name": "稻草人",
+    "en": "scarecrow",
+    "s": 110
+   },
+   {
+    "id": "picnic",
+    "c": "fun",
+    "name": "野餐墊",
+    "en": "picnic blanket",
+    "s": 130
+   },
+   {
+    "id": "hammock",
+    "c": "fun",
+    "name": "吊床",
+    "en": "hammock",
+    "s": 160
+   },
+   {
+    "id": "swing",
+    "c": "fun",
+    "name": "鞦韆",
+    "en": "swing",
+    "s": 220
+   },
+   {
+    "id": "slide",
+    "c": "fun",
+    "name": "溜滑梯",
+    "en": "slide",
+    "s": 260
+   },
+   {
+    "id": "bookcase",
+    "c": "fun",
+    "name": "書櫃",
+    "en": "bookcase",
+    "s": 240
+   },
+   {
+    "id": "telescope",
+    "c": "fun",
+    "name": "望遠鏡",
+    "en": "telescope",
+    "s": 360
+   },
+   {
+    "id": "piano",
+    "c": "fun",
+    "name": "鋼琴",
+    "en": "piano",
+    "s": 480
+   },
+   {
+    "id": "balloon",
+    "c": "fun",
+    "name": "熱氣球",
+    "en": "hot-air balloon",
+    "s": 1000
+   },
+   {
+    "id": "carousel",
+    "c": "fun",
+    "name": "旋轉木馬",
+    "en": "carousel",
+    "s": 1500
+   },
+   {
+    "id": "ferris",
+    "c": "fun",
+    "name": "摩天輪",
+    "en": "Ferris wheel",
+    "s": 2000
+   },
+   {
+    "id": "cannon",
+    "c": "gift",
+    "name": "大砲",
+    "en": "cannon",
+    "m": "wreck"
+   },
+   {
+    "id": "barrels",
+    "c": "gift",
+    "name": "木桶",
+    "en": "barrels",
+    "m": "wreck"
+   },
+   {
+    "id": "blackflag",
+    "c": "gift",
+    "name": "黑旗子",
+    "en": "black flag",
+    "m": "wreck"
+   },
+   {
+    "id": "ship",
+    "c": "gift",
+    "name": "沉船",
+    "en": "shipwreck",
+    "m": "wreck"
+   },
+   {
+    "id": "bell",
+    "c": "gift",
+    "name": "金鐘",
+    "en": "golden bell",
+    "m": "sky"
+   },
+   {
+    "id": "owl",
+    "c": "gift",
+    "name": "貓頭鷹石像",
+    "en": "stone owl",
+    "m": "sky"
+   },
+   {
+    "id": "moongate",
+    "c": "gift",
+    "name": "月亮門",
+    "en": "moon gate",
+    "m": "sky"
+   },
+   {
+    "id": "rainbow",
+    "c": "gift",
+    "name": "彩虹",
+    "en": "rainbow",
+    "m": "sky"
+   },
+   {
+    "id": "crystal",
+    "c": "gift",
+    "name": "大水晶",
+    "en": "crystal",
+    "m": "cave"
+   },
+   {
+    "id": "minecart",
+    "c": "gift",
+    "name": "礦車",
+    "en": "mine cart",
+    "m": "cave"
+   },
+   {
+    "id": "mushroom",
+    "c": "gift",
+    "name": "巨大蘑菇",
+    "en": "giant mushroom",
+    "m": "cave"
+   },
+   {
+    "id": "bones",
+    "c": "gift",
+    "name": "恐龍化石",
+    "en": "dinosaur bones",
+    "m": "cave"
+   },
+   {
+    "id": "cupcake",
+    "c": "gift",
+    "name": "杯子蛋糕",
+    "en": "cupcake",
+    "m": "candy"
+   },
+   {
+    "id": "lollipop",
+    "c": "gift",
+    "name": "棒棒糖樹",
+    "en": "lollipop tree",
+    "m": "candy"
+   },
+   {
+    "id": "gumball",
+    "c": "gift",
+    "name": "糖果機",
+    "en": "gumball machine",
+    "m": "candy"
+   },
+   {
+    "id": "ginger",
+    "c": "gift",
+    "name": "薑餅屋",
+    "en": "gingerbread house",
+    "m": "candy"
+   }
+  ]
  }
 }

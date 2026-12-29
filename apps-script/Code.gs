@@ -68,6 +68,7 @@ function doPost(e) {
     if (body.type === 'saw') return out_(saw_(seat, body));       // 看過的通知，換裝置才不會重跳
     if (body.type === 'case') return out_(case_(seat, body));       // 本週案件：貼線索、指認
     if (body.type === 'year') return out_(year_(seat, body));             // 年度回顧
+    if (body.type === 'isle') return out_(isle_(seat, body));       // 我的小島、隱藏地圖
     if (body.type === 'chain') return out_(chain_(seat, body));     // 單字接龍
     if (body.type === 'arena') return out_(arena_(seat, body));     // 擂台
     if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
@@ -408,6 +409,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     year: yearOn_(s) ? YEAR.y : 0,   // 年度回顧開放中
     box: 1,   // 回憶盒：網頁看到這個才去拿、才顯示
     kase: (function () { try { return caseFor_(s, fresh); } catch (e) { return null; } })(),   // 本週案件
+    isle: (function () { try { return lampFor_(s, fresh); } catch (e) { return null; } })(),   // 燈塔、隱藏地圖、我的小島
     seen: (function () { try { return sawFor_(s); } catch (e) { return undefined; } })(),   // 看過的通知：沒有這一格＝舊伺服器，null＝還沒記過
     tower: towerFor_(s, D.tower),   // 試煉之塔
     boss: bossToday_(),   // 今日懸賞；網頁看到這個才顯示首頁的 BOSS 卡片
@@ -2909,7 +2911,7 @@ function bossFight_(seat, b) {
 // 只放最近 14 天有練習的人，所以不會有人被看到「都沒來」；也不寫誰幾天沒來。
 // 打招呼只有固定的幾個圖案，不能打字，也不能選會被拿來笑人的圖案。同一個人一天一次、一天最多 HI_MAX 個人。
 // 收到幾個只有本人看得到，不要拿來排名（那會變成比人緣）。
-const FIVE = '🙌', HI = ['👋', '👏', '🔥', '⭐'], HI_MAX = 10, HI_NAME = '打招呼', PLAZA_DAYS = 14;
+const FIVE = '🙌', PALM = '🌴', HI = ['👋', '👏', '🔥', '⭐'], HI_MAX = 10, HI_NAME = '打招呼', PLAZA_DAYS = 14;
 function hiSheet_() {
   const ss = ss_();
   let sh = ss.getSheetByName(HI_NAME);
@@ -2928,7 +2930,7 @@ function plazaAll_() {
 }
 function plazaFor_(seat, D) {
   const today = fmt_(new Date(), 'yyyy-MM-dd'), ro = roster_();
-  return { ok: true, e: HI, max: HI_MAX, who: D.who, sent: D.hi.filter(function (r) { return r.from === seat && r.d === today; }).map(function (r) { return [r.to, r.e]; }),
+  return { ok: true, e: HI, max: HI_MAX, who: D.who, sent: D.hi.filter(function (r) { return r.from === seat && r.d === today && r.e !== PALM; }).map(function (r) { return [r.to, r.e]; }),
     got: D.hi.filter(function (r) { return r.to === seat && ro[r.from]; }).slice(-20).reverse().map(function (r) { return { s: r.from, n: givenName(ro[r.from]), e: r.e, d: r.d }; }) };
 }
 function plaza_(seat, fresh) { return plazaFor_(parseInt(seat, 10), fresh ? plazaAll_() : cachedSoft_('plaza1', 21600, 90, plazaAll_)); }
@@ -2939,7 +2941,7 @@ function hi_(seat, b) {
   const lock = LockService.getScriptLock();
   lock.waitLock(15000);
   try {
-    const mine = hiRows_().filter(function (r) { return r.from === seat && r.d === today && r.e !== FIVE; });   // 小隊擊掌不佔打招呼的名額
+    const mine = hiRows_().filter(function (r) { return r.from === seat && r.d === today && r.e !== FIVE && r.e !== PALM; });   // 小隊擊掌、參觀小島不佔打招呼的名額
     if (mine.some(function (r) { return r.to === to; })) return { ok: false, error: '今天跟他打過招呼了' };
     if (mine.length >= HI_MAX) return { ok: false, error: '今天已經跟 ' + HI_MAX + ' 個人打過招呼了，明天再來' };
     hiSheet_().appendRow([new Date(), seat, to, e]);
@@ -3479,6 +3481,155 @@ function saw_(seat, b) {
       CacheService.getScriptCache().put('saw|' + seat, t, 21600);
     }
     return { ok: true, seen: w };
+  } finally { lock.releaseLock(); }
+}
+
+// ===================== 隱藏地圖、我的小島（12/29） =====================
+// 老師問「可以在某些時候觸發隱藏地圖？靠集體成就，或個人可以打造的島嶼空間」，兩個都做，而且接在一起。
+// 隱藏地圖：全校一起點燈塔。一個人練習一天（10 題以上）＝一盞，放假日算兩盞；燈夠了霧就散，開到星期日。
+//   需要幾盞＝平常一天幾個人（這星期以前 10 個上課日的中位數）× 這星期上課幾天 × rate，星期一就定下來，中途不會變
+//   用 11/23–12/20 的紀錄回放：三週在星期四開、一週在星期六開。週末來的人最少，所以開到星期日，讓週末有事做
+//   上去讀三句英文線索找寶藏，挖到的是小島的擺設（商店買不到）；四個都有了改給代幣。找到幾句、挖對地方由網頁判斷，跟每日一關一樣，所以不可以拿來排名
+//   只說一共幾盞、今天幾個人，不要列誰沒點
+// 我的小島：用代幣買擺設自己擺，同學可以來參觀。價錢和有哪些東西在 docs/avatar-items.json 的 isle，加新的不用重新部署
+//   參觀的時候可以放禮物：挑一件擺設包成盒子放在他島上，他回家走過去拆開才知道是什麼，東西就變成他的。記在「小島禮物」，送的人付錢；沿用「暫停收禮物」的設定
+//   買過幾個看代幣帳（項目「小島」）；打倒過的 BOSS 送一座雕像；寵物、地面的樣子只在網頁上檢查，換了不會多拿任何東西
+const ISL_NAME = '小島', ISL_HEAD = ['座號', '姓名', '更新時間', '擺設（系統用，不要改）'], ISL = { max: 80, land: [0, 300, 800, 1500], like: 10, give: 3, box: 12, start: { tree: 2, flowers: 2, stone: 4, tent: 1 } };   // 最多擺幾個、土地第幾級多少錢、一天最多幫幾座島留椰子樹、一天最多放幾份禮物、一座島最多幾個沒拆的禮物盒、一開始送的東西（空空的島不知道怎麼開始）
+const ISL_G = ['meadow', 'sea', 'forest', 'sakura', 'snow', 'volcano', 'castle', 'galaxy'];
+const DIG_NAME = '藏寶圖', DIG_HEAD = ['星期一', '時間', '座號', '姓名', '地圖', '寶物'], DIG_FROM = '2026-12-28';
+const LMP = { rate: 0.75, days: 10, off: 2, coin: 60 }, DIG_MAPS = [['wreck', '沉船灣'], ['sky', '雲上神殿'], ['cave', '水晶洞窟'], ['candy', '糖果鎮']];
+function digRows_() {
+  const sh = ss_().getSheetByName(DIG_NAME), n = sh ? sh.getLastRow() - 1 : 0;
+  return n < 1 ? [] : sh.getRange(2, 1, n, DIG_HEAD.length).getValues().map(function (r) { return { w: dstr_(r[0]).slice(0, 10), s: parseInt(r[2], 10), m: String(r[4]), k: String(r[5]) }; });
+}
+const lampMap_ = function (w) { return DIG_MAPS[Math.max(0, Math.round((Date.parse(w) - Date.parse(DIG_FROM)) / 6048e5)) % DIG_MAPS.length]; };
+function lampCalc_(today) {
+  offLoad_();
+  const X = thfDays_(), w = mondayOf_(today), who = Object.keys(X).filter(function (s) { return !isStaff_(+s); }), num = function (d) { return who.filter(function (s) { return X[s][d]; }).length; }, L = [];
+  for (let y = shift_(w, -1), k = 0; L.length < LMP.days && k < 60 && y >= '2026-11-16'; y = shift_(y, -1), k++) if (!offDay(y)) L.push(num(y));
+  L.sort(function (a, b) { return a - b; }); const m = L.length ? (L[(L.length - 1) >> 1] + L[L.length >> 1]) / 2 : 0;
+  let nd = 0, n = 0; for (let i = 0; i < 7; i++) { const d = shift_(w, i), off = offDay(d); if (!off) nd++; if (d <= today) n += num(d) * (off ? LMP.off : 1); }
+  const got = {}; digRows_().forEach(function (r) { if (r.w === w) got[r.s] = r.k; });
+  const box = {}; ibxRows_().forEach(function (r) { if (!r.open) box[r.to] = (box[r.to] || 0) + 1; });
+  return { w: w, n: n, need: Math.max(10, Math.round(m * Math.max(1.5, nd) * LMP.rate)), today: num(today), on: who.filter(function (s) { return X[s][today]; }).map(Number), got: got, box: box };   // 整個星期都放假（寒假）用一天半算，不然是 0 盞
+}
+function lampFor_(seat, fresh) {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), D = cachedSoft_('lamp1|' + today, 21600, fresh ? 0 : 60, function () { return lampCalc_(today); }), M = lampMap_(D.w);
+  return { n: D.n, need: D.need, today: D.today, me: D.on.indexOf(seat) >= 0 ? 1 : 0, open: D.n >= D.need || isStaff_(seat) ? 1 : 0, pre: D.n < D.need && isStaff_(seat) ? 1 : 0, w: D.w, end: shift_(D.w, 6), map: M[0], name: M[1], got: D.got[seat] || '', box: D.box[seat] || 0, off: LMP.off, land: ISL.land, max: ISL.max };
+}
+const IBX_NAME = '小島禮物', IBX_HEAD = ['時間', '座號', '姓名', '給誰', '禮物', 'x', 'y', '拆開的時間', '包裝'];
+let IBX_R = null;
+function ibxRows_() {
+  if (IBX_R) return IBX_R;
+  const sh = ss_().getSheetByName(IBX_NAME), n = sh ? sh.getLastRow() - 1 : 0;
+  return IBX_R = n < 1 ? [] : sh.getRange(2, 1, n, IBX_HEAD.length).getValues().map(function (r, i) { return { row: i + 2, d: dstr_(r[0]).slice(0, 10), from: parseInt(r[1], 10), to: parseInt(r[3], 10), k: String(r[4]), x: Number(r[5]) || 0, y: Number(r[6]) || 0, open: dstr_(r[7]).slice(0, 10), w: Number(r[8]) || 0 }; });
+}
+function isleItems_() { return (avItems_().isle || { items: [] }).items; }
+function isleOwn_(seat) {   // {own: {代號: 幾個}, lv: 土地幾級}
+  const own = Object.assign({}, ISL.start); let lv = 0;
+  ledger_().forEach(function (x) { if (x.seat !== seat || x.item !== ISL_NAME) return; if (x.ref.indexOf('land:') === 0) { lv = Math.max(lv, Number(x.ref.slice(5)) || 0); return; } const a = x.ref.split('*'); own[a[0]] = (own[a[0]] || 0) + (Number(a[1]) || 1); });
+  digRows_().forEach(function (r) { if (r.s === seat && !/^coin/.test(r.k)) own[r.k] = (own[r.k] || 0) + 1; });
+  ibxRows_().forEach(function (r) { if (r.to === seat && r.open) own[r.k] = (own[r.k] || 0) + 1; });
+  bossRows_().forEach(function (r) { if (r.seat === seat && r.win && !r.md && bossOf_(r.boss)) own['boss:' + r.boss] = 1; });
+  return { own: own, lv: lv };
+}
+function isleRows_() {
+  const sh = ss_().getSheetByName(ISL_NAME), n = sh ? sh.getLastRow() - 1 : 0;
+  return n < 1 ? [] : sh.getRange(2, 1, n, ISL_HEAD.length).getValues().map(function (r, i) { let v = {}; try { v = JSON.parse(String(r[3])); } catch (e) {} return { row: i + 2, s: parseInt(r[0], 10), d: dstr_(r[2]).slice(0, 10), v: v }; });
+}
+function isle_(seat, b) {
+  const act = String(b.act || 'get'), today = fmt_(new Date(), 'yyyy-MM-dd'), ro = roster_();
+  if (act === 'list') return { ok: true, list: isleRows_().filter(function (r) { return ro[r.s] && r.s !== seat && r.s !== TEST_SEAT && (r.v.L || []).length >= 3; }).map(function (r) { return { s: r.s, n: givenName(ro[r.s]), c: classOf_(r.s), k: r.v.L.length, g: r.v.g || ISL_G[0], d: r.d }; }) };
+  if (act === 'like') return isleLike_(seat, parseInt(b.to, 10), today);
+  if (act === 'dig') return isleDig_(seat, today);
+  if (act === 'buy') return isleBuy_(seat, b);
+  if (act === 'save') return isleSave_(seat, b);
+  if (act === 'give') return isleGive_(seat, b, today);
+  if (act === 'open') return isleOpen_(seat, parseInt(b.id, 10));
+  const who = parseInt(b.who, 10) || seat, r = isleRows_().filter(function (x) { return x.s === who; })[0], v = (r && r.v) || {};
+  if (!ro[who] && who !== seat) return { ok: false, error: '找不到這位同學' };
+  const o = { s: who, n: givenName(ro[who] || ''), L: v.L || [], g: v.g || ISL_G[0], d: r ? r.d : '' }, W = isleOwn_(who); o.lv = W.lv;
+  o.box = ibxRows_().filter(function (x) { return x.to === who && !x.open; }).map(function (x) { return { id: x.row, x: x.x, y: x.y, w: x.w, n: givenName(ro[x.from] || '') }; });   // 裡面是什麼，拆開才知道
+  o.bn = {}; BOSSES.forEach(function (x) { if (W.own['boss:' + x.id]) o.bn[x.id] = x.name; });   // 雕像的名字
+  if (who === seat) o.own = W.own; else o.liked = hiRows_().some(function (x) { return x.from === seat && x.to === who && x.d === today && x.e === PALM; }) ? 1 : 0;
+  if (who !== seat) o.no = noGift_()[who] ? 1 : 0;
+  return { ok: true, isle: o };
+}
+function isleBuy_(seat, b) {
+  const id = String(b.id || ''), n = Math.max(1, Math.min(5, parseInt(b.n, 10) || 1)); let ref = '', cost = 0;
+  if (id !== 'land') { const it = isleItems_().filter(function (x) { return x.id === id; })[0]; if (!it || !it.s) return { ok: false, error: '找不到這件' }; ref = n > 1 ? id + '*' + n : id; cost = it.s * n; }
+  const res = spend_(seat, ISL_NAME, function () {
+    if (id === 'land') { const lv = isleOwn_(seat).lv + 1; if (!ISL.land[lv]) return { error: '土地已經是最大的了' }; return { cost: ISL.land[lv], ref: 'land:' + lv }; }
+    return { cost: cost, ref: ref };
+  });
+  return res.ok ? Object.assign(res, isleOwn_(seat)) : res;
+}
+function isleSave_(seat, b) {
+  if (seat === TEST_SEAT) return { ok: true };
+  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  try {
+    const own = isleOwn_(seat).own, use = {}, L = [];
+    (Array.isArray(b.L) ? b.L : []).forEach(function (x) {
+      if (!Array.isArray(x) || L.length >= ISL.max) return; const id = String(x[0]), X = Math.round(x[1]), Y = Math.round(x[2]);
+      if (!/^[\w:]{1,24}$/.test(id) || !(X >= 0 && X <= 1200 && Y >= 0 && Y <= 860)) return;
+      use[id] = (use[id] || 0) + 1; if (use[id] <= (id.indexOf('pet:') === 0 ? 1 : own[id] || 0)) L.push([id, X, Y, x[3] ? 1 : 0]);
+    });
+    const g = ISL_G.indexOf(String(b.g)) >= 0 ? String(b.g) : ISL_G[0], r = isleRows_().filter(function (x) { return x.s === seat; })[0], row = [[seat, "'" + (roster_()[seat] || ''), "'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), JSON.stringify({ g: g, L: L })]];
+    let sh = ss_().getSheetByName(ISL_NAME); if (!sh) { sh = ss_().insertSheet(ISL_NAME); sh.getRange(1, 1, 1, ISL_HEAD.length).setValues([ISL_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+    if (r) sh.getRange(r.row, 1, 1, ISL_HEAD.length).setValues(row); else append_(sh, row);
+    return { ok: true, L: L, g: g };
+  } finally { lock.releaseLock(); }
+}
+function isleLike_(seat, to, today) {   // 參觀完留一棵椰子樹。跟打招呼記在同一張表，對方登入會看到；不要拿來排名
+  if (!roster_()[to] || to === seat) return { ok: false, error: '找不到這位同學' };
+  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  try {
+    const mine = hiRows_().filter(function (r) { return r.from === seat && r.d === today && r.e === PALM; });
+    if (mine.some(function (r) { return r.to === to; })) return { ok: true, liked: 1 };
+    if (mine.length >= ISL.like) return { ok: false, error: '今天已經在 ' + ISL.like + ' 座島留過椰子樹了，明天再來' };
+    hiSheet_().appendRow([new Date(), seat, to, PALM]); CacheService.getScriptCache().remove('plaza1');
+    return { ok: true, liked: 1 };
+  } finally { lock.releaseLock(); }
+}
+function isleGive_(seat, b, today) {
+  const to = parseInt(b.to, 10), it = isleItems_().filter(function (x) { return x.id === String(b.id); })[0], x = Math.round(b.x), y = Math.round(b.y), ro = roster_();
+  if (!ro[to] || to === seat || to === TEST_SEAT) return { ok: false, error: '找不到這位同學' };
+  if (!it || !it.s) return { ok: false, error: '找不到這件' };
+  if (!(x >= 0 && x <= 1200 && y >= 0 && y <= 860)) return { ok: false, error: '這裡放不下，換個地方' };
+  if (noGift_()[to]) return { ok: false, error: '對方目前暫停收禮物' };
+  const res = spend_(seat, '小島送禮', function () {
+    IBX_R = null; const L = ibxRows_();
+    if (L.filter(function (r) { return r.from === seat && r.d === today; }).length >= ISL.give) return { error: '今天已經放了 ' + ISL.give + ' 份禮物，明天再來' };
+    if (L.filter(function (r) { return r.to === to && !r.open; }).length >= ISL.box) return { error: '他的島上已經有 ' + ISL.box + ' 個禮物盒了，等他拆開再送' };
+    return { cost: it.s, ref: to + '|' + it.id, done: function () {
+      let sh = ss_().getSheetByName(IBX_NAME); if (!sh) { sh = ss_().insertSheet(IBX_NAME); sh.getRange(1, 1, 1, IBX_HEAD.length).setValues([IBX_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+      append_(sh, [["'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), seat, "'" + (ro[seat] || ''), to, it.id, x, y, '', Math.abs(parseInt(b.w, 10) || 0) % 4]]); IBX_R = null;
+    } };
+  });
+  if (res.ok) CacheService.getScriptCache().remove('lamp1|' + today);
+  return res;
+}
+function isleOpen_(seat, id) {
+  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  try {
+    const r = ibxRows_().filter(function (x) { return x.row === id && x.to === seat; })[0]; if (!r) return { ok: false, error: '找不到這個禮物盒' };
+    if (!r.open) { ss_().getSheetByName(IBX_NAME).getRange(r.row, 8).setValue("'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss')); r.open = '1'; CacheService.getScriptCache().remove('lamp1|' + fmt_(new Date(), 'yyyy-MM-dd')); }
+    return { ok: true, k: r.k, x: r.x, y: r.y, n: givenName(roster_()[r.from] || ''), own: isleOwn_(seat).own };
+  } finally { lock.releaseLock(); }
+}
+function isleDig_(seat, today) {   // 三句線索都找到了：給這張地圖還沒有的那一件，四件都有了改給代幣
+  const M = lampMap_(mondayOf_(today)), pool = isleItems_().filter(function (x) { return x.m === M[0]; }).map(function (x) { return x.id; });
+  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  try {
+    const D = lampCalc_(today); if (D.n < D.need && !isStaff_(seat)) return { ok: false, error: '霧還沒散，這個地方還去不了' };
+    if (D.got[seat]) return { ok: true, k: D.got[seat], again: 1, isle: lampFor_(seat, true) };
+    const own = isleOwn_(seat).own, k = pool.filter(function (x) { return !own[x]; })[0] || 'coin:' + LMP.coin;
+    if (isStaff_(seat) || seat === TEST_SEAT) return { ok: true, k: pool[0] || k, test: 1 };   // 老師隨時可以上去看，不留紀錄
+    let sh = ss_().getSheetByName(DIG_NAME); if (!sh) { sh = ss_().insertSheet(DIG_NAME); sh.getRange(1, 1, 1, DIG_HEAD.length).setValues([DIG_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+    append_(sh, [["'" + D.w, "'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), seat, "'" + (roster_()[seat] || ''), M[1], k]]);
+    if (/^coin/.test(k)) ledgerAdd_(seat, DIG_NAME, -LMP.coin, D.w);
+    bump_(); CacheService.getScriptCache().remove('lamp1|' + today);
+    return { ok: true, k: k, isle: lampFor_(seat, true) };
   } finally { lock.releaseLock(); }
 }
 

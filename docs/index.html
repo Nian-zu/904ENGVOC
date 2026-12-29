@@ -1322,7 +1322,7 @@ body.tabs #loginBox{display:none}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=1859bf2a"></script>
+<script src="avatar.js?v=8b67c04d"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -4712,17 +4712,18 @@ function goCard(id){   // 切到那張卡片在的那一頁，再捲過去
   el.scrollIntoView({behavior: RM() ? 'auto' : 'smooth', block: 'center'});
 }
 // ---------- 單字島：一張可以走來走去的大地圖（docs/world.js，按了才下載）。只是另一個入口，不給代幣、不上傳，所以不用重新部署
-const WDV = '071efcc5';   // world.js 的版本，split_bank.py 會換
+const WDV = '2acda13d';   // world.js 的版本，split_bank.py 會換
+const ISV = 'e360ce10';   // isle.js 的版本（隱藏地圖、小島）
 let WDL = 0;   // 0 還沒載、1 載入中、2 好了
-function openWorld(){
-  if (window.WORLD) { WORLD.open(); return; } if (WDL === 1) return; WDL = 1; drawWd();
-  const x = document.createElement('script'); x.src = 'world.js?v=' + WDV; x.onload = () => { WDL = 2; drawWd(); WORLD.open(); }; x.onerror = () => { WDL = 0; drawWd('地圖載不下來，再按一次試試看。'); }; document.head.append(x);
+function openWorld(at){   // at：打開之後直接去哪裡，例如 'pier'
+  if (typeof at !== 'string') at = ''; if (window.WORLD) { WORLD.open(at); return; } if (WDL === 1) return; WDL = 1; drawWd();
+  const x = document.createElement('script'); x.src = 'world.js?v=' + WDV; x.onload = () => { WDL = 2; drawWd(); WORLD.open(at); }; x.onerror = () => { WDL = 0; drawWd('地圖載不下來，再按一次試試看。'); }; document.head.append(x);
 }
 function drawWd(msg){
   const el = $('wdCard'); if (!PIN_OK || !CH || CH.seat !== $('seat').value || !heroOn()) { el.classList.add('hidden'); return; }
   let S = {}; try { S = JSON.parse(localStorage.getItem('wd|' + $('seat').value) || 'null') || {}; } catch (e) {}
-  const n = S.d === twToday() ? S.got.length : 0, t = msg || (WDL === 1 ? '地圖打開中…' : !S.d ? '在地圖上走來走去，走到哪就玩到哪' : n < 5 ? `地上的字撿了 ${n} / 5` : S.pal ? '今天的字和夥伴都找到了' : '有一隻夥伴躲起來了，去找牠');
-  el.innerHTML = `<span class="wdme">${heroPic(heroMe(), {size: 104, mini: 1, still: 1})}</span><span class="wdtx"><b>🏝️ 單字島${S.d ? '' : ' <i>NEW</i>'}</b><small>${esc(t)}</small></span>`; el.classList.remove('hidden'); el.onclick = openWorld;
+  const L = CH.isle, n = S.d === twToday() ? S.got.length : 0, sea = L && (L.open && !L.got && !L.pre ? `🌫️ 霧散了！隱藏地圖「${L.name}」開到 ${md(L.end)}` : L.box ? `🎁 有人在你的小島放了 ${L.box} 個禮物盒` : ''), t = msg || (WDL === 1 ? '地圖打開中…' : sea ? sea : !S.d ? '在地圖上走來走去，走到哪就玩到哪' : n < 5 ? `地上的字撿了 ${n} / 5` : S.pal ? '今天的字和夥伴都找到了' : '有一隻夥伴躲起來了，去找牠');
+  el.innerHTML = `<span class="wdme">${heroPic(heroMe(), {size: 104, mini: 1, still: 1})}</span><span class="wdtx"><b>🏝️ 單字島${S.d ? '' : ' <i>NEW</i>'}</b><small>${esc(t)}</small></span>`; el.classList.remove('hidden'); el.onclick = () => openWorld(sea ? 'pier' : '');
 }
 
 function drawAgenda(){
@@ -4739,6 +4740,7 @@ function drawAgenda(){
   if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
   if (KS()) { const K = KS(), n = K.mine.length + K.eye.length; add('🔍', '本週案件', K.who >= 0 ? '你破案了' : K.now ? '今天指認過了，明天再來' : K.mine.length >= K.rule.need ? `${n} 條線索，可以指認` : `${n} 條線索，練習就會再拿到`, openCase, K.who >= 0 || K.now); }
   if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(sqIc(t, 32), '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
+  if (CH.isle) { const L = CH.isle; add('⛵', '隱藏地圖', L.got ? '這星期挖到寶藏了' : L.open ? `「${L.name}」開了，去挖寶` : `燈塔 ${L.n} / ${L.need} 盞${L.me ? '，你點了' : ''}`, () => openWorld('pier'), L.got || !L.open && L.me); }
   if (D && D.length) add(window.AV && AV.boss && AV.boss(D[0].id, 42) || '👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
   if (W) add(AV.towerPic ? AV.towerPic(Math.min(W.mine, W.b.top), W.b.top, 21) : '🗼', '試煉之塔', W.mine ? `這星期第 ${W.mine} 層` : '這星期還沒爬', () => goCard('twCard'));
   A.sort((a, b) => a.done - b.done || b.hot - a.hot); const k = A.filter(x => x.done).length;
