@@ -409,6 +409,7 @@ from chain_words import words as _chain
 _ch = json.load(open(os.path.join(ROOT, 'docs', 'chain.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'docs', 'chain.json')) else {}
 if _ch != _chain(): errs.append('單字接龍的字表 docs/chain.json 是舊的：先跑 python3 tools/split_bank.py')
 if "const CSV = '%s'" % _stamp(['case.js']) not in _web: errs.append('case.js 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
+if "const WDV = '%s'" % _stamp(['world.js']) not in _web: errs.append('world.js 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 if "const V3V = '%s'" % _stamp(['stage3d.js']) not in _web: errs.append('stage3d.js 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 print('BOSS %d 隻＋三人團 %d 隻，規則兩邊一致' % (len(_boss), len(_raid)) if _rules(_gs) == _rules(_web) else 'BOSS 規則不一致')
 

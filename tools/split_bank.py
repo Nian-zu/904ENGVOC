@@ -80,6 +80,8 @@ def main():
     assert n == 1, 'index.html 裡找不到 V3V（3D 舞台的版本）'
     h2, n = re.subn(r"const CSV = '\w+';", f"const CSV = '{stamp(['case.js'])}';", h2)
     assert n == 1, 'index.html 裡找不到 CSV（本週案件的版本）'
+    h2, n = re.subn(r"const WDV = '\w+';", f"const WDV = '{stamp(['world.js'])}';", h2)
+    assert n == 1, 'index.html 裡找不到 WDV（單字島的版本）'
     if h2 != h:
         open(hp, 'w', encoding='utf-8').write(h2)
         print('index.html：avatar.js、stage3d.js 的版本換成', stamp(), stamp(['stage3d.js']))

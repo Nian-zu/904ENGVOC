@@ -54,4 +54,9 @@ for (const c of Object.keys(vm.runInNewContext('(' + num(gs, /const BEASTS = (\{
   say(body.length === 12 && C.who.length === 12, '案件的嫌疑犯要 12 個'); body.forEach((b, i) => { const g = C.pic(i, b + '000', 80); say(g.length > 900 && !/undefined|NaN/.test(g), `嫌疑犯 ${C.who[i].n} 的圖有問題`); });
   for (let a = 0; a < 6; a++) for (let v = 0; v < 3; v++) { const L = (C.clue[a] || [])[v] || []; say(L.length === 3, `線索 ${a}${v} 要有 3 種說法`); L.forEach(x => { all.push(x[0]); say(/^[A-Z].*[.!]$/.test(x[0]) && /[\u4e00-\u9fff]/.test(x[1]), `線索「${x[0]}」少了中文或句點`); if (x[2]) say(x[0].toLowerCase().includes(x[2].split(/[\s(（]*[\u4e00-\u9fff…]/)[0].trim().toLowerCase().slice(0, 4)), `線索「${x[0]}」的提示「${x[2]}」不在句子裡`); }); }
   say(new Set(all).size === all.length, '有重複的線索'); C.story.forEach(x => say(x.length === 4, `案情 ${x[0]} 少了東西`)); }
+// 7) 單字島：每個地方都有圖、每兩個地方都走得到；探險的地區和 index.html 的 EXR 一樣多
+{ vm.runInContext('var AV = window.AV, EXR = ' + num(web, /const EXR = (\[[\s\S]*?\]);\n/) + ';', ctx); vm.runInContext(read('docs', 'world.js'), ctx); const w = ctx.window.WORLD, EX = ctx.EXR, L = w.PL;
+  say(EX.every(r => L.some(q => q.a && q.id === r.id)) && L.filter(q => q.a).length === EX.length, '單字島的探險地區和 EXR 對不上'); say(!/undefined|NaN/.test(w.terrain()), '單字島的地形圖有 undefined 或 NaN');
+  for (const q of L) say(q.id === 'tower' || w.ART[q.id] && !/undefined|NaN/.test(w.sprite(q.id)), `單字島的「${q.id}」沒有圖`);
+  for (const a of L) for (const b of L) if (a !== b) say(w.route(w.doorOf(a), w.doorOf(b)).length, `單字島從 ${a.id} 走不到 ${b.id}`); }
 console.log(JSON.stringify({bad, note: `造型 ${J.cats.reduce((a, c) => a + c.items.length, 0)} 件（商店 ${J.cats.reduce((a, c) => a + c.items.filter(i => i.s != null).length, 0)} 件）、寵物最高 ${need.length} 等、聖獸衣櫥 ${W.length} 件，圖都對得上`}));

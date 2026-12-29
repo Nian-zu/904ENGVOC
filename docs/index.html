@@ -907,6 +907,7 @@ body.tabs #loginBox{display:none}
 @keyframes mdbg{from{background-color:rgba(10,20,16,0)}}@keyframes mdin{from{opacity:0;transform:translateY(16px) scale(.97)}}@keyframes tbin{from{opacity:0;transform:translateY(7px)}}@keyframes cfx{0%{opacity:0;transform:translateY(6px) scale(.8)}18%{opacity:1;transform:none}70%{opacity:1}to{opacity:0;transform:translateY(-20px)}}
 }
 #meTitle .coin{position:relative}.cfx{position:absolute;left:100%;top:-2px;margin-left:6px;white-space:nowrap;font-weight:900;color:#1f8a4c;pointer-events:none}.cfx.dn{color:#c2412d}
+.wdcard{position:relative;display:block;width:100%;height:128px;border:0;border-radius:16px;overflow:hidden;padding:0;margin:0 0 14px;cursor:pointer;font:inherit;text-align:left;background:#3fa6d8 url(world.webp) center/cover;color:#fff}.wdcard:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}.wdme{position:absolute;left:14px;bottom:4px}.wdme svg{display:block}.wdtx{position:absolute;right:12px;bottom:12px;left:108px;display:grid;justify-items:start;gap:4px}.wdtx b,.wdtx small{background:rgba(12,18,28,.8);border-radius:99px;padding:3px 13px;font-size:1.12rem;line-height:1.4}.wdtx small{font-size:.94rem;border-radius:14px}.wdtx i{font-style:normal;background:#b8323f;border-radius:99px;padding:1px 8px;font-size:.78rem}
 /* 這些區塊的底色寫死成淺色，深色模式的字也是淺色，疊在一起會看不到（2026-12-22 量到對比只有 1.1）。
    所以在這些區塊裡，字一律用淺色模式的深色字。新增淺底色的區塊時要加進來。 */
 .trapnote,.carenote,.chcard,.taskban,.tbpw,.badge,.bk,.bkhead .goal.ok,.owerow,.clap,.dupick button,.drops>span,.tts button.on,#ttsBtn[aria-pressed="true"],#sndBtn[aria-pressed="true"]{--ink:#1c2321;--muted:#5f6b67;--line:#dde3df;--paper:#fbfaf6;--card:#ffffff;--ok:#1f8a4c;--bad:#c2412d;color:#1c2321}
@@ -952,6 +953,7 @@ body.tabs #loginBox{display:none}
   </div>
   <button type="button" class="yrcard hidden" id="yrCard"></button>
   <div class="chcard agcard hidden" id="agBox"></div>
+  <button type="button" class="wdcard hidden" id="wdCard"></button>
   <div class="mecard hidden" id="meCard">
     <button type="button" class="mehero hidden" id="meHero"></button>
     <button type="button" class="meav" id="meAv" aria-label="換造型"></button>
@@ -1139,6 +1141,7 @@ body.tabs #loginBox{display:none}
   </div>
 </div>
 <div class="avmodal hidden" id="yearModal" role="dialog" aria-modal="true" aria-label="年度回顧"><div class="yr" id="yrBody"></div></div>
+<div class="hidden" id="worldModal" role="dialog" aria-modal="true" aria-label="單字島"></div>
 <div class="avmodal hidden" id="caseModal" role="dialog" aria-modal="true" aria-label="本週案件">
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem">🔍</div><div><b id="csTitle" lang="en"></b><div class="hint" id="csSub"></div></div><button type="button" class="avx" id="csClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
@@ -1319,7 +1322,7 @@ body.tabs #loginBox{display:none}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=74f9dd0e"></script>
+<script src="avatar.js?v=1859bf2a"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -1750,7 +1753,7 @@ async function startSurv(){
   show();
 }
 function alertMsg(t){ const h = $('chMsg'); if (h) { h.textContent = t; } }
-function show(){ showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) { $('qWay').className = 'qway hidden'; session.veil = false; bossShow(session); } else if (session.i || session.wayOk) wayShow(session); else { const s = session; $('qWay').className = 'qway hidden'; setTimeout(() => { if (session === s && !s.bs && !s.i && !s.answered) { s.wayOk = 1; wayShow(s); } }, 0); } }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
+function show(){ if (window.WORLD) WORLD.close(); showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) { $('qWay').className = 'qway hidden'; session.veil = false; bossShow(session); } else if (session.i || session.wayOk) wayShow(session); else { const s = session; $('qWay').className = 'qway hidden'; setTimeout(() => { if (session === s && !s.bs && !s.i && !s.answered) { s.wayOk = 1; wayShow(s); } }, 0); } }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
 function showQ(){
   const s = session, st = s.items[s.i];
   s.answered = false; s.shownAt = Date.now();
@@ -2048,7 +2051,7 @@ function next(){
   if (s.surv && s.surv.lives <= 0) { s.items = s.items.slice(0, s.i + 1); finish(); return; }
   s.i++; if (s.i >= s.items.length) finish(); else show();
 }
-function finish(){
+function finish(){ $('backBtn').textContent = session.wd ? '🏝️ 回單字島' : '回到設定';
   const s = session; bxDone(s); tripEnd(s); wayEnd(s);
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
@@ -2370,7 +2373,7 @@ function drawChallenge(before){
 // 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
 const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
 const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
-function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['yrCard', 'yearModal', 'agBox', 'clsCard', 'csCard', 'rCs', 'caseModal', 'tfCard', 'rTf', 'tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
+function playHide(){ if (window.WORLD) WORLD.close(); TM = null; TMW = null; clearTimeout(tmTimer); ['yrCard', 'yearModal', 'agBox', 'wdCard', 'clsCard', 'csCard', 'rCs', 'caseModal', 'tfCard', 'rTf', 'tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
 document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
 ['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
 async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
@@ -3309,10 +3312,10 @@ function doQuit(){
   if (session && session.surv) clearInterval(session.surv.timer);
   if (session && session.bs) { bossStop(session); if (!session.log.length) { $('quiz').classList.remove('survmode'); bossClean(); } }
   if (session.i === 0 && !session.answered) { back(); return; } session.items = session.items.slice(0, session.i + (session.answered?1:0)); finish(); }
-function back(){ tripOff(); $('rTrip').classList.add('hidden'); $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); }
+function back(){ const wd = session && session.wd; if (wd) session.wd = 0; tripOff(); $('rTrip').classList.add('hidden'); $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); if (wd && window.WORLD) WORLD.open(); }   // wd：從單字島出發的，寫完回到島上
 $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
-$('againBtn').onclick = () => { if (session.explore) { const a = session.exAt; back(); startExplore(a); return; } if (session.jm) { const u = session.jm; back(); startJm(u >= 1 ? u : 0); return; } if (session.box) { back(); startBox(); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
+$('againBtn').onclick = () => { const wd = session.wd, keep = j => Promise.resolve(j).then(() => { if (wd && session) session.wd = 1; }); session.wd = 0; if (session.explore) { const a = session.exAt; back(); keep(startExplore(a)); return; } if (session.jm) { const u = session.jm; back(); startJm(u >= 1 ? u : 0); return; } if (session.box) { back(); keep(startBox()); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
 document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   if (session && session.bs && session.bs.spKey && !session.answered) { if (/^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); session.bs.spKey(e.key.toLowerCase()); } return; }
@@ -4704,10 +4707,26 @@ function goTab(t, keep){ if (t !== TAB) { const c = document.body.classList; c.r
 document.querySelectorAll('#tabBar button').forEach(b => b.onclick = () => goTab(b.dataset.tab));
 new MutationObserver(() => tabsUI()).observe($('setup'), {attributes: true, attributeFilter: ['class']});
 function goCard(id){   // 切到那張卡片在的那一頁，再捲過去
+  if (window.WORLD) WORLD.close(); if (session) session.wd = 0;
   if ($('setup').classList.contains('hidden')) back(); const el = $(id), p = el.closest('.tp'); if (p && document.body.classList.contains('tabs')) goTab(p.dataset.tab, 1);
   el.scrollIntoView({behavior: RM() ? 'auto' : 'smooth', block: 'center'});
 }
+// ---------- 單字島：一張可以走來走去的大地圖（docs/world.js，按了才下載）。只是另一個入口，不給代幣、不上傳，所以不用重新部署
+const WDV = '071efcc5';   // world.js 的版本，split_bank.py 會換
+let WDL = 0;   // 0 還沒載、1 載入中、2 好了
+function openWorld(){
+  if (window.WORLD) { WORLD.open(); return; } if (WDL === 1) return; WDL = 1; drawWd();
+  const x = document.createElement('script'); x.src = 'world.js?v=' + WDV; x.onload = () => { WDL = 2; drawWd(); WORLD.open(); }; x.onerror = () => { WDL = 0; drawWd('地圖載不下來，再按一次試試看。'); }; document.head.append(x);
+}
+function drawWd(msg){
+  const el = $('wdCard'); if (!PIN_OK || !CH || CH.seat !== $('seat').value || !heroOn()) { el.classList.add('hidden'); return; }
+  let S = {}; try { S = JSON.parse(localStorage.getItem('wd|' + $('seat').value) || 'null') || {}; } catch (e) {}
+  const n = S.d === twToday() ? S.got.length : 0, t = msg || (WDL === 1 ? '地圖打開中…' : !S.d ? '在地圖上走來走去，走到哪就玩到哪' : n < 5 ? `地上的字撿了 ${n} / 5` : S.pal ? '今天的字和夥伴都找到了' : '有一隻夥伴躲起來了，去找牠');
+  el.innerHTML = `<span class="wdme">${heroPic(heroMe(), {size: 104, mini: 1, still: 1})}</span><span class="wdtx"><b>🏝️ 單字島${S.d ? '' : ' <i>NEW</i>'}</b><small>${esc(t)}</small></span>`; el.classList.remove('hidden'); el.onclick = openWorld;
+}
+
 function drawAgenda(){
+  drawWd();
   const el = $('agBox'), s = $('seat').value; if (!PIN_OK || !CH || CH.seat !== s) { el.classList.add('hidden'); return; }
   const A = [], add = (i, t, d, go, done, hot) => A.push({i, t, d, go, done: !!done, hot: !!hot});
   const T = TF(), P = PLAY(), B = P && P.beasts && bstMine(), g = MNO() && mnToday(), O = TOG(), Q = SQD(), W = TWO(), ch = CH.quests, n = ch.filter(q => q.val >= q.need).length, D = CH.boss && CH.boss.star;
@@ -5408,6 +5427,7 @@ function heroAct(el, k, ms){ const v = el && el.querySelector('.hero'); if (!v) 
 
 // ---------- 首頁上方的橫幅
 function drawHero(){
+  drawWd();
   const el = $('meHero'); if (!heroOn()) { el.classList.add('hidden'); return; }
   AV.me = ME.a;
   const p = heroMe(), j = jobOf(ME.a), r = rankOf(j, ME.st), key = JSON.stringify([ME.a, ME.st, r, p.petLv, p.lv]);

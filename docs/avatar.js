@@ -1473,6 +1473,7 @@ free: '',
       cavern: {sky: ['#11182e', '#2f3f6a', '#6a7fb0'], art: glow(200, 210, 170, '#8fd0ff', .7) + p('M0 270 V120 L30 140 L52 96 L84 150 L108 128 L136 190 L170 206 V270Z M400 270 V108 L372 136 L346 92 L316 152 L290 130 L262 192 L232 208 V270Z', '#4a5b8c') + p('M0 270 V176 L24 190 L46 158 L78 204 L104 190 L134 232 L160 270Z M400 270 V166 L378 188 L350 156 L322 204 L298 192 L268 234 L244 270Z', '#33416a') + [[64, 236, 1, '#6fe0ff'], [110, 250, .7, '#c49aff'], [326, 240, 1.1, '#c49aff'], [286, 252, .7, '#6fe0ff'], [22, 246, .8, '#c49aff'], [382, 246, .8, '#6fe0ff']].map(([x, y, k, f]) => at(x, y, k, glow(0, -14, 40, f, .7) + p('M-14 8 L-18 -14 L-10 -26 L-2 -10 L0 8Z M-4 8 L-4 -34 L4 -46 L12 -32 L10 8Z M10 8 L16 -12 L24 -18 L26 -4 L20 8Z', f, 'stroke="#fff" stroke-opacity=".5" stroke-width="1.200"') + p('M4 -46 L12 -32 L10 8 H4Z', '#fff', 'opacity=".28"'))).join('') + p('M0 300 V254 Q100 240 200 254 T400 250 V300Z', '#3b4970'), fx: ['glow', '#9fe0ff', 0]}
     };
     // 班級園地的背景（寬度跟人數走，會左右滑）：上面 100px 是天空，柵欄後面是遠山和樹，前面是草地。cls 空的＝全部一起看的廣場
+    AV.kit = {p, c, e, r, ln, at, glow, cloud, flower, round, pine, bld, bricks, tower, lantern, rn, vol};   // 畫圖的小工具，單字島（docs/world.js）也用
     AV.yard = (cls, w, h) => {
       const per = (n, f, o) => { let q = ''; for (let i = 0, x = o == null ? n * .5 : o; x < w; x += n, i++) q += f(x, i); return q; }, L = (d, k, z, o) => ln(d, k, z, o);
       const far = cls === '916' ? ['#c99a94', '#a8736c'] : cls === '915' ? ['#9cc7b4', '#7fb394'] : ['#a3c6e4', '#86aed6'];
