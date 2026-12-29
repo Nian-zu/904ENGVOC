@@ -1425,7 +1425,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=d2945be9"></script>
+<script src="avatar.js?v=e27d41fd"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -5055,7 +5055,7 @@ function goCard(id){   // 切到那張卡片在的那一頁，再捲過去
 // ---------- 單字島：一張可以走來走去的大地圖（docs/world.js，按了才下載）。只是另一個入口，不給代幣、不上傳，所以不用重新部署
 const WDV = '89b9148b';   // world.js 的版本，split_bank.py 會換
 const ISV = 'a9e5fd12';   // isle.js 的版本（隱藏地圖、小島）
-const STV = 'eee29c40';   // story.js 的版本（故事「消失的字」）
+const STV = 'cbb1316a';   // story.js 的版本（故事「消失的字」）
 let WDL = 0;   // 0 還沒載、1 載入中、2 好了
 function openWorld(at){   // at：打開之後直接去哪裡，例如 'pier'
   if (typeof at !== 'string') at = ''; if (window.WORLD) { WORLD.open(at); return; } if (WDL === 1) return; WDL = 1; drawWd();
@@ -5083,13 +5083,13 @@ function stFin(s){   // 交卷、打完 BOSS：把結果留給故事
   try { localStorage.setItem('story|' + $('seat').value + '|r', JSON.stringify({k: m.k, n: s.bs ? 0 : n, ok: s.right, win})); } catch (e) {} STB = null;
 }
 const stGet = () => { let S = null; try { S = JSON.parse(localStorage.getItem('story|' + $('seat').value) || 'null'); } catch (e) {} const V = CH && CH.seat === $('seat').value && CH.story; let i = S && S.i || 0, c = S && S.c || 0, d = S && S.d || ''; if (V && (V.c > c || V.c === c && !i)) { c = V.c; d = V.d; try { i = Math.max(V.c === c ? i : 0, JSON.parse(V.p || '{}').i || 0); } catch (e) {} } return {c, i, d}; };
-const STCH = ['港口鎮', '螢火森林', '齒輪城', '鏡湖', '空白城堡'];
-function stLine(){ const s = stGet(); return s.c >= 5 ? '五章都走完了，可以重讀' : s.c && !s.i && s.d === twToday() ? `下一章「${STCH[s.c]}」明天開` : `第 ${s.c + 1} 章 ${STCH[s.c]}${s.i ? '・走到一半' : ''}`; }
+const STCH = ['港口鎮', '螢火森林', '齒輪城', '鏡湖', '空白城堡', '山丘學校', '風沙之地', '海底劇場'];   // 前五章是第一部
+function stLine(){ const s = stGet(); return s.c >= STCH.length ? '兩部都走完了，可以重讀' : s.c && !s.i && s.d === twToday() ? `下一章「${STCH[s.c]}」明天開` : `第 ${s.c + 1} 章 ${STCH[s.c]}${s.i ? '・走到一半' : ''}`; }
 const openStory = () => openWorld('story');
 function drawStory(){
   const el = $('stCard'); if (!PIN_OK || !heroOn() || !AV.boss || !AV.scene || !AV.items || !AV.items.isle) { el.classList.add('hidden'); return; }
-  const s = stGet(), k = Math.min(4, s.c), wait = s.c && s.c < 5 && !s.i && s.d === twToday(), who = ['snip', 'blink', 'muddle', 'mirra', 'blank'][s.c >= 5 ? 4 : k];
-  el.innerHTML = `<button type="button" class="stcd">${AV.scene(['sea', 'forest', 'castle', 'mirrorlake', 'gate'][k])}<span class="hr">${heroPic(heroMe(), {size: 112, mini: 1, still: 1})}</span><span class="bs">${AV.boss(who, 96, s.c >= 5 ? {ok: 1} : {})}</span><span class="tx"><b>📖 消失的字${s.c || s.i ? '' : ' <i>NEW</i>'}</b><small>${s.c || s.i ? esc(stLine()) : '一個晚上，世界上的字全部不見了。走進故事裡，把它們找回來。'}</small><span class="pg" role="img" aria-label="走完 ${s.c} / 5 章">${[0, 1, 2, 3, 4].map(i => `<i class="${i < s.c ? 'on' : i === s.c && !wait ? 'now' : ''}"></i>`).join('')}</span></span></button>`;
+  const s = stGet(), N = STCH.length, k = Math.min(N - 1, s.c), end = s.c >= N, p2 = s.c >= 5, wait = s.c && !end && !s.i && s.d === twToday(), who = ['snip', 'blink', 'muddle', 'mirra', 'blank', 'echobat', 'golem', 'siren'][k], P = p2 ? [5, 6, 7] : [0, 1, 2, 3, 4];
+  el.innerHTML = `<button type="button" class="stcd">${AV.scene(['sea', 'forest', 'castle', 'mirrorlake', 'gate', 'meadow', 'dusk', 'shellstage'][k])}<span class="hr">${heroPic(heroMe(), {size: 112, mini: 1, still: 1})}</span><span class="bs">${AV.boss(who, 96, end ? {ok: 1} : {})}</span><span class="tx"><b>${ico('📖', 26)} ${p2 ? '沒有聲音的早晨' : '消失的字'}${s.c || s.i ? p2 && !end ? ' <i>第二部</i>' : '' : ' <i>NEW</i>'}</b><small>${s.c || s.i ? esc(stLine()) : '一個晚上，世界上的字全部不見了。走進故事裡，把它們找回來。'}</small><span class="pg" role="img" aria-label="走完 ${P.filter(i => i < s.c).length} / ${P.length} 章">${P.map(i => `<i class="${i < s.c ? 'on' : i === s.c && !wait ? 'now' : ''}"></i>`).join('')}</span></span></button>`;
   el.classList.remove('hidden'); el.querySelector('button').onclick = openStory;
 }
 
@@ -5167,7 +5167,7 @@ function drawAgenda(){
   if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
   if (KS()) { const K = KS(), n = K.mine.length + K.eye.length; add('🔍', '本週案件', K.who >= 0 ? '你破案了' : K.now ? '今天指認過了，明天再來' : K.mine.length >= K.rule.need ? `${n} 條線索，可以指認` : `${n} 條線索，練習就會再拿到`, openCase, K.who >= 0 || K.now); }
   if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(sqIc(t, 32), '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
-  if (heroOn() && AV.items && AV.items.isle) { const z = stGet(), w = z.c && !z.i && z.d === twToday(); add(AV.petPic ? AV.petPic('inkdrop', 5, 0, 'none', 38) : '📖', '故事', stLine(), openStory, w || z.c >= 5); }
+  if (heroOn() && AV.items && AV.items.isle) { const z = stGet(), w = z.c && !z.i && z.d === twToday(); add(AV.petPic ? AV.petPic('inkdrop', 5, 0, 'none', 38) : '📖', '故事', stLine(), openStory, w || z.c >= STCH.length); }
   if (CH.isle) { const L = CH.isle; add('⛵', '隱藏地圖', L.got ? '這星期挖到寶藏了' : L.open ? `「${L.name}」開了，去挖寶` : `燈塔 ${L.n} / ${L.need} 盞${L.me ? '，你點了' : ''}`, () => openWorld('pier'), L.got || !L.open && L.me); }
   if (D && D.length) add(window.AV && AV.boss && AV.boss(D[0].id, 42) || '👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
   if (W) add(AV.towerPic ? AV.towerPic(Math.min(W.mine, W.b.top), W.b.top, 21) : '🗼', '試煉之塔', W.mine ? `這星期第 ${W.mine} 層` : '這星期還沒爬', () => goCard('twCard'));

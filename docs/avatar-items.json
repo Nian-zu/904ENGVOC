@@ -1916,6 +1916,12 @@
      "name": "最後一頁",
      "b": "story",
      "how": "走完故事第 5 章「空白城堡」"
+    },
+    {
+     "id": "whisperjar",
+     "name": "會說話的罐子",
+     "b": "story",
+     "how": "走完故事第 6 章「山丘學校」"
     }
    ]
   },
@@ -2373,6 +2379,12 @@
      "name": "小國王",
      "b": "blank",
      "how": "BOSS 戰打倒「無字王」掉落"
+    },
+    {
+     "id": "camel",
+     "name": "小駱駝 Biscuit",
+     "b": "story",
+     "how": "走完故事第 7 章「風沙之地」"
     }
    ]
   },
@@ -2931,6 +2943,12 @@
      "name": "鏡湖",
      "b": "story",
      "how": "走完故事第 4 章「鏡湖」"
+    },
+    {
+     "id": "shellstage",
+     "name": "海底劇場",
+     "b": "story",
+     "how": "走完故事第 8 章「海底劇場」"
     }
    ]
   },
@@ -3720,6 +3738,19 @@
       "story1",
       "story5",
       "story6"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "voicefinder",
+     "name": "敢開口的人",
+     "en": "Brave Voice",
+     "r": 2,
+     "t": "ttl:voicefinder",
+     "need": [
+      "story5",
+      "story8",
+      "hi10"
      ],
      "how": "集滿 3 個徽章"
     }

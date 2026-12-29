@@ -1125,6 +1125,7 @@ const BADGE_DEFS = [
   { id: 'hard3s', icon: '💫', name: '無瑕', desc: '用三顆星打倒上面那六隻的其中一隻' },
   { id: 'story1', icon: '📖', name: '翻開故事', desc: '走完故事《消失的字》第一章' },
   { id: 'story5', icon: '🖋️', name: '把字找回來', desc: '走完故事《消失的字》全部五章' },
+  { id: 'story8', icon: '🐚', name: '把聲音帶回來', desc: '走完故事第二部《沒有聲音的早晨》' },
   { id: 'story6', icon: '🎭', name: '故事裡的對手', desc: '剪刀蟹、眨眼貓頭鷹、亂序指揮家、鏡子魔女、墨漬糊糊、無字王全部打倒' },
   { id: 'mod1', icon: '💔', name: '自己加難度', desc: '拿到第一枚挑戰獎章（打倒過的 BOSS，加條件再打贏一次）' },
   { id: 'mod15', icon: '⛓️', name: '條件獵人', desc: '拿到 15 枚挑戰獎章' },
@@ -1189,7 +1190,7 @@ const BADGE_SERIES = [
   ['題型大師', '🧩', [['word300', 'word1000'], ['verb200', 'verb600'], ['prep200', 'prep600'], ['cloze85', 'cloze200', 'cloze500'], ['sense100', 'sense300'], ['phrase100', 'phrase300'], ['cap80', 'cap200'], ['allkind']]],
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
   ['探索', '🗺️', [['cover50', 'cover100', 'cover183'], ['land500', 'land2000', 'land5000'], ['mem20', 'mem200']]],
-  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5'], ['story6'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
+  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5', 'story8'], ['story6'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
   ['角色', '🦸', [['hex30', 'hex50'], ['peak75'], ['pledge1', 'pledge5'], ['turn1', 'turn5']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
@@ -1483,7 +1484,7 @@ function badges_() {
     const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     const H6 = ['siren', 'blade', 'twins', 'sphinx', 'meteor', 'chronos'], has = function (o, L) { return L.filter(function (k) { return o[k]; }).length; };   // 寫死六隻，以後再加也不會收回
-    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
+    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5'], [8, 'story8']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
      [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.cs, [[1, 'case1'], [5, 'case5']]], [np.ct, [[15, 'clue15']]], [np.mem, [[20, 'mem20'], [200, 'mem200']]], [np.aw, [[10, 'dojo10']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
@@ -3517,7 +3518,8 @@ function saw_(seat, b) {
 //   · 獎勵寫在「BOSS戰」分頁（BOSS 欄是 story:第幾章），代幣和寶物都走原本的路，也不佔一天 3 隻的名額
 const STORY_NAME = '故事', STORY_CH = [
   { n: '港口鎮', coin: 30, item: 'acc:captainhat' }, { n: '螢火森林', coin: 30, item: 'hold:fireflylamp' }, { n: '齒輪城', coin: 40, item: 'hold:baton' },
-  { n: '鏡湖', coin: 40, item: 'scene:mirrorlake' }, { n: '空白城堡', coin: 80, item: 'hold:lastpage' }];
+  { n: '鏡湖', coin: 40, item: 'scene:mirrorlake' }, { n: '空白城堡', coin: 80, item: 'hold:lastpage' },
+  { n: '山丘學校', coin: 40, item: 'hold:whisperjar' }, { n: '風沙之地', coin: 40, item: 'pet:camel' }, { n: '海底劇場', coin: 80, item: 'scene:shellstage' }];   // 6–8 是第二部「沒有聲音的早晨」
 function storyRow_(seat) {
   const sh = ss_().getSheetByName(STORY_NAME), n = sh ? sh.getLastRow() - 1 : 0; if (n < 1) return { row: 0, c: 0, d: '', p: '' };
   const V = sh.getRange(2, 1, n, 5).getValues();
@@ -3544,7 +3546,8 @@ function story_(seat, b) {
       if (!had.some(function (r) { return r.boss === 'story:' + done; })) {
         coin = S.coin; item = had.some(function (r) { return r.drop === S.item; }) ? '' : S.item;
         bossSheet_().appendRow([new Date(), seat, 'story:' + done, 'win', '', '', '', item, coin, '', '故事・第 ' + done + ' 章 ' + S.n]);
-        if (done === STORY_CH.length) try { newsAdd_(seat, 'boss', 'story*end', '走完了故事《消失的字》，把世界上的字全部找回來了！📖', ''); } catch (e) {}
+        if (done === 5) try { newsAdd_(seat, 'boss', 'story*end', '走完了故事《消失的字》，把世界上的字全部找回來了！📖', ''); } catch (e) {}
+        if (done === 8) try { newsAdd_(seat, 'boss', 'story*end2', '走完了故事第二部《沒有聲音的早晨》，把大家的聲音帶回來了！🐚', ''); } catch (e) {}
         bump_();
       }
     }
