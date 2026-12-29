@@ -48,6 +48,13 @@ def parse(path):
             blanks.append(opts)
             return '{%d}' % k
         txt = BLANK.sub(rep, raw)
+        # 空格前面的 a／an 會把答案說出來（an [eraser] 其他三個都是子音開頭），跟單字題一樣寫成 a(n)
+        for i, o in enumerate(blanks, 1):
+            m = re.search(r'\b(an?) \{%d\}' % i, txt)
+            if m and any((x[0].lower() in 'aeiou') != (o[0][0].lower() in 'aeiou') for x in o[1:]):
+                txt = txt[:m.start(1)] + 'a(n)' + txt[m.end(1):]
+            m = re.search(r'(?:^|[.!?]["”]? )\{%d\}' % i, txt)
+            if m: blanks[i - 1] = [x[:1].upper() + x[1:] for x in o]   # 空格在句首
         out.append({'n': n, 'title': title, 'text': txt, 'opts': blanks, 'why': why, 'gloss': gloss, 'zh': ' '.join(zh)})
     return unit, out, errs
 

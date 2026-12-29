@@ -229,7 +229,7 @@ for unit in sorted(units, key=_ukey):
         marks = re.findall(r'\{(\d)\}', p['text'])
         if marks != [str(k) for k in range(1, len(bl) + 1)]: E(f'{tag} 空格編號不連續')
         if '[[' in p['text'] or ']]' in p['text']: E(f'{tag} 有沒處理到的 [[ ]]')
-        full = p['text']
+        full = p['text'].replace('a(n)', 'a')
         for k, b in enumerate(bl, 1):
             ans = b['o'][b['c']] if 0 <= b['c'] < len(b['o']) else ''
             full = full.replace('{%d}' % k, ans)

@@ -1685,8 +1685,10 @@ const TTS = {
   }
 };
 if (TTS.ok) { try { TTS.auto = localStorage.getItem('tts') === '1'; } catch (e) {} speechSynthesis.onvoiceschanged = () => TTS.pick(); }
+// 題目寫 a(n) 是怕洩漏答案；答案出來之後就要寫對：an eraser、a towel
+const anFix = t => String(t).replace(/\b([Aa])\(n\)((?:\s|<[^>]*>|["“'(\d) ])*)([A-Za-z]+)/g, (m, a, gap, w) => a + (/^([aeio]|u(?!ni(?![mn])|s[aei]|su|til|ten)|hour|honest|honou?r)/i.test(w) && !/^(one|once|euro)/i.test(w) ? 'n' : '') + gap + w);
 const sayWord = q => String(q.w || '').split(' (')[0].replace(/\(=.*?\)/g, '').trim();
-const saySent = q => isBk(q) && (q.j === 'e' || q.j === 'c') ? '' : q.k === 'tb' && q.nb ? String(q.o[q.c]).replace(/\n/g, ' ') : String((q.a || '') + (q.m != null ? q.m : q.o[q.c]) + (q.b || '')).replace(/\n/g, ' ');
+const saySent = q => isBk(q) && (q.j === 'e' || q.j === 'c') ? '' : q.k === 'tb' && q.nb ? String(q.o[q.c]).replace(/\n/g, ' ') : anFix((q.a || '') + (q.m != null ? q.m : q.o[q.c]) + (q.b || '')).replace(/\n/g, ' ');
 const sayBtn = (t, label) => t ? `<button type="button" data-say="${esc(t)}">🔊 ${label}</button>` : '';
 function ttsBar(q){
   if (!TTS.ok) return '';
@@ -1928,14 +1930,14 @@ const jtInfo = q => `${esc(q.w)} ${esc(q.p)} ${esc(q.zh)}` + (q.nt ? `（${esc(q
 // 克漏字：整篇文章顯示，目前這一格標黃色，前面作答過的格子顯示學生選的字
 function clozeHtml(st, reveal){
   const P = clozeOf(st), s = session;
-  return esc(P.text).replace(/\{(\d)\}/g, (m, k) => {
+  return anFix(esc(P.text).replace(/\{(\d)\}/g, (m, k) => {
     const b = +k - 1, B = P.blanks[b];
     if (b === st.b && !reveal) return `<span class="cb cur">(${k}) ＿＿</span>`;
     if (s.asked && !s.asked.has(st.u + '-' + st.p + '-' + b)) return `<span class="cb given">${esc(B.o[B.c])}</span>`;
     const done = s.done && s.done[st.u + '-' + st.p + '-' + b];
     if (b === st.b || done != null) { const pick = b === st.b ? reveal.pick : done; return `<span class="cb ${pick === B.c ? 'ok' : 'bad'}${b === st.b && reveal ? ' now' : ''}">(${k}) ${esc(B.o[B.c])}</span>`; }
     return `<span class="cb">(${k}) ＿＿</span>`;
-  });
+  }));
 }
 function showCloze(st){
   const s = session, P = clozeOf(st), B = P.blanks[st.b];
@@ -2114,7 +2116,7 @@ function lnIdx(){   // 每個字、每個文法規則有哪些題可以拿來當
 }
 const lnQ = st => typeof st === 'object' ? clozeOf(st).blanks[st.b] : DATA.bank[st];
 const lnTaught = i => { const q = DATA.bank[i]; return isBk(q) || q.d <= todayIdx(); };
-const lnFill = q => q.m != null ? esc(q.a) + `<u class="hl">${esc(q.m)}</u>` + esc(q.b) : `${esc(q.a || '')}<b class="lna">${esc(q.o[q.c])}</b>${esc(q.b || '')}`;
+const lnFill = q => q.m != null ? esc(q.a) + `<u class="hl">${esc(q.m)}</u>` + esc(q.b) : anFix(`${esc(q.a || '')}<b class="lna">${esc(q.o[q.c])}</b>${esc(q.b || '')}`);
 function lnSent(st){   // 克漏字只拿出那一格所在的句子
   const P = clozeOf(st), k = '{' + (st.b + 1) + '}', at = P.text.indexOf(k), L = P.text.slice(0, at), R = P.text.slice(at + k.length);
   const a = L.slice(Math.max(...['. ', '! ', '? ', '\n', '." ', '!" ', '?" '].map(x => { const i = L.lastIndexOf(x); return i < 0 ? 0 : i + x.length; }))), m = R.match(/^[\s\S]*?[.!?](?=["”']?(\s|$))["”']?/), b = m ? m[0] : R;
@@ -2162,7 +2164,7 @@ function lnAsk(st, pick){
 function lnVs(st, pick, full){
   const q = lnQ(st), zh = q.k === 'sense' || q.k === 'phrase' || (q.k === 'jt' && q.j === 'e'), cell = (i, c, t) => `<div class="${c}"><small>${t}</small><b${zh ? '' : ' lang="en"'}>${i < 0 ? '⏱ 沒有選' : br(q.o[i])}</b>${lnGl(q, i) ? `<span>${esc(lnGl(q, i))}</span>` : ''}</div>`;
   if (full && q.k === 'jt' && !jtSent(q)) { const L = (lnIdx().word.get(lnLow(q.w)) || []).map(i => DATA.bank[i]).filter(x => lnFits(x.z, q.zh)).sort((a, b) => (a.a + a.b).length - (b.a + b.b).length); if (L[0]) full = L[Math.floor(Math.random() * Math.min(3, L.length))]; }
-  const u = lnUse(q, pick, st), ex = full && full.o ? full : null, se = ex ? lnFill(ex) : full ? typeof st === 'object' ? (([a, b]) => esc(a) + `<b class="lna">${esc(q.o[q.c])}</b>` + esc(b))(lnSent(st)) : q.k === 'jt' && !jtSent(q) ? '' : q.nb ? br(q.a) : lnFill(q) : '';
+  const u = lnUse(q, pick, st), ex = full && full.o ? full : null, se = ex ? lnFill(ex) : full ? typeof st === 'object' ? (([a, b]) => anFix(esc(a) + `<b class="lna">${esc(q.o[q.c])}</b>` + esc(b)))(lnSent(st)) : q.k === 'jt' && !jtSent(q) ? '' : q.nb ? br(q.a) : lnFill(q) : '';
   return (se ? `<div class="lnse" lang="en">${typeof st === 'object' ? se : lnMark(se, lnClue(q))}</div>` + ((ex || q).z && typeof st !== 'object' ? `<div class="lnsz">${lnZh((ex || q).z, ex ? q.zh : lnGl(q, q.c))}</div>` : '') : '') +
     `<div class="lnvs">${cell(pick, 'no', '你選的')}<i aria-hidden="true">→</i>${cell(q.c, 'yes', '正確答案')}</div>` +
     (u ? `<div class="lnuse"><small>${q.k === 'verb' ? `什麼時候用 <b lang="en">${esc(u.w)}</b>？` : q.k === 'sense' || q.k === 'phrase' ? `「${esc(u.w)}」是在這種句子：` : `<b lang="en">${esc(u.w)}</b> 是這樣用的：`}</small><span lang="en">${lnFill(u.q)}</span>${u.q.z ? `<em>${esc(u.q.z)}</em>` : ''}</div>` : '');
