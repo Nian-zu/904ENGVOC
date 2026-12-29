@@ -177,6 +177,7 @@ input[type=text]{flex:1;min-width:200px}
 .chip.streak{background:#fff3d6;color:#8a5a00;border:1px solid var(--chalk)}
 #sndBtn{font:inherit;font-size:1rem;line-height:1;padding:4px 8px;border-radius:999px;border:1px solid var(--line);background:var(--paper);cursor:pointer}
 #sndBtn[aria-pressed="true"]{background:#fff3d6;border-color:var(--chalk)}
+#v3Btn{font:inherit;font-size:.82rem;font-weight:800;line-height:1;min-height:32px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--muted);text-decoration:line-through;cursor:pointer}#v3Btn[aria-pressed="true"]{background:#e6dcfb;border-color:#7a5ac8;color:#34206e;text-decoration:none}#quiz:not(.bossmode) #v3Btn{display:none}@media (max-width:480px){#quiz.bossmode .qav{display:none}}
 .spark{position:fixed;z-index:98;pointer-events:none;font-size:15px}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:99;overflow:hidden}
 .confetti i{position:absolute;top:-4vh;width:9px;height:14px;border-radius:2px;opacity:.95}
@@ -673,6 +674,9 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 .s3cb{position:absolute;right:10px;bottom:8px;display:grid;justify-items:end;line-height:1;color:#fff;pointer-events:none;text-shadow:0 2px 4px rgba(0,0,0,.6);animation:s3pop .3s cubic-bezier(.2,1.8,.4,1)}.s3cb b{font:900 italic 2rem/.95 var(--font-body)}.s3cb i{font:800 italic .66rem/1.1 var(--font-body);letter-spacing:.08em}.s3cb em{font:900 italic .82rem/1.2 var(--font-body);color:#ffe27a}.s3cb.k2 b{font-size:2.6rem;color:#ffd23f}.s3cb.k3 b{font-size:3.1rem;color:#ff9d3c;text-shadow:0 0 12px #ff5a1a,0 2px 4px rgba(0,0,0,.6)}.s3cb.off{transition:.35s;opacity:0;translate:0 26px;rotate:14deg}@keyframes s3pop{0%{scale:1.9}100%{scale:1}}
 .s3c{transition:filter .6s}.s3c.lose{filter:grayscale(.85) brightness(.6)}
 @media (max-width:420px){.arena.d3 #ar3d{height:216px}}
+@media (max-width:480px) and (max-height:780px){.arena.d3 #ar3d{height:164px}#quiz.q3d .qhead .row:first-child{display:none}.arena.d3 .inf{padding:5px 12px 6px}.arena.d3 .say span{font-size:.84rem}}
+@media (max-width:480px) and (max-height:600px){.arena.d3 #ar3d{height:138px}}
+.v3tip{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);background:rgba(10,14,34,.82);color:#fff;font-size:.86rem;font-weight:700;padding:6px 14px;border-radius:99px;white-space:nowrap;z-index:2;pointer-events:none;animation:v3tip 6s forwards}@keyframes v3tip{0%,85%{opacity:1}100%{opacity:0;visibility:hidden}}
 /* ===== 高難度 BOSS ===== */
 .mech .hds.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;width:100%}.gts button{display:grid;gap:1px;justify-items:center;padding:5px 2px;border-radius:9px;border:2px solid transparent;background:var(--c);color:#1c2321;font:inherit;font-size:.74rem;line-height:1.25;min-width:0;cursor:pointer}.gts button b{font-size:.78rem;white-space:nowrap}.gts button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px rgba(0,0,0,.35)}.gts button:disabled{opacity:.42;cursor:default}
@@ -1098,7 +1102,7 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
   <div>
     <div class="qhead">
       <div class="row"><span class="chip" id="qDay"></span><span class="chip k" id="qKind"></span><span class="chip streak hidden" id="qStreak"></span><span class="chip quizchip hidden" id="qQuiz">📝 每日小考（寫完全部題目才算，可以重考）</span></div>
-      <div class="row"><span class="qav" id="qAv"></span><span class="hint" id="qProg"></span><button id="ttsBtn" type="button" aria-pressed="false" title="作答後自動朗讀單字和句子">🗣️ 自動朗讀</button><button id="sndBtn" type="button" aria-pressed="false" title="音效開關" aria-label="音效開關">🔇</button></div>
+      <div class="row"><span class="qav" id="qAv"></span><span class="hint" id="qProg"></span><button id="ttsBtn" type="button" aria-pressed="false" title="作答後自動朗讀單字和句子">🗣️ 自動朗讀</button><button id="sndBtn" type="button" aria-pressed="false" title="音效開關" aria-label="音效開關">🔇</button><button id="v3Btn" class="hidden" type="button" aria-pressed="true" title="換成平面">3D</button></div>
     </div>
     <div class="bar"><span id="qBar"></span></div>
     <div id="bossBar" class="arena hidden"></div>
@@ -3662,7 +3666,7 @@ async function openBoss(id){
   if (!ME) return;
   tmAt = '';
   bossAt = typeof id === 'string' ? id : '';
-  $('bossModal').classList.remove('hidden');
+  $('bossModal').classList.remove('hidden'); v3Pre();
   const seat = $('seat').value, old = BOSS && BOSS.seat === seat && BOSS.day === twToday();
   if (old) drawBoss(); else { $('bsHead').textContent = '載入中…'; $('bsList').innerHTML = ''; }   // 剛看過的先畫出來，新的到了再更新
   try { await loadJt(); } catch (e) {}
@@ -3852,7 +3856,7 @@ function bossShow(s){
   const sec = R.rule === 'haste' ? Math.max(R.min, R.sec - R.step * Q.run) : R.rule === 'heads' ? R.secs[S.heads.filter(x => x > 0).length - 1] : R.rule === 'clock' ? Q.t : fog || R.rule === 'bet' ? R.think || 15 : R.rule === 'tower' ? twSec(G) : R.rule === 'duel' ? R.mv[G.cur.x].sec : R.sec || 0;
   if (R.rule !== 'clock') $('bossBar').style.setProperty('--ice', 0);
   G.t0 = G.tv = Date.now(); G.limit = sec * 1000;
-  drawArena(s);
+  drawArena(s); if (v3Live()) G.t0 = G.tv = Date.now();   // 第一次搭 3D 舞台要一點時間，不能算在這一題裡
   if (sec) { G.timer = setInterval(() => session && session.bs === G ? bossTick() : clearInterval(G.timer), 100); bossTick(); }   // 只算自己這一場的，換一場就停
   // 上一題的詳解把畫面往下推了：回到牠身上。蛀書怪同一篇文章裡不動，不然會找不到讀到哪
   const y = $('quiz').getBoundingClientRect().top;
@@ -3970,12 +3974,20 @@ function bossNext(s){
   if (s.bs.S.over || (s.bs.tm && s.bs.tm.t.st === 'won') || !bossDeal(s)) { finish(); return; }   // 三人團：打到一半隊友先打倒了，就不用再打
   s.i++; show();
 }
-// ===== 3D 立體書舞台（12/28 試玩版）=====
-// 網址加 ?3d=1 打開、?3d=0 關掉，記在這台裝置。平常不會載入。只換畫面，規則和計分完全不碰；載不到或手機不支援就照樣用 2D。
+// ===== 3D 立體書舞台（12/29 起預設打開）=====
+// 只換畫面，規則和計分完全不碰。右上角的「3D」按鈕可以換回平面，記在這台裝置（v3：'1' 自己選 3D、'0' 平面、沒有＝預設 3D）。
+// 自動換回平面的情況：不支援 WebGL、跑太慢（stage3d.js 的 pace）、上次跑到一半整頁當掉、手機設定「減少動態」或「節省數據」。
 // 舞台本身在 docs/stage3d.js（原始檔 tools/stage3d/stage3d.src.js，改完跑 tools/stage3d/build.sh）。
-try { const m = /[?&]3d=([01])/.exec(location.search); if (m) localStorage.setItem('v3', m[1]); } catch (e) {}
-const V3ON = () => { try { return localStorage.getItem('v3') === '1'; } catch (e) { return false; } };
-const V3V = '05840b68';
+const V3L = {}, v3Get = k => { if (k in V3L) return V3L[k]; try { return localStorage.getItem(k); } catch (e) { return null; } };
+const v3Set = (k, v) => { V3L[k] = v; try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
+{ const m = /[?&]3d=([01])/.exec(location.search); if (m) v3Set('v3', m[1]); }
+let V3SAY = '';   // 為什麼被換回平面，下一題的時候講一次
+if (v3Get('v3run')) { v3Set('v3run', null); v3Set('v3', '0'); V3SAY = '上次 3D 跑到一半停掉了，先換成平面。想再試一次就按上面的「3D」'; }   // 正常離開會把 v3run 拿掉，還在就是當掉了
+const V3ON = () => { const m = v3Get('v3'); return m ? m === '1' : !RM() && !(navigator.connection && navigator.connection.saveData); };
+const v3Run = on => { if (on !== !!v3Get('v3run')) v3Set('v3run', on ? '1' : null); };
+addEventListener('pagehide', () => v3Run(false)); document.addEventListener('visibilitychange', () => v3Run(!document.hidden && v3Live()));
+const v3Pre = () => { if (V3ON() && !V3) v3Load(() => {}); };   // 打開 BOSS 戰、試煉之塔的時候先下載，第一題就是 3D
+const V3V = 'd9641031';
 let V3 = 0;   // 0 還沒載、1 載入中、2 可以用、-1 這台不能用
 function v3Load(then){
   if (V3) return; V3 = 1; const x = document.createElement('script'); x.src = 'stage3d.js?v=' + V3V; x.onload = () => { V3 = window.S3 ? 2 : -1; then(); }; x.onerror = () => { V3 = 0; }; document.head.appendChild(x);
@@ -3993,17 +4005,26 @@ function v3Snd(k, p){
   else if (k === 'ko') { V3S.slide(0, .7, 300, 1500, .08); [784, 1047, 1319].forEach((f, i) => SND.tone(f, .1 + i * .09, .3, 'square', .045)); } else if (k === 'lose') [392, 330, 262].forEach((f, i) => SND.tone(f, i * .16, .3, 'triangle', .09));
 }
 const v3Live = () => V3 === 2 && !!$('ar3d');   // 3D 舞台正在用：答完先不要捲畫面，等招式演完
-function v3Off(){ const el = $('bossBar'); el.classList.remove('d3'); const b = $('ar3d'); if (b) b.remove(); }
-function v3Draw(s, o){
-  const G = s.bs, b = G.b; if (!V3ON() || V3 < 0 || G.bt || b.rule === 'page' || !window.AV) return;
-  if (V3 < 2) { v3Load(() => { if (session === s && s.bs) drawArena(s); }); return; }
-  const el = $('bossBar'); let x = $('ar3d'); if (!x) { x = document.createElement('div'); x.id = 'ar3d'; el.prepend(x); } el.classList.add('d3');
+function v3Off(){ const el = $('bossBar'); el.classList.remove('d3'); $('quiz').classList.remove('q3d'); const b = $('ar3d'); if (b) b.remove(); v3Run(false); }
+const v3Can = G => !!G && V3 >= 0 && !G.bt && G.b.rule !== 'page' && !!window.AV;   // 這一場有沒有 3D 可以選
+function v3Btn(G){ const b = $('v3Btn'), on = V3ON(); b.classList.toggle('hidden', !v3Can(G)); b.setAttribute('aria-pressed', on); b.title = on ? '換成平面' : '換成 3D'; }
+$('v3Btn').onclick = () => {
+  const s = session; if (!s || !s.bs) return; const on = !V3ON(); v3Set('v3', on ? '1' : '0'); V3SAY = '';
+  if (!on) { if ($('ar3d')) { try { S3.stop(); } catch (e) {} v3Off(); } } else v3Load(() => { if (session === s && s.bs) drawArena(s, 1); });
+  s.bs.art = ''; drawArena(s, 1);
+};
+function v3Draw(s, o, now){   // now：自己按了切換，馬上換；不然只在新的一題開始時換，才不會手要按下去的時候選項跳走
+  const G = s.bs, b = G.b, had = $('ar3d'), fresh = now || !s.answered; v3Btn(G);
+  if (!v3Can(G)) return; if (!V3ON()) { if (had && fresh) { try { S3.stop(); } catch (e) {} v3Off(); } if (V3SAY && fresh) { const el = $('bossBar').querySelector('.say'); if (el) el.innerHTML = `<small>${V3SAY}</small>`; V3SAY = ''; } return; }
+  if (V3 < 2) { const t = Date.now(); v3Load(() => { if (session === s && s.bs && !s.answered && s.i === 0 && Date.now() - t < 700) drawArena(s); }); return; }
+  if (!had && !fresh) return;
+  const el = $('bossBar'); let x = had; if (!x) { x = document.createElement('div'); x.id = 'ar3d'; el.prepend(x); v3Run(true); if (!v3Get('v3') && !v3Get('v3tip')) { v3Set('v3tip', '1'); x.insertAdjacentHTML('beforeend', '<div class="v3tip">3D 戰鬥！想換回平面，按右上角的「3D」</div>'); } } el.classList.add('d3'); $('quiz').classList.add('q3d');
   const id = G.tw ? twGuard(G.S.over ? Math.max(0, G.S.lv - (G.S.over === 'win')) : G.S.lv) : b.id, me = heroOn() ? heroMe() : null, sz = b.rule === 'combo' ? .72 + Math.max(0, G.S.hp) / G.S.max * .28 : 1;
-  try { S3.mount(x, {run: G.v3 = G.v3 || Date.now(), id: b.id, tower: !!G.tw, lv: G.S.lv, tint: (BSX[b.id] || {c: []}).c[1], boss: AV.boss(id, 300, o), bossKey: id + JSON.stringify(o) + (b.rule === 'race' ? JSON.stringify(ME && ME.a) : ''), hero: me ? heroPic(me, {mini: 1, size: 300}) : '', heroKey: me ? JSON.stringify([me.a, me.petLv]) : '', size: sz, prog: b.rule === 'doom' ? G.S.part / b.goal : 0, rage: o.m === 1 && b.rule !== 'greed', snd: v3Snd, over: G.S.over || '', lost: () => { V3 = -1; v3Off(); }}); }
+  try { S3.mount(x, {run: G.v3 = G.v3 || Date.now(), id: b.id, tower: !!G.tw, lv: G.S.lv, tint: (BSX[b.id] || {c: []}).c[1], boss: AV.boss(id, 300, o), bossKey: id + JSON.stringify(o) + (b.rule === 'race' ? JSON.stringify(ME && ME.a) : ''), hero: me ? heroPic(me, {mini: 1, size: 300}) : '', heroKey: me ? JSON.stringify([me.a, me.petLv]) : '', size: sz, prog: b.rule === 'doom' ? G.S.part / b.goal : 0, rage: o.m === 1 && b.rule !== 'greed', snd: v3Snd, slow: () => { if (v3Get('v3') === '1') return; v3Set('v3', '0'); V3SAY = '這台裝置跑 3D 有點吃力，先換成平面。想用的話按上面的「3D」'; }, over: G.S.over || '', lost: () => { V3 = -1; v3Off(); }}); }
   catch (e) { V3 = -1; try { S3.stop(); } catch (er) {} v3Off(); }
 }
 // ---------- 戰鬥畫面上方：牠、血條、這一隻自己的機制
-function drawArena(s){
+function drawArena(s, now){
   if (s.bs.bt) return drawDuel(s);
   const G = s.bs, {b, S} = G, el = $('bossBar'), TR = G.tm && G.tm.R, pc = TR ? TR.left / TR.max * 100 : Math.max(0, S.hp) / Math.max(S.max, S.hp) * 100;
   const o = {m: S.over === 'win' ? 2 : S.over === 'lose' ? 0 : (b.rule === 'greed' ? S.life < b.life : G.tw ? (S.lv + 1) % 5 === 0 : pc <= 35) ? 1 : 0, lv: S.lv, gd: G.tw ? S.lv : 0, cut: TR ? TMJ.map(j => TR.part && !TR.part[j]) : S.heads.map(x => x <= 0), ph: S.k}, key = JSON.stringify(o);
@@ -4016,7 +4037,7 @@ function drawArena(s){
   el.querySelector('.hp i').style.width = (b.rule === 'greed' ? S.lv / b.hp * 100 : b.rule === 'swarm' ? Math.min(100, S.hp / b.cap * 100) : G.tw ? (1 - S.part / (S.m.cut ? 2 : b.per)) * 100 : pc) + '%';
   if (G.say) { el.querySelector('.say').innerHTML = sayHTML(G.say); G.say = null; }
   $('arMech').innerHTML = bossMech(G, b.ph ? b.ph[S.k] : b, b.ph ? S.sub : S);
-  drawSk(s); v3Draw(s, o);
+  drawSk(s); v3Draw(s, o, now);
   $('arMech').querySelectorAll('[data-gx]').forEach(x => x.onclick = () => {   // 犀牛：答題之前都可以改；答完再按就是選下一題的
     G.aim = +x.dataset.gx; if (!s.answered) G.cur.x = G.aim;
     $('arMech').querySelectorAll('[data-gx]').forEach(y => y.setAttribute('aria-pressed', y === x));
@@ -4867,7 +4888,7 @@ function drawTower(){
     `<div class="hint">${nx ? `這星期爬到第 ${nx[0]} 層 +${nx[1]} 🪙` : '這星期的代幣都拿到了'}${gf ? `・第一次到第 ${gf[0]} 層送「${esc(itemOf(gf[1]).name)}」` : ''}。樓層每星期一重新算，規則也會換。${T.top.length ? `<br>這星期爬最高：${T.top.map((x, i) => `${['🥇', '🥈', '🥉', '', ''][i]}${esc(x.given)} ${x.f}`).join('　')}` : ''}</div><div class="hint tmmsg" id="twMsg" role="status"></div>`;
   el.classList.remove('hidden'); $('twGo').onclick = startTower;
 }
-async function startTower(){
+async function startTower(){ v3Pre();
   const T = TWO(); if (!T) return; const say = t => { if ($('twMsg')) $('twMsg').textContent = t; };
   say('塔門打開中…'); try { await loadJt(); } catch (e) {}
   if (!JT) { say('⚠️ 寂天題庫載入失敗，請重新整理頁面'); return; }
@@ -4980,7 +5001,7 @@ function tmMsg(m){ const inM = !$('bossModal').classList.contains('hidden'), e =
 function openTeam(at){
   if (!TM) return;
   tmAt = at || 'team'; bossAt = ''; tmIdle = 0;
-  $('bossModal').classList.remove('hidden'); drawTeamPage(); $('bsList').parentNode.scrollTop = 0; tmPoll();
+  $('bossModal').classList.remove('hidden'); v3Pre(); drawTeamPage(); $('bsList').parentNode.scrollTop = 0; tmPoll();
 }
 
 // ---------- 小零件

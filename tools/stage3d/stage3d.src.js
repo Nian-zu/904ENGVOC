@@ -134,11 +134,18 @@ function climb(n){   // 爬到第 n 層
 // ---------- 對外
 function fit(){ if (!box || !W) return; const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return; R.setSize(w, h, false); W.cam.aspect = w / h; W.cam.updateProjectionMatrix(); if (W.kind === 'tower') towerAt(W.fl); else W.pos = W.camAt(w / h); }
 function wipe(){ if (W) W.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.material) { if (o.material.map && !o.parent?.parent?.userData?.flip) o.material.map.dispose(); o.material.dispose(); } }); tweens.length = 0; W = null; shake = kick = stopT = slowT = veil = 0; slow = 1; cine = null; if (box) box.querySelectorAll('.s3n,.s3w,.s3v,.s3l,.s3cb').forEach(x => x.remove()); if (R) R.domElement.classList.remove('lose'); }
+// 跑得動嗎：量「有畫面的時候」平均一張幾毫秒。太慢先降解析度，還是太慢就叫網頁換回 2D（手機省電模式一秒 30 張是正常的，33 毫秒不算慢）
+let warm = 0, fpL = 0, fpN = 0, fpT = 0, low = 0, slowCb = null;
+function pace(now){
+  const gap = now - fpL; fpL = now; if (gap > 1000 || now < warm) { fpN = fpT = 0; return; }
+  fpN++; fpT += gap; if (fpN < 60 && fpT < 5000) return; const a = fpT / fpN; fpN = fpT = 0;
+  if (a > 45 && !low && a < 120) { low = 1; warm = now + 600; R.setPixelRatio(1); fit(); } else if (a > 60 && slowCb) { const f = slowCb; slowCb = null; f(Math.round(a)); }
+}
 export function mount(el, o){
-  snd = o.snd || snd;
+  snd = o.snd || snd; if (o.slow && !low) slowCb = o.slow;
   if (!R) { R = new WebGLRenderer({antialias: devicePixelRatio < 2, powerPreference: 'low-power'}); R.setPixelRatio(Math.min(devicePixelRatio, 1.75)); R.domElement.className = 's3c'; R.domElement.setAttribute('aria-hidden', 'true'); R.domElement.addEventListener('webglcontextlost', () => { stop(); if (o.lost) o.lost(); }); }
   if (box !== el) { box = el; el.prepend(R.domElement); if (ro) ro.disconnect(); ro = new ResizeObserver(fit); ro.observe(el); if (io) io.disconnect(); io = new IntersectionObserver(e => { vis = e[e.length - 1].isIntersecting; }); io.observe(el); }
-  const id = o.tower ? 'tower' : o.id; if (!W || W.who !== id || W.run !== o.run) { wipe(); W = o.tower ? tower() : arena(o.id, o.tint); W.run = o.run; fit(); if (!o.tower) W.cam.position.copy(W.pos).add(new Vector3(RM ? 0 : -5, 2, 2)); }
+  const id = o.tower ? 'tower' : o.id; if (!W || W.who !== id || W.run !== o.run) { wipe(); W = o.tower ? tower() : arena(o.id, o.tint); W.run = o.run; fit(); if (!o.tower) W.cam.position.copy(W.pos).add(new Vector3(RM ? 0 : -5, 2, 2)); R.compile(W, W.cam); warm = performance.now() + 1500; }
   sync(o); if (!raf) { last = 0; raf = requestAnimationFrame(loop); }
 }
 // ===== 特效 =====
@@ -286,10 +293,11 @@ export function fx(k, text, o){
 }
 function roar(){ const b = W.boss, u = b.userData; if (u.gone) return; snd('roar', 2); label('RAGE!', up(W.hh.b, u.h * .8), 'no'); u.flash('#ff3b30', .8); shake = .55; [0, 120, 240].forEach(t => wait(t, () => ring(up(W.hh.b, u.h * .5), '#ff5a3c', 2.4 + t / 200, 420))); act(520, t => { const j = 1 + .2 * Math.sin(t * Math.PI); u.flip.scale.set(j, j, 1); u.flip.rotation.z = Math.sin(t * 40) * .05 * (1 - t); }, () => { u.flip.scale.set(1, 1, 1); u.flip.rotation.z = 0; }); }
 export function stop(){ cancelAnimationFrame(raf); raf = 0; wipe(); if (R) R.domElement.remove(); if (io) io.disconnect(); if (ro) ro.disconnect(); io = ro = box = null; }
-export const stat = () => W && {kind: W.kind, id: W.who, lv: W.lv, rage: !!W.rage, gone: !!W.boss.userData.gone, tw: tweens.length, fx: W.fxg.children.length, veil, slow, over: W.over || '', hp: W.hero.position.toArray().map(v => +v.toFixed(2)), bp: W.boss.position.toArray().map(v => +v.toFixed(2)), calls: R.info.render.calls, tris: R.info.render.triangles, frames: T, hero: W.hero.visible, boss: W.boss.visible, size: [R.domElement.width, R.domElement.height]};
+export const stat = () => W && {low, kind: W.kind, id: W.who, lv: W.lv, rage: !!W.rage, gone: !!W.boss.userData.gone, tw: tweens.length, fx: W.fxg.children.length, veil, slow, over: W.over || '', hp: W.hero.position.toArray().map(v => +v.toFixed(2)), bp: W.boss.position.toArray().map(v => +v.toFixed(2)), calls: R.info.render.calls, tris: R.info.render.triangles, frames: T, hero: W.hero.visible, boss: W.boss.visible, size: [R.domElement.width, R.domElement.height]};
 
 function loop(now){
-  raf = requestAnimationFrame(loop); if (!W || !box || document.hidden || !vis) { last = now; return; }
+  raf = requestAnimationFrame(loop); if (!W || !box || document.hidden || !vis) { last = fpL = now; fpN = fpT = 0; return; }
+  pace(now);
   const busy = tweens.length || shake > .01 || kick > .01 || cine || stopT > 0 || Math.abs(W.veil.material.opacity - veil) > .01, dt = last ? Math.min(.05, (now - last) / 1000) : .016; if (!busy && now - last < 30) return;   // 沒動作的時候一秒 30 張就好，省電
   last = now; T++;
   let g = dt * slow; if (stopT > 0) { stopT -= dt * 1000; g = dt * .04; } if (slowT > 0) { slowT -= dt * 1000; if (slowT <= 0) slow = 1; }
