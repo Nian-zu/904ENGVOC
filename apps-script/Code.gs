@@ -67,6 +67,7 @@ function doPost(e) {
     if (body.type === 'thief') return out_(thief_(seat, body));     // 守夜：看狀態、從黑市贖回寶物
     if (body.type === 'saw') return out_(saw_(seat, body));       // 看過的通知，換裝置才不會重跳
     if (body.type === 'case') return out_(case_(seat, body));       // 本週案件：貼線索、指認
+    if (body.type === 'year') return out_(year_(seat));             // 年度回顧
     if (body.type === 'chain') return out_(chain_(seat, body));     // 單字接龍
     if (body.type === 'arena') return out_(arena_(seat, body));     // 擂台
     if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
@@ -404,6 +405,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     squad: (function () { try { return sqFor_(s, fresh); } catch (e) { return null; } })(),   // 小隊聯賽；壞了也不能拖累今日挑戰
     tog: (function () { try { return togFor_(s); } catch (e) { return null; } })(),   // 單字接龍、擂台
     thief: (function () { try { return thiefFor_(s, fresh); } catch (e) { return null; } })(),   // 守夜和夜賊
+    year: yearOn_(s) ? YEAR.y : 0,   // 年度回顧開放中
     box: 1,   // 回憶盒：網頁看到這個才去拿、才顯示
     kase: (function () { try { return caseFor_(s, fresh); } catch (e) { return null; } })(),   // 本週案件
     seen: (function () { try { return sawFor_(s); } catch (e) { return undefined; } })(),   // 看過的通知：沒有這一格＝舊伺服器，null＝還沒記過
@@ -3244,6 +3246,58 @@ function thief_(seat, b) {
   });
   if (r.ok && hit.s !== seat) try { newsAdd_(seat, 'thief', 'buy|' + id, '幫' + givenName(roster_()[hit.s] || '同學') + '從黑市贖回了「' + hit.nm + '」', '', false); } catch (e) {}
   return Object.assign(r, { item: hit ? hit.nm : '', thief: thiefFor_(seat, false) });
+}
+
+// ===================== 年度回顧（12/29） =====================
+// 跨年那幾天，每個人看自己這一年（11/14 開始）做了多少。只給本人看、只說做到的事：
+//   · 名次只有在前 30% 才說；沒打過 BOSS、沒收過禮物就不提那一頁。**不要做全班的比較表**
+//   · 整張明細只掃一次，結果存在「年度回顧」分頁（一人一列）。過了 12/31 會再算最後一次，之後就不變。要重算：把那個分頁刪掉
+//   · 老師帳號現在就可以預覽（沒有資料的話給一份範例）
+const YEAR = { y: 2026, a: '2026-12-31', b: '2027-01-10', min: 50 }, YEAR_NAME = '年度回顧';
+function yearOn_(seat) { const t = fmt_(new Date(), 'yyyy-MM-dd'); return t <= YEAR.b && (t >= YEAR.a || isStaff_(seat)); }
+function yearCalc_() {
+  const end = YEAR.y + '-12-31', o = {}, ro = roster_(), TK = tickets_(), ok = function (s) { return s && s !== TEST_SEAT && ro[s]; };
+  const T = function (s) { return o[s] = o[s] || { n: 0, r: 0, t: 0, pf: 0, D: {}, H: {}, W: Object.create(null), K: {}, b: {}, tw: 0, gs: 0, gr: 0, F: {}, team: 0 }; };
+  readRows_().forEach(function (r) {
+    if (r.d > end || !ok(r.seat)) return; const t = T(r.seat);
+    t.n += r.answered; t.r += r.right; t.t++; t.D[r.d] = (t.D[r.d] || 0) + r.answered; t.H[r.h] = (t.H[r.h] || 0) + r.answered; if (r.answered >= 10 && r.raw === r.answered) t.pf++;
+  });
+  detailValues_().forEach(function (r) {
+    const s = parseInt(r[1], 10), w = String(r[5]).trim(); if (!o[s] || dstr_(r[0]).slice(0, 10) > end) return;
+    const k = String(r[6]); o[s].K[k] = (o[s].K[k] || 0) + 1; if (!w || k === '會考文法') return;
+    const x = o[s].W[w] = o[s].W[w] || [0, 0, 0]; x[0]++; x[2] = Number(r[7]) === 1 ? 1 : 0; if (!x[2]) x[1]++;   // 遇到幾次、錯幾次、最後一次對不對
+  });
+  const real = {}; BOSSES.forEach(function (b) { real[b.id] = b.name; });
+  try { bossRows_().forEach(function (r) { if (!o[r.seat] || r.day > end) return; const t = o[r.seat]; if (r.boss === 'tower') t.tw = Math.max(t.tw, r.star); else if (r.win && real[r.boss]) t.b[r.boss] = (t.b[r.boss] || 0) + 1; }); } catch (e) {}
+  try { teamRows_().forEach(function (t) { if (t.st === TEAM_WON) teamSeats_(t).forEach(function (s) { if (o[s]) o[s].team++; }); }); } catch (e) {}
+  try { giftRows_().forEach(function (g) { if (g.rejected) return; if (o[g.from]) o[g.from].gs++; if (o[g.to] && g.opened) { o[g.to].gr++; o[g.to].F[g.from] = (o[g.to].F[g.from] || 0) + 1; } }); } catch (e) {}
+  const L = Object.keys(o).filter(function (s) { return o[s].n >= YEAR.min && !isStaff_(+s); }).sort(function (a, b) { return o[b].n - o[a].n; }), out = {};
+  const top = function (m) { return Object.keys(m).sort(function (a, b) { return m[b] - m[a]; })[0]; };
+  Object.keys(o).forEach(function (s) {
+    const t = o[s]; if (t.n < YEAR.min) return; const ds = Object.keys(t.D).sort(), bd = top(t.D), W = Object.keys(t.W), f = top(t.F), i = L.indexOf(s);
+    out[s] = { n: t.n, r: t.r, t: t.t, pf: t.pf, d: ds.length, from: ds[0], best: [bd, t.D[bd]], hr: +top(t.H), run: streakOf_(t.D, end, TK[s]).best, w: W.length,
+      hard: W.filter(function (w) { return t.W[w][1] >= 2 && t.W[w][2]; }).sort(function (a, b) { return t.W[b][1] - t.W[a][1]; }).slice(0, 3).map(function (w) { return [w, t.W[w][1]]; }),
+      met: W.sort(function (a, b) { return t.W[b][0] - t.W[a][0]; }).slice(0, 1).map(function (w) { return [w, t.W[w][0]]; })[0] || null,
+      kind: top(t.K) || '', bw: Object.keys(t.b).length, bn: Object.keys(t.b).reduce(function (a, k) { return a + t.b[k]; }, 0), bb: real[top(t.b)] || '', tw: t.tw, team: t.team, gs: t.gs, gr: t.gr, gf: f && ro[f] ? givenName(ro[f]) : '',
+      pct: i >= 0 && (i + 1) / L.length <= .3 ? Math.max(1, Math.ceil((i + 1) / L.length * 100)) : 0 };
+  });
+  return out;
+}
+function year_(seat) {
+  if (!yearOn_(seat)) return { ok: false, error: '年度回顧還沒開放' };
+  const P = PropertiesService.getScriptProperties(), today = fmt_(new Date(), 'yyyy-MM-dd'), end = YEAR.y + '-12-31', ss = ss_();
+  const read = function () { const sh = ss.getSheetByName(YEAR_NAME), n = sh ? sh.getLastRow() - 1 : 0, m = {}; if (n > 0) sh.getRange(2, 1, n, 3).getValues().forEach(function (r) { try { m[parseInt(r[0], 10)] = JSON.parse(String(r[2])); } catch (e) {} }); return n > 0 ? m : null; };
+  let at = P.getProperty('YEAR_AT') || '', M = read();
+  if (!M || (at <= end && at < today)) {   // 還沒算過，或是上次算的時候這一年還沒過完
+    const X = yearCalc_(), rows = Object.keys(X).map(function (s) { return [+s, "'" + (roster_()[s] || ''), JSON.stringify(X[s])]; }), lock = LockService.getScriptLock();
+    if (rows.length && lock.tryLock(5000)) try {
+      let sh = ss.getSheetByName(YEAR_NAME); if (!sh) sh = ss.insertSheet(YEAR_NAME); else sh.clearContents();
+      if (rows.length + 1 > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), rows.length); sh.getRange(1, 1, 1, 3).setValues([['座號', '姓名', '年度回顧（系統用，請勿修改）']]).setFontWeight('bold'); sh.getRange(2, 1, rows.length, 3).setValues(rows); P.setProperty('YEAR_AT', today);
+    } finally { lock.releaseLock(); }
+    M = X;
+  }
+  const demo = { n: 2345, r: 2010, t: 96, pf: 14, d: 38, from: '2026-11-14', best: ['2026-12-05', 220], hr: 20, run: 12, w: 412, hard: [['because', 6], ['quite', 4], ['borrow', 3]], met: ['important', 17], kind: '單字', bw: 5, bn: 9, bb: '史萊姆王', tw: 12, team: 2, gs: 4, gr: 6, gf: '同學', pct: 12, demo: 1 };
+  return { ok: true, y: YEAR.y, me: M[seat] || (isStaff_(seat) ? demo : null) };
 }
 
 // ===================== 本週案件（12/29） =====================

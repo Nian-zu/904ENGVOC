@@ -709,6 +709,14 @@ body.tabs #loginBox{display:none}
 .aggrid button{font:inherit;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;padding:8px 10px;min-height:62px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 9px;align-items:center;line-height:1.35}.aggrid i{font-style:normal;font-size:1.6rem;line-height:1}.aggrid b{display:block;font-size:.98rem}.aggrid small{color:var(--muted);display:block;font-size:.8rem}
 @media (max-width:640px){.aggrid{grid-template-columns:1fr 1fr}.aggrid button{padding:7px 8px;gap:0 7px}.aggrid i{font-size:1.35rem}.aggrid b{font-size:.92rem}.aggrid small{font-size:.76rem}}
 .aggrid .hot{border:2px solid #d8402f}.aggrid .done{opacity:.72;border-style:dashed}.aggrid .done b::after{content:' ✓';color:var(--ok)}
+/* ===== 年度回顧 ===== */
+.yrcard{font:inherit;color:#fff;cursor:pointer;text-align:left;width:100%;border:0;border-radius:16px;padding:13px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:linear-gradient(105deg,#1b2350,#6a2f78 60%,#c2446a)}.yrcard i{font-style:normal;font-size:2rem;line-height:1}.yrcard span b{display:block;font-size:1.1rem}.yrcard small{color:#f3dff0}
+.yr{width:min(100%,410px);height:min(94vh,720px);height:min(94dvh,720px);position:relative;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;color:#fff;background:#10162f}
+.yrbar{position:absolute;z-index:2;top:10px;left:14px;right:58px;display:flex;gap:4px}.yrbar i{flex:1;height:4px;border-radius:9px;background:rgba(255,255,255,.3)}.yrbar .on{background:#fff}.yrx{position:absolute;z-index:3;top:4px;right:6px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:1.3rem;cursor:pointer}
+.yrp{flex:1;min-height:0;overflow-y:auto;display:grid;align-content:center;justify-items:center;text-align:center;gap:6px;padding:40px 22px 14px;background:linear-gradient(165deg,var(--a),var(--b));outline:0;font-size:1.12rem;line-height:1.7}.yrp>*{animation:yrin .5s both}.yrp>:nth-child(2){animation-delay:.12s}.yrp>:nth-child(3){animation-delay:.24s}.yrp>:nth-child(4){animation-delay:.36s}.yrp>:nth-child(n+5){animation-delay:.48s}@keyframes yrin{from{opacity:0;transform:translateY(16px)}}@media (prefers-reduced-motion:reduce){.yrp>*{animation:none}}
+.yrp p{margin:0}.yrp h2{margin:4px 0;font-size:1.5rem;line-height:1.45}.yrp p b{font-size:1.25em}.yry{font-size:3.6rem;font-weight:900;letter-spacing:.12em;line-height:1}.yri{font-size:4.2rem;line-height:1.2}.yrbig{font-size:1.4rem;font-weight:800}.yrbig b{font-size:4rem;line-height:1.15;font-variant-numeric:tabular-nums}.yrs{opacity:.88;font-size:.98rem}
+.yrw{display:grid;gap:7px;margin-top:6px;width:min(100%,290px)}.yrw div{display:flex;justify-content:space-between;gap:10px;background:rgba(255,255,255,.16);border-radius:12px;padding:7px 14px}.yrimg{display:grid;place-items:center;min-height:200px;width:100%}.yrimg img,.yrimg svg{max-width:100%;max-height:min(66vh,540px);width:auto;height:auto;border-radius:14px;display:block}
+.yrnav{flex:none;display:flex;gap:10px;padding:10px 14px 14px;background:rgba(0,0,0,.35)}.yrnav button,.yrsave{flex:1;font:inherit;font-weight:700;min-height:48px;border-radius:14px;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;cursor:pointer;text-align:center;text-decoration:none;display:grid;place-items:center}.yrnav button:disabled{opacity:.35;cursor:default}.yrnav .go,.yrsave{background:#fff;color:#2a1d4a;border-color:#fff}
 /* ===== 守夜和夜賊 ===== */
 .tfcard{border-color:#3f4f8f}.tfbar{position:relative;height:30px;border-radius:99px;background:#d9dcec;overflow:hidden;margin:6px 0}.tfbar i{position:absolute;inset:0 auto 0 0;background:#8fa0e6;border-radius:99px;transition:width .5s}.tfbar.ok i{background:#7fce9b}.tfbar b{position:absolute;inset:0;display:grid;place-items:center;color:#1c2321;font-size:.95rem}
 .tfwarn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:#2b3154;color:#fff;border-radius:14px;padding:9px 14px;margin:8px 0;line-height:1.55}.tfwarn small{color:#dfe3ff}
@@ -902,6 +910,7 @@ body.tabs #loginBox{display:none}
     <div class="tb-act"><input type="text" id="tbPw" class="hidden" maxlength="20" autocomplete="off" placeholder="輸入今日小考密碼" aria-label="今日小考密碼">
     <button class="primary" id="tbGo" type="button">開始今日任務</button></div>
   </div>
+  <button type="button" class="yrcard hidden" id="yrCard"></button>
   <div class="chcard agcard hidden" id="agBox"></div>
   <div class="mecard hidden" id="meCard">
     <button type="button" class="mehero hidden" id="meHero"></button>
@@ -1082,6 +1091,7 @@ body.tabs #loginBox{display:none}
     <div class="gfbody" id="cnBody"></div>
   </div>
 </div>
+<div class="avmodal hidden" id="yearModal" role="dialog" aria-modal="true" aria-label="年度回顧"><div class="yr" id="yrBody"></div></div>
 <div class="avmodal hidden" id="caseModal" role="dialog" aria-modal="true" aria-label="本週案件">
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem">🔍</div><div><b id="csTitle" lang="en"></b><div class="hint" id="csSub"></div></div><button type="button" class="avx" id="csClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
@@ -2271,7 +2281,7 @@ function drawChallenge(before){
   $('survBtn').onclick = startSurv;
   if ($('restBuy')) $('restBuy').onclick = () => restDo('buy');
   if ($('restSave')) $('restSave').onclick = () => restDo('save');
-  sawIn(); drawThief(before); drawSquad(before); drawTog(before); drawCase(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); bxDraw(); drawAgenda(); $('meAsk').classList.toggle('hidden', !j.play);
+  sawIn(); drawThief(before); drawSquad(before); drawTog(before); drawCase(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); bxDraw(); drawYear(); drawAgenda(); $('meAsk').classList.toggle('hidden', !j.play);
   if (before) {   // 剛交卷：新完成的挑戰給個慶祝
     const fresh = j.quests.filter((q, i) => q.val >= q.need && !(before.quests[i] && before.quests[i].val >= before.quests[i].need));
     if (fresh.length && !$('result').classList.contains('hidden')) {
@@ -2285,7 +2295,7 @@ function drawChallenge(before){
 // 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
 const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
 const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
-function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['agBox', 'clsCard', 'csCard', 'rCs', 'caseModal', 'tfCard', 'rTf', 'tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
+function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['yrCard', 'yearModal', 'agBox', 'clsCard', 'csCard', 'rCs', 'caseModal', 'tfCard', 'rTf', 'tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
 document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
 ['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
 async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
@@ -3298,7 +3308,7 @@ function trThumb(t, size){ const c = Object.assign({}, AV.norm(ME && ME.a)); c[t
 // ===================== 看過了：換裝置也不會重跳 =====================
 // 哪些寶箱、哪些介紹已經跳過。以前只記在瀏覽器，學校電腦重開機就還原，學生每次登入都從頭再跳一遍。
 // 現在伺服器也記一份（CH.seen）。伺服器還沒有這個功能、又是一台全新的裝置時，以前的一律當作看過，不要跳。
-const SAWK = ['beastV2', 'bossV2', 'teamV1', 'hardV1', 'shopV2', 'heroV1', 'miniV1', 'togV1', 'thiefV1', 'caseV1'];
+const SAWK = ['beastV2', 'bossV2', 'teamV1', 'hardV1', 'shopV2', 'heroV1', 'miniV1', 'togV1', 'thiefV1', 'caseV1', 'yearV1'];
 let SAWOK = '', SAWNEW = false, SAWT = 0, SAWSENT = '', NOTE1 = false;
 const note1 = () => NOTE1 ? false : (NOTE1 = true);   // 新玩法的介紹一次登入最多一則，剩下的下次再說
 function sawIn(){   // 今日挑戰的資料一到就先對一次
@@ -3309,7 +3319,7 @@ function sawIn(){   // 今日挑戰的資料一到就先對一次
       S.k.forEach(k => { if (k.startsWith('sq:')) { if (!localStorage.getItem('sqSeen|' + s)) localStorage.setItem('sqSeen|' + s, k.slice(3)); } else if (!k.startsWith('tf:') && !localStorage.getItem(k + '|' + s)) localStorage.setItem(k + '|' + s, '1'); });
       const t = S.k.filter(k => k.startsWith('tf:')).map(k => k.slice(3)); if (t.length) localStorage.setItem('tfSeen|' + s, JSON.stringify([...new Set([...t, ...JSON.parse(localStorage.getItem('tfSeen|' + s) || '[]')])].slice(-40)));
       localStorage.setItem(kt, JSON.stringify([...new Set([...(tr || []), ...S.tr])]));
-    } else if (!Array.isArray(tr)) { SAWNEW = true; SAWK.forEach(k => { if (k !== 'thiefV1' && k !== 'caseV1') localStorage.setItem(k + '|' + s, '1'); }); }
+    } else if (!Array.isArray(tr)) { SAWNEW = true; SAWK.forEach(k => { if (!['thiefV1', 'caseV1', 'yearV1'].includes(k)) localStorage.setItem(k + '|' + s, '1'); }); }
   } catch (e) {}
   sawOut();
 }
@@ -4457,6 +4467,69 @@ function tfChest([k, x]){
   $('chestOk').textContent = k === 'b' ? '太好了' : '知道了';
   if (k === 'm') { W.classList.remove('hidden'); W.textContent = `現在贖回 ${R.price} 🪙`; W.onclick = async () => { W.disabled = true; TFSURE = x.id; await tfBuy(x.id); W.disabled = false; nextChest(); }; } else W.classList.add('hidden');
   $('chest').classList.remove('hidden'); if (k === 'b') confetti();
+}
+
+// ===================== 年度回顧（12/31–1/10，見 Code.gs「年度回顧」）=====================
+// 只給本人看，只說做到的事；沒做過的那一頁直接不出現，不要寫「你還沒打過 BOSS」。
+let YR = null, YRB = false;
+function drawYear(){
+  const el = $('yrCard'); if (!CH || !CH.year || CH.seat !== $('seat').value) { el.classList.add('hidden'); return; }
+  el.innerHTML = `<i aria-hidden="true">🎆</i><span><b>${CH.year} 年度回顧</b><small>看看你這一年和英文做了多少事</small></span><b aria-hidden="true">→</b>`; el.classList.remove('hidden'); el.onclick = openYear; setTimeout(yrNotice, 1800);
+}
+function yrNotice(){
+  if (!PIN_OK || !CH || !CH.year || +$('seat').value === 35 || SAWOK !== $('seat').value || !$('result').classList.contains('hidden') || document.querySelector('.avmodal:not(.hidden)')) return;
+  const k = 'yearV1|' + $('seat').value; try { if (localStorage.getItem(k) || !note1()) return; localStorage.setItem(k, '1'); } catch (e) { return; }
+  chestQ.push({yr: 1}); if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
+}
+function yrChest(){
+  const W = $('chestWear'); $('chestPic').innerHTML = '<div style="font-size:5.5rem;line-height:1.2">🎆</div>'; $('chestTitle').textContent = `你的 ${CH.year} 年度回顧做好了！`; $('chestText').innerHTML = '這一年你寫了幾題、打敗了哪些字？一分鐘看完，最後還有一張可以存起來的海報。';
+  $('chestOk').textContent = '晚點再看'; W.classList.remove('hidden'); W.textContent = '現在看'; W.onclick = () => { $('chest').classList.add('hidden'); openYear(); }; $('chest').classList.remove('hidden');
+}
+async function openYear(){
+  if (YRB) return; YRB = true; $('yearModal').classList.remove('hidden'); $('yrBody').innerHTML = '<button type="button" class="yrx" id="yrX" aria-label="關閉">✕</button><div class="yrp" style="--a:#1b2350;--b:#4a2a6e"><div style="font-size:4rem">🎆</div><p>正在整理你的一年…<br><small>第一個打開的人要等十幾秒</small></p></div>'; $('yrX').onclick = yrClose;
+  const s = $('seat').value, j = await postJ({type: 'year'}); YRB = false; if ($('yearModal').classList.contains('hidden') || s !== $('seat').value) return;
+  if (!j.ok || !j.me) { $('yrBody').querySelector('p').innerHTML = j.ok ? '這一年你還沒寫滿 50 題，<br>明年這個時候再來看！' : '⚠️ ' + esc(j.error || '連不上，請再試一次'); return; }
+  YR = {i: 0, y: j.y, m: j.me, L: yrPages(j.y, j.me)}; yrDraw();
+}
+function yrClose(){ $('yearModal').classList.add('hidden'); YR = null; }
+const yrN = n => Number(n).toLocaleString(), yrD = d => `${+d.slice(5, 7)}/${+d.slice(8)}`;
+function yrHero(size){ return heroPic(heroMe(AV.norm(ME.a)), {size, mini: 1}); }
+function yrPages(y, m){
+  const nm = esc($('meName').textContent.trim() || $('sname').value), H = [[5, 8, '🐓', '早起的鳥'], [8, 12, '☀️', '上午型'], [12, 13, '🍱', '午休戰士'], [13, 17, '🎒', '下午型'], [17, 19, '🌇', '放學就開工'], [19, 22, '🌙', '晚上最專心']].find(h => m.hr >= h[0] && m.hr < h[1]) || [0, 0, '🦉', '夜貓子（要早點睡！）'], P = [], add = (a, b, h) => P.push({a, b, h});
+  const words = Math.round(m.n * 7.6 / 1000) * 1000, big = (n, u) => `<div class="yrbig"><b data-to="${n}">${yrN(n)}</b> ${u}</div>`;
+  add('#1b2350', '#4a2a6e', `<div class="yry">${y}</div><div class="yrh">${yrHero(210)}</div><h2>${nm}，<br>這是你和英文的一年</h2><p>從 ${yrD(m.from)} 開始，你來了 <b>${m.d}</b> 天。</p>${m.demo ? '<small>（老師預覽用的範例資料）</small>' : ''}`);
+  add('#0f4c4a', '#1f8a70', `<p>你一共寫了</p>${big(m.n, '題')}<p>答對 <b>${yrN(m.r)}</b> 題，交了 <b>${m.t}</b> 份考卷。</p>${words >= 2000 ? `<p class="yrs">加起來大約讀了 ${yrN(words)} 個英文字。</p>` : ''}`);
+  add('#7a2e1d', '#d9772b', `<div class="yri">${H[2]}</div><h2>${H[3]}</h2><p>你最常在 <b>${m.hr} 點</b>練習。</p><p>最拚的一天是 <b>${yrD(m.best[0])}</b>，</p>${big(m.best[1], '題')}`);
+  if (m.run >= 3 || m.pf) add('#6b1530', '#d8402f', `<div class="yri">🔥</div>${m.run >= 3 ? `<p>最長連續</p>${big(m.run, '天')}<p>每天都有交卷。</p>` : ''}${m.pf ? `<p>還有 <b>${m.pf}</b> 份考卷，一題都沒錯。</p>` : ''}`);
+  add('#1d3b7a', '#3b7fc4', `<p>你碰過</p>${big(m.w, '個單字')}${m.hard.length ? `<p>最難纏的幾個，後來都被你打敗了：</p><div class="yrw">${m.hard.map(w => `<div><b lang="en">${esc(w[0])}</b><span>錯 ${w[1]} 次 → ✅</span></div>`).join('')}</div>` : m.met ? `<p>最常遇到的是 <b lang="en">${esc(m.met[0])}</b>，一共 ${m.met[1]} 次。</p>` : ''}`);
+  if (m.bw || m.tw || m.team) add('#2c1a4d', '#7a3fb0', `<div class="yri">⚔️</div>${m.bw ? `<p>你打倒過</p>${big(m.bw, '種 BOSS')}${m.bb ? `<p>贏最多次的是「${esc(m.bb)}」。</p>` : ''}` : ''}${m.tw ? `<p>試煉之塔爬到第 <b>${m.tw}</b> 層。</p>` : ''}${m.team ? `<p>和隊友一起贏了 <b>${m.team}</b> 次三人團。</p>` : ''}`);
+  if (m.gs || m.gr) add('#7d2450', '#e0709f', `<div class="yri">🎁</div>${m.gs ? `<p>你送出 <b>${m.gs}</b> 份禮物</p>` : ''}${m.gr ? `<p>收到 <b>${m.gr}</b> 份禮物</p>${m.gf ? `<p>最常送你的是 <b>${esc(m.gf)}</b>。</p>` : ''}` : ''}<p class="yrs">一起練習的人，比較走得遠。</p>`);
+  if (m.pct) add('#5c4210', '#d59a2a', `<div class="yri">🏅</div><p>你寫的題數，</p><p>在三個班裡是</p>${`<div class="yrbig">前 <b data-to="${m.pct}">${m.pct}</b> %</div>`}<p>這是你自己一題一題寫出來的。</p>`);
+  add('#10162f', '#1b2350', '@poster'); return P;
+}
+function yrPoster(){   // 一張可以存的海報：自己畫成 SVG，再轉成 PNG
+  const m = YR.m, W = 540, H = 720, t = (x, y, z, s, f, o) => `<text x="${x}" y="${y}" font-size="${z}" font-weight="800" fill="${f || '#fff'}" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" ${o || ''}>${s}</text>`;
+  const fire = (x, y, r, c, n = 14) => Array.from({length: n}, (_, i) => { const a = i / n * 6.283, q = .45 * r; return `<path d="M${(x + Math.cos(a) * q).toFixed(1)} ${(y + Math.sin(a) * q).toFixed(1)} L${(x + Math.cos(a) * r).toFixed(1)} ${(y + Math.sin(a) * r).toFixed(1)}" stroke="${c}" stroke-width="3" stroke-linecap="round"/><circle cx="${(x + Math.cos(a) * r * 1.14).toFixed(1)}" cy="${(y + Math.sin(a) * r * 1.14).toFixed(1)}" r="2.4" fill="${c}"/>`; }).join('');
+  const box = (x, y, n, l) => `<rect x="${x}" y="${y}" width="236" height="84" rx="18" fill="#fff" opacity=".1"/>` + t(x + 118, y + 43, 34, n, '#ffe27a') + t(x + 118, y + 69, 17, l, '#dfe6ff'), hero = yrHero(280).replace(/<svg [^>]*?viewBox="([^"]*)"[^>]*>/, '<svg x="120" y="84" width="300" height="346" viewBox="$1">');
+  const last = m.tw ? [`第 ${m.tw} 層`, '試煉之塔'] : m.bw ? [`${m.bw} 種`, '打倒的 BOSS'] : [`${m.pf} 份`, '全對的考卷'], name = esc($('sname').value.trim());
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><defs><linearGradient id="yrg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10162f"/><stop offset=".55" stop-color="#3a2468"/><stop offset="1" stop-color="#8a3a6b"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#yrg)"/>
+    ${fire(92, 120, 46, '#ffe27a')}${fire(450, 96, 58, '#7fe3f2', 18)}${fire(470, 300, 34, '#f7b3d2')}${fire(66, 318, 38, '#9fdca8')}
+    ${t(270, 66, 46, YR.y, '#fff', 'letter-spacing="8"')}${hero}
+    ${t(270, 466, 30, `${name} 的英文年度回顧`)}${t(270, 493, 17, `Lv.${ME.lv}${ttlOf(ME.a) ? '・' + esc(ttlOf(ME.a).name) : ''}`, '#ffd9ec')}${box(28, 508, yrN(m.n) + ' 題', '寫過的題目')}${box(276, 508, yrN(m.w) + ' 個', '碰過的單字')}${box(28, 602, m.run >= 3 ? m.run + ' 天' : m.d + ' 天', m.run >= 3 ? '最長連續' : '來練習的日子')}${box(276, 602, last[0], last[1])}${t(270, 709, 14, '永中每日背英單', '#cdbfe6')}</svg>`;
+}
+function yrPng(){   // 回傳 PNG 的網址；轉不成就用 SVG
+  const svg = yrPoster(), u = URL.createObjectURL(new Blob([svg], {type: 'image/svg+xml;charset=utf-8'}));
+  return new Promise(ok => { const im = new Image(); im.onload = () => { try { const c = document.createElement('canvas'); c.width = 1080; c.height = 1440; c.getContext('2d').drawImage(im, 0, 0, 1080, 1440); URL.revokeObjectURL(u); ok(c.toDataURL('image/png')); } catch (e) { ok(u); } }; im.onerror = () => ok(''); im.src = u; });
+}
+function yrDraw(){
+  const {i, L} = YR, p = L[i], el = $('yrBody'), poster = p.h === '@poster';
+  el.innerHTML = `<div class="yrbar" aria-hidden="true">${L.map((_, k) => `<i class="${k <= i ? 'on' : ''}"></i>`).join('')}</div><button type="button" class="yrx" id="yrX" aria-label="關閉">✕</button>
+    <div class="yrp" style="--a:${p.a};--b:${p.b}" tabindex="-1">${poster ? '<div class="yrimg" id="yrImg">海報畫好就會出現…</div>' : p.h}</div>
+    <div class="yrnav"><button type="button" id="yrBack" ${i ? '' : 'disabled'}>← 上一頁</button>${poster ? '<a class="yrsave" id="yrSave" download="我的英文年度回顧.png">存成圖片</a>' : `<button type="button" id="yrNext" class="go">下一頁 →</button>`}</div>`;
+  $('yrX').onclick = yrClose; $('yrBack').onclick = () => { YR.i--; yrDraw(); }; if ($('yrNext')) { $('yrNext').onclick = () => { YR.i++; yrDraw(); }; $('yrNext').focus({preventScroll: true}); }
+  el.querySelectorAll('[data-to]').forEach(b => { const to = +b.dataset.to; if (RM() || to < 10) return; const t0 = performance.now(), st = now => { const k = Math.min(1, (now - t0) / 900); b.textContent = yrN(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1 && b.isConnected) requestAnimationFrame(st); }; requestAnimationFrame(st); });
+  if (!i || poster) confetti();
+  if (poster) yrPng().then(u => { const g = $('yrImg'); if (!g) return; if (!u) { g.innerHTML = yrPoster(); $('yrSave').classList.add('hidden'); return; } g.innerHTML = `<img src="${u}" alt="年度回顧海報">`; $('yrSave').href = u; });
 }
 
 // ===================== 本週案件（規則由伺服器給，見 Code.gs「本週案件」；人物、句子在 case.js）=====================
@@ -5764,6 +5837,7 @@ function nextChest(){
   if (t.bst) { bstChest(t.bst); return; }   // 班級聖獸
   if (t.tf) { tfChest(t.tf); return; }   // 夜賊
   if (t.cs) { csChest(); return; }   // 本週案件
+  if (t.yr) { yrChest(); return; }   // 年度回顧
   if (t.many) {   // 一次拿到好幾件寶物：併成一張
     $('chestPic').innerHTML = `<div class="trmany">${t.many.slice(0, 8).map(x => trThumb(x, 72)).join('')}</div>`; $('chestTitle').textContent = `🎁 拿到 ${t.many.length} 件寶物！`;
     $('chestText').innerHTML = t.many.slice(0, 8).map(x => `<b>${esc(x.name)}</b>：${esc(x.how)}`).join('<br>') + (t.many.length > 8 ? `<br>……還有 ${t.many.length - 8} 件` : '');
