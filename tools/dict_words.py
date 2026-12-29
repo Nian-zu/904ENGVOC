@@ -6,6 +6,7 @@
   d：字 → 中文（題庫單字表已經有的不重複放）
   f：不規則變化 → 原形（drank → drink）。規則變化網頁自己去字尾，規則和這裡的 stems() 一樣
   n：人名
+  p：字怎麼組成的（tools/dict/parts.txt）
 要加字：改 tools/dict/basic.txt（字<Tab>中文）或 names.txt，再跑 split_bank.py。
 """
 import json, os, re, sys, glob
@@ -71,8 +72,13 @@ def main():
     irr = {f: b for f, b in irr.items() if f in C}
     ok = lambda w: w in irr or w in nm or any(s in know or s in irr or s in nm for s in stems(w)) or ('-' in w and all(any(s in know for s in stems(p)) for p in w.split('-') if p))
     miss = [(w, n) for w, n in C.most_common() if not ok(w)]
+    parts = {}
+    for l in rows('parts.txt'):
+        w, p = l.split('|', 1)
+        assert w not in parts and all(' ' in x for x in p.split('|')), f'parts.txt：{l}'
+        parts[w] = p
     with open(os.path.join(ROOT, 'docs/dict.json'), 'w', encoding='utf-8') as f:
-        json.dump({'d': d, 'f': irr, 'n': ' '.join(names)}, f, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+        json.dump({'d': d, 'f': irr, 'n': ' '.join(names), 'p': parts}, f, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     return len(d), 1 - sum(n for _, n in miss) / sum(C.values()), miss
 
 
