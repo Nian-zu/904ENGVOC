@@ -1,0 +1,292 @@
+[
+{
+"key": "They |have ordered| three large pizzas for tonight.",
+"a": "They ",
+"b": " three large pizzas so far.",
+"z": "到目前為止，他們已經點了三個大披薩。",
+"y": "so far（到目前為止）要配現在完成式 have＋過去分詞（p.p.），所以用 have ordered。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "He |has prepared| six different dishes for tonight.",
+"a": "He ",
+"b": " six different dishes so far.",
+"z": "到目前為止，他已經準備了六道不同的菜。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has prepared。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "They |have returned| from Hualien just this morning.",
+"a": "They ",
+"b": " to Hualien twice since May.",
+"z": "五月到現在，他們已經回花蓮兩次了。",
+"y": "since May（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have returned。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The same question |is asked| by every new student.",
+"a": "The same question ",
+"b": " by new students every year.",
+"z": "每年都有新生問同樣的問題。",
+"y": "every year 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is asked。"
+},
+{
+"key": "Every bag |is checked| at the airport gate.",
+"a": "Every bag ",
+"b": " at the airport gate every day.",
+"z": "每天在機場入口，每個包包都會被檢查。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is checked。"
+},
+{
+"key": "They |are discovering| new kinds of fish every year.",
+"a": "At the moment, they ",
+"b": " new kinds of fish in this deep lake.",
+"z": "此刻他們正在這座深湖裡發現新的魚種。",
+"y": "At the moment 現在正在做，主詞自己在做這個動作（主動），用現在進行式 are＋V-ing，所以用 are discovering。"
+},
+{
+"key": "The two rivers |are joined| just outside the town.",
+"a": "The two villages ",
+"b": " by a long bridge now.",
+"z": "現在這兩個村子由一座長橋連在一起。",
+"y": "now 說的是現在的事實，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are joined。"
+},
+{
+"key": "She |has joined| the school choir since September.",
+"a": "She ",
+"b": " three school clubs so far.",
+"z": "到目前為止，她已經參加了三個社團。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has joined。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "They |have introduced| three new dishes this month.",
+"a": "They ",
+"b": " three new dishes so far this month.",
+"z": "這個月到目前為止，他們已經推出三道新菜。",
+"y": "so far（到目前為止）要配現在完成式 have＋過去分詞（p.p.），所以用 have introduced。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "They |have measured| the water level every morning.",
+"a": "They ",
+"b": " the water level twice since this morning.",
+"z": "今天早上到現在，他們已經量了兩次水位。",
+"y": "since this morning（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have measured。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Thousands of birds |have crossed| the sea this month.",
+"a": "Thousands of birds ",
+"b": " the sea since last month.",
+"z": "從上個月到現在，已經有好幾千隻鳥飛越那片海。",
+"y": "since last month（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have crossed。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Three new teams |have entered| the contest this year.",
+"a": "Three new teams ",
+"b": " the contest so far.",
+"z": "到目前為止，已經有三支新隊伍報名比賽。",
+"y": "so far（到目前為止）要配現在完成式 have＋過去分詞（p.p.），所以用 have entered。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "A free drink |is included| with every lunch box.",
+"a": "A free drink ",
+"b": " with every lunch box now.",
+"z": "現在每個便當都附一杯免費飲料。",
+"y": "now 說的是現在的事實，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is included。"
+},
+{
+"key": "She |is planning| a long trip for next summer.",
+"a": "She ",
+"b": " a long trip right now.",
+"z": "她現在正在計畫一趟長途旅行。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is planning。"
+},
+{
+"key": "They |have planned| every detail of the show.",
+"a": "They ",
+"b": " three big shows since last year.",
+"z": "去年到現在，他們已經規劃了三場大型表演。",
+"y": "since last year（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have planned。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The guide |has pointed| out every famous building.",
+"a": "The guide ",
+"b": " out five famous buildings so far.",
+"z": "到目前為止，導遊已經指出五棟有名的建築。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has pointed。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "She |has recorded| every match this whole season.",
+"a": "She ",
+"b": " every match since last season.",
+"z": "從上一季到現在，每場比賽她都錄下來了。",
+"y": "since last season（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has recorded。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "They |have compared| every answer with the key.",
+"a": "They ",
+"b": " ten answers with the key so far.",
+"z": "到目前為止，他們已經拿十個答案和解答比對過。",
+"y": "so far（到目前為止）要配現在完成式 have＋過去分詞（p.p.），所以用 have compared。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "The number of visitors |is increasing| every month.",
+"a": "The number of visitors ",
+"b": " right now.",
+"z": "現在訪客的人數正在增加。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is increasing。"
+},
+{
+"key": "The cards |are matched| in pairs before the game.",
+"a": "The cards ",
+"b": " in pairs before every game.",
+"z": "每一場遊戲之前，卡片都會先兩兩配好。",
+"y": "before every game 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are matched。"
+},
+{
+"key": "She |has promised| to call me every evening.",
+"a": "She ",
+"b": " to help me three times since Monday.",
+"z": "星期一到現在，她已經三次答應要幫我。",
+"y": "since Monday（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has promised。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Every answer |is reviewed| by two different teachers.",
+"a": "Every test paper ",
+"b": " by two teachers every year.",
+"z": "每年每一份考卷都由兩位老師看過。",
+"y": "every year 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is reviewed。"
+},
+{
+"key": "Hot soup |is served| before the main dish here.",
+"a": "Hot soup ",
+"b": " before the main dish here every day.",
+"z": "這裡每天都會在主菜之前先上熱湯。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is served。"
+},
+{
+"key": "Nobody |has solved| the riddle on the last page.",
+"a": "Nobody ",
+"b": " the riddle on the last page yet.",
+"z": "還沒有人解出最後一頁的謎題。",
+"y": "yet（到現在還沒）要配現在完成式 has＋過去分詞（p.p.），所以用 has solved。"
+},
+{
+"key": "The swimmers |are training| hard for next week.",
+"a": "The swimmers ",
+"b": " hard in the pool right now.",
+"z": "游泳選手現在正在泳池裡努力訓練。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 are＋V-ing，所以用 are training。"
+},
+{
+"key": "She |has typed| every page of the report.",
+"a": "She ",
+"b": " thirty pages of the report so far.",
+"z": "到目前為止，她已經打了三十頁報告。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has typed。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "They |have weighed| every box in the room.",
+"a": "They ",
+"b": " thirty boxes so far.",
+"z": "到目前為止，他們已經秤了三十個箱子。",
+"y": "so far（到目前為止）要配現在完成式 have＋過去分詞（p.p.），所以用 have weighed。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "Two new members |were elected| already by the whole club.",
+"a": "Two new members ",
+"b": " by the whole club yesterday.",
+"z": "昨天全社選出了兩位新成員。",
+"y": "yesterday 是過去的時間，而且主詞是「被」做的一方，用過去被動 were＋過去分詞（p.p.），所以用 were elected。"
+},
+{
+"key": "Her uncle |has employed| by that bakery for ten years.",
+"a": "Her uncle ",
+"b": " ten workers since 2015.",
+"z": "2015 年到現在，她叔叔已經雇用了十名員工。",
+"y": "since 2015（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has employed。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The brothers |have explored| every trail on this mountain.",
+"a": "The brothers ",
+"b": " five trails on this mountain since May.",
+"z": "五月到現在，那對兄弟已經走過這座山的五條步道。",
+"y": "since May（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have explored。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Those stray dogs |have frightened| many children this month.",
+"a": "Those stray dogs ",
+"b": " many children since last month.",
+"z": "從上個月到現在，那些流浪狗已經嚇到很多小孩。",
+"y": "since last month（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have frightened。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The two sisters |have gained| a lot of confidence this year.",
+"a": "The two sisters ",
+"b": " a lot of confidence since last year.",
+"z": "從去年到現在，兩姊妹變得有自信多了。",
+"y": "since last year（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have gained。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "These tiny plastic bits |are harming| sea animals every day.",
+"a": "These tiny plastic bits ",
+"b": " sea animals right now.",
+"z": "現在這些小塑膠碎片正在傷害海洋動物。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 are＋V-ing，所以用 are harming。"
+},
+{
+"key": "The two boys |have ignored| my messages for three days.",
+"a": "The two boys ",
+"b": " my messages since Monday.",
+"z": "從星期一到現在，那兩個男生都不理我的訊息。",
+"y": "since Monday（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have ignored。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Her careful work |has impressed| every teacher this term.",
+"a": "Her careful work ",
+"b": " every teacher since last term.",
+"z": "從上學期到現在，她細心的作品讓每位老師都印象深刻。",
+"y": "since last term（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has impressed。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Both ice cubes |have melted| before she came back.",
+"a": "Both ice cubes ",
+"b": " since she left.",
+"z": "從她離開到現在，兩塊冰都融化了。",
+"y": "since she left（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have melted。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The students |have observed| the moon every night this week.",
+"a": "The students ",
+"b": " the moon every night since Monday.",
+"z": "從星期一到現在，學生每天晚上都觀察月亮。",
+"y": "since Monday（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have observed。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "He |has packed| the same old bag for every trip.",
+"a": "He ",
+"b": " the same old bag for every trip since 2010.",
+"z": "從 2010 年到現在，他每次旅行都收拾同一個舊包包。",
+"y": "since 2010（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has packed。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+}
+]

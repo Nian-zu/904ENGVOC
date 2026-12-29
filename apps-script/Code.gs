@@ -4439,11 +4439,12 @@ function behaviorSheet_() {
   let sh = ss.getSheetByName('作答行為');
   if (!sh) {
     sh = ss.insertSheet('作答行為');
-    sh.appendRow(['時間', '座號', '範圍', '題數', '答對', '點擊次數', '非真人點擊', '每題平均秒數', '秒數變異係數', '盲測題', '盲測答對']);
-    sh.getRange(1, 1, 1, 11).setFontWeight('bold'); sh.setFrozenRows(1);
-  }
+    sh.appendRow(['時間', '座號', '範圍', '題數', '答對', '點擊次數', '非真人點擊', '每題平均秒數', '秒數變異係數', '盲測題', '盲測答對', '答錯後再選一次', '其中弄懂', '看解析平均秒數']);
+    sh.getRange(1, 1, 1, 14).setFontWeight('bold'); sh.setFrozenRows(1);
+  } else if (!sh.getRange(1, 12).getValue()) sh.getRange(1, 12, 1, 3).setValues([['答錯後再選一次', '其中弄懂', '看解析平均秒數']]).setFontWeight('bold');   // 12/30 加的
   return sh;
 }
+function lnRow_(x) { return Array.isArray(x) ? [0, 1, 2].map(function (i) { return Math.max(0, Math.min(999, Number(x[i]) || 0)); }) : ['', '', '']; }   // 弄懂再走（第 41 節）
 function logBehavior_(seat, body, answered, right, v) {
   const tm = (Array.isArray(body.tm) ? body.tm : []).slice(0, 300).map(function (x) { return Math.max(0, Math.min(600000, Number(x) || 0)) / 1000; });
   let mean = '', cv = '';
@@ -4459,7 +4460,7 @@ function logBehavior_(seat, body, answered, right, v) {
     const x = canaryPool_().filter(function (q) { return q.id === v.cn; })[0];
     if (x) { const pick = parseInt(ans[1], 10); cnId = x.id; cnOk = pick === x.c ? 1 : 0; cn = { ok: !!cnOk, ans: x.o[x.c] }; }
   }
-  behaviorSheet_().appendRow([new Date(), seat, String(body.range || '').slice(0, 60), answered, right, parseInt(body.ev, 10) || 0, parseInt(body.ut, 10) || 0, mean, cv, cnId, cnOk]);
+  behaviorSheet_().appendRow([new Date(), seat, String(body.range || '').slice(0, 60), answered, right, parseInt(body.ev, 10) || 0, parseInt(body.ut, 10) || 0, mean, cv, cnId, cnOk].concat(lnRow_(body.ln)));
   return cn;
 }
 // 這個座號當天是否已經有正式的每日小考成績（N 欄＝當天日期，不含重考／補做）

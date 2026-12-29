@@ -1,0 +1,173 @@
+[
+{
+"key": "It |started| to rain after lunch.",
+"a": "It ",
+"b": " to rain after lunch yesterday.",
+"z": "昨天午餐後開始下雨了。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 started。"
+},
+{
+"key": "I |felt| sick after lunch.",
+"a": "I ",
+"b": " sick after lunch yesterday.",
+"z": "我昨天午餐後覺得不舒服。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 felt。"
+},
+{
+"key": "I |remembered| his name at last.",
+"a": "Last night, I finally ",
+"b": " his name.",
+"z": "昨晚我終於想起他的名字。",
+"y": "句中有 Last night，是過去發生的事，要用過去式，所以用 remembered。"
+},
+{
+"key": "She |cried| after the movie.",
+"a": "She ",
+"b": " after the movie last night.",
+"z": "她昨晚看完電影後哭了。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 cried。"
+},
+{
+"key": "A rainbow |appeared| after the rain.",
+"a": "A rainbow ",
+"b": " after the rain yesterday.",
+"z": "昨天雨後出現了一道彩虹。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 appeared。"
+},
+{
+"key": "She |hurried| home after class.",
+"a": "She ",
+"b": " home after class yesterday.",
+"z": "她昨天下課後急忙回家。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 hurried。"
+},
+{
+"key": "Many people |volunteered| to clean the beach after the typhoon.",
+"a": "Many people ",
+"b": " to clean the beach after the typhoon last week.",
+"z": "上星期颱風過後，很多人自願去清理海灘。",
+"y": "句中有 last week，是過去發生的事，要用過去式，所以用 volunteered。"
+},
+{
+"key": "Po (阿波) |improved| his kung fu a lot after training with Master Shifu.",
+"a": "Po (阿波) ",
+"b": " his kung fu a lot after he trained with Master Shifu.",
+"z": "阿波跟著師父訓練後，功夫進步了很多。",
+"y": "後面的 trained 是過去式，說的是過去發生的事，時態要一致，所以用過去式 improved。"
+},
+{
+"key": "The Hogwarts (霍格華茲) students |graduated| after seven years.",
+"a": "The Hogwarts (霍格華茲) students ",
+"b": " after seven years, and Harry was very happy.",
+"z": "霍格華茲的學生七年後畢業了，哈利非常開心。",
+"y": "後面的 was 是過去式，說的是過去發生的事，時態要一致，所以用過去式 graduated。"
+},
+{
+"key": "He |chose| the seat next to the window.",
+"a": "He ",
+"b": " the seat next to the window yesterday.",
+"z": "他昨天選了靠窗的位子。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 chose。"
+},
+{
+"key": "She |discovered| the mistake while checking her work.",
+"a": "She ",
+"b": " the mistake while she was checking her work.",
+"z": "她在檢查作業的時候發現了那個錯誤。",
+"y": "後面的 was checking 說的是過去的那段時間，時態要一致，所以用過去式 discovered。"
+},
+{
+"key": "Nobody |noticed| the mistake until the next morning.",
+"a": "Nobody ",
+"b": " the mistake until yesterday morning.",
+"z": "到昨天早上才有人發現那個錯誤。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 noticed。"
+},
+{
+"key": "My grandmother |remembers| every name in the village.",
+"a": "My grandmother is 90, but she still ",
+"b": " every name in the village.",
+"z": "我奶奶九十歲了，但她還記得村裡每個人的名字。",
+"y": "前面的 is 是現在式，still 表示「到現在還是」，用現在式；主詞 she 是第三人稱單數，所以用 remembers。"
+},
+{
+"key": "He |rested| under the tree after the long walk.",
+"a": "He ",
+"b": " under the tree after the long walk yesterday.",
+"z": "昨天走了很久之後，他在樹下休息。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 rested。"
+},
+{
+"key": "The bus |stopped| twice before our street.",
+"a": "The bus ",
+"b": " twice before our street yesterday.",
+"z": "昨天公車在我們那條街前停了兩次。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 stopped。"
+},
+{
+"key": "This train |stops| at every small station.",
+"a": "This train always ",
+"b": " at every small station.",
+"z": "這班火車總是每個小站都停。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞是第三人稱單數，所以用 stops。"
+},
+{
+"key": "He |swam| twenty laps before his breakfast.",
+"a": "He ",
+"b": " twenty laps before breakfast yesterday.",
+"z": "他昨天早餐前游了二十趟。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 swam。"
+},
+{
+"key": "He |thanked| everyone before leaving the room.",
+"a": "He ",
+"b": " everyone before he left the room.",
+"z": "他離開房間前謝謝每個人。",
+"y": "後面的 left 是過去式，說的是過去發生的事，時態要一致，所以用過去式 thanked。",
+"tc": ""
+},
+{
+"key": "The sky |turned| dark very suddenly today.",
+"a": "The sky suddenly ",
+"b": " dark an hour ago.",
+"z": "一小時前，天空突然變暗了。",
+"y": "句中有 an hour ago，是過去發生的事，要用過去式，所以用 turned。",
+"tc": ""
+},
+{
+"key": "The train |arrived| twenty minutes late today.",
+"a": "The train ",
+"b": " twenty minutes late yesterday.",
+"z": "昨天火車晚了二十分鐘到。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 arrived。",
+"tc": ""
+},
+{
+"key": "He |asked| me the same thing twice.",
+"a": "He ",
+"b": " me the same thing twice last night.",
+"z": "他昨晚同一件事問了我兩次。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 asked。"
+},
+{
+"key": "The twins |cried| loudly during the whole flight.",
+"a": "The twins ",
+"b": " loudly during the whole flight last night.",
+"z": "昨晚那對雙胞胎整趟飛行都大聲哭。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 cried。"
+},
+{
+"key": "She |fed| the cat before leaving home.",
+"a": "She ",
+"b": " the cat before she left home.",
+"z": "她出門前餵了貓。",
+"y": "後面的 left 是過去式，說的是過去發生的事，時態要一致，所以用過去式 fed。"
+},
+{
+"key": "Nothing strange |happened| during that whole long evening.",
+"a": "Nothing strange ",
+"b": " last night.",
+"z": "昨晚沒有發生任何奇怪的事。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 happened。"
+}
+]

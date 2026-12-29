@@ -1,0 +1,709 @@
+[
+{
+"key": "Someone |has hidden| my sports shoes again this morning.",
+"a": "Someone ",
+"b": " my sports shoes twice since Monday.",
+"z": "星期一到現在，有人把我的運動鞋藏起來兩次了。",
+"y": "since Monday（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has hidden。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "They |have opened| three new branches this whole year.",
+"a": "They ",
+"b": " three new branches since January.",
+"z": "他們一月到現在已經開了三家新分店。",
+"y": "since January（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have opened。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Tea leaves |are picked| by hand on this hillside.",
+"a": "Tea leaves ",
+"b": " by hand on this hillside every spring.",
+"z": "每年春天，這片山坡的茶葉都是用手採的。",
+"y": "every spring 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are picked。"
+},
+{
+"key": "He |has planted| flowers along the fence this whole spring.",
+"a": "He ",
+"b": " flowers along the fence since March.",
+"z": "他從三月到現在一直沿著圍籬種花。",
+"y": "since March（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has planted。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "These old trees |are protected| by a special law here.",
+"a": "These old trees ",
+"b": " by a special law now.",
+"z": "這些老樹現在受一項特別法律保護。",
+"y": "now 說的是現在的事實，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are protected。"
+},
+{
+"key": "The nurse |is covering| the wound with a clean bandage.",
+"a": "The nurse ",
+"b": " the wound with a clean bandage right now.",
+"z": "護士現在正用乾淨的繃帶蓋住傷口。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is covering。"
+},
+{
+"key": "She |has filled| three whole pages of the notebook today.",
+"a": "She ",
+"b": " three pages of the notebook so far.",
+"z": "她到目前為止已經寫滿三頁筆記本。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has filled。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "Library books |are returned| to the front desk by students.",
+"a": "Library books ",
+"b": " to the front desk by students every Friday.",
+"z": "每週五，圖書館的書都由學生歸還到前台。",
+"y": "every Friday 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are returned。"
+},
+{
+"key": "The office phone |is answered| by a machine after six.",
+"a": "The office phone ",
+"b": " by a machine after six every day.",
+"z": "每天六點以後，辦公室電話都由機器接。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is answered。"
+},
+{
+"key": "She |has answered| only two of the ten questions.",
+"a": "She ",
+"b": " only two of the ten questions so far.",
+"z": "到目前為止，十題她只答了兩題。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has answered。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "The weather |is changing| very quickly this afternoon.",
+"a": "The weather ",
+"b": " very quickly right now.",
+"z": "現在天氣正變得很快。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is changing。"
+},
+{
+"key": "The suspect |was described| as a tall thin man.",
+"a": "The suspect ",
+"b": " as a tall thin man on the news last night.",
+"z": "昨晚的新聞說，嫌犯是一個高瘦的男子。",
+"y": "last night 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was described。"
+},
+{
+"key": "She |is describing| her village to the new student.",
+"a": "She ",
+"b": " her village to the new student right now.",
+"z": "她現在正在向新同學介紹她的村子。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is describing。"
+},
+{
+"key": "Doctors |have discovered| a better way to treat it.",
+"a": "Doctors ",
+"b": " two better ways to treat it since 2020.",
+"z": "2020 年到現在，醫生已經發現兩種更好的治療方法。",
+"y": "since 2020（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have discovered。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "These herbs |are dried| and sold in small bags.",
+"a": "These herbs ",
+"b": " and sold in small bags every summer.",
+"z": "每年夏天，這些草藥都會曬乾、裝成小袋販售。",
+"y": "every summer 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are dried。"
+},
+{
+"key": "The new rule |was explained| at the morning meeting.",
+"a": "The new rule ",
+"b": " at the meeting yesterday.",
+"z": "新規定在昨天的會議上說明過了。",
+"y": "yesterday 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was explained。"
+},
+{
+"key": "She |is explaining| the game to the younger children.",
+"a": "She ",
+"b": " the game to the younger children right now.",
+"z": "她現在正在向年紀小的孩子說明這個遊戲。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is explaining。"
+},
+{
+"key": "The old clock |is fixed| by a man in town.",
+"a": "The old clock ",
+"b": " by a man in town every year.",
+"z": "那個老鐘每年都由鎮上一個人修。",
+"y": "every year 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is fixed。"
+},
+{
+"key": "A black car |was following| us for several kilometers.",
+"a": "A black car ",
+"b": " us when I looked back.",
+"z": "我回頭看的時候，有一台黑車正跟著我們。",
+"y": "when I looked back 說的是過去的那一刻正在發生的事，用過去進行式 was＋V-ing，所以用 was following。"
+},
+{
+"key": "The students |have followed| the plan very closely.",
+"a": "The students ",
+"b": " the plan very closely since last month.",
+"z": "從上個月到現在，學生一直很嚴格照著計畫做。",
+"y": "since last month（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have followed。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Oil and water |are never mixed| well together in a glass.",
+"a": "These days, the two paints ",
+"b": " by our art teacher.",
+"z": "現在我們美術老師從來不把這兩種顏料混在一起。",
+"y": "These days 說的是現在的事實，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are never mixed。"
+},
+{
+"key": "He |is mixing| cement in a big plastic bucket.",
+"a": "He ",
+"b": " cement in a big plastic bucket right now.",
+"z": "他現在正在一個大塑膠桶裡攪水泥。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is mixing。"
+},
+{
+"key": "The heavy piano |was moved| by four strong men.",
+"a": "The heavy piano ",
+"b": " by four strong men yesterday.",
+"z": "昨天那台重鋼琴是四個壯漢搬的。",
+"y": "yesterday 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was moved。"
+},
+{
+"key": "The line |is moving| very slowly this morning.",
+"a": "The line ",
+"b": " very slowly right now.",
+"z": "現在隊伍移動得很慢。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is moving。"
+},
+{
+"key": "They |have moved| the bus stop to another corner.",
+"a": "They ",
+"b": " the bus stop twice since last week.",
+"z": "上星期到現在，他們已經把公車站牌移了兩次。",
+"y": "since last week（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have moved。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Free lessons |are offered| to new members here.",
+"a": "Free lessons ",
+"b": " to new members here every summer.",
+"z": "這裡每年夏天都提供新成員免費課程。",
+"y": "every summer 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are offered。"
+},
+{
+"key": "The museum |is offering| free tickets this weekend.",
+"a": "The museum ",
+"b": " free tickets right now. Let's go!",
+"z": "博物館現在正提供免費門票，我們走吧！",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is offering。"
+},
+{
+"key": "He |has offered| to help us three different times.",
+"a": "He ",
+"b": " to help us three times since Monday.",
+"z": "星期一到現在，他已經三次說要幫我們。",
+"y": "since Monday（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has offered。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The ball |was passed| to the tallest player.",
+"a": "The ball ",
+"b": " to the tallest player a minute ago.",
+"z": "一分鐘前，球傳給了最高的那位球員。",
+"y": "a minute ago 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was passed。"
+},
+{
+"key": "The old cart |was pulled| by two large horses.",
+"a": "The old cart ",
+"b": " by two large horses a hundred years ago.",
+"z": "一百年前，那台舊板車是兩匹大馬拉的。",
+"y": "a hundred years ago 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was pulled。"
+},
+{
+"key": "He |is pulling| a heavy box across the floor.",
+"a": "He ",
+"b": " a heavy box across the floor right now.",
+"z": "他現在正把一個重箱子拖過地板。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is pulling。"
+},
+{
+"key": "These old books |are never touched| by visitors to the museum.",
+"a": "These old books ",
+"b": " by visitors now.",
+"z": "這些舊書現在都不讓參觀的人碰了。",
+"y": "now 說的是現在的事實，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are never touched。"
+},
+{
+"key": "She |is touching| the cloth to feel how soft it is.",
+"a": "She ",
+"b": " the cloth right now to feel how soft it is.",
+"z": "她現在正在摸那塊布，感覺它有多軟。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is touching。"
+},
+{
+"key": "She |has borrowed| my umbrella and not returned it.",
+"a": "She ",
+"b": " my umbrella three times since June.",
+"z": "六月到現在，她已經跟我借了三次傘。",
+"y": "since June（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has borrowed。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "They |have counted| the money three separate times.",
+"a": "They ",
+"b": " the money three times so far.",
+"z": "到目前為止，他們已經把那筆錢數了三次。",
+"y": "so far（到目前為止）要配現在完成式 have＋過去分詞（p.p.），所以用 have counted。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "The finish line |is crossed| by the fastest runner first.",
+"a": "The finish line ",
+"b": " by the fastest runner first in every race.",
+"z": "每場比賽，終點線都由最快的跑者先通過。",
+"y": "in every race 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is crossed。"
+},
+{
+"key": "The old man |is crossing| the street very slowly.",
+"a": "The old man ",
+"b": " the street very slowly right now.",
+"z": "那位老先生現在正很慢地過馬路。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is crossing。"
+},
+{
+"key": "Hot meals |are delivered| to the classrooms at noon.",
+"a": "Hot meals ",
+"b": " to the classrooms at noon every day.",
+"z": "每天中午，熱餐都會送到各教室。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are delivered。"
+},
+{
+"key": "The shop |has delivered| the wrong size again.",
+"a": "The shop ",
+"b": " the wrong size twice since May.",
+"z": "五月到現在，那家店已經送錯兩次尺寸了。",
+"y": "since May（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has delivered。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The land |was divided| among the three brothers.",
+"a": "The land ",
+"b": " among the three brothers last year.",
+"z": "去年那塊地分給了三兄弟。",
+"y": "last year 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was divided。"
+},
+{
+"key": "The teacher |is dividing| the class into small groups.",
+"a": "The teacher ",
+"b": " the class into small groups right now.",
+"z": "老師現在正在把班上分成小組。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is dividing。"
+},
+{
+"key": "They |have divided| the extra work very fairly.",
+"a": "They ",
+"b": " the extra work very fairly so far.",
+"z": "到目前為止，他們把多的工作分得很公平。",
+"y": "so far（到目前為止）要配現在完成式 have＋過去分詞（p.p.），所以用 have divided。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "All the scores |are entered| into the computer at night.",
+"a": "All the scores ",
+"b": " into the computer every night.",
+"z": "所有分數每天晚上都會輸入電腦。",
+"y": "every night 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are entered。"
+},
+{
+"key": "The writer |is including| more pictures in the new book.",
+"a": "The writer ",
+"b": " more pictures in the new book right now.",
+"z": "作者現在正在新書裡放更多圖。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is including。"
+},
+{
+"key": "They |have included| two extra questions this time.",
+"a": "They ",
+"b": " extra questions in every test since May.",
+"z": "五月到現在，他們每次考試都多放了題目。",
+"y": "since May（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have included。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Someone |has locked| the classroom door from outside.",
+"a": "Someone ",
+"b": " this door since Monday, so we can't get in.",
+"z": "從星期一到現在，有人把這扇門鎖著，所以我們進不去。",
+"y": "since Monday（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has locked。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The street |was named| after a famous old teacher.",
+"a": "The street ",
+"b": " after a famous teacher in 1950.",
+"z": "那條街在 1950 年以一位有名的老師命名。",
+"y": "in 1950 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was named。"
+},
+{
+"key": "They |are naming| the new puppy this afternoon.",
+"a": "They ",
+"b": " the new puppy right now.",
+"z": "他們現在正在幫新小狗取名字。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 are＋V-ing，所以用 are naming。"
+},
+{
+"key": "The club |has named| her as the new leader.",
+"a": "The club ",
+"b": " three new leaders since 2020.",
+"z": "2020 年到現在，社團已經選出三位新社長。",
+"y": "since 2020（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has named。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The whole route |was planned| by the bus company.",
+"a": "The whole route ",
+"b": " by the bus company last year.",
+"z": "整條路線是公車公司去年規劃的。",
+"y": "last year 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was planned。"
+},
+{
+"key": "The mistakes |are pointed| out in bright red ink.",
+"a": "The mistakes ",
+"b": " out in red ink every time.",
+"z": "每一次，錯誤都會用紅筆指出來。",
+"y": "every time 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are pointed。"
+},
+{
+"key": "The tickets |are printed| on thick white paper.",
+"a": "The tickets ",
+"b": " on thick white paper every year.",
+"z": "每年的票都印在厚的白紙上。",
+"y": "every year 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are printed。"
+},
+{
+"key": "The ticket price |was raised| at the start of June.",
+"a": "The ticket price ",
+"b": " last June.",
+"z": "票價去年六月調漲了。",
+"y": "last June 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was raised。"
+},
+{
+"key": "The crane |is raising| the heavy steel beam.",
+"a": "The crane ",
+"b": " the heavy steel beam right now.",
+"z": "吊車現在正在吊起那根重鋼梁。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is raising。"
+},
+{
+"key": "We |have reached| the halfway point of the hike.",
+"a": "We ",
+"b": " three small towns since this morning.",
+"z": "從今天早上到現在，我們已經到過三個小鎮。",
+"y": "since this morning（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have reached。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The water |is reaching| the top of the bucket.",
+"a": "The water ",
+"b": " the top of the bucket right now.",
+"z": "水現在正要滿到桶子的最上面。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is reaching。"
+},
+{
+"key": "An agreement |was reached| after three long hours.",
+"a": "An agreement ",
+"b": " after three long hours last night.",
+"z": "昨晚經過漫長的三個小時，終於達成協議。",
+"y": "last night 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was reached。"
+},
+{
+"key": "The grey parrot |is repeating| everything we say.",
+"a": "Listen! The grey parrot ",
+"b": " everything we say.",
+"z": "你聽！那隻灰鸚鵡正在重複我們說的每句話。",
+"y": "Listen 叫你聽，表示現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is repeating。"
+},
+{
+"key": "Worn tires |are replaced| free of charge at this shop.",
+"a": "Worn tires ",
+"b": " for free at this shop every day.",
+"z": "這家店每天都免費更換磨平的輪胎。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are replaced。"
+},
+{
+"key": "They |have replaced| the roof of the old barn.",
+"a": "They ",
+"b": " the roof of the old barn twice since 2010.",
+"z": "2010 年到現在，他們已經換了兩次舊穀倉的屋頂。",
+"y": "since 2010（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have replaced。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "A reporter |is reporting| live from the stadium.",
+"a": "A reporter ",
+"b": " live from the stadium right now.",
+"z": "一位記者現在正在體育場現場報導。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is reporting。"
+},
+{
+"key": "Two students |have reported| a missing red bicycle.",
+"a": "Two students ",
+"b": " missing bicycles since Monday.",
+"z": "星期一到現在，有兩位學生回報腳踏車不見了。",
+"y": "since Monday（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have reported。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The old painting |was saved| from the fire.",
+"a": "The old painting ",
+"b": " from the fire last week.",
+"z": "上星期，那幅舊畫從火裡被救出來。",
+"y": "last week 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was saved。"
+},
+{
+"key": "The team |is saving| its best player for the final.",
+"a": "The team ",
+"b": " its best player for the final right now.",
+"z": "隊伍現在正把最好的球員留給決賽。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is saving。"
+},
+{
+"key": "They |have saved| three cats from that street.",
+"a": "They ",
+"b": " three cats from that street since May.",
+"z": "五月到現在，他們已經從那條街救了三隻貓。",
+"y": "since May（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have saved。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "All visitors |are searched| at the front desk.",
+"a": "All visitors ",
+"b": " at the front desk every day.",
+"z": "每天所有訪客都要在前台接受檢查。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are searched。"
+},
+{
+"key": "The two copies |are compared| line by line here.",
+"a": "The two copies ",
+"b": " line by line every time.",
+"z": "每一次，這兩份影本都會逐行比對。",
+"y": "every time 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are compared。"
+},
+{
+"key": "She |is comparing| prices on three different websites.",
+"a": "She ",
+"b": " prices on three different websites right now.",
+"z": "她現在正在三個不同的網站上比價。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is comparing。"
+},
+{
+"key": "These old maps |are copied| and kept in a box.",
+"a": "These old maps ",
+"b": " and kept in a box every year.",
+"z": "這些舊地圖每年都會影印一份收在箱子裡。",
+"y": "every year 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are copied。"
+},
+{
+"key": "She |has copied| the whole page by hand.",
+"a": "She ",
+"b": " ten pages by hand so far.",
+"z": "到目前為止，她已經用手抄了十頁。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has copied。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "The school badge |was designed| by a student.",
+"a": "The school badge ",
+"b": " by a student in 2005.",
+"z": "校徽是一位學生在 2005 年設計的。",
+"y": "in 2005 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was designed。"
+},
+{
+"key": "They |are designing| a new cover for the book.",
+"a": "They ",
+"b": " a new cover for the book right now.",
+"z": "他們現在正在為那本書設計新封面。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 are＋V-ing，所以用 are designing。"
+},
+{
+"key": "These films |are developed| in a very dark room.",
+"a": "In this shop, films ",
+"b": " in a dark room every day.",
+"z": "這家店每天都在暗房裡沖洗底片。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are developed。"
+},
+{
+"key": "The storm |is developing| quickly over the sea.",
+"a": "The storm ",
+"b": " quickly over the sea right now.",
+"z": "暴風現在正在海上快速形成。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is developing。"
+},
+{
+"key": "Her reading |has developed| a lot this term.",
+"a": "Her reading ",
+"b": " a lot since last term.",
+"z": "從上學期到現在，她的閱讀能力進步很多。",
+"y": "since last term（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has developed。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The ball |was kicked| over the high wall.",
+"a": "The ball ",
+"b": " over the high wall yesterday.",
+"z": "昨天球被踢過那道高牆。",
+"y": "yesterday 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was kicked。"
+},
+{
+"key": "Someone |is kicking| the back of my chair.",
+"a": "Someone ",
+"b": " the back of my chair right now.",
+"z": "現在有人正在踢我椅子的後面。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is kicking。"
+},
+{
+"key": "He |has kicked| three goals in this match.",
+"a": "He ",
+"b": " three goals in this match so far.",
+"z": "這場比賽到目前為止，他已經踢進三球。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has kicked。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "He |is promising| things he cannot really do.",
+"a": "Listen! He ",
+"b": " things he cannot do.",
+"z": "你聽！他正在答應他做不到的事。",
+"y": "Listen 叫你聽，表示現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is promising。"
+},
+{
+"key": "The prize |was received| by the youngest player.",
+"a": "The prize ",
+"b": " by the youngest player last night.",
+"z": "昨晚獎由最年輕的球員領走。",
+"y": "last night 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was received。"
+},
+{
+"key": "This shop |has served| the same soup for years.",
+"a": "This shop ",
+"b": " the same soup since 1990.",
+"z": "這家店從 1990 年到現在都賣同一道湯。",
+"y": "since 1990（從過去持續到現在）要配現在完成式 has＋過去分詞（p.p.），所以用 has served。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The puzzle |was solved| by a ten year old boy.",
+"a": "The puzzle ",
+"b": " by a ten-year-old boy last week.",
+"z": "那個謎題上星期被一個十歲男孩解開了。",
+"y": "last week 是過去的時間，而且主詞是「被」做的一方，用過去被動 was＋過去分詞（p.p.），所以用 was solved。"
+},
+{
+"key": "They |are solving| the water problem step by step.",
+"a": "They ",
+"b": " the water problem step by step right now.",
+"z": "他們現在正一步一步解決缺水問題。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 are＋V-ing，所以用 are solving。"
+},
+{
+"key": "Two new routes |are suggested| in this guide book.",
+"a": "Two new routes ",
+"b": " in this guide book every year.",
+"z": "這本導覽書每年都會建議兩條新路線。",
+"y": "every year 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are suggested。"
+},
+{
+"key": "He |has suggested| two places for the class trip.",
+"a": "He ",
+"b": " two places for the class trip so far.",
+"z": "到目前為止，他已經為校外教學提出兩個地點。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has suggested。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "New drivers |are trained| for a full month here.",
+"a": "New drivers ",
+"b": " here for a month every summer.",
+"z": "每年夏天，新駕駛都在這裡受訓一個月。",
+"y": "every summer 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are trained。"
+},
+{
+"key": "All the animals here |is treated| with great care.",
+"a": "Every sick animal here ",
+"b": " with great care every day.",
+"z": "這裡每隻生病的動物每天都受到細心照顧。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is treated。"
+},
+{
+"key": "The addresses |are typed| on small white labels.",
+"a": "The addresses ",
+"b": " on small white labels every morning.",
+"z": "每天早上，地址都會打在白色小標籤上。",
+"y": "every morning 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are typed。"
+},
+{
+"key": "A lot of water |is wasted| in this old building.",
+"a": "A lot of water ",
+"b": " in this old building every day.",
+"z": "這棟舊大樓每天都浪費很多水。",
+"y": "every day 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 is＋過去分詞（p.p.），所以用 is wasted。"
+},
+{
+"key": "They |have wasted| a whole week on this.",
+"a": "They ",
+"b": " two whole weeks on this since May.",
+"z": "五月到現在，他們已經在這件事上浪費了整整兩週。",
+"y": "since May（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have wasted。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "Gifts |are wrapped| free of charge at this counter.",
+"a": "Gifts ",
+"b": " for free at this counter every Christmas.",
+"z": "每年聖誕節，這個櫃台都免費包裝禮物。",
+"y": "every Christmas 說的是平常固定會做的事，而且主詞是「被」做的一方，用現在被動 are＋過去分詞（p.p.），所以用 are wrapped。"
+},
+{
+"key": "They |are wrapping| the books in brown paper.",
+"a": "They ",
+"b": " the books in brown paper right now.",
+"z": "他們現在正用牛皮紙包那些書。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 are＋V-ing，所以用 are wrapping。"
+},
+{
+"key": "The company |will employ| more students during the summer.",
+"a": "The company ",
+"b": " more students next summer.",
+"z": "那間公司明年暑假會雇用更多學生。",
+"y": "next summer 是未來的時間，用 will＋原形動詞，所以用 will employ。"
+},
+{
+"key": "The two teams |have exchanged| shirts after the friendly match.",
+"a": "The two teams ",
+"b": " shirts three times since 2015.",
+"z": "2015 年到現在，兩隊已經交換過三次球衣。",
+"y": "since 2015（從過去持續到現在）要配現在完成式 have＋過去分詞（p.p.），所以用 have exchanged。",
+"tc": "since＋過去的時間點，表示從那時候到現在，要配完成式。"
+},
+{
+"key": "The same player |has injured| three times this season.",
+"a": "The same player ",
+"b": " his knee three times so far this season.",
+"z": "這一季到目前為止，同一位球員膝蓋已經受傷三次。",
+"y": "so far（到目前為止）要配現在完成式 has＋過去分詞（p.p.），所以用 has injured。",
+"tc": "so far＝到目前為止，要配完成式。"
+},
+{
+"key": "This page |is loading| slowly whenever the signal is weak.",
+"a": "Wait! This page ",
+"b": " slowly right now.",
+"z": "等一下！這個網頁現在正慢慢載入。",
+"y": "right now 現在正在做，主詞自己在做這個動作（主動），用現在進行式 is＋V-ing，所以用 is loading。"
+},
+{
+"key": "Those two cars |were parked| right in front of the gate.",
+"a": "Those two cars ",
+"b": " right in front of the gate last night.",
+"z": "昨晚那兩台車停在大門正前方。",
+"y": "last night 是過去的時間，而且主詞是「被」做的一方，用過去被動 were＋過去分詞（p.p.），所以用 were parked。"
+}
+]

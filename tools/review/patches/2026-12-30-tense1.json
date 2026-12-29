@@ -1,0 +1,674 @@
+[
+{
+"key": "He |grew| up in Kaohsiung.",
+"a": "He ",
+"b": " up in Kaohsiung, but now he lives in Taipei.",
+"z": "他在高雄長大，但現在住在台北。",
+"y": "後面說 now（現在）住在台北，所以在高雄長大是以前的事，要用過去式 grew。"
+},
+{
+"key": "I |hate| waiting in long lines.",
+"a": "I ",
+"b": " waiting in long lines, so I always go early.",
+"z": "我討厭排長長的隊，所以我都很早去。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 I 不是第三人稱單數，動詞不加 s，所以用 hate。"
+},
+{
+"key": "Many people |admire| her courage.",
+"a": "Many people still ",
+"b": " her courage today.",
+"z": "到今天還有很多人欽佩她的勇氣。",
+"y": "句中有 still 和 today（到今天還是），說的是現在的事實，用現在式；主詞 people 是複數，動詞用原形（不加 s），所以用 admire。"
+},
+{
+"key": "Forrest Gump (阿甘) |ran| across the country for more than three years.",
+"a": "Forrest Gump (阿甘) ",
+"b": " across the country for more than three years before he stopped.",
+"z": "阿甘跑遍全國，跑了三年多才停下來。",
+"y": "句中另一個動詞 stopped 是過去式，說的是過去發生的同一件事，時態要一致，所以也用過去式 ran。"
+},
+{
+"key": "Frodo (佛羅多) |trusted| Sam with his life on the long journey.",
+"a": "Frodo (佛羅多) ",
+"b": " Sam with his life, and they both got home safely.",
+"z": "佛羅多把性命託付給山姆，最後兩個人都平安回家。",
+"y": "句中另一個動詞 got 是過去式，說的是過去發生的同一件事，時態要一致，所以也用過去式 trusted。"
+},
+{
+"key": "Only a few people |survived| the Titanic (鐵達尼號) disaster.",
+"a": "Only a few people ",
+"b": " the Titanic (鐵達尼號) disaster in 1912.",
+"z": "1912 年的鐵達尼號災難，只有少數人倖存。",
+"y": "句中有 in 1912，是過去發生的事，要用過去式，所以用 survived。"
+},
+{
+"key": "At the end of Inside Out (腦筋急轉彎), Riley finally |expressed| her feelings to her parents.",
+"a": "At the end of Inside Out (腦筋急轉彎), Riley finally ",
+"b": " her feelings, and her parents hugged her.",
+"z": "在《腦筋急轉彎》的最後，萊莉終於說出她的感受，爸媽抱住了她。",
+"y": "句中另一個動詞 hugged 是過去式，說的是過去發生的同一件事，時態要一致，所以也用過去式 expressed。"
+},
+{
+"key": "At first, Elsa (艾莎) |refused| to go back to Arendelle.",
+"a": "At first, Elsa (艾莎) ",
+"b": " to go back to Arendelle, but Anna didn't give up.",
+"z": "一開始，艾莎拒絕回到艾倫戴爾，但安娜沒有放棄。",
+"y": "後面的 didn't 說明這是過去發生的事，時態要一致，所以用過去式 refused。"
+},
+{
+"key": "Gandalf (甘道夫) |guided| the Hobbits through Middle-earth on their long journey.",
+"a": "Gandalf (甘道夫) ",
+"b": " the Hobbits through Middle-earth and helped them many times.",
+"z": "甘道夫帶領哈比人穿越中土世界，還幫了他們很多次。",
+"y": "和後面的 helped 一起說過去發生的事，時態要一致，所以也用過去式 guided。"
+},
+{
+"key": "The rainbow |will disappear| soon.",
+"a": "Take a photo now! The rainbow ",
+"b": " soon.",
+"z": "現在快拍照！彩虹很快就會消失。"
+},
+{
+"key": "My cousin |learns| new songs very quickly.",
+"a": "My cousin always ",
+"b": " new songs very quickly.",
+"z": "我表哥學新歌總是學得很快。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 My cousin 是第三人稱單數，所以用 learns。"
+},
+{
+"key": "He |sent| the package to the wrong address.",
+"a": "He ",
+"b": " the package to the wrong address last week.",
+"z": "他上星期把包裹寄到錯的地址。",
+"y": "句中有 last week，是過去發生的事，要用過去式，所以用 sent。"
+},
+{
+"key": "That little shop |sells| the best bread in town.",
+"a": "That little shop ",
+"b": " fresh bread every morning.",
+"z": "那家小店每天早上都賣新鮮的麵包。",
+"y": "句中有 every morning，是平常的習慣或事實，用現在式；主詞 That little shop 是第三人稱單數，所以用 sells。"
+},
+{
+"key": "He |sold| his old guitar to a classmate.",
+"a": "He ",
+"b": " his old guitar to a classmate last month.",
+"z": "他上個月把舊吉他賣給一個同學。",
+"y": "句中有 last month，是過去發生的事，要用過去式，所以用 sold。"
+},
+{
+"key": "She |won| first prize at the music contest.",
+"a": "She ",
+"b": " first prize at the music contest last year.",
+"z": "她去年在音樂比賽得了第一名。",
+"y": "句中有 last year，是過去發生的事，要用過去式，所以用 won。"
+},
+{
+"key": "He |brought| his little brother to the party.",
+"a": "He ",
+"b": " his little brother to the party last night.",
+"z": "他昨晚把弟弟帶去派對。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 brought。"
+},
+{
+"key": "He |spent| the whole afternoon in the library.",
+"a": "He ",
+"b": " the whole afternoon in the library yesterday.",
+"z": "他昨天整個下午都在圖書館。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 spent。"
+},
+{
+"key": "He |grew| ten centimeters in one single summer.",
+"a": "He ",
+"b": " ten centimeters last summer.",
+"z": "他去年暑假長高了十公分。",
+"y": "句中有 last summer，是過去發生的事，要用過去式，所以用 grew。"
+},
+{
+"key": "This plant |grows| well even in a dark corner.",
+"a": "This kind of plant usually ",
+"b": " well in a dark corner.",
+"z": "這種植物在暗角通常也長得很好。",
+"y": "句中有 usually，是平常的習慣或事實，用現在式；主詞 This kind of plant 是第三人稱單數，所以用 grows。"
+},
+{
+"key": "His grandfather |built| this house all by himself.",
+"a": "His grandfather ",
+"b": " this house all by himself in 1960.",
+"z": "他爺爺在 1960 年獨力蓋了這棟房子。",
+"y": "句中有 in 1960，是過去發生的事，要用過去式，所以用 built。"
+},
+{
+"key": "She |hid| the letter inside an old book.",
+"a": "She ",
+"b": " the letter inside an old book last night.",
+"z": "她昨晚把那封信藏在一本舊書裡。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 hid。"
+},
+{
+"key": "The thief |stole| three phones that same night.",
+"a": "The thief ",
+"b": " three phones last night.",
+"z": "那個小偷昨晚偷了三支手機。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 stole。"
+},
+{
+"key": "My mother |understands| three different languages very well.",
+"a": "My mother ",
+"b": " three languages, so people often ask her for help.",
+"z": "我媽媽懂三種語言，所以常有人請她幫忙。",
+"y": "後面說別人 often（常常）請她幫忙，說的是現在的事實，用現在式；主詞 My mother 是第三人稱單數，所以用 understands。"
+},
+{
+"key": "He |drew| a map for us on a napkin.",
+"a": "He ",
+"b": " a map for us on a napkin last night.",
+"z": "他昨晚在餐巾紙上幫我們畫了一張地圖。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 drew。"
+},
+{
+"key": "My little sister |follows| me everywhere I go.",
+"a": "My little sister always ",
+"b": " me everywhere I go.",
+"z": "我妹妹總是跟著我到處走。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 My little sister 是第三人稱單數，所以用 follows。"
+},
+{
+"key": "My grandfather |laughs| at his own jokes.",
+"a": "My grandfather always ",
+"b": " at his own jokes.",
+"z": "我爺爺總是笑自己的笑話。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 My grandfather 是第三人稱單數，所以用 laughs。"
+},
+{
+"key": "He |ordered| two bowls of noodles for us.",
+"a": "He ",
+"b": " two bowls of noodles for us an hour ago.",
+"z": "他一小時前幫我們點了兩碗麵。",
+"y": "句中有 an hour ago，是過去發生的事，要用過去式，所以用 ordered。"
+},
+{
+"key": "A thick shell |protects| the turtle from danger.",
+"a": "A turtle's thick shell always ",
+"b": " it from danger.",
+"z": "烏龜厚厚的殼總是保護牠不受危險。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 A turtle's thick shell 是第三人稱單數，所以用 protects。"
+},
+{
+"key": "This road |reaches| the beach in just ten minutes.",
+"a": "The first bus ",
+"b": " the beach at seven every morning.",
+"z": "第一班公車每天早上七點到海邊。",
+"y": "句中有 every morning，是平常的習慣或事實，用現在式；主詞 The first bus 是第三人稱單數，所以用 reaches。"
+},
+{
+"key": "He |refused| to answer any of our questions.",
+"a": "He ",
+"b": " to answer our questions yesterday.",
+"z": "他昨天拒絕回答我們的問題。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 refused。"
+},
+{
+"key": "She |reminded| me of my own little sister.",
+"a": "She ",
+"b": " me of my little sister when we first met.",
+"z": "我們第一次見面的時候，她讓我想起我妹妹。",
+"y": "when we first met 的 met 是過去式，說的是過去的事，時態要一致，所以用 reminded。"
+},
+{
+"key": "She |reported| the broken window to her teacher.",
+"a": "She ",
+"b": " the broken window to her teacher yesterday.",
+"z": "她昨天向老師報告窗戶破了。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 reported。"
+},
+{
+"key": "My little brother |copies| everything I do.",
+"a": "My little brother always ",
+"b": " everything I do.",
+"z": "我弟弟總是模仿我做的每件事。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 My little brother 是第三人稱單數，所以用 copies。"
+},
+{
+"key": "His interest in music |developed| very early.",
+"a": "His interest in music ",
+"b": " when he was five.",
+"z": "他五歲的時候對音樂產生了興趣。",
+"y": "when he was five 的 was 是過去式，說的是過去的事，時態要一致，所以用 developed。"
+},
+{
+"key": "My father |enjoys| working in the garden.",
+"a": "My father ",
+"b": " working in the garden every weekend.",
+"z": "我爸爸每個週末都喜歡在花園裡做事。",
+"y": "句中有 every weekend，是平常的習慣或事實，用現在式；主詞 My father 是第三人稱單數，所以用 enjoys。"
+},
+{
+"key": "He |kicked| the ball over the high fence.",
+"a": "He ",
+"b": " the ball over the high fence yesterday.",
+"z": "他昨天把球踢過那道高圍籬。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 kicked。"
+},
+{
+"key": "This blue scarf |matches| your eyes perfectly.",
+"a": "Put this blue scarf on! It ",
+"b": " your eyes perfectly.",
+"z": "圍上這條藍圍巾吧！它跟你的眼睛很搭。",
+"y": "說的是眼前這條圍巾，是現在的事實，用現在式；主詞 It 是第三人稱單數，動詞字尾 ch 要加 es，所以用 matches。"
+},
+{
+"key": "She |entered| the room without making a sound.",
+"a": "She ",
+"b": " the room without making a sound last night.",
+"z": "她昨晚一聲不響地進了房間。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 entered。"
+},
+{
+"key": "My brother |hates| waiting in long lines.",
+"a": "My brother ",
+"b": " waiting in long lines, so he never goes there.",
+"z": "我哥哥討厭排長長的隊，所以從來不去那裡。",
+"y": "後面說他 never goes（從來不去），說的是平常的事實，用現在式；主詞 My brother 是第三人稱單數，所以用 hates。"
+},
+{
+"key": "This set |includes| four plates and four cups.",
+"a": "This set ",
+"b": " four plates, and it comes with four cups.",
+"z": "這一套包含四個盤子，還附四個杯子。",
+"y": "和後面的 comes 一起說現在的事實，用現在式；主詞 This set 是第三人稱單數，所以用 includes。"
+},
+{
+"key": "The sun |rose| behind the tall mountain.",
+"a": "The sun ",
+"b": " behind the tall mountain at five yesterday.",
+"z": "昨天五點，太陽從那座高山後面升起。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 rose。"
+},
+{
+"key": "They |searched| the whole house for the lost ring.",
+"a": "They ",
+"b": " the whole house for the lost ring last night.",
+"z": "他們昨晚找遍整間房子，要找那只弄丟的戒指。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 searched。"
+},
+{
+"key": "She |seems| happy about the good news.",
+"a": "Look at her smile! She ",
+"b": " happy about the good news.",
+"z": "你看她的笑容！她對這個好消息好像很開心。",
+"y": "Look 叫你看現在的她，說的是現在的樣子，用現在式；主詞 She 是第三人稱單數，所以用 seems。"
+},
+{
+"key": "The whole class |seemed| confused by that question.",
+"a": "The whole class ",
+"b": " confused by that question yesterday.",
+"z": "昨天全班看起來都被那個問題弄混了。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 seemed。"
+},
+{
+"key": "He |shouted| my name from across the street.",
+"a": "He ",
+"b": " my name from across the street yesterday.",
+"z": "他昨天從街對面喊我的名字。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 shouted。"
+},
+{
+"key": "They |stayed| in a tent for two nights.",
+"a": "They ",
+"b": " in a tent for two nights last week.",
+"z": "他們上星期在帳篷裡住了兩晚。",
+"y": "句中有 last week，是過去發生的事，要用過去式，所以用 stayed。"
+},
+{
+"key": "He |suggested| a different plan at the meeting.",
+"a": "He ",
+"b": " a different plan at the meeting yesterday.",
+"z": "他在昨天的會議上提出一個不同的計畫。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 suggested。"
+},
+{
+"key": "This soup |tastes| much better with salt.",
+"a": "Soup always ",
+"b": " better with a little salt.",
+"z": "湯加一點鹽總是比較好喝。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 Soup 是第三人稱單數，所以用 tastes。"
+},
+{
+"key": "He |threw| the stone into the deep pond.",
+"a": "He ",
+"b": " the stone into the deep pond an hour ago.",
+"z": "他一小時前把石頭丟進深池塘。",
+"y": "句中有 an hour ago，是過去發生的事，要用過去式，所以用 threw。"
+},
+{
+"key": "We |traveled| by train all the way there.",
+"a": "We ",
+"b": " by train all the way there last summer.",
+"z": "去年夏天我們一路搭火車去那裡。",
+"y": "句中有 last summer，是過去發生的事，要用過去式，所以用 traveled。"
+},
+{
+"key": "The doctor |treated| his cut right away.",
+"a": "The doctor ",
+"b": " his cut right away last night.",
+"z": "昨晚醫生立刻處理他的傷口。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 treated。"
+},
+{
+"key": "She |types| faster than anyone in the class.",
+"a": "She always ",
+"b": " faster than anyone in the class.",
+"z": "她打字總是比班上任何人都快。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 She 是第三人稱單數，所以用 types。"
+},
+{
+"key": "He |wasted| the whole morning playing games.",
+"a": "He ",
+"b": " the whole morning playing games yesterday.",
+"z": "他昨天浪費了整個早上打遊戲。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 wasted。"
+},
+{
+"key": "This machine |adds| the numbers for you.",
+"a": "Just press this button, and the machine ",
+"b": " the numbers for you.",
+"z": "只要按這個按鈕，機器就會幫你把數字加起來。",
+"y": "說的是這台機器平常的功能（一按就會），用現在式；主詞 the machine 是第三人稱單數，所以用 adds。"
+},
+{
+"key": "A small white boat |appeared| far out at sea.",
+"a": "A small white boat ",
+"b": " far out at sea an hour ago.",
+"z": "一小時前，一艘白色小船出現在遠遠的海上。",
+"y": "句中有 an hour ago，是過去發生的事，要用過去式，所以用 appeared。"
+},
+{
+"key": "This rule |applies| to everyone in the class.",
+"a": "This rule ",
+"b": " to everyone, so you must follow it, too.",
+"z": "這個規定適用每個人，所以你也必須遵守。",
+"y": "說的是現在還有效的規定，用現在式；主詞 This rule 是第三人稱單數，apply 去 y 加 ies，所以用 applies。"
+},
+{
+"key": "My cat |avoids| water at all costs.",
+"a": "My cat always ",
+"b": " water.",
+"z": "我的貓總是避開水。",
+"y": "句中有 always，是平常的習慣或事實，用現在式；主詞 My cat 是第三人稱單數，所以用 avoids。"
+},
+{
+"key": "Nobody in this town |believes| that story any more.",
+"a": "Nobody in this town ",
+"b": " that story now.",
+"z": "這個鎮上現在沒有人相信那個故事。",
+"y": "句中有 now，說的是現在的事實，用現在式；Nobody 當單數，所以用 believes。"
+},
+{
+"key": "A strong wind |blew| the door shut.",
+"a": "A strong wind ",
+"b": " the door shut last night.",
+"z": "昨晚一陣強風把門吹關上。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 blew。"
+},
+{
+"key": "He |climbed| the tall tree without any help.",
+"a": "He ",
+"b": " the tall tree without any help yesterday.",
+"z": "他昨天沒人幫忙就爬上那棵高樹。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 climbed。"
+},
+{
+"key": "She really |cares| about all her students.",
+"a": "She often calls her students because she really ",
+"b": " about them.",
+"z": "她常打電話給學生，因為她真的很在乎他們。",
+"y": "前面的 calls 是現在式，說的是平常的事實，時態要一致；主詞 she 是第三人稱單數，所以用 cares。"
+},
+{
+"key": "A loose wire |caused| the whole blackout.",
+"a": "A loose wire ",
+"b": " the whole blackout last night.",
+"z": "昨晚是一條鬆掉的電線造成整場停電。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 caused。"
+},
+{
+"key": "The dog |chased| the cat up the tree.",
+"a": "The dog ",
+"b": " the cat up the tree an hour ago.",
+"z": "一小時前，那隻狗把貓追上樹。",
+"y": "句中有 an hour ago，是過去發生的事，要用過去式，所以用 chased。"
+},
+{
+"key": "Several parents |complained| about the new rule.",
+"a": "Several parents ",
+"b": " about the new rule last week.",
+"z": "上星期有幾位家長抱怨那項新規定。",
+"y": "句中有 last week，是過去發生的事，要用過去式，所以用 complained。"
+},
+{
+"key": "This box |contains| all my old letters.",
+"a": "Don't throw that box away! It ",
+"b": " all my old letters.",
+"z": "不要把那個箱子丟掉！裡面裝著我所有的舊信。",
+"y": "說的是那個箱子現在的樣子，用現在式；主詞 It 是第三人稱單數，所以用 contains。"
+},
+{
+"key": "The bag |contained| nothing but old paper.",
+"a": "The bag ",
+"b": " nothing but old paper when I opened it.",
+"z": "我打開那個袋子的時候，裡面只有舊紙。",
+"y": "when I opened it 的 opened 是過去式，說的是過去的事，時態要一致，所以用 contained。"
+},
+{
+"key": "The rain |continued| all through the night.",
+"a": "The rain ",
+"b": " all night, and the road was wet this morning.",
+"z": "雨下了一整晚沒停，今天早上路是濕的。",
+"y": "後面的 was 是過去式，說的是已經發生的事，時態要一致，所以用 continued。"
+},
+{
+"key": "The fire |destroyed| half of the old market.",
+"a": "The fire ",
+"b": " half of the old market in 2010.",
+"z": "2010 年那場火摧毀了半個舊市場。",
+"y": "句中有 in 2010，是過去發生的事，要用過去式，所以用 destroyed。"
+},
+{
+"key": "The dog |dug| a deep hole in the garden.",
+"a": "The dog ",
+"b": " a deep hole in the garden last night.",
+"z": "那隻狗昨晚在花園挖了一個深洞。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 dug。"
+},
+{
+"key": "We |discussed| the problem for two whole hours.",
+"a": "We ",
+"b": " the problem for two whole hours yesterday.",
+"z": "昨天那個問題我們討論了整整兩小時。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 discussed。"
+},
+{
+"key": "She |earns| enough to support her whole family.",
+"a": "She ",
+"b": " enough every month to support her whole family.",
+"z": "她每個月賺的錢足夠養全家。",
+"y": "句中有 every month，是平常的習慣或事實，用現在式；主詞 She 是第三人稱單數，所以用 earns。"
+},
+{
+"key": "He |earned| a little money by washing cars.",
+"a": "He ",
+"b": " a little money by washing cars last summer.",
+"z": "他去年夏天靠洗車賺了一點錢。",
+"y": "句中有 last summer，是過去發生的事，要用過去式，所以用 earned。"
+},
+{
+"key": "Her kind words |encouraged| me to try again.",
+"a": "When I failed, her kind words ",
+"b": " me to try again.",
+"z": "我失敗的時候，她親切的話鼓勵我再試一次。",
+"y": "When I failed 的 failed 是過去式，說的是過去的事，時態要一致，所以用 encouraged。"
+},
+{
+"key": "The school year |ends| in late June.",
+"a": "The school year ",
+"b": " in late June every year.",
+"z": "每年學年都在六月底結束。",
+"y": "句中有 every year，是平常的習慣或事實，用現在式；主詞 The school year 是第三人稱單數，所以用 ends。"
+},
+{
+"key": "The thief |escaped| through a back window.",
+"a": "The thief ",
+"b": " through a back window last night.",
+"z": "小偷昨晚從後窗逃走。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 escaped。"
+},
+{
+"key": "Nobody |expected| him to win that race.",
+"a": "Nobody ",
+"b": " him to win that race last year.",
+"z": "去年沒有人預期他會贏那場比賽。",
+"y": "句中有 last year，是過去發生的事，要用過去式，所以用 expected。"
+},
+{
+"key": "She |expressed| her thanks in a short note.",
+"a": "She ",
+"b": " her thanks in a short note yesterday.",
+"z": "她昨天在一張短信裡表達謝意。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 expressed。"
+},
+{
+"key": "The two teams |fought| hard for every point.",
+"a": "The two teams ",
+"b": " hard for every point last night.",
+"z": "昨晚兩隊為了每一分拚命奮戰。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 fought。"
+},
+{
+"key": "The leaf |floated| slowly down the stream.",
+"a": "The leaf ",
+"b": " slowly down the stream, and then it was gone.",
+"z": "那片葉子慢慢順著溪流漂下去，然後就不見了。",
+"y": "後面的 was 是過去式，說的是過去發生的事，時態要一致，所以用 floated。"
+},
+{
+"key": "His mother |forgave| him almost right away.",
+"a": "His mother ",
+"b": " him right away last night.",
+"z": "昨晚他媽媽立刻就原諒他。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 forgave。"
+},
+{
+"key": "A very big crowd |gathered| outside the stadium.",
+"a": "A very big crowd ",
+"b": " outside the stadium last night.",
+"z": "昨晚一大群人聚集在體育場外。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 gathered。"
+},
+{
+"key": "An old man |guided| us through the dark forest.",
+"a": "An old man ",
+"b": " us through the dark forest last night.",
+"z": "昨晚一位老先生帶我們穿過那片暗森林。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 guided。"
+},
+{
+"key": "The owner |hired| her on the same day.",
+"a": "The owner ",
+"b": " her last Monday.",
+"z": "老闆上星期一僱用了她。",
+"y": "句中有 last Monday，是過去發生的事，要用過去式，所以用 hired。"
+},
+{
+"key": "She |hugged| her mother at the airport gate.",
+"a": "She ",
+"b": " her mother at the airport yesterday.",
+"z": "她昨天在機場抱了她媽媽。",
+"y": "句中有 yesterday，是過去發生的事，要用過去式，所以用 hugged。"
+},
+{
+"key": "That one book |influenced| his whole career.",
+"a": "That one book ",
+"b": " him a lot when he was young.",
+"z": "他年輕的時候，那一本書影響他很大。",
+"y": "when he was young 的 was 是過去式，說的是過去的事，時態要一致，所以用 influenced。"
+},
+{
+"key": "Those hard-working students |deserve| a long rest.",
+"a": "The exam is over! Those hard-working students ",
+"b": " a long rest now.",
+"z": "考試結束了！那些努力的學生現在值得好好休息。",
+"y": "句中有 now，說的是現在的事實，用現在式；主詞 students 是複數，動詞不加 s，所以用 deserve。"
+},
+{
+"key": "Few students here |own| a smartphone of their own.",
+"a": "These days, most students ",
+"b": " a smartphone.",
+"z": "現在大部分的學生都有自己的智慧型手機。",
+"y": "These days 是「現在、這陣子」，用現在式；主詞 students 是複數，動詞不加 s，所以用 own。"
+},
+{
+"key": "I really |appreciate| your help.",
+"o": {
+"appreciated": [
+"to appreciate",
+"appreciates"
+]
+},
+"y": "說的是我現在的感受，用現在式；主詞 I 後面的動詞不加 s，所以用 appreciate。"
+},
+{
+"key": "Does reading help |improve| your English?",
+"o": {
+"to improve": [
+"improves",
+"improved"
+]
+}
+},
+{
+"key": "Washing your hands helps |kill| most germs.",
+"o": {
+"to kill": [
+"kills",
+"killed"
+]
+}
+},
+{
+"key": "The teacher saw a boy |cheating| during the quiet test.",
+"o": {
+"cheat": [
+"cheats",
+"cheated"
+]
+}
+},
+{
+"key": "Look at the scoreboard! We are |winning| at last.",
+"y": "Look 叫你看現在的比數，表示正在進行；我方自己在贏（主動），所以用 are＋V-ing：winning。"
+},
+{
+"key": "He hates |spending| money on expensive clothes.",
+"y": "hate（討厭）後面可以接動名詞 V-ing：hates spending。"
+},
+{
+"key": "The whole class |celebrated| together last Friday.",
+"y": "句中有 last Friday，是過去發生的事，要用過去式，所以用 celebrated。"
+},
+{
+"key": "My aunt |exercises| for an hour before work.",
+"a": "My aunt ",
+"b": " for an hour every morning before work.",
+"z": "我阿姨每天早上上班前運動一小時。",
+"y": "句中有 every morning，是平常的習慣，用現在式；主詞 My aunt 是第三人稱單數，所以用 exercises。"
+},
+{
+"key": "He is |hanging out| with friends now.",
+"y": "句中有 now，be 動詞（is）＋V-ing 是進行式，表示正在做，所以用 hanging out。"
+},
+{
+"key": "We are |hanging out| at the mall now.",
+"y": "句中有 now，be 動詞（are）＋V-ing 是進行式，表示正在做，所以用 hanging out。"
+}
+]

@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""最後一關：把已經做好的題目改句子、改詳解、換誘答（題號和答案位置不變）。
+
+來源 tools/review/patches/*.json，每一筆：
+  {"key": "空格前|答案|空格後"（改之前的樣子）, "a": 新的空格前, "b": 新的空格後, "z": 新的中文, "y": 新的詳解, "yc": …, "tc": …, "o": {舊誘答: 新誘答，或是一串備案}}
+"k" 是題型，沒寫就是動詞題（verb）。沒寫的欄位照舊。同一句如果在題庫裡出現兩次，兩題都會改。
+
+為什麼要有這一支（2026-12-30）：動詞題有一批「文法上兩個選項都對」的句子，例如
+He ____ my name from across the street.（shouted／shouts 都通），學生只能用猜的，詳解又說「敘述已發生的事」。
+題目散在 bank_base.json、u5／u6 好幾個來源，題號又是照原來的句子記的；在這裡統一改，題號才不會跑掉。
+"""
+import glob, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import inflect
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BANK = os.path.join(ROOT, 'docs', 'bank.json')
+
+
+def key(q): return '%s|%s|%s' % (q.get('a', ''), q['o'][q['c']], q.get('b', ''))
+
+
+def main():
+    d = json.load(open(BANK, encoding='utf-8')); bank = d['bank']; gl = d['gl']; pairs = isinstance(gl, list); G = dict(gl) if pairs else gl
+    P = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, 'tools', 'review', 'patches', '*.json'))):
+        for p in json.load(open(f, encoding='utf-8')):
+            assert p['key'] not in P, '同一句改兩次：' + p['key']
+            P[p['key']] = p
+    hit = set(); n = 0
+    for q in bank:
+        p = P.get(key(q))
+        if not p or q['k'] != p.get('k', 'verb'): continue   # 同一句常常也有單字題版本（誘答不一樣），那一題不動
+        hit.add(p['key']); n += 1; w0 = q['o'][q['c']]
+        for f in ('a', 'b', 'z', 'y', 'yc', 'tc', 'x', 'm'):
+            if f in p:
+                if p[f] == '': q.pop(f, None)
+                else: q[f] = p[f]
+        for old, new in p.get('o', {}).items():
+            if old not in q['o']: continue   # 同一句的另一個版本，本來就沒有這個誘答
+            new = next(n for n in (new if isinstance(new, list) else [new]) if n not in q['o']); q['o'][q['o'].index(old)] = new
+            if q['k'] == 'verb': G.setdefault('v|%s|%s' % (q['w'], new), inflect.form_label(q['w'], new) or G.get(new, ''))
+        assert q['o'][q['c']] == w0
+    miss = set(P) - hit
+    if miss: sys.exit('對不到的句子（來源改過了？）：\n' + '\n'.join(sorted(miss)[:20]))
+    if pairs: d['gl'] = [[k, v] for k, v in G.items()] if len(G) != len(gl) else gl
+    json.dump(d, open(BANK, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print('patch_items：改了 %d 題（%d 句）' % (n, len(P)))
+
+
+if __name__ == '__main__': main()
