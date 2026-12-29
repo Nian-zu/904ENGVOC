@@ -402,6 +402,8 @@ _want = set(_re.findall(r"[{(]\s*type: '([a-z]+)'", _web)) - {'warn'}
 _have = _re.findall(r"body\.type === '([a-z]+)'", _gs)
 for _t in sorted(_want - set(_have)): errs.append("網頁會送 type: '%s'，Code.gs 沒有處理" % _t)
 for _t in sorted({x for x in _have if _have.count(x) > 1}): errs.append("Code.gs 有兩個地方處理 type '%s'，後面那個永遠不會執行" % _t)
+# 回憶盒的升級規則兩邊要一樣（網頁先算給學生看，伺服器之後會蓋過去；不一樣的話學生會看到剛升級的字又掉回來）
+if _re.search(r'BXGAP = (\[[\d, ]+\])', _web).group(1) != _re.search(r'BOX_GAP = (\[[\d, ]+\])', _gs).group(1): errs.append('回憶盒：index.html 的 BXGAP 和 Code.gs 的 BOX_GAP 不一樣')
 # 單字接龍的字表：網頁和 Apps Script 都讀這一份
 from chain_words import words as _chain
 _ch = json.load(open(os.path.join(ROOT, 'docs', 'chain.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'docs', 'chain.json')) else {}

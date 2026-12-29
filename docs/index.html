@@ -713,6 +713,8 @@ body.tabs #loginBox{display:none}
 .tfcard{border-color:#3f4f8f}.tfbar{position:relative;height:30px;border-radius:99px;background:#d9dcec;overflow:hidden;margin:6px 0}.tfbar i{position:absolute;inset:0 auto 0 0;background:#8fa0e6;border-radius:99px;transition:width .5s}.tfbar.ok i{background:#7fce9b}.tfbar b{position:absolute;inset:0;display:grid;place-items:center;color:#1c2321;font-size:.95rem}
 .tfwarn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:#2b3154;color:#fff;border-radius:14px;padding:9px 14px;margin:8px 0;line-height:1.55}.tfwarn small{color:#dfe3ff}
 .tfmk{border:1px dashed #a0672a;border-radius:14px;padding:9px 12px;margin:8px 0}.tfrow{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;margin-top:7px}.tfrow small{display:block;color:var(--muted)}.tfrow.mine{outline:2px solid #a0672a;outline-offset:3px;border-radius:10px}.tfrow .sure{background:#c2412d;color:#fff}
+#rBx{border:2px solid #2f8a72;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.6}.bxup{display:flex;flex-wrap:wrap;gap:6px;margin:5px 0}.bxup span{border:1px solid var(--line);border-radius:99px;padding:3px 11px;background:var(--card);white-space:nowrap}
+.bxcard{border-color:#2f8a72}.bxbtn{background:#2f7a66}.bxbtn:hover{background:#235f4f}.bxs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:end;text-align:center;margin:8px 0;line-height:1.3;font-size:1.25rem}.bxs span{display:grid;justify-items:center;gap:2px}.bxs b{font-size:1rem}.bxs i{display:block;width:70%;max-width:46px;background:#7cc4ae;border-radius:6px 6px 0 0}.bxs small{font-size:.74rem;color:var(--muted)}
 #rCs{border:2px solid #b8862b;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.6}#rTf{border:2px solid #3f4f8f;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.7}#rTf .big{font-size:1.2rem;font-weight:800}
 .trmany{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:330px;margin:0 auto}
 /* ===== 一起玩：單字接龍、擂台 ===== */
@@ -935,6 +937,7 @@ body.tabs #loginBox{display:none}
   <div class="chcard hidden" id="clsCard"></div>
   </div>
   <div class="tp" data-tab="free">
+  <div class="chcard bxcard hidden" id="bxCard"></div>
   <div class="chcard excard hidden" id="exCard"></div>
   <div class="field">
     <div class="label">教材</div>
@@ -1179,6 +1182,7 @@ body.tabs #loginBox{display:none}
   <div id="rBoss" class="hidden"></div>
   <div class="score"><span class="big" id="rScore"></span><span id="rDetail"></span></div>
   <div class="upload" id="rUpload" role="status"></div>
+  <div id="rBx" class="hidden" role="status"></div>
   <div id="rTf" class="hidden" role="status"></div>
   <div id="rCs" class="hidden" role="status"></div>
   <div id="rSquad" class="hidden" role="status"></div>
@@ -1961,7 +1965,7 @@ function next(){
   s.i++; if (s.i >= s.items.length) finish(); else show();
 }
 function finish(){
-  const s = session;
+  const s = session; bxDone(s);
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
   if (s.duel && s.log.length) setTimeout(() => finishDuel(s), 300);
@@ -2267,7 +2271,7 @@ function drawChallenge(before){
   $('survBtn').onclick = startSurv;
   if ($('restBuy')) $('restBuy').onclick = () => restDo('buy');
   if ($('restSave')) $('restSave').onclick = () => restDo('save');
-  sawIn(); drawThief(before); drawSquad(before); drawTog(before); drawCase(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); drawAgenda(); $('meAsk').classList.toggle('hidden', !j.play);
+  sawIn(); drawThief(before); drawSquad(before); drawTog(before); drawCase(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); bxDraw(); drawAgenda(); $('meAsk').classList.toggle('hidden', !j.play);
   if (before) {   // 剛交卷：新完成的挑戰給個慶祝
     const fresh = j.quests.filter((q, i) => q.val >= q.need && !(before.quests[i] && before.quests[i].val >= before.quests[i].need));
     if (fresh.length && !$('result').classList.contains('hidden')) {
@@ -2702,7 +2706,7 @@ const EX = {seat: '', seen: null, at: 0, land: null, ok: false};
 const exUnpack = t => { const s = new Set(); let p = 0; if (t) t.split(',').forEach(x => { p += parseInt(x, 36); s.add(p); }); return s; };
 const exPack = s => { let p = 0; return [...s].sort((a, b) => a - b).map(x => { const d = x - p; p = x; return d.toString(36); }).join(','); };
 function exSave(){ try { localStorage.setItem('seen1', JSON.stringify({seat: EX.seat, at: EX.at, t: exPack(EX.seen)})); } catch (e) {} }
-function exHide(){ EX.seat = ''; EX.seen = null; EX.at = 0; EX.ok = false; $('exCard').classList.add('hidden'); }
+function exHide(){ BX.seat = ''; BX.m = null; $('bxCard').classList.add('hidden'); EX.seat = ''; EX.seen = null; EX.at = 0; EX.ok = false; $('exCard').classList.add('hidden'); }
 async function exFetch(){
   const seat = $('seat').value, ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
   const to = ac ? setTimeout(() => ac.abort(), 60000) : 0;   // 第一次有人用要整張建索引，會比較久
@@ -2714,7 +2718,7 @@ async function exFetch(){
     const got = exUnpack(j.seen);
     if (EX.seat === seat && EX.seen) EX.seen.forEach(x => got.add(x));   // 剛寫完、還沒上傳成功的也算做過
     Object.assign(EX, {seat, seen: got, at: Date.now(), ok: true});
-    exSave(); return true;
+    exSave(); if (typeof j.box === 'string') bxSet(seat, j.box); return true;
   } catch (e) { return false; } finally { clearTimeout(to); }
 }
 async function exRefresh(){
@@ -2724,8 +2728,8 @@ async function exRefresh(){
     exHide();
     try { const c = JSON.parse(localStorage.getItem('seen1') || 'null'); if (c && c.seat === seat) Object.assign(EX, {seat, at: c.at, seen: exUnpack(c.t), ok: true}); } catch (e) {}
   }
-  exDraw();
-  if (Date.now() - EX.at > 6 * 3600 * 1000) { await new Promise(r => setTimeout(r, 4000)); if (seat === $('seat').value && PIN_OK && await exFetch()) exDraw(); }
+  exDraw(); bxLoad(); bxDraw();
+  if (Date.now() - EX.at > 6 * 3600 * 1000) { await new Promise(r => setTimeout(r, 4000)); if (seat === $('seat').value && PIN_OK && await exFetch()) { exDraw(); bxDraw(); drawAgenda(); } }
 }
 async function exLand(){
   if (!EX.land) EX.land = await fetch('land.json').then(r => { if (!r.ok) throw 0; return r.json(); });
@@ -2792,6 +2796,53 @@ async function startExplore(){
 function exDone(s){   // 上傳成功後把這份的題號記成走過
   if (!EX.seen || EX.seat !== $('seat').value) return;
   s.log.forEach(a => EX.seen.add(a[0])); exSave(); exDraw();
+}
+
+// ===== 📦 回憶盒：快忘記的時候再碰一次（12/29）=====
+// 每個字記「第幾級、哪一天升到這一級」，規則和 Code.gs 的 boxStep_ 一樣（改一邊要改另一邊；check_bank.py 會比對間隔的天數）。
+// 資料跟探險同一次請求拿回來（j.box），這台裝置留一份；寫完考卷先在這裡算給學生看，下次連線再以伺服器的為準。
+// 到期的字常常有好幾百個，**不要顯示「還欠幾個」**：只說今天的 10 個，和已經記牢幾個。
+const BXGAP = [0, 3, 7, 14, 30], BXI = ['💭', '🌱', '🌿', '🌳', '🌲', '💎'], BXN = ['想不起來', '剛認識', '隔 3 天', '隔 1 週', '隔 2 週', '記牢了'];
+const BX = {seat: '', m: null, day: -1}; let BXTRY = '';
+const bxToday = () => Math.round((Date.parse(new Date(Date.now() + 288e5).toISOString().slice(0, 10)) - Date.parse('2026-11-16')) / 864e5);
+const bxStep = (x, ok, d) => !ok ? [0, d] : !x || !x[0] ? [1, d] : x[0] < 5 && d - x[1] >= BXGAP[x[0]] ? [x[0] + 1, d] : x;
+const bxDue = (x, d) => x[0] === 0 ? x[1] < d : x[0] < 5 && d - x[1] >= BXGAP[x[0]];
+function bxSet(seat, t){ const m = new Map(); if (t) t.split('|').forEach(x => { const i = x.lastIndexOf('='); if (i > 0) m.set(x.slice(0, i), [+x[i + 1], parseInt(x.slice(i + 2), 36) || 0]); }); if (BX.seat !== seat) BX.day = -1; BX.seat = seat; BX.m = m; bxSave(); }
+function bxSave(){ try { localStorage.setItem('box1', JSON.stringify({seat: BX.seat, day: BX.day, t: [...BX.m].map(([w, x]) => w + '=' + x[0] + x[1].toString(36)).join('|')})); } catch (e) {} }
+function bxLoad(){ const seat = $('seat').value; if (BX.seat === seat && BX.m) return; try { const c = JSON.parse(localStorage.getItem('box1') || 'null'); if (c && c.seat === seat) { const d = c.day; bxSet(seat, c.t); BX.day = d; bxSave(); } } catch (e) {} }
+const bxCount = () => { const c = [0, 0, 0, 0, 0, 0]; BX.m.forEach(x => c[x[0]]++); return c; };
+function bxDraw(){
+  const el = $('bxCard'), seat = $('seat').value; if (CH && CH.box && CH.seat === seat && PIN_OK && !BX.m && BXTRY !== seat) {   // 這台裝置還沒有回憶盒的資料：等一下再去拿一次
+    BXTRY = seat; setTimeout(async () => { if (seat === $('seat').value && PIN_OK && !BX.m && await exFetch()) { exDraw(); bxDraw(); drawAgenda(); } }, 4000);
+  }
+  if (!CH || !CH.box || !BX.m || BX.seat !== $('seat').value || !DATA || !DATA.bank || !DATA.bank.length) { el.classList.add('hidden'); return; }
+  const c = bxCount(), n = BX.m.size, done = BX.day === bxToday(), mx = Math.max(1, ...c.slice(1));
+  el.innerHTML = `<h3>📦 回憶盒 <small>快忘記的時候再碰一次，才會真的記住</small></h3><div>你碰過 <b>${n}</b> 個字${c[5] ? `，其中 <b>${c[5]}</b> 個記牢了 💎` : ''}。隔一段時間還答對，就升一級；答錯就從頭開始。</div>
+    <div class="bxs" role="img" aria-label="${BXN.map((x, i) => x + ' ' + c[i] + ' 個').join('、')}">${[1, 2, 3, 4, 5].map(i => `<span><b>${c[i]}</b><i style="height:${Math.round(6 + c[i] / mx * 46)}px"></i>${BXI[i]}<small>${BXN[i]}</small></span>`).join('')}</div>
+    <div class="survbox"><button type="button" class="survbtn bxbtn" id="bxBtn">📦 ${done ? '再來 10 個' : '今天的 10 個字'}</button><small>用你沒看過的句子考。快忘記的字想起來，一個字多 1 枚 🪙。</small></div><div class="hint" id="bxMsg" role="status"></div>`;
+  el.classList.remove('hidden'); $('bxBtn').onclick = startBox;
+}
+async function startBox(){
+  const msg = t => { if ($('bxMsg')) $('bxMsg').textContent = t; if (t && document.body.classList.contains('tabs') && TAB !== 'free') toast({type: 'warn', given: '📦 回憶盒', cls: '老師', text: '：' + t}); };
+  if (!PIN_OK || !BX.m) return; if (!$('quiz').classList.contains('hidden')) return;
+  try { await loadJt(); } catch (e) { msg('題庫載入失敗，請重新整理頁面再試。'); return; }
+  const d = bxToday(), all = [...BX.m].filter(([w, x]) => bxDue(x, d)), lost = all.filter(([w, x]) => !x[0]).sort((a, b) => b[1][1] - a[1][1]), late = shuffle(all.filter(([w, x]) => x[0])).sort((a, b) => b[1][0] - a[1][0]);
+  // 想不起來的 3 個（最近錯的優先），其他的先挑等級高的：差一步就記牢的，忘了最可惜
+  const pool = poolOf([...lost.slice(0, 40), ...late.slice(0, 80)].map(x => x[0]), 1, 99), by = new Map(pool.map(p => [p.w, p])), get = (L, n) => L.filter(([w]) => by.has(w)).slice(0, n), A = get(lost, 3), B = get(late, 10 - A.length), C = [...A, ...B, ...get(lost.slice(3), 40)].filter((x, i, a) => a.findIndex(y => y[0] === x[0]) === i).slice(0, 10);
+  if (C.length < 4) { msg('今天沒有快忘記的字了，去探險認識新的字吧！'); return; }
+  const items = C.map(([w]) => { const q = by.get(w).qs; return q.find(qi => !(EX.seen && EX.seen.has(qidOf(qi)))) ?? q[0]; });
+  msg(''); pendingQuiz = null; pendingMakeup = null; session_days = new Set(DATA.labels.map((_, i) => i).slice(0, todayIdx() + 1));
+  start(shuffle(items)); session.box = new Map(C.map(([w, x]) => [w, x.slice()])); session.kind = 'all+jt'; session.rangeText = `回憶盒｜${C.length} 個快忘記的字`;
+}
+function bxDone(s){   // 每一份考卷都會更新等級；從回憶盒開始的，才在成績頁說哪些字升級了
+  const r = $('rBx'); r.classList.add('hidden'); if (!BX.m || BX.seat !== $('seat').value || s.bs || s.duel || s.arena || !s.log.length) return;
+  const by = new Map(), d = bxToday(); s.items.forEach(st => { if (isCn(st)) return; const o = typeof st === 'object', q = o ? clozeOf(st).blanks[st.b] : DATA.bank[st]; if (q && (o || (q.w && q.k !== 'cap'))) by.set(o ? q.id : qidOf(st), [o ? q.o[q.c] : q.w, q.c]); });
+  const up = new Map(); s.log.forEach(a => { const q = by.get(a[0]); if (!q) return; const x = BX.m.get(q[0]), y = bxStep(x, a[1] === q[1], d); if (!up.has(q[0])) up.set(q[0], [x ? x[0] : 0]); up.get(q[0])[1] = y[0]; BX.m.delete(q[0]); BX.m.set(q[0], y); });
+  if (s.box) {
+    BX.day = d; const L = [...up], U = L.filter(([w, x]) => x[1] > x[0]), F = L.filter(([w, x]) => x[1] < x[0] || !x[1]), gem = U.filter(([w, x]) => x[1] === 5);
+    r.innerHTML = `📦 <b>${U.length ? `${U.length} 個字升級了${gem.length ? `，其中 ${gem.length} 個記牢了！` : '！'}` : '這幾個字還要再碰幾次'}</b><div class="bxup">${U.map(([w, x]) => `<span><b lang="en">${esc(w)}</b> ${BXI[x[0]]}→${BXI[x[1]]}</span>`).join('')}</div>${F.length ? `<small>忘記的 ${F.length} 個字，明天會再出現：<span lang="en">${F.map(([w]) => esc(w)).join(', ')}</span></small>` : ''}`; r.classList.remove('hidden');
+  }
+  bxSave(); setTimeout(bxDraw, 0);
 }
 
 // 今日任務：老師在試算表「每日任務」設定；範圍、題數要完全照任務才算數
@@ -3117,7 +3168,7 @@ function doQuit(){
 function back(){ $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); }
 $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
-$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
+$('againBtn').onclick = () => { if (session.explore) { back(); startExplore(); return; } if (session.box) { back(); startBox(); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
 document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   if (session && session.bs && session.bs.spKey && !session.answered) { if (/^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); session.bs.spKey(e.key.toLowerCase()); } return; }
@@ -3812,13 +3863,13 @@ function drawBossOne(b){
 // 遺忘幽靈：跟伺服器要這個人還沒會的字，再到題庫裡找題目
 let MINE = null;
 function minePool(){ return MINE && MINE.seat === $('seat').value ? poolOf(MINE.words) : []; }
-function poolOf(words){   // 每個字找出現在可以考的句子
+function poolOf(words, min = 2, cap = 6){   // 每個字找出現在可以考的句子
   const by = {}, t = todayIdx();   // 只用已經教到的天數和段考範圍內的句子
   DATA.bank.forEach((q, qi) => { if (q.k === 'jt' ? q.u > JT_EXAM[1] : q.d > t) return; if (q.cn == null && q.k !== 'cap' && q.k !== 'tb' && q.w && !(q.k === 'jt' && q.j === 'g')) (by[q.w] = by[q.w] || []).push(qi); });
   return words.map(w => {
     const g = new Set(), qs = shuffle((by[w] || []).slice()).filter(qi => { const q = DATA.bank[qi], k = q.g + '|' + (q.j || ''); if (g.has(k)) return false; g.add(k); return true; });
-    return {w, qs: qs.slice(0, 6), i: 0};
-  }).filter(x => x.qs.length >= 2);
+    return {w, qs: qs.slice(0, cap), i: 0};
+  }).filter(x => x.qs.length >= min);
 }
 async function mineReady(b, go){
   const need = b.hp / 2, msg = t => { if ($('bsMsg')) $('bsMsg').textContent = t; }, seat = $('seat').value;
@@ -4325,6 +4376,7 @@ function drawAgenda(){
   if (B && P.fed) { const h = B.need ? `${B.ate || 0} / ${B.need} 人餵過` : B.name; add('🍖', '餵聖獸', P.fed.today ? `今天餵了 ${P.fed.today} 枚` : h, () => goCard('bstCard'), P.fed.today > 0); }
   if (MNO()) add('🎲', '每日一關', g ? g.name || (MNG[g.id] || {}).name || '一兩分鐘' : '今天過關了', () => g ? openMini(g.id) : goCard('mnCard'), !g);
   if (O) { const C = O.chain, me = C.L[C.L.length - 1][1] === +s; add('🔗', '單字接龍', me ? '等別人接你的字' : `接 ${C.need.l || '任何'} 開頭的字`, openChain, C.my.d > 0 || me); const l = arTodo(O.arena).length; if (O.arena.L.length) add('🏟️', '擂台', l ? `${l} 座還沒過關` : '都打過了', () => openArena(), !l); }
+  if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
   if (KS()) { const K = KS(), n = K.mine.length + K.eye.length; add('🔍', '本週案件', K.who >= 0 ? '你破案了' : K.now ? '今天指認過了，明天再來' : K.mine.length >= K.rule.need ? `${n} 條線索，可以指認` : `${n} 條線索，練習就會再拿到`, openCase, K.who >= 0 || K.now); }
   if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(t.i, '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
   if (D && D.length) add('👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
@@ -6139,7 +6191,7 @@ async function upload(){
     else if (j.retry) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但這次沒有寫完全部題目，不算每日小考，只算練習。'; }
     else { box.className = 'upload ok'; box.textContent = okMsg(j.score) + (j.counted != null && j.counted < j.right ? `・其中 ${j.right - j.counted} 題今天已經答對過，不重複計分` : '') + (j.quiz ? '・📝 已記錄為每日小考' : j.makeup ? `・📌 已記錄為補做 ${j.makeup.slice(5).replace('-', '/')} 的任務` : ''); }
     if (j.saved) box.insertAdjacentHTML('beforeend', `<br>🛟 幫隊友救了 ${j.saved} 個字！等他自己也答對，小隊再加分`);
-    if (j.fresh) box.insertAdjacentHTML('beforeend', `<br>🧭 第一次踏到就答對 ${j.fresh} 題，多拿 +${j.fresh} 🪙`);
+    if (j.fresh) box.insertAdjacentHTML('beforeend', s.box ? `<br>📦 快忘記的字想起來 ${j.fresh} 個，多拿 +${j.fresh} 🪙` : `<br>🧭 第一次踏到就答對 ${j.fresh} 題，多拿 +${j.fresh} 🪙`);
     if (j.cont) box.insertAdjacentHTML('beforeend', `<br>🪙 接關 ${j.cont.n} 次，一共花了 ${j.cont.cost} 枚`);
     exDone(s);
     if (j.ungraded) box.insertAdjacentHTML('beforeend', `<br>⚠️ 有 ${j.ungraded} 題剛剛新增、答案檔還在更新，這次沒有列入計分（分數已經按實際計分的題數算，不會被扣分）。`);
