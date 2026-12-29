@@ -202,6 +202,10 @@ details.t-def ul{font-size:var(--t-small);color:var(--color-fg-muted);line-heigh
 .wq-tag{font-weight:700}
 .wq-stem{font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-size:1rem;margin-top:4px}
 .wq-stem u{text-decoration:none;border-bottom:2px solid currentColor;padding:0 2px}
+.ru{display:grid;gap:8px}.ru details{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel)}.ru summary{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(90px,1fr) 4.5em 7em;gap:12px;align-items:center;padding:11px 14px;cursor:pointer;list-style:none}.ru summary::-webkit-details-marker{display:none}.ru summary i{height:9px;border-radius:9px;background:var(--cds-chart-grid);overflow:hidden}.ru summary i u{display:block;height:100%;border-radius:9px;background:var(--color-bad)}.ru summary small{color:var(--color-fg-muted);text-align:right}.ru summary>span{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.ruin{padding:0 14px 14px}.ruin p{margin:0 0 8px}.ruin em{font-style:normal;background:#fdf1cf;color:#4a3600;border-radius:6px;padding:1px 8px;margin-right:6px;font-size:var(--t-small)}.ruin ol{margin:10px 0;padding-left:1.5em;display:grid;gap:8px}.ruin li small{color:var(--color-fg-muted)}.rugo{font:inherit;font-weight:700;border:0;border-radius:10px;background:var(--board);color:#fff;padding:10px 18px;cursor:pointer}
+@media (max-width:640px){.ru summary{grid-template-columns:minmax(0,1fr) 4em}.ru summary i,.ru summary small{display:none}}
+.sl{position:fixed;inset:0;z-index:99;background:#14261f;color:#fff;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:clamp(14px,2.4vw,34px)}.sl header{display:flex;gap:16px;align-items:center;justify-content:space-between;color:#cfe3da;font-size:clamp(1rem,1.7vw,1.6rem)}.sl header b{color:var(--chalk)}.sl main{max-width:none;width:100%;box-sizing:border-box;overflow:auto;display:grid;align-content:center;gap:clamp(14px,2.6vw,36px);padding:10px 0}.sl .q{font-size:clamp(1.6rem,4vw,3.9rem);line-height:1.4;font-weight:700}.sl .q u{text-decoration:none;border-bottom:.09em solid var(--chalk);color:var(--chalk);padding:0 .3em}.sl .o{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,20px)}.sl .o div{border:2px solid rgba(255,255,255,.28);border-radius:16px;padding:.5em .8em;font-size:clamp(1.2rem,2.7vw,2.6rem);font-weight:700}.sl .o div.y{background:#1f8a4c;border-color:#7fe0a4}.sl .o div.n{opacity:.4}.sl .a{font-size:clamp(1rem,1.9vw,1.8rem);line-height:1.6;color:#dcebe4;min-height:3.2em}.sl .a b{color:var(--chalk)}.sl footer{display:flex;gap:12px;justify-content:flex-end;align-items:center}.sl button{font:inherit;font-size:clamp(1rem,1.5vw,1.4rem);font-weight:700;border:0;border-radius:12px;padding:12px 24px;cursor:pointer;background:rgba(255,255,255,.14);color:#fff}.sl button.go{background:var(--chalk);color:#2a2410}.sl button:disabled{opacity:.3}
 .wq-zh{font-size:.85rem;opacity:.75}
 .wq-ans{display:flex;gap:14px;flex-wrap:wrap;margin-top:4px;font-size:.92rem}
 .wq-pick{color:#c2412d}.wq-right{color:#1f8a4c;font-weight:700}
@@ -288,6 +292,12 @@ details.t-def ul{font-size:var(--t-small);color:var(--color-fg-muted);line-heigh
     </div>
   </section>
 
+  <section class="t-sec" id="rules">
+    <h2>上課可以講的文法</h2>
+    <p class="t-note">把全班寫過的每一題照規則分類，最不熟的排前面（跟學生成績頁「這次卡在哪裡」是同一套分類）。點開看全班最常錯的 6 題，按「投影出來」可以上課一題一題講。上面的統計期間改成本週，就是這星期的。</p>
+    <div class="ru" data-draw="ruleRows"></div>
+  </section>
+
   <section class="t-sec" id="words">
     <h2>全班最常錯的單字</h2>
     <p class="t-note">把同一個單字的所有題目合起來算，作答 5 人次以上、答對率最低的 20 個字。適合拿來上課複習。</p>
@@ -368,6 +378,7 @@ const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-M
         }
         if (!d.ok) throw new Error(d.error || '讀取失敗');
         if (b) {
+          const O = T904.OPT = new Map(), put = (id, q) => { const L = O.get(id); if (!L) O.set(id, [q]); else if (L[0].k === q.k) L.push(q); }; b.bank.forEach((q, i) => put(q.r == null ? i : q.r, q)); if (jt) jt.items.forEach(q => put(q.r, q));   // 同一個題號可能有好幾組選項
           const kz = {word: '單字', verb: '動詞變化', prep: '介系詞', sense: '一字多義', phrase: '片語', cap: '會考文法'}, items = [];
           for (let i = 0; i < 6061; i++) { const q = b.bank[i]; items.push({題號: i, 回: b.labels[q.d], 題型: kz[q.k], 單字: q.w, 題目: q.a + '____' + q.b, 答案: q.o[q.c], 中文: q.z || ''}); }
           b.bank.forEach(q => { if (q.r >= 40000) items.push({題號: q.r, 回: b.labels[q.d], 題型: kz[q.k], 單字: q.w,
@@ -731,6 +742,38 @@ dash.draw('seatWords', (tb) => {
   if (!rs.length) { const tr = tb.insertRow(); td(tr, '目前沒有答錯紀錄。', 'l').colSpan = 2; return; }
   rs.forEach(r => { const tr = tb.insertRow(); tr.dataset.key = encodeURIComponent(String(r['座號'])) + ',' + encodeURIComponent(r['單字']); td(tr, r['單字'], 'l'); td(tr, r['答錯次數']); });
 });
+
+// 上課可以講的文法：rules.json 由 tools/rules.js 產生（題號 → 規則，直接用學生網頁的分類）
+let RU = null, RUP = null;
+const ruEsc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const ruStem = (q, f) => ruEsc(q.a) + (q.m != null ? '<u>' + ruEsc(q.m) + '</u>' : '<u>' + (f ? ruEsc(q.o[q.c]) : '　　　') + '</u>') + ruEsc(q.b);
+const ruQ = r => { const L = T904.OPT.get(r['題號']); return L.find(q => q.o.includes(r['常見錯選'])) || L[0]; };   // 挑學生真的看到的那一組選項
+dash.draw('ruleRows', (el) => {
+  const it = dash.data('c_items'), msg = t => { el.innerHTML = '<div class="t-empty">' + t + '</div>'; };
+  if (it.status !== 'ok') return msg(it.status === 'loading' ? '載入中…' : '無法載入');
+  if (!RU) { msg('載入中…'); RUP = RUP || fetch('rules.json').then(r => r.json()).then(j => { RU = {j, m: new Map()}; Object.keys(j).forEach(k => { let p = 0; j[k].n.split(' ').forEach(x => { p += parseInt(x, 36); RU.m.set(p, k); }); }); dash.setParams({}); }).catch(() => { RUP = null; msg('分類檔載入失敗，重新整理再試'); }); return; }
+  const by = {}; it.data.forEach(r => { const k = RU.m.get(r['題號']); if (!k) return; const x = by[k] = by[k] || {k, n: 0, r: 0, L: []}; x.n += r['作答次數']; x.r += r['答對次數']; x.L.push(r); });
+  const L = Object.values(by).filter(x => x.n >= 20).map(x => Object.assign(x, {p: T904.pct(x.r, x.n)})).sort((a, b) => a.p - b.p);
+  if (!L.length) return msg('這段期間的作答還不夠多（每種規則至少 20 人次）。');
+  const hard = x => x.L.filter(r => r['作答次數'] >= 2 && r['答對次數'] < r['作答次數'] && T904.OPT && T904.OPT.has(r['題號'])).sort((a, b) => (b['作答次數'] - b['答對次數']) * (100 - b['答對率']) - (a['作答次數'] - a['答對次數']) * (100 - a['答對率'])).slice(0, 6);   // 又多人錯、答對率又低的
+  const open = new Set([...el.querySelectorAll('details[open]')].map(d => d.dataset.k));
+  el.innerHTML = L.map(x => { const w = RU.j[x.k], H = hard(x); return '<details data-k="' + x.k + '"' + (open.has(x.k) ? ' open' : '') + '><summary><b>' + ruEsc(w.t) + '</b><i><u style="width:' + (100 - x.p) + '%"></u></i><span class="' + T904.tone(x.p) + '">' + x.p + '%</span><small>' + x.n + ' 人次</small></summary><div class="ruin"><p>' + ruEsc(w.d) + '</p>' + (w.c.length ? '<p>' + w.c.map(c => '<em lang="en">' + ruEsc(c) + '</em>').join('') + '</p>' : '')
+    + (H.length ? '<ol>' + H.map(r => { const q = ruQ(r); return '<li><span lang="en">' + ruStem(q, 1) + '</span><br><small>答對 ' + T904.fmt(r['答對率']) + '（' + r['作答次數'] + ' 人次）' + (r['常見錯選'] ? '・最多人選錯成 <span lang="en">' + ruEsc(r['常見錯選']) + '</span>' : '') + '</small></li>'; }).join('') + '</ol><button type="button" class="rugo" data-go="' + x.k + '">📽️ 投影出來，一題一題講</button>' : '') + '</div></details>'; }).join('');
+  el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { const x = L.find(y => y.k === b.dataset.go); ruShow(RU.j[x.k], hard(x)); });
+});
+// 投影：一題一頁，先遮住答案。空白鍵或右鍵看答案、下一題，左鍵上一題，Esc 關掉。不會出現任何學生的名字
+function ruShow(w, H){
+  const d = document.createElement('div'); d.className = 'sl'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-label', w.t); document.body.append(d); document.body.style.overflow = 'hidden'; let i = 0, a = 0;
+  const end = () => { document.removeEventListener('keydown', key); document.body.style.overflow = ''; d.remove(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); };
+  const fwd = () => { if (!a) a = 1; else if (i < H.length - 1) { i++; a = 0; } else return end(); draw(); }, back = () => { if (a) a = 0; else if (i) { i--; a = 1; } draw(); };
+  const key = e => { if (e.key === 'Escape') end(); else if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); fwd(); } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); back(); } };
+  function draw(){
+    const r = H[i], q = ruQ(r), pk = q.o.includes(r['常見錯選']) && r['常見錯選'] !== q.o[q.c] ? r['常見錯選'] : '', fix = !['介系詞', '片語', '一個字很多意思'].includes(w.t), why = String(q.y || '').trim(), zh = q.z || (q.t ? q.t : '') || '';
+    d.innerHTML = '<header><span>📐 <b>' + ruEsc(w.t) + '</b></span><span>' + (i + 1) + ' / ' + H.length + '</span></header><main><div class="q" lang="en">' + ruStem(q, a) + '</div><div class="o" lang="en">' + q.o.map((o, k) => '<div class="' + (a ? k === q.c ? 'y' : 'n' : '') + '">' + 'ABCD'[k] + '. ' + ruEsc(o) + '</div>').join('') + '</div><div class="a">' + (a ? (zh ? ruEsc(zh) + '<br>' : '') + ruEsc(why || (fix ? w.d : '')) + '<br><b>全班答對 ' + r['答對率'] + '%</b>' + (pk ? '，最多人選成 <b lang="en">' + ruEsc(pk) + '</b>' : '') : fix && w.c.length ? '看看句子裡有沒有這些字：' + w.c.map(c => '<span lang="en">' + ruEsc(c) + '</span>').join('、') : '') + '</div></main><footer><button type="button" data-x>關閉</button><button type="button" data-b' + (i || a ? '' : ' disabled') + '>← 上一步</button><button type="button" class="go" data-f>' + (a ? i < H.length - 1 ? '下一題 →' : '講完了' : '看答案') + '</button></footer>';
+    d.querySelector('[data-x]').onclick = end; d.querySelector('[data-b]').onclick = back; const f = d.querySelector('[data-f]'); f.onclick = fwd; f.focus();
+  }
+  document.addEventListener('keydown', key); draw(); if (d.requestFullscreen) d.requestFullscreen().catch(() => {});
+}
 
 // 全班常錯單字
 dash.draw('wordRows', (tb) => {

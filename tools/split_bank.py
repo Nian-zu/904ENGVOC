@@ -73,6 +73,8 @@ def main():
     import dict_words
     n, cov, _ = dict_words.main()
     print(f'dict.json：點字查中文補了 {n} 個字，句子裡的字查得到 {cov:.1%}')
+    import subprocess
+    subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rules.js')], check=True)   # 老師儀表板「上課可以講的文法」
     if extra:
         print('meta 另外帶了這些欄位：', extra)
     hp = os.path.join(DOCS, 'index.html')
