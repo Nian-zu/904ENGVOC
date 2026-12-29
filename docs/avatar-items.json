@@ -1219,6 +1219,13 @@
      "name": "日月光冠",
      "b": "twins",
      "how": "BOSS 戰打倒「日月雙子」掉落"
+    },
+    {
+     "id": "hat2027",
+     "name": "2027 派對帽",
+     "en": "2027 party hat",
+     "s": 150,
+     "n": "2026-12-29"
     }
    ]
   },
@@ -1361,6 +1368,13 @@
      "name": "字母方塊",
      "b": "mini",
      "how": "每日一關一個星期集滿 4 個印章"
+    },
+    {
+     "id": "streamer",
+     "name": "跨年彩帶",
+     "en": "party streamers",
+     "s": 80,
+     "n": "2026-12-29"
     }
    ]
   },
@@ -1825,6 +1839,13 @@
      "name": "時光沙漏",
      "b": "chronos",
      "how": "BOSS 戰打倒「時空之王」掉落"
+    },
+    {
+     "id": "partyhorn",
+     "name": "派對小喇叭",
+     "en": "party horn",
+     "s": 50,
+     "n": "2026-12-29"
     }
    ]
   },
@@ -2620,6 +2641,14 @@
      "b": "sphinx",
      "how": "BOSS 戰打倒「獅身人面獸」掉落",
      "c": "#e2705a"
+    },
+    {
+     "id": "newyear",
+     "name": "跨年煙火",
+     "en": "New Year's fireworks",
+     "s": 300,
+     "n": "2026-12-29",
+     "c": "#2a1f55"
     }
    ]
   },
@@ -2777,6 +2806,13 @@
      "name": "流星墜落",
      "b": "meteor",
      "how": "BOSS 戰打倒「隕星巨龍」掉落"
+    },
+    {
+     "id": "newyear",
+     "name": "跨年夜",
+     "en": "New Year's Eve",
+     "s": 500,
+     "n": "2026-12-29"
     }
    ]
   },
@@ -3012,6 +3048,28 @@
      "s": 200,
      "n": "2026-12-25",
      "zh": "塔頂見！"
+    },
+    {
+     "id": "ny",
+     "name": "Happy New Year!",
+     "lv": 1,
+     "zh": "新年快樂！"
+    },
+    {
+     "id": "ny2",
+     "name": "New year, new words!",
+     "en": "New year, new words!",
+     "s": 50,
+     "zh": "新的一年，新的單字！",
+     "n": "2026-12-29"
+    },
+    {
+     "id": "ny3",
+     "name": "My goal: ten questions a day!",
+     "en": "My goal: ten questions a day!",
+     "s": 50,
+     "zh": "我的目標：一天十題！",
+     "n": "2026-12-29"
     }
    ]
   },
@@ -4637,6 +4695,20 @@
      "age": 20
     },
     "n": "2026-12-25"
+   },
+   {
+    "id": "hat:ny27",
+    "name": "2027 派對帽",
+    "en": "2027 party hat",
+    "s": 200,
+    "n": "2026-12-29"
+   },
+   {
+    "id": "fx:firework",
+    "name": "跨年煙火",
+    "en": "New Year's fireworks",
+    "s": 400,
+    "n": "2026-12-29"
    }
   ]
  }
