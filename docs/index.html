@@ -708,6 +708,10 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 #tabBar .dot::after{content:'';position:absolute;top:6px;right:8px;width:10px;height:10px;border-radius:50%;background:#d8402f;border:2px solid var(--card)}
 #whoBar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-6px 0;color:var(--muted)}#whoBar b{color:var(--ink)}
 body.tabs #loginBox{display:none}
+/* 登入前：校園和三個角色站在上面，表單排整齊。出題設定登入之後才用得到，先收起來 */
+body:not(.tabs) #setup>.tp[data-tab="free"]{display:none}#loginBox{gap:14px}#lgTop{position:relative;height:212px;border-radius:18px;overflow:hidden;background:#9ad6f7}#lgTop .campus{position:absolute;inset:0;width:100%;height:100%}#lgTop .lgw{position:absolute;left:0;right:0;bottom:2px;display:flex;justify-content:center;align-items:flex-end;gap:0}#lgTop .lgw svg{display:block;margin:0 -8px}#lgTop p{position:absolute;left:12px;top:12px;margin:0;background:rgba(255,255,255,.95);color:#22302b;border-radius:16px 16px 16px 5px;padding:7px 14px;line-height:1.35;font-size:.88rem;z-index:1}#lgTop p b{display:block;font-family:var(--font-en);font-size:1.12rem}
+.lgform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.lgf{display:grid;gap:4px;align-content:start}.lgf>span:first-child,.lgp>label{font-weight:700;font-size:.92rem}.lgf select,.lgf input{width:100%;min-width:0!important;min-height:46px;border-radius:12px}.lgp{grid-column:1/-1}.lgp>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}.lgp .pinbtn{min-height:46px;padding:6px 22px}.lgp .pinmsg:empty{display:none}
+@media (min-width:760px){#lgTop{height:230px}.lgform{grid-template-columns:1fr 1fr 1.6fr}.lgp{grid-column:auto}}
 @media (max-width:640px){
   #tabBar{position:fixed;left:0;right:0;top:auto;bottom:0;margin:0;gap:2px;padding:5px 6px calc(5px + env(safe-area-inset-bottom));border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.08)}
   #tabBar button{flex-direction:column;gap:1px;border:0;background:none;font-size:.78rem;min-height:52px;color:var(--muted)}#tabBar i{font-size:1.4rem;line-height:1.1}#tabBar [aria-current]{background:none;color:var(--ink)}#tabBar [aria-current] i{background:#e6dcfb;border-radius:99px;padding:2px 14px}#tabBar .dot::after{right:calc(50% - 22px)}
@@ -1030,11 +1034,11 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 <section id="setup" class="panel" aria-label="測驗設定">
   <div id="whoBar" class="hidden"></div>
   <div class="field" id="loginBox">
-    <div class="label">學生資料</div>
-    <div class="row">
-      <label for="seat">座號</label><select id="seat"><option value="">請選擇</option></select>
-      <label for="sname">姓名</label><input type="text" id="sname" maxlength="20" readonly placeholder="選座號後自動帶入" style="min-width:140px;flex:0 1 180px">
-      <label for="spin">密碼</label><input type="password" id="spin" maxlength="30" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="校務帳號" enterkeyhint="done" style="min-width:130px;flex:0 1 170px"><button type="button" id="pinBtn" class="pinbtn">確認</button><span id="pinMsg" class="pinmsg"></span>
+    <div id="lgTop" aria-hidden="true"></div>
+    <div class="lgform">
+      <label class="lgf" for="seat"><span>座號</span><select id="seat"><option value="">請選擇</option></select></label>
+      <label class="lgf" for="sname"><span>姓名</span><input type="text" id="sname" maxlength="20" readonly placeholder="選座號後自動帶入"></label>
+      <div class="lgf lgp"><label for="spin">密碼</label><div><input type="password" id="spin" maxlength="30" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="校務帳號" enterkeyhint="done"><button type="button" id="pinBtn" class="primary pinbtn">確認</button></div><span id="pinMsg" class="pinmsg" role="status"></span></div>
     </div>
     <div class="hint">密碼就是你的校務帳號（例如 ntpc12345），輸入完按 Enter。交卷後成績會自動上傳給老師。這台裝置會記住你的座號和密碼，和別人共用的電腦考完請按「換人」。<button type="button" class="linkbtn" id="logoutBtn">換人</button></div>
   </div>
@@ -5130,6 +5134,14 @@ function hiList(D){
   if (m === 12 && (d === 24 || d === 25)) L.push(['Merry Christmas!', '聖誕快樂']); if (m === 12 && d === 31) L.push(['See you next year!', '明年見（其實就是明天）']); if (m === 1 && d <= 3) L.push(['Happy New Year!', '新年快樂']);
   if (n >= 3) L.push([`${n} days in a row. Way to go!`, `連續 ${n} 天，太厲害了`]); if (w === 6 || !w) L.push(['Enjoy your weekend!', '週末愉快']); const P = HI[k], s = (d * 7 + m) % P.length; return L.concat(P.slice(s), P.slice(0, s));
 }
+// 登入前的歡迎畫面：三個角色是隨便配的，不是真的學生
+const LGW = [{hair: 'bob', hc: 'brown', top: 'hoodie', job: 'mage', pet: 'none'}, {hair: 'spiky', job: 'sword', pet: 'none'}, {hair: 'ponytail', hc: 'black', job: 'archer', pet: 'none'}];
+function drawLogin(k){
+  const el = $('lgTop'); if (!window.AV || !AV.campus) return; const D = new Date(), h = D.getHours(), C = AV.campus({h, m: D.getMonth() + 1, d: D.getDate()});
+  let W = ''; try { if (AV.items && AV.map.job) W = LGW.map((a, i) => AV.hero(a, {size: i === 1 ? 142 : 122, mini: 1, rank: 2})).join('') + (AV.petPic ? AV.petPic('shiba', 5, 0, 'none', 66) : ''); } catch (e) {}
+  el.innerHTML = C.svg + `<p><b lang="en">${h < 5 || h >= 18 ? 'Good evening!' : h < 12 ? 'Good morning!' : 'Good afternoon!'}</b>選座號、輸入密碼就可以開始</p><div class="lgw">${W}</div>`; if (!W && (k || 0) < 20) setTimeout(() => drawLogin((k || 0) + 1), 500);
+}
+setTimeout(drawLogin, 0);
 function drawTop(){
   const el = $('topBan'); if (!PIN_OK || !ME || !window.AV || !AV.campus || !heroOn()) { el.classList.add('hidden'); return; }
   const D = new Date(), k = [D.getHours(), D.toDateString(), JSON.stringify(ME.a), ME.lv, ME.petLv, ME.coin, CH && CH.streak, ME.seat, innerWidth > 760].join('|'); if (el.dataset.k === k) { el.classList.remove('hidden'); return; }
