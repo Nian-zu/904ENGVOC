@@ -70,6 +70,9 @@ def main():
     print(f'land.json {os.path.getsize(lp) / 1024:.0f} KB')
     import chain_words
     print(f'chain.json：單字接龍可以接 {len(chain_words.main())} 個字')
+    import dict_words
+    n, cov, _ = dict_words.main()
+    print(f'dict.json：點字查中文補了 {n} 個字，句子裡的字查得到 {cov:.1%}')
     if extra:
         print('meta 另外帶了這些欄位：', extra)
     hp = os.path.join(DOCS, 'index.html')
@@ -78,6 +81,8 @@ def main():
     assert n == 1, 'index.html 裡找不到載入 avatar.js 的那一行'
     h2, n = re.subn(r"const V3V = '\w+';", f"const V3V = '{stamp(['stage3d.js'])}';", h2)
     assert n == 1, 'index.html 裡找不到 V3V（3D 舞台的版本）'
+    h2, n = re.subn(r"const LKV = '\w+';", f"const LKV = '{stamp(['dict.json'])}';", h2)
+    assert n == 1, 'index.html 裡找不到 LKV（點字查中文的字典版本）'
     h2, n = re.subn(r"const CSV = '\w+';", f"const CSV = '{stamp(['case.js'])}';", h2)
     assert n == 1, 'index.html 裡找不到 CSV（本週案件的版本）'
     h2, n = re.subn(r"const WDV = '\w+';", f"const WDV = '{stamp(['world.js'])}';", h2)

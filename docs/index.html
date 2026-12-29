@@ -924,6 +924,12 @@ body:not(.tabs) #setup>.tp[data-tab="free"]{display:none}#loginBox{gap:14px}#lgT
 /* ===== 弄懂再走：答錯之後的比一比、線索、蓋起來再選一次 ===== */
 mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;font-weight:700;padding:0 2px;border-radius:2px}mark.zhm{background:#d8f0e0;color:#17432b;font-weight:700;padding:0 3px;border-radius:4px}
 .clt{display:inline-block;font-style:normal;font-size:.8rem;font-weight:700;background:#ffd75e;color:#4a3205;border-radius:99px;padding:0 9px;margin:0 6px 2px 0}
+#lkMk{position:absolute;z-index:998;background:rgba(255,205,40,.38);border-radius:6px;pointer-events:none}
+#lkPop{position:absolute;z-index:999;max-width:min(280px,calc(100vw - 16px));background:#17362f;color:#fff;border-radius:14px;padding:9px 14px 10px;box-shadow:0 8px 26px rgba(0,0,0,.28);font-size:1rem;line-height:1.45}#lkPop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-6px;width:13px;height:13px;margin-left:-7px;background:inherit;transform:rotate(45deg);border-radius:2px}#lkPop.dn::after{bottom:auto;top:-6px}
+#lkPop b{font-family:var(--font-en);font-size:1.15rem;margin-right:6px}#lkPop small{color:#b9d6cb;margin-left:4px;font-family:var(--font-en);font-size:.88rem}#lkPop span{display:block}#lkPop button{border:0;background:rgba(255,255,255,.14);border-radius:99px;width:34px;height:30px;padding:0;font-size:.95rem;color:#fff;cursor:pointer;vertical-align:middle}
+.lktip{display:block;margin:4px 0 2px}#quiz:has(#nextBtn:not(.hidden)) #qText,#qFb,#rWrong .s{cursor:help}
+#rLk{margin:14px 0;padding:14px 16px;border-radius:18px;background:var(--card);border:1px solid var(--line)}#rLk h3{margin:0}#rLk .hint{margin:2px 0 10px}.lkl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.lkl button{text-align:left;border:1px solid var(--line);background:none;color:inherit;border-radius:12px;padding:8px 12px;font:inherit;cursor:pointer;display:grid;gap:1px}.lkl b{font-family:var(--font-en);font-size:1.05rem}.lkl span{color:var(--muted);font-size:.9rem;line-height:1.4}
+@media (prefers-reduced-motion:no-preference){#lkPop{animation:lkin .14s ease-out}@keyframes lkin{from{opacity:0;transform:translateY(4px)}}}
 .lnvs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:stretch;margin:6px 0 4px}.lnvs>i{align-self:center;font-style:normal;font-size:1.2rem;font-weight:900;color:var(--muted)}
 .lnvs>div{background:var(--card);border-radius:12px;padding:8px 12px 9px;display:grid;align-content:start;gap:1px;border:2px solid var(--line);position:relative}.lnvs small{font-size:.78rem;font-weight:700;color:var(--muted)}.lnvs b{font-size:1.15rem;line-height:1.3;overflow-wrap:anywhere}.lnvs b[lang]{font-family:var(--font-en)}.lnvs span{font-size:.88rem;line-height:1.4;color:var(--muted)}
 .lnvs .no{border-color:#e6a39c}.lnvs .no b{color:#b5352a;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(181,53,42,.45)}.lnvs .yes{border-color:#58ad7c;box-shadow:0 0 0 3px rgba(88,173,124,.18)}.lnvs .yes b{color:#1c7a47}
@@ -1368,6 +1374,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   <div class="upload" id="rUpload" role="status"></div>
   <div id="rLearn" class="hidden"></div>
   <div id="rWk" class="hidden"></div>
+  <div id="rLk" class="hidden"></div>
   <div id="rTrip" class="hidden"></div>
   <div id="rWay" class="hidden" role="status"></div>
   <div id="rBx" class="hidden" role="status"></div>
@@ -2090,11 +2097,11 @@ function answer(oi, ev){
   if (ev) { s.ev = (s.ev || 0) + 1; if (!(ev.isTrusted || KEY_TRUST)) s.ut = (s.ut || 0) + 1; }
   KEY_TRUST = false; setTimeout(() => { tripStep(s); wayStep(s); }, 0);
   if (s.qt) { clearInterval(s.qt.timer); s.qt.left = null; $('qProg').classList.remove('hurry'); }
-  if (typeof s.items[s.i] === 'object') { answerCloze(oi); repMount($('qFb'), s.items[s.i], oi); (oi === lnQ(s.items[s.i]).c ? lnGuess : lnStart)(s, s.items[s.i], oi); keyTip(); return; }
+  if (typeof s.items[s.i] === 'object') { answerCloze(oi); repMount($('qFb'), s.items[s.i], oi); (oi === lnQ(s.items[s.i]).c ? lnGuess : lnStart)(s, s.items[s.i], oi); keyTip(); lkTip($('qFb')); return; }
   const q0 = DATA.bank[s.items[s.i]];
   if (q0.cn != null) return answerCn(q0, oi);
   const now = s.items[s.i];
-  setTimeout(() => { if (session === s && s.answered && s.items[s.i] === now) { byLine($('qFb'), now); repMount($('qFb'), now, oi); (oi === q0.c ? lnGuess : lnStart)(s, now, oi); keyTip(); } }, 0);   // 等下面把詳解畫好
+  setTimeout(() => { if (session === s && s.answered && s.items[s.i] === now) { byLine($('qFb'), now); repMount($('qFb'), now, oi); (oi === q0.c ? lnGuess : lnStart)(s, now, oi); keyTip(); lkTip($('qFb')); } }, 0);   // 等下面把詳解畫好
   const q = DATA.bank[s.items[s.i]], ok = oi === q.c;
   if (ok) s.right++; else s.wrong.push({st: s.items[s.i], qi: s.items[s.i], pick: oi});
   s.log.push([q.r ?? s.items[s.i], oi, oi < 0 ? '（超時）' : q.o[oi], q.k]);
@@ -2106,7 +2113,7 @@ function answer(oi, ev){
     const g = q.k === 'jt' ? q.oz[v] : q.k === 'tb' ? (q.oz ? q.oz[v] : '') : gloss(q, v);
     if (g) b.querySelector('.ow').insertAdjacentHTML('beforeend', `<span class="oz">${esc(g)}</span>`);
   });
-  const bl = $('qText').querySelector('.blank'); if (bl) bl.textContent = q.o[q.c];
+  const bl = $('qText').querySelector('.blank'); if (bl) { bl.textContent = q.o[q.c]; if (/\ba\(n\)/i.test($('qText').textContent)) $('qText').innerHTML = anFix($('qText').innerHTML); }   // a(n) 換回正確的冠詞
   if (isBk(q)) {
     const fb = $('qFb'), kb = q.k === 'tb';
     fb.className = 'feedback ' + (ok ? 'ok' : 'bad');
@@ -2251,7 +2258,44 @@ function lnStart(s, st, oi, guess){
   g.onclick = go; s.lnGo = g; keyTip(); nb.before(g); $('quiz').classList.add('lnrd');
   const r = fb.getBoundingClientRect(); if (r.bottom > innerHeight - 70 || r.top < 0) scrollBy({top: Math.min(r.top - 10, r.bottom + 84 - innerHeight), behavior: RM() ? 'auto' : 'smooth'});   // 先看到解析的開頭，按鈕黏在下面
 }
-function lnClean(){ $('quiz').classList.remove('lnon', 'lnrd'); document.querySelectorAll('.lngo').forEach(b => b.remove()); if (session) session.lnGo = session.lnB = null; }
+const LKV = '317a177a';
+// ── 點字查中文（2026-12-30）：答完之後，句子、詳解裡的英文點一下就有中文。單字表沒有的字在 dict.json（tools/dict_words.py）
+// 作答之前不能查：片語、一字多義的題目，畫線的字就是答案
+let LKD = null, LKQ = null; const LKR = [[/'s$|s'$/, ''], [/s$/, ''], [/es$/, ''], [/ies$/, 'y'], [/ed$/, ''], [/d$/, ''], [/ied$/, 'y'], [/ing$/, ''], [/ing$/, 'e'], [/([b-df-hj-np-tv-z])\1ed$/, '$1'], [/([b-df-hj-np-tv-z])\1ing$/, '$1'], [/er$/, ''], [/r$/, ''], [/est$/, ''], [/st$/, ''], [/ier$/, 'y'], [/iest$/, 'y'], [/([b-df-hj-np-tv-z])\1er$/, '$1'], [/([b-df-hj-np-tv-z])\1est$/, '$1'], [/ly$/, ''], [/ily$/, 'y']];
+const lkLoad = () => LKQ || (LKQ = fetch('dict.json?v=' + LKV).then(r => r.json()).then(j => { j.n = new Set(j.n.split(' ')); LKD = j; }).catch(() => { LKQ = null; }));
+function lkFind(t){   // [字典裡的字, 中文]；查不到是 null
+  const D = LKD || {d: {}, f: {}, n: new Set()}, get = x => GL[x] || (Object.prototype.hasOwnProperty.call(D.d, x) ? D.d[x] : '') || GL[x[0].toUpperCase() + x.slice(1)] || '', s = t.toLowerCase();
+  const one = x => { const T = [x]; LKR.forEach(([a, b]) => { const y = x.replace(a, b); if (y !== x && y.length > 1 && !T.includes(y)) T.push(y); }); for (const y of T) { const z = get(y); if (z) return [y, z]; if (D.f[y]) return [D.f[y], get(D.f[y])]; if (D.n.has(y)) return [t.replace(/['’]s$/, ''), '人名']; } return null; };
+  if (GL[t]) return [t, GL[t]]; const r = one(s); if (r) return r;
+  if (s.includes('-')) { const P = s.split('-').filter(Boolean).map(one); if (P.length && P.every(Boolean)) return [t, P.map(p => p[0] + ' ' + p[1]).join('／')]; }
+  return null;
+}
+function lkAt(x, y){   // 手指點到的是哪個英文字
+  let n, o; if (document.caretPositionFromPoint) { const p = document.caretPositionFromPoint(x, y); if (p) { n = p.offsetNode; o = p.offset; } } else if (document.caretRangeFromPoint) { const p = document.caretRangeFromPoint(x, y); if (p) { n = p.startContainer; o = p.startOffset; } }
+  if (!n || n.nodeType !== 3) return null; const s = n.data, ok = c => c && /[A-Za-zÀ-ÿ'’-]/.test(c); let a = o, b = o; while (a > 0 && ok(s[a - 1])) a--; while (b < s.length && ok(s[b])) b++;
+  while (a < b && /['’-]/.test(s[a])) a++; while (b > a && /['’-]/.test(s[b - 1])) b--; if (a >= b || !/[A-Za-z]/.test(s.slice(a, b))) return null;
+  const r = document.createRange(); r.setStart(n, a); r.setEnd(n, b); const R = [...r.getClientRects()].find(q => x > q.left - 5 && x < q.right + 5 && y > q.top - 6 && y < q.bottom + 6);
+  return R ? {t: s.slice(a, b).replace(/’/g, "'"), R} : null;
+}
+function lkHide(){ const p = $('lkPop'), m = $('lkMk'); if (p) p.remove(); if (m) m.remove(); }
+async function lkTap(ev){
+  if (ev.target.closest('button,a,input,summary,select,textarea,label') || (session && !$('quiz').classList.contains('hidden') && !session.answered) || (window.getSelection && String(getSelection()).trim())) return;
+  const h = lkAt(ev.clientX, ev.clientY); lkHide(); if (!h) return; ev.stopPropagation();
+  const m = document.createElement('i'), p = document.createElement('div'), sx = scrollX, sy = scrollY; m.id = 'lkMk'; m.style.cssText = `left:${h.R.left + sx - 3}px;top:${h.R.top + sy - 1}px;width:${h.R.width + 6}px;height:${h.R.height + 2}px`; document.body.append(m);
+  p.id = 'lkPop'; p.setAttribute('role', 'status'); p.innerHTML = '…'; document.body.append(p);
+  const put = () => { const w = p.offsetWidth, H = p.offsetHeight, l = Math.max(8, Math.min(innerWidth - w - 8, h.R.left + h.R.width / 2 - w / 2)), up = h.R.top > H + 14; p.style.left = l + sx + 'px'; p.style.top = (up ? h.R.top - H - 9 : h.R.bottom + 9) + sy + 'px'; p.style.setProperty('--ax', h.R.left + h.R.width / 2 - l + 'px'); p.classList.toggle('dn', !up); };
+  put(); if (!LKD) await lkLoad(); if (!p.isConnected) return;
+  const f = lkFind(h.t), base = f && f[0].toLowerCase() !== h.t.toLowerCase().replace(/'s$/, '') && f[1] !== '人名' ? f[0] : '';
+  p.innerHTML = `<b lang="en">${esc(h.t)}</b>${TTS.ok ? `<button type="button" data-say="${esc(h.t)}" aria-label="唸 ${esc(h.t)}">🔊</button>` : ''}${base ? `<small lang="en">← ${esc(base)}</small>` : ''}<span>${f ? esc(f[1]).replace(/；(?=\()/g, '<br>') : '字典裡沒有這個字'}</span>`; put();
+  if (f && f[1] !== '人名') { try { localStorage.setItem('lkn', String(Math.min(9, +(localStorage.getItem('lkn') || 0) + 1))); } catch (e) {} if (session) (session.lk = session.lk || new Map()).set(f[0].toLowerCase(), f); }
+}
+['qText', 'qFb', 'rWrong', 'rWk', 'scModal'].forEach(k => $(k) && $(k).addEventListener('click', lkTap));
+document.addEventListener('click', ev => { if (!ev.target.closest('#lkPop')) lkHide(); }); addEventListener('resize', lkHide); addEventListener('scroll', ev => { if (ev.target !== document) lkHide(); }, true);
+// 還沒用過幾次的人，答完會看到這一行；同一份考卷只講一次
+function lkTip(fb){ let n = 9; try { n = +(localStorage.getItem('lkn') || 0); } catch (e) {} if (n > 2 || !fb || fb.querySelector('.lktip') || !session || (session.wt && session.wt !== session.i + 1) || session.bs || session.surv) return; session.wt = session.i + 1; lkLoad(); const z = fb.querySelector('.lnsz') || fb.querySelector('.lnse'); (z || fb).insertAdjacentHTML(z ? 'afterend' : 'beforeend', '<span class="hint lktip">👆 看不懂的英文字，點一下就有中文</span>'); }
+// 成績頁：這次點過的字
+function lkList(s){ const b = $('rLk'); if (!b) return; const L = s.lk ? [...s.lk.values()].slice(0, 12) : []; b.classList.toggle('hidden', !L.length); b.innerHTML = L.length ? `<h3>🔎 這次查過的字</h3><p class="hint">再看一眼，下次就不用查了。</p><div class="lkl">${L.map(([w, z]) => `<button type="button" data-say="${esc(w)}"><b lang="en">${esc(w)}</b><span>${esc(z)}</span></button>`).join('')}</div>` : ''; }
+function lnClean(){ lkHide(); $('quiz').classList.remove('lnon', 'lnrd'); document.querySelectorAll('.lngo').forEach(b => b.remove()); if (session) session.lnGo = session.lnB = null; }
 // 答對了，但其實是猜的：自己按，一樣可以弄懂
 function lnGuess(s, st, oi){
   const fb = $('qFb'), q = lnQ(st); if (!lnCan(s) || !q || q.cn != null || fb.querySelector('.lngs')) return;
@@ -2449,7 +2493,7 @@ function finish(){ $('backBtn').textContent = session.wd === 2 ? '📖 回到故
       ttsBar(q) + `<div class="a">${lab(q.d)}・你選 <s>${esc(q.o[w.pick] ?? '（超時）')}</s>${gloss(q, w.pick) ? '（' + esc(gloss(q, w.pick)) + '）' : ''}，正確是 <b>${esc(q.o[q.c])}</b>${gloss(q, q.c) ? '（' + esc(gloss(q, q.c)) + '）' : ''}</div>`;
     ul.appendChild(li);
   });
-  s.wrong.forEach((w, i) => { byLine(ul.children[i], w.st); repMount(ul.children[i], w.st, w.pick); }); lnResult(s); wkResult(s);
+  s.wrong.forEach((w, i) => { byLine(ul.children[i], w.st); repMount(ul.children[i], w.st, w.pick); }); lnResult(s); wkResult(s); lkList(s);
   session.last = s.items;
   drawMini();
   if (s.log.length) upload(); else { $('rUpload').className = 'upload'; $('rUpload').textContent = '沒有作答，不上傳成績。'; }
