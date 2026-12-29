@@ -826,6 +826,8 @@ body.tabs #loginBox{display:none}
 .hpick,.hjobs{overflow-x:auto;padding:3px 3px 8px;scroll-snap-type:x proximity}.hpick{display:grid;grid-auto-flow:column;grid-auto-columns:112px;gap:8px;margin-bottom:6px}.hpick button,.hjobs button{scroll-snap-align:start}.hpick svg.scn{border-radius:10px}.hpick .lock>:first-child{opacity:.62}.hjobs button[aria-pressed="true"],.hpick button[aria-pressed="true"]{border-color:#c98a12;box-shadow:0 0 0 2px #f2c94c}
 .hsave{position:sticky;z-index:2;bottom:-14px;background:var(--card);border-top:1px solid var(--line);padding:10px 0;display:flex;gap:10px;align-items:center;justify-content:space-between}.hsave .primary{white-space:nowrap}
 /* ===== 廣場 ===== */
+.fantag{display:inline-flex;align-items:center;gap:4px;background:#fff;color:#2a2230;border:2px solid #f08a3c;border-radius:99px;padding:1px 10px 1px 7px;font-size:.86rem;font-weight:800;line-height:1.4;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.28)}.fantag.kpop{border-color:#c07ae0}.fantag i{font-style:normal;font-size:.9em}.hcard .hh .fantag{position:relative;z-index:1;margin-bottom:-34px}.l-tower:has(.fantag) .hsay{top:auto!important;bottom:18px}.l-web .hh .fantag{margin-bottom:-26px}.l-poster .hh .fantag{position:absolute;top:26px;left:50%;translate:-50% 0}
+.plp .fantag{position:absolute;top:-10px;z-index:1;font-size:.78rem;padding:0 8px 0 6px}.plp:has(.fantag) .bub{bottom:calc(100% + 11px)}.fanbox h4{margin:8px 0 4px;font-size:1rem}.fanl{display:flex;flex-wrap:wrap;gap:7px}.fanl button{font:inherit;font-weight:700;color:inherit;border:2px solid var(--line);border-radius:99px;background:var(--card);min-height:42px;padding:3px 14px;cursor:pointer;line-height:1.25}.fanl button small{font-weight:400;margin-left:6px;opacity:.8}.fanl button[aria-pressed="true"]{border-color:#e07a1f;box-shadow:0 0 0 2px #e07a1f}.fanl button:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}
 .pzcard{border-color:#62ad54}.plstrip{position:relative;display:block;width:100%;height:132px;border:0;border-radius:14px;overflow:hidden;padding:0;cursor:pointer;font:inherit}.plstrip:focus-visible,.plp:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}.plstrip>.scn{position:absolute;inset:0;width:100%;height:100%}.pzrow{position:absolute;inset:auto 0 4px;display:flex;justify-content:space-evenly;overflow:hidden;flex-wrap:wrap;height:116px}.pzrow>span{display:grid;justify-items:center;width:64px;height:116px;align-content:end}.pzrow small{background:rgba(12,18,28,.72);color:#fff;border-radius:99px;padding:0 9px;font-size:.82rem;white-space:nowrap;z-index:1}
 .plbox{width:min(980px,100%)!important;max-width:980px!important}.plcls{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}.plcls button{font:inherit;font-weight:700;border:2px solid var(--line);border-radius:99px;background:none;color:inherit;padding:5px 16px;min-height:40px;cursor:pointer}.plcls button[aria-pressed="true"]{background:#62ad54;border-color:#62ad54;color:#10240c}
 .plfield{flex:none;overflow-x:auto;overflow-y:hidden;border-radius:16px;margin-bottom:8px}.plin{position:relative;overflow:hidden;border-radius:16px;background:linear-gradient(#7cc8f2,#d9f2ff 100px,#7cc46a 100px,#5aa64c)}
@@ -859,6 +861,7 @@ body.tabs #loginBox{display:none}
 .hcard .hn .hnr{font-size:.86rem}.hnew{background:#b8323f;color:#fff;border-radius:99px;padding:1px 7px;font-size:.78rem}.plp .hnr{margin:2px 0 0;font-size:.7rem;padding:0 6px}
 .tt{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0}.tt.on{border-color:#c98a12;box-shadow:0 0 0 1px #c98a12}.tt.off .hnr{filter:grayscale(.75);opacity:.8}.th{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.th .hnr{margin:0;font-size:.95rem;padding:2px 11px}.th small,.th .trr{color:var(--muted);font-size:.85rem}.th u{margin-left:auto;text-decoration:none;font-weight:700;font-size:.9rem}.th button{margin-left:auto;min-height:42px}
 .tn{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px;margin-top:8px}.tb{border:1px dashed var(--line);border-radius:10px;padding:5px 9px;font-size:.88rem;color:var(--muted)}.tb.ok{border-style:solid;color:var(--ink);font-weight:700}.tb small{display:block;font-weight:400;font-size:.78rem;line-height:1.4}.ttcap{font-weight:800;margin:16px 0 4px}
+@media (max-width:560px){.htabs{grid-auto-flow:row;grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media (max-width:420px){.hcard{height:400px}.hcard .hh .hero{height:270px}.l-card .hh .hero{height:250px}.l-battle .hh .hero{height:290px}.l-poster .hh .hero{height:530px}.l-book .hh .hero{height:206px}.l-web .hh .hero{height:215px}.hbars b{font-size:.8rem}.twgo{grid-template-columns:auto minmax(0,1fr)}.twgo em{grid-column:2}.mehero .mt{max-width:50%;padding:6px 10px}.arena .ahero{height:60px;top:40px;width:44px}.arena .ahero .hero{height:60px}.arena.hasme .say{padding-right:48px}}
 @media (prefers-reduced-motion:no-preference){
 .hero .hup{animation:hbr 3s ease-in-out infinite}.hero .hcape{transform-box:fill-box;transform-origin:50% 0;animation:hcp 3.4s ease-in-out infinite}.hero .haura{transform-origin:100px 112px;animation:hsp 24s linear infinite}.hero .hwing{transform-origin:0 100px;animation:hwg 2.6s ease-in-out infinite}.hero .horb{animation:hgl 2s ease-in-out infinite}.hero .hbook{animation:hbk 2.8s ease-in-out infinite}.hero .hflag{transform-box:fill-box;transform-origin:0 50%;animation:hfl 1.6s ease-in-out infinite}.hero .hpet{transform-box:fill-box;transform-origin:50% 100%;animation:hpt 1.7s ease-in-out infinite}.hero .hhead{transform-origin:100px 96px}
@@ -1322,7 +1325,7 @@ body.tabs #loginBox{display:none}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=8b67c04d"></script>
+<script src="avatar.js?v=37bb774f"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2229,6 +2232,9 @@ const avm = () => (boardData && boardData.av) || {};
 const TTR = ['', '特別', '稀有', '傳說'];
 const ttlOn = () => !!(badgeData && badgeData.ttl && AV.map && AV.map.ttl);   // 舊版成績程式還沒有稱號
 const ttlOf = a => { const i = a && a.ttl && a.ttl !== 'none' && window.AV && AV.map && AV.map.ttl && AV.map.ttl[a.ttl]; return i || null; };
+// 應援標籤（12/29）：只有文字，不可以放隊徽、團體 logo、官方手燈的樣子（有商標）。名單在 avatar-items.json 的 fan，加新的不用部署
+const fanOf = a => { const i = a && AV.map.fan && AV.map.fan[a.fan]; return i && i.id !== 'none' ? i : null; };
+const fanTag = a => { const i = fanOf(a); return i ? `<span class="fantag ${i.g}"><i aria-hidden="true">${i.g === 'nba' ? '🏀' : '🎤'}</i>${esc(i.en)}</span>` : ''; };
 const ttlTag = a => { const i = ttlOf(a); return i ? `<span class="hnr r${i.r}" title="${esc(i.en)}">${esc(i.name)}</span>` : ''; };
 const ttlAll = () => AV.map && AV.map.ttl ? Object.values(AV.map.ttl).filter(i => i.need) : [];
 const ttlGot = ids => ttlAll().filter(i => i.need.every(b => ids.includes(b)));
@@ -4712,8 +4718,8 @@ function goCard(id){   // 切到那張卡片在的那一頁，再捲過去
   el.scrollIntoView({behavior: RM() ? 'auto' : 'smooth', block: 'center'});
 }
 // ---------- 單字島：一張可以走來走去的大地圖（docs/world.js，按了才下載）。只是另一個入口，不給代幣、不上傳，所以不用重新部署
-const WDV = '2acda13d';   // world.js 的版本，split_bank.py 會換
-const ISV = 'e360ce10';   // isle.js 的版本（隱藏地圖、小島）
+const WDV = '2dfc422f';   // world.js 的版本，split_bank.py 會換
+const ISV = 'a75bb94d';   // isle.js 的版本（隱藏地圖、小島）
 let WDL = 0;   // 0 還沒載、1 載入中、2 好了
 function openWorld(at){   // at：打開之後直接去哪裡，例如 'pier'
   if (typeof at !== 'string') at = ''; if (window.WORLD) { WORLD.open(at); return; } if (WDL === 1) return; WDL = 1; drawWd();
@@ -5420,7 +5426,7 @@ function heroRadar(st){
 // 一張角色卡：所有版面用同一份內容，只有 class 不同（樣式 .l-…）
 function heroCard(p){
   const j = jobOf(p.a), J = HJOB[j], r = rankOf(j, p.st), a = AV.norm(p.a), it = (p.show || []).slice(0, 3).map(id => { const b = badgeData && (badgeData.defs || []).find(x => x.id === id); return b ? `<span title="${esc(b.name)}">${b.icon}</span>` : ''; }).join('');
-  return `<div class="hcard l-${a.lay} j-${j}" style="--jc:${AV.jobc[j][0]};--jd:${AV.jobc[j][1]};--jt:${AV.jobc[j][3]}"><div class="hs">${AV.scene(a.scene)}</div><button type="button" class="hh" aria-label="點一下，看${esc(J.sk)}">${heroPic(p)}</button>` +
+  return `<div class="hcard l-${a.lay} j-${j}" style="--jc:${AV.jobc[j][0]};--jd:${AV.jobc[j][1]};--jt:${AV.jobc[j][3]}"><div class="hs">${AV.scene(a.scene)}</div><button type="button" class="hh" aria-label="點一下，看${esc(J.sk)}">${fanTag(p.a)}${heroPic(p)}</button>` +
     `<div class="hsay" lang="en">${esc(AV.map.say ? AV.map.say[a.say].name : '')}</div><div class="hn"><b>${esc(p.name)}${ttlTag(p.a)}</b><span>Lv.${p.lv}${p.title ? '・' + esc(p.title) : ''}</span></div><div class="hk"><b>${J.ic} ${J.rk[r - 1]}</b><span class="rst" aria-label="第 ${r} 階">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span>${it ? `<span class="hbd">${it}</span>` : ''}</div>` +
     `<div class="hr">${heroRadar(p.st)}</div><div class="hbars">${p.st.map((v, i) => `<span><b>${HST[i][0]}</b><i><em style="width:${v}%"></em></i><u>${v}</u></span>`).join('')}</div></div>`;
 }
@@ -5467,14 +5473,14 @@ $('heroClose').onclick = () => { $('heroModal').classList.add('hidden'); HR = nu
 function drawHeroPage(){
   const w = HR.who, p = w || heroMe(HR.a), box = $('heroBody');
   $('heroTitle').innerHTML = w ? esc(w.name) + ttlTag(w.a) + ' 的角色' : '我的角色'; $('heroSub').textContent = w ? HJOB[jobOf(w.a)].say : '練什麼就長什麼，每個人都不一樣';
-  const tabs = [['st', '能力'], ['job', '職業'], ...(ttlOn() ? [['ttl', '稱號']] : []), ['hold', '道具'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作'], ['say', '招呼']];
+  const tabs = [['st', '能力'], ['job', '職業'], ...(ttlOn() ? [['ttl', '稱號']] : []), ['hold', '道具'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作'], ['say', '招呼'], ...(AV.map.fan ? [['fan', '應援']] : [])];
   box.innerHTML = heroCard(p) + (w ? '' : `<div class="htabs" role="tablist">${tabs.map(([k, t]) => `<button type="button" role="tab" data-t="${k}" aria-selected="${HR.tab === k}">${t}</button>`).join('')}</div><div id="heroPane"></div>`);
   box.querySelector('.hh').onclick = e => { heroAct(e.currentTarget, 'atk'); SND.ok(0); };
   if (w) { box.insertAdjacentHTML('beforeend', `<div class="hisay hint"><span lang="en">“${esc(AV.map.say[AV.norm(w.a).say].name)}”</span> ${esc(AV.map.say[AV.norm(w.a).say].zh || '')}</div><div id="hiBox"></div>`); drawHi(); return; }
   box.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { HR.tab = b.dataset.t; box.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-selected', x === b)); drawHeroPane(); });
   drawHeroPane();
 }
-const HCAT = ['job', 'ttl', 'hold', 'scene', 'lay', 'pose', 'say'], lockWhy = it => it.how || 'Lv.' + it.lv + ' 解鎖';
+const HCAT = ['job', 'ttl', 'hold', 'scene', 'lay', 'pose', 'say', 'fan'], lockWhy = it => it.how || 'Lv.' + it.lv + ' 解鎖';
 const heroCat = k => AV.items.cats.find(c => c.key === k).items;
 // 稱號：已經有的可以戴；還沒有的，列出差哪幾個徽章（最接近的排前面）
 function drawTtlPane(el, msg){
@@ -5501,6 +5507,7 @@ function drawHeroPane(msg){
   if (t === 'ttl') { drawTtlPane(el, msg); return; }
   const cur = HR.a[t], own = it => owned(it, t), items = t === 'hold' ? heroCat(t).slice().sort((a, b) => owned(b, t) - owned(a, t) || !!b.s - !!a.s || (a.s || a.lv || 0) - (b.s || b.lv || 0)) : heroCat(t);
   if (t === 'job') el.innerHTML = `<div class="hjobs">${items.map(it => { const J = HJOB[it.id], r = rankOf(it.id, st), v = jobVal(it.id, st), nx = HERO_NEED[r], ok = jobOpen(it.id, st); return `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" style="--jc:${AV.jobc[it.id][0]}"><span class="pic">${AV.hero(Object.assign({}, HR.a, {job: it.id, pose: 'stand'}), {size: 112, mini: 1, rank: r})}</span><b>${J.ic} ${it.name}</b><span>${J.rk[r - 1]}<span class="rst">${'★'.repeat(r)}<i>${'★'.repeat(4 - r)}</i></span></span><small>${J.st < 0 ? '' : it.id === 'dragoon' ? `技能「${J.sk}」（連對 ${DRG_RUN[r - 1]} 題）：` : `技能「${J.sk}」×${SK_N[r - 1]}：`}${J.say}</small><small class="nx">${ok ? `${jobStat(it.id)} ${v}` : `🔒 ${J.st.map(i => `${HST[i][0]} ${st[i]}/${JOB_OPEN}`).join('、')}`}${!ok ? '' : nx ? `，到 ${nx} 升「${J.rk[r]}」` : '・最高階'}</small></button>`; }).join('')}</div><div class="hint">隨時可以換職業，不用代幣，每個職業的階級分開算。後面 5 個是進階職業，兩種能力都到 ${JOB_OPEN} 才能轉。技能在打 BOSS 和試煉之塔的時候用（三人團、聖獸出擊不能用）。</div>`;
+  else if (t === 'fan') el.innerHTML = `<div class="fanbox">${[['', ''], ['nba', '🏀 NBA'], ['kpop', '🎤 韓團']].map(([g, n]) => `${n ? `<h4>${n}</h4>` : ''}<div class="fanl">${items.filter(it => (it.g || '') === g).map(it => `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}">${esc(it.en || it.name)}${it.en && it.en !== it.name ? `<small>${esc(it.name)}</small>` : ''}</button>`).join('')}</div>`).join('')}</div><div class="hint">會顯示在你的頭上，同學在園地、單字島和你的角色卡都看得到。想要的不在上面，跟老師說。</div>`;
   else el.innerHTML = `<div class="hpick">${items.map(it => `<button type="button" data-i="${it.id}" aria-pressed="${cur === it.id}" class="${own(it) ? '' : 'lock'}">${t === 'hold' ? `<span class="hth" style="width:84px;height:84px">${AV.hero(Object.assign({}, HR.a, {hold: it.id, pose: 'stand'}), {size: 84, mini: 1, rank: rankOf(jobOf(HR.a), st)})}</span>` : AV.thumb(HR.a, t, it.id, 84)}<b>${t === 'say' ? '' : esc(it.name)}</b><small>${own(it) ? '✓ 有了' : it.s ? it.s + ' 🪙' : '🔒 ' + esc(lockWhy(it))}</small>${it.zh ? `<small>${esc(it.zh)}</small>` : ''}</button>`).join('')}</div>`;
   const bad = HCAT.map(k => [k, AV.map[k][HR.a[k]]]).filter(([k, it]) => !owned(it, k)), same = HCAT.every(k => HR.a[k] === AV.norm(ME.a)[k]);
   const shut = !jobOpen(HR.a.job, st);
@@ -5574,7 +5581,7 @@ function drawPlaza(){
   const bg = big.map((b, i) => { const z = [116, 132, 150, 172, 186, 200][b.stage] || 150, m = bstMood(b), T = bstNew() && BSTSAY[bstFeel(b)]; return `<button type="button" class="plp bst" data-b="${b.cls}" ${pos('b' + b.cls, Math.round(i * 5 * cw + 14 + (200 - z) / 2), 46 + (200 - z) / 2, z + 26, b.stage && m !== 'sleep' ? '120,70' : '0,0')} aria-label="${b.cls} 的聖獸${b.name}">${T ? `<span class="bub" lang="en">${esc(T[0])}</span>` : ''}<span class="wk">${bstPic(b, z)}</span><b>${b.name}</b></button>`; }).join('');
   const mb = mob.map((o, i) => { const [c, r] = cell[i], x = Math.round(c * cw + 14 + r * 26), y = 52 + r * 150;
     if (o.x) { const id = o.x.id.split(':')[1]; return `<button type="button" class="plp pal" data-pal="${id}" ${pos('p' + id, x, y, 146, '110,60')} aria-label="夥伴${esc(o.x.name)}"><span class="wk">${AV.pal(id, 104, o.x.name)}</span><b>${esc(o.x.name)}</b></button>`; }
-    const p = o.p; return `<button type="button" class="plp${p.s === me ? ' me' : ''}" data-s="${p.s}" ${pos('s' + p.s, x, y, 146, '46,16')} aria-label="${esc(p.n)}，${HJOB[jobOf(p.a)].rk[rankOf(jobOf(p.a), p.st) - 1]}">${c % 3 === r || p.s === me ? `<span class="bub" lang="en">${esc(say(p).name)}</span>` : ''}<span class="wk">${plHero(p, {size: 112})}</span><b>${p.on ? '<i title="今天練過了">✨</i>' : ''}${esc(p.n)}${sent.has(p.s) ? ' 👋' : ''}</b>${ttlTag(p.a)}</button>`; }).join('');
+    const p = o.p; return `<button type="button" class="plp${p.s === me ? ' me' : ''}" data-s="${p.s}" ${pos('s' + p.s, x, y, 146, '46,16')} aria-label="${esc(p.n)}，${HJOB[jobOf(p.a)].rk[rankOf(jobOf(p.a), p.st) - 1]}">${c % 3 === r || p.s === me ? `<span class="bub" lang="en">${esc(say(p).name)}</span>` : ''}${fanTag(p.a)}<span class="wk">${plHero(p, {size: 112})}</span><b>${p.on ? '<i title="今天練過了">✨</i>' : ''}${esc(p.n)}${sent.has(p.s) ? ' 👋' : ''}</b>${ttlTag(p.a)}</button>`; }).join('');
   const mine = B && bstMine() === B && bstNew(), did = mine && P.fed.today > 0, poor = ME && ME.coin < 20;
   $('plBody').innerHTML = `${cs.length > 1 ? `<div class="plcls" role="group" aria-label="看哪一班">${[''].concat(cs).map(c => `<button type="button" data-c="${c}" aria-pressed="${c === PLC}">${c || '全部'}</button>`).join('')}</div>` : ''}<div class="plfield" tabindex="0" aria-label="左右滑動看更多人" style="min-height:${h}px"><div class="plin${hr >= 17 || hr < 6 ? ' eve' : ''}" style="width:${w}px;height:${h}px">${AV.yard ? AV.yard(PLC, w, h) : ''}${bg}${mb}</div></div>` +
     (B ? `<div class="ydbar"><div class="in"><b>${bstName(B)}</b> ${bstNew() ? bstHearts(B) : ''}<div>${bstNew() ? bstEat(B) + '　' : ''}🐾 夥伴 ${pals.length} / ${n0}</div></div>${mine ? `${did ? '<span class="did">✓ 你今天餵過了</span>' : `<button type="button" class="minibtn" id="ydFeed" ${poor ? 'disabled' : ''}>餵 20 🪙</button>`}<button type="button" class="ghostbtn" id="ydPal">🐾 邀請夥伴</button><button type="button" class="ghostbtn" data-bst="wear">👒 打扮</button>` : ''}<div class="hint" id="ydMsg" aria-live="polite" style="flex:1 1 100%">${mine ? '夥伴是全班一起養的，住進來就不會走，也不用餵。' : ''}</div></div>` : '') +

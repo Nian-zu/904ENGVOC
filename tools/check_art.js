@@ -16,6 +16,8 @@ for (const i of cat('ear')) say(i.id === 'none' || AV.ear(i.id), `耳朵 ${i.nam
 for (const i of cat('scene')) say(AV.scenes.includes(i.id), `場景 ${i.name} 沒有圖（SCN）`);
 for (const i of cat('lay')) say(AV.lays[i.id] && (i.id === 'page' || web.includes('.l-' + i.id)), `版面 ${i.name} 沒有小圖示或樣式`);
 for (const i of cat('pose')) say(i.id === 'stand' || web.includes('.po-' + i.id), `動作 ${i.name} 沒有動畫樣式`);
+// 應援：每一個都有英文和分類（網頁只認 nba、kpop，別的會變成麥克風）
+for (const i of cat('fan')) say(i.id === 'none' || i.en && ['nba', 'kpop'].includes(i.g) && i.lv === 1, `應援「${i.name}」少了英文、分類或 lv: 1`);
 // 稱號：要的徽章都真的有；不能用會掉下去的徽章（答對率）；代號 t 要對得上
 { const bd = new Set([...gs.matchAll(/\{ id: '(\w+)', icon: '[^']+', name: '[^']+', desc:/g)].map(m => m[1])), nm = new Set();
   for (const i of cat('ttl')) { if (i.id === 'none') continue; say(i.need.length >= 3 && i.need.every(b => bd.has(b)), `稱號「${i.name}」要的徽章不存在：${i.need.filter(b => !bd.has(b))}`); say(!i.need.some(b => ['acc90', 'cloze85'].includes(b)), `稱號「${i.name}」用了會掉下去的徽章`); say(i.t === 'ttl:' + i.id && i.en && i.r >= 1 && i.r <= 3 && !nm.has(i.name), `稱號「${i.name}」的設定不完整或名字重複`); nm.add(i.name); }

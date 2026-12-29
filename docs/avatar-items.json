@@ -949,6 +949,24 @@
      "name": "黑色",
      "lv": 10,
      "c": "#2a2a2e"
+    },
+    {
+     "id": "orange",
+     "name": "橘色",
+     "lv": 1,
+     "c": "#e8762c"
+    },
+    {
+     "id": "teal",
+     "name": "藍綠",
+     "lv": 1,
+     "c": "#1f8a94"
+    },
+    {
+     "id": "wine",
+     "name": "酒紅",
+     "lv": 1,
+     "c": "#7d2440"
     }
    ]
   },
@@ -1225,6 +1243,13 @@
      "name": "2027 派對帽",
      "en": "2027 party hat",
      "s": 150,
+     "n": "2026-12-29"
+    },
+    {
+     "id": "sweatband",
+     "name": "運動頭帶",
+     "en": "sweatband",
+     "s": 90,
      "n": "2026-12-29"
     }
    ]
@@ -1845,6 +1870,27 @@
      "name": "派對小喇叭",
      "en": "party horn",
      "s": 50,
+     "n": "2026-12-29"
+    },
+    {
+     "id": "cheerstick",
+     "name": "加油棒",
+     "en": "thunder sticks",
+     "s": 80,
+     "n": "2026-12-29"
+    },
+    {
+     "id": "foamhand",
+     "name": "加油手指",
+     "en": "foam finger",
+     "s": 120,
+     "n": "2026-12-29"
+    },
+    {
+     "id": "cheerbanner",
+     "name": "應援布條",
+     "en": "cheer banner",
+     "s": 140,
      "n": "2026-12-29"
     }
    ]
@@ -3599,6 +3645,543 @@
      "how": "集滿 3 個徽章"
     }
    ]
+  },
+  {
+   "key": "fan",
+   "name": "應援",
+   "h": 1,
+   "items": [
+    {
+     "id": "none",
+     "name": "不顯示",
+     "lv": 1
+    },
+    {
+     "id": "nba",
+     "name": "NBA 球迷",
+     "en": "NBA fan",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "hawks",
+     "name": "老鷹",
+     "en": "Hawks",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "celtics",
+     "name": "塞爾提克",
+     "en": "Celtics",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "nets",
+     "name": "籃網",
+     "en": "Nets",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "hornets",
+     "name": "黃蜂",
+     "en": "Hornets",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "bulls",
+     "name": "公牛",
+     "en": "Bulls",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "cavs",
+     "name": "騎士",
+     "en": "Cavaliers",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "mavs",
+     "name": "獨行俠",
+     "en": "Mavericks",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "nuggets",
+     "name": "金塊",
+     "en": "Nuggets",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "pistons",
+     "name": "活塞",
+     "en": "Pistons",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "warriors",
+     "name": "勇士",
+     "en": "Warriors",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "rockets",
+     "name": "火箭",
+     "en": "Rockets",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "pacers",
+     "name": "溜馬",
+     "en": "Pacers",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "clippers",
+     "name": "快艇",
+     "en": "Clippers",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "lakers",
+     "name": "湖人",
+     "en": "Lakers",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "grizzlies",
+     "name": "灰熊",
+     "en": "Grizzlies",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "heat",
+     "name": "熱火",
+     "en": "Heat",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "bucks",
+     "name": "公鹿",
+     "en": "Bucks",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "wolves",
+     "name": "灰狼",
+     "en": "Timberwolves",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "pelicans",
+     "name": "鵜鶘",
+     "en": "Pelicans",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "knicks",
+     "name": "尼克",
+     "en": "Knicks",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "thunder",
+     "name": "雷霆",
+     "en": "Thunder",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "magic",
+     "name": "魔術",
+     "en": "Magic",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "sixers",
+     "name": "七六人",
+     "en": "76ers",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "suns",
+     "name": "太陽",
+     "en": "Suns",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "blazers",
+     "name": "拓荒者",
+     "en": "Trail Blazers",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "kings",
+     "name": "國王",
+     "en": "Kings",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "spurs",
+     "name": "馬刺",
+     "en": "Spurs",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "raptors",
+     "name": "暴龍",
+     "en": "Raptors",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "jazz",
+     "name": "爵士",
+     "en": "Jazz",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "wizards",
+     "name": "巫師",
+     "en": "Wizards",
+     "lv": 1,
+     "g": "nba"
+    },
+    {
+     "id": "kpop",
+     "name": "K-pop 迷",
+     "en": "K-pop fan",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_aespa",
+     "name": "aespa",
+     "en": "aespa",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_alldayproject",
+     "name": "ALLDAY PROJECT",
+     "en": "ALLDAY PROJECT",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_ateez",
+     "name": "ATEEZ",
+     "en": "ATEEZ",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_babymonster",
+     "name": "BABYMONSTER",
+     "en": "BABYMONSTER",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_bigbang",
+     "name": "BIGBANG",
+     "en": "BIGBANG",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_blackpink",
+     "name": "BLACKPINK",
+     "en": "BLACKPINK",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_boynextdoor",
+     "name": "BOYNEXTDOOR",
+     "en": "BOYNEXTDOOR",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_bts",
+     "name": "BTS",
+     "en": "BTS",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_cortis",
+     "name": "CORTIS",
+     "en": "CORTIS",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_day6",
+     "name": "DAY6",
+     "en": "DAY6",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_enhypen",
+     "name": "ENHYPEN",
+     "en": "ENHYPEN",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_exo",
+     "name": "EXO",
+     "en": "EXO",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_got7",
+     "name": "GOT7",
+     "en": "GOT7",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_hearts2hearts",
+     "name": "Hearts2Hearts",
+     "en": "Hearts2Hearts",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_idle",
+     "name": "i-dle",
+     "en": "i-dle",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_illit",
+     "name": "ILLIT",
+     "en": "ILLIT",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_itzy",
+     "name": "ITZY",
+     "en": "ITZY",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_ive",
+     "name": "IVE",
+     "en": "IVE",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_izna",
+     "name": "izna",
+     "en": "izna",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_katseye",
+     "name": "KATSEYE",
+     "en": "KATSEYE",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_kissoflife",
+     "name": "KISS OF LIFE",
+     "en": "KISS OF LIFE",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_lesserafim",
+     "name": "LE SSERAFIM",
+     "en": "LE SSERAFIM",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_mamamoo",
+     "name": "MAMAMOO",
+     "en": "MAMAMOO",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_meovv",
+     "name": "MEOVV",
+     "en": "MEOVV",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_monstax",
+     "name": "MONSTA X",
+     "en": "MONSTA X",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_nct127",
+     "name": "NCT 127",
+     "en": "NCT 127",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_nctdream",
+     "name": "NCT DREAM",
+     "en": "NCT DREAM",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_nctwish",
+     "name": "NCT WISH",
+     "en": "NCT WISH",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_newjeans",
+     "name": "NewJeans",
+     "en": "NewJeans",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_nmixx",
+     "name": "NMIXX",
+     "en": "NMIXX",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_p1harmony",
+     "name": "P1Harmony",
+     "en": "P1Harmony",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_redvelvet",
+     "name": "Red Velvet",
+     "en": "Red Velvet",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_riize",
+     "name": "RIIZE",
+     "en": "RIIZE",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_seventeen",
+     "name": "SEVENTEEN",
+     "en": "SEVENTEEN",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_shinee",
+     "name": "SHINee",
+     "en": "SHINee",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_stayc",
+     "name": "STAYC",
+     "en": "STAYC",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_straykids",
+     "name": "Stray Kids",
+     "en": "Stray Kids",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_superjunior",
+     "name": "SUPER JUNIOR",
+     "en": "SUPER JUNIOR",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_treasure",
+     "name": "TREASURE",
+     "en": "TREASURE",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_twice",
+     "name": "TWICE",
+     "en": "TWICE",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_tws",
+     "name": "TWS",
+     "en": "TWS",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_txt",
+     "name": "TXT",
+     "en": "TXT",
+     "lv": 1,
+     "g": "kpop"
+    },
+    {
+     "id": "k_zerobaseone",
+     "name": "ZEROBASEONE",
+     "en": "ZEROBASEONE",
+     "lv": 1,
+     "g": "kpop"
+    }
+   ]
   }
  ],
  "default": {
@@ -3626,7 +4209,8 @@
   "pose": "stand",
   "ear": "none",
   "say": "hi",
-  "ttl": "none"
+  "ttl": "none",
+  "fan": "none"
  },
  "treasures": [
   {

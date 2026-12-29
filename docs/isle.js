@@ -194,7 +194,7 @@ window.ISLE = (function () {
   }
   const petP = (id, z) => AV.petPic(id, mine() ? petLvOf(id) : 5, 0, 'none', z), nm = id => id.startsWith('boss:') ? [((I && I.bn) || {})[id.slice(5)] ? I.bn[id.slice(5)] + '雕像' : 'BOSS 雕像', 'statue'] : nameOf(id);
   function host(){   // 去別人家：主人（最近兩週有練習的話）站在島上。跟單字島一樣，不是他真的在線上
-    if (mine() || !PLZ) return; const h = PLZ.who.find(x => x.s === I.s), G = g(); if (!h || !h.a || !h.st) return; const [x, y] = G.F.near(AT(I.lv)[0] - 90, AT(I.lv)[1] - 60), b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.className = 'wdc'; b.dataset.k = 'h:' + h.s; b.style.cssText = `transform:translate(${x}px,${y}px);z-index:${Math.round(y)}`; b.setAttribute('aria-label', h.n); b.innerHTML = `<span class="k">${plHero(h, {size: K.HS - 6, mini: 1, still: 1})}</span><b>${esc(h.n)}</b>`; G.m.append(b); G.C.push({x, y, hx: x, hy: y, el: b});
+    if (mine() || !PLZ) return; const h = PLZ.who.find(x => x.s === I.s), G = g(); if (!h || !h.a || !h.st) return; const [x, y] = G.F.near(AT(I.lv)[0] - 90, AT(I.lv)[1] - 60), b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.className = 'wdc'; b.dataset.k = 'h:' + h.s; b.style.cssText = `transform:translate(${x}px,${y}px);z-index:${Math.round(y)}`; b.setAttribute('aria-label', h.n); b.innerHTML = `${fanTag(h.a)}<span class="k">${plHero(h, {size: K.HS - 6, mini: 1, still: 1})}</span><b>${esc(h.n)}</b>`; G.m.append(b); G.C.push({x, y, hx: x, hy: y, el: b});
     setTimeout(() => { if (g() && b.isConnected) K.bub(b, (AV.map.say[AV.norm(h.a).say] || {name: 'Hello!'}).name); }, 700);
   }
   function act(a, b, el){
