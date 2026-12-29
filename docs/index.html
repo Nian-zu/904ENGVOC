@@ -911,6 +911,42 @@ body.tabs #loginBox{display:none}
 }
 #meTitle .coin{position:relative}.cfx{position:absolute;left:100%;top:-2px;margin-left:6px;white-space:nowrap;font-weight:900;color:#1f8a4c;pointer-events:none}.cfx.dn{color:#c2412d}
 .wdcard{position:relative;display:block;width:100%;height:128px;border:0;border-radius:16px;overflow:hidden;padding:0;margin:0 0 14px;cursor:pointer;font:inherit;text-align:left;background:#3fa6d8 url(world.webp) center/cover;color:#fff}.wdcard:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}.wdme{position:absolute;left:14px;bottom:4px}.wdme svg{display:block}.wdtx{position:absolute;right:12px;bottom:12px;left:108px;display:grid;justify-items:start;gap:4px}.wdtx b,.wdtx small{background:rgba(12,18,28,.8);border-radius:99px;padding:3px 13px;font-size:1.12rem;line-height:1.4}.wdtx small{font-size:.94rem;border-radius:14px}.wdtx i{font-style:normal;background:#b8323f;border-radius:99px;padding:1px 8px;font-size:.78rem}
+/* ===== 平板橫放、Chromebook、電腦（寬 900 以上）=====
+   Chromebook 扣掉瀏覽器的列只剩大約 620 高，照手機那樣上下排，打 BOSS 時選項全部在畫面外面，每一題都要捲。
+   所以左右排：左邊是打鬥或文章，右邊是題目、選項、詳解、下一題。只改版面，規則、計分都不碰。 */
+#keyTip{display:none}
+@media (hover:hover) and (pointer:fine){#keyTip{display:block;align-self:center;color:var(--muted);font-size:.85rem}#nextBtn{order:2}#keyTip i{font-style:normal}#nextBtn.hidden~#keyTip i,#nextBtn:not(.hidden)~#keyTip span{display:none}#keyTip kbd,.twpick>div button::before,.moves button::before,.mnfk button::before{font:700 .82rem/1 var(--font-en);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:2px 6px;background:var(--paper);color:var(--ink)}
+  .twpick>div,.moves,.mnfk{counter-reset:kk}.twpick>div button,.moves button,.mnfk button{position:relative}.twpick>div button::before,.moves button::before,.mnfk button::before{counter-increment:kk;content:counter(kk);position:absolute;left:6px;top:6px;opacity:.75}
+  .mnfk button{padding-left:42px}.mnfk button::before{left:12px;top:calc(50% - 10px)}
+  .mntwo button:first-child::before{content:'← ';opacity:.8}.mntwo button:last-child::after{content:' →';opacity:.8}}
+@media (min-width:900px){
+  #quiz.bossmode,#quiz.cz{--qw:min(1180px,calc(100vw - 48px));width:var(--qw);margin-left:calc((100% - var(--qw))/2);margin-right:calc((100% - var(--qw))/2)}
+  #quiz.bossmode>div,#quiz.cz>div{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);grid-template-rows:auto auto repeat(8,auto) 1fr;column-gap:24px}
+  #quiz.bossmode>div>*,#quiz.cz>div>*{grid-column:2;min-width:0}
+  #quiz.bossmode>div>.qhead,#quiz.cz>div>.qhead,#quiz.bossmode>div>.trpbox,#quiz.cz>div>.trpbox{grid-column:1/-1}
+  #quiz.bossmode:not(.cz) #bossBar{grid-column:1;grid-row:3/span 9;align-self:start;position:sticky;top:12px;margin:0}
+  #quiz.cz #qText{grid-column:1;grid-row:3/span 9;align-self:start;position:sticky;top:12px;margin:0;max-height:calc(100vh - 24px);overflow-y:auto;padding:0 6px 6px 0}
+  #quiz.cz.bossmode #bossBar{grid-column:1/-1;grid-row:3}#quiz.cz.bossmode #qText{grid-row:4/span 8;top:84px;max-height:calc(100vh - 100px)}
+  #quiz.cz .cgloss{margin:4px 0 12px}
+  #quiz.bossmode .opts.mist{min-height:164px}#quiz.bossmode .betv>div{width:100%}
+  .arena.d3 #ar3d{height:clamp(270px,calc(100vh - 230px),390px)}
+  #quiz.bossmode .opts>:not(.opt),#quiz.cz .opts>:not(.opt){grid-column:1/-1}
+  #quiz.bossmode .arena:not(.d3):not(.slim):not(.vs){grid-template-columns:200px minmax(0,1fr);padding:14px 18px 14px 12px}#quiz.bossmode .arena:not(.d3):not(.slim):not(.vs) .pic{height:200px}#quiz.bossmode .arena:not(.d3):not(.slim):not(.vs) .pic svg{width:200px;height:200px}#quiz.bossmode .arena:not(.d3):not(.slim):not(.vs) .ahero{top:auto;bottom:52px;height:92px;width:68px}#quiz.bossmode .arena:not(.d3):not(.slim):not(.vs) .ahero .hero{height:92px}#quiz.bossmode .arena.hasme:not(.d3):not(.slim):not(.vs) .say{padding-right:80px;min-height:76px}
+  #heroModal.me .avbox{width:min(1060px,100%)}#heroModal.me #heroBody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:auto 1fr;column-gap:20px;align-content:start}#heroModal.me #heroBody>*{grid-column:2;min-width:0}#heroModal.me #heroBody>.hcard{grid-column:1;grid-row:1/span 2;position:sticky;top:0;align-self:start}
+}
+@media (min-width:1000px){   /* 首頁也用寬一點：卡片排兩欄，少捲一半。換頁時寬度不變，分頁按鈕才不會跳位置 */
+  body.tabs[data-tab]:not([data-tab=""]) .wrap{max-width:1160px}
+  body[data-tab="home"] #setup>.tp:not(.off),body[data-tab="play"] #setup>.tp:not(.off),body[data-tab="class"] #setup>.tp:not(.off){display:block;columns:2;column-gap:18px}
+  body[data-tab="home"] #setup>.tp>*,body[data-tab="play"] #setup>.tp>*,body[data-tab="class"] #setup>.tp>*{break-inside:avoid;margin:0 0 18px!important}
+  body[data-tab="home"] #setup>.tp>.taskban{column-span:all}
+  body[data-tab="home"] .mebtns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  body[data-tab="free"] #setup>.tp:not(.off){width:min(760px,100%);margin:0 auto}
+  body[data-tab="rank"] main>.wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}body[data-tab="rank"] main>.wrap>*{grid-column:1/-1}body[data-tab="rank"] #board{grid-column:1;grid-row:2;margin-top:0}body[data-tab="rank"] #newsBox{grid-column:2;grid-row:2;width:350px;margin:0 0 0 18px}
+  #caseModal .avbox,#bossModal .avbox,#albModal .avbox{width:min(1000px,100%)}.plbox{width:min(1240px,100%)!important;max-width:1240px!important}
+}
+@media (min-width:900px) and (max-height:800px){#quiz.bossmode .opts,#quiz.cz .opts{grid-template-columns:repeat(2,minmax(0,1fr))}#quiz.bossmode .opt,#quiz.cz .opt{padding:10px 12px}#quiz.bossmode .sentence:not(.passage){margin:2px 0 12px}#quiz.bossmode .feedback,#quiz.cz .feedback{margin-top:10px;padding:10px 14px}#quiz.bossmode .actions,#quiz.cz .actions{margin-top:10px}}
+@media (min-width:561px) and (max-height:700px){.mnwd{gap:4px;margin:2px 0 8px}.mnwd i,.mnwd.sm i{width:34px;height:34px;font-size:1.15rem}.mnkb button{height:38px}}
+@media (min-width:561px) and (max-height:600px){.mnwd{gap:3px}.mnwd i,.mnwd.sm i{width:27px;height:27px;font-size:1rem}.mnkb button{height:33px}}
 /* 這些區塊的底色寫死成淺色，深色模式的字也是淺色，疊在一起會看不到（2026-12-22 量到對比只有 1.1）。
    所以在這些區塊裡，字一律用淺色模式的深色字。新增淺底色的區塊時要加進來。 */
 .trapnote,.carenote,.chcard,.taskban,.tbpw,.badge,.bk,.bkhead .goal.ok,.owerow,.clap,.dupick button,.drops>span,.tts button.on,#ttsBtn[aria-pressed="true"],#sndBtn[aria-pressed="true"]{--ink:#1c2321;--muted:#5f6b67;--line:#dde3df;--paper:#fbfaf6;--card:#ffffff;--ok:#1f8a4c;--bad:#c2412d;color:#1c2321}
@@ -1244,6 +1280,7 @@ body.tabs #loginBox{display:none}
     <div class="actions">
       <button class="ghost quitbtn" id="quitBtn">結束測驗</button>
       <button class="primary hidden" id="nextBtn">下一題</button>
+      <span id="keyTip"></span>
     </div>
   </div>
 </section>
@@ -1756,13 +1793,18 @@ async function startSurv(){
   show();
 }
 function alertMsg(t){ const h = $('chMsg'); if (h) { h.textContent = t; } }
-function show(){ if (window.WORLD) WORLD.close(); showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) { $('qWay').className = 'qway hidden'; session.veil = false; bossShow(session); } else if (session.i || session.wayOk) wayShow(session); else { const s = session; $('qWay').className = 'qway hidden'; setTimeout(() => { if (session === s && !s.bs && !s.i && !s.answered) { s.wayOk = 1; wayShow(s); } }, 0); } }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
+function show(){ if (window.WORLD) WORLD.close(); showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) { $('qWay').className = 'qway hidden'; session.veil = false; bossShow(session); } else if (session.i || session.wayOk) wayShow(session); else { const s = session; $('qWay').className = 'qway hidden'; setTimeout(() => { if (session === s && !s.bs && !s.i && !s.answered) { s.wayOk = 1; wayShow(s); } }, 0); }  setTimeout(keyTip, 0); }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
+function keyTip(){   // 有鍵盤的（Chromebook、電腦）才看得到，見 #keyTip 的樣式
+  const s = session, g = s && s.bs, K = (...a) => a.map(x => `<kbd>${x}</kbd>`).join(' ');
+  $('keyTip').innerHTML = s ? `<span>${g && g.spKey ? '直接用鍵盤打字' : (s.veil || g && g.veil) ? g && g.R && g.R.rule === 'bet' ? '' : K('Enter') + ' 打開選項' : K('A', 'B', 'C', 'D') + ' 作答'}</span><i>${K('Enter')} 下一題</i>` : '';
+}
 function showQ(){
   const s = session, st = s.items[s.i];
   s.answered = false; s.shownAt = Date.now();
   if (s.surv) setTimeout(survStart, 0);
   if (s.quiz && !s.surv) setTimeout(qtStart, 0);
   $('qGloss').classList.add('hidden');
+  $('quiz').classList.toggle('cz', typeof st === 'object');   // 有文章的：寬的螢幕文章放左邊
   if (typeof st === 'object') return showCloze(st);
   const q = DATA.bank[st];
   if (q.cn != null) return showCn(q);
@@ -1960,7 +2002,7 @@ function repMount(host, st, pick){
   idle();
 }
 // 防程式作弊：記下每題作答秒數，以及「不是真人點的」點擊（程式用 element.click() 或假造按鍵，瀏覽器會標成 isTrusted = false）
-let KEY_TRUST = false;
+let KEY_TRUST = false, KEY_AT = 0; const PICKS = '.twpick>div button,.moves button,.greed button';
 function answer(oi, ev){
   const s = session; if (s.answered || (s.veil && oi >= 0) || (s.bs && s.bs.veil && oi >= 0) || (s.bs && s.bs.sk && skRetry(s, oi))) return; s.answered = true;
   (s.tm = s.tm || []).push(Math.max(0, Date.now() - (s.shownAt || Date.now())));
@@ -3326,9 +3368,11 @@ document.addEventListener('keydown', e => {
   if ($('quiz').classList.contains('hidden') || (e.target.closest && e.target.closest('.rep'))) return;
   if (session && session.bs && session.bs.spKey && !session.answered) { if (/^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); session.bs.spKey(e.key.toLowerCase()); } return; }
   const k = e.key.toUpperCase(); const map = {A:0,B:1,C:2,D:3,'1':0,'2':1,'3':2,'4':3};
+  if (e.ctrlKey || e.metaKey || e.altKey) return;   // Ctrl+A、Ctrl+D 不是在作答
   if (session.veil && !session.answered) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); wayOpen(); } return; }
   if (session.bs && session.bs.veil && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); bossUnveil(); return; }
-  if (k in map && !session.answered){ const btn = $('qOpts').children[map[k]]; if (btn) { KEY_TRUST = e.isTrusted; btn.click(); } }
+  if (k in map && !session.answered){ const btn = $('qOpts').children[map[k]]; if (btn) { KEY_TRUST = e.isTrusted; KEY_AT = Date.now(); btn.click(); } }
+  else if (session.answered && !e.repeat && /^[1-9]$/.test(e.key) && Date.now() - KEY_AT > 600) { const b = [...$('qFb').querySelectorAll(PICKS)].filter(x => x.offsetHeight)[e.key - 1]; if (b && !b.disabled) { e.preventDefault(); b.click(); } }   // 祝福、招式、寶箱、補給站。剛按完答案手還在鍵盤上，所以隔一下才算
   else if (e.key === 'Enter' && session.answered && !(e.target.closest && e.target.closest('.greed,.moves,.twpick'))){ e.preventDefault(); if (!$('nextBtn').classList.contains('hidden')) next(); }
 });
 // ---- student info
@@ -4213,7 +4257,7 @@ function bossClean(){   // 離開戰鬥：把戰鬥用的樣子收乾淨，下�
 }
 function bossStop(s){ if (s && s.bs) { clearInterval(s.bs.timer); clearTimeout(s.bs.auto); } }
 const BETS = [['🤔', '用猜的'], ['🙂', '應該對'], ['😎', '很確定']];
-function bossUnveil(bet){
+function bossUnveil(bet){ setTimeout(keyTip, 0);
   const s = session, G = s && s.bs; if (!G || !G.veil) return;
   G.veil = false; G.tv = Date.now(); G.limit = (G.R.rule === 'tower' ? twSec(G) : G.R.dark || G.R.sec) * 1000;
   if (G.R.rule === 'bet') { G.cur.x = bet >= 1 && bet <= 3 ? bet : 1; drawArena(s); }   // 想太久＝用猜的
@@ -4505,7 +4549,7 @@ function wayShow(s){
   set();
 }
 function wayVeil(s){ const box = $('qOpts'), v = document.createElement('button'); s.veil = true; box.classList.add('mist'); v.type = 'button'; v.className = 'veil'; v.innerHTML = '<b>我想好了，打開選項</b><small>先在心裡說出答案，再按</small>'; v.onclick = wayOpen; box.appendChild(v); }
-function wayOpen(){ const s = session; if (!s || !s.veil) return; s.veil = false; s.veilN = (s.veilN || 0) + 1; const box = $('qOpts'); box.classList.remove('mist'); const v = box.querySelector('.veil'); if (v) v.remove(); }
+function wayOpen(){ setTimeout(keyTip, 0); const s = session; if (!s || !s.veil) return; s.veil = false; s.veilN = (s.veilN || 0) + 1; const box = $('qOpts'); box.classList.remove('mist'); const v = box.querySelector('.veil'); if (v) v.remove(); }
 function wayStep(s){   // 拚速度：這一題有沒有拿到星星
   if (session !== s || s.way !== 's' || !wayCan(s) || typeof s.items[s.i] === 'object') return; const ms = s.tm[s.tm.length - 1], ok = s.right > (s.wayR || 0), b = $('qWay').querySelector('.wbar'); s.wayR = s.right;
   const got = ok && ms <= WAY_SEC * 1000; if (got) s.stars = (s.stars || 0) + 1; if (b) { b.classList.add('stop'); b.querySelector('i').style.width = Math.max(0, 100 - ms / WAY_SEC / 10) + '%'; b.querySelector('b').textContent = `⭐ ${s.stars || 0}`; if (got) b.classList.add('got'); }
@@ -4550,13 +4594,14 @@ function trpFit(){
   W.querySelector('.trp-bg').innerHTML = Array.from({length: k}, () => `<i style="width:${one}px"></i>`).join(''); W.querySelectorAll('.trp-bg i').forEach(i => { i.style.backgroundImage = bg; });
 }
 function trpMove(ok){   // ok：1 答對、-1 答錯、0 剛開始
-  const T = TRIP, el = $('trip'); if (!T || el.classList.contains('hidden') || !T.w) return; const s = T.s, n = s.items.length, done = s.i, x = Math.min(1, done / n), X = (7 + x * 84) / 100 * T.ww, me = el.querySelector('.trp-me');
+  const T = TRIP, el = $('trip'); if (!T || el.classList.contains('hidden') || !T.w) return; if (Math.abs(el.clientWidth - T.w) > 2) trpFit(); const s = T.s, n = s.items.length, done = s.i, x = Math.min(1, done / n), X = (7 + x * 84) / 100 * T.ww, me = el.querySelector('.trp-me');
   me.style.left = X + 'px'; el.firstChild.style.setProperty('--cam', -Math.max(0, Math.min(T.ww - T.w, X - T.w * .38)) + 'px');
   if (n <= 60) el.querySelector('.trp-ds').innerHTML = Array.from({length: n}, (_, i) => `<i class="trp-d${i < done ? T.log && T.log[i] ? ' r' : ' w' : ''}" style="left:${7 + (i + 1) / n * 84}%"></i>`).join('');
   me.classList.remove('hop', 'run', 'oops'); void me.offsetWidth; if (ok) me.classList.add(ok < 0 ? 'oops' : T.run && T.run % 3 === 0 ? 'run' : 'hop');
   el.querySelectorAll('.trp-f').forEach((f, i) => { const near = done > 0 && x >= +f.dataset.at - .03 && x <= +f.dataset.at + Math.max(.09, 1.2 / n); f.classList.toggle('on', near); if (x >= +f.dataset.at - .03 && done && !T.met.includes(T.F[i])) T.met.push(T.F[i]); });
   el.querySelector('.trp-g').classList.toggle('in', x >= 1);
 }
+addEventListener('resize', () => { if (TRIP && TRIP.w && TRIP.s === session && !$('trip').classList.contains('hidden')) trpMove(0); });   // 平板轉方向
 function tripStep(s){
   const T = TRIP; if (!T || T.s !== s || session !== s) return; const ok = s.right > T.right; T.right = s.right; T.run = ok ? T.run + 1 : 0; (T.log = T.log || [])[s.i] = ok; T.ok = ok ? 1 : -1; const me = $('trip').querySelector('.trp-me'); if (me) { me.classList.remove('hop', 'run', 'oops'); void me.offsetWidth; me.classList.add(ok ? 'hop' : 'oops'); }
 }
@@ -4700,7 +4745,7 @@ async function sqStart(words, n, title){
 var TAB = 'home';
 function tabsUI(){
   const on = !!PIN_OK && !!$('seat').value, home = !$('setup').classList.contains('hidden') || (on && TAB === 'rank' && $('quiz').classList.contains('hidden') && $('result').classList.contains('hidden'));
-  document.body.classList.toggle('tabs', on); $('tabBar').classList.toggle('hidden', !(on && home)); $('whoBar').classList.toggle('hidden', !on);
+  document.body.classList.toggle('tabs', on); document.body.dataset.tab = on && home ? TAB : ''; $('tabBar').classList.toggle('hidden', !(on && home)); $('whoBar').classList.toggle('hidden', !on);
   document.querySelectorAll('.tp').forEach(p => p.classList.toggle('off', on && !(home && p.dataset.tab === TAB)));
   $('setup').classList.toggle('norank', on && TAB === 'rank');
   document.querySelectorAll('#tabBar button').forEach(b => { if (b.dataset.tab === TAB) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
@@ -5361,9 +5406,16 @@ function mnCode(G, el){
   };
   G.key = c => { if (!G.lock) put(c); }; draw();
 }
+document.addEventListener('keydown', e => {   // Esc 關掉最上面的視窗
+  if (e.key !== 'Escape' || e.isComposing) return;
+  const z = m => +getComputedStyle(m).zIndex || 0, L = [...document.querySelectorAll('.avmodal:not(.hidden)')].filter(m => m.id !== 'chest' && m.id !== 'miniModal' && m.id !== 'worldModal' && m.offsetHeight).sort((a, b) => z(b) - z(a)), x = L[0] && L[0].querySelector('.avx');
+  if (x && $('chest').classList.contains('hidden')) { e.preventDefault(); e.stopImmediatePropagation(); x.click(); }
+});
 document.addEventListener('keydown', e => {
   if ($('miniModal').classList.contains('hidden')) return;
   if (e.key === 'Escape') { $('mnClose').onclick(); return; }
+  const n = /^[1-9]$/.test(e.key) ? +e.key : e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? 2 : 0;
+  if (n && MN && !MN.over && !e.repeat) { const b = $('mnBody').querySelectorAll('.mntwo button,.mnfk button')[n - 1]; if (b) { e.preventDefault(); if (!b.disabled) b.click(); return; } }
   if (!MN || !MN.key || MN.over || e.ctrlKey || e.metaKey || e.altKey) return;
   const c = e.key === 'Enter' ? '+' : e.key === 'Backspace' ? '-' : /^[a-z]$/i.test(e.key) ? e.key.toLowerCase() : ''; if (c) { e.preventDefault(); MN.key(c); }
 });
@@ -5473,6 +5525,7 @@ $('heroClose').onclick = () => { $('heroModal').classList.add('hidden'); HR = nu
 function drawHeroPage(){
   const w = HR.who, p = w || heroMe(HR.a), box = $('heroBody');
   $('heroTitle').innerHTML = w ? esc(w.name) + ttlTag(w.a) + ' 的角色' : '我的角色'; $('heroSub').textContent = w ? HJOB[jobOf(w.a)].say : '練什麼就長什麼，每個人都不一樣';
+  $('heroModal').classList.toggle('me', !w);
   const tabs = [['st', '能力'], ['job', '職業'], ...(ttlOn() ? [['ttl', '稱號']] : []), ['hold', '道具'], ['lay', '版面'], ['scene', '場景'], ['pose', '動作'], ['say', '招呼'], ...(AV.map.fan ? [['fan', '應援']] : [])];
   box.innerHTML = heroCard(p) + (w ? '' : `<div class="htabs" role="tablist">${tabs.map(([k, t]) => `<button type="button" role="tab" data-t="${k}" aria-selected="${HR.tab === k}">${t}</button>`).join('')}</div><div id="heroPane"></div>`);
   box.querySelector('.hh').onclick = e => { heroAct(e.currentTarget, 'atk'); SND.ok(0); };
