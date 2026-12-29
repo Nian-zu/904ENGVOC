@@ -49,4 +49,9 @@ const arr = k => (num(gs, new RegExp('const ' + k + ' = \\[([^\\]]*)\\]')) || ''
 const form = (num(gs, /BEAST_FORM = \[([^\]]*)\]/) || '').split(',').length; for (const k of ['BEAST_STEP', 'BEAST_EAT']) say(arr(k).length === form, `${k} 要有 ${form} 個，跟 BEAST_FORM 一樣多`);
 const B = gs.slice(gs.indexOf('const BOSSES = ['), gs.indexOf('// BOSS-RULES-START')); for (const id of arr('BEAST_WILD')) say(B.includes(`{ id: '${id}'`), `BEAST_WILD 的 ${id} 不是 BOSS`);
 for (const c of Object.keys(vm.runInNewContext('(' + num(gs, /const BEASTS = (\{.*\});/) + ')'))) for (let st = 0; st < form; st++) say(!/undefined|NaN/.test(AV.beast(c, st, 80)) && AV.beast(c, st, 80).length > 600, `聖獸 ${c} 第 ${st} 階段的圖怪怪的`);
+// 6) 本週案件：12 個人都有圖、名字；54 句線索都有，英文中文都不能重複；特徵的數量和 Code.gs 一樣
+{ const w = {}; vm.runInNewContext(read('docs', 'case.js'), { window: w }); const C = w.CASEJS, body = arr('CASE_BODY'), all = [];
+  say(body.length === 12 && C.who.length === 12, '案件的嫌疑犯要 12 個'); body.forEach((b, i) => { const g = C.pic(i, b + '000', 80); say(g.length > 900 && !/undefined|NaN/.test(g), `嫌疑犯 ${C.who[i].n} 的圖有問題`); });
+  for (let a = 0; a < 6; a++) for (let v = 0; v < 3; v++) { const L = (C.clue[a] || [])[v] || []; say(L.length === 3, `線索 ${a}${v} 要有 3 種說法`); L.forEach(x => { all.push(x[0]); say(/^[A-Z].*[.!]$/.test(x[0]) && /[\u4e00-\u9fff]/.test(x[1]), `線索「${x[0]}」少了中文或句點`); if (x[2]) say(x[0].toLowerCase().includes(x[2].split(/[\s(（]*[\u4e00-\u9fff…]/)[0].trim().toLowerCase().slice(0, 4)), `線索「${x[0]}」的提示「${x[2]}」不在句子裡`); }); }
+  say(new Set(all).size === all.length, '有重複的線索'); C.story.forEach(x => say(x.length === 4, `案情 ${x[0]} 少了東西`)); }
 console.log(JSON.stringify({bad, note: `造型 ${J.cats.reduce((a, c) => a + c.items.length, 0)} 件（商店 ${J.cats.reduce((a, c) => a + c.items.filter(i => i.s != null).length, 0)} 件）、寵物最高 ${need.length} 等、聖獸衣櫥 ${W.length} 件，圖都對得上`}));

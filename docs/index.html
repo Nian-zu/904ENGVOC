@@ -713,9 +713,16 @@ body.tabs #loginBox{display:none}
 .tfcard{border-color:#3f4f8f}.tfbar{position:relative;height:30px;border-radius:99px;background:#d9dcec;overflow:hidden;margin:6px 0}.tfbar i{position:absolute;inset:0 auto 0 0;background:#8fa0e6;border-radius:99px;transition:width .5s}.tfbar.ok i{background:#7fce9b}.tfbar b{position:absolute;inset:0;display:grid;place-items:center;color:#1c2321;font-size:.95rem}
 .tfwarn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:#2b3154;color:#fff;border-radius:14px;padding:9px 14px;margin:8px 0;line-height:1.55}.tfwarn small{color:#dfe3ff}
 .tfmk{border:1px dashed #a0672a;border-radius:14px;padding:9px 12px;margin:8px 0}.tfrow{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;margin-top:7px}.tfrow small{display:block;color:var(--muted)}.tfrow.mine{outline:2px solid #a0672a;outline-offset:3px;border-radius:10px}.tfrow .sure{background:#c2412d;color:#fff}
-#rTf{border:2px solid #3f4f8f;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.7}#rTf .big{font-size:1.2rem;font-weight:800}
+#rCs{border:2px solid #b8862b;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.6}#rTf{border:2px solid #3f4f8f;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.7}#rTf .big{font-size:1.2rem;font-weight:800}
 .trmany{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:330px;margin:0 auto}
 /* ===== 一起玩：單字接龍、擂台 ===== */
+.cscard{border-color:#b8862b}
+.csrow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 12px;line-height:1.5}.csrow>i{font-style:normal;font-size:.8rem;color:var(--muted);text-align:center;line-height:1.3;max-width:4.6em}.csrow>i b{display:block;font-size:1.25rem}.csrow p{margin:0;font-size:1.04rem}.csrow .hint{margin:0}.csrow .csact{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.cswho{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:8px}
+.cswho button{font:inherit;color:var(--ink);text-align:left;cursor:pointer;display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:7px 10px;line-height:1.4;font-size:.92rem}.cswho svg{display:block}.cswho b{font-size:1rem}.cswho em{font-style:normal;font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:3px 9px;white-space:nowrap;color:var(--muted)}.cswho .x{background:var(--paper);border-style:dashed}.cswho .x span,.cswho .x svg{opacity:.4}.cswho .x b{text-decoration:line-through}
+.cspick{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.cspick button{font:inherit;font-weight:700;color:var(--ink);cursor:pointer;border:2px solid var(--line);border-radius:14px;background:var(--card);padding:8px;display:grid;justify-items:center;gap:4px}.cspick button:hover,.cspick button:focus-visible{border-color:#b8862b}
+.csfoot{position:sticky;bottom:-16px;background:var(--card);border-top:1px solid var(--line);margin:4px -16px -16px;padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.csbar{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0}.csbar i{display:block;height:100%;background:#d59a2a}
 .tgcard{border-color:#7a5ac8}
 .lt{display:inline-grid;place-items:center;background:#f6dfa4;color:#3d2a08;border-radius:7px;box-shadow:0 2px 0 #b98f3a;font-weight:800;line-height:1;min-width:1.35em;height:1.45em;padding:0 .18em;margin:0 1px}
 .lt.big{font-size:2.7rem;border-radius:14px;box-shadow:0 4px 0 #b98f3a}.lt.mid{font-size:1.75rem;border-radius:10px;box-shadow:0 3px 0 #b98f3a}
@@ -922,6 +929,7 @@ body.tabs #loginBox{display:none}
   <div class="chcard tfcard hidden" id="tfCard"></div>
   <div class="chcard bstcard hidden" id="bstCard"></div>
   <div class="chcard sqcard hidden" id="sqCard"></div>
+  <div class="chcard cscard hidden" id="csCard"></div>
   <div class="chcard tgcard hidden" id="tgCard"></div>
   <div class="chcard pzcard hidden" id="pzCard"></div>
   <div class="chcard hidden" id="clsCard"></div>
@@ -1071,6 +1079,12 @@ body.tabs #loginBox{display:none}
     <div class="gfbody" id="cnBody"></div>
   </div>
 </div>
+<div class="avmodal hidden" id="caseModal" role="dialog" aria-modal="true" aria-label="本週案件">
+  <div class="avbox bsbox">
+    <div class="avtop"><div style="font-size:2rem">🔍</div><div><b id="csTitle" lang="en"></b><div class="hint" id="csSub"></div></div><button type="button" class="avx" id="csClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
+    <div class="gfbody" id="csBody"></div>
+  </div>
+</div>
 <div class="avmodal hidden" id="arenaModal" role="dialog" aria-modal="true" aria-label="擂台">
   <div class="avbox bsbox">
     <div class="avtop"><div style="font-size:2rem">🏟️</div><div><b id="arnTitle">擂台</b><div class="hint" id="arnSub"></div></div><button type="button" class="avx" id="arnClose" aria-label="關閉" style="margin-left:auto">✕</button></div>
@@ -1166,6 +1180,7 @@ body.tabs #loginBox{display:none}
   <div class="score"><span class="big" id="rScore"></span><span id="rDetail"></span></div>
   <div class="upload" id="rUpload" role="status"></div>
   <div id="rTf" class="hidden" role="status"></div>
+  <div id="rCs" class="hidden" role="status"></div>
   <div id="rSquad" class="hidden" role="status"></div>
   <div id="rTog" class="hidden" role="status"></div>
   <div id="rMini" class="hidden"></div>
@@ -1234,7 +1249,7 @@ body.tabs #loginBox{display:none}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=6ed55d91"></script>
+<script src="avatar.js?v=89d91a71"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2252,7 +2267,7 @@ function drawChallenge(before){
   $('survBtn').onclick = startSurv;
   if ($('restBuy')) $('restBuy').onclick = () => restDo('buy');
   if ($('restSave')) $('restSave').onclick = () => restDo('save');
-  sawIn(); drawThief(before); drawSquad(before); drawTog(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); drawAgenda(); $('meAsk').classList.toggle('hidden', !j.play);
+  sawIn(); drawThief(before); drawSquad(before); drawTog(before); drawCase(before); drawMini(); drawTower(); drawPledge(); drawBeast(); drawBossCard(); drawAgenda(); $('meAsk').classList.toggle('hidden', !j.play);
   if (before) {   // 剛交卷：新完成的挑戰給個慶祝
     const fresh = j.quests.filter((q, i) => q.val >= q.need && !(before.quests[i] && before.quests[i].val >= before.quests[i].need));
     if (fresh.length && !$('result').classList.contains('hidden')) {
@@ -2266,7 +2281,7 @@ function drawChallenge(before){
 // 狀態都在 CH.play（action=daily 帶回來）。伺服器還是舊版時沒有 play，這些東西就都不會出現，所以網頁可以先上線。
 const PLAY = () => (CH && CH.seat === $('seat').value && CH.play) || null;
 const md = d => +d.slice(5, 7) + '/' + +d.slice(8, 10);
-function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['agBox', 'clsCard', 'tfCard', 'rTf', 'tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
+function playHide(){ TM = null; TMW = null; clearTimeout(tmTimer); ['agBox', 'clsCard', 'csCard', 'rCs', 'caseModal', 'tfCard', 'rTf', 'tgCard', 'chainModal', 'arenaModal', 'pzCard', 'plazaModal', 'mnCard', 'miniModal', 'twCard', 'heroModal', 'meHero', 'tmCard', 'bstCard', 'plCard', 'bsCard', 'beastBox', 'meAsk', 'plModal', 'askModal', 'bstModal'].forEach(id => $(id).classList.add('hidden')); }
 document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => $(b.dataset.close).classList.add('hidden'));
 ['plModal', 'askModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) $(id).classList.add('hidden'); }));
 async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫面。沒成功回傳 null，原因寫在 msg
@@ -3232,7 +3247,7 @@ function trThumb(t, size){ const c = Object.assign({}, AV.norm(ME && ME.a)); c[t
 // ===================== 看過了：換裝置也不會重跳 =====================
 // 哪些寶箱、哪些介紹已經跳過。以前只記在瀏覽器，學校電腦重開機就還原，學生每次登入都從頭再跳一遍。
 // 現在伺服器也記一份（CH.seen）。伺服器還沒有這個功能、又是一台全新的裝置時，以前的一律當作看過，不要跳。
-const SAWK = ['beastV2', 'bossV2', 'teamV1', 'hardV1', 'shopV2', 'heroV1', 'miniV1', 'togV1', 'thiefV1'];
+const SAWK = ['beastV2', 'bossV2', 'teamV1', 'hardV1', 'shopV2', 'heroV1', 'miniV1', 'togV1', 'thiefV1', 'caseV1'];
 let SAWOK = '', SAWNEW = false, SAWT = 0, SAWSENT = '', NOTE1 = false;
 const note1 = () => NOTE1 ? false : (NOTE1 = true);   // 新玩法的介紹一次登入最多一則，剩下的下次再說
 function sawIn(){   // 今日挑戰的資料一到就先對一次
@@ -3243,7 +3258,7 @@ function sawIn(){   // 今日挑戰的資料一到就先對一次
       S.k.forEach(k => { if (k.startsWith('sq:')) { if (!localStorage.getItem('sqSeen|' + s)) localStorage.setItem('sqSeen|' + s, k.slice(3)); } else if (!k.startsWith('tf:') && !localStorage.getItem(k + '|' + s)) localStorage.setItem(k + '|' + s, '1'); });
       const t = S.k.filter(k => k.startsWith('tf:')).map(k => k.slice(3)); if (t.length) localStorage.setItem('tfSeen|' + s, JSON.stringify([...new Set([...t, ...JSON.parse(localStorage.getItem('tfSeen|' + s) || '[]')])].slice(-40)));
       localStorage.setItem(kt, JSON.stringify([...new Set([...(tr || []), ...S.tr])]));
-    } else if (!Array.isArray(tr)) { SAWNEW = true; SAWK.forEach(k => { if (k !== 'thiefV1') localStorage.setItem(k + '|' + s, '1'); }); }
+    } else if (!Array.isArray(tr)) { SAWNEW = true; SAWK.forEach(k => { if (k !== 'thiefV1' && k !== 'caseV1') localStorage.setItem(k + '|' + s, '1'); }); }
   } catch (e) {}
   sawOut();
 }
@@ -4310,6 +4325,7 @@ function drawAgenda(){
   if (B && P.fed) { const h = B.need ? `${B.ate || 0} / ${B.need} 人餵過` : B.name; add('🍖', '餵聖獸', P.fed.today ? `今天餵了 ${P.fed.today} 枚` : h, () => goCard('bstCard'), P.fed.today > 0); }
   if (MNO()) add('🎲', '每日一關', g ? g.name || (MNG[g.id] || {}).name || '一兩分鐘' : '今天過關了', () => g ? openMini(g.id) : goCard('mnCard'), !g);
   if (O) { const C = O.chain, me = C.L[C.L.length - 1][1] === +s; add('🔗', '單字接龍', me ? '等別人接你的字' : `接 ${C.need.l || '任何'} 開頭的字`, openChain, C.my.d > 0 || me); const l = arTodo(O.arena).length; if (O.arena.L.length) add('🏟️', '擂台', l ? `${l} 座還沒過關` : '都打過了', () => openArena(), !l); }
+  if (KS()) { const K = KS(), n = K.mine.length + K.eye.length; add('🔍', '本週案件', K.who >= 0 ? '你破案了' : K.now ? '今天指認過了，明天再來' : K.mine.length >= K.rule.need ? `${n} 條線索，可以指認` : `${n} 條線索，練習就會再拿到`, openCase, K.who >= 0 || K.now); }
   if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(t.i, '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
   if (D && D.length) add('👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
   if (W) add('🗼', '試煉之塔', W.mine ? `這星期第 ${W.mine} 層` : '這星期還沒爬', () => goCard('twCard'));
@@ -4335,9 +4351,12 @@ function drawThief(before){
     ${T.open.length ? `<div class="tfwarn">${AV.thief ? AV.thief(74) : '🦝'}<div><b>夜賊拿走了${tfGone(T)}</b><br><small>${T.last && T.last.k === '偷' ? `${T.last.d.slice(5).replace('-', '/')} 那天只有 ${T.last.n} 個人練習。` : ''}${T.off ? '下一個上課日再追。' : day <= 1 ? '<b>今天是最後一天</b>，沒湊滿就會流到黑市。' : `還有 ${day} 天可以追。`}</small></div></div>` : ''}
     ${mk.length ? `<div class="tfmk"><b>🏮 黑市</b> <small>沒追回來的在這裡，可以幫同學贖回</small>${mk.slice(0, 3).map(mkRow).join('')}${mk.length > 3 ? `<details><summary>還有 ${mk.length - 3} 件</summary>${mk.slice(3).map(mkRow).join('')}</details>` : ''}<div class="hint" id="tfMsg" role="status"></div></div>` : ''}
     ${T.who.length && !T.off ? `<div class="hint">今天守夜的人：${T.who.map(esc).join('、')}</div>` : ''}
+    ${R.more && T.open.some(x => !x.more) && !T.off && !safe ? `<div class="tfmk"><b>🏃 加派人手</b> <small>多追一個上課日，一件只能加派一次</small>${T.open.filter(x => !x.more).slice(0, 4).map(x => `<div class="tfrow${x.s === me ? ' mine' : ''}">${tfPic(x.k, 44)}<span><b>${esc(x.x)}</b><small>${tfWho(x)}的・還有 ${x.left} 天</small></span><button type="button" class="minibtn" data-tfm="${esc(x.id)}" ${ME && ME.coin >= R.more ? '' : 'disabled'}>多追一天 ${R.more} 🪙</button></div>`).join('')}<div class="hint" id="tfMsg2" role="status"></div></div>` : ''}
+    ${R.lock ? `<details id="tfSafe"><summary>🔒 把寶物鎖起來（一件 ${R.lock} 🪙，鎖 ${R.ldays} 天）</summary><div id="tfSafeBody" class="hint">讀取中…</div></details>` : ''}
     <details><summary>夜賊的規則</summary><ul style="line-height:1.8;padding-left:1.3em;margin:6px 0"><li>上課日練習的人不夠，夜賊晚上就會來，隨機拿走一個人的一件寶物。人數不到一半就拿兩件。</li><li>當天有練習的人比較不容易被挑中。同一個人一個星期最多被拿一次。</li><li>穿戴在身上的、寵物、花代幣買的、同學送的，夜賊都不會拿。</li><li>之後 ${R.chase} 個上課日，只要有一天人數夠了，東西就全部還回來。都沒湊滿就流到黑市，要花 ${R.price} 🪙 贖回。</li></ul></details>`;
   el.classList.remove('hidden');
   el.querySelectorAll('[data-tf]').forEach(b => b.onclick = () => tfBuy(b.dataset.tf, b));
+  el.querySelectorAll('[data-tfm]').forEach(b => b.onclick = () => tfMore(b.dataset.tfm, b)); if ($('tfSafe')) $('tfSafe').ontoggle = () => { if ($('tfSafe').open) tfSafe(); };
   if (before && session && !$('result').classList.contains('hidden') && T.me && !T.off) {
     const o = before.thief, got = o && o.open.length && !T.open.length && safe;
     r.innerHTML = got ? `<span class="big">🎉 抓到夜賊了！</span> 今天有 ${T.n} 個人守夜，${o.open.map(x => `${tfWho(x)}的「${esc(x.x)}」`).join('、')}追回來了。` : safe ? `🌙 你是今天第 ${T.me} 個守夜的人，${esc(T.c)} 今晚安全！` : `🌙 你是今天第 ${T.me} 個守夜的人，再 ${left} 個就${T.open.length ? '抓得到夜賊了' : '安全了'}。`;
@@ -4354,6 +4373,19 @@ async function tfBuy(id, b){   // 按兩下才會買
   drawThief(); if (!j.ok) { say('⚠️ ' + (j.error || '沒有成功，再試一次')); return false; }
   confetti(); if (x.s === +$('seat').value) loadProfile(true); const m = $('tfMsg'), t = x.s === +$('seat').value ? `「${x.x}」回來了！` : `你幫${x.n}贖回了「${x.x}」，他下次登入就會知道是你。`; if (m) m.textContent = t; else $('tfCard').insertAdjacentHTML('beforeend', `<div><b>${esc(t)}</b></div>`);
   return true;
+}
+async function tfMore(id, b){   // 加派人手：按兩下才會買
+  const R = TF().rule; if (TFSURE !== 'm' + id) { TFSURE = 'm' + id; b.textContent = `確定花 ${R.more} 🪙？`; b.classList.add('sure'); return; }
+  TFSURE = ''; b.disabled = true; const j = await postJ({type: 'thief', act: 'more', id}); if (j.thief && CH) CH.thief = j.thief; if (j.coin != null && ME) { ME.coin = j.coin; drawMe(); }
+  drawThief(); const m = $('tfMsg2') || $('tfCard').appendChild(document.createElement('div')); m.textContent = j.ok ? '加派好了，多一天可以追！' : '⚠️ ' + (j.error || '連不上，請再試一次');
+}
+let TFLOCK = '';
+async function tfSafe(k){   // 可以鎖的寶物＝夜賊會拿的那些，清單由伺服器給
+  const el = $('tfSafeBody'), j = await postJ(k ? {type: 'thief', act: 'lock', k} : {type: 'thief', act: 'safe'}); if (!$('tfSafeBody')) return; if (j.coin != null && ME) { ME.coin = j.coin; drawMe(); }
+  const L = (j.safe || []).sort((a, b) => (b.u ? 1 : 0) - (a.u ? 1 : 0)), R = TF().rule, n = L.filter(x => x.u).length; TFLOCK = '';
+  if (!j.safe) { el.textContent = '⚠️ ' + (j.error || '連不上，請再試一次'); return; }
+  el.innerHTML = `${j.error ? `<div role="alert">⚠️ ${esc(j.error)}</div>` : k ? '<div role="status">🔒 鎖好了，夜賊拿不走。</div>' : ''}<div>${L.length ? `這些是夜賊會拿的，同時最多鎖 ${R.lmax} 件。` : '你現在沒有夜賊會拿的寶物。'}</div><div class="tfsafe">${L.map(x => `<div class="tfrow">${tfPic(x.k, 44)}<span><b>${esc(x.n)}</b><small>${x.u ? `鎖到 ${x.u.slice(5).replace('-', '/')}` : ''}</small></span>${x.u ? '<span>🔒</span>' : `<button type="button" class="minibtn" data-tfl="${esc(x.k)}" ${n >= R.lmax || !ME || ME.coin < R.lock ? 'disabled' : ''}>上鎖</button>`}</div>`).join('')}</div>`;
+  el.querySelectorAll('[data-tfl]').forEach(b => b.onclick = () => { if (TFLOCK !== b.dataset.tfl) { TFLOCK = b.dataset.tfl; el.querySelectorAll('.sure').forEach(x => { x.textContent = '上鎖'; x.classList.remove('sure'); }); b.textContent = `確定花 ${R.lock} 🪙？`; b.classList.add('sure'); return; } b.disabled = true; tfSafe(b.dataset.tfl); });
 }
 // 通知：規則介紹一次；自己的寶物被拿走、流到黑市、追回來，各說一次。一次登入最多一則
 function tfNotice(){
@@ -4373,6 +4405,90 @@ function tfChest([k, x]){
   $('chestOk').textContent = k === 'b' ? '太好了' : '知道了';
   if (k === 'm') { W.classList.remove('hidden'); W.textContent = `現在贖回 ${R.price} 🪙`; W.onclick = async () => { W.disabled = true; TFSURE = x.id; await tfBuy(x.id); W.disabled = false; nextChest(); }; } else W.classList.add('hidden');
   $('chest').classList.remove('hidden'); if (k === 'b') confetti();
+}
+
+// ===================== 本週案件（規則由伺服器給，見 Code.gs「本週案件」；人物、句子在 case.js）=====================
+// 刪掉誰只記在這台裝置，系統不會幫忙刪，也不要提示「你刪錯了」：看懂線索自己推理就是這個玩法的重點。
+const CSV = '0ed15d8c';   // case.js 的版本，split_bank.py 會換
+let CSL = 0, CS = null;
+const KS = () => (CH && CH.seat === $('seat').value && CH.kase) || null;
+const csKey = () => 'case|' + $('seat').value + '|' + KS().w;
+const csOut = () => { try { return JSON.parse(localStorage.getItem(csKey()) || '[]'); } catch (e) { return []; } };
+const csStory = w => { const n = CASEJS.story.length; return CASEJS.story[(Math.round((Date.parse(w) - Date.parse('2026-12-28')) / 6048e5) % n + n) % n]; };
+const csTalk = s => CASEJS.said.map((L, i) => L[+s[3 + i]]);
+function csLoad(then){ if (window.CASEJS) { then(); return; } if (CSL === 1) { setTimeout(() => csLoad(then), 200); return; } CSL = 1; const x = document.createElement('script'); x.src = 'case.js?v=' + CSV; x.onload = () => { CSL = 2; then(); }; x.onerror = () => { CSL = 0; }; document.head.append(x); }
+const csClue = (id, zh) => { const c = CASEJS.of(id); return `<p lang="en">${esc(c[0])}</p>${c[2] ? `<div class="hint">💡 ${esc(c[2])}</div>` : ''}${zh ? `<div class="hint">${esc(c[1])}</div>` : ''}`; };
+function drawCase(before){
+  const K = KS(), el = $('csCard'), r = $('rCs'); r.classList.add('hidden'); if (!K) { el.classList.add('hidden'); return; }
+  csLoad(() => {
+    if (KS() !== K) return; const S = csStory(K.w), n = K.mine.length + K.eye.length, w = K.win.length, L = K.last;
+    el.innerHTML = `<h3>🔍 本週案件 <small>${esc(S[2])}</small></h3><div lang="en" style="line-height:1.6"><b>${esc(S[0])}</b><br>${esc(S[1])}</div>
+      <div style="margin-top:6px">${K.who >= 0 ? `🎉 你抓到 <b lang="en">${CASEJS.who[K.who].n}</b> 了！` : `你有 <b>${n}</b> 條線索${K.wall.length ? `，同學貼了 <b>${K.wall.length}</b> 條` : ''}。`}${esc(K.c)} 有 <b>${w}</b> / ${K.goal} 個人抓對${w >= K.goal ? '，全班破案！' : '，湊滿就把被夜賊拿走的全部追回來。'}</div>
+      <div class="csbar" role="img" aria-label="全班 ${w} 個人抓對，目標 ${K.goal} 個"><i style="width:${Math.min(100, w / K.goal * 100)}%"></i></div>
+      <button type="button" class="primary" id="csGo" style="min-height:46px">${K.who >= 0 ? '看案件簿' : '打開案件簿'}</button>${L ? `<div class="hint">上星期的犯人是 <span lang="en">${CASEJS.who[L.who].n}</span>，${L.n} 個人抓對。</div>` : ''}`;
+    el.classList.remove('hidden'); $('csGo').onclick = openCase;
+    const o = before && before.kase; if (o && o.w === K.w && K.mine.length > o.mine.length && K.who < 0 && session && !$('result').classList.contains('hidden')) {
+      r.innerHTML = `🔍 <b>拿到新線索！</b><span lang="en" style="display:block;margin:3px 0">${K.mine.slice(o.mine.length).map(x => esc(CASEJS.of(x)[0])).join('<br>')}</span><button type="button" class="minibtn" id="rCsGo">打開案件簿</button>`; r.classList.remove('hidden'); $('rCsGo').onclick = openCase;
+    }
+    if (CS && !$('caseModal').classList.contains('hidden') && !CS.busy) csDraw();
+    setTimeout(csNotice, 2600);
+  });
+}
+function csNotice(){
+  if (!PIN_OK || !KS() || SAWOK !== $('seat').value || !$('result').classList.contains('hidden') || document.querySelector('.avmodal:not(.hidden)')) return;
+  const k = 'caseV1|' + $('seat').value; try { if (localStorage.getItem(k) || !note1()) return; localStorage.setItem(k, '1'); } catch (e) { return; }
+  chestQ.push({cs: 1}); if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
+}
+function csChest(){
+  const K = KS(), W = $('chestWear'); if (!K || !window.CASEJS) { nextChest(); return; }
+  $('chestPic').innerHTML = `<div style="display:flex;justify-content:center;gap:4px">${[1, 6, 2].map(i => CASEJS.pic(i, K.sus[i], 88)).join('')}</div>`;
+  $('chestTitle').textContent = '🔍 本週案件開張了！';
+  $('chestText').innerHTML = `每星期有一個小偷，12 個嫌疑犯。練滿 ${K.rule.clue[0]} 題就會拿到一條英文線索，<b>每個人拿到的不一樣</b>，可以問同學或貼到線索牆。<br>推理出犯人就去指認，越早抓到代幣越多。`;
+  $('chestOk').textContent = '知道了'; W.classList.remove('hidden'); W.textContent = '打開案件簿'; W.onclick = () => { $('chest').classList.add('hidden'); openCase(); }; $('chest').classList.remove('hidden');
+}
+function openCase(){ if (!KS()) return; csLoad(() => { CS = {st: 'main', msg: ''}; $('caseModal').classList.remove('hidden'); csDraw(); $('csBody').scrollTop = 0; }); }
+$('csClose').onclick = () => { $('caseModal').classList.add('hidden'); CS = null; drawCase(); drawAgenda(); };
+function csDraw(){
+  const K = KS(), el = $('csBody'); if (!K || !CS) return; const S = csStory(K.w), out = csOut(), solved = K.who >= 0, left = K.sus.map((x, i) => i).filter(i => !out.includes(i)), R = K.rule, nx = R.clue.find(x => K.n < x);
+  $('csTitle').textContent = S[0]; $('csSub').textContent = solved ? '破案了' : `今天抓到 +${K.pay} 🪙・越早抓到越多`;
+  if (CS.st === 'who' || CS.st === 'proof' || CS.st === 'end') { csAsk(K, left); return; }
+  const wall = K.wall.filter(x => x.s !== +$('seat').value), onWall = x => K.wall.some(y => y.x.slice(0, 2) === x.slice(0, 2)), row = (x, who, act) => `<div class="csrow"><i>${who}</i><div>${csClue(x, solved)}<div class="csact">${TTS.ok ? `<button type="button" class="minibtn" data-csay="${x}" aria-label="唸這條線索">🔊</button>` : ''}${act || ''}</div></div></div>`;
+  el.innerHTML = `<div lang="en" style="line-height:1.65">${esc(S[1])}</div><div class="hint">💡 ${esc(S[3])}</div>
+    ${solved ? `<div class="csrow" style="grid-template-columns:auto minmax(0,1fr)">${CASEJS.pic(K.who, K.sus[K.who], 100)}<div><b lang="en">${CASEJS.who[K.who].n}</b><p lang="en">“${esc(CASEJS.who[K.who].say)}”</p></div></div><div class="hint">可以把線索貼到牆上幫同學，但是先不要把答案說出來喔。</div>` : ''}
+    <h4 style="margin:8px 0 0">📄 線索</h4>
+    ${K.mine.map((x, i) => row(x, `<b>${i + 1}</b>我的`, onWall(x) ? '<span class="hint">📌 牆上有這條了</span>' : `<button type="button" class="minibtn" data-ctip="${x}">📌 貼給同學看 +${R.tip} 🪙</button>`)).join('')}
+    ${K.eye.map(x => row(x, '<b>👀</b>目擊者')).join('')}${wall.map(x => row(x.x, `<b>📌</b>${esc(x.n)}`)).join('')}
+    <div class="hint">${K.mine.length + K.eye.length + wall.length ? '' : '還沒有線索。'}${nx ? `今天練了 ${K.n} 題，再 ${nx - K.n} 題就有${K.n < R.clue[0] ? '一條新線索' : '第二條'}。` : '今天的兩條都拿到了，明天練習還有。'}每個人拿到的不一樣，去問問同學！班上守夜成功，隔天大家都會多一條目擊者的線索。</div>
+    <div class="hint" id="csMsg" role="status">${CS.msg || ''}</div>
+    <h4 style="margin:8px 0 0">🕵️ 嫌疑犯 <small class="hint">看圖、讀他們說的話，不是犯人的就點一下劃掉</small></h4>
+    <div class="cswho">${K.sus.map((x, i) => `<button type="button" data-cw="${i}" class="${out.includes(i) ? 'x' : ''}" aria-pressed="${out.includes(i)}" title="${out.includes(i) ? '放回來' : '劃掉'}">${CASEJS.pic(i, x, 84)}<span lang="en"><b>${CASEJS.who[i].n}</b><br>${csTalk(x).map(esc).join('<br>')}</span><em aria-hidden="true">${out.includes(i) ? '↩' : '✕'}</em></button>`).join('')}</div>
+    ${solved ? '' : `<div class="csfoot"><span>還剩 <b>${left.length}</b> 個人</span><button type="button" class="primary" id="csWho" style="min-height:46px" ${K.now || K.mine.length < R.need || left.length > 4 || !left.length ? 'disabled' : ''}>${K.now ? '今天指認過了' : K.mine.length < R.need ? `要有 ${R.need} 條自己的線索` : left.length > 4 ? '先劃到剩 4 個以內' : '我知道是誰了'}</button></div>`}`;
+  el.querySelectorAll('[data-csay]').forEach(b => b.onclick = () => TTS.say(CASEJS.of(b.dataset.csay)[0]));
+  el.querySelectorAll('[data-cw]').forEach(b => b.onclick = () => { const i = +b.dataset.cw, o = csOut(), at = el.scrollTop; try { localStorage.setItem(csKey(), JSON.stringify(o.includes(i) ? o.filter(x => x !== i) : o.concat(i))); } catch (e) {} csDraw(); el.scrollTop = at; el.querySelector(`[data-cw="${i}"]`).focus({preventScroll: true}); });
+  el.querySelectorAll('[data-ctip]').forEach(b => b.onclick = async () => { b.disabled = true; CS.busy = 1; const j = await postJ({type: 'case', act: 'tip', x: b.dataset.ctip}); if (!CS) return; CS.busy = 0; csGot(j); CS.msg = j.ok ? `📌 貼上去了，同學看得到！+${j.coin} 🪙` : '⚠️ ' + esc(j.error || '連不上，請再試一次'); const at = el.scrollTop; csDraw(); el.scrollTop = at; });
+  if ($('csWho')) $('csWho').onclick = () => { CS.st = 'who'; csDraw(); el.scrollTop = 0; };
+}
+function csGot(j){ if (j.kase && CH) CH.kase = j.kase; if (j.thief && CH) { CH.thief = j.thief; drawThief(); } if (j.ok && j.coin && ME) { ME.coin += j.coin; drawMe(); } }
+function csAsk(K, left){   // 指認：選人 → 證明看得懂線索 → 結果
+  const el = $('csBody'), pick = (L, k) => `<div class="cspick">${L.map(i => `<button type="button" data-${k}="${i}">${CASEJS.pic(i, K.sus[i], 96)}<span lang="en">${CASEJS.who[i].n}</span></button>`).join('')}</div>`, back = `<button type="button" class="linkbtn" id="csBack">← 再想一下</button>`;
+  if (CS.st === 'who') {
+    el.innerHTML = `<h4 style="margin:0">誰是小偷？</h4>${pick(left, 'cx')}<div class="hint">一天只能指認一次。</div>${back}`;
+    el.querySelectorAll('[data-cx]').forEach(b => b.onclick = () => { CS.x = +b.dataset.cx; CS.st = 'proof'; csProof(K); csDraw(); });
+  } else if (CS.st === 'proof') {
+    const q = CS.q; el.innerHTML = `<h4 style="margin:0">先證明你看得懂線索</h4><div class="csrow"><i><b>📄</b></i><div>${csClue(q)}</div></div><div>這條線索<b>排除</b>了誰？（誰<b>不可能</b>是小偷？）</div><div class="hint" lang="en" style="display:grid;gap:2px">${CS.L.map(i => `<span><b>${CASEJS.who[i].n}</b>: ${csTalk(K.sus[i]).map(esc).join(' ')}</span>`).join('')}</div>${pick(CS.L, 'cr')}<div class="hint" id="csMsg" role="status">${CS.msg || ''}</div>${back}`; CS.msg = '';
+    el.querySelectorAll('[data-cr]').forEach(b => b.onclick = async () => {
+      if (CS.busy) return; CS.busy = 1; $('csMsg').textContent = '送出中…'; const j = await postJ({type: 'case', act: 'who', x: CS.x, q, r: +b.dataset.cr}); if (!CS) { csGot(j); return; } CS.busy = 0;
+      if (!j.ok) { CS.msg = '⚠️ ' + esc(j.error || '連不上，請再試一次'); if (/排除/.test(j.error || '')) csProof(K); csDraw(); return; }
+      csGot(j); CS.st = 'end'; CS.r = j; csDraw(); if (j.hit) { confetti(); burst(el); }
+    });
+  } else {
+    const r = CS.r, i = CS.x, P = CASEJS.who[i]; el.innerHTML = `<div style="display:grid;justify-items:center;text-align:center;gap:8px">${CASEJS.pic(i, K.sus[i], 170, !r.hit)}<b style="font-size:1.25rem">${r.hit ? `🎉 抓到了！就是 <span lang="en">${P.n}</span>！` : `<span lang="en">${P.n}</span> 不是小偷`}</b><p lang="en" style="margin:0;font-size:1.05rem">“${esc(r.hit ? P.say : 'It wasn’t me! Please read the clues again.')}”</p>
+      ${r.hit ? `<div>+${r.coin} 🪙${r.goal ? `<br><b>全班破案！</b>抓對的人再多 ${K.rule.plus} 🪙${(r.back || []).length ? `，${r.back.map(x => `「${esc(x)}」`).join('')}追回來了` : ''}` : K.win.length < K.goal ? `<br>全班再 ${K.goal - K.win.length} 個人抓對，被夜賊拿走的就會全部還回來。` : ''}</div>` : '<div>明天可以再指認一次。有沒有哪一條線索看錯了？也看看同學貼的線索。</div>'}<button type="button" class="primary" id="csBack" style="min-height:46px">回案件簿</button></div>`;
+  }
+  $('csBack').onclick = () => { CS.st = 'main'; csDraw(); el.scrollTop = 0; };
+}
+function csProof(K){   // 出一條自己的線索，四個人裡剛好一個被它排除
+  const q = K.mine[Math.floor(Math.random() * K.mine.length)], hit = i => K.sus[i][+q[0]] === q[1], all = shuffle(K.sus.map((x, i) => i)); CS.q = q; CS.L = shuffle([all.find(hit), ...all.filter(i => !hit(i)).slice(0, 3)]);
 }
 
 // ===================== 一起玩：單字接龍、擂台（規則和代幣由伺服器給，見 Code.gs「一起玩」）=====================
@@ -5595,6 +5711,7 @@ function nextChest(){
   sawOut();
   if (t.bst) { bstChest(t.bst); return; }   // 班級聖獸
   if (t.tf) { tfChest(t.tf); return; }   // 夜賊
+  if (t.cs) { csChest(); return; }   // 本週案件
   if (t.many) {   // 一次拿到好幾件寶物：併成一張
     $('chestPic').innerHTML = `<div class="trmany">${t.many.slice(0, 8).map(x => trThumb(x, 72)).join('')}</div>`; $('chestTitle').textContent = `🎁 拿到 ${t.many.length} 件寶物！`;
     $('chestText').innerHTML = t.many.slice(0, 8).map(x => `<b>${esc(x.name)}</b>：${esc(x.how)}`).join('<br>') + (t.many.length > 8 ? `<br>……還有 ${t.many.length - 8} 件` : '');

@@ -66,6 +66,7 @@ function doPost(e) {
     if (body.type === 'squad') return out_(squad_(seat, body));     // 小隊聯賽：救援、擊掌
     if (body.type === 'thief') return out_(thief_(seat, body));     // 守夜：看狀態、從黑市贖回寶物
     if (body.type === 'saw') return out_(saw_(seat, body));       // 看過的通知，換裝置才不會重跳
+    if (body.type === 'case') return out_(case_(seat, body));       // 本週案件：貼線索、指認
     if (body.type === 'chain') return out_(chain_(seat, body));     // 單字接龍
     if (body.type === 'arena') return out_(arena_(seat, body));     // 擂台
     if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
@@ -397,6 +398,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     squad: (function () { try { return sqFor_(s, fresh); } catch (e) { return null; } })(),   // 小隊聯賽；壞了也不能拖累今日挑戰
     tog: (function () { try { return togFor_(s); } catch (e) { return null; } })(),   // 單字接龍、擂台
     thief: (function () { try { return thiefFor_(s, fresh); } catch (e) { return null; } })(),   // 守夜和夜賊
+    kase: (function () { try { return caseFor_(s, fresh); } catch (e) { return null; } })(),   // 本週案件
     seen: (function () { try { return sawFor_(s); } catch (e) { return undefined; } })(),   // 看過的通知：沒有這一格＝舊伺服器，null＝還沒記過
     tower: towerFor_(s, D.tower),   // 試煉之塔
     boss: bossToday_(),   // 今日懸賞；網頁看到這個才顯示首頁的 BOSS 卡片
@@ -1127,6 +1129,9 @@ const BADGE_DEFS = [
   { id: 'arena3', icon: '🏟️', name: '擂台主', desc: '擺的擂台有 3 個人來挑戰' },
   { id: 'arena8', icon: '🛡️', name: '人氣擂主', desc: '同一座擂台有 8 個人來挑戰' },
   { id: 'dojo10', icon: '🥋', name: '踢館高手', desc: '一次過關 10 座擂台' },
+  { id: 'case1', icon: '🔍', name: '小偵探', desc: '第一次抓對本週案件的犯人' },
+  { id: 'case5', icon: '🕵️', name: '名偵探', desc: '抓對 5 次本週案件的犯人' },
+  { id: 'clue15', icon: '📌', name: '線索提供者', desc: '在班級線索牆貼過 15 條線索' },
   // sec：還沒拿到的時候，網頁只顯示提示（hint）
   { id: 's100', icon: '🎲', name: '剛剛好', desc: '某一天不多不少，剛好作答 100 題', sec: 1, hint: '不多也不少' },
   { id: 'shat', icon: '🎩', name: '帽子戲法', desc: '同一天有 3 次測驗全對（10 題以上）', sec: 1, hint: '好事成三，而且要在同一天' },
@@ -1148,7 +1153,7 @@ const BADGE_SERIES = [
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
   ['收藏', '🛍️', [['shop5', 'shop15']]],
-  ['友誼', '🎁', [['gift1', 'gift10'], ['friends5'], ['hi10'], ['chain10', 'chain60'], ['arena3', 'arena8'], ['dojo10'], ['bug1'], ['ask1']]],
+  ['友誼', '🎁', [['gift1', 'gift10'], ['friends5'], ['hi10'], ['chain10', 'chain60'], ['arena3', 'arena8'], ['dojo10'], ['case1', 'case5'], ['clue15'], ['bug1'], ['ask1']]],
   ['對戰與寵物', '🤺', [['duel1', 'duel30'], ['duelwin10'], ['pet5', 'pet10', 'pet20', 'pet30'], ['pets3']]],
   ['秘密', '🔮', [['s100'], ['shat'], ['smix'], ['salmost'], ['snew']]]
 ];
@@ -1235,7 +1240,7 @@ function improveEver_(rows, today) {
 
 // 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
 function newPlay_() {
-  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0 }; };
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0 }; };
   const safe = function (f) { try { f(); } catch (e) {} };
   safe(function () {
     const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
@@ -1265,6 +1270,7 @@ function newPlay_() {
   safe(function () { ledger_().forEach(function (x) { if (x.item === '小隊聯賽') { const t = T(x.seat); t.sq++; if (/\|1$/.test(x.ref)) t.sqw++; } }); });
   safe(function () { rscRows_().forEach(function (x) { T(x.by).rs++; }); });
   safe(function () { const G = togTotals_(); Object.keys(G).forEach(function (s) { const t = T(s); t.ch = G[s].ch; t.ah = G[s].host; t.aw = G[s].win1; }); });
+  safe(function () { const G = caseTotals_(); Object.keys(G).forEach(function (s) { const t = T(s); t.cs = G[s].n; t.ct = G[s].tip; }); });
   safe(function () { asks_().forEach(function (a) { if (a.st === '採用') T(a.seat).ask++; }); });
   safe(function () {
     const sh = ss_().getSheetByName(HI_NAME), n = sh ? sh.getLastRow() - 1 : 0;
@@ -1427,12 +1433,12 @@ function badges_() {
     if (gt.sent >= 10) ids.push('gift10');
     if (Object.keys(gt.from).filter(function (k) { return +k !== +seat; }).length >= 5) ids.push('friends5');
     // ---- 12/26 加的 ----
-    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0 }, cnt = function (x) { return Object.keys(x).length; };
+    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     const H6 = ['siren', 'blade', 'twins', 'sphinx', 'meteor', 'chronos'], has = function (o, L) { return L.filter(function (k) { return o[k]; }).length; };   // 寫死六隻，以後再加也不會收回
     [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
-     [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.aw, [[10, 'dojo10']]],
+     [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.cs, [[1, 'case1'], [5, 'case5']]], [np.ct, [[15, 'clue15']]], [np.aw, [[10, 'dojo10']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
      [Math.min.apply(null, minis), [[1, 'mini5'], [3, 'mini15']]], [Object.keys(np.mwk).filter(function (w) { return cnt(np.mwk[w]) >= MINI_NEED; }).length, [[4, 'miniw4']]],
      [np.land, [[500, 'land500'], [2000, 'land2000'], [5000, 'land5000']]], [low6, [[30, 'hex30'], [50, 'hex50']]], [Math.max.apply(null, s6.slice(0, 4)), [[75, 'peak75']]],
@@ -2009,11 +2015,12 @@ function profiles_() {
   });
   const CR = L.coin || { right: 1, quiz: 20, badge: 20 };
   const G = giftTotals_();
-  let DT = {}, PA = {}, last = {}, BT = {}, LT = {}, PL = {}, BS = {}, TG = {}, GN = {};
+  let DT = {}, PA = {}, last = {}, BT = {}, LT = {}, PL = {}, BS = {}, TG = {}, GN = {}, CS = {};
   const TKEY = {}; (avItems_().treasures || []).forEach(function (t) { TKEY[t.t] = t.cat + ':' + t.id; });
   try { LT = ledgerTotals_(); PL = pledges_(); BS = beasts_(); } catch (e) {}
   try { DT = duelTotals_(); } catch (e) {}
   try { TG = togTotals_(); } catch (e) {}
+  try { CS = caseTotals_(); } catch (e) {}
   try { GN = thfGone_(); } catch (e) {}   // 被夜賊拿走、還沒追回來的
   try { BT = bossTotals_(); } catch (e) {}
   try { PA = petAll_(); } catch (e) {}
@@ -2044,7 +2051,7 @@ function profiles_() {
     const owned = (own[k] || []).concat(g.items.concat(bt.drops.filter(function (x) { return !lost[x]; })).filter(function (x, i, a) { return (own[k] || []).indexOf(x) < 0 && a.indexOf(x) === i; }));
     res[k] = { xp: xp, lv: lv, right: o.right, quiz: o.quiz, days: days, a: av[k] || null, tr: tr.filter(function (t) { return !lost[TKEY[t]]; }),
       own: owned, earn: earn, spent: spent[k] || 0, giftIn: g.recv, giftOut: g.cost,
-      coin: Math.max(0, earn + g.recv - g.cost - (spent[k] || 0) + ((DT[k] || {}).coin || 0) + bt.coin + (LT[k] || 0) + ((TG[k] || {}).coin || 0)),   // LT：代幣帳，花掉的是負的
+      coin: Math.max(0, earn + g.recv - g.cost - (spent[k] || 0) + ((DT[k] || {}).coin || 0) + bt.coin + (LT[k] || 0) + ((TG[k] || {}).coin || 0) + ((CS[k] || {}).coin || 0)),   // LT：代幣帳，花掉的是負的
       fl: flameOf_(PL[k], W0), bst: (BS[classOf_(k)] || {}).max || 0,
       duel: DT[k] || { coin: 0, win: 0, n: 0 },
       pets: PA[k] || {}, petXp: ((PA[k] || {})[(av[k] || {}).pet] || 0), petLv: petLv_((PA[k] || {})[(av[k] || {}).pet] || 0),
@@ -3054,7 +3061,7 @@ function sqRescue_(seat, words) {
 // 只說「幾個人」和「誰來守夜了」，不要列誰沒來。不寫進全校光榮榜誰被偷，只寫抓到夜賊。
 // 「設定」分頁填「夜賊」＝「關」就整個停掉（已經被偷的會全部還回去）。「失竊」分頁一天一班至少一列，把狀態改成「追回」就會還給他。
 const THF_NAME = '失竊', THF_HEAD = ['哪一晚', '班級', '練習人數', '需要', '座號', '姓名', '寶物', '狀態', '結案日期', '誰贖的', '代號', '寶物代號'];
-const THF = { rate: 0.8, days: 10, act: 14, half: 0.5, w: [3, 1], rest: 7, chase: 2, price: 150 };   // 門檻是平常人數的幾成、平常＝前幾個上課日、最近幾天有來的人才會被挑、不到門檻幾成拿兩件、沒練習和有練習的人被挑到的比重、同一個人幾天內不再被偷、追幾個上課日、贖金
+const THF = { rate: 0.8, days: 10, act: 14, half: 0.5, w: [3, 1], rest: 7, chase: 2, price: 150, lock: 40, ldays: 7, lmax: 3, more: 80 };   // 門檻是平常人數的幾成、平常＝前幾個上課日、最近幾天有來的人才會被挑、不到門檻幾成拿兩件、沒練習和有練習的人被挑到的比重、同一個人幾天內不再被偷、追幾個上課日、贖金、上鎖一件多少錢、鎖幾天、同時最多鎖幾件、多追一天多少錢
 const THF_NO = ['pet', 'pacc', 'ttl'];
 let THF_R = null, THF_D = null;
 const thfOff_ = function () { return /關|停|off|否/i.test(String(setting_('夜賊'))); };
@@ -3068,6 +3075,12 @@ function thfRows_() {
 function thfSet_(r, st, d, by) {
   ss_().getSheetByName(THF_NAME).getRange(r.row, 8, 1, 3).setValues([[st, "'" + d, by || '']]); r.st = st; r.end = d; r.by = by || 0;
 }
+// 上鎖和加派人手（12/29）：記在代幣帳。**不要做「花錢讓夜賊不來」或「花錢抵人數」的道具**：學生代幣很多，會變成每天花錢了事，就沒有人在意今天夠不夠人了
+function thfLock_() {   // {座號: {寶物代號: 鎖到哪一天}}
+  const o = {}; ledger_().forEach(function (x) { if (x.item !== '寶物上鎖') return; const a = x.ref.split('|'); if (a[1]) { const m = o[x.seat] = o[x.seat] || {}; if (!m[a[0]] || m[a[0]] < a[1]) m[a[0]] = a[1]; } });
+  return o;
+}
+const thfMore_ = function (id) { return ledger_().some(function (x) { return x.item === '加派人手' && x.ref.split('|')[0] === id; }) ? 1 : 0; };
 const thfOpen_ = function (r) { return r.key && (r.st === '追捕中' || r.st === '黑市'); };
 function thfGone_() {   // {座號: {寶物代號: 1}}：現在不在他手上的
   const o = {}; if (thfOff_()) return o;
@@ -3114,15 +3127,16 @@ function thfNight_(c, d, loot) {   // 結算 c 班 d 那一晚
   const X = thfDays_(), need = thfNeed_(c, d, X), n = thfN_(c, d, X), open = thfRows_().filter(function (r) { return r.c === c && r.st === '追捕中'; }), add = [];
   const row = function (s, k, st, i) { add.push(["'" + d, "'" + c, n, need, s || '', s ? givenName(roster_()[s] || '') : '', k ? avItemName_(k) : '', st, '', '', s ? d.replace(/-/g, '') + '-' + c + '-' + i : '', k || '']); };
   if (!need || n >= need) { open.forEach(function (r) { thfSet_(r, '追回', d); }); if (need) row(0, '', '平安'); return add; }
+  const LK = thfLock_(), can = function (s) { const m = LK[s] || {}; return (loot[s] || []).filter(function (k) { return !(m[k] >= d); }); };
   const recent = {}; thfRows_().forEach(function (r) { if (r.s && r.key && r.d > shift_(d, -THF.rest)) recent[r.s] = 1; });
-  const who = thfAct_(c, shift_(d, 1), X).filter(function (s) { return !recent[s] && (loot[s] || []).length; });
+  const who = thfAct_(c, shift_(d, 1), X).filter(function (s) { return !recent[s] && can(s).length; });
   for (let i = 1, m = n < need * THF.half ? 2 : 1; i <= m && who.length; i++) {
     const w = who.map(function (s) { return X[s][d] ? THF.w[1] : THF.w[0]; }); let x = Math.random() * w.reduce(function (a, b) { return a + b; }, 0), j = 0;
     while (j < who.length - 1 && (x -= w[j]) >= 0) j++;
-    const s = who.splice(j, 1)[0], L = loot[s]; row(s, L[Math.floor(Math.random() * L.length)], '追捕中', i);
+    const s = who.splice(j, 1)[0], L = can(s); row(s, L[Math.floor(Math.random() * L.length)], '追捕中', i);
   }
   if (!add.length) row(0, '', '撲空');
-  open.forEach(function (r) { let k = 0; for (let y = shift_(r.d, 1); y <= d; y = shift_(y, 1)) if (!offDay(y)) k++; if (k >= THF.chase) thfSet_(r, '黑市', d); });
+  open.forEach(function (r) { let k = 0; for (let y = shift_(r.d, 1); y <= d; y = shift_(y, 1)) if (!offDay(y)) k++; if (k >= THF.chase + thfMore_(r.id)) thfSet_(r, '黑市', d); });
   return add;
 }
 function thfSettle_() {   // 登入時順便結算昨天以前的，一天只有第一個人會真的做
@@ -3155,17 +3169,40 @@ function thiefFor_(seat, fresh) {
   offLoad_();
   const c = classOf_(seat) || '904', T = thfCount_(fresh), need = T.need[c], who = T.who[c] || [], today = fmt_(new Date(), 'yyyy-MM-dd'), off = offDay(today), ro = roster_(), nm = function (s) { return ro[s] ? givenName(ro[s]) : '同學'; };
   if (need && !off && who.length >= need && thfRows_().some(function (r) { return r.c === c && r.st === '追捕中'; })) thfCatch_(c, today, who[need - 1], need);
-  const R = thfRows_().filter(function (r) { return r.c === c; }), left = function (r) { let k = 0; for (let y = shift_(r.d, 1); y < today; y = shift_(y, 1)) if (!offDay(y)) k++; return THF.chase - k; }, last = R.filter(function (r) { return r.d < today; }).sort(function (x, y) { return x.d < y.d ? -1 : x.d > y.d ? 1 : 0; }).pop();
+  const R = thfRows_().filter(function (r) { return r.c === c; }), left = function (r) { let k = 0; for (let y = shift_(r.d, 1); y < today; y = shift_(y, 1)) if (!offDay(y)) k++; return THF.chase + thfMore_(r.id) - k; }, last = R.filter(function (r) { return r.d < today; }).sort(function (x, y) { return x.d < y.d ? -1 : x.d > y.d ? 1 : 0; }).pop();
   const o = function (r) { return { id: r.id, s: r.s, n: nm(r.s), k: r.key, x: r.nm, d: r.d }; };
   if (!need && !R.some(thfOpen_)) return null;
   return { c: c, need: need, n: who.length, who: who.map(nm), me: who.indexOf(seat) + 1, off: off ? 1 : 0, rule: THF,
-    open: R.filter(function (r) { return r.st === '追捕中'; }).map(function (r) { return Object.assign(o(r), { left: left(r) }); }),
+    open: R.filter(function (r) { return r.st === '追捕中'; }).map(function (r) { return Object.assign(o(r), { left: left(r), more: thfMore_(r.id) }); }),
     mk: R.filter(function (r) { return r.st === '黑市'; }).slice(-20).map(o),
     last: last ? { d: last.d, n: last.n, need: last.need, k: last.st === '平安' || last.st === '撲空' ? last.st : '偷' } : null,
     back: R.filter(function (r) { return r.s === seat && r.key && (r.st === '追回' || r.st === '贖回') && r.end >= shift_(today, -7); }).map(function (r) { return Object.assign(o(r), { by: r.st === '贖回' && r.by !== seat ? nm(r.by) : '', st: r.st }); }) };
 }
 function thief_(seat, b) {
   const id = String(b.id || ''); let hit = null;
+  if (b.act === 'safe' || b.act === 'lock') {   // 看自己有哪些會被偷的寶物／鎖起來
+    const today = fmt_(new Date(), 'yyyy-MM-dd'), list = function () { const L = thfLoot_()[seat] || [], m = thfLock_()[seat] || {}; return L.map(function (k) { return { k: k, n: avItemName_(k), u: m[k] >= today ? m[k] : '' }; }); };
+    if (b.act === 'safe') return { ok: true, safe: list() };
+    const key = String(b.k || ''), r = spend_(seat, '寶物上鎖', function () {
+      const L = list(), x = L.filter(function (y) { return y.k === key; })[0];
+      if (!x) return { error: '這件夜賊本來就不會拿' };
+      if (x.u) return { error: '這件已經上鎖了' };
+      if (L.filter(function (y) { return y.u; }).length >= THF.lmax) return { error: '同時最多鎖 ' + THF.lmax + ' 件' };
+      return { cost: THF.lock, ref: key + '|' + shift_(today, THF.ldays - 1) };
+    });
+    return Object.assign(r, { safe: list() });
+  }
+  if (b.act === 'more') {   // 加派人手：這件多追一個上課日，一件一次
+    const r = spend_(seat, '加派人手', function () {
+      THF_R = null; hit = thfRows_().filter(function (x) { return x.id === id && x.key; })[0];
+      if (!hit || hit.st !== '追捕中' || thfOff_()) return { error: '這件現在不用追了' };
+      if (hit.c !== (classOf_(seat) || '904')) return { error: '這是別班的案子' };
+      if (thfMore_(id)) return { error: '已經有人加派過了' };
+      return { cost: THF.more, ref: id + '|' + hit.nm };
+    });
+    if (r.ok && hit.s !== seat) try { newsAdd_(seat, 'thief', 'more|' + id, '加派人手，幫同學多追夜賊一天', '', false); } catch (e) {}
+    return Object.assign(r, { thief: thiefFor_(seat, false) });
+  }
   if (b.act !== 'buy') return { ok: true, thief: thiefFor_(seat, true) };
   const r = spend_(seat, '贖回寶物', function () {
     THF_R = null; hit = thfRows_().filter(function (x) { return x.id === id && x.key; })[0];
@@ -3174,6 +3211,104 @@ function thief_(seat, b) {
   });
   if (r.ok && hit.s !== seat) try { newsAdd_(seat, 'thief', 'buy|' + id, '幫' + givenName(roster_()[hit.s] || '同學') + '從黑市贖回了「' + hit.nm + '」', '', false); } catch (e) {}
   return Object.assign(r, { item: hit ? hit.nm : '', thief: thiefFor_(seat, false) });
+}
+
+// ===================== 本週案件（12/29） =====================
+// 每星期一個案子、12 個嫌疑犯、每班的犯人不一樣。線索是一句英文，每個人拿到的不同，所以要嘛自己多練幾天慢慢湊，要嘛去問同學、看班級線索牆。
+//   · 一天練滿 10 題拿 1 條、滿 40 題拿第 2 條；班上那天守夜成功，隔天全班多一條目擊者的線索
+//   · 線索都是「不是哪一種人」（每條剛好排除 4 個），12 條全部拿到一定剩一個人。加起來才有用，單獨一條沒有用，所以值得拿出來分享
+//   · 指認一天一次，手上要有兩條自己的線索，還要先答對「這條線索排除了誰」：同學跟你說答案沒關係，但是線索要自己看得懂
+//   · 全班抓對的人數到了 goal，被夜賊拿走的（追捕中、黑市）全部還回來
+// 嫌疑犯的樣子（帽子、脖子、手上）固定，前一晚去哪、怎麼回家、吃什麼每星期換。英文句子都在網頁（docs/case.js），改句子不用重新部署。
+// 犯人是伺服器亂數決定的，記在指令碼屬性 CASE|星期一：這份程式碼是公開的，不可以用算得出來的方法決定。
+const CASE_NAME = '夜賊案件', CASE_HEAD = ['時間', '哪一週', '班級', '座號', '姓名', '做什麼', '內容', '對不對', '代幣'];
+const CASE = { from: '2026-12-28', clue: [10, 40], need: 2, pay: [0, 60, 60, 50, 40, 30, 20, 20], tip: 3, goal: 0.4, plus: 20 };   // 練幾題拿第幾條、幾條才能指認、星期幾破案幾枚、貼一條線索幾枚、全班幾成（守夜人數的）抓對、達標多幾枚
+const CASE_BODY = ['010', '221', '212', '111', '220', '110', '121', '000', '202', '001', '102', '022'];   // 12 個人固定的樣子：帽子、脖子、手上
+let CASE_R = null;
+function caseMix_(L, seed) { const a = L.slice(); let h = hash_(seed); for (let i = a.length - 1; i > 0; i--) { h = (h * 7621 + 1) % 1000003; const j = Math.floor(h / 1000003 * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function caseSus_(w) {   // 這星期 12 個人的六種特徵：任兩個人至少差三種
+  let S = CASE_BODY;
+  for (let t = 0; t < 400; t++) {
+    const X = [0, 1, 2].map(function (k) { return caseMix_([0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2], w + '|' + k + '|' + t); });
+    S = CASE_BODY.map(function (b, i) { return b + X[0][i] + X[1][i] + X[2][i]; });
+    if (S.every(function (a, i) { return S.every(function (b, j) { return j >= i || a.split('').filter(function (c, k) { return c !== b[k]; }).length >= 3; }); })) break;
+  }
+  return S;
+}
+const CASE_W = {};
+function caseWho_(w, c) {   // 這班這星期的犯人（第幾個），第一次問的時候才決定
+  if (CASE_W[w]) return CASE_W[w][c];
+  const P = PropertiesService.getScriptProperties(), k = 'CASE|' + w; let v = null; try { v = JSON.parse(P.getProperty(k)); } catch (e) {}
+  if (!v) { const a = caseMix_(CASE_BODY.map(function (x, i) { return i; }), String(Math.random())); v = {}; CLASSES.forEach(function (x, i) { v[x] = a[i]; }); P.setProperty(k, JSON.stringify(v)); Utilities.sleep(400); v = JSON.parse(P.getProperty(k)) || v; }   // 等一下再讀一次：兩個人同時是第一個的時候，才會拿到同一份
+  return (CASE_W[w] = v)[c];
+}
+function caseClues_(w, c, seed) {   // 12 條線索，照這個人的順序。一條＝特徵、不是哪一種、第幾種說法
+  const me = caseSus_(w)[caseWho_(w, c)], L = []; for (let a = 0; a < 6; a++) for (let v = 0; v < 3; v++) if (+me[a] !== v) L.push('' + a + v);
+  return caseMix_(L, w + '|' + seed).map(function (x, i) { return x + (hash_(seed + '|' + x + '|' + w) % 3); });
+}
+function caseRows_() {
+  if (CASE_R) return CASE_R;
+  const sh = ss_().getSheetByName(CASE_NAME), n = sh ? sh.getLastRow() - 1 : 0;
+  return CASE_R = n < 1 ? [] : sh.getRange(2, 1, n, CASE_HEAD.length).getValues().map(function (r) { return { t: dstr_(r[0]), d: dstr_(r[0]).slice(0, 10), w: dstr_(r[1]).slice(0, 10), c: String(r[2]), s: Number(r[3]) || 0, k: String(r[5]), x: String(r[6]).replace(/^'/, ''), ok: Number(r[7]) || 0, coin: Number(r[8]) || 0 }; });
+}
+function caseGoal_(c) { const n = thfCount_(false).need[c] || 0; return Math.max(n ? 2 : 1, Math.round(n * CASE.goal)); }
+function caseMine_(seat, w, today) {   // 這星期拿到幾條：每天的題數加起來看
+  const D = {}; readRows_().forEach(function (r) { if (r.seat === seat && r.d >= w && r.d <= today && weekStart_(r.d) === w) D[r.d] = (D[r.d] || 0) + r.answered; });
+  let n = 0; Object.keys(D).forEach(function (d) { CASE.clue.forEach(function (x) { if (D[d] >= x) n++; }); });
+  return { n: seat === TEST_SEAT ? 4 : Math.min(12, n), today: D[today] || 0 };
+}
+function caseFor_(seat, fresh) {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), w = weekStart_(today), c = classOf_(seat) || '904'; if (today < CASE.from || thfOff_()) return null;
+  const ro = roster_(), nm = function (s) { return ro[s] ? givenName(ro[s]) : '同學'; }, M = caseMine_(seat, w, today), mine = caseClues_(w, c, seat).slice(0, M.n), R = caseRows_().filter(function (r) { return r.c === c && r.w === w; }), got = {};
+  const eye = caseClues_(w, c, 'eye' + c).slice(0, thfRows_().filter(function (r) { return r.c === c && r.st === '平安' && r.d >= w && r.d < today; }).length), wall = [];
+  R.forEach(function (r) { if (r.k === '線索' && !got[r.x]) { got[r.x] = 1; wall.push({ x: r.x, n: nm(r.s), s: r.s }); } });
+  const win = R.filter(function (r) { return r.k === '指認' && r.ok && !isStaff_(r.s); }), my = R.filter(function (r) { return r.k === '指認' && r.s === seat; }), done = my.some(function (r) { return r.ok; }), pw = prevWeek_(w), last = caseRows_().filter(function (r) { return r.c === c && r.w === pw && r.k === '指認' && r.ok; });
+  return { w: w, c: c, sus: caseSus_(w), rule: CASE, day: weekday_(today), pay: CASE.pay[weekday_(today)], mine: mine, n: M.today, eye: eye, wall: wall, win: win.map(function (r) { return nm(r.s); }), goal: caseGoal_(c),
+    my: my.map(function (r) { return { x: +r.x, ok: r.ok, d: r.d }; }), now: my.some(function (r) { return r.d === today; }) ? 1 : 0, who: done ? caseWho_(w, c) : -1,
+    last: pw >= CASE.from ? { who: caseWho_(pw, c), n: last.length } : null };
+}
+function case_(seat, b) {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'), w = weekStart_(today), c = classOf_(seat) || '904', test = seat === TEST_SEAT;
+  if (b.act !== 'tip' && b.act !== 'who') return { ok: true, kase: caseFor_(seat, true) };
+  const lock = LockService.getScriptLock(); lock.waitLock(15000); let R = { ok: true };
+  try {
+    CASE_R = null; const K = caseFor_(seat, true); if (!K) return { ok: false, error: '現在沒有案子' };
+    const put = function (k, x, ok, coin) {
+      if (test) return; let sh = ss_().getSheetByName(CASE_NAME); if (!sh) { sh = ss_().insertSheet(CASE_NAME); sh.getRange(1, 1, 1, CASE_HEAD.length).setValues([CASE_HEAD]).setFontWeight('bold'); sh.setFrozenRows(1); }
+      append_(sh, [["'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), "'" + w, "'" + c, seat, givenName(roster_()[seat] || ''), k, "'" + x, ok, coin]]); CASE_R = null; bump_();
+    };
+    if (b.act === 'tip') {
+      const x = String(b.x || ''); if (K.mine.indexOf(x) < 0) return { ok: false, error: '這不是你的線索' };
+      if (K.wall.some(function (y) { return y.x.slice(0, 2) === x.slice(0, 2); })) return { ok: false, error: '線索牆上已經有一樣意思的了' };
+      put('線索', x, '', CASE.tip); R.coin = CASE.tip;
+    } else {
+      const x = parseInt(b.x, 10), q = String(b.q || ''), r = parseInt(b.r, 10);
+      if (K.who >= 0) return { ok: false, error: '你已經破案了' };
+      if (K.now) return { ok: false, error: '今天指認過了，明天再來' };
+      if (K.mine.length < CASE.need) return { ok: false, error: '自己要先有 ' + CASE.need + ' 條線索' };
+      if (!(x >= 0 && x < 12) || K.mine.indexOf(q) < 0) return { ok: false, error: '資料不完整，請再試一次' };
+      if (!(r >= 0 && r < 12) || K.sus[r][+q[0]] !== q[1]) return { ok: false, error: '再看一次線索：這個人沒有被排除' };
+      const hit = x === caseWho_(w, c) ? 1 : 0, coin = hit ? K.pay : 0; put('指認', x, hit, coin); R.hit = hit; R.coin = coin;
+      if (hit && !test && !isStaff_(seat)) {
+        const n = K.win.length + 1;
+        try { if (n === 1) newsAdd_(seat, 'case', w + '|1', '第一個解開 ' + c + ' 本週案件！', '', false); } catch (e) {}
+        if (n === K.goal) {
+          R.goal = 1; THF_R = null; const L = thfRows_().filter(function (y) { return y.c === c && thfOpen_(y); }); L.forEach(function (y) { thfSet_(y, '追回', today); });
+          R.back = L.map(function (y) { return y.nm; }); put('破案', n + ' 人', '', '');
+          try { newsAdd_(seat, 'case', w + '|all', c + ' 有 ' + n + ' 個人抓對犯人，本週破案' + (L.length ? '！被拿走的寶物全部追回來了' : '！'), '', false); } catch (e) {}
+        }
+      }
+    }
+    SpreadsheetApp.flush();
+  } finally { lock.releaseLock(); }
+  R.kase = caseFor_(seat, true); if (test && R.hit) R.kase.who = parseInt(b.x, 10); if (R.back) R.thief = thiefFor_(seat, false);
+  return R;
+}
+function caseTotals_() {   // {座號: {coin, n 破案幾次, tip 貼幾條}}；全班達標的，抓對的人都多拿 plus。需要的人數每天會變，所以達標的時候會寫一列「破案」，只看那一列
+  const o = {}, T = function (s) { return o[s] = o[s] || { coin: 0, n: 0, tip: 0 }; }, W = {};
+  caseRows_().forEach(function (r) { if (!r.s) return; const t = T(r.s); t.coin += r.coin; if (r.k === '線索') t.tip++; if (r.k === '指認' && r.ok) { t.n++; const w = W[r.w + r.c] = W[r.w + r.c] || { s: [], g: 0 }; w.s.push(r.s); } if (r.k === '破案') W[r.w + r.c] = Object.assign(W[r.w + r.c] || { s: [] }, { g: 1 }); });
+  Object.keys(W).forEach(function (k) { if (W[k].g) W[k].s.forEach(function (s) { T(s).coin += CASE.plus; }); });
+  return o;
 }
 
 // ===================== 看過了（12/29） =====================

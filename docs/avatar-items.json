@@ -3494,6 +3494,19 @@
       "ask1"
      ],
      "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "detective",
+     "name": "永中神探",
+     "en": "The Great Detective",
+     "r": 2,
+     "t": "ttl:detective",
+     "need": [
+      "case5",
+      "clue15",
+      "hi10"
+     ],
+     "how": "集滿 3 個徽章"
     }
    ]
   }
