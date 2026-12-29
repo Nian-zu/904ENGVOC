@@ -205,14 +205,14 @@ input[type=text]{flex:1;min-width:200px}
 .badge{border:1px solid var(--chalk);background:#fff8e1;border-radius:999px;padding:4px 12px;font-size:.9rem}
 .badge.new{border-color:var(--ok);background:#e7f6ec;font-weight:900}
 .newbadge{color:var(--board);font-weight:900;margin-bottom:8px}
-.newbadge:empty{display:none}
+.newbadge:empty{display:none}.nwbd{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:8px}.nwbd span{display:grid;justify-items:center;gap:4px;font-size:.92rem;text-align:center;max-width:110px}@media (prefers-reduced-motion:no-preference){.nwbd span{animation:nwb .55s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--i)*.14s + .1s)}@keyframes nwb{from{opacity:0;transform:scale(.2) rotate(-40deg)}}}
 .bic{margin-left:5px;font-size:.82rem;letter-spacing:1px;white-space:nowrap}
 .bic small{color:var(--muted);font-size:.72rem}
 .bbook{margin-top:16px}
 .bbook summary{cursor:pointer;color:var(--muted)}
 .bkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:8px;margin-top:10px}
 .bk{display:flex;gap:10px;align-items:center;border:1px solid var(--chalk);background:#fff8e1;border-radius:12px;padding:8px 10px}
-.bk.off{opacity:.55;border-color:var(--line);background:var(--paper);filter:grayscale(1)}
+.bk.off{opacity:.8;border-color:var(--line);background:var(--paper);filter:grayscale(1)}
 .bk .bi{font-size:1.45rem}
 .bk b{display:block;font-size:.9rem}
 .bk small{color:var(--muted);font-size:.76rem;line-height:1.35;display:block}
@@ -220,9 +220,8 @@ input[type=text]{flex:1;min-width:200px}
 .bk.pick{cursor:pointer}
 .bkcat{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin:10px 0 2px;font-weight:900;font-size:.95rem;border-bottom:2px solid var(--line);padding-bottom:4px}
 .bkcat small{font-weight:600;color:var(--muted);font-size:.78rem;margin-left:auto}
-.bk .bi{border-radius:50%;box-shadow:0 0 0 3px var(--tier,#ddd) inset;padding:4px}
+.bk .bi{line-height:0;flex:none}.medal{display:block;overflow:visible}
 .bk.t1{--tier:#c8814a}.bk.t2{--tier:#a8b2bc}.bk.t3{--tier:#e0a81a}.bk.t4{--tier:#6fd3f2}
-.bk.t4 .bi{background:radial-gradient(circle,#eafaff,#fff)}
 .bk .tierlb{font-size:.68rem;font-weight:800;color:var(--tier);margin-left:4px}
 .battle{display:grid;grid-template-columns:auto 1fr auto;gap:4px 8px;align-items:center;margin-top:4px}
 .battle .bb{height:12px;background:var(--line);border-radius:99px;overflow:hidden}
@@ -711,9 +710,9 @@ body.tabs #loginBox{display:none}
 .aggrid .hot{border:2px solid #d8402f}.aggrid .done{opacity:.72;border-style:dashed}.aggrid .done b::after{content:' ✓';color:var(--ok)}
 /* ===== 年度回顧 ===== */
 .yrcard{font:inherit;color:#fff;cursor:pointer;text-align:left;width:100%;border:0;border-radius:16px;padding:13px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:linear-gradient(105deg,#1b2350,#6a2f78 60%,#c2446a)}.yrcard i{font-style:normal;font-size:2rem;line-height:1}.yrcard span b{display:block;font-size:1.1rem}.yrcard small{color:#f3dff0}
-.yr{width:min(100%,410px);height:min(94vh,720px);height:min(94dvh,720px);position:relative;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;color:#fff;background:#10162f}
+.yr{width:min(100%,410px);height:min(94vh,720px);height:min(94dvh,720px);position:relative;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;color:#fff;background:linear-gradient(165deg,var(--a,#10162f),var(--b,#1b2350))}.yrbg{position:absolute;inset:0 0 72px;opacity:.46;-webkit-mask-image:linear-gradient(transparent 4%,#000 62%);mask-image:linear-gradient(transparent 4%,#000 62%)}.yrbg .scn{width:100%;height:100%;display:block}.yrp,.yrnav{position:relative;z-index:1}.yrp{text-shadow:0 1px 6px rgba(10,6,30,.55),0 0 2px rgba(10,6,30,.5)}.yrbs{display:flex;align-items:flex-end;justify-content:center;gap:2px}
 .yrbar{position:absolute;z-index:2;top:10px;left:14px;right:58px;display:flex;gap:4px}.yrbar i{flex:1;height:4px;border-radius:9px;background:rgba(255,255,255,.3)}.yrbar .on{background:#fff}.yrx{position:absolute;z-index:3;top:4px;right:6px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:1.3rem;cursor:pointer}
-.yrp{flex:1;min-height:0;overflow-y:auto;display:grid;align-content:center;justify-items:center;text-align:center;gap:6px;padding:40px 22px 14px;background:linear-gradient(165deg,var(--a),var(--b));outline:0;font-size:1.12rem;line-height:1.7}.yrp>*{animation:yrin .5s both}.yrp>:nth-child(2){animation-delay:.12s}.yrp>:nth-child(3){animation-delay:.24s}.yrp>:nth-child(4){animation-delay:.36s}.yrp>:nth-child(n+5){animation-delay:.48s}@keyframes yrin{from{opacity:0;transform:translateY(16px)}}@media (prefers-reduced-motion:reduce){.yrp>*{animation:none}}
+.yrp{flex:1;min-height:0;overflow-y:auto;display:grid;align-content:center;justify-items:center;text-align:center;gap:6px;padding:40px 22px 14px;outline:0;font-size:1.12rem;line-height:1.7}.yrp>*{animation:yrin .5s both}.yrp>:nth-child(2){animation-delay:.12s}.yrp>:nth-child(3){animation-delay:.24s}.yrp>:nth-child(4){animation-delay:.36s}.yrp>:nth-child(n+5){animation-delay:.48s}@keyframes yrin{from{opacity:0;transform:translateY(16px)}}@media (prefers-reduced-motion:reduce){.yrp>*{animation:none}}
 .yrp p{margin:0}.yrp h2{margin:4px 0;font-size:1.5rem;line-height:1.45}.yrp p b{font-size:1.25em}.yry{font-size:3.6rem;font-weight:900;letter-spacing:.12em;line-height:1}.yri{font-size:4.2rem;line-height:1.2}.yrbig{font-size:1.4rem;font-weight:800}.yrbig b{font-size:4rem;line-height:1.15;font-variant-numeric:tabular-nums}.yrs{opacity:.88;font-size:.98rem}
 .yrw{display:grid;gap:7px;margin-top:6px;width:min(100%,290px)}.yrw div{display:flex;justify-content:space-between;gap:10px;background:rgba(255,255,255,.16);border-radius:12px;padding:7px 14px}.yrimg{display:grid;place-items:center;min-height:200px;width:100%}.yrimg img,.yrimg svg{max-width:100%;max-height:min(66vh,540px);width:auto;height:auto;border-radius:14px;display:block}
 .yrnav{flex:none;display:flex;gap:10px;padding:10px 14px 14px;background:rgba(0,0,0,.35)}.yrnav button,.yrsave{flex:1;font:inherit;font-weight:700;min-height:48px;border-radius:14px;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;cursor:pointer;text-align:center;text-decoration:none;display:grid;place-items:center}.yrnav button:disabled{opacity:.35;cursor:default}.yrnav .go,.yrsave{background:#fff;color:#2a1d4a;border-color:#fff}
@@ -869,6 +868,17 @@ body.tabs #loginBox{display:none}
 .hpick .hero,.hjobs button:not([aria-pressed="true"]) .hero *{animation-play-state:running}
 }
 .nmhero[data-hero]{cursor:pointer}.twpick button{color:#1c2321}
+/* 手感：按下去會縮一點、視窗彈出來、換頁淡入、代幣會跳。都很短，設定「減少動態」的人全部沒有 */
+@media (prefers-reduced-motion:no-preference){
+.primary,.minibtn,.ghostbtn,.opt,.bscard,.twgo,.tgrow,.yrcard,.survbtn,.aggrid button,.avgrid button,.seg button,#tabBar button,.sqact button,.mnpick button{transition:transform .12s ease-out,background-color .15s}
+.primary:not(:disabled):active,.minibtn:not(:disabled):active,.ghostbtn:not(:disabled):active,.survbtn:not(:disabled):active,.seg button:active,#tabBar button:active{transform:scale(.95)}
+.opt:not(:disabled):active,.bscard:active,.twgo:active,.tgrow:active,.yrcard:active,.aggrid button:active,.avgrid button:not(:disabled):active,.sqact button:not(:disabled):active,.mnpick button:not(:disabled):active{transform:scale(.975)}
+.avmodal:not(.hidden){animation:mdbg .16s ease-out}.avmodal:not(.hidden)>*{animation:mdin .22s cubic-bezier(.2,.9,.3,1.15)}
+.tabin .tp:not(.off){animation:tbin .2s ease-out}
+.cfx{animation:cfx 1.3s ease-out forwards}
+@keyframes mdbg{from{background-color:rgba(10,20,16,0)}}@keyframes mdin{from{opacity:0;transform:translateY(16px) scale(.97)}}@keyframes tbin{from{opacity:0;transform:translateY(7px)}}@keyframes cfx{0%{opacity:0;transform:translateY(6px) scale(.8)}18%{opacity:1;transform:none}70%{opacity:1}to{opacity:0;transform:translateY(-20px)}}
+}
+#meTitle .coin{position:relative}.cfx{position:absolute;left:100%;top:-2px;margin-left:6px;white-space:nowrap;font-weight:900;color:#1f8a4c;pointer-events:none}.cfx.dn{color:#c2412d}
 /* 這些區塊的底色寫死成淺色，深色模式的字也是淺色，疊在一起會看不到（2026-12-22 量到對比只有 1.1）。
    所以在這些區塊裡，字一律用淺色模式的深色字。新增淺底色的區塊時要加進來。 */
 .trapnote,.carenote,.chcard,.taskban,.tbpw,.badge,.bk,.bkhead .goal.ok,.owerow,.clap,.dupick button,.drops>span,.tts button.on,#ttsBtn[aria-pressed="true"],#sndBtn[aria-pressed="true"]{--ink:#1c2321;--muted:#5f6b67;--line:#dde3df;--paper:#fbfaf6;--card:#ffffff;--ok:#1f8a4c;--bad:#c2412d;color:#1c2321}
@@ -1272,7 +1282,7 @@ body.tabs #loginBox{display:none}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=57b91eb5"></script>
+<script src="avatar.js?v=e8a7f739"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2166,6 +2176,7 @@ const ttlAll = () => AV.map && AV.map.ttl ? Object.values(AV.map.ttl).filter(i =
 const ttlGot = ids => ttlAll().filter(i => i.need.every(b => ids.includes(b)));
 const myBadges = () => (badgeData && badgeData.badges && badgeData.badges[$('seat').value]) || [];
 function myShow(){ const seat = +$('seat').value, M = avm()[seat]; return ((ME && ME.seat === seat && ME.show) || (M && M.show) || []).slice(); }
+const bkPic = (ic, t, z, off) => window.AV && AV.medal ? AV.medal(ic, t, z, off) : ic;   // 徽章畫成獎牌；圖還沒載好就只有圖示
 function drawBadgeBook(){
   if (!badgeData) return;
   const seat = $('seat').value, mine = (badgeData.badges && badgeData.badges[seat]) || [];
@@ -2181,7 +2192,7 @@ function drawBadgeBook(){
   const TIER = ['', '銅', '銀', '金', '鑽石'];
   const card = d => {
     const got = mine.includes(d.id), on = show.includes(d.id);
-    return `<div class="bk t${d.tier || 2}${got ? '' : ' off'}${got && canPick ? ' pick' : ''}${on ? ' shown' : ''}" data-b="${d.id}"${got && canPick ? ' role="button" tabindex="0"' : ''}><span class="bi">${d.sec && !got ? '❓' : d.icon}</span><div><b>${d.sec && !got ? '？？？' : esc(d.name)}<span class="tierlb">${TIER[d.tier || 2]}</span></b><small>${d.sec && !got ? '提示：' + esc(d.hint) : esc(d.desc)}</small></div>${on ? '<span class="got">⭐ 展示中</span>' : got ? '<span class="got">✓</span>' : ''}</div>`;
+    return `<div class="bk t${d.tier || 2}${got ? '' : ' off'}${got && canPick ? ' pick' : ''}${on ? ' shown' : ''}" data-b="${d.id}"${got && canPick ? ' role="button" tabindex="0"' : ''}><span class="bi">${bkPic(d.sec && !got ? '❓' : d.icon, d.tier || 2, 50, !got)}</span><div><b>${d.sec && !got ? '？？？' : esc(d.name)}<span class="tierlb">${TIER[d.tier || 2]}</span></b><small>${d.sec && !got ? '提示：' + esc(d.hint) : esc(d.desc)}</small></div>${on ? '<span class="got">⭐ 展示中</span>' : got ? '<span class="got">✓</span>' : ''}</div>`;
   };
   // 依分類分組（堅持、題量、精準…），每組顯示收集進度
   const cats = badgeData.cats && badgeData.cats.length ? badgeData.cats : [{name: '', icon: ''}];
@@ -2234,7 +2245,7 @@ async function renderBadges(){
   const fresh = mine.filter(id => !old.includes(id));
   try { localStorage.setItem('badges_' + seat, JSON.stringify(mine)); } catch (e) {}
   $('rBadges').innerHTML = mine.map(id => defs[id] ? `<span class="badge${fresh.includes(id) ? ' new' : ''}" title="${esc(defs[id].desc)}">${defs[id].icon} ${esc(defs[id].name)}</span>` : '').join('');
-  $('rNew').textContent = fresh.length ? '🎉 獲得新徽章：' + fresh.map(id => defs[id] ? defs[id].icon + ' ' + defs[id].name : '').join('、') : '';
+  $('rNew').innerHTML = fresh.length ? `🎉 獲得新徽章！<div class="nwbd">${fresh.filter(id => defs[id]).slice(0, 6).map((id, i) => `<span style="--i:${i}">${bkPic(defs[id].icon, defs[id].tier || 2, 84)}<b>${esc(defs[id].name)}</b></span>`).join('')}</div>${fresh.length > 6 ? `還有 ${fresh.length - 6} 個，到徽章圖鑑看` : ''}` : '';
   if (fresh.length && !$('result').classList.contains('hidden')) { burst($('rNew')); SND.win(false); }
   // 新稱號：剛湊齊的馬上可以戴
   if (ttlOn() && PIN_OK && ME) {
@@ -2313,7 +2324,7 @@ async function spend(body, msg){   // 花代幣：送出 → 更新餘額和畫�
   const j = await postJ(body);
   if (!j.ok) {
     msg.textContent = '⚠️ ' + (j.error || '沒有成功');
-    if (j.coin == null) { loadProfile(true); loadChallenge(null, true); }   // 可能是網路斷在一半：重新抓，看到底有沒有扣到
+    if (j.coin == null) { tip(esc(msg.textContent)); loadProfile(true); loadChallenge(null, true); }   // 可能是網路斷在一半：重新抓，看到底有沒有扣到
     return null;
   }
   msg.textContent = '';
@@ -3313,12 +3324,19 @@ function drawMe(){
   $('meHnr').innerHTML = ttlTag(ME.a); drawTtlBtn();
   $('meLv').textContent = 'Lv.' + ME.lv;
   $('meTitle').innerHTML = esc(ME.title) + (AV.items && AV.items.treasures ? `<span class="trcount">・💎 寶物 ${trList().filter(t => (ME.tr || []).includes(t.t)).length}/${trList().length}</span>` : '') + (ME.coin != null ? `<span class="trcount">・<span class="coin">🪙 ${ME.coin}</span></span>` : '');
-  $('meShop').classList.toggle('hidden', ME.coin == null);
+  coinFx(); $('meShop').classList.toggle('hidden', ME.coin == null);
   $('meGift').classList.toggle('hidden', ME.coin == null);
   $('meDuel').classList.toggle('hidden', ME.coin == null);
   const span = ME.next == null ? 1 : ME.next - ME.cur, got = ME.next == null ? 1 : ME.xp - ME.cur;
   $('meXpBar').style.width = Math.max(3, Math.min(100, got / span * 100)) + '%';
   $('meXp').textContent = ME.next == null ? `經驗值 ${ME.xp}・已達最高等級！` : `經驗值 ${ME.xp}・再 ${ME.next - ME.xp} 點升到 Lv.${ME.lv + 1}（答對 1 題 +${ME.xpRule.right}、小考過關 +${ME.xpRule.quiz}、每練習一天 +${ME.xpRule.day}）`;
+}
+const COINP = {};   // 上一次看到的餘額：有變動就數上去（或數下來），旁邊浮出 +N／−N
+function coinFx(){
+  const el = $('meTitle').querySelector('.coin'), to = ME.coin, from = COINP.seat === ME.seat ? COINP.n : null; COINP.seat = ME.seat; COINP.n = to;
+  if (!el || to == null || from == null || from === to || RM()) return;
+  const d = to - from, t0 = performance.now(), f = document.createElement('span'), n = document.createTextNode(''); f.className = 'cfx' + (d < 0 ? ' dn' : ''); f.textContent = (d > 0 ? '+' : '−') + Math.abs(d); f.setAttribute('aria-hidden', 'true');
+  el.replaceChildren(n, f); const st = now => { const k = Math.min(1, Math.max(0, now - t0) / 700); n.data = '🪙 ' + Math.round(from + d * (1 - (1 - k) ** 3)); if (k < 1 && el.isConnected) requestAnimationFrame(st); }; st(t0); setTimeout(() => { n.data = '🪙 ' + to; f.remove(); }, 1400);
 }
 function lvUp(lv){
   const d = document.createElement('div'); d.className = 'lvup';
@@ -4360,7 +4378,7 @@ function sqGap(t, q){   // 下一個目標
   const L = q.teams, up = L.filter(x => x.p > t.p).pop(), dn = L.filter(x => x.id !== t.id && x.p <= t.p)[0];
   return up ? `再 <b>${up.p - t.p + 1}</b> 分就超過 ${up.i} ${up.n}` : dn ? dn.p === t.p ? `和 ${dn.i} ${dn.n} 並列第一！` : `目前第一！領先 ${dn.i} ${dn.n} <b>${t.p - dn.p}</b> 分` : '目前第一！';
 }
-const sqTeam = (t, q) => { const n = t.today.n; return n >= 4 ? `今天 ${n} 個人出動，全隊 +10 拿到了！` : n === 3 ? '今天 3 個人出動，全隊 +5；再一個人就變 +10' : n ? `今天 ${n} 個人出動，再 ${3 - n} 個人，全隊就多 +5` : '今天還沒有人出動，當第一個吧！'; };
+const sqTeam = (t, q) => { const n = t.today.n; return n >= 4 ? `今天 ${n} 個人出動，全隊 +10 拿到了` : n === 3 ? '今天 3 個人出動，全隊 +5；再一個人就變 +10' : n ? `今天 ${n} 個人出動，再 ${3 - n} 個人，全隊就多 +5` : '今天還沒有人出動，當第一個吧'; };
 function drawSquad(before){
   const q = SQD(), el = $('sqCard'), t = sqMine(), r = $('rSquad'); if (!q || !q.teams.length) { el.classList.add('hidden'); r.classList.add('hidden'); return; }
   el.style.setProperty('--sq', t ? t.c : '#c98a12');
@@ -4434,7 +4452,7 @@ function tabsUI(){
   if (TAB === 'home' && $('agBox').classList.contains('hidden')) drawAgenda();
   const T = TF(); $('tabBar').querySelector('[data-tab="class"]').classList.toggle('dot', !!(T && T.open.length)); $('tabBar').querySelector('[data-tab="play"]').classList.toggle('dot', !!(TM && TM.seat === $('seat').value && TM.inv.length));
 }
-function goTab(t, keep){ TAB = t; tabsUI(); if (t === 'home') drawAgenda(); if (!keep) scrollTo({top: 0}); }
+function goTab(t, keep){ if (t !== TAB) { const c = document.body.classList; c.remove('tabin'); void document.body.offsetWidth; c.add('tabin'); clearTimeout(goTab.t); goTab.t = setTimeout(() => c.remove('tabin'), 260); } TAB = t; tabsUI(); if (t === 'home') drawAgenda(); if (!keep) scrollTo({top: 0}); }
 document.querySelectorAll('#tabBar button').forEach(b => b.onclick = () => goTab(b.dataset.tab));
 new MutationObserver(() => tabsUI()).observe($('setup'), {attributes: true, attributeFilter: ['class']});
 function goCard(id){   // 切到那張卡片在的那一頁，再捲過去
@@ -4560,16 +4578,16 @@ function yrClose(){ $('yearModal').classList.add('hidden'); YR = null; }
 const yrN = n => Number(n).toLocaleString(), yrD = d => `${+d.slice(5, 7)}/${+d.slice(8)}`;
 function yrHero(size){ return heroPic(heroMe(AV.norm(ME.a)), {size, mini: 1, still: 1}); }
 function yrPages(y, m){
-  const nm = esc($('meName').textContent.trim() || $('sname').value), H = [[5, 8, '🐓', '早起的鳥'], [8, 12, '☀️', '上午型'], [12, 13, '🍱', '午休戰士'], [13, 17, '🎒', '下午型'], [17, 19, '🌇', '放學就開工'], [19, 22, '🌙', '晚上最專心']].find(h => m.hr >= h[0] && m.hr < h[1]) || [0, 0, '🦉', '夜貓子（要早點睡！）'], P = [], add = (a, b, h) => P.push({a, b, h});
+  const nm = esc($('meName').textContent.trim() || $('sname').value), H = [[5, 8, '🐓', '早起的鳥'], [8, 12, '☀️', '上午型'], [12, 13, '🍱', '午休戰士'], [13, 17, '🎒', '下午型'], [17, 19, '🌇', '放學就開工'], [19, 22, '🌙', '晚上最專心']].find(h => m.hr >= h[0] && m.hr < h[1]) || [0, 0, '🦉', '夜貓子（要早點睡！）'], P = [], add = (a, b, h, sc) => P.push({a, b, h, sc});   // sc＝背景用哪一張場景
   const words = Math.round(m.n * 7.6 / 1000) * 1000, big = (n, u) => `<div class="yrbig"><b data-to="${n}">${yrN(n)}</b> ${u}</div>`;
-  add('#1b2350', '#4a2a6e', `<div class="yry">${y}</div><div class="yrh">${yrHero(210)}</div><h2>${nm}，<br>這是你和英文的一年</h2><p>從 ${yrD(m.from)} 開始，你來了 <b>${m.d}</b> 天。</p>${m.demo ? '<small>（老師預覽用的範例資料）</small>' : ''}`);
-  add('#0f4c4a', '#1f8a70', `<p>你一共寫了</p>${big(m.n, '題')}<p>答對 <b>${yrN(m.r)}</b> 題，交了 <b>${m.t}</b> 份考卷。</p>${words >= 2000 ? `<p class="yrs">加起來大約讀了 ${yrN(words)} 個英文字。</p>` : ''}`);
-  add('#7a2e1d', '#d9772b', `<div class="yri">${H[2]}</div><h2>${H[3]}</h2><p>你最常在 <b>${m.hr} 點</b>練習。</p><p>最拚的一天是 <b>${yrD(m.best[0])}</b>，</p>${big(m.best[1], '題')}`);
-  if (m.run >= 3 || m.pf) add('#6b1530', '#d8402f', `<div class="yri">🔥</div>${m.run >= 3 ? `<p>最長連續</p>${big(m.run, '天')}<p>每天都有交卷。</p>` : ''}${m.pf ? `<p>還有 <b>${m.pf}</b> 份考卷，一題都沒錯。</p>` : ''}`);
-  add('#1d3b7a', '#3b7fc4', `<p>你碰過</p>${big(m.w, '個單字')}${m.hard.length ? `<p>最難纏的幾個，後來都被你打敗了：</p><div class="yrw">${m.hard.map(w => `<div><b lang="en">${esc(w[0])}</b><span>錯 ${w[1]} 次 → ✅</span></div>`).join('')}</div>` : m.met ? `<p>最常遇到的是 <b lang="en">${esc(m.met[0])}</b>，一共 ${m.met[1]} 次。</p>` : ''}`);
-  if (m.bw || m.tw || m.team) add('#2c1a4d', '#7a3fb0', `<div class="yri">⚔️</div>${m.bw ? `<p>你打倒過</p>${big(m.bw, '種 BOSS')}${m.bb ? `<p>贏最多次的是「${esc(m.bb)}」。</p>` : ''}` : ''}${m.tw ? `<p>試煉之塔爬到第 <b>${m.tw}</b> 層。</p>` : ''}${m.team ? `<p>和隊友一起贏了 <b>${m.team}</b> 次三人團。</p>` : ''}`);
-  if (m.gs || m.gr) add('#7d2450', '#e0709f', `<div class="yri">🎁</div>${m.gs ? `<p>你送出 <b>${m.gs}</b> 份禮物</p>` : ''}${m.gr ? `<p>收到 <b>${m.gr}</b> 份禮物</p>${m.gf ? `<p>最常送你的是 <b>${esc(m.gf)}</b>。</p>` : ''}` : ''}<p class="yrs">一起練習的人，比較走得遠。</p>`);
-  if (m.pct) add('#5c4210', '#d59a2a', `<div class="yri">🏅</div><p>你寫的題數，</p><p>在三個班裡是</p>${`<div class="yrbig">前 <b data-to="${m.pct}">${m.pct}</b> %</div>`}<p>這是你自己一題一題寫出來的。</p>`);
+  add('#1b2350', '#4a2a6e', `<div class="yry">${y}</div><div class="yrh">${yrHero(210)}</div><h2>${nm}，<br>這是你和英文的一年</h2><p>從 ${yrD(m.from)} 開始，你來了 <b>${m.d}</b> 天。</p>${m.demo ? '<small>（老師預覽用的範例資料）</small>' : ''}`, 'newyear');
+  add('#0f4c4a', '#1f8a70', `<p>你一共寫了</p>${big(m.n, '題')}<p>答對 <b>${yrN(m.r)}</b> 題，交了 <b>${m.t}</b> 份考卷。</p>${words >= 2000 ? `<p class="yrs">加起來大約讀了 ${yrN(words)} 個英文字。</p>` : ''}`, 'forest');
+  add('#7a2e1d', '#d9772b', `<div class="yri">${H[2]}</div><h2>${H[3]}</h2><p>你最常在 <b>${m.hr} 點</b>練習。</p><p>最拚的一天是 <b>${yrD(m.best[0])}</b>，</p>${big(m.best[1], '題')}`, m.hr >= 5 && m.hr < 16 ? 'meadow' : m.hr >= 16 && m.hr < 19 ? 'dusk' : 'galaxy');
+  if (m.run >= 3 || m.pf) add('#6b1530', '#d8402f', `<div class="yri">🔥</div>${m.run >= 3 ? `<p>最長連續</p>${big(m.run, '天')}<p>每天都有交卷。</p>` : ''}${m.pf ? `<p>還有 <b>${m.pf}</b> 份考卷，一題都沒錯。</p>` : ''}`, 'volcano');
+  add('#1d3b7a', '#3b7fc4', `<p>你碰過</p>${big(m.w, '個單字')}${m.hard.length ? `<p>最難纏的幾個，後來都被你打敗了：</p><div class="yrw">${m.hard.map(w => `<div><b lang="en">${esc(w[0])}</b><span>錯 ${w[1]} 次 → ✅</span></div>`).join('')}</div>` : m.met ? `<p>最常遇到的是 <b lang="en">${esc(m.met[0])}</b>，一共 ${m.met[1]} 次。</p>` : ''}`, 'sea');
+  if (m.bw || m.tw || m.team) add('#2c1a4d', '#7a3fb0', `<div class="yri yrbs">${['mimic', 'slime', 'mindfox'].map((x, i) => AV.boss(x, i === 1 ? 108 : 82, {m: 0, label: ''})).join('')}</div>${m.bw ? `<p>你打倒過</p>${big(m.bw, '種 BOSS')}${m.bb ? `<p>贏最多次的是「${esc(m.bb)}」。</p>` : ''}` : ''}${m.tw ? `<p>試煉之塔爬到第 <b>${m.tw}</b> 層。</p>` : ''}${m.team ? `<p>和隊友一起贏了 <b>${m.team}</b> 次三人團。</p>` : ''}`, 'shadow');
+  if (m.gs || m.gr) add('#7d2450', '#e0709f', `<div class="yri">🎁</div>${m.gs ? `<p>你送出 <b>${m.gs}</b> 份禮物</p>` : ''}${m.gr ? `<p>收到 <b>${m.gr}</b> 份禮物</p>${m.gf ? `<p>最常送你的是 <b>${esc(m.gf)}</b>。</p>` : ''}` : ''}<p class="yrs">一起練習的人，比較走得遠。</p>`, 'sakura');
+  if (m.pct) add('#5c4210', '#d59a2a', `<div class="yri">🏅</div><p>你寫的題數，</p><p>在三個班裡是</p>${`<div class="yrbig">前 <b data-to="${m.pct}">${m.pct}</b> %</div>`}<p>這是你自己一題一題寫出來的。</p>`, 'castle');
   add('#10162f', '#1b2350', '@poster'); return P;
 }
 function yrPoster(){   // 一張可以存的海報：自己畫成 SVG，再轉成 PNG
@@ -4588,8 +4606,9 @@ function yrPng(){   // 回傳 PNG 的網址；轉不成就用 SVG
 }
 function yrDraw(){
   const {i, L} = YR, p = L[i], el = $('yrBody'), poster = p.h === '@poster';
-  el.innerHTML = `<div class="yrbar" aria-hidden="true">${L.map((_, k) => `<i class="${k <= i ? 'on' : ''}"></i>`).join('')}</div><button type="button" class="yrx" id="yrX" aria-label="關閉">✕</button>
-    <div class="yrp" style="--a:${p.a};--b:${p.b}" tabindex="-1">${poster ? '<div class="yrimg" id="yrImg">海報畫好就會出現…</div>' : p.h}</div>
+  el.style.setProperty('--a', p.a); el.style.setProperty('--b', p.b);
+  el.innerHTML = `<div class="yrbar" aria-hidden="true">${L.map((_, k) => `<i class="${k <= i ? 'on' : ''}"></i>`).join('')}</div><button type="button" class="yrx" id="yrX" aria-label="關閉">✕</button>${p.sc ? `<div class="yrbg" aria-hidden="true">${AV.scene(p.sc)}</div>` : ''}
+    <div class="yrp" tabindex="-1">${poster ? '<div class="yrimg" id="yrImg">海報畫好就會出現…</div>' : p.h}</div>
     <div class="yrnav"><button type="button" id="yrBack" ${i ? '' : 'disabled'}>← 上一頁</button>${poster ? '<a class="yrsave" id="yrSave" download="我的英文年度回顧.png">存成圖片</a>' : `<button type="button" id="yrNext" class="go">下一頁 →</button>`}</div>`;
   $('yrX').onclick = yrClose; $('yrBack').onclick = () => { YR.i--; yrDraw(); }; if ($('yrNext')) { $('yrNext').onclick = () => { YR.i++; yrDraw(); }; $('yrNext').focus({preventScroll: true}); }
   el.querySelectorAll('[data-to]').forEach(b => { const to = +b.dataset.to; if (RM() || to < 10) return; const t0 = performance.now(), st = now => { const k = Math.min(1, (now - t0) / 900); b.textContent = yrN(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1 && b.isConnected) requestAnimationFrame(st); }; requestAnimationFrame(st); });
@@ -4796,7 +4815,7 @@ let ARN = null;   // {seat, step 'list'|'pick'|'name', ws 這批字, pk 挑好�
 const arA = () => (TOG() || {}).arena;
 function openArena(){ if (!arA()) return; ARN = {seat: $('seat').value, step: 'list', pk: [], t: ''}; $('arenaModal').classList.remove('hidden'); arDraw(); $('arnBody').scrollTop = 0; arLoad(); }
 $('arnClose').onclick = () => { $('arenaModal').classList.add('hidden'); ARN = null; drawTog(); };
-async function arLoad(){ const c = ARN; if (!PIN_OK) return; const j = await postJ({type: 'arena', act: 'info'}); if (ARN !== c || !TOG()) return; if (j.ok) { TOG().arena = j.arena; if (c.step === 'list') arDraw(); } }
+async function arLoad(){ const c = ARN; if (!PIN_OK) return; const j = await postJ({type: 'arena', act: 'info'}); if (ARN !== c || !TOG()) return; if (j.ok) { TOG().arena = j.arena; if (c.step === 'list') arDraw(); } else if (c.step === 'list') arSay('⚠️ ' + esc(j.error || '連不上') + '，下面是剛才的樣子'); }
 const arSay = t => { const m = $('arnMsg'); if (m) m.innerHTML = t; };
 function arCard(a){
   const R = arA().rule, wall = a.ch >= R.wall[0] && arRate(a) <= R.wall[1], did = a.my.win >= 0, hrs = a.left <= 1 ? '今天最後一天' : `還有 ${a.left} 天`;
