@@ -69,6 +69,7 @@ function doPost(e) {
     if (body.type === 'case') return out_(case_(seat, body));       // 本週案件：貼線索、指認
     if (body.type === 'year') return out_(year_(seat, body));             // 年度回顧
     if (body.type === 'isle') return out_(isle_(seat, body));       // 我的小島、隱藏地圖
+    if (body.type === 'story') return out_(story_(seat, body));     // 故事「消失的字」：存進度、領章節獎勵
     if (body.type === 'chain') return out_(chain_(seat, body));     // 單字接龍
     if (body.type === 'arena') return out_(arena_(seat, body));     // 擂台
     if (body.type === 'tower') return out_(tower_(seat, body));     // 試煉之塔
@@ -410,6 +411,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     box: 1,   // 回憶盒：網頁看到這個才去拿、才顯示
     kase: (function () { try { return caseFor_(s, fresh); } catch (e) { return null; } })(),   // 本週案件
     isle: (function () { try { return lampFor_(s, fresh); } catch (e) { return null; } })(),   // 燈塔、隱藏地圖、我的小島
+    story: (function () { try { return storyFor_(s); } catch (e) { return null; } })(),   // 故事「消失的字」
     seen: (function () { try { return sawFor_(s); } catch (e) { return undefined; } })(),   // 看過的通知：沒有這一格＝舊伺服器，null＝還沒記過
     tower: towerFor_(s, D.tower),   // 試煉之塔
     boss: bossToday_(),   // 今日懸賞；網頁看到這個才顯示首頁的 BOSS 卡片
@@ -1121,6 +1123,9 @@ const BADGE_DEFS = [
   { id: 'myth1', icon: '🌠', name: '踏進星界', desc: '打倒隕星巨龍或時空之王' },
   { id: 'hard6', icon: '🪐', name: '六星連珠', desc: '深海歌姬、疾風劍聖、日月雙子、獅身人面獸、隕星巨龍、時空之王全部打倒' },
   { id: 'hard3s', icon: '💫', name: '無瑕', desc: '用三顆星打倒上面那六隻的其中一隻' },
+  { id: 'story1', icon: '📖', name: '翻開故事', desc: '走完故事《消失的字》第一章' },
+  { id: 'story5', icon: '🖋️', name: '把字找回來', desc: '走完故事《消失的字》全部五章' },
+  { id: 'story6', icon: '🎭', name: '故事裡的對手', desc: '剪刀蟹、眨眼貓頭鷹、亂序指揮家、鏡子魔女、墨漬糊糊、無字王全部打倒' },
   { id: 'mod1', icon: '💔', name: '自己加難度', desc: '拿到第一枚挑戰獎章（打倒過的 BOSS，加條件再打贏一次）' },
   { id: 'mod15', icon: '⛓️', name: '條件獵人', desc: '拿到 15 枚挑戰獎章' },
   { id: 'mod40', icon: '🌋', name: '沒有什麼難得倒', desc: '拿到 40 枚挑戰獎章' },
@@ -1184,7 +1189,7 @@ const BADGE_SERIES = [
   ['題型大師', '🧩', [['word300', 'word1000'], ['verb200', 'verb600'], ['prep200', 'prep600'], ['cloze85', 'cloze200', 'cloze500'], ['sense100', 'sense300'], ['phrase100', 'phrase300'], ['cap80', 'cap200'], ['allkind']]],
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
   ['探索', '🗺️', [['cover50', 'cover100', 'cover183'], ['land500', 'land2000', 'land5000'], ['mem20', 'mem200']]],
-  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
+  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5'], ['story6'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
   ['角色', '🦸', [['hex30', 'hex50'], ['peak75'], ['pledge1', 'pledge5'], ['turn1', 'turn5']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
@@ -1276,7 +1281,7 @@ function improveEver_(rows, today) {
 
 // 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
 function newPlay_() {
-  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0 }; };
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0 }; };
   const safe = function (f) { try { f(); } catch (e) {} };
   safe(function () {
     const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
@@ -1284,6 +1289,7 @@ function newPlay_() {
       if (!r.seat) return;
       const x = T(r.seat), g = miniId_(r);
       if (r.md) x.md += r.md.length;
+      else if (r.boss.indexOf('story:') === 0) x.st = Math.max(x.st, parseInt(r.boss.slice(6), 10) || 0);
       else if (r.boss === 'tower') { x.tw = Math.max(x.tw, r.star); if (r.star >= 10) x.twk[weekStart_(r.day)] = 1; }
       else if (g) { x.mi[g] = Math.max(x.mi[g] || 0, r.star); if (r.star) { const w = weekStart_(r.day); (x.mwk[w] = x.mwk[w] || {})[g] = 1; } }
       else if (r.win && real[r.boss]) { x.bw++; x.b[r.boss] = 1; if (r.star >= 3) x.b3[r.boss] = 1; }
@@ -1474,10 +1480,10 @@ function badges_() {
     if (gt.sent >= 10) ids.push('gift10');
     if (Object.keys(gt.from).filter(function (k) { return +k !== +seat; }).length >= 5) ids.push('friends5');
     // ---- 12/26 加的 ----
-    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0 }, cnt = function (x) { return Object.keys(x).length; };
+    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     const H6 = ['siren', 'blade', 'twins', 'sphinx', 'meteor', 'chronos'], has = function (o, L) { return L.filter(function (k) { return o[k]; }).length; };   // 寫死六隻，以後再加也不會收回
-    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
+    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
      [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.cs, [[1, 'case1'], [5, 'case5']]], [np.ct, [[15, 'clue15']]], [np.mem, [[20, 'mem20'], [200, 'mem200']]], [np.aw, [[10, 'dojo10']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
@@ -2540,7 +2546,7 @@ function buy_(seat, cat, id) {
 const BOSS_NAME = 'BOSS戰';
 const BOSS_PER_DAY = 3;   // 一天最多幾隻有獎勵
 const BOSS_PITY = 8;      // 保底：同一隻有獎勵的勝利累積 8 次都沒掉寶，第 8 次一定掉。12/29 以前是 4，掉寶率也是現在的兩倍：101 次掉了 39 件，學生說太容易拿
-const BOSS_ZONES = [{ need: 0, name: '草原' }, { need: 2, name: '古堡' }, { need: 5, name: '深淵' }, { need: 8, name: '混沌' }, { need: 11, name: '星界' }];
+const BOSS_ZONES = [{ need: 0, name: '草原' }, { need: 2, name: '古堡' }, { need: 5, name: '深淵' }, { need: 8, name: '混沌' }, { need: 11, name: '星界' }, { need: 0, name: '消失的字（故事）' }];
 // 難度：用 2026/12 的真實答對率模擬（第一次遇到的題：英翻中 79%、例句 80%、單字書 83%、動詞 81%、克漏字 72%）。
 // 答對率前 1/4／中間／後 1/4 的學生各自的勝率：
 //   史萊姆王 98／87／54　寶箱怪開滿 62／37／10　不倒翁 99／97／89　遺忘幽靈 80／55／22
@@ -2573,7 +2579,15 @@ const BOSSES = [
   { id: 'twins', name: '日月雙子', icon: '🌗', zone: 4, gen: 3, diff: '地獄', rule: 'twin', hp: 36, heads: [18, 18], life: 2, gap: 3, back: 8, sec: 18, src: 'day', u: [1, 30], dk: [['c', 's', 'word', 'phrase'], ['verb', 'cap', 'g', 'prep']], fresh: 1, sk: 2, coin: 60, drop: 18, items: ['pet:twins', 'acc:eclipse'] },
   { id: 'sphinx', name: '獅身人面獸', icon: '🦁', zone: 4, gen: 3, diff: '地獄', rule: 'gates', hp: 8, heads: [1, 1, 1, 1, 1, 1, 1, 1], need: 3, life: 2, sec: 20, src: 'day', u: [1, 30], dk: [['word'], ['phrase'], ['prep'], ['verb'], ['sense'], ['cap'], ['s'], ['c']], fresh: 1, sk: 2, coin: 60, drop: 18, items: ['pet:sphinx', 'bg:pyramid'] },
   { id: 'meteor', name: '隕星巨龍', icon: '☄️', zone: 5, gen: 3, diff: '神話', rule: 'doom', hp: 115, goal: 30, lag: 2, peak: 5, sec: 12, src: 'day', u: [1, 30], dk: [['c', 's', 'word', 'verb']], fresh: 1, sk: 1, coin: 90, drop: 20, items: ['pet:meteor', 'scene:starfall'] },
-  { id: 'chronos', name: '時空之王', icon: '⏳', zone: 5, gen: 3, diff: '神話', rule: 'trial', hp: 30, life: 1, pass: 3, sec: 20, src: 'day', u: [1, 30], dk: [['c', 's', 'g', 'word', 'phrase', 'prep', 'verb', 'sense', 'cap']], fresh: 1, sk: 1, coin: 100, drop: 20, items: ['pet:chronos', 'hold:hourglass'] }
+  { id: 'chronos', name: '時空之王', icon: '⏳', zone: 5, gen: 3, diff: '神話', rule: 'trial', hp: 30, life: 1, pass: 3, sec: 20, src: 'day', u: [1, 30], dk: [['c', 's', 'g', 'word', 'phrase', 'prep', 'verb', 'sense', 'cap']], fresh: 1, sk: 1, coin: 100, drop: 20, items: ['pet:chronos', 'hold:hourglass'] },
+  // 2026-12-30 故事「消失的字」裡的六隻（第 6 區）。ch：在第幾章遇到。難度放在中間：劇情要走得下去，所以中段的學生六成以上打得贏。難度用 node tools/boss_sim.js 看
+  { id: 'snip', name: '剪刀蟹', icon: '🦀', zone: 6, gen: 4, ch: 1, diff: '簡單', rule: 'snip', hp: 20, life: 3, sec: 30, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 15, drop: 12, items: ['pet:snip'] },
+  { id: 'blink', name: '眨眼貓頭鷹', icon: '🦉', zone: 6, gen: 4, ch: 2, diff: '普通', rule: 'flash', hp: 18, life: 4, read: 0.7, sec: 15, src: 'jt', u: [1, 30], j: ['s'], coin: 18, drop: 12, items: ['pet:blink'] },
+  { id: 'muddle', name: '亂序指揮家', icon: '🎼', zone: 6, gen: 4, ch: 3, diff: '普通', rule: 'order', hp: 18, life: 4, slips: 3, sec: 60, src: 'jt', u: [1, 30], j: ['s'], coin: 20, drop: 12, items: ['pet:muddle'] },
+  { id: 'mirra', name: '鏡子魔女', icon: '🪞', zone: 6, gen: 4, ch: 4, diff: '普通', rule: 'mirror', hp: 20, life: 4, sec: 25, src: 'jt', u: [1, 30], j: ['e', 's'], coin: 22, drop: 12, items: ['pet:mirra'] },
+  { id: 'smudge', name: '墨漬糊糊', icon: '🫧', zone: 6, gen: 4, ch: 5, diff: '普通', rule: 'smear', hp: 18, life: 5, cap: 4, every: 3, sec: 20, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 22, drop: 12, items: ['pet:smudge'] },
+  { id: 'blank', name: '無字王', icon: '👑', zone: 6, gen: 4, ch: 5, diff: '困難', rule: 'shift', hp: 28, life: 5, src: 'jt', u: [1, 30], j: ['e', 's'],
+    ph: [{ rule: 'smear', hp: 7, cap: 4, every: 3, sec: 20, j: ['e', 'c'] }, { rule: 'flash', hp: 6, read: 0.7, sec: 15, j: ['s'] }, { rule: 'order', hp: 6, slips: 3, sec: 60, j: ['s'] }, { rule: 'mirror', hp: 9, sec: 25, j: ['e', 's'] }], coin: 45, drop: 15, items: ['pet:blank'] }
 ];
 // BOSS-RULES-START
 // 每隻 BOSS 的規則。docs/index.html 和 apps-script/Code.gs 各有一份，一個字都不能不同（check_bank.py 會比對）：
@@ -2619,7 +2633,7 @@ function bossStep(B, S, h) {
     if (S.hp > 0 && S.t <= 0) { S.t = 0; S.over = 'lose'; }
   } else if (r === 'shift') {     // 變身：每個階段有自己的規則，心共用
     const P = B.ph[S.k], Q = S.sub;
-    Q.life = S.life; bossStep(P, Q, h); Object.assign(ev, Q.ev); S.life = Q.life; S.hp = Math.max(0, S.hp - (ev.dmg || 0));
+    const q0 = Q.hp; Q.life = S.life; bossStep(P, Q, h); Object.assign(ev, Q.ev); S.life = Q.life; S.hp = Math.max(0, S.hp - Math.max(0, q0 - Q.hp));   // 一下打 2、3 滴的規則，這一段只剩 1 滴的時候，多的不算到下一段
     if (Q.over === 'lose') S.over = 'lose';
     else if (Q.over === 'win' && S.k < B.ph.length - 1) { S.k++; S.sub = bossNew(Object.assign({ life: S.life }, B.ph[S.k])); ev.shift = 1; }
   } else if (r === 'raid') {      // 三人團的一次出戰：打滿 n 題就換人。x＝1 是隊友留下的破綻
@@ -2671,6 +2685,17 @@ function bossStep(B, S, h) {
     if (S.hp > 0 && S.part >= B.goal) { S.part = B.goal; S.over = 'lose'; }
   } else if (r === 'trial') {     // 時空之王：只有一顆心。x＝1 是時光倒流，跳過這一題，不算答錯，一共 pass 次
     if (h.ok) hit(1); else if (h.x === 1 && S.part < B.pass) { S.part++; S.wrong--; ev.skip = 1; } else hurt();
+  } else if (r === 'smear') {     // 墨漬：part＝有幾格墨漬蓋在字上。乾淨的時候答對打 2 滴，有墨漬只有 1 滴，但是擦掉一格；答錯多 2 格、少 1 顆心。每 every 題牠自己再噴一口，最多 cap 格
+    if (h.ok) { hit(S.part ? 1 : 2); if (S.part) S.part--; } else { S.part = Math.min(B.cap, S.part + 2); hurt(); }
+    if (S.n % B.every === 0 && S.part < B.cap) { S.part++; ev.ink = 1; }
+  } else if (r === 'snip') {      // 刪去法：x＝剪掉幾個錯的選項才收手。剪 1 個打 1 滴、2 個打 2 滴，3 個全剪掉打 4 滴；剪到正確答案，這一題全部白剪，還少 1 顆心
+    if (h.ok) hit(h.x >= 3 ? 4 : h.x === 2 ? 2 : 1); else hurt();
+  } else if (r === 'flash') {     // 題目只亮幾秒：記在腦子裡答對打 2 滴，再看一眼（x＝1）只有 1 滴
+    if (h.ok) hit(h.x ? 1 : 2); else hurt();
+  } else if (r === 'order') {     // 把句子排回去：一次排對打 3 滴，中間點錯過（x＝1）只有 1 滴
+    if (h.ok) hit(h.x ? 1 : 3); else hurt();
+  } else if (r === 'mirror') {    // 真假：鏡子裡是真的，看得出來打 1 滴；是假的，看出來又說得出正確的（x＝1）打 3 滴
+    if (h.ok) hit(h.x ? 3 : 1); else hurt();
   } else if (r === 'tower') {     // 試煉之塔：每層 per 題，lv＝過了幾層。每層第一題的 x 是剛選的祝福：1 補心、2 護盾（這兩個每 3 層才選得到，m.big）、5 捷徑（只要 2 題）、6 挑戰（全對多爬一層）、8 羽毛（守門層答錯只少 1 顆心，用一次）、10 繃帶（接下來兩層，每層全對就補一顆心），其他只影響網頁
     const sky = S.lv >= B.top, gate = sky || (S.lv + 1) % (B.gate || 5) === 0, big = !sky && (S.m.big || (B.more && S.n === 1));   // 守門層，錯一題少 2 顆心；塔頂以上（雲外）每一層都是，而且補不了心。big＝補心、護盾選得到：每 3 層一次，還有出發前那一次
     if (!S.part) {
@@ -2694,8 +2719,8 @@ function bossMods(B) {
   const any = function (s) { return s.split(' ').indexOf(B.rule) >= 0; };
   return MODS.map(function (m) { return m[0]; }).filter(function (k) {
     return k === 'one' ? B.life > 1 && !any('bet')
-      : k === 'fast' ? any('combo greed bounce mine ear swarm mist bet heads guard race clock spell dictate twin gates trial')
-      : k === 'tank' ? any('combo bounce armor ear page swarm mist bet heads guard race bomb clock spell dictate haste twin trial')
+      : k === 'fast' ? any('combo greed bounce mine ear swarm mist bet heads guard race clock spell dictate twin gates trial smear snip order mirror')
+      : k === 'tank' ? any('combo bounce armor ear page swarm mist bet heads guard race bomb clock spell dictate haste twin trial smear snip flash order mirror')
       : k === 'dark' ? any('combo greed bounce mine armor swarm heads guard twin gates doom trial')
       : !any('page');
   });
@@ -2818,21 +2843,21 @@ function bossState_(seat, rows) {
 function bossUnlocked_(seat, B, S, stars) {
   return S.won >= BOSS_ZONES[B.zone - 1].need || !!S.beat[B.id] || (B.old && !!S.beat[B.old]) || stars.indexOf(B.id) >= 0 || seat === TEST_SEAT || isStaff_(seat);
 }
-function modCoin_(B) { return 5 + 5 * B.zone; }   // 一枚挑戰獎章多少代幣：每個條件一輩子一次，不佔一天 3 隻的名額
+function modCoin_(B) { return 5 + 5 * (B.zone > 5 ? 2 : B.zone); }   // 一枚挑戰獎章多少代幣：每個條件一輩子一次，不佔一天 3 隻的名額
 const BOSS_OLD = { ok: false, error: 'BOSS 戰改版了，請重新整理網頁再打！' };   // 還開著舊網頁的人：舊網頁不懂新規則，打了會算錯
 function bossInfo_(seat, b) {
   if (!b || b.v !== 2) return BOSS_OLD;
   const rows = bossRows_(), S = bossState_(seat, rows), today = fmt_(new Date(), 'yyyy-MM-dd'), stars = bossStars_(today);
   const top = {};   // 每隻被打倒幾次（全校）
   rows.forEach(function (r) { if (r.win) top[r.boss] = (top[r.boss] || 0) + 1; });
-  return { ok: true, v: 2, day: today, star: stars, perDay: BOSS_PER_DAY, left: S.left, pityN: BOSS_PITY, zones: b.g >= 3 ? BOSS_ZONES : BOSS_ZONES.slice(0, 4), won: S.won,
+  return { ok: true, v: 2, day: today, star: stars, perDay: BOSS_PER_DAY, left: S.left, pityN: BOSS_PITY, zones: BOSS_ZONES.slice(0, b.g >= 4 ? 6 : b.g >= 3 ? 5 : 4), won: S.won,
     bosses: BOSSES.filter(function (x) { return !x.gen || b.g >= x.gen; }).map(function (x) {   // 還開著舊網頁的人看不到新的：舊網頁沒有牠的規則
       return Object.assign({}, x, { items: x.items.map(function (k) { return { key: k, got: S.drops.indexOf(k) >= 0 }; }),
         beat: S.beat[x.id] || 0, best: S.star[x.id] || 0, spent: !!S.spent[x.id], md: S.md[x.id] || [], mc: modCoin_(x), kills: top[x.id] || 0, unlocked: bossUnlocked_(seat, x, S, stars), pity: BOSS_PITY - (S.dry[x.id] || 0) });
     }) };
 }
 // 首頁的「今日懸賞」卡片用，不用另外讀試算表
-function bossToday_() { return { v: 2, gen: 3, star: bossStars_(fmt_(new Date(), 'yyyy-MM-dd')).map(bossOf_), raid: RAIDS.map(function (b) { return { id: b.id, name: b.name }; }) }; }
+function bossToday_() { return { v: 2, gen: 4, star: bossStars_(fmt_(new Date(), 'yyyy-MM-dd')).map(bossOf_), raid: RAIDS.map(function (b) { return { id: b.id, name: b.name }; }) }; }
 // 遺忘幽靈的字：最後一次作答是錯的，最近錯的排前面
 function bossMine_(seat) { return { ok: true, words: badFor_(seat).slice(-80).reverse() }; }
 // 題目有沒有在這隻的範圍裡
@@ -2894,9 +2919,9 @@ function bossFight_(seat, b) {
     // 全校動態：掉寶、第一次打倒第三區以後的 BOSS、第三區以後第一次三星
     try {
       if (drop) newsAdd_(seat, 'drop', drop + '@' + Date.now(), '打倒' + B.icon + B.name + '，掉落稀有' + (drop.indexOf('pet:') === 0 ? '寵物' : '寶物') + '「' + (avItemName_(drop) || drop) + '」！', drop);
-      else if (first && B.zone >= 3) newsAdd_(seat, 'boss', B.id, '第一次打倒' + B.icon + B.name + '！', '');
+      else if (first && B.zone >= 3 && (B.zone < 6 || B.id === 'blank')) newsAdd_(seat, 'boss', B.id, '第一次打倒' + B.icon + B.name + '！', '');
       else if (md.length && had.length + md.length >= can.length) newsAdd_(seat, 'boss', B.id + '*md', '拿到' + B.icon + B.name + '的全部挑戰獎章！', '');
-      else if (star === 3 && B.zone >= 3 && (st.star[B.id] || 0) < 3) newsAdd_(seat, 'boss', B.id + '*3', '一題都沒錯，三星打倒' + B.icon + B.name + '！', '');
+      else if (star === 3 && B.zone >= 3 && B.zone < 6 && (st.star[B.id] || 0) < 3) newsAdd_(seat, 'boss', B.id + '*3', '一題都沒錯，三星打倒' + B.icon + B.name + '！', '');
     } catch (e) {}
     bump_();
     const spent = coin || B.rule === 'greed' ? 1 : 0;
@@ -3481,6 +3506,55 @@ function saw_(seat, b) {
       CacheService.getScriptCache().put('saw|' + seat, t, 21600);
     }
     return { ok: true, seen: w };
+  } finally { lock.releaseLock(); }
+}
+
+// ===================== 故事「消失的字」（12/30） =====================
+// 老師要的：「把學生的闖關地圖跟 BOSS 增加，可否讓學生到不同點，會像 RPG 一樣有劇情」。
+// 五章，每章一張地圖。對話、任務、地圖都在網頁（docs/story.js），任務裡的練習走原本的「未踏地探險」，所以成績、雙倍代幣都不用另外算。
+// 伺服器只做兩件事：記住走到哪裡（學校電腦會還原，不能只放瀏覽器）、每章第一次走完給一次獎勵。
+//   · 走到哪裡由網頁說了算，跟每日一關一樣，所以**不可以拿來排名**；不要列誰走到第幾章
+//   · 獎勵寫在「BOSS戰」分頁（BOSS 欄是 story:第幾章），代幣和寶物都走原本的路，也不佔一天 3 隻的名額
+const STORY_NAME = '故事', STORY_CH = [
+  { n: '港口鎮', coin: 30, item: 'acc:captainhat' }, { n: '螢火森林', coin: 30, item: 'hold:fireflylamp' }, { n: '齒輪城', coin: 40, item: 'hold:baton' },
+  { n: '鏡湖', coin: 40, item: 'scene:mirrorlake' }, { n: '空白城堡', coin: 80, item: 'hold:lastpage' }];
+function storyRow_(seat) {
+  const sh = ss_().getSheetByName(STORY_NAME), n = sh ? sh.getLastRow() - 1 : 0; if (n < 1) return { row: 0, c: 0, d: '', p: '' };
+  const V = sh.getRange(2, 1, n, 5).getValues();
+  for (let i = 0; i < n; i++) if (parseInt(V[i][0], 10) === seat) return { row: i + 2, c: parseInt(V[i][2], 10) || 0, d: String(V[i][3]).replace(/^'/, ''), p: String(V[i][4]).replace(/^'/, '') };
+  return { row: 0, c: 0, d: '', p: '' };
+}
+// c 走完幾章、d 最後一章是哪一天走完的（下一章隔天才開）、p 這一章走到哪裡（網頁自己的 JSON）
+function storyFor_(seat) {
+  const k = 'story|' + seat, ca = CacheService.getScriptCache(), hit = ca.get(k); let o;
+  if (hit) o = JSON.parse(hit); else { const R = storyRow_(seat); o = { c: R.c, d: R.d, p: R.p }; try { ca.put(k, JSON.stringify(o), 21600); } catch (e) {} }
+  o.ch = STORY_CH; return o;
+}
+function story_(seat, b) {
+  const p = String(b.p || '').slice(0, 600), done = b.act === 'done' ? parseInt(b.ch, 10) : 0, today = fmt_(new Date(), 'yyyy-MM-dd');
+  if (p && !/^\{[\w\s"':,.{}\[\]-]*\}$/.test(p)) return { ok: false, error: '進度的格式不對' };
+  if (b.act === 'done' && !(done >= 1 && done <= STORY_CH.length)) return { ok: false, error: '沒有這一章' };
+  if (seat === TEST_SEAT) return { ok: true, test: 1, coin: done ? STORY_CH[done - 1].coin : 0, item: done ? STORY_CH[done - 1].item : '' };
+  const lock = LockService.getScriptLock(); lock.waitLock(20000);
+  try {
+    const R = storyRow_(seat), c = Math.max(R.c, done); let coin = 0, item = '';
+    if (done > R.c + 1) return { ok: false, error: '前面還有一章沒走完' };
+    if (done && done > R.c) {
+      const had = bossRows_().filter(function (r) { return r.seat === seat; }), S = STORY_CH[done - 1];
+      if (!had.some(function (r) { return r.boss === 'story:' + done; })) {
+        coin = S.coin; item = had.some(function (r) { return r.drop === S.item; }) ? '' : S.item;
+        bossSheet_().appendRow([new Date(), seat, 'story:' + done, 'win', '', '', '', item, coin, '', '故事・第 ' + done + ' 章 ' + S.n]);
+        if (done === STORY_CH.length) try { newsAdd_(seat, 'boss', 'story*end', '走完了故事《消失的字》，把世界上的字全部找回來了！📖', ''); } catch (e) {}
+        bump_();
+      }
+    }
+    if (done || p !== R.p) {
+      let sh = ss_().getSheetByName(STORY_NAME); if (!sh) { sh = ss_().insertSheet(STORY_NAME); sh.getRange(1, 1, 1, 5).setValues([['座號', '更新時間', '走完幾章', '最後一章哪天走完', '這一章的進度（系統用，不要改）']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+      const row = [[seat, "'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), c, "'" + (done > R.c ? today : R.d), "'" + (done ? '' : p)]];
+      if (R.row) sh.getRange(R.row, 1, 1, 5).setValues(row); else append_(sh, row);
+      CacheService.getScriptCache().remove('story|' + seat);
+    }
+    return { ok: true, coin: coin, item: item, story: storyFor_(seat) };
   } finally { lock.releaseLock(); }
 }
 

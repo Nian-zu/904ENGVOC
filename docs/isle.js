@@ -273,5 +273,5 @@ window.ISLE = (function () {
     n.innerHTML = `買「${esc(it.name)} <span lang="en">${esc(it.en)}</span>」：` + [1, 5].filter(k => k === 1 || many).map(k => `<button type="button" data-n="${k}" ${ME.coin >= it.s * k ? '' : 'disabled'} style="border:2px solid #2f8f5a;border-radius:10px;background:#fff;min-height:40px;padding:3px 12px;font-weight:800;margin-left:6px">${k} 個 ${it.s * k} 🪙</button>`).join(''); say(it.en);
     n.querySelectorAll('[data-n]').forEach(b => b.onclick = async () => { n.querySelectorAll('button').forEach(q => q.disabled = true); const x = I, j = await postJ({type: 'isle', act: 'buy', id, n: +b.dataset.n}); if (j.coin != null && ME) { ME.coin = j.coin; drawMe(); } if (!g() || I !== x || !ED) return; if (!j.ok) { edit('⚠️ ' + esc(j.error || '沒有買成功，再試一次。')); return; } I.own = j.own; ED.sel = id; SND.ok(0); edit('買好了，點島上的位置放下去。'); });
   }
-  return {A, MAPS, GR, pier, visit, hidden, friends, terr, fieldOf, pic, POLY, LAND, AT, get I(){ return I; }, get ED(){ return ED; }, set I(v){ I = v; }};
+  return {A, H: {star, blob, terr, fieldOf, thing, trees, panel}, css, MAPS, GR, pier, visit, hidden, friends, terr, fieldOf, pic, POLY, LAND, AT, get I(){ return I; }, get ED(){ return ED; }, set I(v){ I = v; }};
 })();

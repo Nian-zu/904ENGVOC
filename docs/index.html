@@ -934,6 +934,17 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .feedback .lnvs .yes b,:root:not([data-theme="light"]) .feedback .lna{color:#7fe0a4}:root:not([data-theme="light"]) .feedback .lnvs .no b,:root:not([data-theme="light"]) .feedback .lnuse .lna{color:#ff9d92}:root:not([data-theme="light"]) mark.clue{background:linear-gradient(transparent 80%,#ffd75e 80%)}:root:not([data-theme="light"]) #rLearn .lnvs .yes b,:root:not([data-theme="light"]) #rLearn .lnse .lna{color:#1c7a47}:root:not([data-theme="light"]) #rLearn .lnvs .no b,:root:not([data-theme="light"]) #rLearn .lnuse .lna{color:#b5352a}}
 @media (max-width:420px){.lnvs{gap:5px}.lnvs>div{padding:7px 9px}.lnvs b{font-size:1.05rem}.lnq{font-size:1.18rem}.lnck{padding:13px 12px}}
 @media (prefers-reduced-motion:no-preference){.lnck{animation:lnflip .42s cubic-bezier(.2,.9,.3,1.1)}@keyframes lnflip{from{transform:perspective(900px) rotateX(-68deg);opacity:0;transform-origin:50% 0}}.lnm .y{animation:okpop .45s cubic-bezier(.34,1.56,.64,1)}.lnr .lnb.big{animation:lnglow 2.4s ease-in-out infinite}@keyframes lnglow{50%{box-shadow:0 0 0 9px rgba(255,212,77,.16)}}}
+/* 故事卡片 */
+#stCard{margin:0 0 14px}.stcd{position:relative;display:block;width:100%;height:172px;border:0;border-radius:18px;overflow:hidden;padding:0;cursor:pointer;font:inherit;color:#fff;text-align:left;background:#16263f;box-shadow:var(--shadow,0 2px 10px rgba(0,0,0,.12))}.stcd>svg{position:absolute;inset:0;width:100%;height:100%}.stcd::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 34%,rgba(8,14,30,.86) 78%)}.stcd .hr{position:absolute;left:14px;bottom:44px;z-index:1}.stcd .bs{position:absolute;right:16px;bottom:52px;z-index:1}.stcd .tx{position:absolute;left:0;right:0;bottom:0;padding:10px 16px 12px;z-index:2;display:grid;gap:2px}.stcd .tx b{font-size:1.16rem}.stcd .tx b i{font-style:normal;font-size:.8rem;background:#ffd23f;color:#4a3000;border-radius:99px;padding:1px 9px;margin-left:.4em}.stcd .tx small{font-size:.96rem;opacity:.95}.stcd .pg{display:flex;gap:6px;margin-top:4px}.stcd .pg i{height:7px;flex:1;max-width:70px;border-radius:9px;background:rgba(255,255,255,.3)}.stcd .pg i.on{background:#ffd95a}.stcd .pg i.now{background:linear-gradient(90deg,#ffd95a 40%,rgba(255,255,255,.35) 40%)}.stcd:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+/* 故事裡那幾隻的特別玩法 */
+.odz{font:700 1.18rem/1.6 var(--font-zh,inherit)}.odbox{width:100%}.odline{min-height:3.1em;width:100%;border:2px dashed var(--line);border-radius:14px;padding:10px 12px;font:600 1.12rem/1.6 var(--font-en);text-align:left;background:var(--card)}.odline b{display:inline-block;background:#e3f3e6;color:#17452c;border-radius:8px;padding:0 7px;margin:2px 1px}
+.mntiles.od button{width:auto;min-width:52px;height:auto;min-height:50px;padding:6px 14px;font-size:1.12rem}
+.mrr{display:block;border:5px solid #b9d6ee;border-radius:18px;padding:14px 16px;background:linear-gradient(120deg,#eaf6ff,#fbeef7);color:#1c2b44;box-shadow:inset 0 0 0 2px #fff}.mrr b{color:#7a2f6a}.mrr .jw{color:#1c2b44}.mrr i{font-style:normal;margin:0 .5em;color:#6a7a94}.mrz{display:block;margin-top:8px;font-size:1rem;color:var(--muted)}
+.mrbox{grid-template-columns:1fr 1fr;gap:10px;width:100%;justify-items:stretch!important}.mrbox button{font:inherit;font-weight:800;font-size:1.15rem;min-height:74px;border:0;border-radius:14px;color:#fff;cursor:pointer;display:grid;place-content:center;justify-items:center;line-height:1.3}.mrbox button small{font-weight:600;font-size:.86rem}.mrbox .t{background:#2f8f5b}.mrbox .f{background:#b8405c}
+.opts.sn .opt:not(:disabled){cursor:crosshair}.opt.snipd{opacity:.5;position:relative}.opt.snipd .ow{text-decoration:line-through}.opt.snipd::after{content:"✂";position:absolute;right:14px;top:50%;translate:0 -50%;font-size:1.3rem}
+.ink{font-style:normal;position:relative;color:transparent!important}.ink::after{content:"";position:absolute;inset:.06em -.03em;border-radius:46% 54% 48% 52%/52% 46% 54% 48%;background:radial-gradient(circle at 34% 28%,#6a66a8 0 12%,#2c2a4e 34%)}.ink:nth-of-type(2n)::after{border-radius:54% 46% 40% 60%/46% 56% 44% 54%;inset:.02em -.02em .1em -.05em}.pip.ink.on::after,.pip.ink::after{display:none}.pip.ink.on{background:#4a4680}
+.lid{display:grid;justify-items:center;gap:8px;padding:14px;border-radius:16px;background:#141a3e;color:#dfe4ff}.lid button{font:inherit;font-weight:700;border:1.5px solid #8f9ad6;border-radius:99px;background:none;color:#fff;min-height:42px;padding:4px 18px;cursor:pointer}.veil.owl{background:radial-gradient(60% 90% at 30% 30%,#4a5698,transparent 70%),#1a2048}
+@media (prefers-reduced-motion:no-preference){.opt.snipd{animation:snp .3s ease-out}@keyframes snp{40%{transform:rotate(-1.5deg) translateY(3px)}}.ink::after{animation:inkin .25s ease-out}@keyframes inkin{from{transform:scale(.2)}}#quiz.lights{transition:none}}
 /* ===== 平板橫放、Chromebook、電腦（寬 900 以上）=====
    Chromebook 扣掉瀏覽器的列只剩大約 620 高，照手機那樣上下排，打 BOSS 時選項全部在畫面外面，每一題都要捲。
    所以左右排：左邊是打鬥或文章，右邊是題目、選項、詳解、下一題。只改版面，規則、計分都不碰。 */
@@ -1033,6 +1044,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   </div>
   </div>
   <div class="tp" data-tab="play">
+  <div id="stCard" class="hidden"></div>
   <div class="chcard hidden" id="chCard" aria-live="polite"></div>
   <div class="chcard mncard hidden" id="mnCard"></div>
   <div class="chcard bscardbox hidden" id="bsCard"></div>
@@ -1386,7 +1398,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=37bb774f"></script>
+<script src="avatar.js?v=648c9324"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -1820,7 +1832,7 @@ function alertMsg(t){ const h = $('chMsg'); if (h) { h.textContent = t; } }
 function show(){ if (window.WORLD) WORLD.close(); showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) { $('qWay').className = 'qway hidden'; session.veil = false; bossShow(session); } else if (session.i || session.wayOk) wayShow(session); else { const s = session; $('qWay').className = 'qway hidden'; setTimeout(() => { if (session === s && !s.bs && !s.i && !s.answered) { s.wayOk = 1; wayShow(s); } }, 0); }  setTimeout(keyTip, 0); }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
 function keyTip(){   // 有鍵盤的（Chromebook、電腦）才看得到，見 #keyTip 的樣式
   const s = session, g = s && s.bs, K = (...a) => a.map(x => `<kbd>${x}</kbd>`).join(' ');
-  $('keyTip').innerHTML = s ? `<span>${s.answered && s.lnB ? K('A', 'B', 'C') + ' 選' : s.answered && s.lnGo ? K('Enter') + ' 再試一次' : g && g.spKey ? '直接用鍵盤打字' : (s.veil || g && g.veil) ? g && g.R && g.R.rule === 'bet' ? '' : K('Enter') + ' 打開選項' : K('A', 'B', 'C', 'D') + ' 作答'}</span><i>${K('Enter')} 下一題</i>` : '';
+  $('keyTip').innerHTML = s ? `<span>${s.answered && s.lnB ? K('A', 'B', 'C') + ' 選' : s.answered && s.lnGo ? K('Enter') + ' 再試一次' : g && g.spKey ? g.R && g.R.rule === 'mirror' ? K('A') + ' 真的 ' + K('B') + ' 假的' : g.R && g.R.rule === 'order' ? '按那個字的第一個字母' : '直接用鍵盤打字' : (s.veil || g && g.veil) ? g && g.R && g.R.rule === 'bet' ? '' : K('Enter') + ' 打開選項' : K('A', 'B', 'C', 'D') + ' 作答'}</span><i>${K('Enter')} 下一題</i>` : '';
 }
 function showQ(){
   const s = session, st = s.items[s.i];
@@ -2028,7 +2040,7 @@ function repMount(host, st, pick){
 // 防程式作弊：記下每題作答秒數，以及「不是真人點的」點擊（程式用 element.click() 或假造按鍵，瀏覽器會標成 isTrusted = false）
 let KEY_TRUST = false, KEY_AT = 0; const PICKS = '.twpick>div button,.moves button,.greed button';
 function answer(oi, ev){
-  const s = session; if (s.answered || (s.veil && oi >= 0) || (s.bs && s.bs.veil && oi >= 0) || (s.bs && s.bs.sk && skRetry(s, oi))) return; s.answered = true;
+  const s = session; if (s.answered || (s.veil && oi >= 0) || (s.bs && s.bs.veil && oi >= 0) || (s.bs && s.bs.R && s.bs.R.rule === 'snip' && !s.bs.cut && oi >= 0 && snipCut(s, oi)) || (s.bs && s.bs.sk && skRetry(s, oi))) return; s.answered = true;
   (s.tm = s.tm || []).push(Math.max(0, Date.now() - (s.shownAt || Date.now())));
   if (ev) { s.ev = (s.ev || 0) + 1; if (!(ev.isTrusted || KEY_TRUST)) s.ut = (s.ut || 0) + 1; }
   KEY_TRUST = false; setTimeout(() => { tripStep(s); wayStep(s); }, 0);
@@ -2265,8 +2277,8 @@ function next(){
   if (s.surv && s.surv.lives <= 0) { s.items = s.items.slice(0, s.i + 1); finish(); return; }
   s.i++; if (s.i >= s.items.length) finish(); else show();
 }
-function finish(){ $('backBtn').textContent = session.wd ? '🏝️ 回單字島' : '回到設定';
-  const s = session; bxDone(s); tripEnd(s); wayEnd(s);
+function finish(){ $('backBtn').textContent = session.wd === 2 ? '📖 回到故事' : session.wd ? '🏝️ 回單字島' : '回到設定';
+  const s = session; stFin(s); bxDone(s); tripEnd(s); wayEnd(s);
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
   if (s.duel && s.log.length) setTimeout(() => finishDuel(s), 300);
@@ -3085,10 +3097,10 @@ async function exDraw(){
   $('exCard').classList.remove('hidden');
   $('exBtn').onclick = () => startExplore(); $('exCard').querySelectorAll('[data-sc]').forEach(x => { if (AV.scene) x.style.backgroundImage = trpBg(x.dataset.sc); }); $('exCard').querySelectorAll('[data-ex]').forEach(b => b.onclick = () => startExplore(+b.dataset.ex));
 }
-async function startExplore(at){   // at：第幾個地區；沒給就是混合
+async function startExplore(at, st){   // at：第幾個地區；沒給就是混合。st：從故事來的 {n 幾題, name}；開始了才會回傳 true
   const msg = t => { if ($('exMsg')) $('exMsg').textContent = t; }, btn = $('exBtn');
   if (!PIN_OK || !$('sname').value.trim()) { msg('請先填座號和密碼'); return; }
-  btn.disabled = true;
+  btn.disabled = true; const cnt = st ? st.n : num;
   try {
     msg('正在確認你走過哪些地方…');
     const seat = $('seat').value;
@@ -3098,13 +3110,13 @@ async function startExplore(at){   // at：第幾個地區；沒給就是混合
     if (seat !== $('seat').value || !EX.seen) return;
     const O = exOpen(), has = x => EX.seen.has(x), items = [], A = at >= 0 ? exAreas(O)[at] : null, my = A ? A.ids : null;
     // 每 20 題配一篇克漏字；做到一半的文章只出還沒做過的那幾格
-    const ps = shuffle((A ? A.cl : O.cloze).filter(c => [0, 1, 2, 3, 4].some(k => !has(c.id + k)))).slice(0, A ? A.c ? Math.max(1, Math.round(num / 5)) : 0 : num >= 15 ? Math.max(1, Math.round(num / 20)) : 0);
+    const ps = shuffle((A ? A.cl : O.cloze).filter(c => [0, 1, 2, 3, 4].some(k => !has(c.id + k)))).slice(0, A ? A.c ? Math.max(1, Math.round(cnt / 5)) : 0 : cnt >= 15 ? Math.max(1, Math.round(cnt / 20)) : 0);
     if (ps.length) {
       msg('載入克漏字…');
       try { await loadCloze([...new Set(ps.map(c => c.u))]); } catch (e) { ps.length = 0; }
     }
     const blocks = ps.map(c => [0, 1, 2, 3, 4].filter(b => !has(c.id + b)).map(b => ({u: c.u, p: c.p, b})));
-    const m = num - blocks.flat().length;
+    const m = cnt - blocks.flat().length;
     const jt = JT.idx.filter(qi => O.jt.has(qidOf(qi)) && !has(qidOf(qi)) && (!my || my.has(qidOf(qi))));
     const main = [...new Set(DATA.days.slice(0, todayIdx() + 1).flat())].filter(qi => !has(qidOf(qi)) && (!my || A.k && A.k.includes(DATA.bank[qi].k) && my.has(qidOf(qi))));
     const take = (list, n) => { if (n <= 0) return; const w = new Set(items.map(qi => DATA.bank[qi].w)), id = new Set(items.map(qidOf));
@@ -3117,7 +3129,8 @@ async function startExplore(at){   // at：第幾個地區；沒給就是混合
     session_days = new Set(DATA.labels.map((_, i) => i).slice(0, todayIdx() + 1));
     start(shuffle(blocks).flat());
     session.explore = true; session.exAt = A ? at : -1; if (A) session.scn = A.id; session.kind = 'all+jt';
-    session.rangeText = `未踏地探險｜${A ? A.n + '｜' : ''}${lab(0)}–${lab(todayIdx())}＋寂天 U1–U${JT_EXAM[1]}`;
+    session.rangeText = `未踏地探險｜${st ? '故事・' + st.name + '｜' : ''}${A ? A.n + '｜' : ''}${lab(0)}–${lab(todayIdx())}＋寂天 U1–U${JT_EXAM[1]}`;
+    return true;
   } catch (e) { msg('題庫載入失敗，請重新整理頁面再試。'); }
   finally { btn.disabled = false; }
 }
@@ -3529,7 +3542,7 @@ function doQuit(){ lnClean();
   if (session && session.surv) clearInterval(session.surv.timer);
   if (session && session.bs) { bossStop(session); if (!session.log.length) { $('quiz').classList.remove('survmode'); bossClean(); } }
   if (session.i === 0 && !session.answered) { back(); return; } session.items = session.items.slice(0, session.i + (session.answered?1:0)); finish(); }
-function back(){ const wd = session && session.wd; if (wd) session.wd = 0; tripOff(); $('rTrip').classList.add('hidden'); $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); if (wd && window.WORLD) WORLD.open(); }   // wd：從單字島出發的，寫完回到島上
+function back(){ const wd = session && session.wd; if (wd) session.wd = 0; tripOff(); $('rTrip').classList.add('hidden'); $('quiz').classList.add('hidden'); $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); $('board').classList.remove('hidden'); update(); if (wd && window.WORLD) WORLD.open(wd === 2 ? 'story' : ''); }   // wd：從單字島出發的，寫完回到島上
 $('backBtn').onclick = back;
 $('redoWrong').onclick = () => { const rt = session.rangeText; start(shuffle(session.wrong.map(w => w.st))); session.rangeText = (rt + '（錯題重做）').slice(0, 120); };
 $('againBtn').onclick = () => { const wd = session.wd, keep = j => Promise.resolve(j).then(() => { if (wd && session) session.wd = 1; }); session.wd = 0; if (session.explore) { const a = session.exAt; back(); keep(startExplore(a)); return; } if (session.jm) { const u = session.jm; back(); startJm(u >= 1 ? u : 0); return; } if (session.box) { back(); keep(startBox()); return; } if (session.bs) { const m = session.bs.tm, z = session.bs.bt; back(); if (session.bs.tw) startTower(); else if (z) openBst('war'); else if (m && TM) openTeam(TM.team ? 'team' : 'boss:' + m.b.id); else openBoss(); return; } if (session.surv) { startSurv(); return; } pendingQuiz = session.quiz || null; pendingMakeup = session.makeup || null; $('startBtn').click(); };
@@ -3951,7 +3964,7 @@ function bossStep(B, S, h) {
     if (S.hp > 0 && S.t <= 0) { S.t = 0; S.over = 'lose'; }
   } else if (r === 'shift') {     // 變身：每個階段有自己的規則，心共用
     const P = B.ph[S.k], Q = S.sub;
-    Q.life = S.life; bossStep(P, Q, h); Object.assign(ev, Q.ev); S.life = Q.life; S.hp = Math.max(0, S.hp - (ev.dmg || 0));
+    const q0 = Q.hp; Q.life = S.life; bossStep(P, Q, h); Object.assign(ev, Q.ev); S.life = Q.life; S.hp = Math.max(0, S.hp - Math.max(0, q0 - Q.hp));   // 一下打 2、3 滴的規則，這一段只剩 1 滴的時候，多的不算到下一段
     if (Q.over === 'lose') S.over = 'lose';
     else if (Q.over === 'win' && S.k < B.ph.length - 1) { S.k++; S.sub = bossNew(Object.assign({ life: S.life }, B.ph[S.k])); ev.shift = 1; }
   } else if (r === 'raid') {      // 三人團的一次出戰：打滿 n 題就換人。x＝1 是隊友留下的破綻
@@ -4003,6 +4016,17 @@ function bossStep(B, S, h) {
     if (S.hp > 0 && S.part >= B.goal) { S.part = B.goal; S.over = 'lose'; }
   } else if (r === 'trial') {     // 時空之王：只有一顆心。x＝1 是時光倒流，跳過這一題，不算答錯，一共 pass 次
     if (h.ok) hit(1); else if (h.x === 1 && S.part < B.pass) { S.part++; S.wrong--; ev.skip = 1; } else hurt();
+  } else if (r === 'smear') {     // 墨漬：part＝有幾格墨漬蓋在字上。乾淨的時候答對打 2 滴，有墨漬只有 1 滴，但是擦掉一格；答錯多 2 格、少 1 顆心。每 every 題牠自己再噴一口，最多 cap 格
+    if (h.ok) { hit(S.part ? 1 : 2); if (S.part) S.part--; } else { S.part = Math.min(B.cap, S.part + 2); hurt(); }
+    if (S.n % B.every === 0 && S.part < B.cap) { S.part++; ev.ink = 1; }
+  } else if (r === 'snip') {      // 刪去法：x＝剪掉幾個錯的選項才收手。剪 1 個打 1 滴、2 個打 2 滴，3 個全剪掉打 4 滴；剪到正確答案，這一題全部白剪，還少 1 顆心
+    if (h.ok) hit(h.x >= 3 ? 4 : h.x === 2 ? 2 : 1); else hurt();
+  } else if (r === 'flash') {     // 題目只亮幾秒：記在腦子裡答對打 2 滴，再看一眼（x＝1）只有 1 滴
+    if (h.ok) hit(h.x ? 1 : 2); else hurt();
+  } else if (r === 'order') {     // 把句子排回去：一次排對打 3 滴，中間點錯過（x＝1）只有 1 滴
+    if (h.ok) hit(h.x ? 1 : 3); else hurt();
+  } else if (r === 'mirror') {    // 真假：鏡子裡是真的，看得出來打 1 滴；是假的，看出來又說得出正確的（x＝1）打 3 滴
+    if (h.ok) hit(h.x ? 3 : 1); else hurt();
   } else if (r === 'tower') {     // 試煉之塔：每層 per 題，lv＝過了幾層。每層第一題的 x 是剛選的祝福：1 補心、2 護盾（這兩個每 3 層才選得到，m.big）、5 捷徑（只要 2 題）、6 挑戰（全對多爬一層）、8 羽毛（守門層答錯只少 1 顆心，用一次）、10 繃帶（接下來兩層，每層全對就補一顆心），其他只影響網頁
     const sky = S.lv >= B.top, gate = sky || (S.lv + 1) % (B.gate || 5) === 0, big = !sky && (S.m.big || (B.more && S.n === 1));   // 守門層，錯一題少 2 顆心；塔頂以上（雲外）每一層都是，而且補不了心。big＝補心、護盾選得到：每 3 層一次，還有出發前那一次
     if (!S.part) {
@@ -4026,8 +4050,8 @@ function bossMods(B) {
   const any = function (s) { return s.split(' ').indexOf(B.rule) >= 0; };
   return MODS.map(function (m) { return m[0]; }).filter(function (k) {
     return k === 'one' ? B.life > 1 && !any('bet')
-      : k === 'fast' ? any('combo greed bounce mine ear swarm mist bet heads guard race clock spell dictate twin gates trial')
-      : k === 'tank' ? any('combo bounce armor ear page swarm mist bet heads guard race bomb clock spell dictate haste twin trial')
+      : k === 'fast' ? any('combo greed bounce mine ear swarm mist bet heads guard race clock spell dictate twin gates trial smear snip order mirror')
+      : k === 'tank' ? any('combo bounce armor ear page swarm mist bet heads guard race bomb clock spell dictate haste twin trial smear snip flash order mirror')
       : k === 'dark' ? any('combo greed bounce mine armor swarm heads guard twin gates doom trial')
       : !any('page');
   });
@@ -4128,20 +4152,27 @@ const BSX = {
   sphinx: {c: ['#4a3512', '#c99a3a'], tag: '八道門，八種題型，全部要開', hi: ['Eight gates. Eight riddles. No mercy.', '八道門，八個謎題，我不會放水。'], hit: ['Hmm. You know that one.', '嗯，這個你會。'], miss: ['Wrong. The gate is shut again.', '錯。門又關上了。'], cut: ['A gate opens…', '一道門開了……'], bye: ['You may pass, wise one.', '有智慧的人，你可以過去了。'], ha: ['Go home and read more books.', '回家多讀點書吧。']},
   meteor: {c: ['#160f33', '#c8502a'], tag: '隕石落下之前打倒牠', hi: ['Look up. The sky is falling.', '抬頭看，天要塌下來了。'], hit: ['My star… is cracking!', '我的星星……裂開了！'], miss: ['It is getting closer!', '它越來越近了！'], bye: ['Now I am just a shooting star…', '現在我只是一顆流星了……'], ha: ['Boom. Good night, world.', '砰。晚安，世界。']},
   chronos: {c: ['#1d1a2e', '#a8842c'], tag: '你只有一顆心', hi: ['One heart. One chance. No second try.', '一顆心，一次機會，不能重來。'], hit: ['Impossible… you saw the future?', '不可能……你看見了未來？'], miss: ['Time is up.', '時間到了。'], skip: ['Turning back time? Clever.', '讓時光倒流？真聰明。'], bye: ['Even time… bows to you.', '就連時間……也向你低頭。'], ha: ['Your clock has stopped.', '你的時鐘停了。']},
+  // 故事「消失的字」的六隻（2026-12-30）
+  snip: {c: ['#5a1f14', '#d0573a'], tag: '用刪去法，把錯的剪掉', hi: ['Snip, snip! Such pretty words!', '喀嚓！好漂亮的字！'], hit: ['Hey, that was my best cut!', '喂，那是我剪得最好的一刀！'], miss: ['Oops! You cut the right one!', '哎呀！你剪到對的了！'], bye: ['My scissors are tired…', '我的剪刀累了……'], ha: ['All cut! Snip, snip!', '全部剪光！喀嚓喀嚓！']},
+  blink: {c: ['#141a3e', '#4a5698'], tag: '題目只亮幾秒，記在腦子裡', hi: ['Read fast, before I close my eyes.', '讀快一點，我要閉眼睛了。'], hit: ['You still remember it?', '你還記得？'], miss: ['Too dark for you?', '對你來說太暗了嗎？'], bye: ['I can\'t keep my eyes open…', '我的眼睛張不開了……'], ha: ['Good night, reader.', '晚安，讀書的人。']},
+  muddle: {c: ['#2a1f46', '#7a62b0'], tag: '沒有選項，把句子排回來', hi: ['Order is boring. Let us mix!', '照順序太無聊了，來攪一攪！'], hit: ['Every word in its place!', '每個字都在對的位置！'], miss: ['Wrong note! Again!', '音不對！再來一次！'], bye: ['Bravo… what a sentence…', '太棒了……好美的句子……'], ha: ['Sentence what a mess!', '子句亂好一團！']},
+  mirra: {c: ['#1c3358', '#8a5a94'], tag: '鏡子裡的是真的還是假的？', hi: ['True or false? Look closely.', '是真是假？看仔細。'], hit: ['You looked twice.', '你看了兩次。'], miss: ['My mirror fooled you.', '你被我的鏡子騙了。'], bye: ['I can see the truth now.', '我現在看得到真相了。'], ha: ['You believe everything you see.', '你看到什麼都相信。']},
+  smudge: {c: ['#17162e', '#4f4b86'], tag: '墨水把字母蓋住了', hi: ['Blub. No reading here.', '咕嚕。這裡不准讀字。'], hit: ['Blub! You wiped me!', '咕嚕！你把我擦掉了！'], miss: ['More ink! Blub, blub!', '更多墨水！咕嚕咕嚕！'], bye: ['I feel so… clean.', '我覺得好……乾淨。'], ha: ['Everything is black now.', '現在全部都黑了。']},
+  blank: {c: ['#2b3040', '#8a92a8'], tag: '他把世界上的字都拿走了', hi: ['Words only hurt. I will erase them all.', '字只會傷人，我要把它們全部擦掉。'], hit: ['Why do you remember?', '為什麼你還記得？'], miss: ['See? It is easy to forget.', '看吧，忘記很容易。'], shift: [['Close your eyes. Forget.', '閉上眼睛，忘掉吧。'], ['Then I will break your sentences.', '那我就把你的句子拆散。'], ['Is anything true? Tell me!', '有什麼是真的？告訴我！']], bye: ['I was only one word wrong…', '我只是唸錯一個字而已……'], ha: ['Now it is quiet again.', '現在又安靜了。']},
   // 三人團的三隻
   kraken: {c: ['#0d2a45', '#1f7a8c'], tag: '同一天三個人都出手，會放合體技', hi: ['Three of you? I have eight arms!', '才三個人？我有八隻手！'], hit: ['Ouch! My favorite arm!', '好痛！那是我最喜歡的手！'], miss: ['Too slow, sailor!', '太慢了，水手！'], combo: ['What? All three at once?!', '什麼？三個一起上？！'], bye: ['Abandon ship…', '棄船……'], ha: ['The sea is mine!', '這片海是我的！']},
   treant: {c: ['#22331a', '#5f8238'], tag: '每過一晚就長回一點血', hi: ['I have been here for a thousand years.', '我在這裡一千年了。'], hit: ['My leaves are falling!', '我的葉子掉下來了！'], miss: ['I grow a little every night.', '我每個晚上都會長一點。'], bye: ['Plant me again someday…', '改天再把我種回來吧……'], ha: ['Come back in a hundred years.', '一百年後再來吧。']},
   gear: {c: ['#3a2a14', '#a06e1c'], tag: '三個零件，一人拆一個', hi: ['Tick, tock. Three parts, one machine.', '滴答。三個零件，一台機器。'], hit: ['Error! A screw is loose!', '錯誤！螺絲鬆了！'], miss: ['Beep. Try again, human.', '嗶。再試一次，人類。'], bye: ['Power… off…', '電力……關閉……'], ha: ['All systems are fine.', '所有系統正常。']}
 };
 const HEAD3 = [['英翻中', '#f2b03f'], ['中翻英', '#3fb896'], ['例句', '#cf74d6']];
-const v3Gen = 3;   // 這一版網頁看得懂第幾代的 BOSS，跟 Code.gs 裡 BOSSES 的 gen 對應
-const SPL = r => r === 'spell' || r === 'dictate';   // 用點字母回答的
+const v3Gen = 4;   // 這一版網頁看得懂第幾代的 BOSS，跟 Code.gs 裡 BOSSES 的 gen 對應
+const SPL = r => r === 'spell' || r === 'dictate' || r === 'order' || r === 'mirror';   // 不是直接按選項回答的（點字母、排句子、說真假）
 // 同音字：深海歌姬只給聲音，這些字聽起來和別的字一樣（bear／bare），學生拼對了也會被判錯，所以不考
 const HOMO = new Set('aisle allowed aloud bare bear berry blew blue board bored brake break bury buy cell cent dear deer die dye eight fair fare feat feet flour flower hair hare heal heel hear here hole hour idle idol knew knight knot know knows made maid mail main male mane maze meat medal meddle meet metal mist missed muscle mussel new night nose one our pail pain pair pale pane pass passed past peace pear piece plain plane pole poll poor pore pour pray prey principal principle profit prophet rain read red reign right road rode role roll root route sail sale scene scent sea seam seem seen sell sent sew sight site soar sole some sore soul stair stare stationary stationery steal steel story storey sum sun son sweet suite tail tale threw through tide tied tire tyre toe tow vain vein waist wait war waste way weak wear weather week weigh weight where whether which whole witch won wood wore worn would write'.split(' '));
 const DKZ = {word: '單字', phrase: '片語', prep: '介系詞', verb: '動詞變化', sense: '一字多義', cap: '會考文法', e: '英翻中', c: '中翻英', s: '寂天例句', g: '寂天文法'};
 const GATEC = ['#f2b03f', '#ef7f5a', '#e2609a', '#b07ae0', '#6f8ff0', '#48b0d8', '#3fb896', '#9bbf4a'];
 const headsOf = b => b.rule === 'twin' ? [['☀️ 太陽', '#f2a03f', '單字'], ['🌙 月亮', '#8fa8f0', '文法']] : b.rule === 'gates' ? b.dk.map((d, i) => [DKZ[d[0]], GATEC[i]]) : HEAD3;   // 可以自己選打哪一個的
-const PHASE = {armor: ['🗿', '石甲'], mist: ['🌫️', '黑霧'], clock: ['❄️', '冰封'], rush: ['🔥', '狂暴']};
+const PHASE = {armor: ['🗿', '石甲'], mist: ['🌫️', '黑霧'], clock: ['❄️', '冰封'], rush: ['🔥', '狂暴'], smear: ['🫧', '墨漬'], flash: ['🌑', '熄燈'], order: ['🔀', '亂序'], mirror: ['🪞', '真假']};
 const bossHow = b => ({
   plain: () => '答對打牠 1 滴，答錯或超時少一顆心。',
   combo: () => '連對 3 題起，每一下打 2 滴；連對 6 題起打 3 滴。答錯會少一顆心，連擊也要重來。',
@@ -4165,6 +4196,11 @@ const bossHow = b => ({
   gates: () => `八道門考八種題型，<b>先開哪一道自己決定</b>，隨時可以換。每道門要<b>連對 ${b.need} 題</b>才會開；答錯少一顆心，那道門要從頭來。弱點藏不住，每一種都要會。`,
   doom: () => `隕石從 ${b.goal} 格遠的地方掉下來。每答一題近 1 格，<b>答錯會多近 ${b.lag} 格</b>。連對幾題，這一下就打幾滴，最多 ${b.peak} 滴。沒有心，但是隕石撞上來就輸了：<b>斷一次連擊，代價很大</b>。`,
   trial: () => `<b>你只有一顆心，錯一題就結束。</b>不會的題目可以用「時光倒流」跳過，一共只有 ${b.pass} 次。考九種題型，優先出你沒做過的題。重點是知道自己哪裡不會。`,
+  smear: () => `牠會把墨水噴在字上，<b>蓋住幾個字母</b>，你要看得出那是什麼字。沒有墨漬的時候答對打 2 滴；有墨漬只打 1 滴，但是會擦掉一格。答錯多 2 格墨漬${b.life ? '，還少一顆心' : ''}；每 ${b.every} 題牠會自己再噴一口。`,
+  snip: () => '這次不是選對的，是<b>把錯的一個一個剪掉</b>（刪去法）。剪掉 1 個打 1 滴、2 個打 2 滴，<b>3 個全剪掉打 4 滴</b>；沒把握可以隨時收手。剪到正確答案，這一題全部白剪，還少一顆心。',
+  flash: () => `題目只亮幾秒就<b>熄燈</b>，選項這時候才出現。記在腦子裡答對打 2 滴；想再看一眼也可以，但是只打 1 滴。`,
+  order: () => `一句英文被打散了，看中文，<b>把字照順序點回去</b>。一次排對打 3 滴，中間點錯過只有 1 滴；點錯 ${b.slips} 次就少一顆心。`,
+  mirror: () => '鏡子會拿出一個答案，<b>先說它是真的還是假的</b>。是真的，看出來打 1 滴；是假的，還要說出正確的是哪一個，打 3 滴。看錯就少一顆心。',
   clock: () => `沒有心，只有一條時間。答對加 ${b.gain} 秒，<b>答錯扣 ${b.loss} 秒</b>，歸零就結冰了。看詳解的時候不會倒數。`,
   shift: () => `每打掉一段血就換一張面具，規則也跟著換：${b.ph.map(p => PHASE[p.rule].join(' ')).join(' → ')}。心是共用的，換面具不會補。`
 }[b.rule] || (() => ''))();
@@ -4311,7 +4347,7 @@ function bossPick(list, n, used, all){   // all＝沒做過的全部優先，不
   return shuffle(out);
 }
 async function bossDecks(b){
-  const jt = (js, u) => JT.idx.filter(qi => { const q = DATA.bank[qi]; return q.u >= u[0] && q.u <= u[1] && js.includes(q.j) && (b.rule !== 'spell' || /^[a-z]{3,9}$/.test(q.w)) && (b.rule !== 'dictate' || (/^[a-z]{4,9}$/.test(q.w) && !HOMO.has(q.w))); }), used = new Set();
+  const jt = (js, u, r) => JT.idx.filter(qi => { const q = DATA.bank[qi]; return q.u >= u[0] && q.u <= u[1] && js.includes(q.j) && ((r || b.rule) !== 'order' || odOk(q)) && ((r || b.rule) !== 'smear' || smOk(q)) && (b.rule !== 'spell' || /^[a-z]{3,9}$/.test(q.w)) && (b.rule !== 'dictate' || (/^[a-z]{4,9}$/.test(q.w) && !HOMO.has(q.w))); }), used = new Set();
   if (b.rule === 'mine') return {words: shuffle(minePool().slice(0, 24)).slice(0, b.hp / 2)};   // 最近錯的優先
   if (b.src === 'cloze') {
     let ps = [];
@@ -4333,7 +4369,7 @@ async function bossDecks(b){
     return {decks: [shuffle(bossPick(jt(b.j, b.u), Math.round(n / 3), used).concat(bossPick(main, Math.round(n * 2 / 3), used)))]};
   }
   if (b.rule === 'heads') return {decks: b.j.map((x, i) => bossPick(jt([x], b.u), b.heads[i] + b.life, used))};
-  if (b.ph) return {decks: b.ph.map(p => bossPick(jt(p.j || b.j, b.u), {armor: p.hp * p.need + b.life * p.need, clock: p.hp + 12}[p.rule] || p.hp + b.life, used))};
+  if (b.ph) return {decks: b.ph.map(p => bossPick(jt(p.j || b.j, b.u, p.rule), {armor: p.hp * p.need + b.life * p.need, clock: p.hp + 12}[p.rule] || p.hp + b.life, used))};
   return {decks: [bossPick(jt(b.j, b.u), {greed: b.hp * (b.need || 1) + b.life, swarm: 70, race: 30, bomb: 34, spell: 34, dictate: b.hp + b.life, haste: b.hp + b.life, bet: b.n + 4, guard: 60, clock: b.hp + 40, armor: b.hp * b.need + b.life * b.need}[b.rule] || b.hp + b.life, used, b.fresh)]};
 }
 async function bossGo(b, aim, btns){
@@ -4354,7 +4390,7 @@ async function bossGo(b, aim, btns){
   s.kind = b.dk ? [...new Set(b.dk.flat().map(x => x.length === 1 ? 'jt' : x))].join('+') : b.src === 'cloze' ? 'cloze' : b.src === 'mine' ? 'all' : b.src === 'day' ? b.k.concat(b.j ? ['jt'] : []).join('+') : 'jt';
   s.rangeText = 'BOSS 戰｜' + b.name;
   $('quiz').classList.add('survmode', 'bossmode'); $('bossBar').classList.remove('hidden'); $('bossBar').style.cssText = bossVar(b.id);
-  $('quitBtn').textContent = '撤退';
+  $('quitBtn').textContent = '撤退'; if (STB && STB.id === b.id) { s.story = STB.m; s.wd = 2; } STB = null;
   bossDeal(s); show();
 }
 // 發下一題
@@ -4384,8 +4420,10 @@ function bossShow(s){
   $('bossBar').classList.toggle('slim', R.rule === 'page');   // 文章很長：血條縮小、黏在畫面上方
   if (G.cur.again) $('qDay').textContent = '🔁 彈回來的題';
   if (G.tm && G.cur.x) $('qDay').textContent = '🎯 隊友留下的破綻';
-  box.classList.toggle('mist', fog || R.rule === 'bet');
-  if (SPL(R.rule)) spellUI(s);
+  box.classList.toggle('mist', fog || R.rule === 'bet' || R.rule === 'flash'); $('quiz').classList.remove('lights');
+  if (R.rule === 'order') orderUI(s, q); else if (R.rule === 'mirror') mirrorUI(s, q); else if (SPL(R.rule)) spellUI(s);
+  if (R.rule === 'smear') inkUI(Q.part, q);
+  if (R.rule === 'snip') snipUI(s);
   if (S.heads.length && b.rule !== 'heads') $('qDay').textContent = headsOf(b)[G.cur.x][0];
   if (R.rule === 'trial') trialUI(s);
   if (R.rule === 'dictate') dictUI(s, q);
@@ -4400,6 +4438,10 @@ function bossShow(s){
     const v = document.createElement('div'); v.className = 'veil betv'; v.innerHTML = `<b>這題你有多確定？</b><div>${BETS.map((t, i) => `<button type="button" data-bet="${i + 1}">${t[0]} ${t[1]}<small>對了打 ${i + 1} 滴<br>錯了少 ${i + 1} 顆心</small></button>`).join('')}</div>`;
     v.querySelectorAll('[data-bet]').forEach(x => x.onclick = () => bossUnveil(+x.dataset.bet)); box.appendChild(v);
   }
+  if (R.rule === 'flash') {
+    G.veil = true; G.read = Math.max(4, Math.round(((q.a + q.o[q.c] + q.b).trim().split(/\s+/).length * R.read + 2) * 2) / 2);
+    const v = document.createElement('button'); v.type = 'button'; v.className = 'veil owl'; v.innerHTML = '<b>記住了，熄燈</b><small>題目只亮幾秒，先看懂這句在說什麼、空格要放什麼</small>'; v.onclick = bossUnveil; box.appendChild(v);
+  }
   G.echo = R.rule === 'tower' && !!R.echo && twTy(G) === 0 && TTS.ok && !!q && q.j === 'e';   // 塔的回聲週：英翻中的樓層只有聲音
   if (R.rule === 'ear' || G.echo) {
     $('qAsk').textContent = '聽到的英文是什麼意思？';
@@ -4413,7 +4455,7 @@ function bossShow(s){
     });
     TTS.say(w, .85);
   }
-  const sec = R.rule === 'haste' ? Math.max(R.min, R.sec - R.step * Q.run) : R.rule === 'heads' ? R.secs[S.heads.filter(x => x > 0).length - 1] : R.rule === 'clock' ? Q.t : fog || R.rule === 'bet' ? R.think || 15 : R.rule === 'tower' ? twSec(G) : R.rule === 'duel' ? R.mv[G.cur.x].sec : R.sec || 0;
+  const sec = R.rule === 'haste' ? Math.max(R.min, R.sec - R.step * Q.run) : R.rule === 'heads' ? R.secs[S.heads.filter(x => x > 0).length - 1] : R.rule === 'clock' ? Q.t : R.rule === 'flash' ? G.read : fog || R.rule === 'bet' ? R.think || 15 : R.rule === 'tower' ? twSec(G) : R.rule === 'duel' ? R.mv[G.cur.x].sec : R.sec || 0;
   if (R.rule !== 'clock') $('bossBar').style.setProperty('--ice', 0);
   G.t0 = G.tv = Date.now(); G.limit = sec * 1000;
   drawArena(s); if (v3Live()) G.t0 = G.tv = Date.now();   // 第一次搭 3D 舞台要一點時間，不能算在這一題裡
@@ -4429,10 +4471,10 @@ function bossClean(){   // 離開戰鬥：把戰鬥用的樣子收乾淨，下�
 function bossStop(s){ if (s && s.bs) { clearInterval(s.bs.timer); clearTimeout(s.bs.auto); } }
 const BETS = [['🤔', '用猜的'], ['🙂', '應該對'], ['😎', '很確定']];
 function bossUnveil(bet){ setTimeout(keyTip, 0);
-  const s = session, G = s && s.bs; if (!G || !G.veil) return;
+  const s = session, G = s && s.bs; if (!G || !G.veil || SPL(G.R.rule)) return;
   G.veil = false; G.tv = Date.now(); G.limit = (G.R.rule === 'tower' ? twSec(G) : G.R.dark || G.R.sec) * 1000;
   if (G.R.rule === 'bet') { G.cur.x = bet >= 1 && bet <= 3 ? bet : 1; drawArena(s); }   // 想太久＝用猜的
-  $('qOpts').classList.remove('mist'); const v = $('qOpts').querySelector('.veil'); if (v) v.remove();
+  $('qOpts').classList.remove('mist'); const v = $('qOpts').querySelector('.veil'); if (v) v.remove(); if (G.R.rule === 'flash') lightsOut(s);
   bossTick();
 }
 function bossTick(){
@@ -4443,6 +4485,7 @@ function bossTick(){
   $('qProg').textContent = progText(s);
   const bm = $('arBomb'); if (bm) { const z = left <= 2000 ? 4 : left <= 5000 ? 2 : 1; bm.className = 'bmb z' + z; bm.innerHTML = `<b>💣 ${(left / 1000).toFixed(1)}</b><span>現在答對打 <b>${z}</b> 滴</span>`; }
   if (left > 0) return;
+  if (G.R.rule === 'snip' && G.cur.x) { snipStop(s); return; }   // 時間到，剪過的就算收手
   if (G.veil && !SPL(G.R.rule)) bossUnveil(); else if (!skHold(s)) { G.veil = false; bossStop(s); answer(-1); }
 }
 function bossProg(s){
@@ -4457,6 +4500,10 @@ function bossAnswer(s, ok, oi){
   { const k = $('qOpts').querySelector('.skipbtn'); if (k) k.remove(); }
   if (SPL(R.rule)) { $('qOpts').classList.remove('spl'); const z = $('qOpts').querySelector('.splbox'); if (z) z.remove(); G.spHint = G.spKey = null; }
   if (oi < 0 && R.rule === 'clock') ms = Math.max(ms, Math.ceil(Q.t * 1000));   // 時間到：確定兩邊都算成歸零
+  if (G.lit) { $('qText').innerHTML = G.lit; G.lit = ''; $('quiz').classList.remove('lights'); }
+  if (R.rule === 'order' || R.rule === 'mirror') $('qText').innerHTML = R.rule === 'mirror' && DATA.bank[cur.st].j !== 's' ? `<span class="jw">${esc(DATA.bank[cur.st].w)}</span>` : lnFill(DATA.bank[cur.st]);
+  if (R.rule === 'smear') document.querySelectorAll('#quiz .ink').forEach(x => { x.className = ''; });
+  if (R.rule === 'snip') $('qOpts').classList.remove('sn');
   const w = cur.w ? cur.w.w : typeof cur.st === 'number' ? DATA.bank[cur.st].w : ''; G.lw = ok ? w : '';
   G.log.push([id, oi, ms, cur.x]);
   bossStep(b, S, {ok, ms, q: id, w, x: cur.x});
@@ -4522,6 +4569,7 @@ function bossAfter(s, ok){
   else if (ev.cut) { top('🗡️ 砍掉一顆頭！每題時間變多了。下一顆要打哪個？點上面的頭，或直接按下一題。', 1); look(); return; }
   if (ev.split) top(`🍄 又長出 ${b.split} 朵！現在 ${S.hp} 朵，滿 ${b.cap} 朵就輸`);
   if (ev.block) top(G.tw ? '🛡️ 護盾幫你擋掉了，不扣心' : `🛡️ 擋下衝撞，反擊 ${b.back} 滴！`, !G.tw);
+  if (ev.ink) top('🫧 噗！牠又噴了一口墨水');
   if (ev.slam) top(`💥 牠衝過來了！沒有舉盾，少 ${b.slam} 顆心`);
   if (ev.weak) top(`🎯 打中破綻！−${b.weak} 滴`, 1);
   if (ev.back) top('🔁 先不扣心。這題等一下會彈回來，把詳解看懂！');
@@ -4549,7 +4597,7 @@ const V3ON = () => { const m = v3Get('v3'); return m ? m === '1' : !RM() && !(na
 const v3Run = on => { if (on !== !!v3Get('v3run')) v3Set('v3run', on ? '1' : null); };
 addEventListener('pagehide', () => v3Run(false)); document.addEventListener('visibilitychange', () => v3Run(!document.hidden && v3Live()));
 const v3Pre = () => { if (V3ON() && !V3) v3Load(() => {}); };   // 打開 BOSS 戰、試煉之塔的時候先下載，第一題就是 3D
-const V3V = '89247815';
+const V3V = '9c20b9ea';
 let V3 = 0;   // 0 還沒載、1 載入中、2 可以用、-1 這台不能用
 function v3Load(then){
   if (V3) return; V3 = 1; const x = document.createElement('script'); x.src = 'stage3d.js?v=' + V3V; x.onload = () => { V3 = window.S3 ? 2 : -1; then(); }; x.onerror = () => { V3 = 0; }; document.head.appendChild(x);
@@ -4633,6 +4681,11 @@ function bossMech(G, R, Q){
     case 'armor': return ph + `${pip(R.need, Q.part, ' crack')}<span>${Q.part ? `裂痕 ${Q.part} / ${R.need}，再連對 ${R.need - Q.part} 題就碎一層` : `連對 ${R.need} 題敲碎一層`}</span>`;
     case 'ear': return '<span>用聽的打 2 滴，看字打 1 滴</span>';
     case 'page': { const n = Q.n - (Q.n % 5 === 0 && G.log.length && session.answered ? 5 : Q.n % 5); return `<span>第 ${Math.min(R.pages, Math.floor(n / 5) + 1)} / ${R.pages} 篇</span><span class="cells">${[0, 1, 2, 3, 4].map(i => { const a = session.log[n + i]; return `<i class="${a ? (bossOk(a) ? 'ok' : 'no') : ''}">${a ? (bossOk(a) ? '✓' : '✗') : i + 1}</i>`; }).join('')}</span><span>整篇全對 +${R.bonus} 滴</span>`; }
+    case 'smear': return ph + `<span>${pip(R.cap, Q.part, ' ink')} ${Q.part ? `每個字蓋住 ${Q.part} 個字母・答對打 1 滴，擦掉一格` : '乾淨！答對打 <b>2</b> 滴'}</span><span>${Q.n % R.every === R.every - 1 ? '🫧 這題之後牠會噴一口' : ''}</span>`;
+    case 'snip': return `<span id="snHint">✂️ 剪掉錯的選項：1 個 <b>1</b> 滴・2 個 <b>2</b> 滴・3 個 <b>4</b> 滴</span>`;
+    case 'flash': return ph + '<span>記在腦子裡打 <b>2</b> 滴，再看一眼打 1 滴</span>';
+    case 'order': return ph + '<span>一次排對打 <b>3</b> 滴，點錯過打 1 滴</span>';
+    case 'mirror': return ph + '<span>真的看得出來打 1 滴・抓到假的打 <b>3</b> 滴</span>';
     case 'mist': return ph + `<span>想好再吹開，吹開後 ${R.sec} 秒內選</span>`;
     case 'heads': return `<span class="hds">${HEAD3.map((h, i) => `<button type="button" data-h="${i}" style="--c:${h[1]}" aria-pressed="${G.aim === i}"${Q.heads[i] > 0 ? '' : ' disabled'}><b>${h[0]}</b><span>${Q.heads[i] > 0 ? '●'.repeat(Q.heads[i]) : '砍掉了'}</span></button>`).join('')}</span><span id="arHint" class="arh"></span>`;
     case 'clock': return ph + `<span class="ck"><span class="tube"><i id="arClock" style="width:${Q.t / R.clock * 100}%"></i></span><b>${Q.t.toFixed(1)} 秒</b></span><span>答對 +${R.gain}・答錯 −${R.loss}</span>`;
@@ -4934,13 +4987,46 @@ function goCard(id){   // 切到那張卡片在的那一頁，再捲過去
   el.scrollIntoView({behavior: RM() ? 'auto' : 'smooth', block: 'center'});
 }
 // ---------- 單字島：一張可以走來走去的大地圖（docs/world.js，按了才下載）。只是另一個入口，不給代幣、不上傳，所以不用重新部署
-const WDV = '2dfc422f';   // world.js 的版本，split_bank.py 會換
-const ISV = 'a75bb94d';   // isle.js 的版本（隱藏地圖、小島）
+const WDV = '89b9148b';   // world.js 的版本，split_bank.py 會換
+const ISV = 'a9e5fd12';   // isle.js 的版本（隱藏地圖、小島）
+const STV = 'eee29c40';   // story.js 的版本（故事「消失的字」）
 let WDL = 0;   // 0 還沒載、1 載入中、2 好了
 function openWorld(at){   // at：打開之後直接去哪裡，例如 'pier'
   if (typeof at !== 'string') at = ''; if (window.WORLD) { WORLD.open(at); return; } if (WDL === 1) return; WDL = 1; drawWd();
   const x = document.createElement('script'); x.src = 'world.js?v=' + WDV; x.onload = () => { WDL = 2; drawWd(); WORLD.open(at); }; x.onerror = () => { WDL = 0; drawWd('地圖載不下來，再按一次試試看。'); }; document.head.append(x);
 }
+// ===================== 📖 故事「消失的字」（劇本、地圖在 docs/story.js，進度和獎勵在 Code.gs「故事」）=====================
+// 這裡只有三件事：故事裡的練習怎麼出題、怎麼帶去打 BOSS、打完把結果留給故事（放在瀏覽器，因為開始測驗的時候地圖會整個關掉）
+let STB = null;   // 從故事去打的那一隻 {id, m}
+async function stFight(m){
+  const st = {n: m.n, name: m.name}; let ok = await startExplore(m.ex, st); if (!ok) ok = await startExplore(-1, st);   // 那一區走完了，就從別的地方抽
+  if (!ok) {   // 「踏過的題」拿不到（網路不穩、或全部走過了）：從學過的裡面抽
+    const L = [...new Set(DATA.days.slice(0, todayIdx() + 1).flat())].filter(qi => DATA.bank[qi].cn == null); if (L.length < m.n) return '題目載不下來，檢查網路再試一次。';
+    pendingQuiz = null; pendingMakeup = null; session_days = new Set(DATA.labels.map((_, i) => i)); start(pickItems(L, m.n)); session.rangeText = '故事・' + m.name;
+  }
+  session.story = m; session.wd = 2; return true;
+}
+async function stBoss(ids, m){
+  const seat = $('seat').value; try { await loadJt(); } catch (e) {}
+  if (!(BOSS && BOSS.seat === seat && BOSS.day === twToday())) { const j = await postJ({type: 'bossinfo', v: 2, g: v3Gen}); if (!j.ok || j.v !== 2) return j.error || 'BOSS 還沒準備好，等一下再試'; BOSS = Object.assign(j, {seat, day: twToday()}); }
+  const b = ids.map(id => BOSS.bosses.find(x => x.id === id && x.unlocked)).find(Boolean) || BOSS.bosses.find(x => x.unlocked && x.rule !== 'mine'); if (!b) return 'BOSS 還沒準備好，等一下再試';
+  STB = {id: b.id, m}; openBoss(b.id); return true;
+}
+function stFin(s){   // 交卷、打完 BOSS：把結果留給故事
+  const m = s.story; $('againBtn').classList.toggle('hidden', !!m); if (!m) return; const n = Math.min(m.n || 99, s.planned || 99), win = s.bs ? s.bs.S.over === 'win' : s.right >= Math.ceil(n * .6);
+  try { localStorage.setItem('story|' + $('seat').value + '|r', JSON.stringify({k: m.k, n: s.bs ? 0 : n, ok: s.right, win})); } catch (e) {} STB = null;
+}
+const stGet = () => { let S = null; try { S = JSON.parse(localStorage.getItem('story|' + $('seat').value) || 'null'); } catch (e) {} const V = CH && CH.seat === $('seat').value && CH.story; let i = S && S.i || 0, c = S && S.c || 0, d = S && S.d || ''; if (V && (V.c > c || V.c === c && !i)) { c = V.c; d = V.d; try { i = Math.max(V.c === c ? i : 0, JSON.parse(V.p || '{}').i || 0); } catch (e) {} } return {c, i, d}; };
+const STCH = ['港口鎮', '螢火森林', '齒輪城', '鏡湖', '空白城堡'];
+function stLine(){ const s = stGet(); return s.c >= 5 ? '五章都走完了，可以重讀' : s.c && !s.i && s.d === twToday() ? `下一章「${STCH[s.c]}」明天開` : `第 ${s.c + 1} 章 ${STCH[s.c]}${s.i ? '・走到一半' : ''}`; }
+const openStory = () => openWorld('story');
+function drawStory(){
+  const el = $('stCard'); if (!PIN_OK || !heroOn() || !AV.boss || !AV.scene || !AV.items || !AV.items.isle) { el.classList.add('hidden'); return; }
+  const s = stGet(), k = Math.min(4, s.c), wait = s.c && s.c < 5 && !s.i && s.d === twToday(), who = ['snip', 'blink', 'muddle', 'mirra', 'blank'][s.c >= 5 ? 4 : k];
+  el.innerHTML = `<button type="button" class="stcd">${AV.scene(['sea', 'forest', 'castle', 'mirrorlake', 'gate'][k])}<span class="hr">${heroPic(heroMe(), {size: 112, mini: 1, still: 1})}</span><span class="bs">${AV.boss(who, 96, s.c >= 5 ? {ok: 1} : {})}</span><span class="tx"><b>📖 消失的字${s.c || s.i ? '' : ' <i>NEW</i>'}</b><small>${s.c || s.i ? esc(stLine()) : '一個晚上，世界上的字全部不見了。走進故事裡，把它們找回來。'}</small><span class="pg" role="img" aria-label="走完 ${s.c} / 5 章">${[0, 1, 2, 3, 4].map(i => `<i class="${i < s.c ? 'on' : i === s.c && !wait ? 'now' : ''}"></i>`).join('')}</span></span></button>`;
+  el.classList.remove('hidden'); el.querySelector('button').onclick = openStory;
+}
+
 function drawWd(msg){
   const el = $('wdCard'); if (!PIN_OK || !CH || CH.seat !== $('seat').value || !heroOn()) { el.classList.add('hidden'); return; }
   let S = {}; try { S = JSON.parse(localStorage.getItem('wd|' + $('seat').value) || 'null') || {}; } catch (e) {}
@@ -4949,7 +5035,7 @@ function drawWd(msg){
 }
 
 function drawAgenda(){
-  drawWd();
+  drawWd(); drawStory();
   const el = $('agBox'), s = $('seat').value; if (!PIN_OK || !CH || CH.seat !== s) { el.classList.add('hidden'); return; }
   const A = [], add = (i, t, d, go, done, hot) => A.push({i, t, d, go, done: !!done, hot: !!hot});
   const T = TF(), P = PLAY(), B = P && P.beasts && bstMine(), g = MNO() && mnToday(), O = TOG(), Q = SQD(), W = TWO(), ch = CH.quests, n = ch.filter(q => q.val >= q.need).length, D = CH.boss && CH.boss.star;
@@ -4962,6 +5048,7 @@ function drawAgenda(){
   if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
   if (KS()) { const K = KS(), n = K.mine.length + K.eye.length; add('🔍', '本週案件', K.who >= 0 ? '你破案了' : K.now ? '今天指認過了，明天再來' : K.mine.length >= K.rule.need ? `${n} 條線索，可以指認` : `${n} 條線索，練習就會再拿到`, openCase, K.who >= 0 || K.now); }
   if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(sqIc(t, 32), '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
+  if (heroOn() && AV.items && AV.items.isle) { const z = stGet(), w = z.c && !z.i && z.d === twToday(); add(AV.petPic ? AV.petPic('inkdrop', 5, 0, 'none', 38) : '📖', '故事', stLine(), openStory, w || z.c >= 5); }
   if (CH.isle) { const L = CH.isle; add('⛵', '隱藏地圖', L.got ? '這星期挖到寶藏了' : L.open ? `「${L.name}」開了，去挖寶` : `燈塔 ${L.n} / ${L.need} 盞${L.me ? '，你點了' : ''}`, () => openWorld('pier'), L.got || !L.open && L.me); }
   if (D && D.length) add(window.AV && AV.boss && AV.boss(D[0].id, 42) || '👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
   if (W) add(AV.towerPic ? AV.towerPic(Math.min(W.mine, W.b.top), W.b.top, 21) : '🗼', '試煉之塔', W.mine ? `這星期第 ${W.mine} 層` : '這星期還沒爬', () => goCard('twCard'));
@@ -5658,7 +5745,7 @@ function heroAct(el, k, ms){ const v = el && el.querySelector('.hero'); if (!v) 
 
 // ---------- 首頁上方的橫幅
 function drawHero(){
-  drawWd();
+  drawWd(); drawStory();
   const el = $('meHero'); if (!heroOn()) { el.classList.add('hidden'); return; }
   AV.me = ME.a;
   const p = heroMe(), j = jobOf(ME.a), r = rankOf(j, ME.st), key = JSON.stringify([ME.a, ME.st, r, p.petLv, p.lv]);
@@ -5837,7 +5924,7 @@ function drawHi(msg){
 }
 
 // ---------- 技能：只在網頁上生效，都是「幫你答題」，不改 BOSS 的規則，所以伺服器重算不受影響
-function skInit(G){ const j = heroOn() ? jobOf(ME.a) : 'free'; return j === 'free' || G.tm || G.bt || G.b.bare || G.b.rule === 'page' ? null : {j, n: Math.min(G.b.sk || 99, SK_N[rankOf(j, ME.st) - 1] + (G.moreSk || 0))}; }
+function skInit(G){ const j = heroOn() ? jobOf(ME.a) : 'free'; return j === 'free' || G.tm || G.bt || G.b.bare || ['page', 'snip', 'order', 'mirror', 'shift'].includes(G.b.rule) && (G.b.rule !== 'shift' || G.b.id === 'blank') ? null : {j, n: Math.min(G.b.sk || 99, SK_N[rankOf(j, ME.st) - 1] + (G.moreSk || 0))}; }
 const skAuto = G => { const r = G.R && G.R.rule, j = G.sk && G.sk.j; return !!r && !SPL(r) && (['sword', 'ninja', 'dragoon'].includes(j) || (j === 'guardian' && G.limit > 0 && r !== 'clock' && r !== 'bomb')); };   // 自動發動的，不用按
 function skHTML(G, s){
   if (G.sk === undefined) G.sk = skInit(G); const k = G.sk; if (!k) return '';
@@ -5898,6 +5985,59 @@ function spellUI(s){
   B.forEach(b => b.onclick = () => put(b));
   G.spHint = () => { const b = B.find(x => !x.classList.contains('used') && x.textContent === w[k]); if (b) put(b); };
   G.spKey = c => { const b = B.find(x => !x.classList.contains('used') && x.textContent === c) || B.find(x => !x.classList.contains('used')); if (b) put(b); };
+}
+
+// ===== 故事裡那幾隻的特別玩法（2026-12-30）=====
+// 亂序指揮家：把一句話的字照順序點回去。太長的句子，相鄰的字先黏在一起，最多 7 塊
+const odWords = q => (q.a + q.o[q.c] + q.b).replace(/\s+/g, ' ').trim().split(' ');
+const odOk = q => { if (q.j !== 's' || !q.z) return false; const t = (q.a + q.o[q.c] + q.b).trim(), n = odWords(q).length; return n >= 4 && n <= 11 && !/[.?!"”’;:]\s/.test(t) && !/["“”]/.test(t); };
+function odChunks(q){ const L = odWords(q); while (L.length > 7) { let m = 0; for (let i = 1; i < L.length - 1; i++) if (/[,]$/.test(L[i]) === false && (L[i] + L[i + 1]).length < (L[m] + L[m + 1]).length) m = i; L.splice(m, 2, L[m] + ' ' + L[m + 1]); } return L; }
+function orderUI(s, q){
+  const G = s.bs, R = G.R, box = $('qOpts'), W = odChunks(q); let L = shuffle(W.slice()), k = 0, bad = 0; for (let t = 0; t < 9 && L.join() === W.join(); t++) L = shuffle(L);
+  G.veil = true; box.classList.add('spl'); $('qAsk').textContent = '把字排成這句話'; $('qText').innerHTML = `<span class="odz">${esc(q.z)}</span>`;
+  const el = document.createElement('div'); el.className = 'splbox odbox';
+  el.innerHTML = `<div class="odline" lang="en" aria-live="polite"></div><div class="mntiles od">${L.map(c => `<button type="button" lang="en">${esc(c)}</button>`).join('')}</div><div class="hint" role="status">從第一個字開始點。點錯 ${R.slips} 次就少一顆心</div>`; box.appendChild(el);
+  const B = [...el.querySelectorAll('button')], line = el.querySelector('.odline'), msg = el.querySelector('.hint');
+  const put = b => {
+    if (s.answered || G.cur.st !== s.items[s.i] || !el.isConnected) return;
+    if (b.textContent !== W[k]) { bad++; G.cur.x = 1; mnTone(0); b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); msg.textContent = `還不是這個。點錯 ${bad} 次，滿 ${R.slips} 次就少一顆心`; if (bad >= R.slips) { G.veil = false; answer((q.c + 1) % 4); } return; }
+    line.insertAdjacentHTML('beforeend', `<b>${esc(W[k])}</b> `); b.classList.add('used'); k++; if (k === W.length) { G.veil = false; answer(q.c); }
+  };
+  B.forEach(b => b.onclick = () => put(b));
+  G.spHint = () => { const b = B.find(x => !x.classList.contains('used') && x.textContent === W[k]); if (b) put(b); };
+  G.spKey = c => { const L2 = B.filter(x => !x.classList.contains('used') && x.textContent[0].toLowerCase() === c), b = L2.find(x => x.textContent === W[k]) || L2[0]; if (b) put(b); };
+}
+// 鏡子魔女：先說鏡子裡的答案是真的還是假的；說「假的」而且說對了，再選出正確的
+function mirrorUI(s, q){
+  const G = s.bs, box = $('qOpts'), real = Math.random() < .45, m = real ? q.c : shuffle([0, 1, 2, 3].filter(i => i !== q.c))[0], sen = q.j === 's';
+  G.veil = true; box.classList.add('spl'); $('qAsk').textContent = sen ? '鏡子裡的這句話，字用對了嗎？' : '鏡子裡的意思是對的嗎？';
+  $('qText').innerHTML = `<span class="mrr">${sen ? `${esc(q.a)}<b>${esc(q.o[m])}</b>${esc(q.b)}` : `<b class="jw" lang="en">${esc(q.w)}</b><i>＝</i><b>${esc(q.o[m])}</b>`}</span>${sen && q.z ? `<span class="mrz">${esc(q.z)}</span>` : ''}`;
+  const el = document.createElement('div'); el.className = 'splbox mrbox'; el.innerHTML = '<button type="button" class="t">✓ 真的<small>打 1 滴</small></button><button type="button" class="f">✗ 假的<small>還要找出對的，打 3 滴</small></button>'; box.appendChild(el);
+  const [t, f] = el.children, go = i => { if (s.answered || !el.isConnected) return; G.veil = false; answer(i); };
+  t.onclick = () => go(m); f.onclick = () => { if (s.answered || !el.isConnected) return; if (real) { go((q.c + 1) % 4); return; } G.veil = false; G.cur.x = 1; el.remove(); G.spKey = null; box.classList.remove('spl'); $('qAsk').textContent = '沒錯，是假的！那正確的是哪一個？'; const w = box.querySelector(`.opt[data-oi="${m}"]`); if (w) { w.disabled = true; w.classList.add('gone'); } SND.ok(0); keyTip(); };
+  G.spKey = c => { if (c === 'a' || c === 't') t.click(); else if (c === 'b' || c === 'f') f.click(); };
+}
+// 剪刀蟹：按選項＝剪掉它。剪了幾個記在 cur.x，收手或三個都剪掉就結算
+function snipUI(s){ s.bs.cut = 0; $('qOpts').classList.add('sn'); $('qAsk').textContent = '把錯的選項剪掉'; }
+function snipCut(s, oi){
+  const G = s.bs, box = $('qOpts'), q = DATA.bank[s.items[s.i]], b = box.querySelector(`.opt[data-oi="${oi}"]`); if (!b || b.disabled) return true;
+  if (oi === q.c) { G.cut = 1; setTimeout(() => answer((q.c + 1) % 4), 0); return true; }   // 剪到對的了
+  b.disabled = true; b.classList.add('snipd'); G.cur.x++; SND.ok(0); if (G.cur.x >= 3) { setTimeout(() => snipStop(s), RM() ? 0 : 320); return true; }
+  let x = box.querySelector('.skipbtn'); if (!x) { x = document.createElement('button'); x.type = 'button'; x.className = 'skipbtn'; x.onclick = () => snipStop(s); box.appendChild(x); }
+  x.innerHTML = `✋ 收手，打 ${G.cur.x === 2 ? 2 : 1} 滴<small>再剪對 ${3 - G.cur.x} 個就是 4 滴</small>`; return true;
+}
+function snipStop(s){ const G = s.bs; if (s !== session || s.answered || !G || !G.cur.x) return; G.cut = 1; answer(DATA.bank[s.items[s.i]].c); }
+// 墨漬：每個英文字蓋住 k 個字母，至少留兩個看得到。第一個字母不蓋
+const smOk = q => q.j === 'e' ? /^[a-z]{4,}$/.test(q.w) : q.o.every(x => x.length >= 4);
+function inkUI(k, q){
+  if (!k) return; const ink = el => { const t = el.textContent, P = [...t].map((c, i) => /[a-z]/i.test(c) && i ? i : -1).filter(i => i >= 0), S = new Set(shuffle(P).slice(0, Math.min(k, Math.ceil(t.length * .45), P.length - 1))); el.innerHTML = [...t].map((c, i) => S.has(i) ? `<i class="ink">${esc(c)}</i>` : esc(c)).join(''); };
+  if (q.j === 'e') { const w = $('qText').querySelector('.jw') || $('qText'); if (w.children.length === 0) ink(w); } else $('qOpts').querySelectorAll('.ow>span:first-child').forEach(ink);
+}
+// 眨眼貓頭鷹：熄燈之後題目看不到，想再看一眼要少打 1 滴
+function lightsOut(s){
+  const G = s.bs, t = $('qText'); G.lit = t.innerHTML; $('quiz').classList.add('lights');
+  t.innerHTML = '<span class="lid"><b>🌑 熄燈了</b><button type="button">👀 再看一眼（只打 1 滴）</button></span>';
+  t.querySelector('button').onclick = () => { if (s.answered || !G.lit) return; G.cur.x = 1; t.innerHTML = G.lit; G.lit = ''; $('quiz').classList.remove('lights'); };
 }
 
 // ---------- 深海歌姬：只給聲音。中文要自己按才看得到，看了少打 1 滴

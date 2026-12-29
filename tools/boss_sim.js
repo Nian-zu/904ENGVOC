@@ -50,6 +50,12 @@ function fight(B, p, f) {
     if (sec && s > sec) { s = sec; ok = false; }
     if (R.rule === 'spell') { ok = Math.random() < p.c - .06; h.x = Math.random() < .3 ? 1 : 0; s += 5; }   // 織字蛛后：會這個字的，也有三成會點錯一次
     if (R.rule === 'dictate') { ok = Math.random() < f.c - .10; const peek = Math.random() < .12, bad = Math.random() < .28; h.x = (peek ? 1 : 0) + (bad ? 2 : 0); s += 6; if (s > sec) { s = sec; ok = false; } }   // 聽寫：會這個字也不一定聽得出來、拼得對
+    // 故事裡的六隻
+    if (R.rule === 'snip') { h.x = 0; const pc = p[t]; for (let c = 0; c < 3; c++) { if (Math.random() < (1 - pc) * [.25, .4, .6][c]) { ok = false; break; } h.x++; ok = true; if (c < 2 && Math.random() < (1 - pc) * 1.1) break; } if (!h.x) ok = false; s += 2.5; sec = 0; }   // 剪越多個越容易剪到對的；不太會的人會先收手
+    if (R.rule === 'flash') { h.x = Math.random() < .3 ? 1 : 0; ok = Math.random() < p.s - (h.x ? 0 : .06); s += 5; sec = 0; }
+    if (R.rule === 'order') { ok = Math.random() < p.s + .04; h.x = Math.random() < (1 - p.s) * 2.2 + .1 ? 1 : 0; s += 12; sec = 0; }
+    if (R.rule === 'mirror') { const real = Math.random() < .45; ok = Math.random() < p[t] + (real ? .03 : 0); h.x = ok && !real ? 1 : 0; s += 2; sec = 0; }
+    if (R.rule === 'smear') { ok = Math.random() < p[t] - Q.part * .035; }
     if (R.rule === 'trial' && !ok && S.part < R.pass && Math.random() < .6) h.x = 1;   // 不會的題，六成的時候自己知道不會
     if (R.rule === 'bomb' && ok) { const aim = R.sec - (.6 + Math.random() * 2.6); if (Math.random() < .7 && s < aim) s = aim + gauss() * .35; if (s > R.sec) { s = R.sec; ok = false; } }   // 炸彈河豚：七成的時候敢等到最後
     if (R.rule === 'clock' && s >= Q.t) { s = Q.t; ok = false; }

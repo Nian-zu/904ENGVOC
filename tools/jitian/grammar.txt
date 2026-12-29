@@ -11,12 +11,12 @@
 36|event|The school holds many fun ___ every semester.|events|event=event,event's=event,an event=event|學校每學期都會舉辦許多有趣的活動。|複數
 36|modern|This is the ___ train station in Taiwan.|most modern|modern=modern,more modern=modern,modernly=modern|這是台灣最現代化的火車站。|最高級
 36|last|The heavy rain from the typhoon has ___ for three days.|lasted|last=last,lasts=last,lasting=last|颱風帶來的大雨已經持續三天了。|現在完成式
-36|continue|The teacher ___ the class after a short break.|continued|continue=continue,continues=continue,continuing=continue|短暫休息後，老師繼續上課。|過去式
+36|continue|The teacher ___ the class after a short break.|continued|continue=continue,to continue=continue,continuing=continue|短暫休息後，老師繼續上課。|過去式
 36|invasion|The country suffered two ___ in the last century.|invasions|invasion=invasion,invasion's=invasion,an invasion=invasion|這個國家在上個世紀遭受過兩次入侵。|複數
 37|insect|There are millions of ___ in the rainforest.|insects|insect=insect,insect's=insect,an insect=insect|雨林裡有數以百萬計的昆蟲。|複數
 37|flowerpot|Grandma keeps five small ___ on her sunny balcony.|flowerpots|flowerpot=flowerpot,flowerpot's=flowerpot,a flowerpot=flowerpot|奶奶在陽光充足的陽台上放了五個小花盆。|複數
 37|successful|She is the ___ student in our class.|most successful|successful=successful,more successful=successful,successfully=successful|她是我們班上最有成就的學生。|最高級
-37|danger|The hikers didn't know about the ___ of the mountain trail.|dangers|danger=danger,a danger=danger,danger's=danger|登山客們不知道那條山路的種種危險。|複數
+37|danger|The hikers didn't know about the ___ of the mountain trail.|dangers|dangers'=danger,a danger=danger,danger's=danger|登山客們不知道那條山路的種種危險。|複數
 37|skeleton|The museum has two dinosaur ___ in the main hall.|skeletons|skeleton=skeleton,skeleton's=skeleton,a skeleton=skeleton|博物館大廳裡有兩具恐龍骨骼。|複數
 37|protect|The baby turtles are ___ by volunteers on the beach.|protected|protect=protect,protects=protect,protecting=protect|小海龜在海灘上受到志工的保護。|被動語態
 37|advantage|Living near the MRT station has many ___.|advantages|advantage=advantage,advantage's=advantage,an advantage=advantage|住在捷運站附近有很多好處。|複數
@@ -24,7 +24,7 @@
 37|introduction|The speaker gave two short ___ before the show.|introductions|introduction=introduction,introduction's=introduction,an introduction=introduction|表演開始前，主持人做了兩段簡短的介紹。|複數
 37|disappear|The rabbit ___ into the forest before we could catch it.|disappeared|disappear=disappear,disappears=disappear,disappearing=disappear|我們還沒抓到兔子，牠就消失在森林裡了。|過去式
 38|fold|My little sister really enjoys ___ colorful paper into animals.|folding|fold=fold,folds=fold,folded=fold|我妹妹很喜歡把彩色紙摺成動物。|動名詞
-38|explain|Our science teacher always ___ difficult ideas very clearly.|explains|explain=explain,explaining=explain,explained=explain|我們的自然老師總是把困難的概念解釋得非常清楚。|第三人稱單數
+38|explain|Our science teacher always ___ difficult ideas very clearly.|explains|explain=explain,explaining=explain,to explain=explain|我們的自然老師總是把困難的概念解釋得非常清楚。|第三人稱單數
 38|basic|Learning ___ is the first step to cooking well.|basics|basic=basic,basically=basic,a basic=basic|學會基本功是把菜煮好的第一步。|複數
 38|design|This house was ___ by a famous artist.|designed|design=design,designs=design,designing=design|這棟房子是由一位有名的藝術家設計的。|被動語態
 38|crane|My classmates have folded over five hundred paper ___.|cranes|crane=crane,crane's=crane,a crane=crane|我的同學已經摺了五百多隻紙鶴。|複數
@@ -38,7 +38,7 @@
 39|simple|This math question is much ___ than the last one.|simpler|simple=simple,simplest=simple,simply=simple|這道數學題比上一題簡單多了。|比較級
 39|joyful|The children sang ___ as they walked home from school.|joyfully|joyful=joyful,more joyful=joyful,most joyful=joyful|孩子們放學走回家時開心地唱著歌。|副詞
 39|merry|They laughed ___ around the campfire all night.|merrily|merry=merry,merrier=merry,merriest=merry|他們整晚圍著營火開心地笑著。|副詞
-39|describe|The book ___ life in Taiwan a hundred years ago.|describes|describe=describe,describing=describe,described=describe|這本書描述了一百年前台灣的生活。|第三人稱單數
+39|describe|The book ___ life in Taiwan a hundred years ago.|describes|describe=describe,describing=describe,to describe=describe|這本書描述了一百年前台灣的生活。|第三人稱單數
 39|thesaurus|The library has several ___ on the second shelf.|thesauruses|thesaurus=thesaurus,thesaurus's=thesaurus,a thesaurus=thesaurus|圖書館第二層書架上有幾本同義詞詞典。|複數
 39|dictionary|Each student should bring two ___ to class.|dictionaries|dictionary=dictionary,dictionary's=dictionary,a dictionary=dictionary|每個學生都應該帶兩本字典來上課。|複數
 39|synonym|In English, the two words "glad" and "happy" are ___.|synonyms|synonym=synonym,synonym's=synonym,a synonym=synonym|「高興」和「快樂」這兩個字是同義字。|複數
@@ -54,7 +54,7 @@
 40|recipe|My mom has collected a lot of ___ from her friends.|recipes|recipe=recipe,recipe's=recipe,a recipe=recipe|我媽媽從朋友那裡收集了很多食譜。|複數
 40|peanut|He bought a bag of ___ at the baseball game.|peanuts|peanut=peanut,peanut's=peanut,a peanut=peanut|他在棒球賽時買了一包花生。|複數
 40|water|My little sister is ___ the flowers in the garden now.|watering|water=water,waters=water,watered=water|我妹妹現在正在花園裡澆花。|現在進行式
-40|serve|The breakfast shop ___ hot soy milk every morning.|serves|serve=serve,serving=serve,served=serve|這家早餐店每天早上供應熱豆漿。|第三人稱單數
+40|serve|The breakfast shop ___ hot soy milk every morning.|serves|serve=serve,serving=serve,to serve=serve|這家早餐店每天早上供應熱豆漿。|第三人稱單數
 40|carrot|The rabbits at the farm like to eat fresh ___.|carrots|carrot=carrot,carrot's=carrot,a carrot=carrot|農場裡的兔子喜歡吃新鮮的紅蘿蔔。|複數
 40|pepper|I bought three red ___ for the salad.|peppers|pepper=pepper,pepper's=pepper,a pepper=pepper|我買了三顆紅椒做沙拉。|複數
 40|onion|Please cut these two ___ into small pieces.|onions|onion=onion,onion's=onion,an onion=onion|請把這兩顆洋蔥切成小塊。|複數
@@ -71,7 +71,7 @@
 41|decorate|The streets are ___ with lanterns every year during the festival.|decorated|decorate=decorate,decorates=decorate,decorating=decorate|每年節慶期間，街道都會用燈籠裝飾。|被動語態
 41|needle|The nurse keeps all the used ___ in a special box.|needles|needle=needle,needle's=needle,a needle=needle|護士把所有用過的針放在一個特別的盒子裡。|複數
 41|calendar|My dad hung two new ___ on the wall for the new year.|calendars|calendar=calendar,calendar's=calendar,a calendar=calendar|爸爸為新年在牆上掛了兩本新月曆。|複數
-41|movement|The dancer's quick ___ surprised the whole audience.|movements|movement=movement,movement's=movement,a movement=movement|舞者快速的動作讓全場觀眾很驚訝。|複數
+41|movement|The dancer's quick ___ surprised the whole audience.|movements|movements'=movement,movement's=movement,a movement=movement|舞者快速的動作讓全場觀眾很驚訝。|複數
 41|honor|The firefighter was ___ by the mayor for his bravery.|honored|honor=honor,honors=honor,honoring=honor|那名消防員因英勇表現受到市長表揚。|被動語態
 42|suffer|My grandpa has ___ from back pain for many years.|suffered|suffer=suffer,suffers=suffer,suffering=suffer|我爺爺背痛已經很多年了。|現在完成式
 42|reduce|The prices of these toys have been ___ by half.|reduced|reduce=reduce,reduces=reduce,reducing=reduce|這些玩具的價格已經打了對折。|被動語態
@@ -83,7 +83,7 @@
 42|goal|Our team scored three ___ in the second half of the game.|goals|goal=goal,goal's=goal,a goal=goal|我們隊在下半場踢進了三球。|複數
 42|break out|A big fire ___ in the factory while the workers were sleeping.|broke out|break out=break out,breaks out=break out,breaking out=break out|工人們睡覺時，工廠發生了一場大火。|過去式
 42|rebuild|The old temple is being ___ after the big earthquake.|rebuilt|rebuild=rebuild,rebuilds=rebuild,rebuilding=rebuild|大地震後，那座老廟正在重建中。|被動語態
-42|effort|Thank you for all your ___ to help the poor children.|efforts|effort=effort,effort's=effort,an effort=effort|謝謝你為幫助貧困兒童所做的一切努力。|複數
+42|effort|Thank you for all your ___ to help the poor children.|efforts|efforts'=effort,effort's=effort,an effort=effort|謝謝你為幫助貧困兒童所做的一切努力。|複數
 42|deserve|Everyone in our class ___ a big hand for the great show.|deserves|deserve=deserve,deserving=deserve,deserved to=deserve|全班都值得為這場精彩的表演得到熱烈掌聲。|第三人稱單數
 43|mystery|The ocean is full of ___ that scientists can't explain yet.|mysteries|mystery=mystery,mystery's=mystery,a mystery=mystery|海洋充滿了科學家還無法解釋的謎團。|複數
 43|object|The museum shows many ___ from the Ming Dynasty.|objects|object=object,object's=object,an object=object|這間博物館展出許多明朝的文物。|複數
@@ -127,7 +127,7 @@
 46|threaten|The animals in the forest are ___ by the big fire.|threatened|threaten=threaten,threatens=threaten,threatening=threaten|森林裡的動物正受到大火的威脅。|被動語態
 46|physical|Running for thirty minutes every day keeps you ___ healthy.|physically|physical=physical,more physical=physical,most physical=physical|每天跑步三十分鐘讓你保持身體健康。|副詞
 46|harm|Nobody was ___ in the car accident last night.|harmed|harm=harm,harms=harm,harming=harm|昨晚的車禍中沒有人受傷。|被動語態
-46|thought|Thank you for sharing your ___ with the whole class.|thoughts|thought=thought,thought's=thought,a thought=thought|謝謝你和全班分享你的想法。|複數
+46|thought|Thank you for sharing your ___ with the whole class.|thoughts|thoughts'=thought,thought's=thought,a thought=thought|謝謝你和全班分享你的想法。|複數
 46|try out|Many students are ___ for the school band this week.|trying out|try out=try out,tries out=try out,tried out=try out|這星期有很多學生正在參加校樂隊的甄選。|現在進行式
 47|relate|This news story is closely ___ to our science lesson today.|related|relate=relate,relates=relate,relating=relate|這則新聞和我們今天的自然課密切相關。|過去分詞
 47|trap|Three miners have been ___ underground since this morning.|trapped|trap=trap,traps=trap,trapping=trap|三名礦工從今天早上就被困在地底下。|被動語態
@@ -244,7 +244,7 @@
 6|keep an eye on|Thanks for ___ my little brother while I was busy.|keeping an eye on|keep an eye on=keep an eye on,keeps an eye on=keep an eye on,kept an eye on=keep an eye on|謝謝你在我忙的時候幫我看著弟弟。|動名詞
 6|building|There are many tall ___ in downtown Taipei.|buildings|building=building,building's=building,a building=building|台北市中心有很多高樓大廈。|複數
 6|source|We should check different ___ before we believe the news.|sources|source=source,source's=source,a source=source|在相信新聞之前，我們應該查證不同的來源。|複數
-6|infection|Washing your hands can prevent many kinds of ___.|infections|infection=infection,infection's=infection,an infection=infection|洗手可以預防許多種感染。|複數
+6|infection|Washing your hands can prevent many kinds of ___.|infections|infections'=infection,infection's=infection,an infection=infection|洗手可以預防許多種感染。|複數
 6|negative|He is ___ than his brother about the future.|more negative|negative=negative,most negative=negative,negatively=negative|他對未來的看法比他哥哥還要悲觀。|比較級
 6|virus|Doctors are studying several new ___ this year.|viruses|virus=virus,virus's=virus,a virus=virus|醫生們今年正在研究幾種新病毒。|複數
 7|studio apartment|There are ten ___ in this building near the university.|studio apartments|studio apartment=studio apartment,studio apartment's=studio apartment,a studio apartment=studio apartment|大學附近的這棟大樓裡有十間套房。|複數

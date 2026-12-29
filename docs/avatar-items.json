@@ -1251,6 +1251,12 @@
      "en": "sweatband",
      "s": 90,
      "n": "2026-12-29"
+    },
+    {
+     "id": "captainhat",
+     "name": "船長帽",
+     "b": "story",
+     "how": "走完故事第 1 章「港口鎮」"
     }
    ]
   },
@@ -1892,6 +1898,24 @@
      "en": "cheer banner",
      "s": 140,
      "n": "2026-12-29"
+    },
+    {
+     "id": "fireflylamp",
+     "name": "螢火蟲燈",
+     "b": "story",
+     "how": "走完故事第 2 章「螢火森林」"
+    },
+    {
+     "id": "baton",
+     "name": "指揮棒",
+     "b": "story",
+     "how": "走完故事第 3 章「齒輪城」"
+    },
+    {
+     "id": "lastpage",
+     "name": "最後一頁",
+     "b": "story",
+     "how": "走完故事第 5 章「空白城堡」"
     }
    ]
   },
@@ -2313,6 +2337,42 @@
      "name": "小時鐘王",
      "b": "chronos",
      "how": "BOSS 戰打倒「時空之王」掉落"
+    },
+    {
+     "id": "snip",
+     "name": "小剪刀蟹",
+     "b": "snip",
+     "how": "BOSS 戰打倒「剪刀蟹」掉落"
+    },
+    {
+     "id": "blink",
+     "name": "小眨眼梟",
+     "b": "blink",
+     "how": "BOSS 戰打倒「眨眼貓頭鷹」掉落"
+    },
+    {
+     "id": "muddle",
+     "name": "小指揮家",
+     "b": "muddle",
+     "how": "BOSS 戰打倒「亂序指揮家」掉落"
+    },
+    {
+     "id": "mirra",
+     "name": "小魔鏡",
+     "b": "mirra",
+     "how": "BOSS 戰打倒「鏡子魔女」掉落"
+    },
+    {
+     "id": "smudge",
+     "name": "小墨團",
+     "b": "smudge",
+     "how": "BOSS 戰打倒「墨漬糊糊」掉落"
+    },
+    {
+     "id": "blank",
+     "name": "小國王",
+     "b": "blank",
+     "how": "BOSS 戰打倒「無字王」掉落"
     }
    ]
   },
@@ -2865,6 +2925,12 @@
      "en": "New Year's Eve",
      "s": 500,
      "n": "2026-12-29"
+    },
+    {
+     "id": "mirrorlake",
+     "name": "鏡湖",
+     "b": "story",
+     "how": "走完故事第 4 章「鏡湖」"
     }
    ]
   },
@@ -3641,6 +3707,19 @@
       "mod40",
       "myth1",
       "tower20"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "wordsaver",
+     "name": "找回文字的人",
+     "en": "Word Saver",
+     "r": 2,
+     "t": "ttl:wordsaver",
+     "need": [
+      "story1",
+      "story5",
+      "story6"
      ],
      "how": "集滿 3 個徽章"
     }
