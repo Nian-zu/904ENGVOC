@@ -1,0 +1,92 @@
+# 學生回報「不只一個答案對」之後，把短句子重看一遍，把也說得通的誘答拿掉（2026-12-29 起）
+7a40260d2d|celebrate,continue,interview,marry,steal,worry
+57cef15163|harm
+0df7f1efba|accept,mean
+cfde990b5e|stupid,wild,wonderful
+9d841a7a2d|beautiful,main,ugly
+3dbe285720|fine,healthy
+ce09c26b22|education,schedule
+951d8a0177|attend,miss,past,preview,repeat
+ea90941c55|design,find,wish
+773ae14e9b|vacation
+fb4754ceda|actor,break,holiday|The teacher said we have no ____ today, so I don't have to write anything tonight.
+4fba79e400|example,postcard,question|Thanks for the ____. Now I know how to get there.
+ecec3e4aa0|geographies,tickets
+0451e4dd1a|bedroom,scooter
+3f0a3ff244|copy,juice
+f54e15a9f0|private
+29e69da8eb|classmate,engineer,office
+98f7a643a9|bridge,magazine
+eb4e73b783|cook,offer,paper
+55c94b0dc3|appreciate,change,mind
+7a93bcd5d1|communicate,finish,invent
+238112bd9f|record,search
+19d3a0ea92|hardly
+41c10030b8|beautiful,generous
+6b053223be|dry,handsome,successful,useful
+60a82e088b|wrong
+5f6843312b|examine,grow
+8f09f491e1|holiday,hotel,story,topic,victory
+4d4fe856ca|carry,discover,sell,stay,test
+55e509865c|instead,later
+b7712237c2|blame,change,explore,free,guess
+7319f71b84|point,record,send,throw
+79a61f531f|menu,order,paper,present
+892c075b55|difficult,lucky,positive,real
+0e1612a937|elder,famous,noisy,present,wise
+b2383e3529|sick
+f4338fb9a4|embarrassed,ready
+d67c4b9ab0|join
+0bcc9a01f6|Indeed,Mark
+35deaa5ac6|However,Still
+34c7cbef72|allow,lend
+bc39c4238c|heavy,perfect,right
+c435f6df80|active,fast
+fc56b2fd05|heavy,strange
+d1c58ee181|Bring,Show
+4b18d1ce76|event,festival,research,show
+529fb0db73|fat,strange,terrible
+d127fe094d|bite,plan,protect
+b68567fb68|appreciate,design,put
+b6179dd540|windy,wonderful
+87fd16314b|accept,share
+94bb9448d0|similar
+97bd84760e|amazing,salty,valuable
+3db647e342|anxious,embarrassed,nervous,proud,terrible|Batman (蝙蝠俠) never laughs or tells jokes. He always looks ____.
+7e19811aa7|kick,return,sell
+4ecee7ed62|decorate,enjoy,wash
+1336bed7db|interesting,possible,strong
+579a3ce720|design,floor
+06a77e3212|design,meal
+95f26c09c4|awful,beautiful,crazy,fair
+7ed0bfd477|public,sick
+c3d48852c8|story
+a6fe8e53be|clock,race,voice
+d563f9f5e1|cheer,clean,necessary,ordinary,quick
+2b1278558c|brave,clean,creative
+5610988b9f|angry,different,strange|Don't ask ____ questions. Think before you speak!
+60e0c7ba1c|coat,coin,fork,mirror
+2f69f28d17|snake
+6e3e5c9220|cheap,creative,friendly
+56de948c62|kick,move,park,pick,rent,start
+7d2c79e92f|direct,fat,huge,thick
+c5d01dc59d|dry,extra
+723aaca104|singers
+4a4aa57ecb|announce,cover,sell
+84c4b3bc96|creative,excellent,valuable
+d92d3b5c86|hold,order
+673bc2ca14|explain,search
+fdb3db2e79|past,same
+0fab95a5c0|catch,lose,pull
+9b1678da84|get,pay,pick
+4f57fc47e9|cry,pray,smile
+365108d10f|borrow,change,find,require|There are two kinds of cake. Which one did you ____?
+35a357e1bc|alone,cheap,digital,enough,free
+da1badc8be|beautiful,late,poor
+7466a0c6a7|depend,move,raise
+872683af63|jackets,secrets
+a9eac48484|about,online,probably
+7b6dabe3d1|singer
+3606f62da8||Can you ____ your name for me? Is it L-I-N or L-I-M?
+3c2e724087||How do you ____ that word? Does it have one L or two?
+f3bbae211d||OK, I'll take it for 100 dollars. It's a(n) ____.

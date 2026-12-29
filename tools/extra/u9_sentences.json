@@ -72370,5 +72370,29 @@
   ],
   "c": 0,
   "zh": "這個極佳的網站是我們的國文老師做的。"
+ },
+ {
+  "w": "because",
+  "stem": "I always brush my teeth ＿＿ it's good for my health.",
+  "o": [
+   "because",
+   "although",
+   "unless",
+   "until"
+  ],
+  "c": 0,
+  "zh": "我總是會刷牙，因為這有助於健康。"
+ },
+ {
+  "w": "such",
+  "stem": "I have never seen ＿＿ a beautiful sunset before.",
+  "o": [
+   "such",
+   "so",
+   "very",
+   "too"
+  ],
+  "c": 0,
+  "zh": "我以前從來沒看過這麼美麗的日落。"
  }
 ]
