@@ -948,7 +948,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 @media (max-width:420px){.lnvs{gap:5px}.lnvs>div{padding:7px 9px}.lnvs b{font-size:1.05rem}.lnq{font-size:1.18rem}.lnck{padding:13px 12px}}
 @media (prefers-reduced-motion:no-preference){.lnck{animation:lnflip .42s cubic-bezier(.2,.9,.3,1.1)}@keyframes lnflip{from{transform:perspective(900px) rotateX(-68deg);opacity:0;transform-origin:50% 0}}.lnm .y{animation:okpop .45s cubic-bezier(.34,1.56,.64,1)}.lnr .lnb.big{animation:lnglow 2.4s ease-in-out infinite}@keyframes lnglow{50%{box-shadow:0 0 0 9px rgba(255,212,77,.16)}}}
 /* 故事卡片 */
-.feedback.haspic{position:relative}.feedback.haspic>b:first-of-type{padding-right:88px}.feedback>.wpic{position:absolute;right:12px;top:10px;font-size:2.3rem;line-height:1;letter-spacing:-.12em;padding-right:.12em}.lnvs .wpic{position:absolute;right:9px;top:7px;font-size:1.35rem;line-height:1;letter-spacing:-.1em}.lnvs .no .wpic{opacity:.75}.mnpair button.pc.up,.mnpair button.pc.ok{font-size:1.9rem;letter-spacing:-.08em}
+.feedback.haspic{position:relative}.feedback.haspic>b:first-of-type{padding-right:88px}.feedback:has(.lnvs)>.wpic{display:none}.feedback.haspic:has(.lnvs)>b:first-of-type{padding-right:0}.feedback>.wpic{position:absolute;right:12px;top:10px;font-size:2.3rem;line-height:1;letter-spacing:-.12em;padding-right:.12em}.lnvs .wpic{position:absolute;right:9px;top:7px;font-size:1.35rem;line-height:1;letter-spacing:-.1em}.lnvs .no .wpic{opacity:.75}.mnpair button.pc.up,.mnpair button.pc.ok{font-size:1.9rem;letter-spacing:-.08em}
 @media (prefers-reduced-motion:no-preference){.feedback>.wpic{animation:okpop .45s cubic-bezier(.34,1.56,.64,1)}}
 /* 字卡 */
 .sccard{border-radius:18px;padding:12px 14px 14px;background:radial-gradient(120% 120% at 100% 0,#fff,transparent 60%),linear-gradient(135deg,#e6f0ff,#f3e9ff);color:#1c2321;margin:0 0 14px;border:1px solid #cfd9f2}.sccard.hidden{display:none}.sccard h3{margin:0 0 8px;font-size:1.05rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sccard h3 small{color:#55616e;font-size:.82rem;font-weight:600}.sccard h3 em{margin-left:auto;font-style:normal;font-size:.86rem;color:#1c7a47}
@@ -2322,9 +2322,9 @@ const WK = {past: ['過去式', '說的是過去的事，動詞用過去式。',
   to: ['to ＋ 原形', 'to 後面接原形動詞。', ['want to', 'need to', 'decide to', 'too … to']], ger: ['V-ing 當名詞用', '介系詞後面、還有 enjoy、finish、keep 後面，動詞要用 V-ing。', ['for', 'after', 'without', 'enjoy', 'finish', 'keep']],
   imp: ['祈使句用原形', '一開頭就叫別人做事，用原形；叫別人不要做，前面加 Don\'t。', ['Please …', "Don't …", "Let's …"]], pas: ['be ＋ p.p.（被動）', '主詞是「被」做的，不是自己做的：be 動詞後面接過去分詞。', ['by …', 'was made', 'is called']],
   base: ['這裡要用原形', 'let、make、help ＋ 某人，後面的動詞用原形。主詞是 I、you 或兩個人以上，現在式也用原形。', ['let', 'make', 'help']], pl: ['單數還是複數', '看前面的字：兩個以上要加 s；不可數的名詞不加。', ['two', 'many', 'some', 'these', 'a lot of']], cmp: ['比較級、最高級', '兩個比用 -er 或 more；全部裡面最……用 the -est 或 the most。', ['than', 'the … in', 'of all']],
-  prep: ['介系詞', '時間點用 at、哪一天用 on、月份和年份用 in；固定搭配就整組一起記。', ['at 7:00', 'on Monday', 'in May', 'good at']], phr: ['片語', '整組一起記，不要一個字一個字翻。先看整句在說什麼，再挑意思。', []], sen: ['一個字很多意思', '同一個字放在不同句子意思不一樣，要看它前後的字。', []], voc: ['單字的意思', '', []]};
+  prep: ['介系詞', '時間點用 at、哪一天用 on、月份和年份用 in；固定搭配就整組一起記。', ['at 7:00', 'on Monday', 'in May', 'good at']], phr: ['片語', '整組一起記，不要一個字一個字翻。先看整句在說什麼，再挑意思。', []], sen: ['一個字很多意思', '同一個字放在不同句子意思不一樣，要看它前後的字。', []], voc: ['單字的意思', '', []], cap: ['會考題', '', []]};
 function ruleOf(q){
-  if (!q) return ''; if (q.k === 'prep') return 'prep'; if (q.k === 'phrase') return 'phr'; if (q.k === 'sense') return 'sen'; if (q.k === 'word') return 'voc';
+  if (!q) return ''; if (q.k === 'prep' || q.k === 'cap') return q.k; if (q.k === 'phrase') return 'phr'; if (q.k === 'sense') return 'sen'; if (q.k === 'word') return 'voc';
   if (q.k === 'jt') return q.j !== 'g' ? 'voc' : /複數|單數|不可數/.test(q.gp || '') && !/第三人稱/.test(q.gp) ? 'pl' : /級/.test(q.gp || '') ? 'cmp' : {'被動語態': 'pas', '現在完成式': 'perf', '過去式': 'past', '第三人稱單數': 's', '現在進行式': 'ing', '過去進行式': 'ing', '不定詞': 'to', '動名詞': 'ger', '未來式': 'will'}[q.gp] || '';
   if (q.k !== 'verb') return ''; const l = GL['v|' + q.w + '|' + q.o[q.c]] || '', y = String(q.y || '').split('。')[0], r = (re, t) => re.test(t);
   if (r(/被動|將被|：被/, l)) return 'pas'; if (r(/完成/, l)) return 'perf'; if (r(/進行/, l)) return 'ing'; if (r(/未來/, l)) return 'will'; if (r(/第三人稱/, l)) return 's';
@@ -2335,7 +2335,7 @@ function ruleOf(q){
 function wkResult(s){
   const r = $('rWk'); r.classList.add('hidden'); r.innerHTML = ''; if (s.bs || s.duel || s.arena || s.quiz && s.quiz.cn) return;
   const W = s.wrong.filter((w, i, a) => typeof w.st === 'number' && !isCn(w.st) && a.findIndex(x => x.st === w.st) === i), M = new Map(); W.forEach(w => { const k = ruleOf(DATA.bank[w.st]); if (k) M.set(k, (M.get(k) || []).concat(w)); });
-  const L = [...M].sort((a, b) => b[1].length - a[1].length), top = L.find(x => x[0] !== 'voc'); if (!top) return;
+  const L = [...M].sort((a, b) => b[1].length - a[1].length), top = L.find(x => x[0] !== 'voc' && x[0] !== 'cap'); if (!top) return;
   const [k, T] = top, R = WK[k], w = T.reduce((a, b) => { const len = x => (DATA.bank[x.st].a || '').length + (DATA.bank[x.st].b || '').length; return len(b) < len(a) ? b : a; }), q = DATA.bank[w.st], mx = L[0][1].length;
   const pool = DATA.bank.map((x, i) => i).filter(i => { const x = DATA.bank[i]; return x.cn == null && !s.items.includes(i) && (x.k === 'jt' ? x.u <= JT_EXAM[1] : x.k !== 'tb' && x.d <= todayIdx()) && ruleOf(x) === k; }), nw = pool.filter(i => !(EX.seen && EX.seen.has(qidOf(i))));
   r.innerHTML = `<h3>🔍 這次卡在哪裡 <small>錯的 ${W.length} 題，照規則分</small></h3>` + (L.length > 1 ? `<div class="wkbars">${L.slice(0, 4).map(([id, x]) => `<div class="${id === k ? 'on' : ''}"><span>${WK[id][0]}</span><i style="width:${Math.max(12, x.length / mx * 100)}%"></i><b>${x.length}</b></div>`).join('')}</div>` : '') +
