@@ -44,7 +44,7 @@ main{padding:18px 16px 40px}
 .field{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
 .label{font-weight:700;font-size:.95rem}
 .hint{color:var(--muted);font-size:.85rem}
-.seg{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:3px;background:var(--paper);flex-wrap:wrap}
+.seg{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:24px;padding:3px;gap:3px;background:var(--paper);flex-wrap:wrap}
 .seg button{border:0;background:transparent;color:var(--ink);padding:6px 14px;border-radius:999px;font-weight:500}
 .seg button[aria-pressed="true"]{background:var(--board);color:#fff}
 .seg.multi button::before{content:'☐ ';opacity:.6}
@@ -838,7 +838,7 @@ body.tabs #loginBox{display:none}
 .bmb{display:flex;gap:10px;align-items:center;flex:1 1 100%}.bmb>b{font-size:1.9rem;line-height:1;font-variant-numeric:tabular-nums;min-width:4.4em}.bmb.z2>b{color:#ffd75e}.bmb.z4>b{color:#ff8a7a}
 /* 試煉之塔 */
 .twcard{border-color:#8a7452}.twgo{font:inherit;width:100%;text-align:left;border:0;border-radius:14px;color:#fff;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 16px;background:linear-gradient(160deg,#24508a,#5a86b8 60%,#8a7452);margin-bottom:8px}.twgo b{font-size:1.1rem;display:block}.twgo .twn{display:block;margin-top:3px}.twgo .twn b{display:inline;color:#ffe27a}.twgo em{font-style:normal;font-weight:700;color:#ffe27a;white-space:nowrap}.twgo:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}
-.twt{display:grid;gap:2px;width:38px;padding-top:16px;position:relative}.twt::before{content:"";position:absolute;left:-3px;top:0;border:22px solid transparent;border-top:0;border-bottom:15px solid #c8413c}.twt i{height:7px;background:#3b4a5e;border-radius:2px}.twt i.on{background:#ffd75e}
+.twt{display:block;line-height:0;align-self:end;margin-bottom:-12px}
 .twpick{display:grid;gap:8px;margin-bottom:8px}.twpick>b{font-size:1.1rem}.twpick>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px}.twpick button{font:inherit;border:2px solid #c98a12;border-radius:14px;background:#fffaf0;color:#1c2321;cursor:pointer;padding:10px 6px;display:grid;justify-items:center;gap:1px;line-height:1.35;text-align:center}.twpick button i{font-style:normal;font-size:1.8rem}.twpick button small{font-size:.84rem}
 .rhero .hero{overflow:visible}
 @container (max-width:420px){.hcard .hn b{font-size:1.35rem}}
@@ -1272,7 +1272,7 @@ body.tabs #loginBox{display:none}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=a7e6f70f"></script>
+<script src="avatar.js?v=b61354cc"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -4557,7 +4557,7 @@ async function openYear(){
 }
 function yrClose(){ $('yearModal').classList.add('hidden'); YR = null; }
 const yrN = n => Number(n).toLocaleString(), yrD = d => `${+d.slice(5, 7)}/${+d.slice(8)}`;
-function yrHero(size){ return heroPic(heroMe(AV.norm(ME.a)), {size, mini: 1}); }
+function yrHero(size){ return heroPic(heroMe(AV.norm(ME.a)), {size, mini: 1, still: 1}); }
 function yrPages(y, m){
   const nm = esc($('meName').textContent.trim() || $('sname').value), H = [[5, 8, '🐓', '早起的鳥'], [8, 12, '☀️', '上午型'], [12, 13, '🍱', '午休戰士'], [13, 17, '🎒', '下午型'], [17, 19, '🌇', '放學就開工'], [19, 22, '🌙', '晚上最專心']].find(h => m.hr >= h[0] && m.hr < h[1]) || [0, 0, '🦉', '夜貓子（要早點睡！）'], P = [], add = (a, b, h) => P.push({a, b, h});
   const words = Math.round(m.n * 7.6 / 1000) * 1000, big = (n, u) => `<div class="yrbig"><b data-to="${n}">${yrN(n)}</b> ${u}</div>`;
@@ -4573,12 +4573,12 @@ function yrPages(y, m){
 }
 function yrPoster(){   // 一張可以存的海報：自己畫成 SVG，再轉成 PNG
   const m = YR.m, W = 540, H = 720, t = (x, y, z, s, f, o) => `<text x="${x}" y="${y}" font-size="${z}" font-weight="800" fill="${f || '#fff'}" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" ${o || ''}>${s}</text>`;
-  const fire = (x, y, r, c, n = 14) => Array.from({length: n}, (_, i) => { const a = i / n * 6.283, q = .45 * r; return `<path d="M${(x + Math.cos(a) * q).toFixed(1)} ${(y + Math.sin(a) * q).toFixed(1)} L${(x + Math.cos(a) * r).toFixed(1)} ${(y + Math.sin(a) * r).toFixed(1)}" stroke="${c}" stroke-width="3" stroke-linecap="round"/><circle cx="${(x + Math.cos(a) * r * 1.14).toFixed(1)}" cy="${(y + Math.sin(a) * r * 1.14).toFixed(1)}" r="2.4" fill="${c}"/>`; }).join('');
+  const sky = AV.scene('newyear').replace(/<svg [^>]*?viewBox="([^"]*)"[^>]*>/, '<svg x="0" y="0" width="540" height="436" viewBox="$1" preserveAspectRatio="xMidYMax slice">');
   const box = (x, y, n, l) => `<rect x="${x}" y="${y}" width="236" height="84" rx="18" fill="#fff" opacity=".1"/>` + t(x + 118, y + 43, 34, n, '#ffe27a') + t(x + 118, y + 69, 17, l, '#dfe6ff'), hero = yrHero(280).replace(/<svg [^>]*?viewBox="([^"]*)"[^>]*>/, '<svg x="120" y="84" width="300" height="346" viewBox="$1">');
   const last = m.tw ? [`第 ${m.tw} 層`, '試煉之塔'] : m.bw ? [`${m.bw} 種`, '打倒的 BOSS'] : [`${m.pf} 份`, '全對的考卷'], name = esc($('sname').value.trim());
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><defs><linearGradient id="yrg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10162f"/><stop offset=".55" stop-color="#3a2468"/><stop offset="1" stop-color="#8a3a6b"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#yrg)"/>
-    ${fire(92, 120, 46, '#ffe27a')}${fire(450, 96, 58, '#7fe3f2', 18)}${fire(470, 300, 34, '#f7b3d2')}${fire(66, 318, 38, '#9fdca8')}
-    ${t(270, 66, 46, YR.y, '#fff', 'letter-spacing="8"')}${hero}
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><defs><linearGradient id="yrg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10162f"/><stop offset=".55" stop-color="#3a2468"/><stop offset="1" stop-color="#8a3a6b"/></linearGradient><linearGradient id="yrf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c2566" stop-opacity="0"/><stop offset="1" stop-color="#402668"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#yrg)"/>
+    ${sky}<rect x="0" y="300" width="540" height="137" fill="url(#yrf)"/>
+    ${t(270, 66, 46, YR.y, '#fff', 'letter-spacing="8" stroke="#1a1440" stroke-width="9" stroke-linejoin="round" paint-order="stroke"')}${hero}
     ${t(270, 466, 30, `${name} 的英文年度回顧`)}${t(270, 493, 17, `Lv.${ME.lv}${ttlOf(ME.a) ? '・' + esc(ttlOf(ME.a).name) : ''}`, '#ffd9ec')}${box(28, 508, yrN(m.n) + ' 題', '寫過的題目')}${box(276, 508, yrN(m.w) + ' 個', '碰過的單字')}${box(28, 602, m.run >= 3 ? m.run + ' 天' : m.d + ' 天', m.run >= 3 ? '最長連續' : '來練習的日子')}${box(276, 602, last[0], last[1])}${t(270, 709, 14, '永中每日背英單', '#cdbfe6')}</svg>`;
 }
 function yrPng(){   // 回傳 PNG 的網址；轉不成就用 SVG
@@ -5361,7 +5361,7 @@ const twGuard = lv => (lv + 1) % 5 === 0 ? 'chaos' : TWG[lv % TWG.length];
 function drawTower(){
   const T = TWO(), el = $('twCard'); if (!T) { el.classList.add('hidden'); return; }
   const nx = T.pay.find(x => x[0] > T.mine), gf = T.gift.find(x => x[0] > T.best), cap = T.b.top;
-  el.innerHTML = `<h3>🗼 試煉之塔 <small>一個人往上爬，每過一層選一個祝福</small></h3><button type="button" class="twgo" id="twGo"><span class="twt" aria-hidden="true">${Array.from({length: 10}, (_, i) => `<i class="${T.mine >= cap - i * 3 ? 'on' : ''}"></i>`).join('')}</span><span><b>${T.w.icon} 這星期是${esc(T.w.name)}</b>${esc(T.w.say)}<span class="twn">這星期 <b>${T.mine}</b> 層・最高 <b>${T.best}</b> 層</span></span><em>${T.mine ? '再爬一次' : '開始爬'} →</em></button>` +
+  el.innerHTML = `<h3>🗼 試煉之塔 <small>一個人往上爬，每過一層選一個祝福</small></h3><button type="button" class="twgo" id="twGo"><span class="twt">${AV.towerPic(T.mine, cap, 74)}</span><span><b>${T.w.icon} 這星期是${esc(T.w.name)}</b>${esc(T.w.say)}<span class="twn">這星期 <b>${T.mine}</b> 層・最高 <b>${T.best}</b> 層</span></span><em>${T.mine ? '再爬一次' : '開始爬'} →</em></button>` +
     `<div class="hint">${nx ? `這星期爬到第 ${nx[0]} 層 +${nx[1]} 🪙` : '這星期的代幣都拿到了'}${gf ? `・第一次到第 ${gf[0]} 層送「${esc(itemOf(gf[1]).name)}」` : ''}。樓層每星期一重新算，規則也會換。${T.top.length ? `<br>這星期爬最高：${T.top.map((x, i) => `${['🥇', '🥈', '🥉', '', ''][i]}${esc(x.given)} ${x.f}`).join('　')}` : ''}</div><div class="hint tmmsg" id="twMsg" role="status"></div>`;
   el.classList.remove('hidden'); $('twGo').onclick = startTower;
 }
