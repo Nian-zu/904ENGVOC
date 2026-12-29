@@ -7,6 +7,7 @@ const AV = ctx.window.AV, A = AV.art, bad = [], num = (t, re) => (t.match(re) ||
 const cat = k => J.cats.find(c => c.key === k).items, need = JSON.parse(num(gs, /const PET_NEED = (\[[\d, ]+\]);/) || '[]');
 AV.items = J; J.cats.forEach(c => { AV.map[c.key] = {}; c.items.forEach(i => { AV.map[c.key][i.id] = i; }); });
 // 0) 程式要讀得進去：少一個引號，整個網頁就打不開（2026-12-25 差點推上去）
+['avatar.js', 'case.js', 'grammar.js', 'isle.js', 'story.js', 'world.js'].forEach(f => { try { new vm.Script(read('docs', f)); } catch (e) { say(0, `${f} 有語法錯誤：${e.message}`); } });
 [...web.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).concat(gs).forEach((t, i, L) => { try { new vm.Script(t); } catch (e) { say(0, `${i === L.length - 1 ? 'Code.gs' : 'index.html 的程式'}有語法錯誤：${e.message}`); } });
 // 同一個 id 用兩次：後面那個會一直沒反應（2026-12-25 廣場和押自己的卡片撞名）
 { const n = {}; for (const m of web.replace(/<script>[\s\S]*?<\/script>/g, '').matchAll(/ id="([\w-]+)"/g)) n[m[1]] = (n[m[1]] || 0) + 1; Object.keys(n).forEach(k => say(n[k] === 1, `index.html 有 ${n[k]} 個 id="${k}"`)); }

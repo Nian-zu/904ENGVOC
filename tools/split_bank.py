@@ -83,6 +83,8 @@ def main():
     assert n == 1, 'index.html 裡找不到 V3V（3D 舞台的版本）'
     h2, n = re.subn(r"const LKV = '\w+';", f"const LKV = '{stamp(['dict.json'])}';", h2)
     assert n == 1, 'index.html 裡找不到 LKV（點字查中文的字典版本）'
+    h2, n = re.subn(r"const GMV = '\w+'", f"const GMV = '{stamp(['grammar.js'])}'", h2)
+    assert n == 1, 'index.html 裡找不到 GMV（文法小教室的版本）'
     h2, n = re.subn(r"const CSV = '\w+';", f"const CSV = '{stamp(['case.js'])}';", h2)
     assert n == 1, 'index.html 裡找不到 CSV（本週案件的版本）'
     h2, n = re.subn(r"const WDV = '\w+';", f"const WDV = '{stamp(['world.js'])}';", h2)
