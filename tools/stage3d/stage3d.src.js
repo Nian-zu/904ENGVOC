@@ -23,7 +23,7 @@ function cut(svg, key){
   if (CACHE.has(key)) return CACHE.get(key);
   const p = new Promise((ok, no) => {
     const d = new DOMParser().parseFromString(svg, 'text/html').querySelector('svg'); if (!d) { no(new Error('svg')); return; }
-    d.querySelectorAll('.hfx').forEach(x => x.remove()); d.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+    d.querySelectorAll('.hfx,.hsh').forEach(x => x.remove()); d.querySelectorAll('[opacity]').forEach(x => { const o = +x.getAttribute('opacity'), n = x.tagName.toLowerCase(); if (o < .8 && (n === 'circle' && +x.getAttribute('r') >= 70 || n === 'ellipse' && /^#000/.test(x.getAttribute('fill')) || n === 'path' && / A9\d 9\d /.test(x.getAttribute('d')))) x.remove(); });   // 身後的大光圈和腳下的影子不要剪進紙片（會變成一整塊白色） d.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
     const v = (d.getAttribute('viewBox') || '0 0 100 100').split(/[\s,]+/).map(Number), H = 460, w = Math.round(H * v[2] / v[3]), pad = 14; d.setAttribute('width', w); d.setAttribute('height', H);
     const im = new Image(); im.onerror = () => no(new Error('img'));
     im.onload = () => {
@@ -71,6 +71,21 @@ function base(fog, near, far){
   const s = new Scene(); s.fog = new Fog(fog, near, far); s.cam = new PerspectiveCamera(36, 1, .1, 120); s.anim = []; s.fxg = new Group(); s.add(s.fxg, s.cam);
   s.veil = new Mesh(new PlaneGeometry(60, 60), new MeshBasicMaterial({color: '#07051a', transparent: true, opacity: 0, depthTest: false, depthWrite: false, fog: false})); s.veil.position.z = -5; s.veil.renderOrder = 1; s.veil.visible = false; s.cam.add(s.veil);
   s.add(new HemisphereLight('#ffffff', '#8a7f9c', 2.1)); const d = new DirectionalLight('#fff3d6', 2); d.position.set(-4, 8, 6); s.add(d); return s;
+}
+// ---------- 遠景：用 avatar.js 的場景圖當立體書的背板（只取下半部的山、樹、珊瑚，上緣淡出接到天空）。網頁沒有給 o.back 就跟以前一樣只有漸層
+const BACK = {forest: ['meadow', 116], grave: ['shadow', 40], sea: ['sea', 120], lava: ['volcano', 70], ice: ['snow', 80], eclipse: ['starfall', 150], space: ['galaxy', 180], desert: ['dune', 120], bamboo: ['bamboo', 90], cave: ['cavern', 60]};
+function backdrop(s, k, give){
+  const B = BACK[k], svg = B && give && give(B[0]); if (!svg) return;
+  const d = new DOMParser().parseFromString(svg, 'text/html').querySelector('svg'); if (!d) return;
+  const W0 = 1200, h = 262 - B[1], ph = Math.min(7.4, 30 * h / 400), H0 = Math.round(W0 * h / 400); d.querySelectorAll('.px,.sfi,.spl').forEach(x => x.remove());
+  d.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); d.setAttribute('viewBox', `0 ${B[1]} 400 ${h}`); d.setAttribute('preserveAspectRatio', 'none'); d.setAttribute('width', W0); d.setAttribute('height', H0);
+  const im = new Image(); im.onload = () => {
+    if (W !== s) return; const c = document.createElement('canvas'); c.width = W0; c.height = H0; const x = c.getContext('2d'); x.drawImage(im, 0, 0, W0, H0);
+    const f = x.createLinearGradient(0, H0 * .55, 0, H0); f.addColorStop(0, rgba(THEME[k].fog, 0)); f.addColorStop(1, rgba(THEME[k].fog, .7)); x.fillStyle = f; x.fillRect(0, 0, W0, H0);
+    const g = x.createLinearGradient(0, 0, 0, H0); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.42, 'rgba(0,0,0,1)'); x.globalCompositeOperation = 'destination-in'; x.fillStyle = g; x.fillRect(0, 0, W0, H0);
+    const t = new CanvasTexture(c); t.colorSpace = SRGBColorSpace; const m = new Mesh(new PlaneGeometry(30, ph), new MeshBasicMaterial({map: t, transparent: true, opacity: 0, fog: false, depthWrite: false})); m.position.set(0, ph / 2 - .45, -12.5); m.renderOrder = -1; s.add(m); if (k === 'grave') { const o = s.getObjectByName('moon'); if (o) o.visible = false; } tw(500, a => { m.material.opacity = a; }, null, 'back');
+  };
+  im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(d));
 }
 // ---------- BOSS 競技場
 function arena(id, tint){
@@ -145,7 +160,7 @@ export function mount(el, o){
   snd = o.snd || snd; if (o.slow && !low) slowCb = o.slow;
   if (!R) { R = new WebGLRenderer({antialias: devicePixelRatio < 2, powerPreference: 'low-power'}); R.setPixelRatio(Math.min(devicePixelRatio, 1.75)); R.domElement.className = 's3c'; R.domElement.setAttribute('aria-hidden', 'true'); R.domElement.addEventListener('webglcontextlost', () => { stop(); if (o.lost) o.lost(); }); }
   if (box !== el) { box = el; el.prepend(R.domElement); if (ro) ro.disconnect(); ro = new ResizeObserver(fit); ro.observe(el); if (io) io.disconnect(); io = new IntersectionObserver(e => { vis = e[e.length - 1].isIntersecting; }); io.observe(el); }
-  const id = o.tower ? 'tower' : o.id; if (!W || W.who !== id || W.run !== o.run) { wipe(); W = o.tower ? tower() : arena(o.id, o.tint); W.run = o.run; fit(); if (!o.tower) W.cam.position.copy(W.pos).add(new Vector3(RM ? 0 : -5, 2, 2)); R.compile(W, W.cam); warm = performance.now() + 1500; }
+  const id = o.tower ? 'tower' : o.id; if (!W || W.who !== id || W.run !== o.run) { wipe(); W = o.tower ? tower() : arena(o.id, o.tint); W.run = o.run; if (!o.tower) try { backdrop(W, OF[o.id] || 'castle', o.back); } catch (e) {} fit(); if (!o.tower) W.cam.position.copy(W.pos).add(new Vector3(RM ? 0 : -5, 2, 2)); R.compile(W, W.cam); warm = performance.now() + 1500; }
   sync(o); if (!raf) { last = 0; raf = requestAnimationFrame(loop); }
 }
 // ===== 特效 =====

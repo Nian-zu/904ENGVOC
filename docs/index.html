@@ -139,7 +139,7 @@ input[type=text]{flex:1;min-width:200px}
 .wrong .a b{color:var(--ok)}
 .wrong .a s{color:var(--bad)}
 .hidden{display:none !important}
-.board{margin-top:16px}
+.board{margin-top:16px}.board.panel{gap:12px}.board .sortseg,.board .bdrange{margin:0}
 .board h2{margin:0;font-size:1.1rem}
 .board table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .board th,.board td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left}
@@ -151,7 +151,7 @@ input[type=text]{flex:1;min-width:200px}
 .board tr.r3 .rk{background:#e8c7a6;border-color:#e8c7a6;color:#3a2410}
 .board tr.me td{font-weight:700}
 .board .empty{color:var(--muted);padding:12px 0}
-.titles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0 12px}
+.titles{display:grid;grid-template-columns:repeat(auto-fill,minmax(136px,1fr));gap:8px;margin:10px 0 12px}
 .ttl{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--paper)}
 .ttl b{display:block;font-size:.8rem;color:var(--muted)}
 .ttl .who{font-weight:900;font-size:1.02rem;margin:2px 0}
@@ -245,7 +245,7 @@ input[type=text]{flex:1;min-width:200px}
 #tbStat.try{color:#9a6700}
 .taskban.done{border-color:var(--ok);background:#e9f7ee}
 .pinmsg{font-weight:900;font-size:.92rem}
-svg.avatar{border-radius:50%;display:block;flex:none}
+svg.avatar{border-radius:50%;display:block;flex:none}svg.avatar.thx{border-radius:16%}
 .mecard{display:flex;align-items:center;gap:14px;padding:10px 12px;margin:10px 0 4px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 .meav{padding:0;border:0;background:none;cursor:pointer;border-radius:50%}
 .meav svg.avatar{width:76px;height:76px;box-shadow:0 0 0 3px var(--chalk)}
@@ -289,9 +289,9 @@ svg.avatar{border-radius:50%;display:block;flex:none}
 .podium .medal{font-size:1.3rem;line-height:1}
 .board td .nmav{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
 .board td .nmav svg.avatar{width:28px;height:28px}
-.board .lvs{font-size:.72rem;font-weight:900;color:var(--muted);margin-left:2px}
-.mebtns{display:flex;flex-direction:row;flex-wrap:wrap;gap:6px;flex-basis:100%}
-.mebtns .ghostbtn{flex:1 1 auto}
+.board td.sno{white-space:nowrap;letter-spacing:-.02em;font-size:.86rem;color:var(--muted)}.board th{white-space:nowrap}@media (max-width:480px){.board .seg button{padding-left:9px;padding-right:9px}.board .seg{border-radius:20px}.board th,.board td{padding:7px 3px}.board td.n,.board th.n{padding-left:5px}.board td.sno{font-size:.8rem}}.board .lvs{font-size:.72rem;font-weight:900;color:var(--muted);margin-left:2px}
+.mebtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(62px,1fr));gap:6px;flex-basis:100%;width:100%}
+.mebtns .ghostbtn{display:grid;justify-items:center;align-content:center;gap:3px;padding:9px 2px 7px;font-size:.84rem;line-height:1.2;white-space:nowrap;position:relative;min-height:62px;background:var(--card)}.mebtns .ghostbtn.hidden{display:none}.mebtns i{font-style:normal;font-size:1.5rem;line-height:1.1}.mebtns .hnew{position:absolute;top:-5px;right:-3px;font-size:.66rem;padding:1px 6px;margin:0}
 .mecard{flex-wrap:wrap}
 .meinfo{flex:1;min-width:160px}
 .petbox{flex-basis:100%;margin-top:0}
@@ -331,7 +331,7 @@ svg.avatar{border-radius:50%;display:block;flex:none}
 .chcard{border:2px solid #f2c94c;border-radius:16px;padding:12px 14px;margin:0 0 14px;background:linear-gradient(180deg,#fffaf0,var(--paper))}
 .chcard h3{margin:0 0 8px;font-size:1.05rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .chcard h3 small{font-weight:600;color:var(--muted);font-size:.8rem}
-.qrow{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--line)}
+.qrow{display:grid;grid-template-columns:2.7rem 1fr auto;gap:4px 10px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--line)}
 .qrow .tier{font-size:.8rem;letter-spacing:-2px}
 .qrow .qt{font-size:.92rem}
 .qrow .qc{font-weight:800;font-size:.85rem;color:#a27400;white-space:nowrap}
@@ -349,7 +349,7 @@ svg.avatar{border-radius:50%;display:block;flex:none}
 .kbpass .zh{color:var(--muted);font-size:.9rem}
 .sentence.kbread{font-size:.98rem;line-height:1.6;text-align:left;max-height:52vh;overflow:auto;padding-right:4px}
 .kbz{display:block;margin-top:8px;color:var(--muted);font-size:.92rem}
-.bdweek{font:inherit;font-size:.85rem;border:1px solid var(--line);border-radius:10px;padding:4px 6px;background:#fff;color:inherit;margin-left:4px}
+.bdweek{font:inherit;font-size:.85rem;border:1px solid var(--line);border-radius:10px;padding:4px 6px;background:var(--paper);color:inherit;margin-left:4px}
 .bdweek.on{border-color:#c8473a;color:#c8473a;font-weight:700}
 .bdrange{margin:6px 0 0;color:var(--muted);font-size:.85rem}
 .survbox{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
@@ -464,7 +464,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
 .bsday{font:inherit;width:100%;text-align:left;border:0;border-radius:14px;color:#fff;cursor:pointer;display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;padding:6px 14px 6px 8px;margin-bottom:8px;background:radial-gradient(130% 170% at 12% 15%,var(--b),var(--a) 76%)}
 .bsday svg{width:92px;height:92px}.bsday>span{display:grid;gap:2px}.bsday b{font-size:1.15rem}.bsday em{font-style:normal;font-weight:700;color:#ffd75e}
 #rBoss{margin-bottom:14px}.bsres{display:grid;gap:6px;padding:12px 4px 0;line-height:1.6}
-@media (max-width:420px){#quiz.bossmode #ttsBtn{display:none}.arena{grid-template-columns:84px minmax(0,1fr);padding:6px 10px 8px 6px;gap:2px 8px}.arena .pic{height:84px}.arena .pic svg{width:84px;height:84px}.arena .say span{font-size:.92rem}.arena .say small{font-size:.8rem}.bsone svg{width:104px;height:104px}.bsgrid{grid-template-columns:repeat(2,minmax(0,1fr))}#quiz.bossmode .opt{padding:9px 12px}#quiz.bossmode .opts{gap:8px}#quiz.bossmode .sentence{margin:4px 0 12px}}
+@media (max-width:420px){#quiz.bossmode #ttsBtn{display:none}.arena{grid-template-columns:84px minmax(0,1fr);padding:6px 10px 8px 6px;gap:2px 8px}.arena .pic{height:84px}.arena .pic svg{width:84px;height:84px}.arena .say span{font-size:.92rem}.arena .say small{font-size:.8rem}.bsone svg{width:104px;height:104px}.bsgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.bsgrid:not(.tm3)>.bscard:last-child:nth-child(odd){grid-column:1/-1}#quiz.bossmode .opt{padding:9px 12px}#quiz.bossmode .opts{gap:8px}#quiz.bossmode .sentence{margin:4px 0 12px}}
 @media (prefers-reduced-motion: no-preference){
 .arena .pic svg{animation:bsidle 2.8s ease-in-out infinite}.bscard:not(.off):hover svg,.bsday:hover svg{animation:bsidle 1.2s ease-in-out infinite}
 .arena .pic.hit svg{animation:bshit .42s}.arena .pic.bite svg{animation:bsbite .5s}
@@ -529,8 +529,8 @@ button.tmbar{cursor:pointer}.tmbar em{font-style:normal;font-weight:700;color:#f
 @keyframes tin{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
 .taskban.owe{background:#fff6e6;border-color:#f0b45a}
 .owelist{display:flex;flex-direction:column;gap:6px;width:100%}
-.owerow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #f3d9a8;border-radius:10px;padding:7px 10px;font-size:.9rem}
-.owerow b{white-space:nowrap}.owerow .sp{margin-left:auto}
+.owerow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;background:#fff;border:1px solid #f3d9a8;border-radius:10px;padding:7px 10px;font-size:.9rem}
+.owerow b{white-space:nowrap}.owerow small{display:block;color:var(--muted);font-size:.82rem}.owerow .sp{margin-left:auto}
 .owerow button{font:inherit;font-size:.88rem;font-weight:800;border-radius:99px;border:0;background:#e8742c;color:#fff;padding:5px 14px;cursor:pointer}
 .actions .quitbtn{margin-right:auto;font-size:.85rem;padding:6px 12px;opacity:.75}
 .actions .quitbtn.armed{opacity:1;background:#fdeaea;border-color:#e2445f;color:#c8333f;font-weight:800}
@@ -706,8 +706,8 @@ body.tabs #loginBox{display:none}
   body.tabs header.top h1{font-size:.98rem;letter-spacing:0}body.tabs header.top{padding:9px 16px}body.tabs header.top .wrap{flex-wrap:nowrap;align-items:center}body.tabs header.top .today{font-size:.82rem;white-space:nowrap}
 }
 .agcard{border-color:var(--board)}.aggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:8px;margin-top:4px}
-.aggrid button{font:inherit;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;padding:8px 10px;min-height:62px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 9px;align-items:center;line-height:1.35}.aggrid i{font-style:normal;font-size:1.6rem;line-height:1}.aggrid b{display:block;font-size:.98rem}.aggrid small{color:var(--muted);display:block;font-size:.8rem}
-@media (max-width:640px){.aggrid{grid-template-columns:1fr 1fr}.aggrid button{padding:7px 8px;gap:0 7px}.aggrid i{font-size:1.35rem}.aggrid b{font-size:.92rem}.aggrid small{font-size:.76rem}}
+.aggrid button{font:inherit;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;padding:8px 10px;min-height:62px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 9px;align-items:center;line-height:1.35}.aggrid i{font-style:normal;font-size:1.6rem;line-height:1;width:40px;display:grid;place-items:center}.aggrid i svg{display:block;margin:-6px}.aggrid b{display:block;font-size:.98rem}.aggrid small{color:var(--muted);display:block;font-size:.8rem}
+@media (max-width:640px){.aggrid{grid-template-columns:1fr 1fr}.aggrid button{padding:7px 8px;gap:0 7px}.aggrid i{font-size:1.35rem;width:34px}.aggrid b{font-size:.92rem}.aggrid small{font-size:.76rem}}
 .aggrid .hot{border:2px solid #d8402f}.aggrid .done{opacity:.72;border-style:dashed}.aggrid .done b::after{content:' ✓';color:var(--ok)}
 /* ===== 年度回顧 ===== */
 .yrcard{font:inherit;color:#fff;cursor:pointer;text-align:left;width:100%;border:0;border-radius:16px;padding:13px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:linear-gradient(105deg,#1b2350,#6a2f78 60%,#c2446a)}.yrcard i{font-style:normal;font-size:2rem;line-height:1}.yrcard span b{display:block;font-size:1.1rem}.yrcard small{color:#f3dff0}
@@ -922,7 +922,7 @@ body.tabs #loginBox{display:none}
       <div class="xpbar" aria-hidden="true"><span id="meXpBar"></span></div>
       <div class="xptxt" id="meXp"></div>
     </div>
-    <div class="mebtns"><button type="button" class="ghostbtn" id="meEdit">🎨 換造型</button><button type="button" class="ghostbtn" id="meTr">🎁 寶物</button><button type="button" class="ghostbtn" id="meShop">🛒 商店</button><button type="button" class="ghostbtn" id="meGift">💝 送禮物</button><button type="button" class="ghostbtn hidden" id="meTtl">🎖️ 稱號</button><button type="button" class="ghostbtn hidden" id="meAsk">✍️ 出題</button><button type="button" class="ghostbtn" id="meDuel">🤺 單字對戰</button><button type="button" class="ghostbtn" id="meBoss">👹 BOSS 戰</button></div>
+    <div class="mebtns"><button type="button" class="ghostbtn" id="meEdit"><i>🎨</i>換造型</button><button type="button" class="ghostbtn" id="meTr"><i>🎁</i>寶物</button><button type="button" class="ghostbtn" id="meShop"><i>🛒</i>商店</button><button type="button" class="ghostbtn" id="meGift"><i>💝</i>送禮物</button><button type="button" class="ghostbtn hidden" id="meTtl"><i>🎖️</i>稱號</button><button type="button" class="ghostbtn hidden" id="meAsk"><i>✍️</i>出題</button><button type="button" class="ghostbtn" id="meDuel"><i>🤺</i>單字對戰</button><button type="button" class="ghostbtn" id="meBoss"><i>👹</i>BOSS 戰</button></div>
       <div class="petbox hidden" id="petBox"></div>
   </div>
   <div class="taskban owe hidden" id="oweBan">
@@ -1249,9 +1249,9 @@ body.tabs #loginBox{display:none}
   <p class="bdrange" id="bdRange"></p>
   <div class="seg sortseg" role="group" aria-label="班級">
     <button data-bc="" aria-pressed="true">三班一起</button>
-    <button data-bc="904" aria-pressed="false">只看 904</button>
-    <button data-bc="915" aria-pressed="false">只看 915</button>
-    <button data-bc="916" aria-pressed="false">只看 916</button>
+    <button data-bc="904" aria-pressed="false" aria-label="只看 904">904</button>
+    <button data-bc="915" aria-pressed="false" aria-label="只看 915">915</button>
+    <button data-bc="916" aria-pressed="false" aria-label="只看 916">916</button>
   </div>
   <div class="seg sortseg" role="group" aria-label="題型">
     <button data-bt="all" aria-pressed="true">📗 單字書</button>
@@ -1272,7 +1272,7 @@ body.tabs #loginBox{display:none}
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=245d57a0"></script>
+<script src="avatar.js?v=061dde71"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -2221,7 +2221,7 @@ function drawTtlBtn(){
   const b = $('meTtl'), on = ttlOn() && ME && PIN_OK && heroOn(); b.classList.toggle('hidden', !on); if (!on) return;
   let seen = []; try { seen = JSON.parse(localStorage.getItem('ttlSeen|' + ME.seat) || '[]'); } catch (e) {}
   const n = ttlGot(myBadges()).filter(i => !seen.includes(i.id)).length;
-  b.innerHTML = `🎖️ 稱號${n ? ` <span class="hnew">${n} 個新的</span>` : ''}`; b.onclick = () => openHero('ttl');
+  b.innerHTML = `<i>🎖️</i>稱號${n ? `<span class="hnew" aria-label="${n} 個新的">${n} 新</span>` : ''}`; b.onclick = () => openHero('ttl');
 }
 async function renderBadges(){
   const j = await fetchBadges(true);
@@ -3023,7 +3023,7 @@ function drawOwe(list){
   if (!OWE.length) return;
   const md = d => d.slice(5).replace('-', '/');
   $('oweRule').textContent = `你有 ${OWE.length} 個任務還沒過關，補做過關一樣算數（老師那邊會標成「補做」）。`;
-  $('oweList').innerHTML = OWE.slice(0, 3).map((t, i) => `<div class="owerow"><b>${md(t.date)}</b><span>${t.quiz ? '📝 小考・' : ''}${esc(t.label)}・${t.n} 題・${t.pass}% 過關${t.attempts ? `（最高 ${t.best}%）` : ''}</span><span class="sp"><button type="button" data-owe="${i}">補做</button></span></div>`).join('')
+  $('oweList').innerHTML = OWE.slice(0, 3).map((t, i) => `<div class="owerow"><span><b>${md(t.date)}</b> ${t.quiz ? '📝 小考・' : ''}${esc(t.label)}<small>${t.n} 題・${t.pass}% 過關${t.attempts ? `（最高 ${t.best}%）` : ''}</small></span><span class="sp"><button type="button" data-owe="${i}">補做</button></span></div>`).join('')
     + (OWE.length > 3 ? `<div class="hint">還有 ${OWE.length - 3} 個，先補完上面的就會出現。</div>` : '');
   $('oweList').querySelectorAll('[data-owe]').forEach(b => b.onclick = () => {
     const t = OWE[+b.dataset.owe];
@@ -3355,7 +3355,7 @@ function shopBind(box, w, draw, left){   // left：重畫之前捲到哪裡
 const barAt = box => (box.querySelector('.shopbar') || {}).scrollLeft || 0;
 const shopName = it => `${isNewIt(it) ? '<span class="newt">NEW</span>' : ''}<b>${esc(it.name)}</b>${it.en ? `<span class="en" lang="en">${esc(it.en)}</span>` : ''}`;
 const trList = () => (AV.items && AV.items.treasures) || [];
-function trThumb(t, size){ const c = Object.assign({}, AV.norm(ME && ME.a)); c[t.cat] = t.id; return t.cat === 'pet' ? AV.thumb(c, 'pet', t.id, size) : AV.svg(c, {size}); }
+function trThumb(t, size){ const c = Object.assign({}, AV.norm(ME && ME.a)); c[t.cat] = t.id; return AV.thumb(c, t.cat, t.id, size); }
 // ===================== 看過了：換裝置也不會重跳 =====================
 // 哪些寶箱、哪些介紹已經跳過。以前只記在瀏覽器，學校電腦重開機就還原，學生每次登入都從頭再跳一遍。
 // 現在伺服器也記一份（CH.seen）。伺服器還沒有這個功能、又是一台全新的裝置時，以前的一律當作看過，不要跳。
@@ -3519,7 +3519,7 @@ async function loadDuels(draw){
       if ($('chest').classList.contains('hidden') && $('quiz').classList.contains('hidden')) nextChest();
     }
     const u = (j.unplayed || []).length;
-    $('meDuel').textContent = '🤺 單字對戰' + (n ? `（${n} 場等你）` : u ? '（有對戰還沒寫完）' : '');
+    $('meDuel').innerHTML = '<i>🤺</i>單字對戰' + (n ? `<span class="hnew" aria-label="${n} 場等你">${n} 場</span>` : u ? '<span class="hnew">沒寫完</span>' : '');
   } catch (e) {}
 }
 function drawDuels(){
@@ -4190,7 +4190,7 @@ const V3ON = () => { const m = v3Get('v3'); return m ? m === '1' : !RM() && !(na
 const v3Run = on => { if (on !== !!v3Get('v3run')) v3Set('v3run', on ? '1' : null); };
 addEventListener('pagehide', () => v3Run(false)); document.addEventListener('visibilitychange', () => v3Run(!document.hidden && v3Live()));
 const v3Pre = () => { if (V3ON() && !V3) v3Load(() => {}); };   // 打開 BOSS 戰、試煉之塔的時候先下載，第一題就是 3D
-const V3V = 'fd6012a1';
+const V3V = '89247815';
 let V3 = 0;   // 0 還沒載、1 載入中、2 可以用、-1 這台不能用
 function v3Load(then){
   if (V3) return; V3 = 1; const x = document.createElement('script'); x.src = 'stage3d.js?v=' + V3V; x.onload = () => { V3 = window.S3 ? 2 : -1; then(); }; x.onerror = () => { V3 = 0; }; document.head.appendChild(x);
@@ -4216,7 +4216,7 @@ $('v3Btn').onclick = () => {
   if (!on) { if ($('ar3d')) { try { S3.stop(); } catch (e) {} v3Off(); } } else v3Load(() => { if (session === s && s.bs) drawArena(s, 1); });
   s.bs.art = ''; drawArena(s, 1);
 };
-const V3HOOK = {snd: v3Snd, slow: () => { if (v3Get('v3') === '1') return; v3Set('v3', '0'); V3SAY = '這台裝置跑 3D 有點吃力，先換成平面。想用的話按上面的「3D」'; }, lost: () => { V3 = -1; v3Off(); }};
+const V3HOOK = {back: t => AV.back ? AV.back(t) : '', snd: v3Snd, slow: () => { if (v3Get('v3') === '1') return; v3Set('v3', '0'); V3SAY = '這台裝置跑 3D 有點吃力，先換成平面。想用的話按上面的「3D」'; }, lost: () => { V3 = -1; v3Off(); }};
 function v3Box(s, now){   // now：自己按了切換，馬上換；不然只在新的一題開始時換，才不會手要按下去的時候選項跳走
   const G = s.bs, had = $('ar3d'), fresh = now || !s.answered; v3Btn(G);
   if (!v3Can(G)) return null; if (!V3ON()) { if (had && fresh) { try { S3.stop(); } catch (e) {} v3Off(); } if (V3SAY && fresh) { const el = $('bossBar').querySelector('.say'); if (el) el.innerHTML = `<small>${V3SAY}</small>`; V3SAY = ''; } return null; }
@@ -4445,17 +4445,17 @@ function drawAgenda(){
   const el = $('agBox'), s = $('seat').value; if (!PIN_OK || !CH || CH.seat !== s) { el.classList.add('hidden'); return; }
   const A = [], add = (i, t, d, go, done, hot) => A.push({i, t, d, go, done: !!done, hot: !!hot});
   const T = TF(), P = PLAY(), B = P && P.beasts && bstMine(), g = MNO() && mnToday(), O = TOG(), Q = SQD(), W = TWO(), ch = CH.quests, n = ch.filter(q => q.val >= q.need).length, D = CH.boss && CH.boss.star;
-  if (T && !T.off) { const l = Math.max(0, T.need - T.n); add(T.open.length ? '🦝' : '🌙', T.open.length && l ? '抓夜賊' : '守夜', T.me ? `你是第 ${T.me} 個${l ? `，還差 ${l} 人` : ''}` : l ? `還差 ${l} 人，練習就算` : `${T.n} 人，今晚安全`, () => goCard('tfCard'), T.me && (!T.open.length || !l), T.open.length && l); }
+  if (T && !T.off) { const l = Math.max(0, T.need - T.n); add(T.open.length ? AV.thief(38) : '🌙', T.open.length && l ? '抓夜賊' : '守夜', T.me ? `你是第 ${T.me} 個${l ? `，還差 ${l} 人` : ''}` : l ? `還差 ${l} 人，練習就算` : `${T.n} 人，今晚安全`, () => goCard('tfCard'), T.me && (!T.open.length || !l), T.open.length && l); }
   add('🎯', '今日挑戰', n === 3 ? '三項都完成了' : `完成 ${n} / 3`, () => goCard('chCard'), n === 3);
-  if (B && P.fed) { const h = B.need ? `${B.ate || 0} / ${B.need} 人餵過` : B.name; add('🍖', '餵聖獸', P.fed.today ? `今天餵了 ${P.fed.today} 枚` : h, () => goCard('bstCard'), P.fed.today > 0); }
+  if (B && P.fed) { const h = B.need ? `${B.ate || 0} / ${B.need} 人餵過` : B.name; add(bstPic(B, 40), '餵聖獸', P.fed.today ? `今天餵了 ${P.fed.today} 枚` : h, () => goCard('bstCard'), P.fed.today > 0); }
   if (MNO()) add('🎲', '每日一關', g ? g.name || (MNG[g.id] || {}).name || '一兩分鐘' : '今天過關了', () => g ? openMini(g.id) : goCard('mnCard'), !g);
   if (O) { const C = O.chain, me = C.L[C.L.length - 1][1] === +s; add('🔗', '單字接龍', me ? '等別人接你的字' : `接 ${C.need.l || '任何'} 開頭的字`, openChain, C.my.d > 0 || me); const l = arTodo(O.arena).length; if (O.arena.L.length) add('🏟️', '擂台', l ? `${l} 座還沒過關` : '都打過了', () => openArena(), !l); }
   if (CH.box && BX.m && BX.seat === s && EX.land && EX.land.jw) { const J = jmAll(); if (J.t) add('🗺️', '段考地圖', `答對過 ${Math.round(J.a / J.t * 100)}%`, () => goCard('jmCard'), J.b === J.t); }
   if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
   if (KS()) { const K = KS(), n = K.mine.length + K.eye.length; add('🔍', '本週案件', K.who >= 0 ? '你破案了' : K.now ? '今天指認過了，明天再來' : K.mine.length >= K.rule.need ? `${n} 條線索，可以指認` : `${n} 條線索，練習就會再拿到`, openCase, K.who >= 0 || K.now); }
-  if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(t.i, '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
-  if (D && D.length) add('👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
-  if (W) add('🗼', '試煉之塔', W.mine ? `這星期第 ${W.mine} 層` : '這星期還沒爬', () => goCard('twCard'));
+  if (Q && Q.teams.length && Q.me) { const t = sqMine(); if (t) add(sqIc(t, 32), '小隊', `今天 +${Q.me.d} 分・第 ${t.r} 名`, openSquad, Q.me.d >= 10); }
+  if (D && D.length) add(window.AV && AV.boss && AV.boss(D[0].id, 42) || '👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
+  if (W) add(AV.towerPic ? AV.towerPic(W.mine, W.b.top, 21) : '🗼', '試煉之塔', W.mine ? `這星期第 ${W.mine} 層` : '這星期還沒爬', () => goCard('twCard'));
   A.sort((a, b) => a.done - b.done || b.hot - a.hot); const k = A.filter(x => x.done).length;
   el.innerHTML = `<h3>✨ 今天可以做的事 <small>${k ? `做了 ${k} 件・` : ''}想到就做，不用全部做</small></h3><div class="aggrid">${A.map((x, i) => `<button type="button" data-ag="${i}" class="${x.done ? 'done' : ''}${x.hot ? ' hot' : ''}"><i>${x.i}</i><span><b>${esc(x.t)}</b><small>${esc(x.d)}</small></span></button>`).join('')}</div>`;
   el.querySelectorAll('[data-ag]').forEach(b => b.onclick = () => A[+b.dataset.ag].go()); el.classList.remove('hidden');
@@ -5849,7 +5849,7 @@ function openGiftRefresh(){
   if (GF.kind === 'item') {
     const L = shopList().sort((a, b) => a.s - b.s), left = barAt($('gfItems'));
     $('gfItems').innerHTML = shopBar(L, 'gift') + L.filter(it => shopHit(it, SHF.gift)).map(it => { const k = it.cat + ':' + it.id;
-      return `<div class="shopcard${GF.item === k ? ' on' : ''}"><button type="button" class="pic" data-gi="${k}">${AV.thumb(AV.norm(ME.a), it.cat, it.id, 54)}</button>${shopName(it)}<span class="coin">🪙 ${it.s}</span></div>`; }).join('');
+      return `<div class="shopcard${GF.item === k ? ' on' : ''}"><button type="button" class="pic" data-gi="${k}">${AV.thumb(AV.norm(ME.a), it.cat, it.id, 80)}</button>${shopName(it)}<span class="coin">🪙 ${it.s}</span></div>`; }).join('');
     shopBind($('gfItems'), 'gift', openGiftRefresh, left);
     $('gfItems').querySelectorAll('[data-gi]').forEach(b => b.onclick = () => { GF.item = b.dataset.gi; GF.sure = false; openGiftRefresh(); });
   }
@@ -6137,7 +6137,7 @@ function openAvTab(){
   const cat = AV.items.cats.find(c => c.key === AVCAT);
   $('avGrid').innerHTML = cat.items.filter(it => ((!it.t && it.lv != null) || owned(it, cat.key)) && !(it.pl > petNeed().length)).map(it => {
     const lock = !owned(it, cat.key);
-    const pic = it.c && cat.key !== 'skin' && !it.t ? `<span class="sw" style="background:${it.c}"></span>` : AV.thumb(AVSEL, cat.key, it.id, 52);
+    const pic = it.c && cat.key !== 'skin' && !it.t ? `<span class="sw" style="background:${it.c}"></span>` : AV.thumb(AVSEL, cat.key, it.id, 72);
     return `<button type="button" data-i="${it.id}" aria-pressed="${AVSEL[cat.key] === it.id}" ${lock ? 'disabled' : ''} title="${lock ? (it.pl ? '寵物 Lv.' + it.pl : 'Lv.' + it.lv) + ' 解鎖' : esc(it.name)}">${it.t ? '<span class="gem">💎</span>' : it.b ? '<span class="gem">👹</span>' : ''}${pic}${lock ? `<span class="lock">🔒${it.pl ? '🐾' + it.pl : 'Lv.' + it.lv}</span>` : ''}${it.s != null && !it.t && it.lv == null ? '<span class="gem">🛒</span>' : ''}<span>${esc(it.name)}</span></button>`;
   }).join('');
   $('avGrid').querySelectorAll('button:not(:disabled)').forEach(b => b.onclick = () => { AVSEL[AVCAT] = b.dataset.i; openAvTab(); });
@@ -6156,7 +6156,7 @@ function drawShop(){
   const L = shopList().sort((a, b) => a.s - b.s), left = barAt($('avGrid'));
   $('avGrid').innerHTML = shopBar(L, 'shop') + L.filter(it => shopHit(it, SHF.shop)).map(it => {
     const k = it.cat + ':' + it.id, have = owned(it, it.cat), on = AVSEL[it.cat] === it.id;
-    const pic = AV.thumb(AVSEL, it.cat, it.id, 58);
+    const pic = AV.thumb(AVSEL, it.cat, it.id, 96);
     const btn = have ? '<span class="have">✓ 已擁有</span>'
       : `<button type="button" class="buy${SHOP_SURE === k ? ' sure' : ''}" data-k="${k}" ${ME.coin < it.s ? 'disabled' : ''}>${SHOP_SURE === k ? '確定花 🪙' + it.s + '？' : '🪙 ' + it.s}</button>`;
     return `<div class="shopcard${on ? ' on' : ''}"><button type="button" class="pic" data-cat="${it.cat}" data-i="${it.id}" title="試穿">${pic}</button>${shopName(it)}${it.lv != null && !have ? `<small class="hint">或 Lv.${it.lv} 免費</small>` : ''}${btn}</div>`;
@@ -6408,6 +6408,8 @@ async function loadBoard(){
     fetchBadges().then(j2 => { if (j2) drawBoard(); });
   } catch (e) { if (shown) { $('boardHint').textContent = '⚠️ 暫時連不上，先顯示上次的排行。'; return; } boardData = null; body.className = 'empty'; body.textContent = '排行榜暫時無法載入，請稍後再試。'; $('boardHint').textContent = ''; $('fameBody').innerHTML = ''; }
 }
+// 同分的人很多時只列六個（自己一定列出來），不然一格會占掉整個畫面
+const whoSome = (L, me) => { const A = L.slice().sort((a, b) => (b.seat === me) - (a.seat === me)), n = A.length > 7 ? 6 : A.length; return A.slice(0, n).map(w => esc(TEACHERS[w.seat] || w.given)).join('、') + (A.length > n ? ` <small>等 ${A.length} 人</small>` : ''); };
 function drawBoard(){
   const j = boardData, body = $('boardBody'), me = +$('seat').value;
   if (!j) return;
@@ -6421,13 +6423,13 @@ function drawBoard(){
     x.hidden = (x.dataset.s === 'up' && boardPeriod === 'all') || (x.dataset.s !== 'right' && !j.boards);
   });
   const icon = {strong: '👑', sharp: '🎯', up: '📈', busy: '📅', streak: '🔥'};
-  const titles = (j.titles || []).map(t => `<div class="ttl${t.who.some(w => w.seat === me) ? ' mine' : ''}"><b>${icon[t.key] || '🏅'} ${esc(t.label)}</b><div class="who">${t.who.map(w => esc(TEACHERS[w.seat] || w.given)).join('、')}</div><div class="val">${esc(t.value)}</div><small>${esc(t.desc)}</small></div>`).join('');
+  const titles = (j.titles || []).map(t => `<div class="ttl${t.who.some(w => w.seat === me) ? ' mine' : ''}"><b>${icon[t.key] || '🏅'} ${esc(t.label)}</b><div class="who">${whoSome(t.who, me)}</div><div class="val">${esc(t.value)}</div><small>${esc(t.desc)}</small></div>`).join('');
   const list = boards[boardSort] || [];
   const nm = x => esc(TEACHERS[x.seat] || (x.given ?? givenName(x.name)));
   const pct = v => v == null ? '—' : v + '%';
   const cols = {
-    right: ['<th class="n">答對</th><th class="n">作答題數</th><th class="n">答對率</th><th class="n tcol">測驗次數</th>', x => `<td class="n">${x.right}</td><td class="n">${x.answered ?? '—'}</td><td class="n">${pct(x.rate)}</td><td class="n tcol">${x.tests}</td>`],
-    rate: ['<th class="n">答對率</th><th class="n">作答題數</th>', x => `<td class="n">${pct(x.rate)}</td><td class="n">${x.fAns}</td>`],
+    right: ['<th class="n">答對</th><th class="n">作答</th><th class="n">答對率</th><th class="n tcol">測驗次數</th>', x => `<td class="n">${x.right}</td><td class="n">${x.answered ?? '—'}</td><td class="n">${pct(x.rate)}</td><td class="n tcol">${x.tests}</td>`],
+    rate: ['<th class="n">答對率</th><th class="n">作答</th>', x => `<td class="n">${pct(x.rate)}</td><td class="n">${x.fAns}</td>`],
     up: [`<th class="n">進步</th><th class="n">${PREV_ZH[boardPeriod] || '上期'}</th><th class="n">${PERIOD_ZH[boardPeriod]}</th>`, x => `<td class="n up">+${x.up}</td><td class="n">${pct(x.prevRate)}</td><td class="n">${pct(x.rate)}</td>`]
   }[boardSort];
   const empty = {right: '這段期間還沒有人交卷，搶第一名吧！', rate: `還沒有人作答滿 ${j.min ? j.min.rate : ''} 題，多做幾回就能上榜！`, up: `還沒有人比${PREV_ZH[boardPeriod] || '上期'}進步（兩段都要作答滿 ${j.min && j.min.up || ''} 題才算）。`}[boardSort];
@@ -6442,8 +6444,8 @@ function drawBoard(){
   body.className = '';
   body.innerHTML = (titles ? `<div class="titles">${titles}</div>` : '') + myBox + podium + (list.length
     ? `<table><thead><tr><th>名次</th><th>班-號</th><th>名字</th>${cols[0]}</tr></thead><tbody>` +
-      list.map(x => `<tr class="r${x.rank}${x.seat === me ? ' me' : ''}"><td><span class="rk">${x.rank}</span></td><td>${seatLabel(x.seat)}</td><td><span class="nmav">${avOf(x.seat)}<span>${nm(x)}${ttlTag((AVM[x.seat] || {}).a)}${lvOf(x.seat)}</span></span>${bic(x.seat)}</td>${cols[1](x)}</tr>`).join('') +
-      (boardSort === 'right' && M && !inList && M.rank ? `<tr class="gap"><td colspan="${cols[0].split('<th').length + 2}">⋯</td></tr><tr class="me"><td><span class="rk">${M.rank}</span></td><td>${seatLabel(me)}</td><td><span class="nmav">${avOf(me)}<span>我${ttlTag((AVM[me] || {}).a)}${lvOf(me)}</span></span>${bic(me)}</td>${cols[1](M)}</tr>` : '') + '</tbody></table>'
+      list.map(x => `<tr class="r${x.rank}${x.seat === me ? ' me' : ''}"><td><span class="rk">${x.rank}</span></td><td class="sno">${seatLabel(x.seat)}</td><td><span class="nmav">${avOf(x.seat)}<span>${nm(x)}${ttlTag((AVM[x.seat] || {}).a)}${lvOf(x.seat)}</span></span>${bic(x.seat)}</td>${cols[1](x)}</tr>`).join('') +
+      (boardSort === 'right' && M && !inList && M.rank ? `<tr class="gap"><td colspan="${cols[0].split('<th').length + 2}">⋯</td></tr><tr class="me"><td><span class="rk">${M.rank}</span></td><td class="sno">${seatLabel(me)}</td><td><span class="nmav">${avOf(me)}<span>我${ttlTag((AVM[me] || {}).a)}${lvOf(me)}</span></span>${bic(me)}</td>${cols[1](M)}</tr>` : '') + '</tbody></table>'
     : `<div class="empty">${empty}</div>`);
   body.querySelectorAll('[data-hero]').forEach(x => { x.onclick = () => openHeroOf(x.dataset.hero); x.onkeydown = e => { if (e.key === 'Enter') openHeroOf(x.dataset.hero); }; });
   $('boardHint').textContent = {
