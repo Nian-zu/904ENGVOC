@@ -69,6 +69,7 @@ function doPost(e) {
     if (body.type === 'case') return out_(case_(seat, body));       // 本週案件：貼線索、指認
     if (body.type === 'year') return out_(year_(seat, body));             // 年度回顧
     if (body.type === 'isle') return out_(isle_(seat, body));       // 我的小島、隱藏地圖
+    if (body.type === 'myst') return out_(myst_(seat, body));     // 劇本殺・謎案館：存進度、領破案獎勵
     if (body.type === 'story') return out_(story_(seat, body));     // 故事「消失的字」：存進度、領章節獎勵
     if (body.type === 'chain') return out_(chain_(seat, body));     // 單字接龍
     if (body.type === 'arena') return out_(arena_(seat, body));     // 擂台
@@ -411,6 +412,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     box: 1,   // 回憶盒：網頁看到這個才去拿、才顯示
     kase: (function () { try { return caseFor_(s, fresh); } catch (e) { return null; } })(),   // 本週案件
     isle: (function () { try { return lampFor_(s, fresh); } catch (e) { return null; } })(),   // 燈塔、隱藏地圖、我的小島
+    myst: (function () { try { return mystFor_(s); } catch (e) { return null; } })(),   // 劇本殺・謎案館
     story: (function () { try { return storyFor_(s); } catch (e) { return null; } })(),   // 故事「消失的字」
     seen: (function () { try { return sawFor_(s); } catch (e) { return undefined; } })(),   // 看過的通知：沒有這一格＝舊伺服器，null＝還沒記過
     tower: towerFor_(s, D.tower),   // 試煉之塔
@@ -1127,6 +1129,10 @@ const BADGE_DEFS = [
   { id: 'story5', icon: '🖋️', name: '把字找回來', desc: '走完故事《消失的字》全部五章' },
   { id: 'story8', icon: '🐚', name: '把聲音帶回來', desc: '走完故事第二部《沒有聲音的早晨》' },
   { id: 'story6', icon: '🎭', name: '故事裡的對手', desc: '剪刀蟹、眨眼貓頭鷹、亂序指揮家、鏡子魔女、墨漬糊糊、無字王全部打倒' },
+  { id: 'myst1', icon: '🔍', name: '初次破案', desc: '在劇本殺・謎案館破一個案子' },
+  { id: 'myst3', icon: '🗂️', name: '破案高手', desc: '在謎案館破三個案子' },
+  { id: 'myst5', icon: '🏛️', name: '謎案館長', desc: '在謎案館破五個案子' },
+  { id: 'myst3s', icon: '🎯', name: '一針見血', desc: '在謎案館用三顆星破三個案子' },
   { id: 'mod1', icon: '💔', name: '自己加難度', desc: '拿到第一枚挑戰獎章（打倒過的 BOSS，加條件再打贏一次）' },
   { id: 'mod15', icon: '⛓️', name: '條件獵人', desc: '拿到 15 枚挑戰獎章' },
   { id: 'mod40', icon: '🌋', name: '沒有什麼難得倒', desc: '拿到 40 枚挑戰獎章' },
@@ -1190,7 +1196,7 @@ const BADGE_SERIES = [
   ['題型大師', '🧩', [['word300', 'word1000'], ['verb200', 'verb600'], ['prep200', 'prep600'], ['cloze85', 'cloze200', 'cloze500'], ['sense100', 'sense300'], ['phrase100', 'phrase300'], ['cap80', 'cap200'], ['allkind']]],
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
   ['探索', '🗺️', [['cover50', 'cover100', 'cover183'], ['land500', 'land2000', 'land5000'], ['mem20', 'mem200']]],
-  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5', 'story8'], ['story6'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
+  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5', 'story8'], ['story6'], ['myst1', 'myst3', 'myst5'], ['myst3s'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
   ['角色', '🦸', [['hex30', 'hex50'], ['peak75'], ['pledge1', 'pledge5'], ['turn1', 'turn5']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
@@ -1282,7 +1288,7 @@ function improveEver_(rows, today) {
 
 // 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
 function newPlay_() {
-  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0 }; };
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0 }; };
   const safe = function (f) { try { f(); } catch (e) {} };
   safe(function () {
     const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
@@ -1290,6 +1296,7 @@ function newPlay_() {
       if (!r.seat) return;
       const x = T(r.seat), g = miniId_(r);
       if (r.md) x.md += r.md.length;
+      else if (r.boss.indexOf('myst:') === 0) { x.my++; if (r.star >= 3) x.my3++; }   // 一案只會有一列
       else if (r.boss.indexOf('story:') === 0) x.st = Math.max(x.st, parseInt(r.boss.slice(6), 10) || 0);
       else if (r.boss === 'tower') { x.tw = Math.max(x.tw, r.star); if (r.star >= 10) x.twk[weekStart_(r.day)] = 1; }
       else if (g) { x.mi[g] = Math.max(x.mi[g] || 0, r.star); if (r.star) { const w = weekStart_(r.day); (x.mwk[w] = x.mwk[w] || {})[g] = 1; } }
@@ -1481,10 +1488,10 @@ function badges_() {
     if (gt.sent >= 10) ids.push('gift10');
     if (Object.keys(gt.from).filter(function (k) { return +k !== +seat; }).length >= 5) ids.push('friends5');
     // ---- 12/26 加的 ----
-    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0 }, cnt = function (x) { return Object.keys(x).length; };
+    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     const H6 = ['siren', 'blade', 'twins', 'sphinx', 'meteor', 'chronos'], has = function (o, L) { return L.filter(function (k) { return o[k]; }).length; };   // 寫死六隻，以後再加也不會收回
-    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5'], [8, 'story8']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
+    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5'], [8, 'story8']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.my, [[1, 'myst1'], [3, 'myst3'], [5, 'myst5']]], [np.my3, [[3, 'myst3s']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
      [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.cs, [[1, 'case1'], [5, 'case5']]], [np.ct, [[15, 'clue15']]], [np.mem, [[20, 'mem20'], [200, 'mem200']]], [np.aw, [[10, 'dojo10']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
@@ -3515,6 +3522,59 @@ function saw_(seat, b) {
       CacheService.getScriptCache().put('saw|' + seat, t, 21600);
     }
     return { ok: true, seen: w };
+  } finally { lock.releaseLock(); }
+}
+
+// ===================== 劇本殺・謎案館（12/30） =====================
+// 老師要的：「增加一個劇本殺的專區，結合單字書，破案」。案子在 docs/mystery-cases.js、介面在 docs/mystery.js；搜證的題目走「未踏地探險」，成績和雙倍代幣不用另外算。
+// 伺服器只做三件事：記住查到哪裡、第一次破案給獎勵、算班上幾個人破過（只說幾個人，不列是誰）。
+//   · 查到哪裡、幾顆星都是網頁說了算，**不可以拿來排名**
+//   · 獎勵寫在「BOSS戰」分頁（BOSS 欄是 myst:案子代號），代幣和寶物都走原本的路。加新案子：這裡加一行，再重新部署；沒加的話照樣能玩，只是沒有獎勵
+const MYST_NAME = '劇本殺', MYST = [
+  { id: 'box', n: '空空的錢箱', coin: 50, item: 'hold:magnifier' }, { id: 'paint', n: '還沒乾的名畫', coin: 50, item: 'acc:deerhat' }, { id: 'ghost', n: '老屋裡的燈光', coin: 60, item: 'hold:ghostlamp' },
+  { id: 'test', n: '消失的考卷', coin: 60, item: 'hold:casefile' }, { id: 'cello', n: '夜車上的大提琴', coin: 70, item: 'hold:cello' }];
+const mystDone_ = function (t) { const o = {}; String(t || '').replace(/(\w+)★(\d)/g, function (m, k, s) { o[k] = +s; return m; }); return o; };
+function mystRow_(seat) {
+  const sh = ss_().getSheetByName(MYST_NAME), n = sh ? sh.getLastRow() - 1 : 0; if (n < 1) return { row: 0, done: {}, p: '' };
+  const V = sh.getRange(2, 1, n, 4).getValues();
+  for (let i = 0; i < n; i++) if (parseInt(V[i][0], 10) === seat) return { row: i + 2, done: mystDone_(V[i][2]), p: String(V[i][3]).replace(/^'/, '') };
+  return { row: 0, done: {}, p: '' };
+}
+// p 每一案查到哪裡（網頁自己的 JSON）、done {案子: 幾顆星}、n {案子: 班上幾個人破過}
+function mystFor_(seat) {
+  const k = 'myst|' + seat, ca = CacheService.getScriptCache(), hit = ca.get(k); let o;
+  if (hit) o = JSON.parse(hit); else { const R = mystRow_(seat); o = { p: R.p, done: R.done }; try { ca.put(k, JSON.stringify(o), 21600); } catch (e) {} }
+  const cls = classOf_(seat) || '', all = cachedSoft_('mystn', 900, 1800, function () {
+    const sh = ss_().getSheetByName(MYST_NAME), n = sh ? sh.getLastRow() - 1 : 0, r = {}; if (n < 1) return r;
+    sh.getRange(2, 1, n, 3).getValues().forEach(function (v) { const c = classOf_(parseInt(v[0], 10)); if (!c) return; const d = mystDone_(v[2]); Object.keys(d).forEach(function (i) { (r[c] = r[c] || {})[i] = (r[c][i] || 0) + 1; }); });
+    return r;
+  });
+  o.n = all && all[cls] || {}; o.on = MYST.map(function (x) { return x.id; }); return o;
+}
+function myst_(seat, b) {
+  const p = String(b.p || '').slice(0, 3000), M = b.act === 'done' ? MYST.filter(function (x) { return x.id === b.id; })[0] : null, star = Math.max(1, Math.min(3, parseInt(b.star, 10) || 1));
+  if (p && !/^\{[\w\s"':,.{}\[\]-]*\}$/.test(p)) return { ok: false, error: '進度的格式不對' };
+  if (b.act === 'done' && !M) return { ok: false, error: '沒有這個案子' };
+  if (seat === TEST_SEAT) return { ok: true, test: 1, coin: M ? M.coin : 0, item: M ? M.item : '' };
+  const lock = LockService.getScriptLock(); lock.waitLock(20000);
+  try {
+    const R = mystRow_(seat); let coin = 0, item = '', first = false;
+    if (M && !R.done[M.id]) {
+      first = true; R.done[M.id] = star; const had = bossRows_().filter(function (r) { return r.seat === seat; });
+      if (!had.some(function (r) { return r.boss === 'myst:' + M.id; })) {
+        coin = M.coin; item = had.some(function (r) { return r.drop === M.item; }) ? '' : M.item;
+        bossSheet_().appendRow([new Date(), seat, 'myst:' + M.id, 'win', '', '', '', item, coin, star, '劇本殺・' + M.n]);
+        if (MYST.every(function (x) { return R.done[x.id]; })) try { newsAdd_(seat, 'boss', 'myst*all', '破了謎案館的每一個案子！🔍', ''); } catch (e) {}
+        bump_();
+      }
+    }
+    if (first || p && p !== R.p) {
+      let sh = ss_().getSheetByName(MYST_NAME); if (!sh) { sh = ss_().insertSheet(MYST_NAME); sh.getRange(1, 1, 1, 4).setValues([['座號', '更新時間', '破了哪幾案（幾顆星）', '每一案查到哪裡（系統用，不要改）']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+      const row = [[seat, "'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), MYST.filter(function (x) { return R.done[x.id]; }).map(function (x) { return x.id + '★' + R.done[x.id]; }).join(' '), "'" + (p || R.p)]];
+      if (R.row) sh.getRange(R.row, 1, 1, 4).setValues(row); else append_(sh, row);
+      CacheService.getScriptCache().remove('myst|' + seat); if (first) CacheService.getScriptCache().remove('mystn');
+    }
+    return { ok: true, coin: coin, item: item, myst: mystFor_(seat) };
   } finally { lock.releaseLock(); }
 }
 

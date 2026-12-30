@@ -1257,6 +1257,12 @@
      "name": "船長帽",
      "b": "story",
      "how": "走完故事第 1 章「港口鎮」"
+    },
+    {
+     "id": "deerhat",
+     "name": "偵探帽",
+     "b": "myst",
+     "how": "劇本殺破了「還沒乾的名畫」"
     }
    ]
   },
@@ -1922,6 +1928,30 @@
      "name": "會說話的罐子",
      "b": "story",
      "how": "走完故事第 6 章「山丘學校」"
+    },
+    {
+     "id": "magnifier",
+     "name": "放大鏡",
+     "b": "myst",
+     "how": "劇本殺破了「空空的錢箱」"
+    },
+    {
+     "id": "ghostlamp",
+     "name": "小幽靈燈",
+     "b": "myst",
+     "how": "劇本殺破了「老屋裡的燈光」"
+    },
+    {
+     "id": "casefile",
+     "name": "結案檔案",
+     "b": "myst",
+     "how": "劇本殺破了「消失的考卷」"
+    },
+    {
+     "id": "cello",
+     "name": "星星大提琴",
+     "b": "myst",
+     "how": "劇本殺破了「夜車上的大提琴」"
     }
    ]
   },
@@ -3751,6 +3781,19 @@
       "story5",
       "story8",
       "hi10"
+     ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "liedetect",
+     "name": "看穿謊言的人",
+     "en": "The Lie Detector",
+     "r": 3,
+     "t": "ttl:liedetect",
+     "need": [
+      "myst5",
+      "myst3s",
+      "case5"
      ],
      "how": "集滿 3 個徽章"
     }
