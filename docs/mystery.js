@@ -1,6 +1,6 @@
 // 劇本殺・謎案館（2026-12-30）。老師：「我想增加一個劇本殺的專區，結合單字書，破案」。案子的內容在 docs/mystery-cases.js，這裡是介面和圖。
 //   · 一個人玩（當偵探）：看口供 → 搜現場（每件證物先答 5 題那 10 天的單字題，對 3 題才打得開）→ 哪一句口供跟哪一件證物矛盾 → 推理四題
-//   · 同桌玩（3–6 人圍在一起）：每個人用自己的裝置拿一個角色的劇本，其中一個是犯人。不連線、不用約時間，也沒有誰等誰的問題
+//   · 跟同學玩：連線房間在 mystery-room.js（伺服器有 rm 才出現）；這裡的 tableSet 是坐在一起、不連線的玩法，每個人用自己的裝置拿一個角色的劇本，其中一個是犯人
 //   · 搜證的題目走「未踏地探險」，成績、雙倍代幣都照原本的算
 //   · 進度記在瀏覽器（myst|座號）和伺服器（「劇本殺」分頁，還沒部署的時候就只有瀏覽器）。走到哪裡是網頁說了算，不可以拿來排名
 window.MYST = (function () {
@@ -126,14 +126,18 @@ window.MYST = (function () {
     addEventListener('keydown', kd, true); next();
   }
 
+  // 連線房間：用到才下載
+  let RL = 0; function mrOn(f, b){ if (window.MROOM) { f(MROOM); return; } if (b) b.disabled = true; const s = document.createElement('script'); s.src = 'mystery-room.js?v=' + MYV; s.onload = () => { if (b) b.disabled = false; if (el) f(MROOM); }; s.onerror = () => { s.remove(); if (b) { b.disabled = false; b.textContent = '載不下來，再按一次'; } }; if (RL && !b) return; RL = 1; document.head.append(s); }
+
   // ---------- 謎案館（選案子）
   function lobby(){
     C = null; TB = null; load(); const V = SV(), done = M.filter(k => st(k.id).star).length;
     shell(`<header><button type="button" class="bk" data-out aria-label="回首頁">←</button><h2>🕵️ 劇本殺・謎案館</h2>${zhB}</header>
       <div class="mylb"><div class="myhi">${face('pup', 92)}<p><span lang="en">${done === M.length ? 'You closed every case! You are the best detective I know.' : done ? 'Welcome back, detective. Who is lying this time?' : 'Hello, detective! I am Waffle. Some people here are lying. Can you find them?'}</span>${zl(done === M.length ? '每一案都破了！你是我認識最厲害的偵探。' : done ? '歡迎回來，偵探。這次是誰在說謊？' : '偵探你好！我是鬆餅。這裡有些人在說謊，你找得出來嗎？')}</p></div>
-      <div class="mycs">${M.map((k, i) => { const x = st(k.id), o = isOpen(k), n = V && V.n && V.n[k.id]; return `<article class="${o ? '' : 'lk'}${x.star ? ' dn' : ''}"><div class="im">${roomSvg(k)}<b class="no">第 ${i + 1} 案</b>${x.star ? `<b class="stp">破案 ${'★'.repeat(x.star)}</b>` : ''}</div><div class="tx"><h3>${esc(k.n)}</h3><em lang="en">${esc(k.en)}</em><p>${esc(k.s)}</p><small>單字 ${days(k)}・難度 ${'●'.repeat(k.lv)}${'○'.repeat(3 - k.lv)}${n ? `・你們班 ${n} 人破案` : ''}</small>${o ? `<div class="bt"><button type="button" class="pri" data-c="${i}">${x.star ? '再看一次' : x.open ? '繼續查案' : '當偵探'}</button><button type="button" class="sec" data-t="${i}">同桌玩</button>${staff() ? `<button type="button" class="sec" data-p="${i}">列印</button>` : ''}</div>` : `<div class="bt"><span class="wait">🔒 教到 ${lab(k.d[1])} 那天開</span></div>`}</div></article>`; }).join('')}</div>
-      <details class="myhw"><summary>怎麼玩</summary><p><b>當偵探</b>（一個人）：看五個人的口供，去現場找證物，抓出哪一句是謊話，最後說出是誰、怎麼做的、為什麼。每件證物要先答對 ${PASS} 題這一案的單字。隨時可以離開，進度會留著。</p><p><b>同桌玩</b>（3 到 6 個人坐在一起）：每個人用自己的手機或電腦打開同一案，選不一樣的角色。你會拿到自己的英文劇本，裡面有只有你知道的祕密，其中一個人就是犯人。想跟同學玩的那一案，先不要自己破案，不然你就知道答案了。</p></details></div>`, 'lob');
-    el.querySelectorAll('[data-c]').forEach(b => b.onclick = () => enter(M[+b.dataset.c])); el.querySelectorAll('[data-t]').forEach(b => b.onclick = () => tableSet(M[+b.dataset.t])); el.querySelectorAll('[data-p]').forEach(b => b.onclick = () => print(M[+b.dataset.p])); fixDone();
+      <div id="myRb"></div>
+      <div class="mycs">${M.map((k, i) => { const x = st(k.id), o = isOpen(k), n = V && V.n && V.n[k.id]; return `<article class="${o ? '' : 'lk'}${x.star ? ' dn' : ''}"><div class="im">${roomSvg(k)}<b class="no">第 ${i + 1} 案</b>${x.star ? `<b class="stp">破案 ${'★'.repeat(x.star)}</b>` : ''}</div><div class="tx"><h3>${esc(k.n)}</h3><em lang="en">${esc(k.en)}</em><p>${esc(k.s)}</p><small>單字 ${days(k)}・難度 ${'●'.repeat(k.lv)}${'○'.repeat(3 - k.lv)}${n ? `・你們班 ${n} 人破案` : ''}</small>${o ? `<div class="bt"><button type="button" class="pri" data-c="${i}">${x.star ? '再看一次' : x.open ? '繼續查案' : '當偵探'}</button><button type="button" class="sec" data-t="${i}">跟同學玩</button>${staff() ? `<button type="button" class="sec" data-p="${i}">列印</button>` : ''}</div>` : `<div class="bt"><span class="wait">🔒 教到 ${lab(k.d[1])} 那天開</span></div>`}</div></article>`; }).join('')}</div>
+      <details class="myhw"><summary>怎麼玩</summary><p><b>當偵探</b>（一個人）：看五個人的口供，去現場找證物，抓出哪一句是謊話，最後說出是誰、怎麼做的、為什麼。每件證物要先答對 ${PASS} 題這一案的單字。隨時可以離開，進度會留著。</p><p><b>跟同學玩</b>（3 到 8 個人）：${V && V.rm ? '一個人開房間，把 4 個數字的房號告訴同學，在家也可以一起玩。' : '每個人用自己的手機或電腦打開同一案，選不一樣的角色。'}你會拿到自己的英文劇本，裡面有只有你知道的祕密，其中一個人就是犯人。想跟同學玩的那一案，先不要自己破案，不然你就知道答案了。</p></details></div>`, 'lob');
+    el.querySelectorAll('[data-c]').forEach(b => b.onclick = () => enter(M[+b.dataset.c])); el.querySelectorAll('[data-t]').forEach(b => b.onclick = () => V && V.rm ? mrOn(r => r.menu(M[+b.dataset.t]), b) : tableSet(M[+b.dataset.t])); if (V && V.rm) mrOn(r => r.bar(el.querySelector('#myRb'))); el.querySelectorAll('[data-p]').forEach(b => b.onclick = () => print(M[+b.dataset.p])); fixDone();
   }
 
   // ---------- 一個人查案
@@ -224,7 +228,7 @@ window.MYST = (function () {
   async function open(){
     await lkLoad(); load(); const R = takeR(); let T = null; try { T = JSON.parse(sessionStorage.getItem(KEY() + '|t') || 'null'); } catch (x) {}
     if (R) { const k = M.find(y => y.id === R.c), v = k && k.ev.find(y => y.id === R.e); if (v) { enter(k, 'room'); if (R.win) found(v); else { SND.bad(); draw(`答對 ${R.ok} / ${R.n} 題，差一點！${esc(v.at[1])}還打不開，再搜一次，題目會換新的。`); const g = el.querySelector('.mygd'), b = document.createElement('button'); b.type = 'button'; b.className = 'pri'; b.textContent = '再搜一次'; b.onclick = () => search(v); g.append(b); } return; } }
-    if (T && M[T.k] && isOpen(M[T.k])) { C = M[T.k]; TB = T; tableGo(); return; } lobby();
+    if (T && !window.MYJ && M[T.k] && isOpen(M[T.k])) { C = M[T.k]; TB = T; tableGo(); return; } lobby();
   }
 
   // ===================== 同桌玩
@@ -318,5 +322,7 @@ window.MYST = (function () {
 @media (min-width:900px){.mysh{align-items:center}.mysh>div{border-radius:22px}.mysh.big>div{width:760px}.mypk{grid-template-columns:1fr 1fr}.mymn.t-room{padding-top:12px}.myrm{border-radius:14px;max-width:min(820px,calc((100vh - 240px)*1.333))}.mysy{grid-template-columns:200px 1fr}.ls .l{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:center}.ls .l .zh{grid-column:1}.ls .lb{grid-column:2;grid-row:1/3;margin:0}.myqs{grid-template-columns:1fr 1fr;max-width:980px}.myqs fieldset:first-child,.myqs>.er,.myqs>.pri{grid-column:1/-1}}
 @media (max-width:560px){.mysy{grid-template-columns:1fr;gap:9px}.mysy .pf{grid-template-columns:62px 1fr;justify-items:start;text-align:left;column-gap:12px;padding:5px 12px}.mysy .pf svg{grid-row:1/4;width:58px;height:auto}.mysy .pf b{align-self:end}.mysy .pf i{margin-top:0}.mysc{grid-template-columns:1fr}.hs span{width:40px;height:40px}.hs b{font-size:.76rem;padding:0 7px}.myqs .pp label{font-size:.76rem}.mydl .pt{height:176px}.mydl .en{font-size:1.16rem}.mygd .mypup{display:none}.mycs .im{height:136px}#myst .myps button svg{width:44px;height:44px}.scr p>b{flex-basis:70px;font-size:.84rem}}
 @media (prefers-reduced-motion:no-preference){.hs:not(.ok) span{animation:myp 2.2s ease-in-out infinite}@keyframes myp{50%{box-shadow:0 3px 10px #0007,0 0 0 9px #ffd76e55}}.mysh>div{animation:myu .22s ease-out}@keyframes myu{from{transform:translateY(26px);opacity:0}}.myob div{animation:myo .38s cubic-bezier(.2,1.7,.4,1)}@keyframes myo{from{transform:scale(.4);opacity:0}}.mydl .pt>*{animation:myu .25s ease-out}}`;
-  return { open, close, on: () => !!el, cases: M, _: { ROOM, PIC, ICN, used, setC: k => { C = k; }, judge: () => 0 } };
+  // 連線房間（docs/mystery-room.js）用的零件
+  const kit = { hi, zl, sp, zhB, face, head, icn, paperOf, textOf, sheet, shell, bind, gate, script, lobby, P, isOpen, days, roomSvg, order, get el(){ return el; }, set C(k){ C = k; }, get C(){ return C; }, known: () => M.filter(k => (S.c[k.id] || {}).star || (S.t || {})[k.id]).map(k => k.id), played: id => { S.t = S.t || {}; S.t[id] = 1; save(); }, offline: k => tableSet(k), sv: SV, tick: v => { clearInterval(tick); tick = v; } };
+  return { open, close, kit, on: () => !!el, cases: M, _: { ROOM, PIC, ICN, used, setC: k => { C = k; }, judge: () => 0 } };
 })();

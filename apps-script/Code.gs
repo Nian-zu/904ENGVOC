@@ -70,6 +70,7 @@ function doPost(e) {
     if (body.type === 'year') return out_(year_(seat, body));             // 年度回顧
     if (body.type === 'isle') return out_(isle_(seat, body));       // 我的小島、隱藏地圖
     if (body.type === 'myst') return out_(myst_(seat, body));     // 劇本殺・謎案館：存進度、領破案獎勵
+    if (body.type === 'mroom') return out_(mroom_(seat, body));   // 劇本殺連線房間
     if (body.type === 'story') return out_(story_(seat, body));     // 故事「消失的字」：存進度、領章節獎勵
     if (body.type === 'chain') return out_(chain_(seat, body));     // 單字接龍
     if (body.type === 'arena') return out_(arena_(seat, body));     // 擂台
@@ -245,6 +246,7 @@ function doGet(e) {
   if (p.action === 'profile') return out_(profile_(p.seat, p.fresh === '1'));
   if (p.action === 'daily') return out_(dailyFor_(p.seat, p.fresh === '1'));
   if (p.action === 'plaza') return out_(plaza_(p.seat, p.fresh === '1'));   // 廣場：大家的角色
+  if (p.action === 'mroom') return out_(mroomPoll_(p));   // 劇本殺連線房間：每幾秒問一次，只看快取
   if (p.action === 'names') return out_(names_());
   if (p.action === 'news') return out_(newsC_());   // 光榮榜：不用登入也能看
   if (p.action === 'parent') return out_(parent_(p.key, p.seat));
@@ -1133,6 +1135,8 @@ const BADGE_DEFS = [
   { id: 'myst3', icon: '🗂️', name: '破案高手', desc: '在謎案館破三個案子' },
   { id: 'myst5', icon: '🏛️', name: '謎案館長', desc: '在謎案館破五個案子' },
   { id: 'myst3s', icon: '🎯', name: '一針見血', desc: '在謎案館用三顆星破三個案子' },
+  { id: 'mroom1', icon: '🎭', name: '入戲', desc: '跟同學連線玩完一場劇本殺' },
+  { id: 'mroom3', icon: '🎬', name: '演什麼像什麼', desc: '跟同學連線玩完三個不同的案子' },
   { id: 'mod1', icon: '💔', name: '自己加難度', desc: '拿到第一枚挑戰獎章（打倒過的 BOSS，加條件再打贏一次）' },
   { id: 'mod15', icon: '⛓️', name: '條件獵人', desc: '拿到 15 枚挑戰獎章' },
   { id: 'mod40', icon: '🌋', name: '沒有什麼難得倒', desc: '拿到 40 枚挑戰獎章' },
@@ -1196,7 +1200,7 @@ const BADGE_SERIES = [
   ['題型大師', '🧩', [['word300', 'word1000'], ['verb200', 'verb600'], ['prep200', 'prep600'], ['cloze85', 'cloze200', 'cloze500'], ['sense100', 'sense300'], ['phrase100', 'phrase300'], ['cap80', 'cap200'], ['allkind']]],
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
   ['探索', '🗺️', [['cover50', 'cover100', 'cover183'], ['land500', 'land2000', 'land5000'], ['mem20', 'mem200']]],
-  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5', 'story8'], ['story6'], ['myst1', 'myst3', 'myst5'], ['myst3s'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
+  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5', 'story8'], ['story6'], ['myst1', 'myst3', 'myst5'], ['myst3s'], ['mroom1', 'mroom3'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
   ['角色', '🦸', [['hex30', 'hex50'], ['peak75'], ['pledge1', 'pledge5'], ['turn1', 'turn5']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
@@ -1288,7 +1292,7 @@ function improveEver_(rows, today) {
 
 // 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
 function newPlay_() {
-  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0 }; };
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0, mr: 0 }; };
   const safe = function (f) { try { f(); } catch (e) {} };
   safe(function () {
     const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
@@ -1297,6 +1301,7 @@ function newPlay_() {
       const x = T(r.seat), g = miniId_(r);
       if (r.md) x.md += r.md.length;
       else if (r.boss.indexOf('myst:') === 0) { x.my++; if (r.star >= 3) x.my3++; }   // 一案只會有一列
+      else if (r.boss.indexOf('mroom:') === 0) x.mr++;   // 一案只會有一列
       else if (r.boss.indexOf('story:') === 0) x.st = Math.max(x.st, parseInt(r.boss.slice(6), 10) || 0);
       else if (r.boss === 'tower') { x.tw = Math.max(x.tw, r.star); if (r.star >= 10) x.twk[weekStart_(r.day)] = 1; }
       else if (g) { x.mi[g] = Math.max(x.mi[g] || 0, r.star); if (r.star) { const w = weekStart_(r.day); (x.mwk[w] = x.mwk[w] || {})[g] = 1; } }
@@ -1488,10 +1493,10 @@ function badges_() {
     if (gt.sent >= 10) ids.push('gift10');
     if (Object.keys(gt.from).filter(function (k) { return +k !== +seat; }).length >= 5) ids.push('friends5');
     // ---- 12/26 加的 ----
-    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0 }, cnt = function (x) { return Object.keys(x).length; };
+    const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0, mr: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     const H6 = ['siren', 'blade', 'twins', 'sphinx', 'meteor', 'chronos'], has = function (o, L) { return L.filter(function (k) { return o[k]; }).length; };   // 寫死六隻，以後再加也不會收回
-    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5'], [8, 'story8']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.my, [[1, 'myst1'], [3, 'myst3'], [5, 'myst5']]], [np.my3, [[3, 'myst3s']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
+    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5'], [8, 'story8']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.my, [[1, 'myst1'], [3, 'myst3'], [5, 'myst5']]], [np.my3, [[3, 'myst3s']]], [np.mr, [[1, 'mroom1'], [3, 'mroom3']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
      [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.cs, [[1, 'case1'], [5, 'case5']]], [np.ct, [[15, 'clue15']]], [np.mem, [[20, 'mem20'], [200, 'mem200']]], [np.aw, [[10, 'dojo10']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
@@ -2521,6 +2526,7 @@ function duels_(seat) {
   return { ok: true, incoming: incoming.map(fmt), waiting: waiting.map(fmt), unplayed: unplayed.map(fmt), fresh: fresh.map(fmt),
     recent: rows.filter(function (d) { return (d.a === seat || d.b === seat) && d.st === 'done'; }).slice(-10).reverse().map(fmt),
     stats: T, petNeed: PET_NEED,
+    mr: (function () { try { return mroomHall_(seat); } catch (e) { return null; } })(),   // 劇本殺：誰在等人、約了幾點
     team: (function () { try { return teamInfo_(seat); } catch (e) { return null; } })() };   // 三人團的邀請和戰況搭這班車，不用多打一次請求
 }
 
@@ -3531,8 +3537,12 @@ function saw_(seat, b) {
 //   · 查到哪裡、幾顆星都是網頁說了算，**不可以拿來排名**
 //   · 獎勵寫在「BOSS戰」分頁（BOSS 欄是 myst:案子代號），代幣和寶物都走原本的路。加新案子：這裡加一行，再重新部署；沒加的話照樣能玩，只是沒有獎勵
 const MYST_NAME = '劇本殺', MYST = [
-  { id: 'box', n: '空空的錢箱', coin: 50, item: 'hold:magnifier' }, { id: 'paint', n: '還沒乾的名畫', coin: 50, item: 'acc:deerhat' }, { id: 'ghost', n: '老屋裡的燈光', coin: 60, item: 'hold:ghostlamp' },
-  { id: 'test', n: '消失的考卷', coin: 60, item: 'hold:casefile' }, { id: 'cello', n: '夜車上的大提琴', coin: 70, item: 'hold:cello' }];
+  // c：角色，犯人排第一、說謊的排前面（人少的時候照這個順序分配，一定會有犯人）；e：要打開的五件證物。check_art.js 會跟 mystery-cases.js 比對
+  { id: 'box', n: '空空的錢箱', coin: 50, item: 'hold:magnifier', c: ['oscar', 'nina', 'leo', 'mia', 'ho'], e: ['found', 'photo', 'window', 'desk', 'slip'] },
+  { id: 'paint', n: '還沒乾的名畫', coin: 50, item: 'acc:deerhat', c: ['reed', 'theo', 'ivy', 'vance', 'ben'], e: ['guard', 'notebook', 'power', 'taxi', 'letter'] },
+  { id: 'ghost', n: '老屋裡的燈光', coin: 60, item: 'hold:ghostlamp', c: ['plum', 'kai', 'gold', 'elena', 'dan'], e: ['work', 'offer', 'guests', 'machine', 'news'] },
+  { id: 'test', n: '消失的考卷', coin: 60, item: 'hold:casefile', c: ['cole', 'max', 'stone', 'rita', 'hana'], e: ['poster', 'bag', 'rita', 'board', 'mail'] },
+  { id: 'cello', n: '夜車上的大提琴', coin: 70, item: 'hold:cello', c: ['bella', 'penny', 'grant', 'luca', 'otto'], e: ['draw', 'kitchen', 'old', 'room', 'mag'] }];
 const mystDone_ = function (t) { const o = {}; String(t || '').replace(/(\w+)★(\d)/g, function (m, k, s) { o[k] = +s; return m; }); return o; };
 function mystRow_(seat) {
   const sh = ss_().getSheetByName(MYST_NAME), n = sh ? sh.getLastRow() - 1 : 0; if (n < 1) return { row: 0, done: {}, p: '' };
@@ -3549,7 +3559,7 @@ function mystFor_(seat) {
     sh.getRange(2, 1, n, 3).getValues().forEach(function (v) { const c = classOf_(parseInt(v[0], 10)); if (!c) return; const d = mystDone_(v[2]); Object.keys(d).forEach(function (i) { (r[c] = r[c] || {})[i] = (r[c][i] || 0) + 1; }); });
     return r;
   });
-  o.n = all && all[cls] || {}; o.on = MYST.map(function (x) { return x.id; }); return o;
+  o.n = all && all[cls] || {}; o.on = MYST.map(function (x) { return x.id; }); o.rm = 1; return o;   // rm：這一版有連線房間
 }
 function myst_(seat, b) {
   const p = String(b.p || '').slice(0, 3000), M = b.act === 'done' ? MYST.filter(function (x) { return x.id === b.id; })[0] : null, star = Math.max(1, Math.min(3, parseInt(b.star, 10) || 1));
@@ -3575,6 +3585,136 @@ function myst_(seat, b) {
       CacheService.getScriptCache().remove('myst|' + seat); if (first) CacheService.getScriptCache().remove('mystn');
     }
     return { ok: true, coin: coin, item: item, myst: mystFor_(seat) };
+  } finally { lock.releaseLock(); }
+}
+
+// ===================== 劇本殺連線房間（12/30） =====================
+// 老師：「不能線上玩就好嘛」→ 開房間、同學輸入房號，系統分角色，討論、證物、投票都同步。介面在 docs/mystery-room.js。
+//   · 房間整個放在快取（mr|房號，6 小時），**不寫試算表**：一個人每 4 秒問一次，碰試算表就會拖慢全校交卷。結束的時候才在「劇本殺房間」寫一列
+//   · 學生不能自由打字（全站的規矩）。訊息只收代號：q 問題、r 回答、s 自己的口供、x 自己的祕密，後面最多接一個時間／人／證物；句子由網頁組出來
+//   · 角色隨機，但是已經知道答案的人優先演犯人，不然他一投票就破案了
+//   · 投票要到真相那一步才會送出去（mroomPub_），之前只說誰投過了
+//   · 要三個人同時在線上，平常很難碰到（第 26 節），所以可以「約時間」：約今天幾點，同學按「我也要」，時間到前 15 分鐘房號就能進去。約的放在指令碼屬性 MRBOOK
+const ROOM = { min: 3, max: 8, ttl: 21600, live: 45000, mins: [0, 4, 3, 6, 6, 6, 2, 0], coin: 30, msg: 90 }, ROOM_LOG = '劇本殺房間';
+// s 走到哪一步：0 等人 1 讀劇本 2 自我介紹 3 第一輪證物 4 第二輪 5 第三輪 6 投票 7 真相
+function mroomGet_(c) { const t = /^\d{4}$/.test(String(c)) && CacheService.getScriptCache().get('mr|' + c); return t ? JSON.parse(t) : null; }
+function mroomPut_(o) { o.v++; CacheService.getScriptCache().put('mr|' + o.c, JSON.stringify(o), ROOM.ttl); }
+function mroomSee_(o, seat) { CacheService.getScriptCache().put('mrp|' + o.c + '|' + seat, String(Date.now()), 300); }
+function mroomLive_(o) { const ks = o.P.map(function (p) { return 'mrp|' + o.c + '|' + p.s; }), g = CacheService.getScriptCache().getAll(ks), now = Date.now(); return o.P.filter(function (p, i) { return !p.x && now - (+g[ks[i]] || 0) < ROOM.live; }).map(function (p) { return p.s; }); }
+function mroomPub_(o, seat) {
+  const open = o.s === 7;
+  return { ok: true, now: Date.now(), me: seat, on: mroomLive_(o), room: { c: o.c, v: o.v, h: o.h, pub: o.pub, id: o.id, s: o.s, t: o.t, min: ROOM.mins[o.s], g: o.g, E: o.E, M: o.M, win: open ? o.win : null,
+    P: o.P.map(function (p) { return { s: p.s, n: p.n, a: p.a, r: p.r, x: p.x || 0, rd: p.rd === o.s && o.s > 0 ? 1 : 0, vd: p.v ? 1 : 0, v: open ? p.v || '' : p.s === seat ? p.v || '' : '', kn: p.kn }; }) } };
+}
+// 大廳看得到的房間：還在等人、房主還在線上
+function mroomList_(set, del) {
+  const ca = CacheService.getScriptCache(); let L = JSON.parse(ca.get('mrooms') || '[]');
+  if (set) { L = L.filter(function (x) { return x.c !== set.c; }); if (set.pub && set.s === 0) L.push({ c: set.c, id: set.id, h: set.h, hn: (set.P.filter(function (p) { return p.s === set.h; })[0] || {}).n || '', n: set.P.length }); }
+  if (del) L = L.filter(function (x) { return x.c !== del; });
+  const ks = L.map(function (x) { return 'mrp|' + x.c + '|' + x.h; }), g = ks.length ? ca.getAll(ks) : {}, now = Date.now();
+  L = L.filter(function (x, i) { return now - (+g[ks[i]] || 0) < 90000; }).slice(-20); ca.put('mrooms', JSON.stringify(L), 3600); return L;
+}
+function mrBook_(L) {   // 約好的場次。給 L 就存起來；過了時間 20 分鐘就不見
+  const ca = CacheService.getScriptCache(), P = PropertiesService.getScriptProperties(), now = Date.now(); if (L) { const t = JSON.stringify(L); P.setProperty('MRBOOK', t); ca.put('mrbook', t, 21600); return L; }
+  let t = ca.get('mrbook'); if (t == null) { t = P.getProperty('MRBOOK') || '[]'; ca.put('mrbook', t, 21600); } return JSON.parse(t).filter(function (b) { return now < b.at + 1200000; });
+}
+function mroomHall_(seat) {   // 謎案館和首頁看到的：正在等人的房間、約好的場次
+  const R = mroomList_(), ro = roster_(), nm = function (s) { return ro[s] ? givenName(ro[s]) : s + ' 號'; };
+  return { rooms: R.map(function (x) { return { c: x.c, id: x.id, hn: x.hn, n: x.n, mine: x.h === seat ? 1 : 0 }; }),
+    books: mrBook_().filter(function (b) { return !R.some(function (x) { return x.c === b.c; }); }).sort(function (a, b) { return a.at - b.at; }).map(function (b) { return { c: b.c, id: b.id, at: b.at, hn: nm(b.h), nm: b.p.map(nm), me: b.p.indexOf(seat) >= 0 ? 1 : 0, mine: b.h === seat ? 1 : 0, open: Date.now() > b.at - 900000 ? 1 : 0 }; }) };
+}
+function mroomPoll_(p) {
+  const o = mroomGet_(p.c), seat = parseInt(p.s, 10); if (!o) return { ok: false, gone: 1, error: '這個房間已經關了' };
+  const me = o.P.filter(function (x) { return x.s === seat && x.k === p.k; })[0]; if (!me || me.x) return { ok: false, gone: 1, error: '你已經不在這個房間裡' };
+  mroomSee_(o, seat); if (+p.v === o.v) return { ok: true, now: Date.now(), v: o.v, on: mroomLive_(o) };
+  return mroomPub_(o, seat);
+}
+const mroomAv_ = function (a) { const o = {}; if (a && typeof a === 'object') Object.keys(a).slice(0, 40).forEach(function (k) { if (/^\w{1,8}$/.test(k) && /^\w{1,24}$/.test(String(a[k]))) o[k] = String(a[k]); }); return o; };
+const mroomKn_ = function (L) { return (Array.isArray(L) ? L : []).filter(function (x) { return MYST.some(function (m) { return m.id === x; }); }).slice(0, 30); };
+function mroomStep_(o, s) {   // 換到下一步：這一輪沒人打開的證物自動打開；進到真相就算票
+  const m = MYST.filter(function (x) { return x.id === o.id; })[0], now = Date.now();
+  if (o.s === 4) m.e.slice(0, 3).forEach(function (e) { if (!o.E.some(function (y) { return y[0] === e; })) o.E.push([e, 0]); });
+  if (o.s === 5) m.e.forEach(function (e) { if (!o.E.some(function (y) { return y[0] === e; })) o.E.push([e, 0]); });
+  o.s = s; o.t = now; o.M.push([++o.mi, 0, 0, 'st' + s]);
+  if (s === 7) { const n = {}; o.P.forEach(function (p) { if (p.v) n[p.v] = (n[p.v] || 0) + 1; }); const top = Object.keys(n).sort(function (a, b) { return n[b] - n[a]; }); o.win = !!top.length && top[0] === m.c[0] && (top.length < 2 || n[top[0]] > n[top[1]]) ? 1 : 0; mroomList_(null, o.c);
+    try { let sh = ss_().getSheetByName(ROOM_LOG); if (!sh) { sh = ss_().insertSheet(ROOM_LOG); sh.getRange(1, 1, 1, 7).setValues([['結束時間', '房號', '案子', '誰演誰', '結果', '說了幾句話', '玩了幾分鐘']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+      append_(sh, [["'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), "'" + o.c, m.n, o.P.map(function (p) { return p.s + '：' + (p.r || '偵探') + (p.x ? '（離開）' : ''); }).join('、'), o.win ? '抓到犯人' : '犯人逃走', o.M.filter(function (x) { return x[1]; }).length, Math.round((now - o.t0) / 60000)]]); } catch (e) {} }
+}
+function mroomGo_(o) {   // 線上的人都按「我好了」（或都投完票）就自動往下
+  const on = mroomLive_(o), A = o.P.filter(function (p) { return on.indexOf(p.s) >= 0; }); if (o.s < 1 || o.s > 6 || A.length < 1) return;
+  if (o.s === 6 ? A.every(function (p) { return p.v; }) : A.every(function (p) { return p.rd === o.s; })) mroomStep_(o, o.s + 1);
+}
+function mroom_(seat, b) {
+  const act = String(b.act || ''); if (act === 'list') return Object.assign({ ok: true, now: Date.now() }, mroomHall_(seat));
+  if (act === 'claim') return mroomClaim_(seat, b);
+  const lock = LockService.getScriptLock(); if (!lock.tryLock(12000)) return { ok: false, busy: 1, error: '現在很多人在用，等一下再按一次' };
+  try {
+    const now = Date.now(), nm = roster_()[seat] ? givenName(roster_()[seat]) : seat + ' 號', mk = function () { return { s: seat, n: nm, a: mroomAv_(b.a), r: '', k: Utilities.getUuid().replace(/-/g, '').slice(0, 12), kn: mroomKn_(b.kn) }; };
+    const B = mrBook_(), code = function () { let c = ''; for (let i = 0; i < 30 && (!c || mroomGet_(c) || B.some(function (x) { return x.c === c; })); i++) c = String(1000 + Math.floor(Math.random() * 9000)); return c; };
+    const make = function (c, id, pub, bk) { const p = mk(), o = { c: c, v: 0, h: seat, pub: pub ? 1 : 0, id: id, s: 0, t: now, t0: now, g: 0, mi: 0, P: [p], E: [], M: [], win: null, bk: bk || 0 }; mroomSee_(o, seat); mroomPut_(o); mroomList_(o); const r = mroomPub_(o, seat); r.k = p.k; return r; };
+    if (act === 'open' || act === 'book') {
+      if (!MYST.some(function (m) { return m.id === b.id; })) return { ok: false, error: '沒有這個案子' };
+      if (act === 'open') return make(code(), b.id, b.pub);
+      const at = +b.at, day = 'yyyy-MM-dd'; if (!(at > now && fmt_(new Date(at), day) === fmt_(new Date(now), day) && +fmt_(new Date(at), 'HH') < 22)) return { ok: false, error: '只能約今天晚上 10 點以前' };
+      if (B.some(function (x) { return x.h === seat; })) return { ok: false, error: '你已經約了一場。先取消那一場，才能再約。' }; if (B.length >= 12) return { ok: false, error: '今天約的場次太多了，先加入別人的吧。' };
+      B.push({ c: code(), id: b.id, at: at, h: seat, p: [seat] }); mrBook_(B); return Object.assign({ ok: true, now: now }, mroomHall_(seat));
+    }
+    if (act === 'come') {   // 我也要／取消；約的人自己取消，整場就取消
+      const x = B.filter(function (y) { return y.c === b.c; })[0]; if (!x) return Object.assign({ ok: false, error: '這一場已經取消了' }, mroomHall_(seat));
+      if (b.off) { x.p = x.p.filter(function (s) { return s !== seat; }); mrBook_(x.h === seat ? B.filter(function (y) { return y !== x; }) : B); } else { if (x.p.indexOf(seat) < 0) { if (x.p.length >= ROOM.max) return { ok: false, error: '這一場滿了' }; x.p.push(seat); } mrBook_(B); }
+      return Object.assign({ ok: true, now: now }, mroomHall_(seat));
+    }
+    const o = mroomGet_(b.c), bk = B.filter(function (x) { return x.c === String(b.c); })[0];
+    if (!o && bk && act === 'join') { if (now < bk.at - 900000) return { ok: false, error: '這一場約在 ' + fmt_(new Date(bk.at), 'HH:mm') + '，開始前 15 分鐘才能進去。' }; return make(bk.c, bk.id, 1, bk.h); }
+    if (!o) return { ok: false, gone: 1, error: '找不到這個房間。房號對嗎？' };
+    let me = o.P.filter(function (p) { return p.s === seat; })[0];
+    if (act === 'join') {
+      if (me && !(me.x && o.s === 0)) { me.x = 0; me.k = mk().k; me.a = mroomAv_(b.a); }   // 換裝置、重新整理：回到原本的位子
+      else if (o.s !== 0) return { ok: false, error: '這一間已經開始玩了' };
+      else { o.P = o.P.filter(function (p) { return p.s !== seat; }); if (o.P.length >= ROOM.max) return { ok: false, error: '這個房間滿了' }; me = mk(); o.P.push(me); }
+      if (o.bk === seat && o.s === 0) o.h = seat;   // 約的人到了，房主還給他
+      mroomSee_(o, seat); mroomPut_(o); mroomList_(o); const r = mroomPub_(o, seat); r.k = me.k; return r;
+    }
+    if (!me || me.x) return { ok: false, gone: 1, error: '你不在這個房間裡' }; mroomSee_(o, seat);
+    if (o.h !== seat) { const on = mroomLive_(o); if (on.indexOf(o.h) < 0 && on[0] === seat) o.h = seat; }   // 房主斷線了，換第一個還在線上的人
+    const host = o.h === seat, over = o.s > 0 && o.s < 7 && now - o.t > ROOM.mins[o.s] * 60000, M = MYST.filter(function (x) { return x.id === o.id; })[0];
+    if (act === 'leave') {
+      if (o.s === 0) o.P = o.P.filter(function (p) { return p.s !== seat; }); else me.x = 1;
+      const L = o.P.filter(function (p) { return !p.x; }); if (!L.length) { CacheService.getScriptCache().remove('mr|' + o.c); mroomList_(null, o.c); return { ok: true, left: 1 }; }
+      if (o.h === seat) { const on = mroomLive_(o); o.h = (L.filter(function (p) { return on.indexOf(p.s) >= 0; })[0] || L[0]).s; }
+      if (o.s > 0 && o.s < 7) mroomGo_(o); mroomPut_(o); mroomList_(o); return { ok: true, left: 1 };
+    }
+    if (act === 'set' && host && o.s === 0) { if (b.id && MYST.some(function (m) { return m.id === b.id; })) o.id = b.id; if (b.pub != null) o.pub = b.pub ? 1 : 0; mroomList_(o); }
+    else if (act === 'start') {
+      if (!host || o.s !== 0) return { ok: false, error: '只有房主可以開始' };
+      const on = mroomLive_(o); o.P = o.P.filter(function (p) { return p.s === seat || on.indexOf(p.s) >= 0; }); if (o.P.length < ROOM.min) { mroomPut_(o); mroomList_(o); return Object.assign(mroomPub_(o, seat), { warn: '線上要有 3 個人才能開始' }); }
+      const Q = o.P.map(function (p) { return { p: p, k: p.kn.indexOf(o.id) >= 0 ? 0 : 1, z: Math.random() }; }).sort(function (a, c) { return a.k - c.k || a.z - c.z; }), R = M.c.slice(0, Math.min(5, Q.length)), cul = Q.shift(); cul.p.r = R.shift();
+      Q.sort(function (a, c) { return a.z - c.z; }).forEach(function (q) { q.p.r = R.length ? R.splice(Math.floor(Math.random() * R.length), 1)[0] : ''; });
+      o.P.forEach(function (p) { p.rd = 0; p.v = ''; }); o.E = []; o.M = []; o.mi = 0; o.t0 = now; o.g++; mroomStep_(o, 1); mroomList_(null, o.c); if (bk) mrBook_(B.filter(function (x) { return x !== bk; }));
+    }
+    else if (act === 'ready') { if (o.s > 0 && o.s < 6 && +b.s === o.s) { me.rd = b.off ? 0 : o.s; mroomGo_(o); } }
+    else if (act === 'next') { if (!host && !over) return { ok: false, error: '時間還沒到，請房主按下一步' }; if (o.s > 0 && o.s < 7 && +b.s === o.s) mroomStep_(o, o.s + 1); }
+    else if (act === 'ev') { const i = M.e.indexOf(b.e); if (i >= 0 && (o.s === 4 && i < 3 || o.s === 5) && !o.E.some(function (y) { return y[0] === b.e; })) { o.E.push([b.e, seat]); o.M.push([++o.mi, seat, 0, 'e:' + b.e]); } }
+    else if (act === 'say') {
+      const k = String(b.k || ''), to = parseInt(b.to, 10) || 0; if (!/^(q\d{1,2}|r\d{1,2})(:\w{1,12})?$|^[sx]\d$/.test(k) || to && !o.P.some(function (p) { return p.s === to; })) return { ok: false, error: '這句話送不出去' };
+      if (o.s < 2 || o.s > 6) return { ok: false, error: '自我介紹開始以後才能說話' }; if (!o.M.some(function (x) { return x[4] && x[4] === b.i; })) o.M.push([++o.mi, seat, to, k, String(b.i || '').slice(0, 10)]); o.M = o.M.slice(-ROOM.msg);
+    }
+    else if (act === 'vote') { if (o.s === 6 && M.c.indexOf(b.r) >= 0 && b.r !== me.r) { me.v = b.r; mroomGo_(o); } }
+    else if (act === 'again') { if (host && o.s === 7) { o.P = o.P.filter(function (p) { return !p.x; }); o.P.forEach(function (p) { if (p.kn.indexOf(o.id) < 0) p.kn.push(o.id); p.r = ''; p.v = ''; p.rd = 0; }); o.s = 0; o.t = now; o.E = []; o.M = []; o.win = null; mroomList_(o); } }
+    else return { ok: false, error: '看不懂這個動作' };
+    mroomPut_(o); return mroomPub_(o, seat);
+  } finally { lock.releaseLock(); }
+}
+// 玩完一場的代幣：一個案子一輩子一次，投對（或犯人成功逃走）多 10 枚
+function mroomClaim_(seat, b) {
+  const o = mroomGet_(b.c), me = o && o.P.filter(function (p) { return p.s === seat && !p.x; })[0]; if (!me || o.s !== 7) return { ok: false, error: '這一場還沒結束' };
+  const M = MYST.filter(function (x) { return x.id === o.id; })[0]; if (!me.v && !o.M.some(function (x) { return x[1] === seat; })) return { ok: true, coin: 0 };   // 整場都沒動
+  if (seat === TEST_SEAT) return { ok: true, test: 1, coin: ROOM.coin };
+  const lock = LockService.getScriptLock(); lock.waitLock(20000);
+  try {
+    if (bossRows_().some(function (r) { return r.seat === seat && r.boss === 'mroom:' + o.id; })) return { ok: true, coin: 0 };
+    const good = me.r === M.c[0] ? !o.win : me.v === M.c[0], coin = ROOM.coin + (good ? 10 : 0);
+    bossSheet_().appendRow([new Date(), seat, 'mroom:' + o.id, 'win', '', '', '', '', coin, '', '連線劇本殺・' + M.n]); bump_(); return { ok: true, coin: coin };
   } finally { lock.releaseLock(); }
 }
 

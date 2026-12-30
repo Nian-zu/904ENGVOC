@@ -6,10 +6,11 @@
 //   3. lie.any：[第幾句, [哪些證物]]，把說得通的組合都寫進去，不然學生明明對了卻被說錯
 //   4. ask 四題，每題剛好一個對；一定要能從口供和證物推出來
 //   5. 沒有殺人、沒有血。犯人都有說得出口的理由，最後要有人原諒他，也要讓他負責
-//   6. 角色的秘密（me.t）給同桌玩的人看，只有演那個角色的人看得到；k: 1 是犯人
+//   6. 角色的秘密（me.t）給一起玩的人看，只有演那個角色的人看得到；k: 1 是犯人。me.f 是同樣的祕密用「我」說出來，連線的時候可以選來講；tm 是問話時可以選的時間
 window.MYCASES = [
   // ───────────────────────── 1
   { id: 'box', n: '空空的錢箱', en: 'The Empty Money Box', d: [0, 9], lv: 1, room: 'festival', s: '園遊會賺來的三千元，一個小時之內不見了。',
+    tm: [['one forty', '一點四十分'], ['two o’clock', '兩點'], ['two fifteen', '兩點十五分'], ['two forty', '兩點四十分'], ['three o’clock', '三點']],
     open: [
       ['pup', 'Detective! Thank you for coming. We have a problem at the school festival.', '偵探！謝謝你來。園遊會出問題了。'],
       ['pup', 'The students sold food and games all day. They wanted to help the animals at the park.', '學生賣了一整天的食物和遊戲，想幫助公園裡的動物。'],
@@ -26,6 +27,7 @@ window.MYCASES = [
           ['At two thirty, everyone went to hear the band together.', '兩點半大家一起去聽樂團表演。']
         ],
         me: { t: [['You lost the key at about two o’clock. You looked everywhere, but you told nobody.', '兩點左右你把鑰匙弄丟了。你到處找，但沒有告訴任何人。'], ['At three, the key was on your desk again. You don’t know who put it there.', '三點的時候鑰匙又出現在你桌上，你不知道是誰放的。']],
+          f: [['I lost the key at about two o’clock. I told nobody.', '我兩點左右弄丟了鑰匙，沒有告訴任何人。'], ['At three, the key was on my desk again. I don’t know who put it there.', '三點的時候鑰匙又在我桌上，我不知道是誰放的。']],
           m: [['Don’t tell anyone about the lost key, until someone shows you the note.', '不要說出鑰匙弄丟的事，除非有人拿出那張紙條。'], ['Find out who had the key after two o’clock.', '查出兩點以後鑰匙在誰手上。']] } },
       { id: 'leo', n: 'Leo', z: '麵攤廚師', c: '#a8501f', a: { skin: 's3', hair: 'short', hc: 'dbrown', body: 'chubby', top: 'chef', acc: 'chefhat', eyes: 'happy', mouth: 'grin' },
         say: [
@@ -35,6 +37,7 @@ window.MYCASES = [
           ['I don’t care about money. I just enjoy cooking.', '我不在乎錢，我只是喜歡煮東西。']
         ],
         me: { t: [['Your sister sings in the band. You left your stand at two thirty and gave her flowers.', '你姊姊是樂團主唱。你兩點半離開攤子，去送花給她。'], ['You forgot to turn off the fire. The noodles burned, and you hid them.', '你忘了關火，麵燒焦了，你把它藏起來。']],
+          f: [['My sister is the singer. I left my stand at two thirty and gave her flowers.', '主唱是我姊姊。我兩點半離開攤子，去送花給她。'], ['I forgot to turn off the fire, and the noodles burned.', '我忘了關火，麵燒焦了。']],
           m: [['Keep your secret: you left the fire on.', '守住你的祕密：你沒關火就走了。'], ['Find out who left the school during the show.', '查出表演的時候誰離開了學校。']] } },
       { id: 'mia', n: 'Mia', z: '賣票的女孩', c: '#2f6fb5', a: { skin: 's1', hair: 'twintail', hc: 'brown', body: 'normal', top: 'tee', tc: 'yellow', acc: 'bow', eyes: 'big', cheek: 'freckle' },
         say: [
@@ -44,6 +47,7 @@ window.MYCASES = [
           ['I saw Oscar at one fifty. He looked worried, and he didn’t want to talk.', '我一點五十分看到 Oscar，他看起來很擔心，不想說話。']
         ],
         me: { t: [['You ate three bowls of noodles today, and you forgot to pay for two of them.', '你今天吃了三碗麵，有兩碗忘了付錢。'], ['You heard Oscar on the phone. He said, "How much does a new window cost?"', '你聽到 Oscar 講電話，他說：「一扇新窗戶要多少錢？」']],
+          f: [['I ate three bowls of noodles, and I forgot to pay for two of them.', '我吃了三碗麵，有兩碗忘了付錢。'], ['I heard Oscar on the phone. He said, "How much does a new window cost?"', '我聽到 Oscar 講電話，他說：「一扇新窗戶要多少錢？」']],
           m: [['Don’t tell Leo about the noodles.', '不要讓 Leo 知道麵的事。'], ['Tell the group about the phone call, but only when someone asks you a question.', '有人問你問題的時候，才把電話的事告訴大家。']] } },
       { id: 'ho', n: 'Mr. Ho', z: '學校警衛', c: '#3a5a6a', a: { skin: 's4', hair: 'short', hc: 'silver', body: 'sturdy', top: 'uniform', tc: 'navy', acc: 'none', deco: 'mustache', eyes: 'cool' },
         say: [
@@ -53,6 +57,7 @@ window.MYCASES = [
           ['It was raining hard, so I didn’t see his face. But I remember his red cap.', '雨下得很大，我沒看到他的臉，但我記得他的紅帽子。']
         ],
         me: { t: [['You were asleep from three to three thirty. Nobody knows that.', '你三點到三點半睡著了，沒有人知道。'], ['The person in the red cap ran out at two forty and came back at three. He was carrying nothing.', '戴紅帽子的人兩點四十分跑出去，三點回來，手上什麼都沒拿。']],
+          f: [['I was asleep from three to three thirty.', '我三點到三點半睡著了。'], ['The person in the red cap ran out at two forty and came back at three.', '戴紅帽子的人兩點四十分跑出去，三點回來。']],
           m: [['Don’t let anyone know that you were asleep.', '不要讓人知道你睡著了。'], ['Ask everyone: "Where were you at two forty?"', '問每一個人：「你兩點四十分在哪裡？」']] } },
       { id: 'oscar', n: 'Oscar', z: '套圈圈攤主', c: '#a83a30', k: 1, a: { skin: 's2', hair: 'messy', hc: 'brown', body: 'lean', top: 'hoodie', tc: 'gray', acc: 'cap', eyes: 'dot', mouth: 'flat' },
         say: [
@@ -62,6 +67,7 @@ window.MYCASES = [
           ['I feel sorry for the animals. I hope you find the money.', '我替那些動物難過，希望你們找到錢。']
         ],
         me: { t: [['You did it. At one forty, a ring from your game broke the music room window. You need 3,000 dollars for a new one.', '是你做的。一點四十分，你遊戲的圈圈打破了音樂教室的窗戶，換新的要三千元。'], ['You got the lost key from the help desk. During the show, you took the money and ran to the glass shop in the rain.', '你從服務台拿到弄丟的鑰匙。表演的時候，你拿了錢，冒雨跑去玻璃行。'], ['Then you put the key on Nina’s desk.', '然後你把鑰匙放回 Nina 桌上。']],
+          f: [['I did it. My ring broke the window, and I needed 3,000 dollars.', '是我做的。我的圈圈打破了窗戶，我需要三千元。'], ['I got the lost key from the help desk, and then I took the money.', '我從服務台拿到那把鑰匙，然後拿了錢。'], ['I put the key back on Nina’s desk.', '我把鑰匙放回 Nina 桌上。']],
           m: [['Make the others believe that someone else did it.', '讓大家相信是別人做的。'], ['Never say anything that the evidence can prove wrong.', '不要說會被證物推翻的話。'], ['If they choose you, tell them why you did it.', '如果大家選了你，就告訴他們你為什麼這樣做。']] } }
     ],
     ev: [
@@ -97,6 +103,7 @@ window.MYCASES = [
 
   // ───────────────────────── 2
   { id: 'paint', n: '還沒乾的名畫', en: 'The Wet Painting', d: [10, 19], lv: 1, room: 'museum', s: '一百多年的名畫，顏料竟然是濕的。',
+    tm: [['six o’clock', '六點'], ['eight o’clock', '八點'], ['nine o’clock', '九點'], ['nine ten', '九點十分'], ['nine twenty-five', '九點二十五分']],
     open: [
       ['pup', 'Welcome to the Old Town Museum. Today it is in serious trouble.', '歡迎來到老城博物館，今天它遇到大麻煩了。'],
       ['vance', 'This is "The Girl in the Boat." It is our most famous painting, and it is more than one hundred years old.', '這是〈船上的女孩〉，我們最有名的畫，有一百多年了。'],
@@ -113,6 +120,7 @@ window.MYCASES = [
           ['The museum’s birthday is next week. We are preparing a special party.', '下星期是博物館的生日，我們正在準備特別的派對。']
         ],
         me: { t: [['Three months ago, a man asked you for the painting. You sent him a cold letter. Now you feel bad about it.', '三個月前有個人來要那幅畫，你寄了一封冷冰冰的信給他，現在你覺得很過意不去。'], ['Last night, you forgot to lock the back door.', '昨晚你忘了鎖後門。']],
+          f: [['Three months ago, a man asked me for the painting. I sent him a cold letter.', '三個月前有個人來要那幅畫，我寄了一封冷淡的信給他。'], ['I forgot to lock the back door last night.', '我昨晚忘了鎖後門。']],
           m: [['Don’t tell anyone about the back door.', '不要讓人知道後門的事。'], ['Ask Ivy when she finished the copy.', '問 Ivy 她什麼時候畫完仿製品的。']] } },
       { id: 'theo', n: 'Theo', z: '夜班警衛', c: '#2c4a7a', a: { skin: 's4', hair: 'buzz', hc: 'black', body: 'muscle', top: 'uniform', tc: 'navy', eyes: 'sleepy', acc: 'none' },
         say: [
@@ -122,6 +130,7 @@ window.MYCASES = [
           ['I saw nobody. But I smelled something sweet near my desk.', '我沒看到任何人，但我的桌子附近有甜甜的味道。']
         ],
         me: { t: [['Someone left a cake on your desk with a card: "For our strong night guard." You ate it and fell asleep.', '有人在你桌上放了蛋糕，卡片寫著「給我們強壯的夜班警衛」。你吃完就睡著了。'], ['A heavy sound woke you up at nine fifteen. It came from the back door.', '九點十五分一個沉重的聲音把你吵醒，是從後門傳來的。']],
+          f: [['Someone gave me a cake. I ate it, and I fell asleep.', '有人送我蛋糕，我吃完就睡著了。'], ['A heavy sound woke me up at nine fifteen. It came from the back door.', '九點十五分，後門傳來沉重的聲音，把我吵醒。']],
           m: [['Say that you were awake, until someone shows you the photo.', '說你整晚都醒著，直到有人拿出那張照片。'], ['Find out who gave you the cake.', '查出蛋糕是誰給的。']] } },
       { id: 'ivy', n: 'Ivy', z: '畫畫老師', c: '#2f7a5a', a: { skin: 's1', hair: 'wavy', hc: 'red', body: 'slim', top: 'apron', tc: 'green', acc: 'beret', eyes: 'big', cheek: 'freckle', hold: 'brush' },
         say: [
@@ -131,6 +140,7 @@ window.MYCASES = [
           ['My lesson ended at eight, and I took the bus home.', '我的課八點結束，然後我搭公車回家。']
         ],
         me: { t: [['You painted the copy. Ms. Vance asked you to make it for the birthday party. It is a secret.', '仿製品是你畫的。Ms. Vance 請你為生日派對畫的，這是祕密。'], ['You put it in the history room on Friday, because the paint was still wet.', '因為顏料還沒乾，你星期五把它放在歷史教室。']],
+          f: [['I painted the copy. It was a surprise for the museum’s birthday.', '仿製品是我畫的，那是給博物館的生日驚喜。'], ['I put it in the history room on Friday, because it was still wet.', '因為還沒乾，我星期五把它放在歷史教室。']],
           m: [['Keep the surprise a secret as long as you can.', '盡量守住這個驚喜。'], ['Find out who uses the history room.', '查出誰在用歷史教室。']] } },
       { id: 'reed', n: 'Professor Reed', z: '歷史老師', c: '#7a5a2a', k: 1, a: { skin: 's2', hair: 'short', hc: 'silver', body: 'lean', top: 'jacket', tc: 'orange', deco: 'beard', acc: 'none', eyes: 'round' },
         say: [
@@ -140,6 +150,7 @@ window.MYCASES = [
           ['A painting should be with the people who love it. Don’t you think so?', '畫應該跟愛它的人在一起，你不覺得嗎？']
         ],
         me: { t: [['You did it. The girl in the painting is your grandmother. Your poor family sold it long ago.', '是你做的。畫裡的女孩是你奶奶，你們家以前很窮，很久以前把畫賣掉了。'], ['You gave Theo a cake. At nine ten, you turned off the power and put Ivy’s copy on the wall.', '你送蛋糕給 Theo。九點十分你關掉電源，把 Ivy 的仿製品掛到牆上。'], ['You took the real painting home in a taxi.', '你搭計程車把真的畫帶回家。']],
+          f: [['I did it. The girl in the painting is my grandmother.', '是我做的。畫裡的女孩是我奶奶。'], ['I gave Theo a cake. Then I turned off the power and put the copy on the wall.', '我送蛋糕給 Theo，然後關掉電源，把仿製品掛到牆上。'], ['I took the real painting home in a taxi.', '我搭計程車把真的畫帶回家了。']],
           m: [['Make the others believe that you were at home.', '讓大家相信你在家。'], ['Try to make them think about Ivy.', '試著讓大家懷疑 Ivy。'], ['If they choose you, tell them about your grandmother.', '如果大家選了你，就告訴他們奶奶的故事。']] } },
       { id: 'ben', n: 'Ben', z: '修理工', c: '#4a6a2a', a: { skin: 's3', hair: 'curly', hc: 'black', body: 'normal', top: 'tank', tc: 'teal', acc: 'goggles', eyes: 'happy', mouth: 'smile' },
         say: [
@@ -149,6 +160,7 @@ window.MYCASES = [
           ['I finished work at seven and had dinner with a group of friends.', '我七點下班，然後跟一群朋友吃晚餐。']
         ],
         me: { t: [['You came back at nine twenty to pick up your phone. You saw a man with something big under his coat.', '你九點二十分回來拿手機，看到一個男人的大衣下面有個很大的東西。'], ['You were scared, so you hid and said nothing.', '你很害怕，所以躲起來，什麼都沒說。']],
+          f: [['I came back at nine twenty. I saw a man with something big under his coat.', '我九點二十分回來過，看到一個男人的大衣下面有很大的東西。'], ['I was scared, so I hid and said nothing.', '我很害怕，所以躲起來，什麼都沒說。']],
           m: [['Tell the truth only when someone asks, "Did you see anyone?"', '有人問「你有看到誰嗎？」的時候才說實話。'], ['Ask Professor Reed how he feels today.', '問 Professor Reed 今天身體怎麼樣。']] } }
     ],
     ev: [
@@ -186,6 +198,7 @@ window.MYCASES = [
 
   // ───────────────────────── 3
   { id: 'ghost', n: '老屋裡的燈光', en: 'The Light in the Old House', d: [20, 29], lv: 2, room: 'oldhouse', s: '每天晚上九點，沒有人住的老屋會亮燈，還有聲音大喊。',
+    tm: [['half past eight', '八點半'], ['nine last night', '昨晚九點'], ['three weeks ago', '三個星期前'], ['the end of last month', '上個月底']],
     open: [
       ['pup', 'This is a small, quiet village. But strange things are happening here.', '這是一個安靜的小村子，可是發生了奇怪的事。'],
       ['plum', 'Every night at nine, a light moves through my old house. Then a terrible voice shouts, "Get out!"', '每天晚上九點，有一道光在我的老屋裡移動，然後一個可怕的聲音大喊：「出去！」'],
@@ -202,6 +215,7 @@ window.MYCASES = [
           ['I always go to bed at half past eight.', '我總是八點半就上床睡覺。']
         ],
         me: { t: [['You did it. You are the ghost! Your tea house was almost empty, and you were going to close it.', '是你做的，你就是那個鬼！你的茶屋快沒有客人了，本來打算關門。'], ['You bought a sound machine and a moving light. Dan carried the box, but he doesn’t know what was inside.', '你買了聲音機器和會移動的燈。箱子是 Dan 載來的，但他不知道裡面是什麼。'], ['You also sent a story to the newspaper.', '你還投稿給報紙。']],
+          f: [['I am the ghost! My tea house was almost empty, and I was going to close it.', '我就是那個鬼！我的茶屋快沒有客人了，本來打算關門。'], ['I bought a sound machine and a moving light. Dan carried the box.', '我買了聲音機器和會移動的燈，箱子是 Dan 載來的。'], ['I sent the story to the newspaper.', '是我投稿給報紙的。']],
           m: [['Act like a poor, scared old woman.', '演一個可憐又害怕的老太太。'], ['Make them think about Mr. Gold.', '讓大家懷疑 Mr. Gold。'], ['If they choose you, tell them why the village needs visitors.', '如果大家選了你，就說出村子為什麼需要遊客。']] } },
       { id: 'kai', n: 'Kai', z: '住隔壁的學生', c: '#2f6fb5', a: { skin: 's3', hair: 'messy', hc: 'black', body: 'slim', top: 'hoodie', tc: 'sky', eyes: 'big', cheek: 'band' },
         say: [
@@ -211,6 +225,7 @@ window.MYCASES = [
           ['I am not afraid of ghosts. I am afraid of math.', '我不怕鬼，我怕數學。']
         ],
         me: { t: [['You go to the old house every night, because you feed a hungry dog in the yard. Your mom hates dogs.', '你每天晚上都去老屋，因為你在院子裡餵一隻餓肚子的狗。你媽媽討厭狗。'], ['Once, you saw someone in the house with a light and a cup of tea.', '有一次你看到屋裡有人拿著燈，還端著一杯茶。']],
+          f: [['I go to the old house every night. I feed a hungry dog in the yard.', '我每天晚上都去老屋，在院子裡餵一隻餓肚子的狗。'], ['Once, I saw someone in the house with a light and a cup of tea.', '有一次我看到屋裡有人拿著燈，還端著一杯茶。']],
           m: [['Keep the dog a secret, until someone shows you the homework.', '守住狗的祕密，直到有人拿出那張作業。'], ['Find out who drinks tea at night.', '查出誰晚上喝茶。']] } },
       { id: 'gold', n: 'Mr. Gold', z: '糖果工廠老闆', c: '#9a7a1a', a: { skin: 's2', hair: 'side', hc: 'black', body: 'big', top: 'suit', tc: 'black', deco: 'bowtie', acc: 'none', eyes: 'cool', mouth: 'grin' },
         say: [
@@ -220,6 +235,7 @@ window.MYCASES = [
           ['A ghost? What a stupid story!', '鬼？真是愚蠢的故事！']
         ],
         me: { t: [['You wanted to buy the old house, because your factory needs more land. Mrs. Plum said no.', '你想買老屋，因為工廠需要更多土地。Mrs. Plum 拒絕了。'], ['You gave up. But now you sell a lot of candy to the visitors.', '你放棄了，但現在你賣很多糖果給遊客。']],
+          f: [['I wanted to buy the old house, but Mrs. Plum said no.', '我想買老屋，但 Mrs. Plum 拒絕了。'], ['I gave up. But now I sell a lot of candy to the visitors.', '我放棄了，但現在我賣很多糖果給遊客。']],
           m: [['Say that you never wanted the house, until someone shows you the letter.', '說你從來不想要那間房子，直到有人拿出那封信。'], ['Ask Mrs. Plum how many visitors she has.', '問 Mrs. Plum 她有多少客人。']] } },
       { id: 'elena', n: 'Elena', z: '外國旅客', c: '#2f7a7a', a: { skin: 's5', hair: 'long', hc: 'blonde', body: 'slim', top: 'jacket', tc: 'teal', acc: 'strawhat', eyes: 'lash', hold: 'camera' },
         say: [
@@ -229,6 +245,7 @@ window.MYCASES = [
           ['The tea here has a wonderful taste. I drink three cups a day.', '這裡的茶很好喝，我一天喝三杯。']
         ],
         me: { t: [['You are a writer. You came here to write about the ghost, but you didn’t tell anyone.', '你是作家，來這裡是要寫那個鬼的故事，但你沒告訴任何人。'], ['You asked the newspaper, "Who sent you the story?" They said, "An old woman."', '你問過報社：「故事是誰投稿的？」他們說：「一位老太太。」']],
+          f: [['I am a writer. I came here to write about the ghost.', '我是作家，我是來寫那個鬼的故事的。'], ['I asked the newspaper. They said an old woman sent them the story.', '我問過報社，他們說故事是一位老太太投稿的。']],
           m: [['Hide your real job as long as you can.', '盡量隱瞞你真正的工作。'], ['Tell them about the newspaper only when someone shows it to you.', '有人拿出報紙的時候，才說出你問到的事。']] } },
       { id: 'dan', n: 'Dan', z: '公車司機', c: '#4a5a7a', a: { skin: 's4', hair: 'short', hc: 'brown', body: 'sturdy', top: 'uniform', tc: 'navy', acc: 'sunglasses', deco: 'mustache', mouth: 'smile' },
         say: [
@@ -238,6 +255,7 @@ window.MYCASES = [
           ['I can’t tell you who. A good driver doesn’t talk about other people’s things.', '我不能告訴你是誰。好司機不會說別人的事。']
         ],
         me: { t: [['The box was for the tea house. You think there was a new oven in it.', '那個箱子是給茶屋的，你以為裡面是新烤箱。'], ['You love the ghost! You were going to lose your job, but now your bus is full.', '你超愛那個鬼！你本來要失業了，現在公車都客滿。']],
+          f: [['The box was for the tea house. I thought there was a new oven in it.', '那個箱子是給茶屋的，我以為裡面是新烤箱。'], ['I love the ghost! My bus is full now, so I can keep my job.', '我超愛那個鬼！現在公車都客滿，我不用失業了。']],
           m: [['Don’t say the name of the tea house. Say only, "It was for an old friend."', '不要說出茶屋的名字，只說「是給一個老朋友的」。'], ['Ask: "Who is happy that the visitors come?"', '問：「遊客來了，誰最高興？」']] } }
     ],
     ev: [
@@ -275,6 +293,7 @@ window.MYCASES = [
 
   // ───────────────────────── 4
   { id: 'test', n: '消失的考卷', en: 'The Test That Disappeared', d: [30, 39], lv: 2, room: 'office', s: '考試當天早上，三十份考卷不見了，只留下一張拼錯字的紙條。',
+    tm: [['half past six', '六點半'], ['seven o’clock', '七點'], ['seven fifteen', '七點十五分'], ['seven thirty', '七點半'], ['ten to eight', '七點五十分']],
     open: [
       ['pup', 'Good morning, detective. This school seems too quiet. Something is wrong.', '早安，偵探。這間學校好像太安靜了，有點不對勁。'],
       ['prin', 'There is a big test today. But this morning, all thirty test papers were gone!', '今天有大考，可是早上三十份考卷全都不見了！'],
@@ -292,6 +311,7 @@ window.MYCASES = [
           ['I saw Max at ten to eight. He seemed thirsty and tired.', '我七點五十分看到 Max，他看起來又渴又累。']
         ],
         me: { t: [['Last week, you made a mistake on a test. You erased it and told nobody.', '上星期你考試錯了一題，你把它擦掉，沒有告訴任何人。'], ['This morning, you saw Miss Cole near the garbage. She was carrying a heavy box.', '今天早上你看到 Miss Cole 在垃圾場附近，搬著一個很重的箱子。']],
+          f: [['I made a mistake on a test last week. I told nobody.', '我上星期考試錯了一題，沒有告訴任何人。'], ['This morning, I saw Miss Cole near the garbage. She was carrying a heavy box.', '今天早上我看到 Miss Cole 在垃圾場附近，搬著一個很重的箱子。']],
           m: [['Never let anyone say that you make mistakes.', '不要讓任何人說你也會犯錯。'], ['Tell the group about the box only if someone asks, "What did you see before class?"', '有人問「你上課前看到什麼？」才說出箱子的事。']] } },
       { id: 'max', n: 'Max', z: '上次不及格的學生', c: '#2f7a4a', a: { skin: 's4', hair: 'spiky', hc: 'brown', body: 'athletic', top: 'jersey', tc: 'green', acc: 'sweatband', eyes: 'dot', cheek: 'band' },
         say: [
@@ -301,6 +321,7 @@ window.MYCASES = [
           ['I copy every word from the board into my book.', '黑板上的每個字我都會抄進本子裡。']
         ],
         me: { t: [['You wrote the words on the cheer poster. You are shy about it, because you think your English is weak.', '啦啦隊海報上的字是你寫的。你很不好意思，因為你覺得自己英文很弱。'], ['You learned the word "diffrent" from the board last Monday.', '「diffrent」這個字是你上星期一從黑板上學的。']],
+          f: [['I wrote the words on the cheer poster. I was shy about it.', '啦啦隊海報上的字是我寫的，我不好意思說。'], ['I learned the word "diffrent" from the board last Monday.', '「diffrent」這個字是我上星期一從黑板上學的。']],
           m: [['Hide the poster secret until someone shows you the back of it.', '守住海報的祕密，直到有人拿出海報背面。'], ['Find out who else writes "diffrent."', '查出還有誰會寫成「diffrent」。']] } },
       { id: 'hana', n: 'Hana', z: '啦啦隊長', c: '#b0456e', a: { skin: 's2', hair: 'ponytail', hc: 'dbrown', body: 'normal', top: 'champion', tc: 'red', acc: 'ribbon', eyes: 'happy', mouth: 'grin', cheek: 'blush' },
         say: [
@@ -310,6 +331,7 @@ window.MYCASES = [
           ['Nobody was there, and there was no test on the desk. Only a note.', '那裡沒有人，桌上也沒有考卷，只有一張紙條。']
         ],
         me: { t: [['You didn’t study for the test. You were glad when it disappeared!', '你沒有準備考試，考卷不見的時候你很高興！'], ['You saw the note first, but you told nobody.', '你是第一個看到紙條的人，但你沒告訴任何人。']],
+          f: [['I didn’t study for the test. I was glad when it disappeared!', '我沒有準備考試，考卷不見的時候我很高興！'], ['I saw the note first, but I told nobody.', '我是第一個看到紙條的人，但我沒告訴任何人。']],
           m: [['Don’t show that you are glad.', '不要讓人看出你很高興。'], ['Help the group find the time: the test was gone before seven thirty.', '幫大家推出時間：考卷在七點半以前就不見了。']] } },
       { id: 'cole', n: 'Miss Cole', z: '年輕的老師', c: '#2f5a8a', k: 1, a: { skin: 's1', hair: 'long', hc: 'brown', body: 'slim', top: 'sweater', tc: 'sky', acc: 'none', eyes: 'sleepy', cheek: 'blush', hold: 'coffee' },
         say: [
@@ -319,6 +341,7 @@ window.MYCASES = [
           ['Perhaps a student was afraid to fail. That is probably the reason.', '也許是有學生怕考不好，很可能是這個原因。']
         ],
         me: { t: [['You did it. At seven, you checked the test one last time. The answers were on the back of every paper!', '是你做的。七點你最後檢查一次考卷，發現每一份背面都印著答案！'], ['You were afraid of the principal, so you threw the papers away and wrote the note.', '你怕校長生氣，所以把考卷丟掉，寫了那張紙條。'], ['You tried to write like a student. But "diffrent" is your own spelling mistake.', '你想假裝是學生寫的，但「diffrent」其實是你自己會拼錯的字。']],
+          f: [['I did it. The answers were on the back of every paper!', '是我做的。每一份考卷背面都印著答案！'], ['I was afraid of the principal, so I threw the papers away and wrote the note.', '我怕校長生氣，所以把考卷丟掉，寫了那張紙條。'], ['"Diffrent" is my own spelling mistake.', '「diffrent」是我自己會拼錯的字。']],
           m: [['Make the others think that a student did it.', '讓大家以為是學生做的。'], ['Don’t write any English word on paper!', '千萬不要在紙上寫英文字！'], ['If they choose you, explain why you were afraid.', '如果大家選了你，就說出你在怕什麼。']] } },
       { id: 'stone', n: 'Mr. Stone', z: '工友', c: '#5a5a4a', a: { skin: 's4', hair: 'none', body: 'sturdy', top: 'tank', tc: 'gray', deco: 'beard', eyes: 'happy', acc: 'none' },
         say: [
@@ -328,6 +351,7 @@ window.MYCASES = [
           ['Students should explore nature more often. I agree with the note!', '學生應該多探索大自然，我同意那張紙條！']
         ],
         me: { t: [['You found thirty test papers in the garbage. A teacher asked you to keep it a secret. She was crying.', '你在垃圾裡看到三十份考卷。有位老師拜託你保密，她在哭。'], ['You don’t want to lie, but you promised her.', '你不想說謊，但你答應她了。']],
+          f: [['I found thirty test papers in the garbage. A teacher asked me to keep it a secret.', '我在垃圾裡看到三十份考卷，有位老師拜託我保密。'], ['I promised, so I can’t tell you the name.', '我答應了，所以不能告訴你名字。']],
           m: [['Say, "I saw nothing strange," until someone shows you the garbage bag.', '說「我沒看到奇怪的東西」，直到有人拿出垃圾袋。'], ['Never say the teacher’s name. Say only "a tired friend."', '不要說出老師的名字，只說「一個很累的朋友」。']] } }
     ],
     ev: [
@@ -365,6 +389,7 @@ window.MYCASES = [
 
   // ───────────────────────── 5
   { id: 'cello', n: '夜車上的大提琴', en: 'The Cello on the Night Train', d: [40, 49], lv: 3, room: 'train', s: '天亮了，琴盒還在，裡面的大提琴變成了一袋馬鈴薯。',
+    tm: [['midnight', '半夜十二點'], ['one o’clock', '一點'], ['two o’clock', '兩點'], ['three o’clock', '三點'], ['six in the morning', '早上六點']],
     open: [
       ['pup', 'It is seven in the morning. We are on the night train, and nobody is allowed to leave.', '早上七點，我們在夜車上，誰都不能離開。'],
       ['luca', 'My cello is gone! The talent contest is this afternoon. Please help me!', '我的大提琴不見了！才藝比賽就在今天下午，拜託幫幫我！'],
@@ -381,6 +406,7 @@ window.MYCASES = [
           ['I am confident, but my teacher says I play too fast.', '我很有自信，但老師說我拉得太快。']
         ],
         me: { t: [['You heard a beautiful song in your sleep last night. You thought it was a dream.', '昨晚你在睡夢中聽到一首很美的歌，你以為是夢。'], ['You are really very nervous. A small part of you was glad when the cello disappeared.', '你其實非常緊張，大提琴不見的時候，你心裡有一點點高興。']],
+          f: [['I heard a beautiful song in my sleep last night. I thought it was a dream.', '昨晚我在睡夢中聽到一首很美的歌，我以為是夢。'], ['I am really very nervous. I was a little glad when the cello disappeared.', '我其實非常緊張，大提琴不見的時候，我有一點點高興。']],
           m: [['Say that you are confident. Don’t show that you are nervous.', '說你很有自信，不要讓人看出你很緊張。'], ['Find out who played that song.', '查出那首歌是誰拉的。']] } },
       { id: 'grant', n: 'Mr. Grant', z: '列車長', c: '#3a4a6a', a: { skin: 's3', hair: 'short', hc: 'silver', body: 'lean', top: 'uniform', tc: 'navy', acc: 'captainhat', deco: 'mustache', eyes: 'cool' },
         say: [
@@ -390,6 +416,7 @@ window.MYCASES = [
           ['Only I have the key to the luggage room.', '只有我有行李室的鑰匙。']
         ],
         me: { t: [['You sat down in the kitchen at one thirty and fell asleep. Your keys were on the table.', '你一點半在廚房坐下就睡著了，鑰匙放在桌上。'], ['When you woke up, twelve potatoes were missing. You were too proud to report it.', '你醒來的時候少了十二顆馬鈴薯，你愛面子，沒有回報。']],
+          f: [['I fell asleep in the kitchen at one thirty. My keys were on the table.', '我一點半在廚房睡著了，鑰匙放在桌上。'], ['When I woke up, twelve potatoes were missing. I didn’t report it.', '我醒來的時候少了十二顆馬鈴薯，我沒有回報。']],
           m: [['Say that nothing was missing, until someone shows you the kitchen list.', '說什麼都沒少，直到有人拿出廚房的清單。'], ['Find out who was near the kitchen at two o’clock.', '查出兩點的時候誰在廚房附近。']] } },
       { id: 'bella', n: 'Bella', z: '電影明星', c: '#a83a5a', k: 1, a: { skin: 's1', hair: 'wavy', hc: 'gold', body: 'slim', top: 'dress', tc: 'red', acc: 'sunglasses', deco: 'earring', eyes: 'lash', mouth: 'smile' },
         say: [
@@ -399,6 +426,7 @@ window.MYCASES = [
           ['I feel sorry for that young man. I really mean it.', '我替那個年輕人難過，我是說真的。']
         ],
         me: { t: [['You did it. It was your cello when you were young. You had to sell it at sixteen, because your family was poor.', '是你做的。那把大提琴是你年輕時的，十六歲那年家裡窮，你只好賣掉它。'], ['At two, you took Mr. Grant’s keys, put potatoes in the case, and played one song in the luggage room.', '兩點的時候，你拿了 Mr. Grant 的鑰匙，把馬鈴薯放進琴盒，在行李室拉了一首歌。'], ['A string broke. You were so nervous that you hid the cello.', '一根弦斷了，你緊張到把大提琴藏起來。']],
+          f: [['I did it. It was my cello when I was young, and I had to sell it.', '是我做的。那是我年輕時的大提琴，我不得不把它賣掉。'], ['I took Mr. Grant’s keys, put potatoes in the case, and played one song.', '我拿了 Mr. Grant 的鑰匙，把馬鈴薯放進琴盒，拉了一首歌。'], ['A string broke. I was so nervous that I hid the cello.', '一根弦斷了，我緊張到把大提琴藏起來。']],
           m: [['Hide the fact that you used to play.', '不要讓人知道你以前會拉琴。'], ['Make the others think about Mr. Grant, because he has the key.', '讓大家懷疑 Mr. Grant，因為鑰匙在他手上。'], ['If they choose you, tell them the story of the gold star.', '如果大家選了你，就說出那顆金色星星的故事。']] } },
       { id: 'otto', n: 'Mr. Otto', z: '盲人調音師', c: '#6a5a3a', a: { skin: 's4', hair: 'side', hc: 'silver', body: 'normal', top: 'jacket', tc: 'teal', acc: 'sunglasses', deco: 'scarf', mouth: 'smile' },
         say: [
@@ -408,6 +436,7 @@ window.MYCASES = [
           ['It was not Luca. He plays like a boy who is running for a bus.', '那不是 Luca。他拉琴像在追公車。']
         ],
         me: { t: [['You heard that song thirty years ago. A young girl played it on the radio. She was a great talent.', '你三十年前聽過那首歌，是一個女孩在廣播裡拉的，她很有天分。'], ['You think you know who she is, but you don’t want to hurt her.', '你覺得你知道她是誰，但你不想傷害她。']],
+          f: [['I heard that song on the radio thirty years ago. A young girl played it.', '我三十年前在廣播裡聽過那首歌，是一個女孩拉的。'], ['I think I know who she is, but I don’t want to hurt her.', '我覺得我知道她是誰，但我不想傷害她。']],
           m: [['Tell them what you heard, but don’t say the name.', '說出你聽到什麼，但不要說名字。'], ['Ask each person, "Do you play music?"', '問每一個人：「你會演奏音樂嗎？」']] } },
       { id: 'penny', n: 'Penny', z: '好奇的小女孩', c: '#b07a1a', a: { skin: 's1', hair: 'buns', hc: 'brown', body: 'slim', top: 'pajama', tc: 'yellow', acc: 'catears', eyes: 'big', cheek: 'blush', hold: 'teddy' },
         say: [
@@ -417,6 +446,7 @@ window.MYCASES = [
           ['Do you like bears? I saw... I mean, I like bears!', '你喜歡熊嗎？我看到……我是說，我喜歡熊！']
         ],
         me: { t: [['You woke up at two. You saw a tall lady with a big brown bear. She put her finger on her lips.', '你兩點醒來，看到一位高高的女士帶著一隻棕色大熊，她把手指放在嘴唇上。'], ['She looked sad, so you decided to protect her secret.', '她看起來很難過，所以你決定保護她的祕密。']],
+          f: [['I woke up at two. I saw a tall lady with a big brown bear.', '我兩點醒來，看到一位高高的女士帶著一隻棕色大熊。'], ['She looked sad, so I decided to protect her secret.', '她看起來很難過，所以我決定保護她的祕密。']],
           m: [['Say that you were asleep, until someone shows you your drawing.', '說你在睡覺，直到有人拿出你畫的圖。'], ['Talk about bears. Let the others guess!', '一直講熊的事，讓別人自己猜！']] } }
     ],
     ev: [

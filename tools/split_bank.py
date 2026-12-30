@@ -100,7 +100,7 @@ def main():
     assert n == 1, 'index.html 裡找不到 ISV（小島的版本）'
     h2, n = re.subn(r"const STV = '\w+';", f"const STV = '{stamp(['story.js'])}';", h2)
     assert n == 1, 'index.html 裡找不到 STV（故事的版本）'
-    h2, n = re.subn(r"const MYV = '\w+';", f"const MYV = '{stamp(['mystery.js', 'mystery-cases.js'])}';", h2)
+    h2, n = re.subn(r"const MYV = '\w+';", f"const MYV = '{stamp(['mystery.js', 'mystery-cases.js', 'mystery-room.js'])}';", h2)
     assert n == 1, 'index.html 裡找不到 MYV（劇本殺的版本）'
     pg = page_ver(h2, v)   # 整個網頁的版本：開著舊網頁沒關的人，靠它知道有新的了
     h2, n = re.subn(r"const PGV = '\w+'", f"const PGV = '{pg}'", h2)

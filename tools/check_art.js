@@ -7,7 +7,7 @@ const AV = ctx.window.AV, A = AV.art, bad = [], num = (t, re) => (t.match(re) ||
 const cat = k => J.cats.find(c => c.key === k).items, need = JSON.parse(num(gs, /const PET_NEED = (\[[\d, ]+\]);/) || '[]');
 AV.items = J; J.cats.forEach(c => { AV.map[c.key] = {}; c.items.forEach(i => { AV.map[c.key][i.id] = i; }); });
 // 0) 程式要讀得進去：少一個引號，整個網頁就打不開（2026-12-25 差點推上去）
-['avatar.js', 'case.js', 'grammar.js', 'isle.js', 'mystery.js', 'mystery-cases.js', 'story.js', 'world.js'].forEach(f => { try { new vm.Script(read('docs', f)); } catch (e) { say(0, `${f} 有語法錯誤：${e.message}`); } });
+['avatar.js', 'case.js', 'grammar.js', 'isle.js', 'mystery.js', 'mystery-cases.js', 'mystery-room.js', 'story.js', 'world.js'].forEach(f => { try { new vm.Script(read('docs', f)); } catch (e) { say(0, `${f} 有語法錯誤：${e.message}`); } });
 [...web.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).concat(gs).forEach((t, i, L) => { try { new vm.Script(t); } catch (e) { say(0, `${i === L.length - 1 ? 'Code.gs' : 'index.html 的程式'}有語法錯誤：${e.message}`); } });
 // 同一個 id 用兩次：後面那個會一直沒反應（2026-12-25 廣場和押自己的卡片撞名）
 { const n = {}; for (const m of web.replace(/<script>[\s\S]*?<\/script>/g, '').matchAll(/ id="([\w-]+)"/g)) n[m[1]] = (n[m[1]] || 0) + 1; Object.keys(n).forEach(k => say(n[k] === 1, `index.html 有 ${n[k]} 個 id="${k}"`)); }
@@ -94,6 +94,10 @@ for (const c of Object.keys(vm.runInNewContext('(' + num(gs, /const BEASTS = (\{
 { vm.runInContext(read('docs', 'mystery-cases.js'), ctx); vm.runInContext(read('docs', 'mystery.js'), ctx); const L = ctx.window.MYCASES, Y = ctx.window.MYST._, W0 = JSON.parse(read('docs', 'meta.json')).words, zh = t => typeof t === 'string' && /[\u4e00-\u9fff]/.test(t), en = t => typeof t === 'string' && t.length > 0 && !/[\u4e00-\u9fff]/.test(t), nz = t => zh(t) || /^[A-Z][\w. ]*$/.test(t);
   say((num(web, /const MYD = \[([^\]]*)\]/) || '').replace(/ /g, '') === L.map(k => k.d[1]).join(), '劇本殺：index.html 的 MYD 和每一案的天數不一樣');
   const srv = (gs.match(/MYST = \[([\s\S]*?)\];/) || [])[1] || ''; for (const m of srv.matchAll(/id: '(\w+)', n: '([^']+)', coin: \d+, item: '(\w+):(\w+)'/g)) { say(L.some(k => k.id === m[1] && k.n === m[2]), `劇本殺：Code.gs 的 ${m[1]} 對不到案子`); say(AV.map[m[3]] && AV.map[m[3]][m[4]] && AV.map[m[3]][m[4]].b === 'myst', `劇本殺的獎勵 ${m[3]}:${m[4]} 不在清單上`); }
+  // 連線房間：角色順序（犯人、說謊的、其他人）、要打開的證物要跟 Code.gs 的 MYST 一模一樣，不然會分到沒有的角色、證物打不開
+  for (const k of L) { const T = `劇本殺「${k.n}」`, x = (srv.match(new RegExp(`id: '${k.id}'[^\\]]*c: \\[([^\\]]*)\\], e: \\[([^\\]]*)\\]`)) || []).slice(1).map(y => y.replace(/[' ]/g, '').split(',')); if (!x.length) { say(0, T + '：Code.gs 沒有這一案的 c 和 e，連線房間開不了'); continue; }
+    const z = q => q.k ? 0 : k.lie.some(l => l.w === q.id) ? 1 : 2, R = x[0].map(i => k.cast.find(q => q.id === i)); say(R.length === 5 && R.every(Boolean) && new Set(x[0]).size === 5 && R.every((q, i) => !i || z(R[i - 1]) <= z(q)), T + '：Code.gs 的角色順序不對'); say(x[1].join() === k.ev.filter(v => !v.free).map(v => v.id).join(), T + '：Code.gs 的證物跟案子不一樣');
+    say(k.tm && k.tm.length >= 3 && k.tm.every(t => en(t[0]) && zh(t[1])), T + '：少了問時間用的 tm'); k.cast.forEach(q => { say(q.me.f && q.me.f.length === q.me.t.length, `${T}：${q.n} 的祕密要有自己說出來的版本（me.f）`); (q.me.f || []).forEach(t => say(en(t[0]) && zh(t[1]), `${T}：${q.n} 的 me.f 少了英文或中文`)); }); }
   for (const k of L) { const T = `劇本殺「${k.n}」`, P = Object.assign({}, k.who || {}), ids = k.ev.map(v => v.id), two = (x, t) => { say(en(x[0]) && nz(x[1]), `${T}${t}：「${x[0]}」少了英文或中文`); say(x[0].replace(/<\/?b>/g, '').split(/\s+/).length <= 27, `${T}${t}：「${x[0]}」太長`); };
     k.cast.forEach(q => { P[q.id] = q; say(q.say.length === 4, T + q.n + ' 要剛好四句口供'); q.say.forEach(x => two(x, q.n)); q.me.t.concat(q.me.m).forEach(x => two(x, q.n)); });
     for (const w in P) for (const a in P[w].a) say(AV.map[a] && AV.map[a][P[w].a[a]], `${T}的 ${w}：沒有 ${a}:${P[w].a[a]} 這個造型`);
