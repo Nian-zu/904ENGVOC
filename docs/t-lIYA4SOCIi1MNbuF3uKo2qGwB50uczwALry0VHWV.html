@@ -927,7 +927,7 @@ function wqRows(items, onlyOpen){
   function drawLearn(L, f, t){   // 伺服器還是舊版、或還沒有資料的時候整塊不顯示
     const sec = document.getElementById('lrSec'); L = (L || []).filter(x => x.again > 0).sort((a, b) => a.sec - b.sec); sec.style.display = L.length ? '' : 'none'; if (!L.length) return;
     document.getElementById('lrRange').textContent = f.slice(5).replace('-', '/') + ' ～ ' + t.slice(5).replace('-', '/'); const mx = Math.max(10, ...L.map(x => x.sec));
-    document.getElementById('lrBody').innerHTML = `<table class="lr-t"><thead><tr><th>學生</th><th>看詳解</th><th>弄懂</th><th>份數</th></tr></thead><tbody>${L.map(x => `<tr class="${x.sec < 5 ? 'low' : ''}"><td>${aesc(x.cls)} ${x.seat % 100} 號 ${aesc(x.name)}</td><td class="n"><span class="lr-b" style="width:${Math.max(3, x.sec / mx * 90)}px"></span><b>${x.sec}</b> 秒</td><td class="n">${Math.round(x.got / x.again * 100)}%（${x.got} / ${x.again} 題）</td><td class="n">${x.n}</td></tr>`).join('')}</tbody></table>`;
+    document.getElementById('lrBody').innerHTML = `<table class="lr-t"><thead><tr><th>學生</th><th>看詳解</th><th>再選一次就對</th><th>份數</th></tr></thead><tbody>${L.map(x => `<tr class="${x.sec < 5 ? 'low' : ''}"><td>${aesc(x.cls)} ${x.seat % 100} 號 ${aesc(x.name)}</td><td class="n"><span class="lr-b" style="width:${Math.max(3, x.sec / mx * 90)}px"></span><b>${x.sec}</b> 秒</td><td class="n">${Math.round(x.got / x.again * 100)}%（${x.got} / ${x.again} 題）</td><td class="n">${x.n}</td></tr>`).join('')}</tbody></table>`;
   }
   async function loadAnom(){
     const box = document.getElementById('anomBody');

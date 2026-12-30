@@ -414,6 +414,9 @@ if "const ISV = '%s'" % _stamp(['isle.js']) not in _web: errs.append('isle.js �
 if "const V3V = '%s'" % _stamp(['stage3d.js']) not in _web: errs.append('stage3d.js 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 for _v, _f in (('STV', 'story.js'), ('GMV', 'grammar.js'), ('LKV', 'dict.json')):
     if "const %s = '%s'" % (_v, _stamp([_f])) not in _web: errs.append('%s 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py' % _f)
+from split_bank import page_ver as _pv
+_pg = _pv(_web, json.load(open(os.path.join(ROOT, 'docs', 'meta.json'), encoding='utf-8'))['v'])
+if "const PGV = '%s'" % _pg not in _web or open(os.path.join(ROOT, 'docs', 'ver.txt')).read().strip() != _pg: errs.append('index.html 改過了，網頁版本（PGV、ver.txt）還是舊的：先跑 python3 tools/split_bank.py')
 # 選項會洗牌，詳解不可以講「選項 (A)」「答案 B」（12/30 課本有 6 題這樣寫）
 _let = _re.compile(r'(?:答案|故選|選項)\s*[（(]?[A-D](?![A-Za-z])|[（(][A-D][)）]')
 for _n, _L in (('題庫', bank), ('寂天', json.load(open(os.path.join(ROOT, 'docs', 'jitian.json'), encoding='utf-8'))['items']), ('課本', json.load(open(os.path.join(ROOT, 'docs', 'textbook.json'), encoding='utf-8'))['items'])):

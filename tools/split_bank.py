@@ -23,6 +23,11 @@ def stamp(files=('avatar.js', 'avatar-items.json')):
     return h.hexdigest()[:8]
 
 
+def page_ver(html, v):
+    """網頁本身（把 PGV 那一格清掉再算）＋題庫的版本"""
+    return hashlib.sha1((re.sub(r"const PGV = '\w+'", "const PGV = ''", html) + v).encode('utf-8')).hexdigest()[:8]
+
+
 def main():
     src = os.path.join(DOCS, 'bank.json')
     d = json.load(open(src, encoding='utf-8'))
@@ -95,6 +100,10 @@ def main():
     assert n == 1, 'index.html 裡找不到 ISV（小島的版本）'
     h2, n = re.subn(r"const STV = '\w+';", f"const STV = '{stamp(['story.js'])}';", h2)
     assert n == 1, 'index.html 裡找不到 STV（故事的版本）'
+    pg = page_ver(h2, v)   # 整個網頁的版本：開著舊網頁沒關的人，靠它知道有新的了
+    h2, n = re.subn(r"const PGV = '\w+'", f"const PGV = '{pg}'", h2)
+    assert n == 1, 'index.html 裡找不到 PGV（整個網頁的版本）'
+    open(os.path.join(DOCS, 'ver.txt'), 'w').write(pg)
     if h2 != h:
         open(hp, 'w', encoding='utf-8').write(h2)
         print('index.html：avatar.js、stage3d.js 的版本換成', stamp(), stamp(['stage3d.js']))

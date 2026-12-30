@@ -4524,9 +4524,9 @@ function behaviorSheet_() {
   let sh = ss.getSheetByName('作答行為');
   if (!sh) {
     sh = ss.insertSheet('作答行為');
-    sh.appendRow(['時間', '座號', '範圍', '題數', '答對', '點擊次數', '非真人點擊', '每題平均秒數', '秒數變異係數', '盲測題', '盲測答對', '答錯後再選一次', '其中弄懂', '看解析平均秒數']);
+    sh.appendRow(['時間', '座號', '範圍', '題數', '答對', '點擊次數', '非真人點擊', '每題平均秒數', '秒數變異係數', '盲測題', '盲測答對', '答錯後再選一次', '其中一次就對', '看解析平均秒數']);
     sh.getRange(1, 1, 1, 14).setFontWeight('bold'); sh.setFrozenRows(1);
-  } else if (!sh.getRange(1, 12).getValue()) sh.getRange(1, 12, 1, 3).setValues([['答錯後再選一次', '其中弄懂', '看解析平均秒數']]).setFontWeight('bold');   // 12/30 加的
+  } else if (!sh.getRange(1, 12).getValue()) sh.getRange(1, 12, 1, 3).setValues([['答錯後再選一次', '其中一次就對', '看解析平均秒數']]).setFontWeight('bold');   // 12/30 加的
   return sh;
 }
 function lnRow_(x) { return Array.isArray(x) ? [0, 1, 2].map(function (i) { return Math.max(0, Math.min(999, Number(x[i]) || 0)); }) : ['', '', '']; }   // 弄懂再走（第 41 節）
@@ -5408,7 +5408,7 @@ function anomalies_(from, to) {
   if (dn > 0) dsh.getRange(2, 1, dn, 2).getValues().forEach(function (r) { done[String(r[0])] = String(r[1]); });
   const order = { bot: 0, canary: 1, blocked: 2, same: 3, even: 4, burst: 5, fast: 6, quiz: 7, jump: 8, random: 9 };
   const list = items.filter(function (x) { return !done[x.k]; }).sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : order[a.type] - order[b.type]; });
-  // learn：每個人幾份、答錯後再選一次幾題、弄懂幾題、看詳解平均幾秒
+  // learn：每個人幾份、答錯後再選一次幾題、第一次就選對幾題、看詳解平均幾秒
   return { ok: true, from: from, to: to, items: list, learn: Object.keys(learn).map(function (k) { const o = learn[k]; return { seat: +k, cls: classOf_(+k) || '', name: ro[+k] || '', n: o[0], again: o[1], got: o[2], sec: Math.round(o[3] / o[0] * 10) / 10 }; }) };
 }
 function anomalyAct_(k, act) {

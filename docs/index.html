@@ -267,6 +267,7 @@ svg.avatar{border-radius:50%;display:block;flex:none}svg.avatar.thx{border-radiu
 .qav svg.avatar{width:34px;height:34px}
 .qav.jump svg{animation:avjump .5s}
 @keyframes avjump{0%,100%{transform:translateY(0)}35%{transform:translateY(-9px) rotate(-6deg)}70%{transform:translateY(0) rotate(4deg)}}
+#pgBar{display:block;width:100%;font:inherit;font-weight:700;color:#3a2c05;background:#ffe08a;border:0;border-radius:12px;padding:11px 14px;margin:0 0 12px;cursor:pointer}#pgBar.hidden{display:none}
 .avmodal{position:fixed;inset:0;background:rgba(10,20,16,.55);z-index:80;display:grid;place-items:center;padding:12px}
 .avbox{background:var(--card);color:var(--ink);border-radius:18px;width:min(560px,100%);max-height:94vh;display:flex;flex-direction:column;overflow:hidden}
 .avtop{display:flex;gap:14px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
@@ -939,7 +940,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 .lnvs>div{background:var(--card);border-radius:12px;padding:8px 12px 9px;display:grid;align-content:start;gap:1px;border:2px solid var(--line);position:relative}.lnvs small{font-size:.78rem;font-weight:700;color:var(--muted)}.lnvs b{font-size:1.15rem;line-height:1.3;overflow-wrap:anywhere}.lnvs b[lang]{font-family:var(--font-en)}.lnvs span{font-size:.88rem;line-height:1.4;color:var(--muted)}
 .lnvs .no{border-color:#e6a39c}.lnvs .no b{color:#b5352a;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(181,53,42,.45)}.lnvs .yes{border-color:#58ad7c;box-shadow:0 0 0 3px rgba(88,173,124,.18)}.lnvs .yes b{color:#1c7a47}
 .lnuse{display:grid;gap:1px;background:var(--card);border-radius:12px;padding:8px 12px;border-left:4px solid #e6a39c;line-height:1.5}.lnuse small{font-size:.82rem;color:var(--muted)}.lnuse span{font-family:var(--font-en);font-size:1.02rem}.lnuse em{font-style:normal;font-size:.88rem;color:var(--muted)}.lna{color:#1c7a47;border-bottom:2px solid currentColor}.lnuse .lna{color:#b5352a}
-.lnse{font-family:var(--font-en);font-size:1.2rem;line-height:1.5}.lnsz{font-size:.95rem}
+.lnse{font-family:var(--font-en);font-size:1.2rem;line-height:1.5}.feedback.clq>:not(b:first-of-type,.clqh,.lnse,.lnsz,.lnvs){display:none!important}.clqh{font-size:.98rem;line-height:1.5}.clqh.y{color:#1c7a47;font-weight:700}.clq .lnse{line-height:2.1}.cw{all:unset;cursor:pointer;padding:3px 7px;margin:0 -1px;border-radius:9px;background:var(--card);box-shadow:inset 0 0 0 1.5px #d9c27a;line-height:1.35;touch-action:manipulation}.cw:focus-visible{outline:2px solid var(--board)}.cw.no{color:#b5352a;text-decoration:line-through;background:none;box-shadow:none}.cw.dim{opacity:.45;background:none;box-shadow:none}@media(hover:hover){.cw:not(:disabled):hover{background:#ffe89a;color:#3a2c05}}.why.clw{background:var(--card);border-radius:12px;padding:8px 12px;border-left:4px solid #e0b03a}.lngo.lock{background:#7d938a!important;opacity:1!important;cursor:default}.lnsz{font-size:.95rem}
 .lngo{order:2;position:relative;overflow:hidden}.lngo span{position:relative;z-index:1}.lngo.wait{opacity:1!important;background:#7d938a!important;cursor:default}.lngo.wait::before{content:'';position:absolute;inset:0;background:var(--board);transform-origin:0 50%;animation:lnfill 2.4s linear both}@keyframes lnfill{from{transform:scaleX(0)}}
 .feedback.ln .zh{display:none}#quiz.lnrd .actions{position:sticky;bottom:0;z-index:5;background:linear-gradient(transparent,var(--card) 26%);margin-top:6px;padding:16px 0 calc(4px + env(safe-area-inset-bottom))}
 .lngs{justify-self:start;font:inherit;font-size:.88rem;border:1px dashed var(--line);border-radius:99px;background:none;color:var(--muted);padding:4px 13px;min-height:36px;cursor:pointer;margin-top:4px}.lngs:hover{border-color:var(--chalk);color:var(--ink)}
@@ -983,7 +984,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 #rLearn{border-radius:18px;padding:14px 16px;display:grid;gap:10px;background:radial-gradient(110% 100% at 0 0,#fff2bd,transparent 55%),#fffaf0;border:2px solid #ecd48a;--ink:#1c2321;--muted:#5d6664;--line:#e3d8b8;--card:#fff;--paper:#fffdf6;color:var(--ink)}#rLearn.hidden{display:none}#rLearn>small{color:var(--muted);line-height:1.5}#rLearn .primary{justify-self:start}
 .lnr{display:flex;gap:14px;align-items:center}.lnr b{font-size:1.1rem}.lnws{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.lnws span{font-family:var(--font-en);font-size:.92rem;border-radius:99px;padding:1px 10px;background:#fff;border:1px solid #e3cf95}.lnws .y{background:#e2f4e8;border-color:#9fd3b3}.lndots{display:flex;gap:6px;margin-top:6px}.lndots i{width:22px;height:6px;border-radius:9px;background:#eadfb9}.lndots .d{background:#58ad7c}.lndots .c{background:#f0b429}
 .lnbox.feedback{margin:0;background:#fff6f4}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .feedback .lnvs .yes b,:root:not([data-theme="light"]) .feedback .lna{color:#7fe0a4}:root:not([data-theme="light"]) .feedback .lnvs .no b,:root:not([data-theme="light"]) .feedback .lnuse .lna{color:#ff9d92}:root:not([data-theme="light"]) mark.clue{background:linear-gradient(transparent 80%,#ffd75e 80%)}:root:not([data-theme="light"]) #rLearn .lnvs .yes b,:root:not([data-theme="light"]) #rLearn .lnse .lna{color:#1c7a47}:root:not([data-theme="light"]) #rLearn .lnvs .no b,:root:not([data-theme="light"]) #rLearn .lnuse .lna{color:#b5352a}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .feedback .lnvs .yes b,:root:not([data-theme="light"]) .feedback .lna,:root:not([data-theme="light"]) .clqh.y{color:#7fe0a4}:root:not([data-theme="light"]) .cw.no{color:#ff9d92}:root:not([data-theme="light"]) .feedback .lnvs .no b,:root:not([data-theme="light"]) .feedback .lnuse .lna{color:#ff9d92}:root:not([data-theme="light"]) mark.clue{background:linear-gradient(transparent 80%,#ffd75e 80%)}:root:not([data-theme="light"]) #rLearn .lnvs .yes b,:root:not([data-theme="light"]) #rLearn .lnse .lna{color:#1c7a47}:root:not([data-theme="light"]) #rLearn .lnvs .no b,:root:not([data-theme="light"]) #rLearn .lnuse .lna{color:#b5352a}}
 @media (max-width:420px){.lnvs{gap:5px}.lnvs>div{padding:7px 9px}.lnvs b{font-size:1.05rem}.lnq{font-size:1.18rem}.lnck{padding:13px 12px}}
 @media (prefers-reduced-motion:no-preference){.lnck{animation:lnflip .42s cubic-bezier(.2,.9,.3,1.1)}@keyframes lnflip{from{transform:perspective(900px) rotateX(-68deg);opacity:0;transform-origin:50% 0}}.lnm .y{animation:okpop .45s cubic-bezier(.34,1.56,.64,1)}.lnr .lnb.big{animation:lnglow 2.4s ease-in-out infinite}@keyframes lnglow{50%{box-shadow:0 0 0 9px rgba(255,212,77,.16)}}}
 /* 故事卡片 */
@@ -1080,6 +1081,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   <button type="button" data-tab="rank"><i>🏆</i>排行</button>
 </nav>
 <section id="setup" class="panel" aria-label="測驗設定">
+  <button type="button" id="pgBar" class="hidden">✨ 網站更新了，按一下換成新的</button>
   <div id="whoBar" class="hidden"></div>
   <div class="field" id="loginBox">
     <div id="lgTop" aria-hidden="true"></div>
@@ -1930,7 +1932,7 @@ function alertMsg(t){ const h = $('chMsg'); if (h) { h.textContent = t; } }
 function show(){ if (window.WORLD) WORLD.close(); showQ(); if (TRIP && TRIP.s === session && session.i) { trpMove(TRIP.ok); if (typeof session.items[session.i] !== 'object' && !$('trip').classList.contains('hidden') && $('quiz').getBoundingClientRect().top < -4) $('quiz').scrollIntoView({block: 'start'}); } if (session.bs) { $('qWay').className = 'qway hidden'; session.veil = false; bossShow(session); } else if (session.i || session.wayOk) wayShow(session); else { const s = session; $('qWay').className = 'qway hidden'; setTimeout(() => { if (session === s && !s.bs && !s.i && !s.answered) { s.wayOk = 1; wayShow(s); } }, 0); }  setTimeout(keyTip, 0); }   // BOSS 戰：題目畫好馬上蓋霧、藏字，不會先閃一下
 function keyTip(){   // 有鍵盤的（Chromebook、電腦）才看得到，見 #keyTip 的樣式
   const s = session, g = s && s.bs, K = (...a) => a.map(x => `<kbd>${x}</kbd>`).join(' ');
-  $('keyTip').innerHTML = s ? `<span>${s.answered && s.lnB ? K('A', 'B', 'C') + ' 選' : s.answered && s.lnGo ? K('Enter') + ' 再試一次' : g && g.spKey ? g.R && g.R.rule === 'mirror' ? K('A') + ' 真的 ' + K('B') + ' 假的' : g.R && g.R.rule === 'order' ? '按那個字的第一個字母' : '直接用鍵盤打字' : (s.veil || g && g.veil) ? g && g.R && g.R.rule === 'bet' ? '' : K('Enter') + ' 打開選項' : K('A', 'B', 'C', 'D') + ' 作答'}</span><i>${K('Enter')} 下一題</i>` : '';
+  $('keyTip').innerHTML = s ? `<span>${s.answered && s.lnB ? K('A', 'B', 'C') + ' 選' : s.answered && s.lnGo ? K('Enter') + ' 再試一次' : s.answered && document.querySelector('.lngo.lock') ? '' : g && g.spKey ? g.R && g.R.rule === 'mirror' ? K('A') + ' 真的 ' + K('B') + ' 假的' : g.R && g.R.rule === 'order' ? '按那個字的第一個字母' : '直接用鍵盤打字' : (s.veil || g && g.veil) ? g && g.R && g.R.rule === 'bet' ? '' : K('Enter') + ' 打開選項' : K('A', 'B', 'C', 'D') + ' 作答'}</span><i>${K('Enter')} 下一題</i>` : '';
 }
 function showQ(){
   const s = session, st = s.items[s.i];
@@ -2207,6 +2209,7 @@ function lnIdx(){   // 每個字、每個文法規則有哪些題可以拿來當
     if (!q || q.cn != null || !q.o) return; const a = q.o[q.c];
     if (q.k === 'word' || (q.k === 'jt' && q.j === 's')) { add(X.use, lnLow(a), i); add(X.word, lnLow(q.w), i); }
     else if (q.k === 'verb') { add(X.use, 'v|' + lnLow(q.w) + '|' + lnLow(a), i); add(X.rule, lnRule(q), i); }
+    else if (q.k === 'jt' && q.j === 'g' && q.gp) add(X.rule, 'g|' + q.gp, i);
     else if (q.k === 'prep') { add(X.use, 'p|' + lnLow(a), i); add(X.rule, 'p|' + q.y, i); }
     else if (q.k === 'sense' || q.k === 'phrase') add(X.use, 's|' + lnLow(q.w) + '|' + a, i);
   });
@@ -2247,18 +2250,55 @@ function lnUse(q, pick, st){
   for (const x of k) { let L = (X.use.get(x) || []).filter(i => i !== me); const near = L.filter(i => DATA.bank[i].w === q.w); if (q.k === 'prep' && near.length) L = near; if (!L.length) continue; if (!/^[vps]\|/.test(x)) { const g = lnGl(q, pick) && (e ? q.o[pick] : lnGl(q, pick)), F = g ? L.filter(i => lnFits(DATA.bank[i].z, g)) : L; if (F.length) L = F; else if (g) continue; } const t = L.filter(lnTaught), P = (t.length ? t : L).slice().sort((a, b) => (DATA.bank[a].a + DATA.bank[a].b).length - (DATA.bank[b].a + DATA.bank[b].b).length); const i = P[Math.floor(Math.random() * Math.min(4, P.length))]; return {w, q: DATA.bank[i]}; }
   return null;
 }
+// 單字：問意思（問正確的那個字，或你剛剛選的那個字），英文照抄沒有用。意思太像的不放在一起
+const lnSen = t => [...new Set(String(t || '').replace(/\([a-z./ ]+\)/gi, '').split(/[；;，,、／/]/).map(x => x.replace(/（[^）]*）/g, '').trim()).filter(Boolean))];
+function lnMean(q, pick){
+  const c = pick >= 0 && (Math.random() < .5 || !lnFits(q.z, lnGl(q, q.c))) ? pick : q.c, S = q.o.map((_, i) => lnSen(lnGl(q, i))), T = S[c]; if (!T || !T.length || !/^[A-Za-z' -]+$/.test(q.o[c])) return null;
+  const near = (a, b) => a.some(x => b.some(y => x === y || x.replace(/[的地]$/, '') === y.replace(/[的地]$/, '') || (x.length > 1 && y.length > 1 && (x.includes(y) || y.includes(x))))), O = q.o.map((_, i) => i !== c && (!S[i].length || near(S[i], T)) ? null : S[i].slice(0, 2).join('、')), L = O.filter(x => x != null); if (L.length < 3 || new Set(L).size < L.length) return null;
+  const t = c === q.c ? pick : q.c; return {how: '換你說說看意思', stem: `<span class="lnw" lang="en">${esc(q.o[c])}</span>`, ask: '這個字是什麼意思？', o: O, c, pick: t >= 0 && O[t] != null ? t : -1, z: `${q.o[c]}：${O[c]}`};
+}
+// 一字多義：哪一句的 order 是「點餐」？（同一個字的兩、三個意思各拿一句）
+function lnWhich(q, st){
+  const by = new Map(); (DATA.bank || []).forEach((x, i) => { if (x && x.k === 'sense' && x.w === q.w && i !== st && lnTaught(i)) { const a = x.o[x.c], L = by.get(a); if (L) L.push(x); else by.set(a, [x]); } });
+  const me = q.o[q.c], one = a => { const L = by.get(a).slice().sort((x, y) => (x.a + x.b).length - (y.a + y.b).length); return L[Math.floor(Math.random() * Math.min(3, L.length))]; }, near = (a, b) => lnSen(a).some(x => lnSen(b).some(y => x.includes(y) || y.includes(x)));
+  const T = by.has(me) ? one(me) : q, L = shuffle([...by.keys()].filter(a => a !== me && !near(a, me))).slice(0, 2).map(one); if (!L.length) return null;
+  const O = [T, ...L]; return {how: '同一個字，不同的意思', ask: `哪一句的 ${q.w} 是「${me}」？`, stem: '', o: O.map(lnFill), h: 1, c: 0, pick: -1, z: O.map(x => `${x.o[x.c]}：${x.z}`).join('\n')};
+}
+// 片語：反過來，看中文選英文
+function lnBack(q, pick){
+  const M = new Map(); (DATA.bank || []).forEach(x => { if (x && x.k === 'phrase') { const a = x.o[x.c]; M.set(a, !M.has(a) || M.get(a) === x.w ? x.w : ''); } });
+  const O = q.o.map((z, i) => i === q.c ? q.w : M.get(z) && M.get(z) !== q.w ? M.get(z) : null); if (O.filter(Boolean).length < 3) return null;
+  return {how: '這次反過來', ask: '英文怎麼說？', stem: `<span class="lnw">${esc(q.o[q.c])}</span>`, o: O, c: q.c, pick: pick >= 0 && O[pick] ? pick : -1, z: O.map((w, i) => w && `${w} ${q.o[i]}`).filter(Boolean).join('　')};
+}
+// 句子拆成一個一個可以點的字，y 是線索（空格外面的才算）
+function lnSpots(q){
+  const L = lnClue(q), P = []; let any = 0;
+  [q.a || '', q.b || ''].forEach((s, side) => { const H = []; L.forEach(w => { const re = new RegExp('(^|[^A-Za-z])(' + w.replace(/[^\w\s]/g, '.') + ')(?=$|[^A-Za-z])', 'ig'); let m; while (m = re.exec(s)) H.push([m.index + m[1].length, m.index + m[0].length]); });
+    let at = 0; for (const m of s.matchAll(/\([^)]*[^\x00-\x7f][^)]*\)|[A-Za-zÀ-ÿ0-9][A-Za-zÀ-ÿ0-9'’-]*/g)) { if (m.index > at) P.push({t: s.slice(at, m.index)}); const w = m[0][0] !== '(', e = m.index + m[0].length, y = w && H.some(([a, b]) => a < e && b > m.index); if (y) any = 1; P.push({t: m[0], w, y, side}); at = e; } if (at < s.length) P.push({t: s.slice(at)}); if (!side) P.push({gap: 1}); });
+  return any && P.filter(x => x.w).length > 2 ? P : null;
+}
 // 再選一次的那一題：同一個字的另一句，或同一個文法規則的另一個動詞；找不到就把原題蓋起來再問一次
 function lnAsk(st, pick){
   const q = lnQ(st), X = lnIdx(), used = new Set((session && session.items || []).filter(x => typeof x === 'number')), any = L => { const a = (L || []).filter(i => i !== st && !used.has(i)), t = a.filter(lnTaught), P = t.length ? t : a; return P.length ? P[Math.floor(Math.random() * P.length)] : -1; };
-  let i = -1, how = '';
-  if (typeof st === 'object') { i = any(X.use.get(lnLow(q.o[q.c]))); how = '同一個字，換一個句子'; }
+  let i = -1, how = '', vs = 0;
+  // 12/30 部署後第一天看紀錄：88 題「再選一次」全部答對，因為答案永遠跟剛剛一樣，照抄就會對。
+  // 所以有一半會變成「你剛剛選的那個才對」的句子，單字則是問意思。標題寫得一樣，看不出是哪一種。
+  const has = o => x => DATA.bank[x].o.some(z => lnLow(z) === lnLow(o)), flip = (k, sure) => { if (pick < 0 || (!sure && Math.random() < .5)) return; i = any((X.use.get(k + lnLow(q.o[pick])) || []).filter(has(q.o[q.c]))); vs = i >= 0 ? 1 : 0; };
+  if (typeof st === 'object' || q.k === 'word' || (q.k === 'jt' && q.j === 's')) { const m = Math.random() < .5 && lnMean(q, pick); if (m) return m; flip(''); if (vs) how = '看清楚句子再選'; }
+  if (vs) {}
+  else if (typeof st === 'object') { i = any(X.use.get(lnLow(q.o[q.c]))); how = '同一個字，換一個句子'; }
   else if (q.k === 'word' || (q.k === 'jt' && q.j === 's')) { const L = (X.word.get(lnLow(q.w)) || []).filter(x => lnLow(DATA.bank[x].o[DATA.bank[x].c]) === lnLow(q.o[q.c])), P = pick >= 0 ? L.filter(x => x !== st && DATA.bank[x].o.some(o => lnLow(o) === lnLow(q.o[pick]))) : []; i = any(P.length ? P : L); how = '同一個字，換一個句子'; }
-  else if (q.k === 'verb') { const L = X.rule.get(lnRule(q)) || []; i = L.length > 3 ? any(L.filter(x => DATA.bank[x].w !== q.w)) : -1; how = '同一個規則，換一個動詞'; }
-  else if (q.k === 'prep') { i = any(X.rule.get('p|' + q.y)); how = '同一個用法，換一個句子'; }
+  else if (q.k === 'verb') { flip('v|' + lnLow(q.w) + '|'); if (i < 0) { const L = X.rule.get(lnRule(q)) || []; i = L.length > 3 ? any(L.filter(x => DATA.bank[x].w !== q.w)) : -1; if (i < 0) flip('v|' + lnLow(q.w) + '|', 1); } how = '換一句，先找線索再選'; }
+  else if (q.k === 'prep') { flip('p|'); if (i < 0) i = any(X.rule.get('p|' + q.y)); if (i >= 0) how = '換一句，看清楚再選'; }
+  else if (q.k === 'jt' && q.j === 'g' && q.gp) { i = any((X.rule.get('g|' + q.gp) || []).filter(x => DATA.bank[x].w !== q.w)); how = '同一種文法，換一句'; }
+  else if (q.k === 'sense' || q.k === 'phrase') { const t = q.k === 'sense' ? lnWhich(q, st) : lnBack(q, pick); if (t) return t; }
   if (q.k === 'jt' && q.j !== 's' && q.j !== 'g') {   // 英翻中錯了就反過來考中翻英
     const e = q.j === 'e', o = q.o.map((_, k) => q.oz[k]); return {how: '這次反過來', stem: `<span class="lnw"${e ? '' : ' lang="en"'}>${esc(e ? q.zh : q.w)}</span>`, o, c: q.c, pick, z: `${q.w} ${q.p || ''} ${q.zh}`};
   }
-  if (i >= 0) { const n = DATA.bank[i], p = pick >= 0 ? n.o.findIndex(o => lnLow(o) === lnLow(q.o[pick])) : -1; return {how, stem: qHTML(n), o: n.o, c: n.c, pick: p === n.c ? -1 : p, z: n.z || '', y: n.y || '', full: lnFill(n)}; }
+  if (i >= 0) {   // pick：一定要放進選項的那個（剛剛選錯的；換成對比題的時候，是剛剛的正確答案）
+    const n = DATA.bank[i], t = vs ? q.o[q.c] : pick >= 0 ? q.o[pick] : null, gl = (x, o) => GL['v|' + x.w + '|' + o]; let p = t == null ? -1 : n.o.findIndex(o => lnLow(o) === lnLow(t)); if (p < 0 && t != null && q.k === 'verb' && gl(q, t)) p = n.o.findIndex((o, k) => k !== n.c && gl(n, o) === gl(q, t));
+    return {how, vs, ask: n.k === 'sense' ? `句中畫線的「${n.m}」是什麼意思？` : n.k === 'phrase' ? '句中畫線的片語是什麼意思？' : '', stem: qHTML(n), o: n.o, c: n.c, pick: p === n.c ? -1 : p, z: n.z || '', y: n.y || '', full: lnFill(n)};
+  }
   if (typeof st === 'object') { const [a, b] = lnSent(st); return {how: '把答案蓋起來', stem: esc(a) + '<span class="blank">&nbsp;</span>' + esc(b), o: q.o, c: q.c, pick, z: ''}; }
   return {how: '把答案蓋起來', ask: q.k === 'sense' ? `句中畫線的「${q.m}」是什麼意思？` : q.k === 'phrase' ? '句中畫線的片語是什麼意思？' : '', stem: qHTML(q), o: q.o, c: q.c, pick, z: q.z || ''};
 }
@@ -2279,15 +2319,15 @@ function lnCard(host, st, pick, done){
   let n = 0; const s0 = session;
   const ask = () => {
     const a = lnAsk(st, n ? -1 : pick), bad = shuffle([0, 1, 2, 3].filter(i => i !== a.c && a.o[i] != null)), keep = a.pick >= 0 && a.pick !== a.c ? [a.pick, ...bad.filter(i => i !== a.pick)] : bad, L = shuffle([a.c, ...keep.slice(0, 2)]); n++;
-    host.innerHTML = `<div class="lnck"><div class="lnh"><span class="lnb" aria-hidden="true">💡</span><b>${n > 1 ? '再試一次' : '蓋起來，再選一次'}</b><small>${a.how}・不算分數</small></div>${a.ask ? `<div class="hint">${esc(a.ask)}</div>` : ''}<div class="lnq">${a.stem}</div><div class="lno">${L.map((i, k) => `<button type="button" data-k="${i}"><span class="key">${'ABC'[k]}</span><span>${br(a.o[i])}</span></button>`).join('')}</div><div class="lnm" role="status"></div></div>`;
+    host.innerHTML = `<div class="lnck"><div class="lnh"><span class="lnb" aria-hidden="true">💡</span><b>${n > 1 ? '再試一次' : '蓋起來，再選一次'}</b><small>${a.how}・不算分數</small></div>${a.ask ? `<div class="hint">${esc(a.ask)}</div>` : ''}<div class="lnq">${a.stem}</div><div class="lno">${L.map((i, k) => `<button type="button" data-k="${i}"><span class="key">${'ABC'[k]}</span><span>${a.h ? a.o[i] : br(a.o[i])}</span></button>`).join('')}</div><div class="lnm" role="status"></div></div>`;
     $('quiz').classList.toggle('lnsame', a.how === '把答案蓋起來'); const B = [...host.querySelectorAll('.lno button')], m = host.querySelector('.lnm'); if (session) { session.lnB = B; session.lnGo = null; keyTip(); }
     B.forEach(b => b.onclick = () => {
       if (s0 !== session) return; const i = +b.dataset.k, ok = i === a.c; if (session) session.lnB = null;
       B.forEach(x => { x.disabled = true; if (+x.dataset.k === a.c) x.classList.add('ok'); else if (x === b) x.classList.add('bad'); });
       const bl = host.querySelector('.lnq .blank'); if (bl) bl.textContent = a.o[a.c];
       if (ok) { burst(b); SND.ok(n > 1 ? 1 : 3); } else SND.bad();
-      m.innerHTML = `<b class="${ok ? 'y' : 'n'}">${ok ? '💡 ' + LN_OK[Math.floor(Math.random() * LN_OK.length)] : '差一點，正確的是 ' + br(a.o[a.c])}</b>${a.z ? `<span>${esc(a.z)}</span>` : ''}${!ok && a.y ? `<span class="why">${esc(a.y)}</span>` : ''}`;
-      if (ok || n > 1) done(ok); else { const g = document.createElement('button'); g.type = 'button'; g.className = 'ghostbtn'; g.textContent = '再給我一題'; g.onclick = ask; m.append(g); if (session) { session.lnGo = g; keyTip(); } g.focus({preventScroll: true}); }
+      m.innerHTML = `<b class="${ok ? 'y' : 'n'}">${ok ? '💡 ' + LN_OK[Math.floor(Math.random() * LN_OK.length)] : '差一點，正確的是 ' + (a.h ? '這一句：' + a.o[a.c] : br(a.o[a.c]))}</b>${a.z ? `<span>${br(a.z)}</span>` : ''}${(!ok || a.vs) && a.y ? `<span class="why">${ok ? '這一句的線索跟剛剛不一樣：' : ''}${esc(a.y)}</span>` : ''}`;
+      if (ok || n > 1) done(ok, n); else { const g = document.createElement('button'); g.type = 'button'; g.className = 'ghostbtn'; g.textContent = '再給我一題'; g.onclick = ask; m.append(g); if (session) { session.lnGo = g; keyTip(); } g.focus({preventScroll: true}); }
     });
     host.scrollIntoView({block: 'nearest'});
   };
@@ -2295,20 +2335,31 @@ function lnCard(host, st, pick, done){
 }
 // 測驗中答錯：把下一題收起來，先弄懂
 function lnStart(s, st, oi, guess){
-  const fb = $('qFb'), nb = $('nextBtn'), q = lnQ(st); if (!lnCan(s) || !q || q.cn != null) return;
+  const fb = $('qFb'), nb = $('nextBtn'), q = lnQ(st); if (!lnCan(s) || !q || q.cn != null) return; let cq = null;
+  const open = () => { s.lnGo = g; keyTip(); g.disabled = false; g.classList.remove('wait', 'lock'); g.firstChild.textContent = '看懂了，再試一次'; if (session === s && (cq || document.activeElement === document.body)) g.focus({preventScroll: true}); };
   if (!guess) {
     const h = fb.querySelector('b'); if (h && h.parentNode === fb) h.insertAdjacentHTML('afterend', lnVs(st, oi, 1)); fb.classList.add('ln');
-    if (typeof st === 'number') { const L = lnClue(q); if (L.length) { const t = $('qText'); t.innerHTML = lnMark(qHTML(q, q.m == null ? q.o[q.c] : null), L); const w = fb.querySelector('.why'); if (w) w.insertAdjacentHTML('afterbegin', '<em class="clt">黃色是線索</em>'); } const k = ruleOf(q), y = fb.querySelector('.why'); if (GMK.includes(k) && y) y.insertAdjacentHTML('afterend', `<button type="button" class="linkbtn gmlk" data-gm="${k}">📐 看圖弄懂「${WK[k][0]}」</button>`); }
+    const see = () => { const L = lnClue(q); if (L.length) { const t = $('qText'); t.innerHTML = lnMark(qHTML(q, q.m == null ? q.o[q.c] : null), L); const w = fb.querySelector('.why'); if (w) w.insertAdjacentHTML('afterbegin', '<em class="clt">黃色是線索</em>'); } const k = ruleOf(q), y = fb.querySelector('.why'); if (GMK.includes(k) && y) y.insertAdjacentHTML('afterend', `<button type="button" class="linkbtn gmlk" data-gm="${k}">📐 看圖弄懂「${WK[k][0]}」</button>`); };
+    cq = typeof st === 'number' && q.k === 'verb' ? lnSpots(q) : null; const se = fb.querySelector('.lnse'); if (!se) cq = null; if (!cq) { if (typeof st === 'number') see(); }
+    else {   // 動詞題：詳解先收著，自己把線索點出來才打開（以前是等兩秒多，按鈕一亮就按，等於沒看）
+      const was = se.innerHTML; let miss = 0; fb.classList.add('clq'); se.innerHTML = cq.map((x, i) => x.gap ? `<b class="lna">${esc(q.o[q.c])}</b>` : x.w ? `<button type="button" class="cw" data-c="${i}">${esc(x.t)}</button>` : esc(x.t)).join(''); se.insertAdjacentHTML('beforebegin', `<div class="clqh" role="status">🔎 為什麼是 <b lang="en">${esc(q.o[q.c])}</b>？<b>點出句子裡的線索</b></div>`);
+      const H = fb.querySelector('.clqh'), B = [...se.querySelectorAll('.cw')];
+      B.forEach(b => b.onclick = () => {
+        if (session !== s) return; const x = cq[+b.dataset.c], end = x.y || ++miss > 1;
+        if (!end) { SND.bad(); b.classList.add('no'); b.disabled = true; const sd = cq.find(z => z.y).side, n = cq.filter(z => z.y).every(z => z.side === sd); H.innerHTML = `<b lang="en">${esc(x.t)}</b> 不是線索。再找一次${n ? `：在 <b lang="en">${esc(q.o[q.c])}</b> 的${sd ? '後面' : '前面'}` : ''}`; if (n) B.forEach(z => { if (cq[+z.dataset.c].side !== sd) { z.disabled = true; z.classList.add('dim'); } }); return; }
+        if (x.y) { SND.ok(2); burst(b); } H.innerHTML = x.y ? '🔎 找到了！' : '🔎 線索在這裡：'; H.classList.add('y'); se.innerHTML = was; fb.classList.remove('clq'); see(); const y = fb.querySelector('.why'), z = fb.querySelector('.lnvs'); if (y && z) { y.classList.add('clw'); z.before(y); } lkTip(fb); open();   // 為什麼，就放在剛剛點的那一句下面
+      });
+    }
   }
   nb.classList.add('hidden'); const g = document.createElement('button'); g.type = 'button'; g.className = 'primary lngo'; g.innerHTML = '<span>看懂了，再試一次</span>';
   const go = () => {
     if (session !== s || !s.answered) return; s.lnGo = null; const Q = $('quiz'); Q.classList.remove('lnrd'); Q.classList.add('lnon'); g.remove(); if (!guess) { s.lnT = (s.lnT || 0) + Date.now() - t0; s.lnK = (s.lnK || 0) + 1; }
     const keep = fb.innerHTML, cls = fb.className; fb.className = 'feedback lnfb'; fb.innerHTML = '';
-    lnCard(fb, st, oi, ok => { s.ln = s.ln || {n: 0, ok: 0, m: new Map()}; s.ln.n++; if (ok) s.ln.ok++; s.ln.m.set(st, ok); nb.classList.remove('hidden'); nb.focus({preventScroll: true}); const m = fb.querySelector('.lnm'); m.insertAdjacentHTML('beforeend', '<button type="button" class="linkbtn lnbk">看剛剛那一題的解析</button>'); m.querySelector('.lnbk').onclick = () => { Q.classList.remove('lnon', 'lnrd'); fb.className = cls; fb.innerHTML = keep; }; nb.scrollIntoView({block: 'nearest'}); });
+    lnCard(fb, st, oi, (ok, n) => { s.ln = s.ln || {n: 0, ok: 0, f: 0, m: new Map()}; s.ln.n++; if (ok) s.ln.ok++; if (ok && n === 1) s.ln.f++; s.ln.m.set(st, ok); nb.classList.remove('hidden'); nb.focus({preventScroll: true}); const m = fb.querySelector('.lnm'); m.insertAdjacentHTML('beforeend', '<button type="button" class="linkbtn lnbk">看剛剛那一題的解析</button>'); m.querySelector('.lnbk').onclick = () => { Q.classList.remove('lnon', 'lnrd'); fb.className = cls; fb.innerHTML = keep; }; nb.scrollIntoView({block: 'nearest'}); });
   }, t0 = Date.now();
   if (guess) { go(); return; }
-  g.disabled = true; g.classList.add('wait'); setTimeout(() => { g.disabled = false; g.classList.remove('wait'); if (session === s && document.activeElement === document.body) g.focus({preventScroll: true}); }, 2400);   // 至少看兩秒多
-  g.onclick = go; s.lnGo = g; keyTip(); nb.before(g); $('quiz').classList.add('lnrd');
+  g.disabled = true; if (cq) { g.classList.add('lock'); g.firstChild.textContent = '先點出線索'; } else { g.classList.add('wait'); setTimeout(open, 2400); }   // 其他題型至少看兩秒多
+  g.onclick = go; if (!cq) s.lnGo = g; nb.before(g); keyTip(); $('quiz').classList.add('lnrd');
   const r = fb.getBoundingClientRect(); if (r.bottom > innerHeight - 70 || r.top < 0) scrollBy({top: Math.min(r.top - 10, r.bottom + 84 - innerHeight), behavior: RM() ? 'auto' : 'smooth'});   // 先看到解析的開頭，按鈕黏在下面
 }
 const LKV = 'fb8ef4c8';
@@ -2356,7 +2407,7 @@ async function lkTap(ev){
 ['qText', 'qFb', 'rWrong', 'rWk', 'scModal'].forEach(k => $(k) && $(k).addEventListener('click', lkTap));
 document.addEventListener('click', ev => { if (!ev.target.closest('#lkPop')) lkHide(); }); addEventListener('resize', lkHide); addEventListener('scroll', ev => { if (ev.target !== document) lkHide(); }, true);
 // 還沒用過幾次的人，答完會看到這一行；同一份考卷只講一次
-function lkTip(fb){ let n = 9; try { n = +(localStorage.getItem('lkn') || 0); } catch (e) {} if (n > 2 || !fb || fb.querySelector('.lktip') || !session || (session.wt && session.wt !== session.i + 1) || session.bs || session.surv) return; session.wt = session.i + 1; lkLoad(); const z = fb.querySelector('.lnsz') || fb.querySelector('.lnse'); (z || fb).insertAdjacentHTML(z ? 'afterend' : 'beforeend', '<span class="hint lktip">👆 看不懂的英文字，點一下就有中文</span>'); }
+function lkTip(fb){ let n = 9; if (fb && fb.classList.contains('clq')) return; try { n = +(localStorage.getItem('lkn') || 0); } catch (e) {} if (n > 2 || !fb || fb.querySelector('.lktip') || !session || (session.wt && session.wt !== session.i + 1) || session.bs || session.surv) return; session.wt = session.i + 1; lkLoad(); const z = fb.querySelector('.lnsz') || fb.querySelector('.lnse'); (z || fb).insertAdjacentHTML(z ? 'afterend' : 'beforeend', '<span class="hint lktip">👆 看不懂的英文字，點一下就有中文</span>'); }
 // 成績頁：這次點過的字
 function lkList(s){ const b = $('rLk'); if (!b) return; const L = s.lk ? [...s.lk.values()].slice(0, 12) : []; b.classList.toggle('hidden', !L.length); b.innerHTML = L.length ? `<h3>🔎 這次查過的字</h3><p class="hint">再看一眼，下次就不用查了。</p><div class="lkl">${L.map(([w, z]) => `<button type="button" data-say="${esc(w)}"><b lang="en">${esc(w)}</b><span>${esc(z)}</span></button>`).join('')}</div>` : ''; }
 // ── 克漏字做完：整篇唸一次，唸到哪一句就亮哪一句（邊聽邊看，把剛剛填的字放回文章裡）
@@ -7399,7 +7450,7 @@ async function upload(){
   const body = JSON.stringify({ tok: s.tok || '',
     seat: $('seat').value, name: $('sname').value.trim(), pin: $('spin').value.trim(), range: s.rangeText, kind: s.quiz ? 'all' : (s.kind || kindCode()),
     total: s.planned, seconds: Math.round((Date.now() - s.t0) / 1000), answers: s.log, quiz: s.quiz || '', makeup: s.makeup || '',
-    tm: (s.tm || []).slice(0, 300), ut: s.ut || 0, ev: s.ev || 0, cn: s.cnAns ? [s.cnAns] : [], cont: (s.surv && s.surv.cont) || 0, ln: s.ln ? [s.ln.n, s.ln.ok, Math.round((s.lnT || 0) / Math.max(1, s.lnK || 1) / 100) / 10] : null
+    tm: (s.tm || []).slice(0, 300), ut: s.ut || 0, ev: s.ev || 0, cn: s.cnAns ? [s.cnAns] : [], cont: (s.surv && s.surv.cont) || 0, ln: s.ln ? [s.ln.n, s.ln.f, Math.round((s.lnT || 0) / Math.max(1, s.lnK || 1) / 100) / 10] : null
   });
   const okMsg = sc => `✓ 成績已上傳（${TEACHERS[$('seat').value] ? '' : clsOf($('seat').value) + ' 班 ' + seatNo($('seat').value) + ' 號 '}${$('sname').value.trim()}${sc != null ? '，' + sc + ' 分' : ''}）`;
   try {
@@ -7596,6 +7647,17 @@ async function bootAll(){
 }
 bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
+// 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
+// 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
+const PGV = '70dbcd15'; let PGN = '', PGA = Date.now(), PGH = 0;
+async function pgChk(){
+  if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
+  $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
+  if ($('setup').classList.contains('hidden') || document.body.classList.contains('wdon') || document.querySelector('.avmodal:not(.hidden)')) return;
+  try { if (sessionStorage.getItem('pgR') === PGN) return; sessionStorage.setItem('pgR', PGN); } catch (e) { return; } location.reload();
+}
+$('pgBar').onclick = () => location.reload();
+document.addEventListener('visibilitychange', () => { if (document.hidden) PGH = Date.now(); else pgChk().then(() => { PGH = 0; }); }); setInterval(() => { if (!document.hidden) pgChk(); }, 66e4);
 $('countLbl').textContent = '題庫載入中…（載好就可以開始，不用重新整理）';
 
 // 開頁：先載 meta.json（約 0.6 MB）把範圍、天數格子畫出來，學生馬上看得到東西；
