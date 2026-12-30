@@ -3665,7 +3665,7 @@ function mroom_(seat, b) {
       return Object.assign({ ok: true, now: now }, mroomHall_(seat));
     }
     const o = mroomGet_(b.c), bk = B.filter(function (x) { return x.c === String(b.c); })[0];
-    if (!o && bk && act === 'join') { if (now < bk.at - 900000) return { ok: false, error: '這一場約在 ' + fmt_(new Date(bk.at), 'HH:mm') + '，開始前 15 分鐘才能進去。' }; return make(bk.c, bk.id, 1, bk.h); }
+    if (!o && bk && act === 'join') { if (now < bk.at - 900000) return { ok: false, error: '這一場約在 ' + fmt_(new Date(bk.at), 'yyyy-MM-dd HH:mm').slice(11) + '，開始前 15 分鐘才能進去。' }; return make(bk.c, bk.id, 1, bk.h); }
     if (!o) return { ok: false, gone: 1, error: '找不到這個房間。房號對嗎？' };
     let me = o.P.filter(function (p) { return p.s === seat; })[0];
     if (act === 'join') {
