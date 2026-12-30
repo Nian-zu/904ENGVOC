@@ -42,6 +42,9 @@ def tidy(bank):   # 每一題都做，跟內容無關：標點前面多的空格
         if m and m.group(1) not in (t := q.get('a', '') + ' ' + q.get('b', '')):
             i = t.lower().find(m.group(1).lower())
             if i >= 0: q['y'] = q['y'].replace(m.group(1), t[i:i + len(m.group(1))], 1)
+        # 為了讓時態只有一個答案，很多句子後面補了 yesterday，中文也要有「昨天」
+        z = q.get('z') or ''
+        if q['k'] == 'verb' and z and re.search(r'\byesterday\b', q.get('b', '')) and '昨' not in z: q['z'] = '昨天' + (' ' if re.match(r'[A-Za-z]', z) else '') + z
         # 縮寫要拆開講：學生在句子裡找不到 will，看到「be 動詞（'m）」也不知道在說什麼
         y, a = q.get('y') or '', q.get('a', '')
         if (c := re.search(r"\b(\w+)['’]ll\b[^.!?]*$", a)) and '助動詞 will，' in y and not re.search(r'\bwill\b', a, re.I): q['y'] = y.replace('助動詞 will，', f"助動詞 will（{c.group(0).split()[0]}＝{c.group(1)} will），", 1)

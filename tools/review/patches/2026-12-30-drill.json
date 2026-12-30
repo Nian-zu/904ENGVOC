@@ -587,5 +587,143 @@
 "key": "Does he |disagree| with me?",
 "b": " with you?",
 "z": "他會不同意你嗎？"
+},
+{
+"key": "Who |invented| the telephone yesterday?",
+"a": "Who ",
+"b": " the telephone in 1876?",
+"z": "1876 年是誰發明了電話？",
+"y": "句中有 in 1876，是過去發生的事，要用過去式，所以用 invented。"
+},
+{
+"key": "The family |gathered| for dinner on New Year's Eve yesterday.",
+"a": "The family ",
+"b": " for dinner last New Year's Eve.",
+"z": "去年除夕夜，全家人聚在一起吃晚餐。",
+"y": "句中有 last New Year's Eve，是過去發生的事，要用過去式，所以用 gathered。"
+},
+{
+"key": "She |published| her first book at 20 yesterday.",
+"a": "She ",
+"b": " her first book in 2020.",
+"z": "她在 2020 年出版了第一本書。",
+"y": "句中有 in 2020，是過去發生的事，要用過去式，所以用 published。"
+},
+{
+"key": "He |coughed| all night because of his cold yesterday.",
+"a": "Last night he ",
+"b": " a lot because of his cold.",
+"z": "昨晚他因為感冒咳得很厲害。",
+"y": "句中有 Last night，是過去發生的事，要用過去式，所以用 coughed。"
+},
+{
+"key": "Scientists |discovered| a new kind of fish yesterday.",
+"a": "Scientists ",
+"b": " a new kind of fish last year.",
+"z": "科學家去年發現了一種新的魚。",
+"y": "句中有 last year，是過去發生的事，要用過去式，所以用 discovered。"
+},
+{
+"key": "He |recovered| from the flu quickly yesterday.",
+"a": "He ",
+"b": " from the flu quickly last month.",
+"z": "他上個月很快就從流感中康復了。",
+"y": "句中有 last month，是過去發生的事，要用過去式，所以用 recovered。"
+},
+{
+"key": "We |reduced| our use of plastic yesterday.",
+"a": "We ",
+"b": " our use of plastic last year.",
+"z": "我們去年減少了塑膠的使用。",
+"y": "句中有 last year，是過去發生的事，要用過去式，所以用 reduced。"
+},
+{
+"key": "She |improved| her grades yesterday.",
+"a": "She ",
+"b": " her grades last year.",
+"z": "她去年成績進步了。",
+"y": "句中有 last year，是過去發生的事，要用過去式，所以用 improved。"
+},
+{
+"key": "We |laughed| all night yesterday.",
+"a": "We ",
+"b": " a lot at the party last night.",
+"z": "我們昨晚在派對上笑個不停。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 laughed。"
+},
+{
+"key": "She |coughed| all night yesterday.",
+"a": "She ",
+"b": " many times last night.",
+"z": "她昨晚咳了好幾次。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 coughed。"
+},
+{
+"key": "She |danced| all night yesterday.",
+"a": "She ",
+"b": " at the party last night.",
+"z": "她昨晚在派對上跳舞。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 danced。"
+},
+{
+"key": "We |danced| all night yesterday.",
+"a": "We ",
+"b": " for three hours last night.",
+"z": "我們昨晚跳了三個小時的舞。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 danced。"
+},
+{
+"key": "He |bothered| me all night yesterday.",
+"a": "He ",
+"b": " me again and again last night.",
+"z": "他昨晚一直煩我。",
+"y": "句中有 last night，是過去發生的事，要用過去式，所以用 bothered。"
+},
+{
+"key": "The artist |created| a beautiful painting yesterday.",
+"a": "The artist ",
+"b": " a beautiful painting last month.",
+"z": "那位藝術家上個月創作了一幅美麗的畫。",
+"y": "句中有 last month，是過去發生的事，要用過去式，所以用 created。"
+},
+{
+"key": "What |caused| the fire yesterday?",
+"a": "What ",
+"b": " yesterday's fire?",
+"z": "昨天的火災是什麼造成的？",
+"y": "句中有 yesterday's，是過去發生的事，要用過去式，所以用 caused。"
+},
+{
+"key": "In Up (天外奇蹟), Carl |moved| his house with balloons yesterday.",
+"a": "In Up (天外奇蹟), Carl ",
+"b": " his house with balloons when he was 78.",
+"z": "在《天外奇蹟》裡，卡爾七十八歲的時候用氣球把他的房子搬走了。",
+"y": "句中有 when he was，是過去發生的事，要用過去式，所以用 moved。"
+},
+{
+"key": "Moana (海洋奇緣) |decided| to sail across the ocean yesterday.",
+"a": "Moana (海洋奇緣) ",
+"b": " to sail across the ocean when her island was in trouble.",
+"z": "《海洋奇緣》的莫娜在她的島遇上麻煩時，決定航行越過大海。",
+"y": "句中有 when her island was，是過去發生的事，要用過去式，所以用 decided。"
+},
+{
+"key": "The Avengers (復仇者聯盟) |gathered| to fight Thanos yesterday.",
+"a": "The Avengers (復仇者聯盟) ",
+"b": " to fight Thanos when he came to Earth.",
+"z": "薩諾斯來到地球時，復仇者聯盟集結起來對抗他。",
+"y": "句中有 when he came，是過去發生的事，要用過去式，所以用 gathered。"
+},
+{
+"key": "Alice (愛麗絲) ate a cake and |grew| very tall yesterday.",
+"b": " very tall.",
+"z": "愛麗絲吃了一塊蛋糕，變得非常高。",
+"y": "前面的 ate 是過去式，and 前後的時態要一樣，所以用 grew。"
+},
+{
+"key": "The Hulk (綠巨人浩克) |coughed| and broke the window yesterday.",
+"b": " and broke the window.",
+"z": "綠巨人浩克咳嗽，把窗戶震破了。",
+"y": "後面的 broke 是過去式，and 前後的時態要一樣，所以用 coughed。"
 }
 ]

@@ -999,7 +999,7 @@ Chromebook 的螢幕是 1366×768，扣掉瀏覽器和工具列只剩大約 620 
   「好幾千個浮標」還是「好幾百個」學生不可能知道，40 格改成其他選項都不是數量的字。
   課本 695 題也全部看過：答案都對，1 題有兩個說得通的選項，6 題的詳解寫了「答案 B」（選項會洗牌，學生看到的不是 B），都改好；`check_bank.py` 現在會擋詳解裡的選項字母。
 - **句子本身的錯：** 單字題有 20 句答案少了複數（`six bottle`、`most insect`、`every twenty minute`）、2 句動詞沒變化，都是最早那一批手寫的。用模型比「單數和複數哪個自然」找出來的，選項也一起換成複數，不然看字尾就猜得到。
-- **動詞變化的基本練習句**（題號 4111–5850，同一句話套六種時態）：文法都對，可是有些意思很怪（`She has just kept a diary.`、`Tom has just gotten up at six.`、自己問 `Does Mom give me money?`）。改了 113 句，寫在 `patches/2026-12-30-drill.json`。
+- **動詞變化的基本練習句**（題號 4111–5850，同一句話套六種時態）：文法都對，可是有些意思很怪（`She has just kept a diary.`、`Tom has just gotten up at six.`、自己問 `Does Mom give me money?`）。改了 113 句，寫在 `patches/2026-12-30-drill.json`。另外為了讓時態只有一個答案，四百多句後面補過 yesterday，其中 20 句補了變得很怪（`Who invented the telephone yesterday?`），換成 in 1876、last year 這種說得通的時間；中文少了「昨天」的 58 句也補上（`patch_items.py` 自動補）。
 - **怎麼找的：** 規則查得到的（時態記號、形式和詳解對不對得起來）用程式；查不到的用小的英文語言模型（GPT-2）算「把每個選項放進句子，哪個比較自然」，誘答的分數接近或超過正解的再一題一題用人眼判斷。
   人眼看過 856 題介系詞之後，模型又找到 20 幾題漏看的。模型自己不能當裁判：排在最前面的一百題裡有八成是它不認識 social distancing、flowerpot 這種字。
 
