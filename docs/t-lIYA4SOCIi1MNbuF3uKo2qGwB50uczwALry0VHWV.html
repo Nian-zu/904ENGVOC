@@ -302,7 +302,7 @@ details.t-def ul{font-size:var(--t-small);color:var(--color-fg-muted);line-heigh
     <h2>段考前複習：寂天單字</h2>
     <p class="t-note">選段考範圍，全班最不熟的字排前面。可以投影出來一個一個帶，也可以印成文意字彙練習卷（給第一個字母，第二頁是答案）。每按一次，句子會換新的。</p>
     <div class="ex" data-draw="examRows"></div>
-    <div class="exbar"><button type="button" class="rugo" id="mkPrint">🖨️ 印一份會考模擬卷</button><small id="mkMsg">15 題會考、基測真題（字彙 7、文法 8）＋2 篇克漏字，第二頁起是答案和詳解。每按一次都是新的一份。</small></div>
+    <div class="exbar"><button type="button" class="rugo" id="mkPrint">🖨️ 印一份會考模擬卷</button><button type="button" class="rugo" id="rdPrint">🖨️ 印四篇閱讀測驗</button><small id="mkMsg">模擬卷有 12 題會考、基測真題，加 2 篇克漏字、2 篇閱讀；最後一頁是答案和詳解。每按一次都是新的一份。</small></div>
   </section>
 
   <section class="t-sec" id="words">
@@ -392,6 +392,7 @@ const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-M
             題目: q.m != null ? q.a + '【' + q.m + '】' + q.b : q.a + '____' + q.b, 答案: q.o[q.c], 中文: q.t ? q.t + '・' + q.p : ''}); });
           if (jt) jt.items.forEach(q => items.push({題號: q.r, 回: 'U' + q.u, 題型: '寂天', 單字: q.w,
             題目: q.j === 's' ? '選擇題：' + q.a + '____' + q.b : (q.j === 'e' ? '英翻中：' + q.w : '中翻英：' + q.zh) + ' ' + q.p, 答案: q.o[q.c], 中文: q.zh}));
+          const rd = await fetch('reading.json').then(r => r.json()).catch(() => null); if (rd) rd.p.forEach(p => p.q.forEach(q => items.push({題號: q.r, 回: '閱讀', 題型: '閱讀', 單字: '', 題目: '〈' + p.t[1] + '〉' + q.q, 答案: q.o[q.c], 中文: q.y})));
           raw.items = items;
         }
         ['daily', 'unit_stats', 'item_stats', 'wrong_picks', 'type_stats', 'wrong_words', 'redo_stats'].forEach(k => delete raw[k]);
@@ -833,20 +834,34 @@ function prSheet(t, how, H){   // 練習卷共用的版面：H 是 [題目, 答�
   f.onload = () => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 60000); }; document.body.append(f);
 }
 
-// 會考模擬卷的紙本：跟學生頁的「會考模擬卷」（docs/mock.js）同樣的組成
+// 會考模擬卷、閱讀測驗的紙本：組成跟學生頁的「會考模擬卷」（docs/mock.js）一樣
+const pRnd = L => L.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]), pAbc = 'ABCD', pOp = (q, ord, c) => '<span class="op' + (c || '') + '">' + ord.map((k, i) => '<span>(' + pAbc[i] + ') ' + ruEsc(q.o[k]) + '</span>').join('') + '</span>', pAns = (q, ord, why) => '<b>' + pAbc[ord.indexOf(q.c)] + '</b>　' + ruEsc(q.o[q.c]) + '　<small>' + ruEsc(why || '') + '</small>';
+function pRead(P, n0){   // 文章照原樣印，表格的列收成表；題號從 n0 開始
+  let h = '', t = ''; const end = () => { if (t) { h += '<table>' + t + '</table>'; t = ''; } }, talk = P.tx.some(x => /^[A-Z][a-z]+(, [★☆]+)?: /.test(x[0])), po = /公告|徵人|菜單|時刻表|通知/.test(P.kind); let para = [];
+  const fl = () => { if (para.length) { h += '<p class="ps">' + para.join(' ') + '</p>'; para = []; } };
+  P.tx.forEach(([a]) => { if (a[0] === '~') { fl(); t += '<tr>' + a.slice(1).split('|').map(x => '<td>' + ruEsc(x.trim()) + '</td>').join('') + '</tr>'; } else { end(); para.push(ruEsc(a)); if (talk || po) fl(); } }); fl(); end();
+  return {h: '<div class="bx' + (po ? ' po' : '') + '"><h3>' + ruEsc(P.t[0]) + '</h3>' + h + '</div>', L: P.q.map(q => { const o = pRnd([0, 1, 2, 3]); return {t: '(　　) ' + ruEsc(q.q) + '<br>' + pOp(q, o), a: pAns(q, o, q.y)}; })};
+}
+function pPaper(t, sub, body, ans){
+  const f = document.createElement('iframe'); f.style.cssText = 'position:fixed;width:0;height:0;border:0'; f.id = 'exFrame';
+  f.srcdoc = '<!doctype html><meta charset="utf-8"><title>' + t + '</title><style>@page{size:A4;margin:11mm 15mm}body{font:11pt/1.42 Georgia,"Noto Serif TC","PMingLiU",serif;color:#111}h1{font-size:17pt;margin:0 0 4pt}h2{font-size:12.5pt;margin:10pt 0 4pt}h3{font-size:12pt;margin:0 0 3pt}.m{margin:0 0 6pt}ol{margin:0;padding-left:20pt}li{margin:0 0 5pt;break-inside:avoid}u{text-underline-offset:2pt;white-space:nowrap}.op{display:flex;flex-wrap:wrap;gap:0 16pt}.op.oi{display:inline-flex;vertical-align:top}.ps{margin:3pt 0;text-align:justify}.bx{border:1px solid #444;padding:6pt 10pt;margin:8pt 0 5pt;break-inside:avoid}.bx.po h3{text-align:center}table{border-collapse:collapse;margin:4pt 0}td{border:1px solid #777;padding:2pt 9pt}.gp{break-inside:avoid-page}section+section{break-before:page}.an{font-size:10.5pt;columns:2;column-gap:10mm}.an li{margin-bottom:4pt}</style><section><h1>' + t + '</h1><p class="m">班級 ______　座號 ______　姓名 ____________　答對 ______ / ' + sub + '</p>' + body + '</section><section><h1>' + t + '　答案</h1><ol class="an">' + ans.map(x => '<li>' + x + '</li>').join('') + '</ol></section>';
+  f.onload = () => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 60000); }; document.body.append(f);
+}
+const pGet = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); }), pRds = async n => { const L = pRnd((await pGet('reading.json')).p), o = []; L.forEach(p => { if (o.length < n && !o.some(x => x.kind === p.kind)) o.push(p); }); return o; }, pOl = (L, a) => '<ol start="' + a + '">' + L.map(x => '<li>' + x.t + '</li>').join('') + '</ol>';
 document.getElementById('mkPrint').onclick = async () => {
   const M = document.getElementById('mkMsg'); if (!T904.OPT) { M.textContent = '先輸入老師密碼，把資料載進來。'; return; }
-  const rnd = L => L.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]), cap = rnd([...T904.OPT.values()].map(L => L[0]).filter(q => q.k === 'cap')), v = cap.filter(q => q.p === '字彙').slice(0, 7), g = [], u = new Set();
-  for (const q of cap) if (q.p !== '字彙' && g.length < 8 && !u.has(q.p)) { u.add(q.p); g.push(q); }
-  const abc = 'ABCD', mix = o => rnd([0, 1, 2, 3]), one = (q, ord) => '<br><span class="op">' + ord.map((k, i) => '<span>(' + abc[i] + ') ' + ruEsc(q.o[k]) + '</span>').join('') + '</span>';
+  const cap = pRnd([...T904.OPT.values()].map(L => L[0]).filter(q => q.k === 'cap')), v = cap.filter(q => q.p === '字彙').slice(0, 6), g = [], u = new Set();
+  for (const q of cap) if (q.p !== '字彙' && g.length < 6 && !u.has(q.p)) { u.add(q.p); g.push(q); }
   try {
-    M.textContent = '出題中…'; const U = (await fetch('cloze/index.json').then(r => r.json())).units, P = [], ks = rnd(Object.keys(U).filter(k => U[k] && !/^TB/.test(k))).slice(0, 2); for (const k of ks) { const L = (await fetch('cloze/' + k + '.json').then(r => r.json())).passages; P.push(L[Math.floor(Math.random() * L.length)]); }
-    const S = rnd(v.concat(g)).map(q => { const o = mix(); return {t: '(　　) ' + ruStem(q, 0).replace(/\n/g, '<br>') + one(q, o), a: '<b>' + abc[o.indexOf(q.c)] + '</b>　' + ruEsc(q.o[q.c]) + '　<small>' + ruEsc((q.x && q.x[0]) || q.z || '') + '</small>'}; });
-    const C = P.map((p, n) => { const a = 15 + n * 5; return {h: '<p class="ps">' + ruEsc(p.text).replace(/\{(\d)\}/g, (_, k) => '<u>&nbsp;(' + (a + +k) + ')&nbsp;</u>') + '</p>' + (p.gloss && p.gloss.length ? '<p><small>' + p.gloss.map(([w, z]) => ruEsc(w) + ' ' + ruEsc(z)).join('　') + '</small></p>' : ''), L: p.blanks.map(b => { const o = mix(); return {t: '(　　) ' + one(b, o).replace('<br>', '').replace('"op"', '"op oi"'), a: '<b>' + abc[o.indexOf(b.c)] + '</b>　' + ruEsc(b.o[b.c]) + '　<small>' + ruEsc(String(b.why || '').replace(/\*\*/g, '')) + '</small>'}; })}; });
-    const f = document.createElement('iframe'); f.style.cssText = 'position:fixed;width:0;height:0;border:0'; f.id = 'exFrame';
-    f.srcdoc = '<!doctype html><meta charset="utf-8"><title>會考模擬卷</title><style>@page{size:A4;margin:11mm 15mm}body{font:11pt/1.42 Georgia,"Noto Serif TC","PMingLiU",serif;color:#111}h1{font-size:17pt;margin:0 0 4pt}h2{font-size:12.5pt;margin:10pt 0 4pt}.m{margin:0 0 6pt}ol{margin:0;padding-left:20pt}li{margin:0 0 5pt;break-inside:avoid}u{text-underline-offset:2pt;white-space:nowrap}.op{display:flex;flex-wrap:wrap;gap:0 16pt}.op.oi{display:inline-flex;vertical-align:top}.ps{margin:4pt 0;text-align:justify}section+section{break-before:page}.an{font-size:10.5pt;columns:2;column-gap:10mm}.an li{margin-bottom:4pt}</style><section><h1>會考模擬卷</h1><p class="m">班級 ______　座號 ______　姓名 ____________　答對 ______ / 25　（20 分鐘）</p><h2>一、單題</h2><ol>' + S.map(x => '<li>' + x.t + '</li>').join('') + '</ol><h2>二、題組</h2>' + C.map((c, n) => c.h + '<ol start="' + (16 + n * 5) + '">' + c.L.map(x => '<li>' + x.t + '</li>').join('') + '</ol>').join('') + '</section><section><h1>答案和詳解</h1><ol class="an">' + S.concat(C.flatMap(c => c.L)).map(x => '<li>' + x.a + '</li>').join('') + '</ol></section>';
-    f.onload = () => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 60000); }; document.body.append(f); M.textContent = '每按一次都是新的一份。';
+    M.textContent = '出題中…'; const U = (await pGet('cloze/index.json')).units, P = [], ks = pRnd(Object.keys(U).filter(k => U[k] && !/^TB/.test(k))).slice(0, 2); for (const k of ks) { const L = (await pGet('cloze/' + k + '.json')).passages; P.push(L[Math.floor(Math.random() * L.length)]); }
+    const S = pRnd(v.concat(g)).map(q => { const o = pRnd([0, 1, 2, 3]); return {t: '(　　) ' + ruStem(q, 0).replace(/\n/g, '<br>') + '<br>' + pOp(q, o), a: pAns(q, o, (q.x && q.x[0]) || q.z)}; });
+    const C = P.map((p, n) => { const a = 12 + n * 5; return {h: '<p class="ps">' + ruEsc(p.text).replace(/\{(\d)\}/g, (_, k) => '<u>&nbsp;(' + (a + +k) + ')&nbsp;</u>') + '</p>' + (p.gloss && p.gloss.length ? '<p><small>' + p.gloss.map(([w, z]) => ruEsc(w) + ' ' + ruEsc(z)).join('　') + '</small></p>' : ''), L: p.blanks.map(b => { const o = pRnd([0, 1, 2, 3]); return {t: '(　　) ' + pOp(b, o, ' oi'), a: pAns(b, o, String(b.why || '').replace(/\*\*/g, ''))}; })}; });
+    const R = (await pRds(2)).map(p => { const r = pRead(p); r.L.length = Math.min(3, r.L.length); return r; });
+    pPaper('會考模擬卷', '28　（25 分鐘）', '<h2>一、單題</h2>' + pOl(S, 1) + '<h2>二、克漏字</h2>' + C.map((c, n) => c.h + pOl(c.L, 13 + n * 5)).join('') + R.map((r, n) => '<div class="gp">' + (n ? '' : '<h2>三、閱讀</h2>') + r.h + pOl(r.L, 23 + n * 3) + '</div>').join(''), S.concat(C[0].L, C[1].L, R[0].L, R[1].L).map(x => x.a)); M.textContent = '每按一次都是新的一份。';
   } catch (e) { M.textContent = '題目載不下來，再按一次試試看。'; }
+};
+document.getElementById('rdPrint').onclick = async () => {
+  const M = document.getElementById('mkMsg'); try { M.textContent = '出題中…'; let n = 1; const R = (await pRds(4)).map(p => { const r = pRead(p); r.n = n; n += r.L.length; return r; }); pPaper('閱讀測驗', String(n - 1), R.map(r => '<div class="gp">' + r.h + pOl(r.L, r.n) + '</div>').join(''), R.flatMap(r => r.L).map(x => x.a)); M.textContent = '每按一次會換四篇。'; } catch (e) { M.textContent = '題目載不下來，再按一次試試看。'; }
 };
 
 // 全班常錯單字
@@ -855,7 +870,7 @@ dash.draw('wordRows', (tb) => {
   tb.replaceChildren();
   const td = (tr, text, cls) => { const c = tr.insertCell(); c.textContent = text; if (cls) c.className = cls; return c; };
   if (g.status !== 'ok') { const tr = tb.insertRow(); td(tr, g.status === 'loading' ? '載入中…' : '無法載入', 'l').colSpan = 5; return; }
-  const rs = g.data.filter(r => r['作答次數'] >= 5).sort((a, b) => a['答對率'] - b['答對率'] || b['作答次數'] - a['作答次數']).slice(0, 20);
+  const rs = g.data.filter(r => r['單字'] && r['作答次數'] >= 5).sort((a, b) => a['答對率'] - b['答對率'] || b['作答次數'] - a['作答次數']).slice(0, 20);
   if (!rs.length) { const tr = tb.insertRow(); td(tr, '作答明細還不夠多（每個字至少 5 人次）。', 'l').colSpan = 5; return; }
   rs.forEach(r => { const tr = tb.insertRow(); tr.dataset.key = r['單字']; td(tr, r['單字'], 'l'); td(tr, r['回'], 'l'); td(tr, r['題型'], 'l'); td(tr, T904.fmt(r['答對率']), T904.tone(r['答對率'])); td(tr, r['作答次數']); });
 });
