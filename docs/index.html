@@ -3559,9 +3559,12 @@ function jmNote(s){
   r.classList.remove('hidden'); if ($('rJmGo')) $('rJmGo').onclick = () => { back(); startJm(0); };
 }
 const jmAll = () => jmU().map(jmOf).reduce((s, x) => ({t: s.t + x.t, a: s.a + x.a, b: s.b + x.b}), {t: 0, a: 0, b: 0});
+// 段考前兩週，段考地圖排到「練習」最上面、也固定出現在「今天可以做的事」。日期看「設定」的「段考日」；老師沒填就用行事曆大概的時間
+const jmSoon = () => { const t = Date.parse(twToday()), X = CH && CH.exam; if (X) { const n = (Date.parse(X[0]) - t) / 864e5; return n >= 0 && n <= 14; } return twToday() >= '2027-01-02' && twToday() <= '2027-01-14'; };
 async function drawJm(){
   const el = $('jmCard'); if (!BX.m || BX.seat !== $('seat').value) { el.classList.add('hidden'); return; }
   try { await exLand(); } catch (e) { return; } if (!EX.land.jw || !BX.m) { el.classList.add('hidden'); return; }
+  { const b = $('bxCard'), g = $('gmCard'); if (jmSoon()) { if (b.compareDocumentPosition(el) & 4) b.before(el); } else if (!(b.compareDocumentPosition(el) & 4)) g.before(el); }
   const A = jmAll(), pc = x => Math.round(x / Math.max(1, A.t) * 100);
   el.innerHTML = `<h3>🗺️ 段考地圖 <small>U${JT_EXAM[0]}–U${JT_EXAM[1]}</small></h3><div><b>${A.t}</b> 個字，答對過 <b>${pc(A.a)}%</b>，隔幾天還記得 <b>${pc(A.b)}%</b>。點一個單元看哪些字還不熟。</div>
     <div class="jmg">${jmU().map(u => { const x = jmOf(u); return `<button type="button" data-jm="${u}" class="${x.b === x.t ? 'full' : ''}" aria-label="第 ${u} 單元，${x.t} 個字，答對過 ${x.a} 個，記得 ${x.b} 個"><b>U${u}</b><span class="jmb"><i style="width:${x.a / x.t * 100}%"></i><i class="d" style="width:${x.b / x.t * 100}%"></i></span><small>${x.b === x.t ? '✓ 完成' : `${x.a} / ${x.t}`}</small></button>`; }).join('')}</div>
@@ -5646,7 +5649,7 @@ function agUse(x){ const g = agGet(), k = agKey(x), d = Math.round(Date.parse(tw
 function agPick(A, n){
   const d = Math.round(Date.parse(twToday()) / 864e5), g = agGet(), T = A.map((x, i) => i).filter(i => !A[i].done), used = i => (g[agKey(A[i])] || []).filter(y => y > d - 14).length, turn = i => { let h = d * 7919; for (const c of agKey(A[i])) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % 997; };
   if (A.length <= n + 1) return A.map((x, i) => i);
-  const by = (a, b) => used(b) - used(a) || turn(a) - turn(b), P = T.filter(i => A[i].hot).slice(0, n - 1), put = (L, m) => L.sort(by).some(i => { if (P.length >= n || m <= 0) return true; if (!P.includes(i)) { P.push(i); m--; } return false; });
+  const by = (a, b) => used(b) - used(a) || turn(a) - turn(b), P = T.filter(i => A[i].hot || /段考/.test(A[i].t) && jmSoon()).slice(0, n - 1), put = (L, m) => L.sort(by).some(i => { if (P.length >= n || m <= 0) return true; if (!P.includes(i)) { P.push(i); m--; } return false; });
   put(T.filter(i => AGL.test(A[i].t)), 2 - P.filter(i => AGL.test(A[i].t)).length); put(T.slice(), n - 1 - P.length); const left = T.filter(i => !P.includes(i)); if (left.length && P.length < n) P.push(left.sort((a, b) => used(a) - used(b) || turn(a) - turn(b))[0]);
   if (P.length < n) A.forEach((x, i) => { if (x.done && P.length < n) P.push(i); }); return P.sort((a, b) => a - b);
 }
@@ -7879,7 +7882,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '7e0437e1'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = '602dfdb6'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
