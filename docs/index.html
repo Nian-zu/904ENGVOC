@@ -794,7 +794,7 @@ body:not(.tabs) #setup>.tp[data-tab="free"]{display:none}#loginBox{gap:14px}#lgT
 .mnhero{display:grid;place-items:center;height:128px;margin:-4px 0 2px}
 .mnpair button.up{background:#fffdf4;color:#1c2321;box-shadow:inset 0 0 0 3px #f2c94c}.mnpair button.ok{background:#e0f3e6;color:#155c33;box-shadow:inset 0 0 0 3px #3a9a55}.mnpair button.no{box-shadow:inset 0 0 0 3px #d9463c}
 .mntwo{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mntwo button{font:inherit;font-weight:800;font-size:1.3rem;min-height:84px;border:0;border-radius:16px;color:#fff;cursor:pointer}.mntwo button:disabled{opacity:.55}
-.mnslots{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin:8px 0 16px}.mnslots i{font:800 1.5rem/1 var(--font-en);width:34px;height:44px;display:grid;place-items:center;border-bottom:3px solid var(--muted)}.mnslots i.on{border-color:#3a9a55}
+.mnslots{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin:8px 0 16px}.mnslots i{font:800 1.5rem/1 var(--font-en);width:34px;height:44px;display:grid;place-items:center;border-bottom:3px solid var(--muted)}.mnslots i.on{border-color:#3a9a55}.mnslots.vo i{width:min(34px,calc(100%/var(--n) - 5px))}.mnslots i.fx{border-color:transparent;color:var(--muted)}.mnslots i.cur{border-color:#d8901a;background:rgba(242,201,76,.28);border-radius:8px 8px 0 0}
 .mntiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.mntiles button{font:800 1.5rem/1 var(--font-en);width:52px;height:56px;border:0;border-radius:12px;background:#f2c94c;color:#3d2212;cursor:pointer;box-shadow:0 3px 0 #b98a12}.mntiles button.used{visibility:hidden}.mntiles button.no{background:#f3b0a8}
 .mnpool{position:relative;border-radius:18px;overflow:hidden;padding:16px 8px 22px}.mnsea{position:absolute;inset:0;background:#1c80b8}.mnsea .scn{width:100%;height:100%;display:block}.mnpool .mnbub{position:relative}
 .mnbub{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.mnbub button{font:700 1.1rem/1.2 var(--font-en);min-width:118px;min-height:64px;padding:8px 16px;border-radius:99px;border:2px solid #e9fbff;background:radial-gradient(ellipse 26% 20% at 24% 24%,#fff,transparent),radial-gradient(circle at 50% 40%,rgba(255,255,255,.96),rgba(214,243,252,.94) 60%,rgba(150,216,238,.96));box-shadow:0 4px 12px rgba(4,40,70,.35),inset 0 -5px 10px rgba(40,130,170,.35);color:#0f3341;cursor:pointer}.mnbub button.no{border-color:#d9463c;background:#fbd9d5}.mnbub button.pop{opacity:0;transform:scale(1.35)}
@@ -5320,15 +5320,18 @@ const MNG = {   // 每種玩法有三種變化（12/29），每星期換一種�
   tf: {run: mnTf, v: [
     {n: '原味', say: '英文配中文，對還是錯？6 秒內判斷', tip: '★★★ 12 題全對、★★ 錯 2 題以內、★ 對 6 題'},
     {n: '越來越快', say: '答對一題就快一點，最快 3 秒。答錯會慢回來', tip: '★★★ 錯 1 題以內、★★ 錯 3 題以內、★ 對 6 題'},
-    {n: '抓假的', say: '三組裡面有一組配錯了，把它抓出來', tip: '★★★ 10 題全對、★★ 錯 2 題以內、★ 對 5 題'}]},
+    {n: '抓假的', say: '三組裡面有一組配錯了，把它抓出來', tip: '★★★ 10 題全對、★★ 錯 2 題以內、★ 對 5 題'},
+    {n: '用聽的', ear: 1, say: '英文只有聲音，聽完判斷中文對不對。每題 8 秒', tip: '★★★ 錯 1 題以內、★★ 錯 3 題以內、★ 對 6 題'}]},
   spell: {run: mnSpell, v: [
     {n: '原味', say: '把打散的字母照順序點回去', tip: '★★★ 點錯 1 次以內、★★ 4 次以內'},
     {n: '混進來的字母', say: '多了兩個不該在這裡的字母，別被騙了', tip: '★★★ 點錯 2 次以內、★★ 5 次以內'},
-    {n: '聽寫', ear: 1, say: '只有聲音，聽到什麼就拼什麼。想不起來可以看中文', tip: '★★★ 點錯 2 次以內、★★ 5 次以內'}]},
+    {n: '聽寫', ear: 1, say: '只有聲音，聽到什麼就拼什麼。想不起來可以看中文', tip: '★★★ 點錯 2 次以內、★★ 5 次以內'},
+    {n: '少了母音', say: 'a、e、i、o、u 全部不見了，把它們放回去', tip: '★★★ 點錯 1 次以內、★★ 4 次以內'}]},
   pop: {run: mnPop, v: [
     {n: '原味', say: '看中文，戳破對的那顆英文泡泡', tip: '★★★ 60 秒內戳完 14 顆、最多錯 1 次；★★ 時間內戳完；★ 戳破 7 顆'},
     {n: '反過來', say: '看英文，戳破對的那顆中文泡泡', tip: '★★★ 60 秒內戳完 14 顆、最多錯 1 次；★★ 時間內戳完；★ 戳破 7 顆'},
-    {n: '往上飄', say: '泡泡會一直往上飄，飄走之前戳破對的那顆', tip: '★★★ 80 秒內戳完 14 顆、最多錯 2 次；★★ 時間內戳完；★ 戳破 7 顆'}]},
+    {n: '往上飄', say: '泡泡會一直往上飄，飄走之前戳破對的那顆', tip: '★★★ 80 秒內戳完 14 顆、最多錯 2 次；★★ 時間內戳完；★ 戳破 7 顆'},
+    {n: '用聽的', ear: 1, say: '聽到哪個字，就戳破那一顆', tip: '★★★ 70 秒內戳完 14 顆、最多錯 1 次；★★ 時間內戳完；★ 戳破 7 顆'}]},
   code: {run: mnCode, v: [
     {n: '原味', say: '猜出藏起來的單字，6 次機會', tip: '★★★ 3 次以內猜到、★★ 5 次以內'},
     {n: '先看中文', say: '一開始就給中文，但是只有 4 次機會', tip: '★★★ 2 次以內猜到、★★ 3 次以內'},
@@ -6148,23 +6151,42 @@ function mnFake(G, el){   // 抓假的：三組配對，一組是錯的
   ask();
 }
 function mnTf(G, el){
-  if (G.v === 2) return mnFake(G, el); let sec = 6; const fast = G.v === 1;
-  const P = mnPool(24), ws = G.mix(P).slice(0, 12), yes = G.mix(ws.map((_, i) => i % 2 === 0)); let i = 0, right = 0;
+  if (G.v === 2) return mnFake(G, el); const fast = G.v === 1, ear = G.v === 3; let sec = ear ? 8 : 6;
+  const P = mnPool(24, w => !(ear && HOMO.has(w))), ws = G.mix(P).slice(0, 12), yes = G.mix(ws.map((_, i) => i % 2 === 0)); let i = 0, right = 0;
   const ask = () => {
-    if (i >= ws.length) { mnEnd(G, right >= (fast ? 11 : 12) ? 3 : right >= (fast ? 9 : 10) ? 2 : right >= 6 ? 1 : 0, `12 題對了 ${right} 題`, G.miss); return; }
+    if (i >= ws.length) { mnEnd(G, right >= (fast || ear ? 11 : 12) ? 3 : right >= (fast || ear ? 9 : 10) ? 2 : right >= 6 ? 1 : 0, `12 題對了 ${right} 題`, G.miss); return; }
     const w = ws[i], cand = G.mix(P.filter(x => !mnClash(x, w))), z = yes[i] ? mnZh(w) : mnZh(cand.find(x => mnPos(x) === mnPos(w)) || cand[0]), t0 = Date.now(); let done = 0;
-    el.innerHTML = `${mnTop(`第 ${i + 1} / 12 題${fast ? `・${+sec.toFixed(1)} 秒` : ''}`, `對 ${right} 題`)}<div class="mnbar"><i style="width:100%"></i></div><div class="mnask"><span lang="en">${esc(w)}</span><br>＝ ${esc(z)}？</div><div class="mntwo"><button type="button" data-a="1" style="background:#2f8f5b">⭕ 對</button><button type="button" data-a="0" style="background:#b8323f">❌ 不對</button></div><div class="mnmsg" role="status"></div>`;
+    el.innerHTML = `${mnTop(`第 ${i + 1} / 12 題${fast ? `・${+sec.toFixed(1)} 秒` : ''}`, `對 ${right} 題`)}<div class="mnbar"><i style="width:100%"></i></div><div class="mnask">${ear ? '<button type="button" class="ghostbtn" id="mnHear">🔊 再聽一次</button>' : `<span lang="en">${esc(w)}</span>`}<br>＝ ${esc(z)}？</div><div class="mntwo"><button type="button" data-a="1" style="background:#2f8f5b">⭕ 對</button><button type="button" data-a="0" style="background:#b8323f">❌ 不對</button></div><div class="mnmsg" role="status"></div>`;
     const bar = el.querySelector('.mnbar i'), end = a => {
       if (done || G.over) return; done = 1; clearInterval(tk); const ok = a === yes[i]; if (ok) right++; else G.miss.push(w); if (fast) sec = ok ? Math.max(3, sec - .4) : Math.min(6, sec + 1); mnTone(ok);
       el.querySelectorAll('.mntwo button').forEach(b => b.disabled = true);
       el.querySelector('.mnmsg').innerHTML = `${ok ? '✅ 答對了' : a == null ? '⏱ 時間到' : '✗ 看錯了'}　<b lang="en">${esc(w)}</b> ${esc(DATA.gl[w])}`;
       i++; mnLater(G, ask, ok ? 700 : 2200);
     }, ms = sec * 1000, tk = setInterval(() => { const l = 1 - (Date.now() - t0) / ms; bar.style.width = Math.max(0, l) * 100 + '%'; bar.classList.toggle('low', l < .35); if (l <= 0) end(null); }, 100);
+    if (ear) { TTS.say(w); $('mnHear').onclick = () => TTS.say(w); }
     G.timers.push(tk); el.querySelectorAll('[data-a]').forEach(b => b.onclick = () => end(b.dataset.a === '1'));
   };
   ask();
 }
+function mnVow(G, el){   // 少了母音：子音都在，只要把 a e i o u 填回去（拼字最常錯的就是母音）
+  const ws = G.mix(mnPool(18, w => /^[a-z]{5,12}$/.test(w) && w.replace(/[^aeiou]/g, '').length > 1)).slice(0, 6); let i = 0, bad = 0;
+  const ask = () => {
+    if (i >= 6) { mnEnd(G, bad <= 1 ? 3 : bad <= 4 ? 2 : 1, `6 個字的母音都找回來了，點錯 ${bad} 次`, G.miss.length ? G.miss : ws); return; }
+    const w = ws[i], at = [...w].map((c, k) => 'aeiou'.includes(c) ? k : -1).filter(k => k >= 0); let k = 0, slip = 0;
+    el.innerHTML = `<div id="mnTop"></div><div class="mnbar"><i style="width:${i / 6 * 100}%"></i></div><div class="mnask">${esc(mnZh(w))}<small>${esc(mnPos(w))}　${TTS.ok ? '<button type="button" class="ghostbtn" id="mnHear">🔊 聽發音</button>' : ''}</small></div><div class="mnslots vo" style="--n:${w.length}">${[...w].map(c => 'aeiou'.includes(c) ? '<i lang="en"></i>' : `<i lang="en" class="fx">${c}</i>`).join('')}</div><div class="mntiles">${[...'aeiou'].map(c => `<button type="button" lang="en">${c}</button>`).join('')}</div><div class="mnmsg" role="status"></div>`;
+    const top = () => $('mnTop').innerHTML = mnTop(`第 ${i + 1} / 6 個字`, `點錯 ${bad} 次`), sl = el.querySelectorAll('.mnslots i'), msg = el.querySelector('.mnmsg'), cur = () => sl.forEach((x, n) => x.classList.toggle('cur', n === at[k])); top(); cur();
+    if ($('mnHear')) $('mnHear').onclick = () => TTS.say(w);
+    el.querySelectorAll('.mntiles button').forEach(b => b.onclick = () => {
+      if (G.over || k >= at.length) return; const c = w[at[k]];
+      if (b.textContent !== c) { bad++; slip++; if (!G.miss.includes(w)) G.miss.push(w); mnTone(0); b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 350); top(); if (slip > 1) msg.innerHTML = `提示：這一格是 <b lang="en">${c}</b>`; return; }
+      sl[at[k]].textContent = c; sl[at[k]].classList.add('on'); k++; slip = 0; msg.textContent = ''; cur(); if (k < at.length) return;
+      mnTone(1); if (TTS.auto) TTS.say(w); msg.innerHTML = `✅ <b lang="en">${esc(w)}</b> ${esc(DATA.gl[w])}`; i++; mnLater(G, ask, 1100);
+    });
+  };
+  ask();
+}
 function mnSpell(G, el){
+  if (G.v === 3) return mnVow(G, el);
   const ws = G.mix(mnPool(18, w => /^[a-z]{4,10}$/.test(w) && !(G.v === 2 && HOMO.has(w)))).slice(0, 6), more = G.v === 1, ear = G.v === 2, A = [[1, 4], [2, 5], [2, 5]][G.v]; let i = 0, bad = 0;
   const ask = () => {
     if (i >= 6) { mnEnd(G, bad <= A[0] ? 3 : bad <= A[1] ? 2 : 1, `6 個字都拼好了，點錯 ${bad} 次`, G.miss.length ? G.miss : ws); return; }
@@ -6202,12 +6224,12 @@ function mnRise(G, el){   // 往上飄：六條水道，泡泡飄到頂就換一
 }
 function mnPop(G, el){
   if (G.v === 2 && !RM()) return mnRise(G, el);   // 設定「減少動態」的人玩原味
-  const rev = G.v === 1, face = w => rev ? mnZh(w) : w, P = G.mix(mnPool(24, w => w.length <= 14 && (!rev || mnZh(w).length <= 7))), Q = P.slice(0, 14); let show = P.slice(0, 8), k = 0, bad = 0, end = Date.now() + 60000;
+  const rev = G.v === 1, ear = G.v === 3, LEN = ear ? 70000 : 60000, face = w => rev ? mnZh(w) : w, P = G.mix(mnPool(24, w => w.length <= 14 && (!rev || mnZh(w).length <= 7) && !(ear && HOMO.has(w)))), Q = P.slice(0, 14); let show = P.slice(0, 8), k = 0, bad = 0, end = Date.now() + LEN;
   el.innerHTML = '<div id="mnTop"></div><div class="mnbar"><i></i></div><div class="mnask" aria-live="polite"></div><div class="mnpool"><div class="mnsea" aria-hidden="true">' + (window.AV && AV.scene ? AV.scene('sea') : '') + '</div><div class="mnbub"></div></div><div class="mnmsg" role="status"></div>';
   const bar = el.querySelector('.mnbar i'), box = el.querySelector('.mnbub'), msg = el.querySelector('.mnmsg');
   let q = '';
   const top = () => $('mnTop').innerHTML = mnTop(`戳破 ${k} / 14 顆`, `錯 ${bad} 次`), over = t => mnEnd(G, t ? (k >= 7 ? 1 : 0) : bad <= 1 ? 3 : 2, t ? `時間到，戳破了 ${k} 顆` : `14 顆都戳破了，錯 ${bad} 次，還剩 ${Math.ceil((end - Date.now()) / 1000)} 秒`, G.miss);
-  const todo = new Set(Q), ask = () => { q = G.mix(show.filter(w => todo.has(w)))[0]; const A = el.querySelector('.mnask'); A.textContent = rev ? q : mnZh(q); A.lang = rev ? 'en' : 'zh-Hant'; top(); };
+  const todo = new Set(Q), ask = () => { q = G.mix(show.filter(w => todo.has(w)))[0]; const A = el.querySelector('.mnask'); if (ear) { A.innerHTML = '<button type="button" class="ghostbtn">🔊 再聽一次</button>'; A.firstChild.onclick = () => TTS.say(q); TTS.say(q); } else { A.textContent = rev ? q : mnZh(q); A.lang = rev ? 'en' : 'zh-Hant'; } top(); };
   const draw = () => { box.innerHTML = show.map(w => `<button type="button" lang="${rev ? 'zh-Hant' : 'en'}">${esc(face(w))}</button>`).join(''); [...box.children].forEach((b, i) => b.onclick = () => {
     if (G.over || b.classList.contains('pop')) return; const w = show[i];
     if (w !== q) { bad++; end -= 3000; if (!G.miss.includes(q)) G.miss.push(q); mnTone(0); b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 400); msg.innerHTML = `少 3 秒。<b lang="en">${esc(w)}</b> 是「${esc(mnZh(w))}」`; top(); return; }
@@ -6217,7 +6239,7 @@ function mnPop(G, el){
     mnLater(G, () => { b.classList.remove('pop'); b.textContent = face(show[i]); }, 220);
   }); };
   draw(); ask();
-  G.timers.push(setInterval(() => { if (G.over) return; const l = (end - Date.now()) / 60000; bar.style.width = Math.max(0, l) * 100 + '%'; bar.classList.toggle('low', l < .25); if (l <= 0) over(1); }, 100));
+  G.timers.push(setInterval(() => { if (G.over) return; const l = (end - Date.now()) / LEN; bar.style.width = Math.max(0, l) * 100 + '%'; bar.classList.toggle('low', l < .25); if (l <= 0) over(1); }, 100));
 }
 function mnCode(G, el){
   const zh0 = G.v > 0, long = G.v === 2, MAX = G.v === 1 ? 4 : 6, A = [[3, 5], [2, 3], [3, 5]][G.v], w = G.mix(mnPool(10, x => (long ? /^[a-z]{7,9}$/ : /^[a-z]{4,6}$/).test(x)))[0], n = w.length, rows = [], key = {}; let cur = long ? w[0] : '';
@@ -7843,7 +7865,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = 'c126e86a'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = 'a2ef9865'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
