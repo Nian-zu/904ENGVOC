@@ -540,7 +540,7 @@
 # 2
 > It's raining, and I didn't bring an umbrella. || 在下雨，我沒帶傘。
 = You can share mine.
-- I like rainy days.
+- It rained last night, too.
 - It's on the third floor.
 ! share mine 是「跟我一起撐」，mine ＝ my umbrella。
 # 2

@@ -720,7 +720,7 @@ body:not(.tabs) #setup>.tp[data-tab="free"]{display:none}#loginBox{gap:14px}#lgT
   body.tabs main{padding-bottom:86px}
   body.tabs header.top h1{font-size:1.1rem;letter-spacing:0;white-space:nowrap}body.tabs header.top h1 span{display:none}body.tabs header.top{padding:9px 16px}body.tabs header.top .wrap{flex-wrap:nowrap;align-items:center}body.tabs header.top .today{font-size:.82rem;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
 }
-.agcard{border-color:var(--board)}.aggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:8px;margin-top:4px}
+.agcard{border-color:var(--board)}.agmore{display:block;width:100%;margin-top:8px;padding:9px;border:0;border-radius:10px;background:transparent;color:inherit;opacity:.75;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.aggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:8px;margin-top:4px}
 .aggrid button{font:inherit;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;padding:8px 10px;min-height:62px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 9px;align-items:center;line-height:1.35}.aggrid i{font-style:normal;font-size:1.6rem;line-height:1;width:40px;display:grid;place-items:center}.aggrid i svg{display:block;margin:-6px}.aggrid b{display:block;font-size:.98rem}.aggrid small{color:var(--muted);display:block;font-size:.8rem}
 @media (max-width:640px){.aggrid{grid-template-columns:1fr 1fr}.aggrid button{padding:7px 8px;gap:0 7px}.aggrid i{font-size:1.35rem;width:34px}.aggrid b{font-size:.92rem}.aggrid small{font-size:.76rem}}
 .aggrid .hot{border:2px solid #d8402f}.aggrid .done{opacity:.72;border-style:dashed}.aggrid .done b::after{content:' ✓';color:var(--ok)}
@@ -5634,9 +5634,21 @@ function drawAgenda(){
   { const [k, d] = rdDay(); if (k >= 0) add('📖', '今天的短文', d ? '讀過了' : DATA.rd[k][1], () => openMock(k), d); }
   if (D && D.length) add(window.AV && AV.boss && AV.boss(D[0].id, 42) || '👹', '懸賞 BOSS', D.map(b => b.name).join('、'), () => goCard('bsCard'));
   if (W) add(AV.towerPic ? AV.towerPic(Math.min(W.mine, W.b.top), W.b.top, 21) : '🗼', '試煉之塔', W.mine ? `這星期第 ${W.mine} 層` : '這星期還沒爬', () => goCard('twCard'));
-  A.sort((a, b) => a.done - b.done || b.hot - a.hot); const k = A.filter(x => x.done).length;
-  el.innerHTML = `<h3>✨ 今天可以做的事 <small>${k ? `做了 ${k} 件・` : ''}想到就做，不用全部做</small></h3><div class="aggrid">${A.map((x, i) => `<button type="button" data-ag="${i}" class="${x.done ? 'done' : ''}${x.hot ? ' hot' : ''}"><i>${ico(x.i, 36)}</i><span><b>${esc(x.t)}</b><small>${esc(x.d)}</small></span></button>`).join('')}</div>`;
-  el.querySelectorAll('[data-ag]').forEach(b => b.onclick = () => A[+b.dataset.ag].go()); el.classList.remove('hidden');
+  A.sort((a, b) => a.done - b.done || b.hot - a.hot); const k = A.filter(x => x.done).length, V = AGO ? A.map((x, i) => i) : agPick(A, innerWidth >= 1000 ? 9 : 6), rest = A.length - V.length;
+  el.innerHTML = `<h3>✨ 今天可以做的事 <small>${k ? `做了 ${k} 件・` : ''}想到就做，不用全部做</small></h3><div class="aggrid">${V.map(i => [A[i], i]).map(([x, i]) => `<button type="button" data-ag="${i}" class="${x.done ? 'done' : ''}${x.hot ? ' hot' : ''}"><i>${ico(x.i, 36)}</i><span><b>${esc(x.t)}</b><small>${esc(x.d)}</small></span></button>`).join('')}</div>${rest > 0 || AGO ? `<button type="button" class="agmore" aria-expanded="${AGO}">${AGO ? '收起來' : `還有 ${rest} 件可以做`}</button>` : ''}`;
+  el.querySelectorAll('[data-ag]').forEach(b => b.onclick = () => { const x = A[+b.dataset.ag]; agUse(x); x.go(); }); const m = el.querySelector('.agmore'); if (m) m.onclick = () => { AGO = !AGO; drawAgenda(); }; el.classList.remove('hidden');
+}
+// 玩法一多，十幾格一起出現反而不知道要按哪個（2027-01-02）。先放幾個：有時間限制的 → 至少兩個跟複習有關的 → 他平常會按的 → 每天輪流的。
+// 按過幾次只記在那台裝置（ag|座號，最近兩週），沒有紀錄的時候就是每天輪流。
+let AGO = false;
+const AGL = /段考|文法小教室|卡住的字|回憶盒|今天的短文/, agKey = x => x.t.replace(/[\d ]/g, '').replace(/倒數天|加油|地圖$/, ''), agGet = () => { try { return JSON.parse(localStorage.getItem('ag|' + $('seat').value)) || {}; } catch (e) { return {}; } };
+function agUse(x){ const g = agGet(), k = agKey(x), d = Math.round(Date.parse(twToday()) / 864e5); g[k] = (g[k] || []).filter(y => y > d - 14 && y !== d).concat(d); try { localStorage.setItem('ag|' + $('seat').value, JSON.stringify(g)); } catch (e) {} }
+function agPick(A, n){
+  const d = Math.round(Date.parse(twToday()) / 864e5), g = agGet(), T = A.map((x, i) => i).filter(i => !A[i].done), used = i => (g[agKey(A[i])] || []).filter(y => y > d - 14).length, turn = i => { let h = d * 7919; for (const c of agKey(A[i])) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % 997; };
+  if (A.length <= n + 1) return A.map((x, i) => i);
+  const by = (a, b) => used(b) - used(a) || turn(a) - turn(b), P = T.filter(i => A[i].hot).slice(0, n - 1), put = (L, m) => L.sort(by).some(i => { if (P.length >= n || m <= 0) return true; if (!P.includes(i)) { P.push(i); m--; } return false; });
+  put(T.filter(i => AGL.test(A[i].t)), 2 - P.filter(i => AGL.test(A[i].t)).length); put(T.slice(), n - 1 - P.length); const left = T.filter(i => !P.includes(i)); if (left.length && P.length < n) P.push(left.sort((a, b) => used(a) - used(b) || turn(a) - turn(b))[0]);
+  if (P.length < n) A.forEach((x, i) => { if (x.done && P.length < n) P.push(i); }); return P.sort((a, b) => a - b);
 }
 
 // ===================== 守夜和夜賊（規則和人數由伺服器給，見 Code.gs「守夜和夜賊」）=====================
@@ -7867,7 +7879,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '37a208fd'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = '7e0437e1'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
