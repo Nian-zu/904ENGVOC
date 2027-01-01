@@ -8,7 +8,7 @@
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const ctx = vm.createContext({console});
 vm.runInContext(fs.readFileSync(path.join(__dirname, '../apps-script/Code.gs'), 'utf8'), ctx);
-const {BOSSES, bossNew, bossStep, bossStar, bossMods, bossMod, MODS} = vm.runInContext('({BOSSES, bossNew, bossStep, bossStar, bossMods, bossMod, MODS})', ctx);
+const {BOSSES, bossNew, bossStep, bossStar, bossMods, bossMod, bossPrep, MODS} = vm.runInContext("({BOSSES, bossNew, bossStep, bossStar, bossMods, bossMod, bossPrep, MODS})", ctx);
 const P = {
   A: {e: .74, c: .82, s: .76, word: .80, prep: .68, verb: .76, g: .65, z: .66, m1: .60, m2: .78, te: 4.6, ts: 8},
   B: {e: .84, c: .90, s: .86, word: .87, prep: .78, verb: .84, g: .72, z: .78, m1: .70, m2: .86, te: 3.8, ts: 7},
@@ -72,6 +72,9 @@ if (process.argv[2] === 'mods') {
   process.exit();
 }
 const N = 20000, args = process.argv.slice(2), only = args.filter(a => !a.includes('=')), set = args.filter(a => a.includes('=')).map(a => a.split('='));
+if (process.argv.includes('prep')) {   // node tools/boss_sim.js prep：備戰（打輸之後把錯的弄懂）讓勝率差多少
+  for (const B0 of BOSSES) { const L = ['']; for (const k in P) { const w = B => { let n = 0; for (let i = 0; i < 1500; i++) n += fight(JSON.parse(JSON.stringify(B)), P[k], F[k]).S.over === 'win'; return Math.round(n / 15); }; L.push(`${k} ${String(w(B0)).padStart(3)}→${String(w(bossPrep(B0))).padStart(3)}`); } console.log((B0.name + '　　　').slice(0, 6) + L.join('｜')); } process.exit();
+}
 for (const B0 of BOSSES) {
   if (only.length && !only.includes(B0.id)) continue;
   const B = JSON.parse(JSON.stringify(B0)); set.forEach(([k, v]) => { B[k] = JSON.parse(v); });

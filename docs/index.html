@@ -465,7 +465,7 @@ tr.gap td{text-align:center;color:var(--muted);padding:0}
 .bsone h3{margin:0 0 4px;font-size:1.35rem}.bsone .say{margin-top:8px}
 .bsone .bsdiff{margin:0 6px 0 0}
 .mdrow{display:inline-flex;gap:3px;justify-content:center}.mdp{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-style:normal;font-size:.68rem;line-height:1;background:#cfd6d2;filter:grayscale(1);opacity:.5}.mdp.on{filter:none;opacity:1;background:radial-gradient(circle at 34% 28%,#fff3c0,#f5c542 48%,#b9791a);box-shadow:0 0 0 1px #8a5a10,0 1px 2px rgba(0,0,0,.35)}.mdrow.big .mdp{width:44px;height:44px;font-size:1.4rem}.mdpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:7px;margin-top:7px}.mdpick button{font:inherit;display:flex;gap:8px;align-items:center;text-align:left;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:7px 9px;min-height:54px;cursor:pointer}.mdpick button[aria-pressed="true"]{border-color:#c8501f;background:#fdeee4;color:#5a2208}.mdpick .mdp{flex:none;width:30px;height:30px;font-size:1rem}.mdpick span b{display:block;line-height:1.2}.mdpick small{display:block;line-height:1.3;opacity:.85}.mdon{flex:1 1 100%;font-size:.82rem;font-weight:700;color:#ffd75e}
-.bshow{margin-top:12px}.bshow p{margin:3px 0 0;line-height:1.65}
+.ppon{display:flex;align-items:center;gap:10px;background:#fff3cf;color:#3a2805;border:2px solid #d8901a;border-radius:14px;padding:9px 14px;margin:0 0 12px;font-size:1.02rem}.ppon b{display:block}.ppoff{font-weight:700}.lnr+.ppon{margin:12px 0}.bshow{margin-top:12px}.bshow p{margin:3px 0 0;line-height:1.65}
 .drops{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-top:8px}.drops>span{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:6px 10px;background:#fff}.drops>span.got{border-color:#f2c94c;background:#fff8e1}.drops svg{width:44px;height:44px;border-radius:50%;flex:none}.drops small{display:block;color:var(--muted);font-size:.82rem}
 .bsrec{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin-top:12px}.bsrec .hint{flex:1 1 100%}
 .bsgo{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:12px}.bsgo #bsMsg{flex:1 1 100%}.bsgo #bsMsg:empty{display:none}
@@ -2445,7 +2445,7 @@ function lnResult(s){
   let k = 0, ok = 0; const draw = () => {
     if (session !== s) return; const w = W[k];
     r.innerHTML = `<div class="lnr"><span class="lnb big">💡</span><div><b>剛剛卡住的 ${W.length} 題，花一分鐘弄懂</b><div class="lndots">${W.map((_, i) => `<i class="${i < k ? 'd' : i === k ? 'c' : ''}"></i>`).join('')}</div></div></div><div class="lnbox feedback bad ln">${lnVs(w.st, w.pick, 1)}${lnWhy(w.st)}</div><button type="button" class="primary" id="lnTry">看懂了，再試一次</button>`;
-    $('lnTry').onclick = () => { $('lnTry').remove(); const h = r.querySelector('.lnbox'); h.className = 'lnbox'; lnCard(h, w.st, w.pick, y => { if (y) ok++; k++; const b = document.createElement('button'); b.type = 'button'; b.className = 'primary'; b.textContent = k < W.length ? `下一個（${k + 1} / ${W.length}）` : '完成'; b.onclick = () => { if (k < W.length) draw(); else { r.innerHTML = `<div class="lnr"><span class="lnb big">💡</span><div><b>弄懂了 ${ok} 題！</b><small>下次再碰到就不怕了。</small></div></div>`; if (ok) confetti(); } }; r.append(b); b.focus({preventScroll: true}); b.scrollIntoView({block: 'nearest'}); }); };
+    $('lnTry').onclick = () => { $('lnTry').remove(); const h = r.querySelector('.lnbox'); h.className = 'lnbox'; lnCard(h, w.st, w.pick, y => { if (y) ok++; k++; const b = document.createElement('button'); b.type = 'button'; b.className = 'primary'; b.textContent = k < W.length ? `下一個（${k + 1} / ${W.length}）` : '完成'; b.onclick = () => { if (k < W.length) draw(); else { r.innerHTML = `<div class="lnr"><span class="lnb big">💡</span><div><b>弄懂了 ${ok} 題！</b><small>下次再碰到就不怕了。</small></div></div>`; if (ok) confetti(); if (ppOk(s) && ok < W.length / 2) { r.insertAdjacentHTML('beforeend', '<div class="ppon">🎒<span><b>還差一點</b>要有一半以上真的會了，才算備戰完成。</span></div><button type="button" class="primary" id="ppRe">再練一次</button>'); $('ppRe').onclick = () => { k = 0; ok = 0; draw(); }; } else if (ppOk(s)) { ppSet(s.bs.b.id, 1); r.insertAdjacentHTML('beforeend', `<div class="ppon">🎒<span><b>備戰完成！</b>下一場打${esc(s.bs.b.name)}，${ppTxt(s.bs.b)}。今天有效。</span></div><button type="button" class="primary" id="ppGo">⚔️ 帶著備戰再打一次</button>`); $('ppGo').onclick = () => { $('result').classList.add('hidden'); $('setup').classList.remove('hidden'); openBoss(s.bs.b.id); }; } } }; r.append(b); b.focus({preventScroll: true}); b.scrollIntoView({block: 'nearest'}); }); };
   }; draw();
 }
 // ===== 字卡（12/30）：先看過再考 =====
@@ -4409,6 +4409,14 @@ function bossMod(B, M) {
   if (on('bare')) b.bare = 1;
   return b;
 }
+// ---------- 備戰（2027/1/2） ----------
+// 打輸之後，把這一場答錯的都弄懂（成績頁那張「弄懂」），下一場同一隻會輕鬆一點。有心的多一顆心，沒有心的放寬別的數字。打一場就用掉，不能跟挑戰條件一起用。
+function bossPrep(B) {
+  const r = B.rule, b = Object.assign({}, B, { prep: 1 });
+  if (r === 'swarm') b.cap += 4; else if (r === 'race') b.goal += 3; else if (r === 'clock') b.clock += 10; else if (r === 'doom') b.goal += 5; else if (r === 'page') b.hp -= 2; else if (r === 'trial') b.pass += 2; else b.life = (B.life || 0) + 1;
+  return b;
+}
+const PREP_T = { swarm: '牠要多長 4 朵才算輸', race: '影子要多走 3 步', clock: '一開始多 10 秒', doom: '隕石遠了 5 格', page: '牠少 2 滴血', trial: '時光倒流多 2 次' };
 // ---------- 三人團 ----------
 // 一次出戰走 bossStep 的 raid，傷害＝B.hp－S.hp。整隻還剩多少血每次都從頭算：log＝[{s 座號, j 位置, d 傷害, day 日期}]，照先後順序。
 function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日
@@ -4586,6 +4594,18 @@ function weekendNotice(){   // 改版通知每個人只跳一次；伺服器還�
 // ---------- 圖鑑
 // 挑戰條件：選了哪些記在 MD。伺服器有給 md（拿過哪幾枚獎章）才會出現
 const MD = {}, mdOf = k => MODS.find(m => m[0] === k), mdPic = (k, on) => `<i class="mdp ${k}${on ? ' on' : ''}" title="${mdOf(k)[1]}${on ? '' : '（還沒拿到）'}">${mdOf(k)[2]}</i>`;
+// 備戰：哪幾隻準備好了（記在這台裝置，當天有效）。伺服器要認得 prep 才用，不然兩邊算出來的輸贏會不一樣
+const ppKey = () => 'prep|' + $('seat').value, ppAll = () => { try { const o = JSON.parse(localStorage.getItem(ppKey()) || '{}'); return o.d === twToday() ? o : {d: twToday(), b: []}; } catch (e) { return {d: twToday(), b: []}; } };
+const ppHas = id => !!(BOSS && BOSS.prep && ppAll().b.includes(id)), ppTxt = b => PREP_T[b.rule] || '多一顆心', ppOk = s => !!(s && s.bs && s.bs.v2 && !s.bs.tm && !s.bs.bt && !s.bs.tw && BOSS && BOSS.prep && s.bs.S.over === 'lose');
+function ppSet(id, on){ const o = ppAll(); o.b = o.b.filter(x => x !== id); if (on) o.b.push(id); try { localStorage.setItem(ppKey(), JSON.stringify(o)); } catch (e) {} }
+// 打輸的時候給一句打法。紀錄裡輸的場次比贏的多，很多是不知道規則怎麼用，不是單字不會
+const BTIP = {slime: '連對越多打越痛。沒把握的題把四個選項看完再按，斷掉連對最虧。', mimic: '只有兩顆心。開到第 3 級可以先帶走，明天再拚第 5 級。', tumbler: '第一次答錯不扣心。看清楚正確答案，牠彈回來的時候就會了。', memghost: '每個字要對兩次。開打前先到「我的單字本」看一遍，會差很多。', puffcap: '每連對 4 題，那一下可以清掉兩朵。', golem: '沒有時間限制！先找句子裡的時間（yesterday、now、every day），再決定動詞。', echobat: '先看四個選項，再按喇叭聽。聽不清楚可以再按一次。', bookworm: '先把整段讀完再選。一頁五格全對，會多打 3 滴。', mindfox: '很確定才選 3，用猜的選 1：選 3 答錯會一次少三顆心。', shadow: '答錯影子會衝三步，比答慢了還虧。會的快，不會的慢慢來。', puffer: '先想好答案，等引信剩 2 秒再按，一下 4 滴。', wizard: '選項打開之後只有 5 秒。先在心裡想好英文，再打開。', hydra: '頭越少，時間越多。先砍最拿手的那一顆。', rhino: '牠每三題衝一次：先攻擊，衝過來之前一定要舉盾。', spider: '先在心裡把字唸一次、拼一次，再開始點。', icedragon: '答錯扣 8 秒，答對只加 4 秒。不會的不要亂猜。', chaos: '第一段沒有時間限制，慢慢來，把心留到後面。', siren: '先聽兩次再拼。真的聽不出來可以看中文，只少 1 滴。', blade: '連對越多時間越短，但是一下打越多滴。穩穩答對比搶快重要。', twins: '輪流打兩個、連續答對，一下 2 滴。兩個都快倒了再一起收掉。', sphinx: '每道門要連對 3 題。技能留給沒把握的那幾道門。', meteor: '連對 5 題起，一下 5 滴。斷掉連對比答慢還虧。', chronos: '只有一顆心。不會的題不要猜，用時光倒流跳過。', snip: '沒把握就先停手：剪 1 個也打得到 1 滴，剪到正確答案才會扣心。', blink: '燈亮的時候先看空格前後的字，再看整句。', muddle: '先找「誰」和「做什麼」，地點和時間放後面。', mirra: '先自己想答案，再看鏡子裡的是不是一樣。', smudge: '答對一題擦掉一格墨漬。先挑沒被蓋住的選項看。', blank: '四種規則輪流來。換一段的時候，先看血條下面那一行說明。'};
+const BKN = {e: '英翻中', c: '中翻英', s: '寂天例句', g: '文法', word: '單字句子', verb: '動詞變化', prep: '介系詞', phrase: '片語', sense: '一字多義', cap: '會考文法'};
+function bossWhy(s){   // 這場卡在哪裡：選錯幾題、時間到幾題、哪一種題型最常錯
+  const G = s.bs, by = {}; let out = 0, bad = 0; G.log.forEach((a, i) => { const st = s.items[i], q = typeof st === 'number' ? DATA.bank[st] : null; if (q ? q.c === a[1] : clozeOf(st).blanks[st.b].c === a[1]) return; if (a[1] < 0 && !(a[3] === 1 && G.b.rule === 'trial')) out++; else bad++; const k = q ? q.k === 'jt' ? q.j : q.k : 'z'; by[k] = (by[k] || 0) + 1; });
+  const top = Object.keys(by).sort((a, b) => by[b] - by[a])[0], many = Object.keys(by).length > 1 && by[top] >= 2 && BKN[top];
+  return `${out ? `${bad} 題選錯、<b>${out} 題時間到</b>` : `${bad} 題選錯`}${many ? `，最多的是<b>${BKN[top]}</b>（${by[top]} 題）` : ''}。${BTIP[G.b.id] ? `<br>🎯 ${BTIP[G.b.id]}` : ''}`;
+}
 function mdPanel(b){
   const L = bossMods(b); if (!b.md || !L.length) return '';
   if (!b.beat) return `<div class="bshow"><b>挑戰獎章</b><p class="hint">先打倒牠一次，就可以自己加條件再打，一共有 ${L.length} 枚獎章可以拿。</p><span class="mdrow">${L.map(k => mdPic(k, 0)).join('')}</span></div>`;
@@ -4627,7 +4647,7 @@ function drawBoss(){
   $('bsList').querySelectorAll('[data-bs]').forEach(b => b.onclick = () => { bossAt = b.dataset.bs; drawBoss(); $('bsList').parentNode.scrollTop = 0; });
 }
 function drawBossOne(b0){
-  const M = b0.md && b0.beat ? (MD[b0.id] || []).filter(k => bossMods(b0).includes(k)) : [], b = bossMod(b0, M);   // 加了條件，下面的說明和數字跟著變
+  const M = b0.md && b0.beat ? (MD[b0.id] || []).filter(k => bossMods(b0).includes(k)) : [], pre = !M.length && ppHas(b0.id), b = M.length ? bossMod(b0, M) : pre ? bossPrep(b0) : b0;   // 加了條件（或備戰），下面的說明和數字跟著變
   const j = BOSS, v2 = j.v === 2, X = BSX[b.id] || {}, hot = v2 && hotOf(b), m = hot ? 2 : 1;
   const drops = b.items.map(x => { const [c, id] = x.key.split(':'); return `<span class="${x.got ? 'got' : ''}">${AV.items ? AV.thumb(AV.norm(ME.a), c, id, 44) : ''}<span>${esc(itemOf(x.key).name)}<small>${x.got ? '✓ 已經有了' : '還沒拿到'}</small></span></span>`; }).join('');
   const all = b.items.every(x => x.got), pity = !all && b.pity > 0 && b.pity < (j.pityN || 4) ? `再贏 ${b.pity} 次保證掉寶` : '';
@@ -4638,7 +4658,7 @@ function drawBossOne(b0){
   else if ((b.rule === 'ear' || b.rule === 'dictate') && !TTS.ok) why = '這台裝置不能朗讀，換手機或電腦的 Chrome／Safari 再來打牠';
   const no = v2 && !why ? b.spent ? '今天這隻的獎勵拿過了，這場不會再有代幣和掉寶，但是會記星星。' : !j.left ? '今天的獎勵都拿完了，這場不會有代幣和掉寶，但是會記星星。' : '' : '';
   $('bsHead').innerHTML = '<button type="button" class="ghostbtn" id="bsBack">← 全部 BOSS</button>';
-  $('bsList').innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 150, {label: b.name})}<div><h3>${esc(b.name)}</h3><span class="bsdiff" style="background:${DIFFC[b.diff] || '#888'}">${esc(b.diff)}</span>${hot ? '<span class="bsdiff" style="background:#c98a12">今日懸賞 ×2</span>' : ''}<p class="say">${sayHTML(X.hi)}</p></div></div>` +
+  $('bsList').innerHTML = (pre ? `<div class="ppon">🎒<span><b>備戰完成！</b>上次錯的字都弄懂了，這一場${ppTxt(b0)}。</span></div>` : '') + `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 150, {label: b.name})}<div><h3>${esc(b.name)}</h3><span class="bsdiff" style="background:${DIFFC[b.diff] || '#888'}">${esc(b.diff)}</span>${hot ? '<span class="bsdiff" style="background:#c98a12">今日懸賞 ×2</span>' : ''}<p class="say">${sayHTML(X.hi)}</p></div></div>` +
     `<div class="bshow"><b>怎麼打</b><p>${bossHow(b)}</p><p class="hint">${bossSize(b)}<br>題目：${bossSrc(b)}${b.dark ? '<br>選項先蓋住，想好再打開，打開後 5 秒內選' : ''}${b.bare ? '<br>不能用技能' : ''}</p></div>` + mdPanel(b0) +
     `<div class="bshow"><b>打贏可以拿到</b><p>${prize}${pity ? '・' + pity : ''}${all ? '・寶物都拿到了，改成多給一半代幣' : ''}</p><div class="drops">${drops}</div></div>` +
     (v2 ? `<div class="bsrec">${starsOf(b.best)}<span>你打倒過 ${b.beat} 次・全校 ${b.kills} 次</span><span class="hint">${b.rule === 'greed' ? '★ 開到第 3 級、★★ 第 4 級、★★★ 第 5 級' : b.rule === 'ear' ? '★★★ 全部用聽的、一題都沒錯；★★ 失誤 2 次以內' : b.rule === 'dictate' ? '★★★ 沒看中文、一個字都沒拼錯；★★ 失誤 2 次以內' : b.rule === 'trial' ? '★★★ 沒有用時光倒流；★★ 用 2 次以內' : '★★★ 一題都沒錯；★★ 錯 2 題以內'}</span></div>` : '') +
@@ -5057,7 +5077,7 @@ async function finishBoss(s){
   const draw = body => { box.innerHTML = `<div class="bsone" style="${bossVar(b.id)}">${AV.boss(b.id, 132, {m: win || took ? 2 : 0, lv: took, cut: S.heads.map(x => x <= 0), ph: S.k}) || ''}<div><h3>${win ? `打倒了${esc(b.name)}！` : took ? `從寶箱裡帶走第 ${took} 級` : S.over ? `輸給了${esc(b.name)}` : '撤退了'}</h3><p class="say">${sayHTML(win || took ? X.bye : X.ha)}</p></div></div><div class="bsres" role="status">${body}</div>`; box.classList.remove('hidden'); };
   const send = async () => {
     draw('<span class="hint">結算中…</span>');
-    const j = await postJ(G.v2 ? {type: 'boss', v: 2, g: v3Gen, boss: b.id, mod: b.mod, log: G.log, secs, take: G.take || 0} : {type: 'boss', boss: b.id, answers: G.log.map(x => [x[0], x[1]]), secs});
+    const j = await postJ(G.v2 ? {type: 'boss', v: 2, g: v3Gen, boss: b.id, mod: b.mod, prep: b.prep || 0, log: G.log, secs, take: G.take || 0} : {type: 'boss', boss: b.id, answers: G.log.map(x => [x[0], x[1]]), secs});
     if (session !== s && !$('result').contains(box)) return;
     if (!j.ok) { draw(`<span>⚠️ 這場的結果沒有記到：${esc(j.error || '網路不穩')}</span><button type="button" class="ghostbtn" id="rbAgain">再送一次</button>`); $('rbAgain').onclick = send; return; }
     const L = [];
@@ -5068,6 +5088,8 @@ async function finishBoss(s){
     if (j.win && j.coin && !j.drop && !j.bonus) L.push('這次沒有掉寶，再接再厲！');
     if (!j.win && !took) L.push(b.rule === 'greed' ? (S.over ? '寶箱裡的東西全部吐回去了。' : '空手離開。') + (G.paid ? '今天開寶箱的獎勵機會用掉了，明天再來！' : '') : `牠還剩 ${j.hp} 滴血。${G.v2 ? '輸了不會少什麼，馬上可以再打一次。' : ''}`);
     (j.open || []).forEach(z => L.push(`🔓 <b>${esc(z)}</b>開放了，有新的 BOSS 可以打！`));
+    if (!j.win && !took && G.v2 && S.over) L.push(bossWhy(s));
+    if (ppOk(s) && s.wrong.length) L.push(`<span class="ppoff">🎒 把下面卡住的 ${s.wrong.length} 題弄懂，下一場${ppTxt(b)}。</span>`);
     if (!G.v2 && j.next) L.push('解鎖下一隻：' + esc(j.next));
     if (G.got && G.got.length) L.push('這次想起來的字：<b lang="en">' + G.got.map(esc).join('、') + '</b>');
     if (G.v2) L.push(`<span class="hint">今天還能拿 ${j.left} 份獎勵</span>`); else L.push(`<span class="hint">今天還能挑戰 ${j.left} 次</span>`);
@@ -5079,6 +5101,7 @@ async function finishBoss(s){
       if (j.first) BOSS.won++; BOSS.left = j.left; (BOSS.zones || []).forEach((z, i) => { if (z.need <= BOSS.won) BOSS.bosses.forEach(x => { if (x.zone === i + 1) x.unlocked = true; }); });
     }
     if (b.rule === 'mine') MINE = null;
+    if (b.prep) ppSet(b.id, 0);
     loadProfile(true);
     if (j.drop || j.first) setTimeout(() => loadNews(false), 1500);
   };
@@ -7702,7 +7725,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '90e82bfb'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = '80248af2'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;

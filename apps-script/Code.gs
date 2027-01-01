@@ -2663,7 +2663,7 @@ const BOSSES = [
   { id: 'meteor', name: '隕星巨龍', icon: '☄️', zone: 5, gen: 3, diff: '神話', rule: 'doom', hp: 115, goal: 30, lag: 2, peak: 5, sec: 12, src: 'day', u: [1, 30], dk: [['c', 's', 'word', 'verb']], fresh: 1, sk: 1, coin: 90, drop: 20, items: ['pet:meteor', 'scene:starfall'] },
   { id: 'chronos', name: '時空之王', icon: '⏳', zone: 5, gen: 3, diff: '神話', rule: 'trial', hp: 30, life: 1, pass: 3, sec: 20, src: 'day', u: [1, 30], dk: [['c', 's', 'g', 'word', 'phrase', 'prep', 'verb', 'sense', 'cap']], fresh: 1, sk: 1, coin: 100, drop: 20, items: ['pet:chronos', 'hold:hourglass'] },
   // 2026-12-30 故事「消失的字」裡的六隻（第 6 區）。ch：在第幾章遇到。難度放在中間：劇情要走得下去，所以中段的學生六成以上打得贏。難度用 node tools/boss_sim.js 看
-  { id: 'snip', name: '剪刀蟹', icon: '🦀', zone: 6, gen: 4, ch: 1, diff: '簡單', rule: 'snip', hp: 20, life: 3, sec: 30, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 15, drop: 12, items: ['pet:snip'] },
+  { id: 'snip', name: '剪刀蟹', icon: '🦀', zone: 6, gen: 4, ch: 1, diff: '簡單', rule: 'snip', hp: 18, life: 5, sec: 30, src: 'jt', u: [1, 30], j: ['e', 'c'], coin: 15, drop: 12, items: ['pet:snip'] },
   { id: 'blink', name: '眨眼貓頭鷹', icon: '🦉', zone: 6, gen: 4, ch: 2, diff: '普通', rule: 'flash', hp: 18, life: 4, read: 0.7, sec: 15, src: 'jt', u: [1, 30], j: ['s'], coin: 18, drop: 12, items: ['pet:blink'] },
   { id: 'muddle', name: '亂序指揮家', icon: '🎼', zone: 6, gen: 4, ch: 3, diff: '普通', rule: 'order', hp: 18, life: 4, slips: 3, sec: 60, src: 'jt', u: [1, 30], j: ['s'], coin: 20, drop: 12, items: ['pet:muddle'] },
   { id: 'mirra', name: '鏡子魔女', icon: '🪞', zone: 6, gen: 4, ch: 4, diff: '普通', rule: 'mirror', hp: 20, life: 4, sec: 25, src: 'jt', u: [1, 30], j: ['e', 's'], coin: 22, drop: 12, items: ['pet:mirra'] },
@@ -2821,6 +2821,14 @@ function bossMod(B, M) {
   if (on('bare')) b.bare = 1;
   return b;
 }
+// ---------- 備戰（2027/1/2） ----------
+// 打輸之後，把這一場答錯的都弄懂（成績頁那張「弄懂」），下一場同一隻會輕鬆一點。有心的多一顆心，沒有心的放寬別的數字。打一場就用掉，不能跟挑戰條件一起用。
+function bossPrep(B) {
+  const r = B.rule, b = Object.assign({}, B, { prep: 1 });
+  if (r === 'swarm') b.cap += 4; else if (r === 'race') b.goal += 3; else if (r === 'clock') b.clock += 10; else if (r === 'doom') b.goal += 5; else if (r === 'page') b.hp -= 2; else if (r === 'trial') b.pass += 2; else b.life = (B.life || 0) + 1;
+  return b;
+}
+const PREP_T = { swarm: '牠要多長 4 朵才算輸', race: '影子要多走 3 步', clock: '一開始多 10 秒', doom: '隕石遠了 5 格', page: '牠少 2 滴血', trial: '時光倒流多 2 次' };
 // ---------- 三人團 ----------
 // 一次出戰走 bossStep 的 raid，傷害＝B.hp－S.hp。整隻還剩多少血每次都從頭算：log＝[{s 座號, j 位置, d 傷害, day 日期}]，照先後順序。
 function raidDays(a, b) {   // a 的隔天到 b，有幾個上課日
@@ -2932,7 +2940,7 @@ function bossInfo_(seat, b) {
   const rows = bossRows_(), S = bossState_(seat, rows), today = fmt_(new Date(), 'yyyy-MM-dd'), stars = bossStars_(today);
   const top = {};   // 每隻被打倒幾次（全校）
   rows.forEach(function (r) { if (r.win) top[r.boss] = (top[r.boss] || 0) + 1; });
-  return { ok: true, v: 2, day: today, star: stars, perDay: BOSS_PER_DAY, left: S.left, pityN: BOSS_PITY, zones: BOSS_ZONES.slice(0, b.g >= 4 ? 6 : b.g >= 3 ? 5 : 4), won: S.won,
+  return { ok: true, v: 2, prep: 1, day: today, star: stars, perDay: BOSS_PER_DAY, left: S.left, pityN: BOSS_PITY, zones: BOSS_ZONES.slice(0, b.g >= 4 ? 6 : b.g >= 3 ? 5 : 4), won: S.won,
     bosses: BOSSES.filter(function (x) { return !x.gen || b.g >= x.gen; }).map(function (x) {   // 還開著舊網頁的人看不到新的：舊網頁沒有牠的規則
       return Object.assign({}, x, { items: x.items.map(function (k) { return { key: k, got: S.drops.indexOf(k) >= 0 }; }),
         beat: S.beat[x.id] || 0, best: S.star[x.id] || 0, spent: !!S.spent[x.id], md: S.md[x.id] || [], mc: modCoin_(x), kills: top[x.id] || 0, unlocked: bossUnlocked_(seat, x, S, stars), pity: BOSS_PITY - (S.dry[x.id] || 0) });
@@ -2954,7 +2962,7 @@ function bossFight_(seat, b) {
   if (b.v !== 2) return BOSS_OLD;
   const B0 = bossOf_(String(b.boss || ''));
   if (!B0) return { ok: false, error: '找不到這隻 BOSS' };
-  const can = bossMods(B0), M = (Array.isArray(b.mod) ? b.mod : []).map(String).filter(function (k, i, L) { return can.indexOf(k) >= 0 && L.indexOf(k) === i; }), B = bossMod(B0, M);   // 加了條件：數字跟著變，下面照變過的重打一次
+  const can = bossMods(B0), M = (Array.isArray(b.mod) ? b.mod : []).map(String).filter(function (k, i, L) { return can.indexOf(k) >= 0 && L.indexOf(k) === i; }), B = M.length ? bossMod(B0, M) : b.prep ? bossPrep(B0) : B0;   // 加了條件或備戰：數字跟著變，下面照變過的重打一次
   if (B.gen && !(b.g >= B.gen)) return BOSS_OLD;
   const log = (Array.isArray(b.log) ? b.log : []).slice(0, 300), id = function (a) { return parseInt(a[0], 10); };
   if (!log.length) return { ok: false, error: '沒有作答資料' };
@@ -2993,7 +3001,7 @@ function bossFight_(seat, b) {
       else if (win && !left.length) { bonus = Math.round(coin / 2); coin += bonus; }   // 寶物都拿到了：多給一點代幣
     }
     const mn = function (L) { return L.map(function (k) { return MODS.filter(function (m) { return m[0] === k; })[0][1]; }).join('、'); };
-    const note = (took ? '帶走第 ' + took + ' 級' : win ? '' : B.rule === 'greed' ? '被咬' : '剩 ' + S.hp + ' 滴血') + (M.length ? '（條件：' + mn(M) + '）' : '');
+    const note = (took ? '帶走第 ' + took + ' 級' : win ? '' : B.rule === 'greed' ? '被咬' : '剩 ' + S.hp + ' 滴血') + (M.length ? '（條件：' + mn(M) + '）' : b.prep ? '（備戰）' : '');
     bossSheet_().appendRow([new Date(), seat, B.id, win ? 'win' : 'lose', S.right, S.wrong, secs, drop, coin, star || '', note]);
     const had = st.md[B.id] || [], md = win && st.beat[B.id] ? M.filter(function (k) { return had.indexOf(k) < 0; }) : [], mc = md.length * modCoin_(B);   // 挑戰獎章：打倒過一次以後才開始算
     if (md.length) bossSheet_().appendRow([new Date(), seat, 'mod:' + B.id, '獎章', '', '', '', '', mc, '', mn(md)]);
