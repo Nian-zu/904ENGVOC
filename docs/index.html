@@ -1502,7 +1502,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=c53d2084"></script>
+<script src="avatar.js?v=9b41df90"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -5262,7 +5262,8 @@ function tripStep(s){
 function tripOff(){ $('trip').classList.add('hidden'); $('trip').innerHTML = ''; $('quiz').classList.remove('trip-on'); }
 // ---------- 旅行相簿：走到終點就拿到那裡的明信片，路上遇到的夥伴也記下來。只是收藏，沒有代幣
 // 記在「看過了」（tp:場景、pl:夥伴），換裝置還在。那一格最多 80 個代號，要再加別的收藏先算一下夠不夠
-const CARDS = {meadow: ['The grass is soft and the sky is blue. Come and lie down!', '草地軟軟的，天空好藍。來躺一下吧！'], dusk: ['School is over, but I want to stay a little longer.', '放學了，可是我還想多待一下。'], sakura: ['I caught a petal before it hit the ground. Good luck!', '花瓣落地之前被我接住了，會有好運！'],
+const CARDS = {paddy: ['The egrets are standing still. Maybe they are learning English, too.', '白鷺鷥一動也不動，說不定牠們也在背單字。'], rainy: ['I have only one umbrella, but we can share it.', '我只有一把傘，但是我們可以一起撐。'], balloons: ['From up here, all my problems look small.', '從這上面看，我所有的煩惱都變小了。'], greenhouse: ['It is winter outside, but it is spring in here.', '外面是冬天，這裡面是春天。'], nightmarket: ['I came for one snack. I have eaten six.', '我本來只想吃一樣，結果吃了六樣。'], library: ['The books are whispering. Can you hear them?', '書在說悄悄話，你聽得到嗎？'], candy: ['Please do not eat the house. Someone lives in it.', '請不要吃房子，裡面有人住。'], station: ['I can see my school from here. It is closed today!', '我從這裡看得到學校。今天放假！'], 
+  meadow: ['The grass is soft and the sky is blue. Come and lie down!', '草地軟軟的，天空好藍。來躺一下吧！'], dusk: ['School is over, but I want to stay a little longer.', '放學了，可是我還想多待一下。'], sakura: ['I caught a petal before it hit the ground. Good luck!', '花瓣落地之前被我接住了，會有好運！'],
   snow: ['It is so cold that my words are frozen.', '冷到我說的話都結冰了。'], forest: ['Turn off your light. The fireflies will show you the way.', '把燈關掉，螢火蟲會帶路。'], sea: ['A fish looked at me and forgot my face.', '有一條魚看了我一眼，然後就忘記我了。'],
   volcano: ['Do not touch anything. Everything here is hot!', '什麼都不要碰，這裡每樣東西都很燙！'], castle: ['Someone is playing the piano, but nobody lives here.', '有人在彈鋼琴，可是這裡沒有人住。'], galaxy: ['I can see our school from here. It is very small.', '從這裡看得到我們學校，好小喔。'],
   shadow: ['My shadow waved at me. I did not wave first.', '我的影子向我揮手，但我沒有先揮。'], gate: ['The door is heavy. Push it with both hands.', '門很重，要用兩隻手推。'], skytower: ['Be careful! Do not drop your phone.', '小心！手機不要掉下去。'],
@@ -7825,7 +7826,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '0c1911f9'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = '57043fa4'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;

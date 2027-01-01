@@ -2988,6 +2988,14 @@
      "b": "story",
      "how": "走完故事第 8 章「海底劇場」"
     },
+    {"id": "paddy", "name": "稻田與白鷺鷥", "en": "Rice fields", "s": 300, "n": "2027-01-02"},
+    {"id": "rainy", "name": "下雨的巷口", "en": "A rainy corner", "s": 300, "n": "2027-01-02"},
+    {"id": "balloons", "name": "熱氣球的早晨", "en": "Hot-air balloons", "s": 400, "n": "2027-01-02"},
+    {"id": "greenhouse", "name": "玻璃溫室", "en": "A greenhouse", "s": 400, "n": "2027-01-02"},
+    {"id": "nightmarket", "name": "夜市", "en": "The night market", "s": 500, "n": "2027-01-02"},
+    {"id": "library", "name": "深夜圖書館", "en": "The midnight library", "s": 500, "n": "2027-01-02"},
+    {"id": "candy", "name": "糖果王國", "en": "Candy land", "s": 600, "n": "2027-01-02"},
+    {"id": "station", "name": "太空站的窗", "en": "A window in space", "s": 800, "n": "2027-01-02"},
     {"id": "seatrain", "name": "海邊的火車", "b": "tour", "how": "寒假環島走了 14 站"}
    ]
   },
