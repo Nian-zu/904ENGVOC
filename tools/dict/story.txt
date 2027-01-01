@@ -1,0 +1,167 @@
+# 字的故事：單字 | 一兩句話。只放查得到出處、確定的；不確定的傳說要寫明「多半是假的」。規則見 CLAUDE.md 第 51 節
+muscle | 拉丁文是「小老鼠」。古人覺得手臂用力的時候，皮膚底下像有一隻小老鼠在跑。
+sandwich | 用一位英國伯爵的名字取的：Sandwich 伯爵喜歡把肉夾在麵包裡吃，不用放下手邊的事。
+salary | 和 salt 是親戚，都來自拉丁文的「鹽」。古羅馬的鹽很珍貴。
+salty | salad（沙拉）、sauce（醬料）、sausage（香腸）的祖先都是「加了鹽的」。
+breakfast | 拆開是 break（打破）＋fast（禁食）：睡了一整晚沒吃東西，早餐就是「結束禁食」。
+holiday | 原本是 holy day（神聖的日子）。以前只有宗教節日才放假。
+disaster | dis-（壞的）＋aster（星星）。古人相信災難是因為星星的位置不好。
+ketchup | 很可能來自閩南語的一種魚露。最早的 ketchup 裡面沒有番茄！
+tea | 來自閩南語的「茶」（tê）。從海路傳出去的國家說 tea，從陸路傳出去的說 cha。
+typhoon | 中文的「大風」、阿拉伯文的「暴風」和希臘神話裡的風怪 Typhon 混在一起變成的字。
+robot | 1920 年一齣捷克舞台劇創造的字，意思是「被逼著做的苦工」。
+quarantine | 義大利文的「四十天」。以前船到了威尼斯，要在海上等四十天，確定沒有傳染病才能上岸。
+virus | 拉丁文的「毒液」。這個字比人類看見病毒早了將近兩千年。
+mosquito | 西班牙文的「小蒼蠅」。
+piano | 全名是 pianoforte，義大利文的「弱」＋「強」：它是可以彈小聲也可以彈大聲的琴。
+volleyball | volley 是「還沒落地就打回去」。這個運動剛發明的時候叫做 Mintonette。
+basketball | 1891 年發明的時候，籃框真的是兩個裝桃子的籃子，進球要爬梯子去拿。
+badminton | 用英國一棟大房子的名字取的：Badminton House。
+soccer | 從 Association Football 中間的 soc 來的。美國人說 soccer，英國人說 football。
+tennis | 來自法文的「接好！」。以前發球的人會先喊這一聲。
+bicycle | bi（兩個）＋cycle（輪子）。三輪車是 tricycle，tri 是三。
+century | cent 是「一百」，所以一世紀是一百年。一塊美金有一百 cents 也是同一個字。
+centimeter | centi 是「百分之一」：一公尺的百分之一就是一公分。
+kilogram | kilo 是「一千」：一千公克。kilometer（公里）就是一千公尺。
+million | 義大利文的「很大的一千」。一千個一千就是一百萬。
+calendar | 拉丁文的「帳本」。古羅馬人每個月的第一天要付利息，所以需要記日子。
+calculate | 拉丁文的「小石頭」。以前的人用小石頭算數。
+museum | 希臘文的「繆思女神的家」。繆思掌管藝術和知識，music（音樂）也是從她們的名字來的。
+music | 來自希臘神話的繆思（Muses），九位掌管藝術的女神。museum 也是。
+pandemic | pan（全部）＋demos（人們）：影響到所有人的疾病。
+ocean | 希臘人以為世界被一條大河圍起來，那條河的名字就叫 Okeanos。
+geography | geo（大地）＋graphy（書寫）：把大地寫下來。
+photography | photo（光）＋graphy（書寫）：用光來畫畫。
+candy | 來自阿拉伯文的「糖做的」，再往前是印度的梵文。
+sugar | 最早是梵文的「沙粒」，因為糖看起來像沙子。
+coffee | 從阿拉伯文 qahwa 一路傳到土耳其、義大利，才變成 coffee。
+chocolate | 來自中美洲原住民的語言。那時候的巧克力是苦的飲料，不是甜的。
+tomato | 來自中美洲原住民的語言。歐洲人剛看到番茄的時候，有些人以為它有毒。
+banana | 這個字來自西非的語言。
+mango | 來自印度南部的泰米爾文。
+cabbage | 來自法文的「頭」。圓圓的一顆，真的很像。
+lettuce | 來自拉丁文的「牛奶」：把萵苣的莖折斷，會流出白色的汁。
+peanut | 名字裡有 nut，其實不是堅果，是豆子的親戚，長在地底下。
+strawberry | 表面那些小小的「籽」，每一顆才是真正的果實。
+beef | 以前在英國，養牛的農夫說英文（cow），吃牛肉的貴族說法文（beef），所以動物和肉的名字不一樣。
+pork | 跟 beef 一樣：養豬的農夫說英文（pig），吃豬肉的貴族說法文（pork）。
+steak | 古代北歐人的話，意思是「插在棍子上烤」。
+pencil | 拉丁文的「小尾巴」，原本是指細細的畫筆。
+paper | 來自 papyrus（紙莎草）。古埃及人用這種植物做成可以寫字的紙。
+library | 來自拉丁文的「書」，再往前是「樹皮」，因為最早的字寫在樹皮上。
+company | com（一起）＋panis（麵包）：一起吃麵包的人。
+hospital | hospital、hotel、host 是一家人，祖先都是「招待客人」。
+hotel | hotel、hospital、host 是一家人，祖先都是「招待客人」。
+travel | 跟法文的「辛苦工作」是同一個字。以前旅行真的很累。
+journey | 來自法文的「一天」（jour）：原本是指一天走得完的路。
+diary | 來自拉丁文的「一天」：每天寫一點。
+noon | 原本是「第九個小時」，大約下午三點。後來吃飯的時間越來越早，才變成中午。
+boss | 來自荷蘭文的「師傅」。
+cookie | 來自荷蘭文的「小蛋糕」。英國人說 biscuit。
+skirt | 和 shirt（襯衫）原本是同一個字，都是「短短的衣服」。
+jeans | 來自義大利的城市熱那亞（Genoa），那裡以前出產做工作褲的布。
+sneakers | sneak 是「偷偷走」。橡膠鞋底走路沒有聲音，所以叫這個名字。
+sweater | sweat 是「流汗」。原本是給運動員穿來流汗的。
+sock | 古羅馬的喜劇演員穿的一種輕便鞋子。
+umbrella | 來自拉丁文的「影子」。最早的傘是用來遮太陽的。
+cemetery | 希臘文的「睡覺的地方」。
+chef | 法文的「頭」：廚房裡帶頭的人。chief（首領）是同一個字。
+chess | 來自波斯文的「國王」。下棋喊「將軍」的 check 也是。
+check | 原本是西洋棋的「將軍！」，意思是國王有危險、快檢查一下，後來才變成「檢查」。
+clock | 原本是「鐘」（鈴鐺的那種）。以前的時鐘沒有指針，用敲鐘報時。
+minute | 拉丁文的「第一次切成的小塊」。把小時切一次是 minute，切第二次就是 second（秒）。
+dollar | 來自捷克一個山谷的名字，那裡出產做銀幣的銀。
+bank | 義大利文的「長凳」。以前換錢的人就坐在市場的長凳上做生意。
+budget | 來自法文的「小皮袋」。錢裝在袋子裡，打開來算一算還剩多少。
+credit | 拉丁文的「相信」：相信你會還，所以先借給你。
+alone | all（完全）＋one（一個）：完全只有一個人。
+already | all（全部）＋ready（準備好）：都準備好了，就是「已經」。
+awful | 原本是「讓人敬畏的」，是好的意思。awesome（超棒的）跟它是雙胞胎，命運卻不一樣。
+silly | 一千年前的意思是「幸福的」，慢慢變成「天真的」，最後才變成「傻的」。
+sad | 原本是「吃飽了」。吃太飽、什麼都不想做，慢慢變成「難過」。
+dizzy | 以前的意思是「笨笨的」。
+quick | 原本是「活的」。會動的才是活的，後來就變成「快」。
+smart | 原本是「刺痛」。像針一樣尖，後來變成「聰明」。
+cute | 是從 acute（敏銳的）剪下來的，原本是說一個人「機靈」。
+handsome | hand（手）＋some：原本是「拿起來很順手」，後來才變成「好看」。
+perhaps | 裡面有 hap（運氣）。happen（發生）、happy（快樂）也都有它。
+happen | 裡面有 hap（運氣）：碰巧遇到的事。happy 原本就是「運氣好的」。
+earthquake | earth（大地）＋quake（發抖）：大地在發抖。
+beetle | 古英文的「小咬咬的」，跟 bite（咬）是親戚。
+crane | 先是一種鳥：鶴。起重機的脖子也長長的，就用了同一個名字。
+kite | 先是一種老鷹的名字，牠會停在空中不動，後來風箏也叫 kite。
+skeleton | 希臘文的「乾掉的身體」。
+flu | 是 influenza 的簡稱，義大利文的「影響」。以前的人以為是星星的影響讓人生病。
+influence | 原本是說「從星星流下來的力量」。流行性感冒 influenza（flu）也是這個字。
+monthly | month 和 moon 是親戚：月亮圓一次就是一個月。中文的「月」也一樣。
+moon | month（月份）就是從 moon 來的。中文的「月」也是同一個想法。
+planet | 希臘文的「流浪者」。其他星星都不動，只有行星在天上走來走去。
+atmosphere | atmos（蒸氣）＋sphere（球）：包在地球外面的一層氣。
+oxygen | 希臘文的「製造酸的東西」。取名字的科學家後來發現弄錯了，可是大家已經叫習慣了。
+plastic | 希臘文的「可以捏成各種形狀的」。
+electricity | 來自希臘文的「琥珀」。古人發現琥珀摩擦以後會吸起羽毛。
+engineer | engine 原本的意思是「聰明才智」，所以工程師就是「會動腦筋的人」。
+engine | 原本的意思是「聰明才智」，後來才變成聰明人做出來的機器。
+computer | 以前是一種職業：負責計算的人。機器出現以後，才變成機器的名字。
+digital | 來自拉丁文的「手指」。以前數數字都用手指。
+mouse | 電腦的滑鼠會叫這個名字，是因為以前有一條線，看起來像老鼠的尾巴。
+ambulance | 來自法文的「會走的醫院」。
+passport | pass（通過）＋port（港口、城門）：讓你通過的文件。
+airport | port 是港口，所以機場就是「天空的港口」。
+island | 裡面的 s 從來沒有人唸過。是以前的學者以為它來自拉丁文，硬加進去的。
+knife | 以前的 k 真的會唸出來：「k-nife」。後來大家懶得唸，可是拼法沒有改。
+knee | 以前的 k 會唸出來：「k-nee」。knife、know 也是。
+knowledge | 以前 know 的 k 會唸出來。現在不唸了，可是拼法留了下來。
+climb | 以前最後的 b 會唸出來，現在不唸了。
+light | gh 以前是喉嚨發出的一個聲音，像清喉嚨。night、right、fight 都一樣。
+doubt | 裡面的 b 從來不用唸。是以前的學者為了讓它長得像拉丁文，故意加進去的。
+receipt | 裡面的 p 不用唸，也是以前的學者為了讓它像拉丁文加進去的。
+sign | g 不唸，可是變成 signal（信號）就唸得出來了。
+autumn | n 不唸，可是變成 autumnal（秋天的）就唸得出來了。
+bury | 唸起來跟 berry（莓果）一模一樣。
+Christmas | Christ（基督）＋mass（彌撒）。
+Halloween | 原本是 All Hallows' Evening（諸聖節的前一晚），越唸越短。
+curry | 來自泰米爾文的「醬汁」。
+vinegar | 法文的「酸掉的酒」。
+vegetable | 原本的意思是「有生命力的、會長大的」。
+restaurant | 法文的「讓人恢復體力的」，原本是一種補身體的湯。
+menu | 法文的「小小的、詳細的」：一張寫得很詳細的清單。
+recipe | 拉丁文的「拿！」。以前醫生開藥方，第一個字就寫「拿……」。
+dessert | 法文的「把桌子收乾淨」：飯菜收走以後才吃的東西。倒過來拼 desserts 就是 stressed！
+sofa | 來自阿拉伯文，原本是鋪了地毯和靠墊的長台子。
+magazine | 來自阿拉伯文的「倉庫」：裝了很多知識的倉庫。
+exam | 來自拉丁文，天平上的那根指針：用來量一量到底有多重。
+test | 原本是一種小陶罐，用來檢驗金屬是不是真的金子。
+quiz | 沒有人知道這個字從哪裡來。最有名的傳說是有人打賭發明的，多半是假的。
+grammar | 以前懂文法的人很少，大家覺得他們會魔法，所以 grammar 又變出了 glamour（魅力）這個字。
+spell | 也是「咒語」的意思。「拼字」和「咒語」來自同一個祖先：「說出來」。
+hobby | 是 hobbyhorse（玩具木馬）的簡稱。
+nurse | 和 nutrient（營養）是親戚，祖先都是「餵養」。
+patient | 「有耐心的」和「病人」是同一個字，祖先都是「忍受痛苦的」。
+news | 不是 North、East、West、South 的縮寫，那是後來的人亂猜的。它就是 new（新的）加上 s。
+arrive | 拉丁文的「到岸邊」。原本只有船靠岸才能說 arrive。
+opportunity | 裡面有 port（港口）：風剛好把船吹進港口，就是好機會。
+enormous | e（超出）＋norm（標準）：大到超出標準。
+normal | 來自木匠用的直角尺：剛好九十度，就是「正常」。
+line | 原本是「亞麻線」。以前的人拉一條線來畫直線。
+textbook | text 原本是「織出來的東西」。寫文章就像把字織在一起。
+thesaurus | 希臘文的「寶庫」，跟 treasure（寶藏）是同一個字。
+index | 拉丁文的「食指」：用來指東西的那根手指，英文就叫 index finger。
+manage | 義大利文的「訓練馬」。裡面的 man 是「手」，不是男人。
+mirror | 和 miracle（奇蹟）是親戚，祖先都是「驚訝地看」。
+blanket | 來自法文的「白色」。原本是一塊白色的羊毛布。
+collar | 來自拉丁文的「脖子」。
+chopsticks | chop 是以前在港口做生意的人說的「快」：筷子就是「快的棍子」。
+yoga | 梵文的「結合」。
+silent | 把字母重新排一排，就變成 listen：要聽別人說話，先安靜。
+earth | 把最後的 h 搬到最前面，就變成 heart（心）。
+level | 從後面唸回來，還是 level。
+almost | 六個字母剛好照著 A 到 Z 的順序排，英文裡這樣的字很少。
+lazy | The quick brown fox jumps over the lazy dog. 這一句用到了全部 26 個字母。
+though | through、though、thought、tough 都有 ough，可是四個的唸法都不一樣。英國人自己也常常搞混。
+elevator | 美國人說 elevator，英國人說 lift。
+apartment | 美國人說 apartment，英國人說 flat。
+vacation | 美國人說 vacation，英國人說 holiday。
+eraser | 美國人說 eraser，英國人說 rubber。
+garbage | 美國人說 garbage，英國人說 rubbish。
+truck | 美國人說 truck，英國人說 lorry。

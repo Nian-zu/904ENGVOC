@@ -7,6 +7,7 @@
   f：不規則變化 → 原形（drank → drink）。規則變化網頁自己去字尾，規則和這裡的 stems() 一樣
   n：人名
   p：字怎麼組成的（tools/dict/parts.txt）
+  s：字的故事（tools/dict/story.txt），一定要是單字表裡有的字
 要加字：改 tools/dict/basic.txt（字<Tab>中文）或 names.txt，再跑 split_bank.py。
 """
 import json, os, re, sys, glob
@@ -77,8 +78,13 @@ def main():
         w, p = l.split('|', 1)
         assert w not in parts and all(' ' in x for x in p.split('|')), f'parts.txt：{l}'
         parts[w] = p
+    story, wl = {}, {str(x[0] if isinstance(x, list) else x).lower() for d1 in json.load(open(os.path.join(ROOT, 'docs/bank.json'), encoding='utf-8'))['words'] for x in d1} | {q['w'].lower() for q in json.load(open(os.path.join(ROOT, 'docs/jitian.json'), encoding='utf-8'))['items']}
+    for l in rows('story.txt'):
+        w, t = l.split(' | ', 1)
+        assert w not in story and w.lower() in wl and len(t) <= 75, f'story.txt（重複、單字表沒有、或太長）：{l}'
+        story[w] = t
     with open(os.path.join(ROOT, 'docs/dict.json'), 'w', encoding='utf-8') as f:
-        json.dump({'d': d, 'f': irr, 'n': ' '.join(names), 'p': parts}, f, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+        json.dump({'d': d, 'f': irr, 'n': ' '.join(names), 'p': parts, 's': story}, f, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     return len(d), 1 - sum(n for _, n in miss) / sum(C.values()), miss
 
 

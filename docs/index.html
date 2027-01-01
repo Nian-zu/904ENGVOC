@@ -951,6 +951,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
 .lno{display:grid;gap:8px}.lno button{font:inherit;font-family:var(--font-en);font-size:1.08rem;text-align:left;display:flex;gap:11px;align-items:center;min-height:50px;padding:8px 13px;border:2px solid #dccf9f;border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}.lno button:hover:not(:disabled){border-color:#c98a12;background:#fffaf0}.lno .key{flex:none;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:#fff1c2;font-size:.85rem;font-weight:800;font-family:var(--font-body)}.lno .ok{border-color:#2f8f5b;background:#e6f6ec}.lno .ok .key{background:#2f8f5b;color:#fff}.lno .bad{border-color:#cf4b3f;background:#fdebe8}
 .lnm:not(:empty){display:grid;gap:3px;justify-items:start}.lnm .y{color:#1c7a47;font-size:1.12rem}.lnm .n{color:#b5352a}.lnm span{font-size:.95rem}.lnm .linkbtn{font-size:.86rem;color:#4b5a55}
 @media (max-width:460px){.lnvs b.lg{font-size:.9rem!important;letter-spacing:-.02em}}
+.stry{display:grid;gap:2px;margin:10px 0 2px;padding:9px 13px 10px;border-radius:12px;background:#fbf1dc;color:#4a3820;font-size:1rem;line-height:1.55;text-align:left}.stry b{font-size:.95rem;color:#8a5a1c}#jmBody .stry{margin:0 0 9px}
 .pts{display:flex;flex-wrap:wrap;align-items:stretch;gap:4px;margin:8px 0 2px}.pts>span{display:grid;justify-items:center;align-content:start;background:#e8f1fc;color:#1b4675;border-radius:10px;padding:5px 11px 6px;line-height:1.25;max-width:190px;text-align:center}.pts>button{display:grid;justify-items:center;align-content:start;background:#e8f1fc;color:#1b4675;border:0;border-bottom:3px solid #b5cdea;border-radius:10px;padding:5px 11px 4px;line-height:1.25;max-width:190px;text-align:center;font:inherit;cursor:pointer}.pts>button.af{border-bottom-color:#eec48a}.pts>button[aria-expanded="true"]{box-shadow:0 0 0 2px currentColor}.pts>.af{background:#fdeed6;color:#7a4300}.ptf{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 4px;background:rgba(127,150,140,.12);border-radius:12px;padding:8px 10px;text-align:left}.ptf small{flex:1 0 100%;color:var(--muted)}.ptf button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:4px 11px;font:inherit;font-size:.92rem;cursor:pointer}.ptf b{font-family:var(--font-en)}.pts b{font-family:var(--font-en);font-size:1.02rem}.pts small{font-size:.8rem;opacity:.95}.pts>i{align-self:center;font-style:normal;font-weight:900;color:var(--muted)}#scModal .pts{justify-content:center}#lkPop .pts{margin-top:8px}#lkPop .pts>button{width:auto;height:auto;border-radius:10px;padding:5px 11px 4px;background:#e8f1fc;color:#1b4675;font-size:1rem;display:grid}#lkPop .pts>button.af{background:#fdeed6;color:#7a4300}#lkPop .pts>button b{margin:0}#lkPop .pts>button small{margin:0;color:inherit}#lkPop .ptf{background:rgba(255,255,255,.1)}#lkPop .ptf small{color:#b9d6cb;margin:0;font-family:var(--font-body)}#lkPop .ptf button{width:auto;height:auto;border-radius:99px;padding:3px 10px;background:rgba(255,255,255,.14);color:#fff;border:0;font-size:.88rem}#lkPop .ptf b{font-size:.95rem;margin-right:3px}#lkPop .pts>i{color:#b9d6cb}#lkPop .pts b,#lkPop .pts small{margin:0;display:block}#lkPop .pts>span{display:grid}#lkPop .pts b{font-size:.98rem}#lkPop .pts small{font-size:.76rem;font-family:var(--font-body)}#lkPop .pts>.af,#lkPop .pts>.af small{color:#7a4300}#lkPop .pts>span:not(.af) small{color:#1b4675}
 #rWrong .later{display:none}#rWAll{margin-top:10px}.bdgd summary{cursor:pointer;font-weight:700;padding:6px 0}.bdgd[open] summary{margin-bottom:8px}
 #result>.actions{position:sticky;bottom:0;z-index:20;background:linear-gradient(transparent,var(--card) 14px);margin:0 -4px;padding:20px 4px 10px}
@@ -2178,7 +2179,7 @@ function answer(oi, ev){
     fb.innerHTML = `<b>${ok ? '答對了！' : (oi < 0 ? '⏱ 時間到！正確答案是 ' : '答錯了，正確答案是 ') + br(q.o[q.c])}</b>` + ttsBar(q) +
       (kb ? (q.y ? `<span class="why">💡 ${esc(q.y)}</span>` : '') + (q.z && q.j !== 's' && q.j !== 't' ? `<span class="why">💡 ${esc(q.z)}</span>` : q.j === 'e' || q.j === 'c' ? `<span class="zh">${esc(q.w)} ${esc(q.p || '')} ${esc(q.zh || '')}</span>` : '') + `<span class="hint">📙 課本 L${q.u} ${esc(KB && KB.units[q.u] || '')}・${esc(q.p || '')}</span>`
           : (q.z ? `<span class="zh">中文：${esc(q.z)}</span>` : '') + `<span class="hint">📘 ${jtInfo(q)}</span>`);
-    picPut(q); ttsAuto(q);
+    picPut(q); stPut(q, ok); ttsAuto(q);
     $('qProg').textContent = progText(s);
     const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : '下一題'; nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && (ok || v3Live()))});
     fxAnswer(ok);
@@ -2195,7 +2196,7 @@ function answer(oi, ev){
      : q.k === 'sense' || q.k === 'phrase' ? `<span class="hint">${esc(q.w)} 的意思：${sensesOf(q).map(esc).join('／')}</span>`
      : `<span class="hint">單字：${esc(q.w)}${q.k === 'verb' && GL['v|' + q.w] ? ' ' + esc(GL['v|' + q.w]) : ''}</span>`) +
     moreHTML(q);
-  picPut(q); ttsAuto(q);
+  picPut(q); stPut(q, ok); ttsAuto(q);
   $('qProg').textContent = progText(s);
   const nb = $('nextBtn'); nb.textContent = s.i === s.items.length - 1 ? '看成績' : '下一題'; nb.classList.remove('hidden'); nb.focus({preventScroll: !!(s.bs && (ok || v3Live()))});
   fxAnswer(ok);
@@ -2370,7 +2371,7 @@ function lnStart(s, st, oi, guess){
   g.onclick = go; if (!cq) s.lnGo = g; nb.before(g); keyTip(); $('quiz').classList.add('lnrd');
   const r = fb.getBoundingClientRect(); if (r.bottom > innerHeight - 70 || r.top < 0) scrollBy({top: Math.min(r.top - 10, r.bottom + 84 - innerHeight), behavior: RM() ? 'auto' : 'smooth'});   // 先看到解析的開頭，按鈕黏在下面
 }
-const LKV = 'd917bba3';
+const LKV = 'be0e1500';
 // ── 點字查中文（2026-12-30）：答完之後，句子、詳解裡的英文點一下就有中文。單字表沒有的字在 dict.json（tools/dict_words.py）
 // 作答之前不能查：片語、一字多義的題目，畫線的字就是答案
 let LKD = null, LKQ = null; const LKR = [[/'s$|s'$/, ''], [/s$/, ''], [/es$/, ''], [/ies$/, 'y'], [/ed$/, ''], [/d$/, ''], [/ied$/, 'y'], [/ing$/, ''], [/ing$/, 'e'], [/([b-df-hj-np-tv-z])\1ed$/, '$1'], [/([b-df-hj-np-tv-z])\1ing$/, '$1'], [/er$/, ''], [/r$/, ''], [/est$/, ''], [/st$/, ''], [/ier$/, 'y'], [/iest$/, 'y'], [/([b-df-hj-np-tv-z])\1er$/, '$1'], [/([b-df-hj-np-tv-z])\1est$/, '$1'], [/ly$/, ''], [/ily$/, 'y']];
@@ -2385,6 +2386,12 @@ function lkFind(t){   // [字典裡的字, 中文]；查不到是 null
 // 字怎麼組成的：un-（不）＋ happy（快樂的）。拆開來看比整串背好記；清單在 tools/dict/parts.txt
 function ptOf(w){ const P = LKD && LKD.p; if (!P || !w) return null; const s = String(w).toLowerCase(); let k = P[s] ? s : ''; if (!k && /^[a-z-]+$/.test(s)) { const f = lkFind(s); if (f && P[f[0].toLowerCase()] && /(s|d|ing)$/.test(s)) k = f[0].toLowerCase(); } return k ? {w: k, L: P[k].split('|').map(x => { const i = x.indexOf(' '); return [x.slice(0, i), x.slice(i + 1)]; })} : null; }
 const ptHTML = w => { const p = ptOf(w); return p ? `<div class="pts" aria-label="這個字怎麼組成的">${p.L.map(([a, z]) => ptFam(a, p.w).length ? `<button type="button" class="${a.includes('-') ? 'af' : ''}" data-pt="${esc(a)}" data-w="${esc(p.w)}" aria-expanded="false"><b lang="en">${esc(a)}</b><small>${esc(z)}</small></button>` : `<span class="${a.includes('-') ? 'af' : ''}"><b lang="en">${esc(a)}</b><small>${esc(z)}</small></span>`).join('<i aria-hidden="true">＋</i>')}</div>` : ''; };
+// 字的故事（tools/dict/story.txt）：muscle 原本是「小老鼠」。答對的時候偶爾出現一則，一份最多兩則、同一台裝置不重複；練過的字都收在單字本裡
+const stOf = w => { const P = LKD && LKD.s, s = String(w || ''); return P ? P[s] || P[s.toLowerCase()] || '' : ''; }, stHTML = w => { const t = stOf(w); return t ? `<div class="stry"><b>📜 <span lang="en">${esc(w)}</span> 的故事</b><span>${esc(t)}</span></div>` : ''; };
+function stPut(q, ok){
+  const s = session; lkLoad(); if (!ok || !s || s.bs || s.duel || s.surv || s.arena || s.quiz || (s.stN || 0) > 1 || !stOf(q.w)) return; const k = 'kt|' + $('seat').value; let L = []; try { L = JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) {} if (L.includes(q.w)) return;
+  L.push(q.w); try { localStorage.setItem(k, JSON.stringify(L)); } catch (e) {} s.stN = (s.stN || 0) + 1; $('qFb').insertAdjacentHTML('beforeend', stHTML(q.w));
+}
 // 同一家的字：點 -ful 看到 careful、helpful、useful…
 function ptFam(a, not){ const P = LKD.p, k = a.toLowerCase(); if (!LKD.pi) { LKD.pi = {}; for (const w in P) for (const x of P[w].split('|')) { const t = x.slice(0, x.indexOf(' ')).toLowerCase(); (LKD.pi[t] = LKD.pi[t] || []).push(w); } } const L = (LKD.pi[k] || []).filter(w => w !== not); return a.includes('-') || L.length ? L : []; }
 document.addEventListener('click', e => {
@@ -2409,7 +2416,7 @@ async function lkTap(ev){
   const put = () => { const w = p.offsetWidth, H = p.offsetHeight, l = Math.max(8, Math.min(innerWidth - w - 8, h.R.left + h.R.width / 2 - w / 2)), up = h.R.top > H + 14; p.style.left = l + sx + 'px'; p.style.top = (up ? h.R.top - H - 9 : h.R.bottom + 9) + sy + 'px'; p.style.setProperty('--ax', h.R.left + h.R.width / 2 - l + 'px'); p.classList.toggle('dn', !up); };
   put(); if (!LKD) await lkLoad(); if (!p.isConnected) return;
   const f = lkFind(h.t), base = f && f[0].toLowerCase() !== h.t.toLowerCase().replace(/'s$/, '') && f[1] !== '人名' ? f[0] : '';
-  p.innerHTML = `<b lang="en">${esc(h.t)}</b>${TTS.ok ? `<button type="button" data-say="${esc(h.t)}" aria-label="唸 ${esc(h.t)}">🔊</button>` : ''}${base ? `<small lang="en">← ${esc(base)}</small>` : ''}<span>${f ? esc(f[1]).replace(/；(?=\()/g, '<br>') : '字典裡沒有這個字'}</span>${ptHTML(h.t)}`; put();
+  p.innerHTML = `<b lang="en">${esc(h.t)}</b>${TTS.ok ? `<button type="button" data-say="${esc(h.t)}" aria-label="唸 ${esc(h.t)}">🔊</button>` : ''}${base ? `<small lang="en">← ${esc(base)}</small>` : ''}<span>${f ? esc(f[1]).replace(/；(?=\()/g, '<br>') : '字典裡沒有這個字'}</span>${ptHTML(h.t)}${stHTML(stOf(h.t) ? h.t : f ? f[0] : '')}`; put();
   if (f && f[1] !== '人名') { try { localStorage.setItem('lkn', String(Math.min(9, +(localStorage.getItem('lkn') || 0) + 1))); } catch (e) {} if (session) (session.lk = session.lk || new Map()).set(f[0].toLowerCase(), f); }
 }
 ['qText', 'qFb', 'rWrong', 'rWk', 'scModal'].forEach(k => $(k) && $(k).addEventListener('click', lkTap));
@@ -2487,7 +2494,7 @@ function scDraw(){
     const go = () => { S.bk = 1; scDraw(); }; $('scF').onclick = go; $('scT').onclick = go; $('scT').focus({preventScroll: true}); TTS.say(sayWord({w})); return;
   }
   const f = scForms(w), M = (DATA.more || {})[String(w).toLowerCase()];
-  b.innerHTML = `${dots}<div class="scfc bk">${picOf(w) ? `<span class="pc" aria-hidden="true">${picOf(w)}</span>` : ''}<span class="wd" lang="en">${esc(w)}</span><span class="zh">${esc(S.zh && S.zh[w] || scZh(w))}</span>${f ? `<div class="fm"><span>過去式 <b lang="en">${esc(f.ed)}</b></span>${f.pp ? `<span>過去分詞 <b lang="en">${esc(f.pp)}</b></span>` : ''}</div>` : ''}${ptHTML(w)}${M ? `<div class="fm"><span>還有：${esc(M)}</span></div>` : ''}<div class="scex">${scEx(w).map(q => `<div><p lang="en">${lnFill(q)}</p>${TTS.ok ? `<button type="button" data-say="${esc(saySent(q))}" aria-label="唸這一句">🔊</button>` : ''}<small>${esc(q.z)}</small></div>`).join('')}</div></div><div class="scbt"><button type="button" id="scN">還不熟，等等再看</button><button type="button" class="y" id="scY">會了</button></div>`;
+  b.innerHTML = `${dots}<div class="scfc bk">${picOf(w) ? `<span class="pc" aria-hidden="true">${picOf(w)}</span>` : ''}<span class="wd" lang="en">${esc(w)}</span><span class="zh">${esc(S.zh && S.zh[w] || scZh(w))}</span>${f ? `<div class="fm"><span>過去式 <b lang="en">${esc(f.ed)}</b></span>${f.pp ? `<span>過去分詞 <b lang="en">${esc(f.pp)}</b></span>` : ''}</div>` : ''}${ptHTML(w)}${stHTML(w)}${M ? `<div class="fm"><span>還有：${esc(M)}</span></div>` : ''}<div class="scex">${scEx(w).map(q => `<div><p lang="en">${lnFill(q)}</p>${TTS.ok ? `<button type="button" data-say="${esc(saySent(q))}" aria-label="唸這一句">🔊</button>` : ''}<small>${esc(q.z)}</small></div>`).join('')}</div></div><div class="scbt"><button type="button" id="scN">還不熟，等等再看</button><button type="button" class="y" id="scY">會了</button></div>`;
   const nx = y => { const c = S.re.get(w) || 0; S.q.shift(); if (y || c > 1) S.ok.add(w); else { S.re.set(w, c + 1); S.q.push(w); } S.bk = 0; $('scBody').scrollTop = 0; scDraw(); };   // 不熟的排到最後，最多多看兩次
   $('scY').onclick = () => nx(1); $('scN').onclick = () => nx(0); $('scY').focus({preventScroll: true});
 }
@@ -3572,17 +3579,22 @@ $('jmClose').onclick = () => $('jmModal').classList.add('hidden');
 const wbZh = w => scZh(w) || (lkFind(w) || [])[1] || '';
 const wbDay = d => { const n = bxToday() - d, t = new Date(Date.parse('2026-11-16') + d * 864e5); return n < 1 ? '今天' : n === 1 ? '昨天' : `${t.getUTCMonth() + 1}/${t.getUTCDate()}（${'日一二三四五六'[t.getUTCDay()]}）`; };
 const wbK = () => 'wb|' + $('seat').value, wbSeen = () => { try { return localStorage.getItem(wbK()) === twToday(); } catch (e) { return false; } };
+function wbSt(){   // 練過的字才看得到故事，最近練的排前面
+  const S = Object.keys(LKD && LKD.s || {}), D = new Map([...BX.m].map(([w, x]) => [w.toLowerCase(), x[1]])); let sh = []; try { sh = JSON.parse(localStorage.getItem('kt|' + $('seat').value) || '[]').map(w => w.toLowerCase()); } catch (e) {}
+  const L = S.filter(w => D.has(w.toLowerCase()) || sh.includes(w.toLowerCase())).sort((a, b) => (D.get(b.toLowerCase()) || 1e9) - (D.get(a.toLowerCase()) || 1e9)), n = S.length - L.length;
+  return (L.length ? `<div class="wbg">你練過的字裡，有 ${L.length} 個有故事</div>${L.map(stHTML).join('')}` : '<div class="hint" style="padding:18px 4px">練過的字裡還沒有故事。</div>') + (n ? `<div class="hint" style="padding:10px 4px">還有 ${n} 個故事，練到那個字就看得到。</div>` : '');
+}
 async function openWb(tab, n = 20){
   if (!BX.m || !DATA || !DATA.bank || !DATA.bank.length) return; const b = $('jmBody'); $('jmIc').innerHTML = ico('📖', 34); $('jmTitle').textContent = '我的單字本'; $('jmSub').textContent = '點一個字看例句'; $('jmModal').classList.remove('hidden'); if (!JT) b.innerHTML = '<div class="hint">讀取中…</div>';
   try { await loadJt(); } catch (e) {} await lkLoad(); if ($('jmModal').classList.contains('hidden') || $('jmTitle').textContent !== '我的單字本') return;
   const E = [...BX.m].reverse().filter(([w]) => wbZh(w)), bad = E.filter(x => !x[1][0]).sort((x, y) => y[1][1] - x[1][1]), top = E.filter(x => x[1][0] > 2).sort((x, y) => y[1][0] - x[1][0]), L = tab ? top.slice(0, 200) : bad.slice(0, n), W = bad.map(x => x[0]).filter(w => scEx(w).length).slice(0, 8);
   let last = '';
-  b.innerHTML = `<div class="wbt" role="tablist">${['最近卡住的', '記得很牢的'].map((t, i) => `<button type="button" role="tab" data-wb="${i}" aria-selected="${i === tab}">${t}</button>`).join('')}</div>`
-    + (tab ? L.length ? `<div class="wbg">隔了好幾天再碰，還是答對的字${L.length > 5 ? `，一共 ${top.length} 個` : ''}</div><div class="wbc">${L.map(([w, x]) => `<button type="button" data-say="${esc(w)}"><i>${BXI[x[0]]}</i><b lang="en">${esc(w)}</b> ${esc(wbZh(w).replace(/\([a-z./ ]+\)\s*/gi, '').split(/[；;]/)[0])}</button>`).join('')}</div>` : '<div class="hint" style="padding:18px 4px">隔一個星期還答對的字會放在這裡。每天做「今天的 10 個字」最快。</div>'
+  b.innerHTML = `<div class="wbt" role="tablist">${['最近卡住的', '記得很牢的', '字的故事'].map((t, i) => `<button type="button" role="tab" data-wb="${i}" aria-selected="${i === tab}">${t}</button>`).join('')}</div>`
+    + (tab === 2 ? wbSt() : tab ? L.length ? `<div class="wbg">隔了好幾天再碰，還是答對的字${L.length > 5 ? `，一共 ${top.length} 個` : ''}</div><div class="wbc">${L.map(([w, x]) => `<button type="button" data-say="${esc(w)}"><i>${BXI[x[0]]}</i><b lang="en">${esc(w)}</b> ${esc(wbZh(w).replace(/\([a-z./ ]+\)\s*/gi, '').split(/[；;]/)[0])}</button>`).join('')}</div>` : '<div class="hint" style="padding:18px 4px">隔一個星期還答對的字會放在這裡。每天做「今天的 10 個字」最快。</div>'
       : L.length ? `${W.length > 2 ? `<div class="wba"><button type="button" class="primary" id="wbSc">🃏 先看最近的 ${W.length} 個</button><button type="button" class="minibtn" id="wbQz">直接考</button></div>` : ''}${L.map(([w, x]) => { const g = wbDay(x[1]), hd = g === last ? '' : `<div class="wbg">${g}</div>`; last = g; return `${hd}<details class="wbr" data-w="${esc(w)}"><summary>${scPic(w, w.length)}<b lang="en">${esc(w)}</b><small>${esc(wbZh(w))}</small></summary></details>`; }).join('')}${bad.length > n ? '<button type="button" class="ghostbtn" id="wbMore">看更早的</button>' : ''}` : '<div class="hint" style="padding:18px 4px">目前沒有卡住的字，很厲害！</div>');
   b.querySelectorAll('[data-wb]').forEach(x => x.onclick = () => openWb(+x.dataset.wb)); if (!n || n === 20) b.scrollTop = 0;
   b.querySelectorAll('.wbr').forEach(d => d.addEventListener('toggle', () => { if (!d.open || d.dataset.f) return; d.dataset.f = 1; const w = d.dataset.w, X = scEx(w);
-    d.insertAdjacentHTML('beforeend', `${ptHTML(w)}<div class="scex">${X.map(q => `<div><p lang="en">${lnFill(q)}</p>${TTS.ok ? `<button type="button" data-say="${esc(saySent(q))}" aria-label="唸這一句">🔊</button>` : ''}<small>${esc(q.z)}</small></div>`).join('') || `<div><p lang="en">${esc(w)}</p>${TTS.ok ? `<button type="button" data-say="${esc(w)}" aria-label="唸這個字">🔊</button>` : ''}</div>`}</div>`); }));
+    d.insertAdjacentHTML('beforeend', `${ptHTML(w)}${stHTML(w)}<div class="scex">${X.map(q => `<div><p lang="en">${lnFill(q)}</p>${TTS.ok ? `<button type="button" data-say="${esc(saySent(q))}" aria-label="唸這一句">🔊</button>` : ''}<small>${esc(q.z)}</small></div>`).join('') || `<div><p lang="en">${esc(w)}</p>${TTS.ok ? `<button type="button" data-say="${esc(w)}" aria-label="唸這個字">🔊</button>` : ''}</div>`}</div>`); }));
   const o = {t: '最近卡住的字', s: '會了就按「會了」，最後考一次', W, r: '最近卡住的字', zh: Object.fromEntries(W.map(w => [w, wbZh(w)]))};
   if ($('wbSc')) { $('wbSc').onclick = () => { $('jmModal').classList.add('hidden'); scOpen(o); }; $('wbQz').onclick = () => { $('jmModal').classList.add('hidden'); SC = o; scQuiz(); }; } if (!wbSeen()) { try { localStorage.setItem(wbK(), twToday()); } catch (e) {} drawAgenda(); } if ($('wbMore')) $('wbMore').onclick = () => openWb(0, n + 20);
 }
@@ -7826,7 +7838,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '57043fa4'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = '4b4c5eb4'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
