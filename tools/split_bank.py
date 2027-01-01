@@ -64,6 +64,16 @@ def unchunk(files, n):
     return bank
 
 
+def dayz(L):
+    """一天有哪幾題：排序後記「跟前一段隔幾題、連續幾題」，壓縮後 173 KB → 58 KB。題目本來就會洗牌，順序沒有用到"""
+    o, p = [], 0
+    for i in sorted(L):
+        if o and i == p: o[-1] += 1
+        else: o += [i - p, 1]
+        p = i + 1
+    return o
+
+
 def main():
     src = os.path.join(DOCS, 'bank.json')
     d = json.load(open(src, encoding='utf-8'))
@@ -93,6 +103,8 @@ def main():
     for x in os.listdir(cd):
         if int(x.split('.')[0]) not in C: os.remove(os.path.join(cd, x))
 
+    with open(os.path.join(DOCS, 'meta2.json'), 'w', encoding='utf-8') as f:   # 網頁現在讀這一份（天數清單用 dz）；meta.json 留給還沒換成新網頁的人
+        json.dump({**{k: x for k, x in meta.items() if k != 'days'}, 'dz': [dayz(x) for x in meta['days']]}, f, ensure_ascii=False, separators=(',', ':'))
     mb, ib, sb = (os.path.getsize(p) / 1048576 for p in (mp, ip, src))
     print(f'v={v}  meta.json {mb:.2f} MB ＋ items.json {ib:.2f} MB'
           f'（原本 bank.json {sb:.2f} MB，開頁只要先載 {mb / sb * 100:.0f}%）')

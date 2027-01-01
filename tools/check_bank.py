@@ -418,7 +418,12 @@ def _chunks_ok():   # 切開的題目（docs/items/）拼回來要跟 bank.json 
     from split_bank import unchunk
     b = json.load(open(os.path.join(ROOT, 'docs', 'bank.json'), encoding='utf-8'))['bank']; meta = json.load(open(os.path.join(ROOT, 'docs', 'meta.json'), encoding='utf-8')); cd = os.path.join(ROOT, 'docs', 'items')
     fs = [json.load(open(os.path.join(cd, x), encoding='utf-8')) for x in os.listdir(cd)]
-    return meta.get('n') == len(b) and all(c['v'] == meta['v'] for c in fs) and unchunk(fs, len(b)) == b
+    m2 = json.load(open(os.path.join(ROOT, 'docs', 'meta2.json'), encoding='utf-8'))
+    for o, want in zip(m2['dz'], meta['days']):
+        L, p = [], 0
+        for a in range(0, len(o), 2): L += range(p + o[a], p + o[a] + o[a + 1]); p += o[a] + o[a + 1]
+        if L != sorted(want): return False
+    return m2['v'] == meta['v'] and meta.get('n') == len(b) and all(c['v'] == meta['v'] for c in fs) and unchunk(fs, len(b)) == b
 if not _chunks_ok(): errs.append('docs/items/ 拼起來跟 bank.json 不一樣：先跑 python3 tools/split_bank.py；還是不行就是 chunks 的規則壞了')
 if "const TRV = '%s'" % _stamp(['tour.js']) not in _web: errs.append('寒假環島改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 if "const MYV = '%s'" % _stamp(['mystery.js', 'mystery-cases.js', 'mystery-room.js']) not in _web: errs.append('劇本殺改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
