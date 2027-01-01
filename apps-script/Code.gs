@@ -3611,7 +3611,8 @@ const MYST_NAME = '劇本殺', MYST = [
   { id: 'paint', n: '還沒乾的名畫', coin: 50, item: 'acc:deerhat', c: ['reed', 'theo', 'ivy', 'vance', 'ben'], e: ['guard', 'notebook', 'power', 'taxi', 'letter'] },
   { id: 'ghost', n: '老屋裡的燈光', coin: 60, item: 'hold:ghostlamp', c: ['plum', 'kai', 'gold', 'elena', 'dan'], e: ['work', 'offer', 'guests', 'machine', 'news'] },
   { id: 'test', n: '消失的考卷', coin: 60, item: 'hold:casefile', c: ['cole', 'max', 'stone', 'rita', 'hana'], e: ['poster', 'bag', 'rita', 'board', 'mail'] },
-  { id: 'cello', n: '夜車上的大提琴', coin: 70, item: 'hold:cello', c: ['bella', 'penny', 'grant', 'luca', 'otto'], e: ['draw', 'kitchen', 'old', 'room', 'mag'] }];
+  { id: 'cello', n: '夜車上的大提琴', coin: 70, item: 'hold:cello', c: ['bella', 'penny', 'grant', 'luca', 'otto'], e: ['draw', 'kitchen', 'old', 'room', 'mag'] },
+  { id: 'pumpkin', n: '一夜不見的大南瓜', coin: 70, item: 'hold:souppot', c: ['nora', 'walt', 'tina', 'basil', 'finn'], e: ['photo', 'log', 'sand', 'trash', 'menu'] }];
 const mystDone_ = function (t) { const o = {}; String(t || '').replace(/(\w+)★(\d)/g, function (m, k, s) { o[k] = +s; return m; }); return o; };
 function mystRow_(seat) {
   const sh = ss_().getSheetByName(MYST_NAME), n = sh ? sh.getLastRow() - 1 : 0; if (n < 1) return { row: 0, done: {}, p: '' };

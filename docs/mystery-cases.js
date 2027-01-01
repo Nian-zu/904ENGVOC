@@ -480,5 +480,100 @@ window.MYCASES = [
       ['bella', 'Thank you. Luca, I will say sorry to everyone, and then we will practice. Slowly.', '謝謝你。Luca，我會跟大家道歉，然後我們來練習，慢慢地練。'],
       ['pup', 'Sometimes we lose something, and sometimes it finds its way back. Case closed!', '有時候我們失去一樣東西，有時候它會自己找到回來的路。結案！']
     ],
-    talk: [['What did you stop doing, but still love?', '有什麼事你已經沒在做了，但還是很喜歡？'], ['Should Luca be mad at Bella? Why or why not?', 'Luca 應該生 Bella 的氣嗎？為什麼？'], ['What do you do when you are nervous?', '你緊張的時候會做什麼？']] }
+    talk: [['What did you stop doing, but still love?', '有什麼事你已經沒在做了，但還是很喜歡？'], ['Should Luca be mad at Bella? Why or why not?', 'Luca 應該生 Bella 的氣嗎？為什麼？'], ['What do you do when you are nervous?', '你緊張的時候會做什麼？']] },
+
+  // ───────────────────────── 6（2027-01-02）
+  { id: 'pumpkin', n: '一夜不見的大南瓜', en: 'The Giant Pumpkin', d: [50, 59], lv: 2, room: 'market', s: '美食節早上，全鎮最大的南瓜不見了，地上只剩幾顆種子。',
+    tm: [['nine o’clock last night', '昨晚九點'], ['ten o’clock last night', '昨晚十點'], ['ten twenty last night', '昨晚十點二十分'], ['midnight', '半夜十二點'], ['six this morning', '今天早上六點']],
+    open: [
+      ['pup', 'Good morning, detective! Today is the Food Festival, but nobody is smiling.', '偵探早安！今天是美食節，可是沒有人笑得出來。'],
+      ['walt', 'My pumpkin was on this table last night. It was as big as a sofa!', '我的南瓜昨晚還在這張桌子上，跟沙發一樣大！'],
+      ['walt', 'I came here this morning, and it was gone. I felt dizzy, and I had to sit down.', '今天早上我來的時候它不見了。我頭好暈，只好坐下來。'],
+      ['tina', 'The contest starts soon. What can we do without the biggest vegetable?', '比賽快開始了。沒有最大的那顆，要怎麼辦？'],
+      ['pup', 'A pumpkin can’t walk. Somebody took it, and some people here are not telling the truth.', '南瓜不會走路。有人把它搬走了，而且這裡有些人沒說實話。']
+    ],
+    cast: [
+      { id: 'walt', n: 'Walt', z: '農夫・南瓜的主人', c: '#b5651d', a: { skin: 's3', hair: 'short', hc: 'silver', body: 'sturdy', top: 'sweater', tc: 'green', acc: 'strawhat', deco: 'mustache', eyes: 'dot', cheek: 'blush' },
+        say: [
+          ['I am so sad and so mad! It was the biggest pumpkin in town.', '我又難過又生氣！那是全鎮最大的南瓜。'],
+          ['I gave it only water and sunshine. There was nothing strange inside.', '我只給它水和陽光，裡面沒有放什麼奇怪的東西。'],
+          ['My shoulder was sore, so I took some medicine and went to bed at nine.', '我肩膀痛，所以吃了藥，九點就去睡了。'],
+          ['I slept like a baby. I didn’t hear the phone or the door.', '我睡得跟嬰兒一樣，電話和敲門聲都沒聽到。']
+        ],
+        me: { t: [['You put two bags of sand in your pumpkin. You wanted it to be heavier.', '你在南瓜裡放了兩包沙子，想讓它更重。'], ['In the morning, you found three missed calls on your phone. You don’t know the number.', '早上你發現手機有三通未接來電，你不認得那個號碼。']],
+          f: [['I put two bags of sand in my pumpkin. I wanted it to be heavier.', '我在南瓜裡放了兩包沙子，想讓它更重。'], ['I had three missed calls this morning. I don’t know the number.', '我早上有三通未接來電，我不認得那個號碼。']],
+          m: [['Don’t tell anyone about the sand, until someone shows you the receipt.', '不要說出沙子的事，除非有人拿出那張收據。'], ['Find out who tried to call you last night.', '查出昨晚是誰打電話給你。']] } },
+      { id: 'nora', n: 'Nora', z: '診所護理師', c: '#2f7f8f', k: 1, a: { skin: 's2', hair: 'buns', hc: 'dbrown', body: 'slim', top: 'lab', acc: 'none', eyes: 'round', mouth: 'flat' },
+        say: [
+          ['I am a nurse. A lot of people have the flu this week, so I am very tired.', '我是護理師。這星期很多人得流感，所以我很累。'],
+          ['I worked in the clinic all night. I never went outside.', '我整個晚上都在診所工作，從來沒有出去。'],
+          ['A pumpkin like that is too heavy for one person. My back can’t lift it.', '那麼大的南瓜一個人搬不動，我的背抬不起來。'],
+          ['The children on the hill ate well last night. Most of them feel better today.', '山坡上的孩子昨晚吃得很好，今天大部分都好多了。']
+        ],
+        me: { t: [['You did it. Twelve children had a fever, and the food truck didn’t come. You took the pumpkin to make soup.', '是你做的。十二個孩子發燒，送食物的車又沒來。你把南瓜拿去煮湯。'], ['You used a bed with wheels and the ambulance. You also borrowed a big pot from the market.', '你用了有輪子的病床和救護車，還從市場借了一個大鍋子。'], ['You called Walt three times. Then you left a note on the table, but nobody talks about it.', '你打了三通電話給 Walt，然後在桌上留了紙條，可是沒有人提起它。']],
+          f: [['I did it. Twelve children had a fever, and they had nothing to eat.', '是我做的。十二個孩子發燒，沒有東西吃。'], ['I moved it on a bed with wheels, and then I used the ambulance.', '我用有輪子的床搬它，然後用救護車載走。'], ['I called Walt three times, and I left a note on the table.', '我打了三通電話給 Walt，還在桌上留了紙條。']],
+          m: [['Make the others believe that someone else did it.', '讓大家相信是別人做的。'], ['Never say anything that the evidence can prove wrong.', '不要說會被證物推翻的話。'], ['If they choose you, tell them why you did it.', '如果大家選了你，就告訴他們你為什麼這樣做。']] } },
+      { id: 'tina', n: 'Tina', z: '種草莓的女孩', c: '#c2385a', a: { skin: 's1', hair: 'twintail', hc: 'red', body: 'lean', top: 'tee', tc: 'red', acc: 'sweatband', eyes: 'big', cheek: 'freckle' },
+        say: [
+          ['I grow strawberries, tomatoes, and beans. I have a pumpkin in the contest, too.', '我種草莓、番茄和豆子，也有一顆南瓜參加比賽。'],
+          ['There were two long lines on the floor. They looked like the tracks of small wheels.', '地上有兩條長長的線，看起來像小輪子的痕跡。'],
+          ['I went home at eight last night. I didn’t come back before the festival opened.', '我昨晚八點回家，美食節開門以前都沒有回來。'],
+          ['People say my pumpkin is number two. I’m not unhappy about it. Really!', '大家說我的南瓜是第二名，我沒有不高興，真的！']
+        ],
+        me: { t: [['You came back at six this morning. There was a note on the empty table.', '你今天早上六點回來過，空桌上有一張紙條。'], ['You wanted to win, so you threw the note into the garbage can.', '你想贏，所以把紙條丟進垃圾桶。']],
+          f: [['I came back at six this morning, and I found a note on the empty table.', '我今天早上六點回來過，在空桌上看到一張紙條。'], ['I wanted to win, so I threw the note away.', '我想贏，所以把紙條丟了。']],
+          m: [['Don’t tell anyone about the note, until someone shows you the photo.', '不要說出紙條的事，除非有人拿出那張照片。'], ['Find out who wrote the note.', '查出紙條是誰寫的。']] } },
+      { id: 'basil', n: 'Basil', z: '湯攤廚師', c: '#8a5a1f', a: { skin: 's3', hair: 'curly', hc: 'black', body: 'chubby', top: 'chef', acc: 'chefhat', eyes: 'happy', mouth: 'grin' },
+        say: [
+          ['I sell beef noodles, pork dumplings, and seafood soup. Would you like some?', '我賣牛肉麵、豬肉水餃和海鮮湯，要來一點嗎？'],
+          ['Somebody borrowed my biggest pot last night. It came back clean this morning.', '昨晚有人借走我最大的鍋子，今天早上洗乾淨還回來了。'],
+          ['I closed my stand at ten and walked home. I was so tired!', '我十點收攤走路回家，累死我了！'],
+          ['On my way, I saw an ambulance next to this hall. I hoped there was no injury.', '路上我看到一輛救護車停在這棟旁邊，希望沒有人受傷。']
+        ],
+        me: { t: [['Last year, you made pumpkin soup for the festival. Forty people had a stomachache.', '去年你在美食節煮了南瓜湯，四十個人肚子痛。'], ['There was a page inside your pot this morning. You didn’t read it, because you were busy.', '今天早上你的鍋子裡有一張紙，你在忙，沒有看。']],
+          f: [['Last year, forty people had a stomachache after my pumpkin soup.', '去年四十個人喝了我的南瓜湯之後肚子痛。'], ['There was a page inside my pot this morning. I didn’t read it.', '今天早上我的鍋子裡有一張紙，我沒有看。']],
+          m: [['Don’t let anyone know about last year’s soup.', '不要讓人知道去年的湯。'], ['Ask everyone: "Did you use my pot last night?"', '問每一個人：「你昨晚有沒有用我的鍋子？」']] } },
+      { id: 'finn', n: 'Dr. Finn', z: '牙醫', c: '#4a6fa5', a: { skin: 's4', hair: 'short', hc: 'black', body: 'normal', top: 'suit', tc: 'teal', acc: 'glasses', eyes: 'cool', mouth: 'smile' },
+        say: [
+          ['I am a dentist. Too many mangoes and grapes are bad for a sore tooth!', '我是牙醫。牙齒痛的時候，吃太多芒果和葡萄不好！'],
+          ['Twelve children on the hill have a fever, a cough, and a sore throat.', '山坡上有十二個孩子發燒、咳嗽、喉嚨痛。'],
+          ['With a sore throat, you can’t eat bread or rice. You need something soft.', '喉嚨痛的時候不能吃麵包或飯，要吃軟的東西。'],
+          ['I exercise every morning. At six, I ran past this hall, and the door was open.', '我每天早上運動。六點的時候我跑步經過這裡，門是開的。']
+        ],
+        me: { t: [['You ate a big box of candy last night. You are a dentist, so nobody can know!', '你昨晚吃了一大盒糖果。你是牙醫，不能讓人知道！'], ['You visited the children at six yesterday. There was no food in their kitchen.', '你昨天六點去看過那些孩子，他們的廚房裡沒有食物。']],
+          f: [['I ate a big box of candy last night. Please don’t tell my patients.', '我昨晚吃了一大盒糖果，拜託不要告訴我的病人。'], ['I visited the children at six yesterday. There was no food in their kitchen.', '我昨天六點去看過那些孩子，他們的廚房裡沒有食物。']],
+          m: [['Keep the candy secret.', '守住糖果的祕密。'], ['Ask people what the children ate last night.', '問大家那些孩子昨晚吃了什麼。']] } }
+    ],
+    ev: [
+      { id: 'floor', free: 1, n: ['the floor', '地板'], k: 'obj', b: [['There are some pumpkin seeds on the floor, and a little sand.', '地上有幾顆南瓜種子，還有一點沙子。'], ['Two long lines go from the table to the back door. Something with wheels was here.', '兩條長長的線從桌子一直到後門，有帶輪子的東西來過。']] },
+      { id: 'rules', free: 1, n: ['the contest rules', '比賽規則'], k: 'plan', h: 'FOOD FESTIVAL', t: [['Fri. 8:00 p.m.', 'All fruit and vegetables must be in the hall.', '所有水果和蔬菜都要放進會場'], ['Fri. 10:00 p.m.', 'The hall closes, but the back door has no lock.', '會場關門，但是後門沒有鎖'], ['Sat. 9:00 a.m.', 'The heaviest one wins 3,000 dollars.', '最重的得到三千元'], ['Rule 1', 'You can’t put anything inside it.', '裡面不可以放任何東西']] },
+      { id: 'photo', x: 50, y: 14, at: ['the camera over the door', '門上的攝影機'], n: ['a photo from the camera', '攝影機的照片'], k: 'photo', pic: 'hall', b: [['6:10 a.m.', '早上 6:10', 'h'], ['Tina is standing next to the empty table.', 'Tina 站在空空的桌子旁邊。'], ['There is a piece of paper in her hand.', '她手上有一張紙。']] },
+      { id: 'log', x: 84, y: 41, at: ['the ambulance outside', '外面的救護車'], n: ['the ambulance book', '救護車紀錄'], k: 'book', h: 'AMBULANCE', t: [['9:10', 'A man with a knee injury. Back at 9:40.', '一位膝蓋受傷的男士，9:40 回來'], ['10:05', 'Nora drove to the market hall. There was no patient.', 'Nora 開去市場，沒有載病人'], ['10:45', 'Nora came back. The car was very heavy.', 'Nora 回來，車子變得很重']] },
+      { id: 'sand', x: 14, y: 73, at: ['Walt’s bag', 'Walt 的袋子'], n: ['a garden shop receipt', '園藝店收據'], k: 'slip', h: 'GREEN GARDEN SHOP', t: [['Friday', 'Two small bags of sand', '兩小包沙子'], ['Paid', '120 dollars', '付了 120 元'], ['Note', 'Walt needs small bags, because the hole in his pumpkin is small.', 'Walt 要小包的，因為他南瓜上的洞很小']] },
+      { id: 'trash', x: 36, y: 82, at: ['the garbage can', '垃圾桶'], n: ['a wet note', '一張濕掉的紙條'], k: 'letter', b: [['Dear Walt, I called you three times, but you didn’t answer.', '親愛的 Walt：我打了三通電話，你都沒接。'], ['Twelve children are sick, and the food truck didn’t come.', '十二個孩子生病了，送食物的車沒有來。'], ['I need your pumpkin tonight. I will pay for it, I promise.', '我今晚需要你的南瓜，我一定會付錢。'], ['(The name is wet. You can’t read it.)', '（名字濕掉了，看不清楚。）', 's']] },
+      { id: 'menu', x: 63, y: 76, at: ['the big pot', '大鍋子'], n: ['a page from a kitchen', '廚房的一頁'], k: 'note', b: [['Dinner for the house on the hill', '山坡上的晚餐', 'h'], ['No rice, no bread, no steak. Their throats are too sore.', '不要飯、麵包、牛排，他們喉嚨太痛了。'], ['Pumpkin soup! But take out the two bags of sand first. (Who did this?)', '南瓜湯！可是要先把兩包沙子拿出來。（這是誰做的？）'], ['Wash the pot and give it back to Basil before seven.', '把鍋子洗乾淨，七點以前還給 Basil。']] }
+    ],
+    lie: [
+      { w: 'walt', any: [[1, ['sand', 'menu']]], L: [['walt', 'Oh no. OK, I did it. I put sand in my pumpkin to make it heavier.', '糟了。好吧，是我。我在南瓜裡放沙子，讓它變重。'], ['walt', 'I was afraid of losing. But I didn’t move it! I was asleep.', '我怕輸。可是我沒有搬走它！我在睡覺。']], now: ['I put two bags of sand in my pumpkin. Then I slept all night.', '我在南瓜裡放了兩包沙子，然後整晚都在睡覺。'] },
+      { w: 'tina', any: [[2, ['photo']]], L: [['tina', 'You saw me? Fine. I came here at six. The table was already empty.', '你看到我了？好吧，我六點來過，那時候桌子已經空了。'], ['tina', 'There was a note on it. I wanted to win, so I threw it away.', '上面有一張紙條。我想贏，所以把它丟了。']], now: ['I was here at six. I found a note on the empty table and threw it away.', '我六點來過，在空桌上看到紙條，把它丟了。'] },
+      { w: 'nora', any: [[1, ['log']]], L: [['nora', 'I... I forgot. Yes, I went out in the ambulance for a short time.', '我……我忘了。對，我有開救護車出去一下。'], ['nora', 'It was for work. A nurse is always busy, you know!', '那是為了工作。護理師總是很忙的！']], now: ['I drove the ambulance to the hall at ten. It was for work.', '我十點開救護車到會場，那是為了工作。'] }
+    ],
+    near: { 'walt|1|floor': '地上有沙子，可是不一定是從南瓜裡掉出來的。找一件寫著「沙子」和「南瓜」的證物。', 'nora|3|menu': '她說孩子們吃得很好，這句是真的。她還有另一句話，可以用時間推翻。', 'nora|1|menu': '這一頁寫了煮什麼，可是沒有寫是誰、幾點出去的。', 'tina|2|trash': '紙條在垃圾桶裡，可是要證明她回來過，還要一件看得到人的證物。', 'nora|2|floor': '她說一個人抬不動，這是真的。有輪子的東西就不用抬了。' },
+    ask: [
+      { q: ['Who took the pumpkin?', '誰拿走了南瓜？'], o: [['Walt', 'Walt', 0], ['Nora', 'Nora', 1], ['Tina', 'Tina', 0], ['Basil', 'Basil', 0], ['Dr. Finn', 'Finn 醫師', 0]] },
+      { q: ['How did this person move it?', '他怎麼把它搬走的？'], o: [['on a bed with wheels and in an ambulance', '用有輪子的床和救護車', 1], ['on the shoulders of two men', '兩個男人扛在肩膀上', 0], ['one small piece at a time', '切成小塊，一次拿一點', 0]] },
+      { q: ['When did it happen?', '什麼時候發生的？'], o: [['before the hall closed', '會場關門以前', 0], ['soon after ten at night', '晚上十點過後不久', 1], ['at about six in the morning', '早上六點左右', 0]] },
+      { q: ['Why?', '為什麼？'], o: [['to win 3,000 dollars', '要贏三千元', 0], ['to make Walt unhappy', '要讓 Walt 不高興', 0], ['to cook soup for sick children', '要煮湯給生病的孩子', 1]] }
+    ],
+    end: [
+      ['nora', 'Yes, it was me. Twelve children were hungry, and their throats hurt.', '對，是我。十二個孩子肚子餓，喉嚨又痛。'],
+      ['nora', 'I called Walt, and I left a note. But nobody read it, so I got scared and lied.', '我打電話給 Walt，也留了紙條。可是沒有人看到，我很害怕，就說謊了。'],
+      ['tina', 'I read it. I threw it away, because I wanted to win. I’m really sorry.', '我看到了。我把它丟掉，因為我想贏。真的很對不起。'],
+      ['walt', 'And I put sand in it. So... three people did something wrong last night.', '我還在裡面放了沙子。所以……昨晚有三個人做錯事。'],
+      ['finn', 'And twelve children are healthy again. They asked for more soup this morning!', '還有十二個孩子好起來了。他們早上說還要再喝湯！'],
+      ['nora', 'I still took it without asking. I will pay you back, a little every month.', '但我還是沒有問過就拿走了。我會還你錢，每個月還一點。'],
+      ['walt', 'Pay me with soup! Next time, knock louder. I will carry it for you.', '用湯還我就好！下次敲門大聲一點，我幫你搬。'],
+      ['pup', 'A kind heart is good. A kind heart that asks first is even better. Case closed!', '有一顆善良的心很好，先問過別人的善良更好。結案！']
+    ],
+    talk: [['Is it OK to take something if you want to help people? Why or why not?', '為了幫助別人，可以先拿走別人的東西嗎？為什麼？'], ['Who did the worst thing in this story: Nora, Tina, or Walt?', '這個故事裡誰做的事最糟？Nora、Tina，還是 Walt？'], ['What food do you want when you have a fever?', '你發燒的時候想吃什麼？']] }
 ];

@@ -1497,7 +1497,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
   </details>
 </section>
 </div></main>
-<script src="avatar.js?v=0ebb9f3a"></script>
+<script src="avatar.js?v=8b0838ab"></script>
 <script>
 // ---- 前端錯誤收集器 ----
 // 學生回報「undefined is not an object」這種訊息時，手上只有那一句話：他們不會開
@@ -5394,7 +5394,7 @@ function drawStory(){
 }
 
 // ===================== 🕵️ 劇本殺・謎案館（介面 docs/mystery.js、案子 docs/mystery-cases.js，按了才下載；獎勵在 Code.gs「劇本殺」）=====================
-const MYV = 'ae85868c';   // 兩個檔案一起的版本，split_bank.py 會換
+const MYV = '7a81c901';   // 兩個檔案一起的版本，split_bank.py 會換
 let MYL = 0;
 function openMyst(){
   if (window.MYST) { MYST.open(); return; } if (MYL === 1) return; MYL = 1; drawMy();
@@ -5410,10 +5410,10 @@ async function myQuiz(m){
   pendingQuiz = null; pendingMakeup = null; session_days = new Set(DATA.labels.map((_, i) => i).slice(m.a, m.b + 1)); start(shuffle(w.concat(r)));
   session.rangeText = `未踏地探險｜劇本殺・${m.name}｜${lab(m.a)}–${lab(m.b)}`; session.explore = true; session.exAt = -1; session.myst = m; session.wd = 3; return true;
 }
-const MYD = [9, 19, 29, 39, 49], MYN = MYD.length, myGet = () => { let L = null; try { L = JSON.parse(localStorage.getItem('myst|' + $('seat').value) || 'null'); } catch (e) {} const c = L && L.c || {}; if (CH && CH.seat === $('seat').value && CH.myst) try { const q = JSON.parse(CH.myst.p || '{}'); for (const k in q) if (!c[k] || q[k].star && !c[k].star) c[k] = q[k]; for (const k in CH.myst.done || {}) c[k] = Object.assign({}, c[k], {star: CH.myst.done[k]}); } catch (e) {} const V = Object.values(c); return {done: V.filter(x => x.star).length, now: V.some(x => x.open && !x.star), n: V.length, open: +$('seat').value > 30 && +$('seat').value < 100 ? MYN : MYD.filter(d => todayIdx() >= d).length}; };   // MYD：每一案的單字教到第幾天才開，要跟 mystery-cases.js 的 d 一樣（check_art.js 會比對）
+const MYD = [9, 19, 29, 39, 49, 59], MYN = MYD.length, myGet = () => { let L = null; try { L = JSON.parse(localStorage.getItem('myst|' + $('seat').value) || 'null'); } catch (e) {} const c = L && L.c || {}; if (CH && CH.seat === $('seat').value && CH.myst) try { const q = JSON.parse(CH.myst.p || '{}'); for (const k in q) if (!c[k] || q[k].star && !c[k].star) c[k] = q[k]; for (const k in CH.myst.done || {}) c[k] = Object.assign({}, c[k], {star: CH.myst.done[k]}); } catch (e) {} const V = Object.values(c); return {done: V.filter(x => x.star).length, now: V.some(x => x.open && !x.star), n: V.length, open: +$('seat').value > 30 && +$('seat').value < 100 ? MYN : MYD.filter(d => todayIdx() >= d).length}; };   // MYD：每一案的單字教到第幾天才開，要跟 mystery-cases.js 的 d 一樣（check_art.js 會比對）
 const myLine = () => { const g = myGet(); return MYL === 1 ? '打開中…' : g.done >= MYN ? '每一案都破了，找同學一起玩' : g.done >= g.open ? `下一案 ${lab(MYD[g.open])} 那天開` : g.now ? '有一個案子查到一半' : g.done ? `破了 ${g.done} 案，還有新的案子` : '五個人裡面，有三個人在說謊'; };
 // 連線房間：誰在等人、約了幾點。登入和交卷的時候搭 duels 那一次請求回來；停在首頁的時候一分鐘問一次（有人在等才有意義），十分鐘沒動就停
-let MRL = null, MRA = Date.now(); const mrGet = () => MRL && MRL.seat === $('seat').value && PIN_OK ? MRL : null, mrN = id => ({box: '空空的錢箱', paint: '還沒乾的名畫', ghost: '老屋裡的燈光', test: '消失的考卷', cello: '夜車上的大提琴'})[id] || '新案子';
+let MRL = null, MRA = Date.now(); const mrGet = () => MRL && MRL.seat === $('seat').value && PIN_OK ? MRL : null, mrN = id => ({box: '空空的錢箱', paint: '還沒乾的名畫', ghost: '老屋裡的燈光', test: '消失的考卷', cello: '夜車上的大提琴', pumpkin: '一夜不見的大南瓜'})[id] || '新案子';
 const mrT = at => { const [h, m] = new Date(at).toLocaleTimeString('en-GB', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit'}).split(':').map(Number); return `${h < 12 ? '早上' : h < 13 ? '中午' : h < 18 ? '下午' : '晚上'} ${(h + 11) % 12 + 1}:${String(m).padStart(2, '0')}`; };
 function setMr(j){ const k = o => o && JSON.stringify([o.rooms, o.books]), was = mrGet(); MRL = {seat: $('seat').value, rooms: j.rooms || [], books: j.books || []}; if (k(was) !== k(MRL)) { drawAgenda(); tabsUI(); } }
 const mrOpenN = () => { const R = mrGet(); return R ? R.rooms.filter(r => !r.mine) : []; }, mrLive = () => { const R = mrGet(); return R ? R.books.filter(b => b.open) : []; };
@@ -7725,7 +7725,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '80248af2'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = '6e5c3a3b'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
