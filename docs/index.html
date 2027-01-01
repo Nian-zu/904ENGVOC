@@ -6961,6 +6961,7 @@ async function postJ(body){
     const j = JSON.parse(text);
     if (!j || typeof j !== 'object') { note('回傳不是物件：' + text.slice(0, 200)); return {ok: false, error: '伺服器回傳的資料不完整，請再試一次'}; }
     // 「沒有權限」多半是試算表整份寫不進去（擁有者的 Google 空間滿了），重試沒有用，要請老師處理。不自動重送，免得重複扣款
+    if (!j.ok && /現在很多人在用/.test(j.error || '')) { j.error = '現在很多人在用，請再按一次'; j.busy = 1; return j; }   // 伺服器排隊排太久，這次什麼都沒有存，可以放心再按
     if (!j.ok && SRV_ERR.test(String(j.error || ''))) {
       note('伺服器錯誤：' + String(j.error).slice(0, 200));
       j.error = /權限|permission/i.test(j.error) ? '紀錄現在寫不進去，請先跟老師說。老師修好之前，不要再花代幣或打 BOSS' : '伺服器剛剛出錯了。請重新整理，看看有沒有成功，沒有的話再按一次';
@@ -7428,7 +7429,9 @@ const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxVmbIvH50EIkAU283p-M
 const UPQ = 'upq1';
 const qLoad = () => { try { return JSON.parse(localStorage.getItem(UPQ) || '[]'); } catch (e) { return []; } };
 const qSave = a => { try { localStorage.setItem(UPQ, JSON.stringify(a.slice(-10))); } catch (e) {} };
-function qAdd(body){ const a = qLoad(); if (!a.some(x => x.body === body)) { a.push({ t: Date.now(), body }); qSave(a); } }
+const qTok = b => { try { return JSON.parse(b).tok || b; } catch (e) { return b; } };
+function qAdd(body){ const a = qLoad(), k = qTok(body); if (!a.some(x => qTok(x.body) === k)) { a.push({ t: Date.now(), body }); qSave(a); } }   // 同一份只留一筆。以前每按一次「重新上傳」就多一筆，佇列只放得下 10 筆，會把別份擠掉
+function qDrop(body){ const k = qTok(body), a = qLoad(), b = a.filter(x => qTok(x.body) !== k); if (b.length !== a.length) qSave(b); }
 function tip(html){
   if (!$('toastBox')) return;
   const el = document.createElement('div'); el.className = 'toast';
@@ -7437,7 +7440,9 @@ function tip(html){
   $('toastBox').appendChild(el);
   setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 450); }, 8000);
 }
-async function qFlush(){
+let qBusy = false;
+async function qFlush(){ if (qBusy) return; qBusy = true; try { await qFlush0(); } finally { qBusy = false; } }
+async function qFlush0(){
   const a = qLoad(); if (!a.length || !SHEET_URL) return;
   const keep = [];
   let done = 0, refused = 0;
@@ -7452,11 +7457,13 @@ async function qFlush(){
       if (j.ok || /交過/.test(j.error || '')) done++; else if (SRV_ERR.test(j.error || '')) keep.push(it); else refused++;
     } catch (e) { keep.push(it); }
   }
-  qSave(keep);
+  const was = a.map(x => qTok(x.body)); qSave(keep.concat(qLoad().filter(x => !was.includes(qTok(x.body)))));   // 補送到一半又多出來的要留著
   if (done > 0) { tip(`已經補送 ${done} 筆之前沒上傳成功的成績`); loadProfile(true); loadBoard(); }
   else if (refused > 0) tip(`有 ${refused} 筆舊成績伺服器不收（憑證已失效），已經不再重試`);
 }
 window.addEventListener('online', () => setTimeout(qFlush, 1500));
+// 開著網頁的時候每一分鐘、切回這一頁的時候都補送一次。以前只有重新打開網頁才補送：放學沒送成的，隔天早上才送，憑證過了 12 小時就不收了（12/29–12/31 每天都有）
+setInterval(() => { if (!document.hidden && !UPN && qLoad().length) qFlush(); }, 60000); document.addEventListener('visibilitychange', () => { if (!document.hidden && !UPN && qLoad().length) setTimeout(qFlush, 800); });
 
 // no-cors 送出的成績沒辦法從回應判斷伺服器有沒有收到（不透明回應連拒收都會「成功」），
 // 所以送完要回頭用 profile 的累計數字確認，確認不到就老實說，不要顯示「已上傳」。
@@ -7474,29 +7481,31 @@ async function confirmUp(box, okMsg, before, body){
       }
     } catch (e) {}
   }
-  qAdd(body);
-  box.className = 'upload bad';
-  box.innerHTML = '⚠️ 成績已送出，但<b>沒有確認伺服器收到</b>。已經先存在這台裝置，下次打開這個網頁會自動補送，你也可以現在按「重新上傳」。　<button class="ghost" id="retryUp">重新上傳</button>';
-  $('retryUp').onclick = upload;
   return false;
 }
 
-async function upload(){
-  const s = session, box = $('rUpload');
+// 送不出去會自己再送（等 4、8、15、30、60 秒），學生不用一直按。同一份永遠送一樣的內容（s.upB），伺服器認憑證，不會記兩次
+let UPN = 0; const UP_WAIT = [4, 8, 15, 30, 60, 60];
+async function upload(n){
+  n = typeof n === 'number' ? n : 0;
+  const s = session, box = $('rUpload'); if (s.upOk) return; clearTimeout(s.upT);
   const before = ME && +ME.seat === +$('seat').value ? [ME.right || 0, ME.xp || 0, ME.days || 0].join('/') : null;
   if (!SHEET_URL) { box.className = 'upload bad'; box.textContent = '老師尚未設定成績上傳網址，這次成績沒有上傳。'; return; }
-  box.className = 'upload'; box.textContent = '成績上傳中…';
+  box.className = 'upload'; box.textContent = n ? '再送一次…' : '成績上傳中…'; const slowT = setTimeout(() => { if (session === s && !s.upOk) box.textContent = '成績上傳中…現在很多人一起交，正在排隊，等一下就好。'; }, 7000);
+  UPN = 1;
   if (!s.tok) { if (!s.tokP) getTok(s); try { await s.tokP; } catch (e) {} }
-  const body = JSON.stringify({ tok: s.tok || '',
+  const body = s.upB && qTok(s.upB) === s.tok ? s.upB : JSON.stringify({ tok: s.tok || '',
     seat: $('seat').value, name: $('sname').value.trim(), pin: $('spin').value.trim(), range: s.rangeText, kind: s.quiz ? 'all' : (s.kind || kindCode()),
     total: s.planned, seconds: Math.round((Date.now() - s.t0) / 1000), answers: s.log, quiz: s.quiz || '', makeup: s.makeup || '',
     tm: (s.tm || []).slice(0, 300), ut: s.ut || 0, ev: s.ev || 0, cn: s.cnAns ? [s.cnAns] : [], cont: (s.surv && s.surv.cont) || 0, ln: s.ln ? [s.ln.n, s.ln.f, Math.round((s.lnT || 0) / Math.max(1, s.lnK || 1) / 100) / 10] : null
-  });
+  }); s.upB = body;
   const okMsg = sc => `✓ 成績已上傳（${TEACHERS[$('seat').value] ? '' : clsOf($('seat').value) + ' 班 ' + seatNo($('seat').value) + ' 號 '}${$('sname').value.trim()}${sc != null ? '，' + sc + ' 分' : ''}）`;
   try {
     const r = await fetch(SHEET_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body});
     const j = await r.json();
-    if (!j.ok) throw new Error(j.error || '上傳失敗');
+    if (!j.ok && /交過/.test(j.error || '')) { s.upOk = 1; qDrop(body); box.className = 'upload ok'; box.textContent = okMsg(null); setTimeout(() => loadProfile(true), 400); if (PIN_OK && TAB !== 'rank') boardDue = 1; else loadBoard(); return; }   // 剛剛那一次其實有存進去，只是回應沒收到
+    if (!j.ok) { const e = new Error(j.error || '上傳失敗'); e.no = !SRV_ERR.test(j.error || ''); throw e; }   // no：伺服器看過、真的不收，再送也一樣
+    s.upOk = 1; qDrop(body);
     if (j.quiz === false) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但小考密碼不對（或已過了當天），這次沒有算成每日小考。'; }
     else if (j.retry) { box.className = 'upload bad'; box.textContent = okMsg(j.score) + '，但這次沒有寫完全部題目，不算每日小考，只算練習。'; }
     else { box.className = 'upload ok'; box.textContent = okMsg(j.score) + (j.counted != null && j.counted < j.right ? `・其中 ${j.right - j.counted} 題今天已經答對過，不重複計分` : '') + (j.quiz ? '・📝 已記錄為每日小考' : j.makeup ? `・📌 已記錄為補做 ${j.makeup.slice(5).replace('-', '/')} 的任務` : ''); }
@@ -7514,15 +7523,19 @@ async function upload(){
       // 讀不到回應（瀏覽器限制）時，改用不讀回應的方式送出
       try {
         await fetch(SHEET_URL, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body});
-        await confirmUp(box, okMsg, before, body);
-        return;
+        if (await confirmUp(box, okMsg, before, body)) { s.upOk = 1; qDrop(body); return; }
       } catch (e2) {}
     }
-    qAdd(body);
+    if (e.no && /過期/.test(e.message) && !s.reTok) {   // 昨天晚上開始、今天早上才寫完：重新拿一張憑證再交，不要讓他白寫
+      s.reTok = 1; s.tok = ''; s.tokP = null; s.cnAns = null; s.upB = null; getTok(s); const k = Math.ceil(s.log.length * 1.6) + 3; box.textContent = `這份是超過 12 小時以前開始的，正在重新登記，大約 ${k} 秒後會自己交出去。`; s.upT = setTimeout(() => { if (session === s) upload(0); }, k * 1000); return;
+    }
+    if (e.no) { s.upB = null; box.className = 'upload bad'; box.innerHTML = `這份成績沒有存進去：${esc(e.message)}　<button class="ghost" id="retryUp">再試一次</button>`; $('retryUp').onclick = () => upload(0); return; }
+    qAdd(body); const w = UP_WAIT[n]; if (session !== s) return;
     box.className = 'upload bad';
-    box.innerHTML = `上傳失敗：${esc(e.message)}。已經先存在這台裝置，下次打開這個網頁會自動補送。　<button class="ghost" id="retryUp">重新上傳</button>`;
-    $('retryUp').onclick = upload;
-  }
+    box.innerHTML = w ? `現在很多人一起交，還沒排到你。<b id="upCd">${w}</b> 秒後會自己再送一次，你可以先看下面的錯題。　<button class="ghost" id="retryUp">現在就送</button>` : `還是送不出去。已經先存在這台裝置，網頁開著就會每分鐘自己再送一次。　<button class="ghost" id="retryUp">現在就送</button>`;
+    $('retryUp').onclick = () => upload(n + 1);
+    if (w) { let k = w; const tk = () => { if (session !== s || s.upOk || !$('upCd')) return; if (--k <= 0) { upload(n + 1); return; } $('upCd').textContent = k; s.upT = setTimeout(tk, 1000); }; s.upT = setTimeout(tk, 1000); }
+  } finally { clearTimeout(slowT); UPN = 0; }
 }
 
 // 只留名字、去掉姓氏（複姓去兩字）；英文或其他寫法照原樣
@@ -7689,7 +7702,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = 'd96ee462'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = '90e82bfb'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;

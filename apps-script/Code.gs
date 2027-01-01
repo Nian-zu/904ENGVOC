@@ -38,9 +38,26 @@ function ss_() {
   }
   return SS_;
 }
-function doPost(e) {
+// 每個請求都計時，太慢的記在「慢速紀錄」分頁（見 lk_）
+function doPost(e) { const t = Date.now(), r = doPost0_(e); slow_('整個請求', Date.now() - t, 15000); return r; }
+function doGet(e) { const t = Date.now(), r = doGet0_(e); slow_('整個請求', Date.now() - t, 15000); return r; }
+// 全校共用一把鎖，所以「誰握著鎖太久」就是大家交卷變慢的原因。握超過 4 秒、或排隊超過 10 秒就記一列，之後看「慢速紀錄」分頁就知道要改哪裡。
+// 12 月放學的時候學生一直看到「上傳失敗」，過了三個星期才從「擋下紀錄」推出來是鎖的問題；有這張表就不用猜。
+const SLOW_NAME = '慢速紀錄'; let ACT_ = '';
+function slow_(what, ms, lim) {
+  if (ms < lim) return;
+  try { let sh = ss_().getSheetByName(SLOW_NAME); if (!sh) { sh = ss_().insertSheet(SLOW_NAME); sh.getRange(1, 1, 1, 4).setValues([['時間', '哪一種請求', '慢在哪裡', '秒']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+    if (sh.getLastRow() < 3000) sh.appendRow([new Date(), ACT_, what, Math.round(ms / 100) / 10]); } catch (e) {}
+}
+function lk_() {
+  const L = LockService.getScriptLock(), t0 = Date.now(); let t1 = 0;
+  return { waitLock: function (ms) { try { L.waitLock(ms); } catch (e) { slow_('排不到鎖', Date.now() - t0, 0); throw new Error('現在很多人在用，請再按一次（' + String(e.message || e).slice(0, 60) + '）'); } t1 = Date.now(); },
+    tryLock: function (ms) { const ok = L.tryLock(ms); if (ok) t1 = Date.now(); return ok; },
+    releaseLock: function () { const held = t1 ? Date.now() - t1 : 0, wait = t1 ? t1 - t0 : 0; L.releaseLock(); if (t1) { t1 = 0; slow_('握著鎖', held, 4000); slow_('排隊等鎖', wait, 10000); } } };
+}
+function doPost0_(e) {
   try {
-    const body = JSON.parse(e.postData.contents);
+    const body = JSON.parse(e.postData.contents); ACT_ = String(body.type || '交卷').slice(0, 20) + (body.act ? '・' + String(body.act).slice(0, 20) : '');
     const seat = parseInt(body.seat, 10);
     if (!validSeat_(seat)) return out_({ ok: false, error: '座號不正確' });
     // 開始測驗的憑證不需要密碼（學生常常寫完才輸入密碼）；交卷時一定會驗密碼，所以不影響安全
@@ -186,9 +203,11 @@ function doPost(e) {
     }
     row.push(quiz ? "'" + quiz : body._retryDate ? "'重考" + body._retryDate : makeup ? "'補" + makeup : '');
 
-    const lock = LockService.getScriptLock();
-    lock.waitLock(20000);
+    const lock = lk_();
+    lock.waitLock(60000);   // 放學的時候大家一起交，寧可多等一下，不要讓學生看到「上傳失敗」
     try {
+      // 排隊的時候同一份可能已經由另一次重送存進去了（12 月有 23 份被記了兩次），所以拿到鎖再看一次
+      if (tk.tok) { const TC = CacheService.getScriptCache(); if (TC.get('tku|' + tk.tok)) return out_({ ok: false, error: '這份成績已經交過了' }); TC.put('tku|' + tk.tok, '1', 21600); }
       const sh = sheet_();
       if (sh.getMaxColumns() < row.length) sh.insertColumnsAfter(sh.getMaxColumns(), row.length - sh.getMaxColumns());
       if (!sh.getRange(1, 14).getValue()) sh.getRange(1, 14).setValue('小考').setFontWeight('bold');
@@ -209,14 +228,15 @@ function doPost(e) {
         append_(dt, rows);
       }
       saveOkToday_(seat, todayK, okSet);
+      SpreadsheetApp.flush();   // 放開鎖之前一定要真的寫進去，不然下一個人算「最後一列」會算錯、蓋掉這一份（12 月有 4 份明細是這樣不見的）
       bump_();   // 經驗值要重算
+    } catch (e) { if (tk.tok) CacheService.getScriptCache().remove('tku|' + tk.tok); throw e;   // 沒存成功：憑證要還能再用
     } finally {
       lock.releaseLock();
     }
     let saved = 0;   // 小隊救援：幫隊友救了幾個字
     if (!redo && range.indexOf(RSC) === 0) { try { saved = sqRescue_(seat, detail.filter(function (x) { return x[2]; }).map(function (x) { return String(x[1][1]).trim(); }).filter(function (w, i, a) { return a.indexOf(w) === i; }).slice(0, RSC_N)); } catch (e) {} }
     try { petGain_(seat, right); } catch (e) {}   // 答對的題數也讓正在帶的寵物長大
-    if (tk.tok) CacheService.getScriptCache().put('tku|' + tk.tok, '1', 21600);   // 憑證用過就作廢
     let cnRes = null;
     try { cnRes = logBehavior_(seat, body, answered, right, tk.v); } catch (e) {}
     return out_({ ok: true, score: score, right: right, answered: answered, counted: counted, retry: retry || null,
@@ -234,8 +254,8 @@ const BOARD_START = '2026-11-13';
 const MIN_RATE = { day: 10, week: 30, month: 100, all: 100 };   // 上答對率榜至少要作答的題數
 const MIN_UP = { day: 10, week: 20, month: 20 };                 // 進步榜：兩段各至少作答的題數
 
-function doGet(e) {
-  const p = (e && e.parameter) || {};
+function doGet0_(e) {
+  const p = (e && e.parameter) || {}; ACT_ = '看・' + String(p.action || '').slice(0, 20) + (p.fresh === '1' ? '・fresh' : '');
   if (p.action === 'dash') return out_(dash_(p.key, p.from, p.to));
   if (p.action === 'wrongq') return out_(teacherOk_(p.key) ? wrongQ_(p.seat, p.from, p.to) : { ok: false, error: '請輸入老師密碼' });
   if (p.action === 'anomaly') return out_(teacherOk_(p.key) ? anomalies_(p.from, p.to) : { ok: false, error: '請輸入老師密碼' });
@@ -608,9 +628,49 @@ function dash_(key, from, to) {
 let GRADE_VALUES_ = null, ROWS_ = null;
 function gradeValues_() {
   if (GRADE_VALUES_) return GRADE_VALUES_;
-  const sh = sheet_(), n = sh.getLastRow() - 1;
-  GRADE_VALUES_ = n <= 0 ? [] : sh.getRange(2, 1, n, Math.min(17, sh.getLastColumn())).getValues();
+  const sh = sheet_(), n = sh.getLastRow() - 1, C = CacheService.getScriptCache();
+  if (n <= 0) return (GRADE_VALUES_ = []);
+  let m = null, old = null;
+  try {
+    m = JSON.parse(C.get('gv|meta') || 'null');
+    if (m && m.n <= n && Date.now() - m.t < GV_FULL) {
+      const ks = []; for (let i = 0; i < m.k; i++) ks.push('gv|' + m.id + '|' + i);
+      const g = C.getAll(ks); if (ks.every(function (k) { return g[k] != null; })) old = gvOpen_(ks.map(function (k) { return g[k]; }).join(''), m.w);
+      if (old && old.length !== m.n) old = null;
+    }
+  } catch (e) { old = null; }
+  if (old) {
+    const add = n - old.length; GRADE_VALUES_ = add ? old.concat(sh.getRange(old.length + 2, 1, add, m.w).getValues()) : old;
+    if (add >= 60) gvSave_(GRADE_VALUES_, m.w, m.t);   // 每交一份就重存一次太浪費，差 60 列以上再存
+    return GRADE_VALUES_;
+  }
+  const w = Math.min(17, sh.getLastColumn()); GRADE_VALUES_ = sh.getRange(2, 1, n, w).getValues(); gvSave_(GRADE_VALUES_, w, Date.now());
   return GRADE_VALUES_;
+}
+// 整張成績表一萬列，讀一次線上要 3–5 秒，放學那幾分鐘每個人交卷都要重讀好幾次（2027/1/2 查到的）。
+// 所以壓縮之後放快取，之後只讀新增的那幾列；每 25 分鐘還是整張重讀一次，**直接在試算表改舊的成績，最慢 25 分鐘才會反映**。
+// 「答錯的字」「修正備註」沒有地方用到，不存。每次存都換一組新的代號（id），兩個人同時存才不會混在一起。
+const GV_FULL = 1500000, GV_BASE = Date.UTC(2026, 10, 1);
+const gvDay_ = function (t) { return Math.floor((t + 288e5) / 864e5) * 864e5 - 288e5; };
+function gvSave_(V, w, t) {
+  try {
+    const A = { a: [], b: [], c: [] }, I = { a: {}, b: {}, c: {} }, ix = function (k, v) { v = String(v); if (!Object.prototype.hasOwnProperty.call(I[k], v)) { I[k][v] = A[k].length; A[k].push(v); } return I[k][v]; }, ms = function (d) { return d instanceof Date ? d.getTime() - GV_BASE : typeof d === 'number' ? null : String(d); };
+    const rows = V.map(function (r) {
+      const a = ms(r[0]), b = ms(r[1]); if (a == null || b == null) throw new Error('x');
+      const q = r[13] instanceof Date ? [r[13].getTime()] : r[13] == null ? '' : r[13];
+      return [a, typeof a === 'number' && typeof b === 'number' && gvDay_(a + GV_BASE) === b + GV_BASE ? 0 : typeof b === 'number' ? [b] : b, r[2], ix('a', r[3]), ix('b', r[4]), ix('c', r[5]), r[6], r[7], r[8], r[9], r[10], r[11] === '是' ? 1 : String(r[11] == null ? '' : r[11]), q, r[14] == null ? '' : r[14], r[16] == null ? '' : r[16]];
+    });
+    const T = JSON.stringify({ A: A, r: rows }), id = Date.now().toString(36) + Math.floor(Math.random() * 1e6).toString(36), N = 30000, P = {}; let k = 0;   // 中文一個字 3 個位元組，30000 字最多 90KB
+    for (; k * N < T.length; k++) P['gv|' + id + '|' + k] = T.slice(k * N, (k + 1) * N);
+    const C = CacheService.getScriptCache(); C.putAll(P, 3600); C.put('gv|meta', JSON.stringify({ id: id, k: k, n: V.length, w: w, t: t }), 3600);   // 先放內容、最後才換目錄
+  } catch (e) {}
+}
+function gvOpen_(T, w) {
+  const o = JSON.parse(T), A = o.A, D = function (x) { return new Date(x + GV_BASE); };
+  return o.r.map(function (r) {
+    const t = typeof r[0] === 'number' ? D(r[0]) : r[0];
+    return [t, r[1] === 0 ? new Date(gvDay_(t.getTime())) : Array.isArray(r[1]) ? D(r[1][0]) : r[1], r[2], A.a[r[3]], A.b[r[4]], A.c[r[5]], r[6], r[7], r[8], r[9], r[10], r[11] === 1 ? '是' : r[11], '', Array.isArray(r[12]) ? new Date(r[12][0]) : r[12], r[13], '', r[14]].slice(0, w);
+  });
 }
 // 台灣固定比 UTC 快 8 小時、沒有日光節約，自己加就好。Utilities.formatDate 每叫一次都要離開程式
 // 去問 Google 的服務，放在逐列的迴圈裡就是幾萬次。只有迴圈裡才需要用這支，其他地方照舊。
@@ -659,7 +719,7 @@ function digest_() {
   try {
     const meta = JSON.parse(cache.get('dg5|meta') || 'null');
     if (meta && meta.n) {
-      const keys = []; for (let i = 0; i < meta.n; i++) keys.push('dg5|' + i);
+      const keys = []; for (let i = 0; i < meta.n; i++) keys.push('dg5|' + (meta.id || '') + i);
       const got = cache.getAll(keys);
       if (keys.every(function (k) { return got[k] != null; })) dg = JSON.parse(keys.map(function (k) { return got[k]; }).join(''));
     }
@@ -668,7 +728,7 @@ function digest_() {
   const lastRow = sh ? sh.getLastRow() : 1;
   if (!dg || dg.last > lastRow) dg = { last: 1, S: {}, U: {} };   // 第一次、或有人刪了列 → 從頭建
   if (lastRow > dg.last) {
-    const inv = invStamps_();
+    const was = dg.last, inv = invStamps_();
     sh.getRange(dg.last + 1, 1, lastRow - dg.last, Math.min(12, sh.getLastColumn())).getValues().forEach(function (r) {
       const seat = parseInt(r[1], 10); if (!seat || seat === TEST_SEAT) return;
       if (inv.n && inv.s[seat + '|' + String(r[10])]) return;   // 老師標成無效的紀錄
@@ -680,11 +740,11 @@ function digest_() {
       if (/^[DU]\d+$/.test(u)) { const us = dg.U[seat] = dg.U[seat] || ''; if ((',' + us + ',').indexOf(',' + u + ',') < 0) dg.U[seat] = us ? us + ',' + u : u; }
     });
     dg.last = lastRow;
-    try {
+    if (was === 1 || lastRow - was >= 300) try {   // 少少幾列就不用存：下一個人再讀一次那幾列比較快
       const t = JSON.stringify(dg), parts = {}, N = 80000, n = Math.ceil(t.length / N);   // 一格上限 100KB：中文一個字佔 3 個位元組，切 90000 字時已經用到 98%，超過就整份存不進去、每次都要重讀
-      for (let i = 0; i < n; i++) parts['dg5|' + i] = t.slice(i * N, (i + 1) * N);
-      parts['dg5|meta'] = JSON.stringify({ n: n, last: dg.last });
-      cache.putAll(parts, 21600);
+      const id = Date.now().toString(36) + Math.floor(Math.random() * 1e6).toString(36) + '|';   // 每次換新代號：兩個人同時存，才不會你一段我一段混在一起
+      for (let i = 0; i < n; i++) parts['dg5|' + id + i] = t.slice(i * N, (i + 1) * N);
+      cache.putAll(parts, 21600); cache.put('dg5|meta', JSON.stringify({ n: n, last: dg.last, id: id }), 21600);
     } catch (e) {}
   }
   DIGEST_ = dg;
@@ -760,7 +820,7 @@ function seenIdx_(seat) {
     return words(m, s).filter(function (w) { return !(w in c); }).concat(Object.keys(c).filter(function (w) { return !c[w]; })).slice(-BAD_MAX);
   };
   const boxOf = function (m, s) { const o = boxUnpack_((m[s] || {}).t); (hist[s] || []).forEach(function (h) { o[h[0]] = boxStep_(o[h[0]], h[1], h[2]); }); return o; };
-  const mine = { seen: merged(map, seat), bad: badOf(bad, seat), box: boxOf(box, seat) }, lock = LockService.getScriptLock();
+  const mine = { seen: merged(map, seat), bad: badOf(bad, seat), box: boxOf(box, seat) }, lock = lk_();
   if (!lock.tryLock(3000)) return mine;   // 搶不到鎖就先用，下次再存
   try {
     if (String(P.getProperty('SEEN_LAST')) !== before) return mine;   // 別人剛存過
@@ -2256,14 +2316,14 @@ function gift_(seat, b) {
     if (!staff && msg === '老師給你的獎勵 🏅') return { ok: false, error: '這句只有老師能用' };
   }
   if (noGift_()[to]) return { ok: false, error: '對方目前暫停收禮物' };
-  const lock = LockService.getScriptLock();
-  lock.waitLock(20000);
+  return gate_(seat, function (P) {
+  const lock = lk_();
+  lock.waitLock(40000);
   try {
     const today = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd');
     const sentToday = giftRows_().filter(function (g) { return g.from === seat && g.at.slice(0, 10) === today; }).length;
     if (!staff && sentToday >= 3) return { ok: false, error: '今天已經送了 3 份禮物，明天再送吧！' };
-    bump_();
-    const P = profiles_(), me = P[seat] || { coin: 0, own: [] }, you = P[to] || { own: [] };
+    const me = P[seat] || { coin: 0, own: [] }, you = P[to] || { own: [] };
     let kind, what, cost;
     if (b.kind === 'item') {
       const items = avItems_(), c = items.cats.filter(function (x) { return x.key === b.cat; })[0];
@@ -2284,6 +2344,7 @@ function gift_(seat, b) {
     bump_();
     return { ok: true, coin: (me.coin || 0) - cost, left: staff ? null : 2 - sentToday };
   } finally { lock.releaseLock(); }
+  });
 }
 // 不雅字詞（擋下自己寫的祝福語）
 const BAD_WORDS = ['幹', '靠北', '靠杯', '白痴', '白癡', '智障', '低能', '腦殘', '去死', '垃圾', '廢物', '賤', '婊', '操你', '雞掰', '機掰', '滾', '醜八怪', '肥豬', '死胖子', '笨蛋', '蠢', '神經病', '王八', '他媽', '你媽', '妳媽', 'fuck', 'shit', 'bitch', 'damn', 'stupid', 'idiot', 'loser', 'ugly', 'http', 'www', '.com'];
@@ -2382,9 +2443,9 @@ function petGain_(seat, right) {
   const pet = myPet_(seat);
   if (pet && pet !== 'none') petAdd_(seat, pet, right, false);
 }
-function feedPet_(seat, big) {   // big：大餐
-  const lock = LockService.getScriptLock();
-  lock.waitLock(20000);
+function feedPet_(seat, big) { return gate_(seat, function (P) {   // big：大餐
+  const lock = lk_();
+  lock.waitLock(40000);
   try {
     const pet = myPet_(seat);
     if (!pet || pet === 'none') return { ok: false, error: '你還沒有帶寵物，先到「換造型」選一隻寵物吧！' };
@@ -2394,8 +2455,7 @@ function feedPet_(seat, big) {   // big：大餐
     if (big && petLv_(r ? r.xp : 0) < PET_BIG.lv) return { ok: false, error: '養到 Lv.' + PET_BIG.lv + ' 才吃得下大餐' };
     if (big && r.bigDay === today) return { ok: false, error: '今天吃過大餐了，明天再來！' };
     if (!big && r && r.fedDay === today && r.fedN >= 3) return { ok: false, error: '今天已經餵了 3 次，寵物吃飽了，明天再來！' };
-    bump_();
-    const p = profiles_()[seat] || { coin: 0 };
+    const p = P[seat] || { coin: 0 };
     if ((p.coin || 0) < cost) return { ok: false, error: big ? '代幣不夠（大餐要 ' + cost + ' 枚）' : '代幣不夠（餵一次要 10 枚）' };
     // 花掉的代幣記在「造型」分頁的已花代幣
     const sh = avSheet_(), n = sh.getLastRow() - 1;
@@ -2411,7 +2471,7 @@ function feedPet_(seat, big) {   // big：大餐
     bump_();
     return { ok: true, pet: pet, xp: xp, gain: gain, lv: petLv_(xp), coin: (p.coin || 0) - cost, fedLeft: Math.max(0, (big ? 3 : 2) - (r && r.fedDay === today ? r.fedN : 0)) };
   } finally { lock.releaseLock(); }
-}
+}); }
 
 // ===================== 單字對戰（友誼賽） =====================
 // 「對戰」分頁：時間 | 挑戰者 | 對手 | 題號 | 挑戰者答對 | 挑戰者秒數 | 對手答對 | 對手秒數 | 狀態 | 已看結果
@@ -2459,7 +2519,7 @@ function duelNew_(seat, b) {
   if (qs.length !== 10) return { ok: false, error: '題目不完整' };
   const key = loadKey_();
   if (qs.some(function (x) { return !key[x]; })) return { ok: false, error: '題目不正確' };
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(20000);
   try {
     const today = Utilities.formatDate(new Date(), 'Asia/Taipei', 'yyyy-MM-dd'), rows = duelRows_();
@@ -2473,7 +2533,7 @@ function duelNew_(seat, b) {
   } finally { lock.releaseLock(); }
 }
 function duelPlay_(seat, b) {
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(20000);
   try {
     const d = duelRows_().filter(function (x) { return x.id === parseInt(b.id, 10); })[0];
@@ -2535,11 +2595,11 @@ function buy_(seat, cat, id) {
   const items = avItems_(), c = items.cats.filter(function (x) { return x.key === cat; })[0];
   const it = c && c.items.filter(function (x) { return x.id === id; })[0];
   if (!it || it.s == null) return { ok: false, error: '這個商品不能買' };
-  const lock = LockService.getScriptLock();
-  lock.waitLock(20000);
+  return gate_(seat, function (P) {
+  const lock = lk_();
+  lock.waitLock(40000);
   try {
-    bump_();
-    const p = profiles_()[seat];
+    const p = P[seat];
     if (!p) return { ok: false, error: '找不到這個座號' };
     const key = cat + ':' + id, own = (p.own || []).slice();
     if (own.indexOf(key) >= 0) return { ok: true, coin: p.coin, own: own, already: true };
@@ -2554,6 +2614,7 @@ function buy_(seat, cat, id) {
     bump_();
     return { ok: true, coin: p.coin - it.s, own: own };
   } finally { lock.releaseLock(); }
+  });
 }
 
 
@@ -2917,7 +2978,7 @@ function bossFight_(seat, b) {
   const took = B.rule !== 'greed' ? 0 : S.over === 'win' ? S.lv : b.take && !S.over && S.part === 0 ? S.lv : 0;   // 寶箱怪：帶走第幾級
   const win = B.rule === 'greed' ? took >= 3 : S.over === 'win';
   if ((win || took) && (secs < S.right * 1.5 || ms > raw * 1000 + 5000)) return { ok: false, error: '作答時間不合理' };
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(20000);
   try {
     const st = bossState_(seat, bossRows_()), stars = bossStars_(today), hot = stars.indexOf(B.id) >= 0;
@@ -2979,12 +3040,12 @@ function plazaFor_(seat, D) {
   return { ok: true, e: HI, max: HI_MAX, who: D.who, sent: D.hi.filter(function (r) { return r.from === seat && r.d === today && r.e !== PALM; }).map(function (r) { return [r.to, r.e]; }),
     got: D.hi.filter(function (r) { return r.to === seat && ro[r.from]; }).slice(-20).reverse().map(function (r) { return { s: r.from, n: givenName(ro[r.from]), e: r.e, d: r.d }; }) };
 }
-function plaza_(seat, fresh) { return plazaFor_(parseInt(seat, 10), fresh ? plazaAll_() : cachedSoft_('plaza1', 21600, 90, plazaAll_)); }
+function plaza_(seat, fresh) { return plazaFor_(parseInt(seat, 10), cachedSoft_('plaza1', 21600, fresh ? 0 : 90, plazaAll_)); }
 function hi_(seat, b) {
   const to = parseInt(b.to, 10), e = String(b.e || ''), today = fmt_(new Date(), 'yyyy-MM-dd');
   if (HI.indexOf(e) < 0) return { ok: false, error: '沒有這個圖案' };
   if (!roster_()[to] || to === seat) return { ok: false, error: '找不到這位同學' };
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(15000);
   try {
     const mine = hiRows_().filter(function (r) { return r.from === seat && r.d === today && r.e !== FIVE && r.e !== PALM; });   // 小隊擊掌、參觀小島不佔打招呼的名額
@@ -3081,7 +3142,7 @@ function sqSettle_(w) {
   let rows = sqRows_();
   if (rows.some(function (r) { return r.w === w; })) return rows;
   if (!rows.length && (new Date(Date.now() + 288e5).getUTCDay() + 6) % 7 >= 4) return rows;   // 第一次上線如果是星期五以後，下星期一再開始
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   if (!lock.tryLock(8000)) return rows;
   try {
     rows = sqRows_(); if (rows.some(function (r) { return r.w === w; })) return rows;
@@ -3112,7 +3173,7 @@ function sqAll_() {
   const inn = {}; T.forEach(function (t) { t.core.concat(t.late).forEach(function (s) { inn[s] = 1; }); });
   const D = sqDays_(w, today), add = Object.keys(D).filter(function (s) { return !inn[s] && ro[s] && Object.keys(D[s]).length; });
   if (add.length) {
-    const lock = LockService.getScriptLock();
+    const lock = lk_();
     if (lock.tryLock(5000)) try {
       T = sqRows_().filter(function (r) { return r.w === w; }); const sh = ss_().getSheetByName(SQ_NAME), has = {}; T.forEach(function (t) { t.core.concat(t.late).forEach(function (s) { has[s] = 1; }); });
       add.filter(function (s) { return !has[s]; }).forEach(function (s) { const t = T.slice().sort(function (a, b) { return a.core.length + a.late.length - b.core.length - b.late.length; })[0]; t.late.push(+s); t.dirty = 1; });
@@ -3127,7 +3188,7 @@ function sqAll_() {
   const lw = rows.filter(function (r) { return r.rank && r.w < w; }).map(function (r) { return r.w; }).sort().pop();
   return { w: w, to: shift_(w, 6), off: offDay(today) ? 1 : 0, teams: teams, per: per, last: lw ? { w: lw, t: rows.filter(function (r) { return r.w === lw; }).map(function (r) { return Object.assign(info(r.id), { p: r.pts, r: r.rank, s: r.core.concat(r.late), m: r.core.concat(r.late).map(function (s) { return ro[s] ? givenName(ro[s]) : ''; }) }); }).sort(function (a, b) { return a.r - b.r; }) } : null };
 }
-function sqC_(fresh) { return fresh ? sqAll_() : cachedSoft_('squad1', 21600, 90, sqAll_); }
+function sqC_(fresh) { return cachedSoft_('squad1', 21600, fresh ? 0 : 90, sqAll_); }   // fresh 也要存起來，不然每個剛交卷的人都重算一次
 function sqFor_(seat, fresh) {
   const A = sqC_(fresh); if (!A) return null;
   return { w: A.w, to: A.to, off: A.off, me: A.per[seat] || null, last: A.last ? { w: A.last.w, t: A.last.t.map(function (t) { return { id: t.id, n: t.n, en: t.en, i: t.i, c: t.c, p: t.p, r: t.r, m: t.m, mine: t.s.indexOf(seat) >= 0 ? 1 : 0 }; }) } : null, rule: SQ, teams: A.teams };
@@ -3138,7 +3199,7 @@ function squad_(seat, b) {
   if (!T) return { ok: false, error: '你這星期還沒有小隊，交一次卷（10 題以上）就會加入' };
   const mates = T.m.map(function (x) { return x.s; }).filter(function (s) { return s !== seat; });
   if (act === 'five') {   // 一次跟今天出動的隊友擊掌；寫在「打招呼」分頁，對方在園地看得到
-    const lock = LockService.getScriptLock(); lock.waitLock(15000);
+    const lock = lk_(); lock.waitLock(15000);
     try {
       const did = {}; hiRows_().forEach(function (r) { if (r.from === seat && r.d === today && r.e === FIVE) did[r.to] = 1; });
       const to = T.m.filter(function (x) { return x.s !== seat && x.on && !did[x.s]; });
@@ -3166,7 +3227,7 @@ function sqRescue_(seat, words) {
   old.forEach(function (x) { has[x.to + '|' + x.w] = 1; });
   T.m.forEach(function (x) { if (x.s !== seat) words.forEach(function (w) { if ((bad[x.s] || []).indexOf(w) >= 0 && !has[x.s + '|' + w]) { out.push(["'" + today, seat, "'" + w, x.s]); hit[w] = 1; } }); });
   if (!out.length) return 0;
-  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  const lock = lk_(); lock.waitLock(15000);
   try {
     let sh = ss_().getSheetByName(RSC_NAME);
     if (!sh) { sh = ss_().insertSheet(RSC_NAME); sh.getRange(1, 1, 1, 4).setValues([['日期', '誰去救', '字', '幫誰']]).setFontWeight('bold'); sh.setFrozenRows(1); }
@@ -3269,7 +3330,7 @@ function thfSettle_() {   // 登入時順便結算昨天以前的，一天只有
   if (cache.get(done)) return;
   if (!P.getProperty('THIEF_LAST') || thfOff_()) P.setProperty('THIEF_LAST', today);   // 部署（或停掉再打開）的那天不算，隔天才開始
   if (P.getProperty('THIEF_LAST') >= yest) { cache.put(done, '1', 21600); return; }
-  const lock = LockService.getScriptLock(); if (!lock.tryLock(8000)) return;
+  const lock = lk_(); if (!lock.tryLock(8000)) return;
   try {
     let d = shift_(P.getProperty('THIEF_LAST'), 1), add = [], loot = null; offLoad_(); THF_R = null;
     if (d < shift_(today, -7)) d = shift_(today, -7);
@@ -3282,7 +3343,7 @@ function thfSettle_() {   // 登入時順便結算昨天以前的，一天只有
   } finally { lock.releaseLock(); }
 }
 function thfCatch_(c, today, by, n) {   // 今天的人數夠了：當場抓到，全部還回來
-  const lock = LockService.getScriptLock(); if (!lock.tryLock(8000)) return;
+  const lock = lk_(); if (!lock.tryLock(8000)) return;
   try {
     THF_R = null; const L = thfRows_().filter(function (r) { return r.c === c && r.st === '追捕中'; }); if (!L.length) return;
     L.forEach(function (r) { thfSet_(r, '追回', today); }); bump_();
@@ -3460,7 +3521,7 @@ function caseFor_(seat, fresh) {
 function case_(seat, b) {
   const today = fmt_(new Date(), 'yyyy-MM-dd'), w = weekStart_(today), c = classOf_(seat) || '904', test = seat === TEST_SEAT;
   if (b.act !== 'tip' && b.act !== 'who') return { ok: true, kase: caseFor_(seat, true) };
-  const lock = LockService.getScriptLock(); lock.waitLock(15000); let R = { ok: true };
+  const lock = lk_(); lock.waitLock(15000); let R = { ok: true };
   try {
     CASE_R = null; const K = caseFor_(seat, true); if (!K) return { ok: false, error: '現在沒有案子' };
     const put = function (k, x, ok, coin) {
@@ -3518,7 +3579,7 @@ function sawFor_(seat) {   // null＝還沒記過
 function saw_(seat, b) {
   const ok = function (L, n) { return (Array.isArray(L) ? L : []).map(String).filter(function (x) { return /^[\w|:.-]{1,40}$/.test(x); }).slice(-n); }, uni = function (a, b, n) { return a.concat(b.filter(function (x) { return a.indexOf(x) < 0; })).slice(-n); };
   if (seat === TEST_SEAT) return { ok: true };
-  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  const lock = lk_(); lock.waitLock(15000);
   try {
     const R = sawRow_(seat), v = R.v || {}, w = { k: uni(v.k || [], ok(b.k, 60), 80), tr: uni(v.tr || [], ok(b.tr, 80), 120) }, t = JSON.stringify(w);
     if (t !== JSON.stringify(R.v)) {
@@ -3566,7 +3627,7 @@ function myst_(seat, b) {
   if (p && !/^\{[\w\s"':,.{}\[\]-]*\}$/.test(p)) return { ok: false, error: '進度的格式不對' };
   if (b.act === 'done' && !M) return { ok: false, error: '沒有這個案子' };
   if (seat === TEST_SEAT) return { ok: true, test: 1, coin: M ? M.coin : 0, item: M ? M.item : '' };
-  const lock = LockService.getScriptLock(); lock.waitLock(20000);
+  const lock = lk_(); lock.waitLock(20000);
   try {
     const R = mystRow_(seat); let coin = 0, item = '', first = false;
     if (M && !R.done[M.id]) {
@@ -3647,7 +3708,7 @@ function mroomGo_(o) {   // 線上的人都按「我好了」（或都投完票�
 function mroom_(seat, b) {
   const act = String(b.act || ''); if (act === 'list') return Object.assign({ ok: true, now: Date.now() }, mroomHall_(seat));
   if (act === 'claim') return mroomClaim_(seat, b);
-  const lock = LockService.getScriptLock(); if (!lock.tryLock(12000)) return { ok: false, busy: 1, error: '現在很多人在用，等一下再按一次' };
+  const lock = lk_(); if (!lock.tryLock(12000)) return { ok: false, busy: 1, error: '現在很多人在用，等一下再按一次' };
   try {
     const now = Date.now(), nm = roster_()[seat] ? givenName(roster_()[seat]) : seat + ' 號', mk = function () { return { s: seat, n: nm, a: mroomAv_(b.a), r: '', k: Utilities.getUuid().replace(/-/g, '').slice(0, 12), kn: mroomKn_(b.kn) }; };
     const B = mrBook_(), code = function () { let c = ''; for (let i = 0; i < 30 && (!c || mroomGet_(c) || B.some(function (x) { return x.c === c; })); i++) c = String(1000 + Math.floor(Math.random() * 9000)); return c; };
@@ -3710,7 +3771,7 @@ function mroomClaim_(seat, b) {
   const o = mroomGet_(b.c), me = o && o.P.filter(function (p) { return p.s === seat && !p.x; })[0]; if (!me || o.s !== 7) return { ok: false, error: '這一場還沒結束' };
   const M = MYST.filter(function (x) { return x.id === o.id; })[0]; if (!me.v && !o.M.some(function (x) { return x[1] === seat; })) return { ok: true, coin: 0 };   // 整場都沒動
   if (seat === TEST_SEAT) return { ok: true, test: 1, coin: ROOM.coin };
-  const lock = LockService.getScriptLock(); lock.waitLock(20000);
+  const lock = lk_(); lock.waitLock(20000);
   try {
     if (bossRows_().some(function (r) { return r.seat === seat && r.boss === 'mroom:' + o.id; })) return { ok: true, coin: 0 };
     const good = me.r === M.c[0] ? !o.win : me.v === M.c[0], coin = ROOM.coin + (good ? 10 : 0);
@@ -3745,7 +3806,7 @@ function story_(seat, b) {
   if (p && !/^\{[\w\s"':,.{}\[\]-]*\}$/.test(p)) return { ok: false, error: '進度的格式不對' };
   if (b.act === 'done' && !(done >= 1 && done <= STORY_CH.length)) return { ok: false, error: '沒有這一章' };
   if (seat === TEST_SEAT) return { ok: true, test: 1, coin: done ? STORY_CH[done - 1].coin : 0, item: done ? STORY_CH[done - 1].item : '' };
-  const lock = LockService.getScriptLock(); lock.waitLock(20000);
+  const lock = lk_(); lock.waitLock(20000);
   try {
     const R = storyRow_(seat), c = Math.max(R.c, done); let coin = 0, item = '';
     if (done > R.c + 1) return { ok: false, error: '前面還有一章沒走完' };
@@ -3851,7 +3912,7 @@ function isleBuy_(seat, b) {
 }
 function isleSave_(seat, b) {
   if (seat === TEST_SEAT) return { ok: true };
-  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  const lock = lk_(); lock.waitLock(15000);
   try {
     const own = isleOwn_(seat).own, use = {}, L = [];
     (Array.isArray(b.L) ? b.L : []).forEach(function (x) {
@@ -3867,7 +3928,7 @@ function isleSave_(seat, b) {
 }
 function isleLike_(seat, to, today) {   // 參觀完留一棵椰子樹。跟打招呼記在同一張表，對方登入會看到；不要拿來排名
   if (!roster_()[to] || to === seat) return { ok: false, error: '找不到這位同學' };
-  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  const lock = lk_(); lock.waitLock(15000);
   try {
     const mine = hiRows_().filter(function (r) { return r.from === seat && r.d === today && r.e === PALM; });
     if (mine.some(function (r) { return r.to === to; })) return { ok: true, liked: 1 };
@@ -3895,7 +3956,7 @@ function isleGive_(seat, b, today) {
   return res;
 }
 function isleOpen_(seat, id) {
-  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  const lock = lk_(); lock.waitLock(15000);
   try {
     const r = ibxRows_().filter(function (x) { return x.row === id && x.to === seat; })[0]; if (!r) return { ok: false, error: '找不到這個禮物盒' };
     if (!r.open) { ss_().getSheetByName(IBX_NAME).getRange(r.row, 8).setValue("'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss')); r.open = '1'; CacheService.getScriptCache().remove('lamp1|' + fmt_(new Date(), 'yyyy-MM-dd')); }
@@ -3904,7 +3965,7 @@ function isleOpen_(seat, id) {
 }
 function isleDig_(seat, today) {   // 三句線索都找到了：給這張地圖還沒有的那一件，四件都有了改給代幣
   const M = lampMap_(mondayOf_(today)), pool = isleItems_().filter(function (x) { return x.m === M[0]; }).map(function (x) { return x.id; });
-  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  const lock = lk_(); lock.waitLock(15000);
   try {
     const D = lampCalc_(today); if (D.n < D.need && !isStaff_(seat)) return { ok: false, error: '霧還沒散，這個地方還去不了' };
     if (D.got[seat]) return { ok: true, k: D.got[seat], again: 1, isle: lampFor_(seat, true) };
@@ -3975,7 +4036,7 @@ function chain_(seat, b) {
   try { if (b.act !== 'put') return { ok: true, chain: chnFor_(seat, chnC_(), true) }; dict = chnDict_(); } catch (e) { return E('單字表暫時讀不到，等一下再接'); }
   const x = String(b.w || '').trim().toLowerCase();
   if (!Object.prototype.hasOwnProperty.call(dict, x)) return E('「' + x.slice(0, 20) + '」不在可以接的單字裡');
-  const lock = LockService.getScriptLock(); lock.waitLock(15000);
+  const lock = lk_(); lock.waitLock(15000);
   try {
     const S = chnAll_(), last = S.L[S.L.length - 1], n = S.L.length - (S.L[0][1] ? 0 : 1) + 1, today = S.day;
     if (last[1] === seat) return E('上一個字是你接的，要等別人接了才能再接', S);
@@ -4034,7 +4095,7 @@ function arena_(seat, b) {
     const qs = (Array.isArray(b.qs) ? b.qs : []).map(function (x) { return parseInt(x, 10); }).filter(function (x, i, L) { return x >= 0 && L.indexOf(x) === i && !(x > 6060 && x < 40000) && !(x >= 60000 && x < 70000) && key[x]; }), t = ARN_T.filter(function (x) { return x[1] === String(b.t || ''); })[0], ru = ARN_R.filter(function (x) { return x[0] === String(b.r || ''); })[0] || ARN_R[0];
     if (qs.length !== ARN.n || !t) return { ok: false, error: '題目不完整，請重新挑一次' };
     if (right(qs) !== ARN.n) return { ok: false, error: '自己要先 ' + ARN.n + ' 題全對，才能擺出來' };
-    const lock = LockService.getScriptLock(); lock.waitLock(15000);
+    const lock = lk_(); lock.waitLock(15000);
     try {
       const all = arnRows_(), id = all.reduce(function (m, a) { return Math.max(m, a.id); }, 0) + 1;
       if (all.some(function (a) { return a.s === seat && shift_(a.d, ARN.days) > today; })) return { ok: false, error: '你的擂台還開著，結束之後才能再擺一座' };
@@ -4047,7 +4108,7 @@ function arena_(seat, b) {
     } finally { lock.releaseLock(); }
   }
   if (b.act === 'play') {
-    const lock = LockService.getScriptLock(); lock.waitLock(15000);
+    const lock = lk_(); lock.waitLock(15000);
     try {
       const a = arnRows_().filter(function (x) { return x.id === parseInt(b.id, 10); })[0];
       if (!a || shift_(a.d, ARN.days) <= today) return { ok: false, error: '這座擂台已經結束了' };
@@ -4123,7 +4184,7 @@ function tower_(seat, b) {
   }
   const f = S.lv, raw = parseInt(b.secs, 10) || 0, secs = Math.max(1, Math.min(7200, raw));
   if (f && (secs < S.right * 1.5 || ms > raw * 1000 + 5000)) return { ok: false, late: 1, error: '作答時間不合理' };
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(20000);
   try {
     let best = 0, week = 0; const have = {}, rid = String(b.rid || '').replace(/[^\w]/g, '').slice(0, 24);
@@ -4184,7 +4245,7 @@ function mini_(seat, b) {
   if (!g || !(star >= 1 && star <= 3)) return { ok: false, error: '資料不正確' };
   if (miniOpen_(today).indexOf(g.id) < 0) return { ok: false, late: 1, error: '「' + g.name + '」今天沒有開，週末可以補' };
   if (secs < 3) return { ok: false, late: 1, error: '作答時間不合理' };
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(20000);
   try {
     const rows = bossRows_(), M = miniWeek_(seat, rows, weekStart_(today)), was = M.star[g.id] || 0, coin = Math.max(0, MINI_COIN[star] - (was ? MINI_COIN[was] : 0));
@@ -4354,7 +4415,7 @@ function team_(seat, b) {
   if (act === 'who') return teamWho_();
   if (act === 'go') return teamGo_(seat, b);
   if (act === 'hit') return teamHit_(seat, b);
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   let err = '';
   lock.waitLock(20000);
   try { err = teamEdit_(seat, act, b); SpreadsheetApp.flush(); } finally { lock.releaseLock(); }
@@ -4443,7 +4504,7 @@ function teamHit_(seat, b) {
   if (!log.length || !rid) return { ok: false, error: '沒有作答資料' };
   let key = loadKey_();
   if (log.some(function (a) { return !key[id(a)]; })) key = loadKey_(true);
-  const lock = LockService.getScriptLock(), C = CacheService.getScriptCache();
+  const lock = lk_(), C = CacheService.getScriptCache();
   let hit = null;
   lock.waitLock(20000);
   try {
@@ -4543,9 +4604,9 @@ function avItemName_(key) {
   return it ? it.name : '';
 }
 // 檢查這個人有沒有新的成就要廣播
-function newsCheck_(seat) {
+function newsCheck_(seat) {   // 算「有沒有新成就」在鎖外面做，真的有新的才拿鎖。以前整段都在鎖裡面，每交一份卷就把全校擋住十秒（2027/1/2 查到的）
   if (seat === TEST_SEAT) return;
-  const p = profiles_()[seat]; if (!p) return;
+  const p = profilesSoft_()[seat]; if (!p) return;
   const items = avItems_(), TR = {};
   (items.treasures || []).forEach(function (t) { TR[t.t] = t; });
   const want = [];
@@ -4561,10 +4622,16 @@ function newsCheck_(seat) {
   const TTL = (items.cats.filter(function (c) { return c.key === 'ttl'; })[0] || {}).items || [];
   TTL.forEach(function (t) { if (t.need && t.r >= 2 && (p.tr || []).indexOf(t.t) >= 0) want.push(['ttl', t.id, '獲得稱號「' + t.name + '」🎖️', '']); });
   for (let L = 5; L <= (p.lv || 0); L += 5) want.push(['lv', String(L), '升到 Lv.' + L + '！', '']);
+  if (newsNeed_(seat, want, false)) return;
+  const lock = lk_(); if (!lock.tryLock(8000)) return;
+  try { newsNeed_(seat, want, true); SpreadsheetApp.flush(); } finally { lock.releaseLock(); }
+}
+function newsNeed_(seat, want, write) {   // write＝false：只看有沒有要寫的，都寫過了就回 true
   const mine = newsRows_().filter(function (r) { return r.seat === seat; }), have = {};
   mine.forEach(function (r) { have[r.type + '|' + r.key] = 1; });
   const seed = !mine.some(function (r) { return r.type !== 'drop' && r.type !== 'boss' && r.type !== 'beast' && r.type !== 'team'; });   // 第一次檢查：舊成就不廣播
   const late = !seed && !have['seed|b1226'], since26 = BADGE_DEFS.slice(BADGE_DEFS.findIndex(function (d) { return d.id === 'boss1'; })).map(function (d) { return d.id; });   // 新徽章和稱號剛上線：以前就達成的不廣播，不然會洗版
+  if (!write) return !seed && !late && want.every(function (w) { return have[w[0] + '|' + w[1]]; });
   let lvTop = 0;
   want.forEach(function (w) { if (w[0] === 'lv' && !have['lv|' + w[1]]) lvTop = Math.max(lvTop, +w[1]); });
   want.forEach(function (w) {
@@ -4576,10 +4643,7 @@ function newsCheck_(seat) {
   if (seed || late) newsAdd_(seat, 'seed', 'b1226', '', '', true);
 }
 function news_(seat, check) {
-  if (check) {
-    const lock = LockService.getScriptLock();
-    if (lock.tryLock(8000)) { try { newsCheck_(seat); } catch (e) {} finally { lock.releaseLock(); } }
-  }
+  if (check) { try { newsCheck_(seat); } catch (e) {} }
   const since = Date.now() - NEWS_DAYS * 864e5, ro = roster_(), av = avMap_();
   const list = newsRows_().filter(function (r) { return !r.hidden && r.t >= since && (ro[r.seat] || (r.seat === 0 && r.type === 'beast')); }).slice(-30).reverse().map(function (r) {
     const raid = r.type === 'team' && r.pic.indexOf('raid:') === 0 ? r.pic.split(':') : null;   // raid:BOSS:隊友座號
@@ -4592,7 +4656,7 @@ function news_(seat, check) {
   return { ok: true, news: list };
 }
 function clap_(seat, id) {
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(10000);
   try {
     const r = newsRows_().filter(function (x) { return x.id === id; })[0];
@@ -4904,20 +4968,31 @@ function ledgerTotals_() {
   asks_().forEach(function (a) { if (a.st === '退回') add(a.seat, a.cost); });
   return t;
 }
-// 花代幣的共同流程：拿鎖 → plan 檢查規則、決定價錢 → 看餘額 → 記帳 → 回傳新的餘額和狀態
-function spend_(seat, item, plan) {
-  const lock = LockService.getScriptLock();
-  lock.waitLock(20000);
+// 花代幣的共同流程：先在鎖外面把餘額算好（要看整張成績表，最久）→ 拿鎖 → plan 檢查規則、決定價錢 → 看餘額 → 記帳 → 放開鎖 → 回傳新的餘額和狀態。
+// 餘額只有自己花才會變少，所以只要擋住「同一個人同時花兩筆」就夠了（gate_），不用把全校的鎖握到算完。
+// 以前整段都在鎖裡面：放學大家一起餵聖獸，一個人要握 5–10 秒，後面交卷的人就等到「上傳失敗」。
+function gate_(seat, fn) {
+  const C = CacheService.getScriptCache(), k = 'gate|' + seat;
+  for (let i = 0; i < 60 && C.get(k); i++) Utilities.sleep(250);
+  C.put(k, '1', 40);
+  try { return fn(profiles_()); } finally { C.remove(k); }
+}
+function spend_(seat, item, plan) { return gate_(seat, function (P) {
+  const p = P[seat]; if (!p) return { ok: false, error: '找不到這個座號' };
+  const r = spendIn_(seat, item, plan, p); if (r.ok) r.play = playFull_(seat); return r;
+}); }
+function spendIn_(seat, item, plan, p) {
+  const lock = lk_();
+  lock.waitLock(40000);
   try {
-    const p = profiles_()[seat];
-    if (!p) return { ok: false, error: '找不到這個座號' };
+    LEDGER_ = TICKETS_ = PLEDGED_ = ASKS_ = BEAST_S = DIARY_ = WAR_ = null;   // 排隊的時候別人可能記了新的帳
     const w = plan(p);
     if (w.error) return { ok: false, error: w.error, coin: p.coin };
     if (p.coin < w.cost) return { ok: false, error: '代幣不夠，還差 ' + (w.cost - p.coin) + ' 枚', coin: p.coin };
     ledgerAdd_(seat, item, w.cost, w.ref);
     if (w.done) w.done();
-    bump_();
-    return { ok: true, coin: p.coin - w.cost, cost: w.cost, play: playFull_(seat) };
+    SpreadsheetApp.flush(); bump_();
+    return { ok: true, coin: p.coin - w.cost, cost: w.cost };
   } finally { lock.releaseLock(); }
 }
 const weekday_ = function (d) { return new Date(Date.parse(d + 'T12:00:00+08:00')).getUTCDay() || 7; };   // 1＝週一 … 7＝週日
@@ -5194,7 +5269,7 @@ function beastSettle_() {
   const cache = CacheService.getScriptCache(), done = 'bstDone|' + fmt_(new Date(), 'yyyy-MM-dd');
   if (cache.get(done)) return;
   if (!beasts_().pend.length) { cache.put(done, '1', 21600); return; }
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   if (!lock.tryLock(8000)) return;   // 有人正在存就下次再寫，畫面上的狀態本來就算好了
   try {
     BEAST_S = DIARY_ = WAR_ = LEDGER_ = PLEDGED_ = null;
@@ -5262,7 +5337,7 @@ function dressBeast_(seat, b) {
   const own = beastOwn_(c), bad = [];
   beastCat_().items.forEach(function (it) { const a = it.id.split(':'); if (String(w[a[0]] || '') === a[1]) { if (beastHas_(it, own, beasts_()[c])) o[a[0]] = a[1]; else bad.push(it.name); } });
   if (bad.length) return { ok: false, error: '還沒有「' + bad[0] + '」' };
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(20000);
   try {
     const L = beastLook_()[c] || {};
@@ -5339,7 +5414,7 @@ function hitBeast_(seat, b) {
   if (t === c || (!BEASTS[t] && t !== 'wild')) return { ok: false, error: '沒有這個對手' };
   let key = loadKey_();
   if (log.some(function (a) { return !key[id(a)]; })) key = loadKey_(true);
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   let hit = null;
   lock.waitLock(20000);
   try {
@@ -5468,7 +5543,7 @@ function report_(seat, b) {
   } catch (e) {}
   const row = ["'" + stamp, seat, "'" + (roster_()[seat] || ''), id, txt(b.at, 60), txt(b.kind, 20), why, txt(b.note, 100), txt(b.q, 600),
     txt(b.o, 300), txt(b.ans, 80), txt(b.pick, 80), txt(b.ex, 800), same, '', ''];
-  const lock = LockService.getScriptLock();
+  const lock = lk_();
   lock.waitLock(10000);
   try {
     const ss = ss_();
