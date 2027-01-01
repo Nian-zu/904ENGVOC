@@ -302,6 +302,7 @@ details.t-def ul{font-size:var(--t-small);color:var(--color-fg-muted);line-heigh
     <h2>段考前複習：寂天單字</h2>
     <p class="t-note">選段考範圍，全班最不熟的字排前面。可以投影出來一個一個帶，也可以印成文意字彙練習卷（給第一個字母，第二頁是答案）。每按一次，句子會換新的。</p>
     <div class="ex" data-draw="examRows"></div>
+    <div class="exbar"><button type="button" class="rugo" id="mkPrint">🖨️ 印一份會考模擬卷</button><small id="mkMsg">15 題會考、基測真題（字彙 7、文法 8）＋2 篇克漏字，第二頁起是答案和詳解。每按一次都是新的一份。</small></div>
   </section>
 
   <section class="t-sec" id="words">
@@ -831,6 +832,22 @@ function prSheet(t, how, H){   // 練習卷共用的版面：H 是 [題目, 答�
     + H.map(x => '<li>' + x[0] + '</li>').join('') + '</ol></section><section><h1>' + t + '　答案</h1><ol class="an">' + H.map(x => '<li>' + x[1] + '</li>').join('') + '</ol><p><small>題目本來是選擇題，改成填空以後，少數可能還有別的正確寫法。</small></p></section>';
   f.onload = () => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 60000); }; document.body.append(f);
 }
+
+// 會考模擬卷的紙本：跟學生頁的「會考模擬卷」（docs/mock.js）同樣的組成
+document.getElementById('mkPrint').onclick = async () => {
+  const M = document.getElementById('mkMsg'); if (!T904.OPT) { M.textContent = '先輸入老師密碼，把資料載進來。'; return; }
+  const rnd = L => L.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]), cap = rnd([...T904.OPT.values()].map(L => L[0]).filter(q => q.k === 'cap')), v = cap.filter(q => q.p === '字彙').slice(0, 7), g = [], u = new Set();
+  for (const q of cap) if (q.p !== '字彙' && g.length < 8 && !u.has(q.p)) { u.add(q.p); g.push(q); }
+  const abc = 'ABCD', mix = o => rnd([0, 1, 2, 3]), one = (q, ord) => '<br><span class="op">' + ord.map((k, i) => '<span>(' + abc[i] + ') ' + ruEsc(q.o[k]) + '</span>').join('') + '</span>';
+  try {
+    M.textContent = '出題中…'; const U = (await fetch('cloze/index.json').then(r => r.json())).units, P = [], ks = rnd(Object.keys(U).filter(k => U[k] && !/^TB/.test(k))).slice(0, 2); for (const k of ks) { const L = (await fetch('cloze/' + k + '.json').then(r => r.json())).passages; P.push(L[Math.floor(Math.random() * L.length)]); }
+    const S = rnd(v.concat(g)).map(q => { const o = mix(); return {t: '(　　) ' + ruStem(q, 0).replace(/\n/g, '<br>') + one(q, o), a: '<b>' + abc[o.indexOf(q.c)] + '</b>　' + ruEsc(q.o[q.c]) + '　<small>' + ruEsc((q.x && q.x[0]) || q.z || '') + '</small>'}; });
+    const C = P.map((p, n) => { const a = 15 + n * 5; return {h: '<p class="ps">' + ruEsc(p.text).replace(/\{(\d)\}/g, (_, k) => '<u>&nbsp;(' + (a + +k) + ')&nbsp;</u>') + '</p>' + (p.gloss && p.gloss.length ? '<p><small>' + p.gloss.map(([w, z]) => ruEsc(w) + ' ' + ruEsc(z)).join('　') + '</small></p>' : ''), L: p.blanks.map(b => { const o = mix(); return {t: '(　　) ' + one(b, o).replace('<br>', '').replace('"op"', '"op oi"'), a: '<b>' + abc[o.indexOf(b.c)] + '</b>　' + ruEsc(b.o[b.c]) + '　<small>' + ruEsc(String(b.why || '').replace(/\*\*/g, '')) + '</small>'}; })}; });
+    const f = document.createElement('iframe'); f.style.cssText = 'position:fixed;width:0;height:0;border:0'; f.id = 'exFrame';
+    f.srcdoc = '<!doctype html><meta charset="utf-8"><title>會考模擬卷</title><style>@page{size:A4;margin:11mm 15mm}body{font:11pt/1.42 Georgia,"Noto Serif TC","PMingLiU",serif;color:#111}h1{font-size:17pt;margin:0 0 4pt}h2{font-size:12.5pt;margin:10pt 0 4pt}.m{margin:0 0 6pt}ol{margin:0;padding-left:20pt}li{margin:0 0 5pt;break-inside:avoid}u{text-underline-offset:2pt;white-space:nowrap}.op{display:flex;flex-wrap:wrap;gap:0 16pt}.op.oi{display:inline-flex;vertical-align:top}.ps{margin:4pt 0;text-align:justify}section+section{break-before:page}.an{font-size:10.5pt;columns:2;column-gap:10mm}.an li{margin-bottom:4pt}</style><section><h1>會考模擬卷</h1><p class="m">班級 ______　座號 ______　姓名 ____________　答對 ______ / 25　（20 分鐘）</p><h2>一、單題</h2><ol>' + S.map(x => '<li>' + x.t + '</li>').join('') + '</ol><h2>二、題組</h2>' + C.map((c, n) => c.h + '<ol start="' + (16 + n * 5) + '">' + c.L.map(x => '<li>' + x.t + '</li>').join('') + '</ol>').join('') + '</section><section><h1>答案和詳解</h1><ol class="an">' + S.concat(C.flatMap(c => c.L)).map(x => '<li>' + x.a + '</li>').join('') + '</ol></section>';
+    f.onload = () => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 60000); }; document.body.append(f); M.textContent = '每按一次都是新的一份。';
+  } catch (e) { M.textContent = '題目載不下來，再按一次試試看。'; }
+};
 
 // 全班常錯單字
 dash.draw('wordRows', (tb) => {

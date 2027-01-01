@@ -425,6 +425,7 @@ def _chunks_ok():   # 切開的題目（docs/items/）拼回來要跟 bank.json 
         if L != sorted(want): return False
     return m2['v'] == meta['v'] and meta.get('n') == len(b) and all(c['v'] == meta['v'] for c in fs) and unchunk(fs, len(b)) == b
 if not _chunks_ok(): errs.append('docs/items/ 拼起來跟 bank.json 不一樣：先跑 python3 tools/split_bank.py；還是不行就是 chunks 的規則壞了')
+if "const MKV = '%s'" % _stamp(['mock.js']) not in _web: errs.append('會考模擬卷改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 if "const TRV = '%s'" % _stamp(['tour.js']) not in _web: errs.append('寒假環島改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 if "const MYV = '%s'" % _stamp(['mystery.js', 'mystery-cases.js', 'mystery-room.js']) not in _web: errs.append('劇本殺改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 from split_bank import page_ver as _pv
