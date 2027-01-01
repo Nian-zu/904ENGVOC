@@ -1780,7 +1780,11 @@ const br = t => esc(t).replace(/\n/g, '<br>');
 const TTS = {
   ok: 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window,
   auto: false, voice: null,
-  pick(){ if (!this.ok) return null; const vs = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang));
+  // 蘋果的裝置有一堆搞笑的聲音（Bells、Bubbles、Whisper…）排在最前面，不濾掉會抽到它們
+  odd: /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Hysterical|Jester|Junior|Kathy|Organ|Pipe Organ|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i,
+  en(){ const V = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang)), G = V.filter(v => !this.odd.test(v.name)); return G.length ? G : V; },
+  man(){ const G = this.en().filter(v => v !== this.voice && /\b(male|aaron|alex|andrew|arthur|christopher|daniel|david|eric|evan|george|guy|james|mark|nathan|oliver|ryan|tom)\b/i.test(v.name) && !/female/i.test(v.name)); return G.find(v => /en[-_]US/i.test(v.lang)) || G[0] || null; },
+  pick(){ if (!this.ok) return null; const vs = this.en();
     this.voice = vs.find(v => /en[-_]US/i.test(v.lang) && /Google|Samantha|Microsoft (Aria|Jenny|Zira)/i.test(v.name)) || vs.find(v => /en[-_]US/i.test(v.lang)) || vs[0] || null; return this.voice; },
   say(list, rate){
     if (!this.ok) return; speechSynthesis.cancel();
@@ -5476,7 +5480,7 @@ function drawStory(){
 }
 
 // ===================== 📝 會考模擬卷（docs/mock.js，按了才下載）=====================
-const MKV = '04622e7f';   // mock.js 的版本，split_bank.py 會換
+const MKV = 'a90d6d82';   // mock.js 的版本，split_bank.py 會換
 let MKL = 0; const LSN = ['', '辨識句意', '基本問答', '言談理解'];
 const rdGot = () => { try { return JSON.parse(localStorage.getItem('read|' + $('seat').value) || '{}'); } catch (e) { return {}; } };
 const rdDay = () => { const L = (DATA && DATA.rd) || [], G = rdGot(); if (!L.length) return [-1, 0]; const k = Math.round(Date.parse(twToday()) / 864e5) % L.length; return [k, G[L[k][0]] != null]; };   // 今天的短文：全校同一篇，同學之間才聊得起來
@@ -7838,7 +7842,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '4b4c5eb4'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = 'aeda9dee'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;

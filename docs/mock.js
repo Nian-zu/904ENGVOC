@@ -102,7 +102,7 @@ window.MOCK = (function () {
   let LS = null, LSP = null, lk = 0, plays = 0, said = 0, sid = 0;
   const loadLs = () => LSP || (LSP = fetch('listen.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { const idx = j.q.map(q => DATA.bank.push({ k: 'listen', r: q.r, p: q.p, a: q.q || '', b: '', s: q.s, o: q.o, c: q.c, y: q.y, w: '', g: 'ls' + q.r, d: 9999, z: '' }) - 1); qiOf.m = null; LS = idx; }).catch(e => { LSP = null; throw e; }));
   const lsGet = () => { try { return JSON.parse(localStorage.getItem('listen|' + seat()) || '{}') || {}; } catch (e) { return {}; } }, lsQ = () => DATA.bank[S.items[lk]];
-  const voices = () => { const V = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang)), W = TTS.voice || TTS.pick(), M = V.find(v => v !== W && /\b(male|guy|david|mark|daniel|alex|fred|aaron|ryan|george|james|tom)\b/i.test(v.name) && !/female/i.test(v.name)); return { W, M }; };
+  const voices = () => { const W = TTS.voice || TTS.pick(); return { W, M: TTS.man() }; };
   function speak(q, rate, on){   // 一句一句唸；on(true) 開始、on(false) 唸完
     speechSynthesis.cancel(); const me = ++sid, V = voices(), L = q.s.map(x => x[0]), end = () => { if (me === sid) { said = 0; on(false); } }; said = 1; let began = 0;
     L.forEach((t, i) => { const man = /^M: /.test(t), u = new SpeechSynthesisUtterance(t.replace(/^[WM]: /, '')); u.lang = 'en-US'; u.rate = rate; const v = man && V.M || V.W; if (v) u.voice = v; u.pitch = man ? V.M ? 1 : .55 : q.p === 3 ? 1.15 : 1; u.onstart = () => { began = 1; }; if (i === L.length - 1) { u.onend = end; u.onerror = end; } speechSynthesis.speak(u); });
