@@ -736,7 +736,7 @@ body:not(.tabs) #setup>.tp[data-tab="free"]{display:none}#loginBox{gap:14px}#lgT
 .tfcard{border-color:#3f4f8f}.tfbar{position:relative;height:30px;border-radius:99px;background:#d9dcec;overflow:hidden;margin:6px 0}.tfbar i{position:absolute;inset:0 auto 0 0;background:#8fa0e6;border-radius:99px;transition:width .5s}.tfbar.ok i{background:#7fce9b}.tfbar b{position:absolute;inset:0;display:grid;place-items:center;color:#1c2321;font-size:.95rem}
 .tfwarn{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:#2b3154;color:#fff;border-radius:14px;padding:9px 14px;margin:8px 0;line-height:1.55}.tfwarn small{color:#dfe3ff}
 .tfmk{border:1px dashed #a0672a;border-radius:14px;padding:9px 12px;margin:8px 0}.tfrow{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;margin-top:7px}.tfrow small{display:block;color:var(--muted)}.tfrow.mine{outline:2px solid #a0672a;outline-offset:3px;border-radius:10px}.tfrow .sure{background:#c2412d;color:#fff}
-#rBx{border:2px solid #2f8a72;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.6}.bxup{display:flex;flex-wrap:wrap;gap:6px;margin:5px 0}.bxup span{border:1px solid var(--line);border-radius:99px;padding:3px 11px;background:var(--card);white-space:nowrap}
+#rJm{border:2px solid #b98a2e;border-radius:14px;padding:9px 14px 12px;margin:10px 0;line-height:1.6}#rJm .ico{vertical-align:-6px}.jmln{position:relative;height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0 4px}.jmln i{position:absolute;left:0;top:0;bottom:0;background:#f2a51f;border-radius:9px}.jmln i.o{background:#2f8a72}#rJm .ghostbtn{display:block;margin-top:8px}#rBx{border:2px solid #2f8a72;border-radius:14px;padding:9px 14px;margin:10px 0;line-height:1.6}.bxup{display:flex;flex-wrap:wrap;gap:6px;margin:5px 0}.bxup span{border:1px solid var(--line);border-radius:99px;padding:3px 11px;background:var(--card);white-space:nowrap}
 .bxcard{border-color:#2f8a72}.bxbtn{background:#2f7a66}.bxbtn:hover{background:#235f4f}.bxs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:end;text-align:center;margin:8px 0;line-height:1.3;font-size:1.25rem}.bxs span{display:grid;justify-items:center;gap:2px}.bxs b{font-size:1rem}.bxs i{display:block;width:70%;max-width:46px;background:#7cc4ae;border-radius:6px 6px 0 0}.bxs small{font-size:.74rem;color:var(--muted)}
 .jmcard{border-color:#5b7fc4}.jmg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:8px 0}@media (max-width:420px){.jmg{gap:4px}.jmg button{padding:7px 4px!important}}.jmg button{font:inherit;color:var(--ink);cursor:pointer;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:7px 8px;display:grid;gap:4px;text-align:center;line-height:1.25;min-height:62px}.jmg small{font-size:.78rem;color:var(--muted)}.jmg .full{border:2px solid #2f7a66}.jmg .full small{color:#2f7a66;font-weight:700}.jmb{position:relative;display:block;height:9px;border-radius:9px;background:var(--line);overflow:hidden}.jmb i{position:absolute;inset:0 auto 0 0;background:#a9c4ec}.jmb .d{background:#3f69b8}.jmbtn{background:#3f69b8}.jmbtn:hover{background:#32549a}
 .wbt{display:flex;gap:6px;background:var(--paper);border-radius:12px;padding:4px}.wbt button{flex:1;border:0;background:none;color:var(--muted);font:inherit;font-weight:700;min-height:42px;border-radius:9px;cursor:pointer}.wbt [aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.14)}.wba{display:flex;gap:8px;flex-wrap:wrap}.wba button{min-height:46px}.wbg{color:var(--muted);font-size:.92rem;font-weight:700;margin-top:4px}
@@ -1430,6 +1430,7 @@ mark.clue{background:linear-gradient(transparent 58%,#ffd75e 58%);color:inherit;
     <button type="button" class="ghostbtn hidden" id="rWAll"></button>
   </div>
   <div id="rLk" class="hidden"></div>
+  <div id="rJm" class="hidden" role="status"></div>
   <div id="rTrip" class="hidden"></div>
   <div id="rWay" class="hidden" role="status"></div>
   <div id="rBx" class="hidden" role="status"></div>
@@ -2589,7 +2590,7 @@ function next(){
   s.i++; if (s.i >= s.items.length) finish(); else show();
 }
 function finish(){ $('backBtn').textContent = session.wd === 4 ? '🗺️ 回到環島' : session.wd === 3 ? '🕵️ 回到案子' : session.wd === 2 ? '📖 回到故事' : session.wd ? '🏝️ 回單字島' : '回到設定';
-  const s = session; stFin(s); bxDone(s); tripEnd(s); wayEnd(s);
+  const s = session; stFin(s); jmNote(s); bxDone(s); tripEnd(s); wayEnd(s);
   if (s.qt) { clearInterval(s.qt.timer); s.qt = null; }
   if (s.surv) { clearInterval(s.surv.timer); s.items = s.items.slice(0, s.log.length); s.planned = s.items.length; $('quiz').classList.remove('survmode'); }
   if (s.duel && s.log.length) setTimeout(() => finishDuel(s), 300);
@@ -3513,6 +3514,15 @@ function bxDone(s){   // 每一份考卷都會更新等級；從回憶盒開始�
 const jmU = () => Array.from({length: JT_EXAM[1] - JT_EXAM[0] + 1}, (_, i) => JT_EXAM[0] + i);
 const jmLv = w => { const x = BX.m && BX.m.get(w); return x ? x[0] : -1; };
 const jmOf = u => { const W = (EX.land.jw || {})[u] || []; return {t: W.length, a: W.filter(w => jmLv(w) >= 1).length, b: W.filter(w => jmLv(w) >= 2).length}; };
+// 成績頁：這一份碰到幾個段考範圍的字、地圖往前走了多少。要在 bxDone 更新等級之前算。BOSS 也算（平常 bxDone 不管 BOSS，這裡順便把第一次答對的記起來）
+function jmNote(s){
+  const r = $('rJm'); r.classList.add('hidden'); if (!BX.m || BX.seat !== $('seat').value || !EX.land || !EX.land.jw || !s.log.length) return;
+  const J = new Set(jmU().flatMap(u => EX.land.jw[u] || [])), wOf = st => { if (isCn(st)) return ''; if (typeof st === 'object') { const q = clozeOf(st).blanks[st.b]; return q.o[q.c]; } return DATA.bank[st].k === 'cap' ? '' : DATA.bank[st].w; };
+  const T = new Set(s.items.slice(0, s.log.length).map(wOf).filter(w => J.has(w))), bad = new Set(s.wrong.map(w => wOf(w.st))), nw = [...T].filter(w => !bad.has(w) && jmLv(w) < 1); if (T.size < 3 && !nw.length) return;
+  const A = jmAll(), d = bxToday(), a = Math.min(A.t, A.a + nw.length), pc = x => x / A.t * 100; if (s.bs && nw.length) { nw.forEach(w => BX.m.set(w, bxStep(BX.m.get(w), true, d))); bxSave(); }
+  r.innerHTML = `${ico('🗺️', 26)} <b>${nw.length ? `段考範圍多會了 ${nw.length} 個字` : `這一份碰到 ${T.size} 個段考的字`}</b><div class="jmln" role="img" aria-label="段考範圍答對過 ${Math.round(pc(a))}%"><i style="width:${pc(a)}%"></i><i class="o" style="width:${pc(a - nw.length)}%"></i></div><small>U${JT_EXAM[0]}–U${JT_EXAM[1]} 的字，答對過 <b>${Math.round(pc(a))}%</b>${nw.length ? `：<span lang="en">${nw.slice(0, 6).map(esc).join(', ')}</span>${nw.length > 6 ? '…' : ''}` : ''}</small>${a < A.t && !s.jm ? '<button type="button" class="ghostbtn" id="rJmGo">先練不熟的 20 題</button>' : ''}`;
+  r.classList.remove('hidden'); if ($('rJmGo')) $('rJmGo').onclick = () => { back(); startJm(0); };
+}
 const jmAll = () => jmU().map(jmOf).reduce((s, x) => ({t: s.t + x.t, a: s.a + x.a, b: s.b + x.b}), {t: 0, a: 0, b: 0});
 async function drawJm(){
   const el = $('jmCard'); if (!BX.m || BX.seat !== $('seat').value) { el.classList.add('hidden'); return; }
@@ -4553,7 +4563,7 @@ const bossHow = b => ({
   shift: () => `每打掉一段血就換一張面具，規則也跟著換：${b.ph.map(p => PHASE[p.rule].join(' ')).join(' → ')}。心是共用的，換面具不會補。`
 }[b.rule] || (() => ''))();
 const bossSrc = b => b.dk ? `單字書到今天＋寂天 U${b.u[0]}–U${b.u[1]}・` + [...new Set(b.dk.flat())].map(x => DKZ[x]).join('、') : b.src === 'mine' ? '你最後一次答錯的字' : b.src === 'cloze' ? `寂天克漏字 U${b.u[0]}–U${b.u[1]}` : b.src === 'day' ? '單字書到今天・' + (b.k.includes('verb') ? '動詞變化，加寂天文法' : '例句')
-  : `寂天 U${b.u[0]}–U${b.u[1]}・` + b.j.map(x => ({e: '英翻中', c: '中翻英', s: '例句', g: '文法'})[x]).join('、');
+  : `寂天 U${b.u[0]}–U${b.u[1]}${b.u[0] < JT_EXAM[0] ? '（段考範圍多一點）' : ''}・` + b.j.map(x => ({e: '英翻中', c: '中翻英', s: '例句', g: '文法'})[x]).join('、');
 const bossSize = b => ({twin: () => `太陽、月亮各 ${b.heads[0]} 滴`, gates: () => `${b.hp} 道門・每道連對 ${b.need} 題`, doom: () => `血量 ${b.hp}・隕石 ${b.goal} 格`, haste: () => `血量 ${b.hp}・每題 ${b.sec} 秒，越來越快`, trial: () => `${b.hp} 題・時光倒流 ${b.pass} 次`, armor: () => `石甲 ${b.hp} 層`, greed: () => `寶箱 ${b.hp} 級`, bounce: () => `${b.hp} 題`, mine: () => `${b.hp / 2} 個字`, page: () => `血量 ${b.hp}・${b.pages} 篇文章`, heads: () => `3 顆頭各 ${b.heads[0]} 滴`, clock: () => `血量 ${b.hp}・時間 ${b.clock} 秒`, race: () => `${b.goal} 步`, swarm: () => `一開始 ${b.hp} 朵・滿 ${b.cap} 朵就輸`, bet: () => `血量 ${b.hp}・${b.n} 題`}[b.rule] || (() => '血量 ' + b.hp))()
   + (b.life ? '・' + '❤️'.repeat(b.life) : '') + (['armor', 'page'].includes(b.rule) ? '・不限時' : b.rule === 'heads' || b.rule === 'clock' || b.rule === 'shift' ? '' : b.rule === 'mist' || b.rule === 'haste' ? '' : `・每題 ${b.sec} 秒`) + (b.sk ? `<br>牠會壓制技能：一場最多用 ${b.sk} 次` : '') + (b.fresh ? '<br>優先出你沒做過的題' : '');
 const starsOf = n => '<span class="st" aria-label="' + n + ' 顆星">' + '★'.repeat(n) + '<i>' + '★'.repeat(3 - n) + '</i></span>';
@@ -4703,7 +4713,10 @@ async function mineReady(b, go){
 function bossPick(list, n, used, all){   // all＝沒做過的全部優先，不只一半
   const fresh = EX.seen && EX.seat === $('seat').value ? qi => !EX.seen.has(qidOf(qi)) : () => false, a = shuffle(list.slice()), out = [];
   const take = (xs, m) => { for (const qi of xs) { if (out.length >= m) break; const w = DATA.bank[qi].w; if (used.has(w)) continue; used.add(w); out.push(qi); } };
-  take(a.filter(fresh), all ? n : Math.ceil(n / 2)); take(a, n);
+  // 寂天的題目三分之二從段考範圍出：BOSS 是今日任務以外最多人玩的，段考地圖反而沒人點。玩的時候就順便準備到
+  const ex = a.filter(qi => DATA.bank[qi].k === 'jt' && DATA.bank[qi].u >= JT_EXAM[0] && DATA.bank[qi].u <= JT_EXAM[1]), m = ex.length < a.length ? Math.ceil(n * 2 / 3) : 0;
+  if (m) { take(ex.filter(fresh), all ? m : Math.ceil(m / 2)); take(ex, m); } const k = out.length;
+  take(a.filter(fresh), all ? n : k + Math.ceil((n - k) / 2)); take(a, n);
   return shuffle(out);
 }
 async function bossDecks(b){
@@ -5519,7 +5532,7 @@ function drawAgenda(){
   if (B && P.fed) { const h = B.need ? `${B.ate || 0} / ${B.need} 人餵過` : B.name; add(bstPic(B, 40), '餵聖獸', P.fed.today ? `今天餵了 ${P.fed.today} 枚` : h, () => goCard('bstCard'), P.fed.today > 0); }
   if (MNO()) add('🎲', '每日一關', g ? ((MNO().list.find(y => y.id === g) || {}).name || '一兩分鐘') + (mnVi(g) ? '・' + mnV(g).n : '') : '今天過關了', () => g ? openMini(g) : goCard('mnCard'), !g);
   if (O) { const C = O.chain, me = C.L[C.L.length - 1][1] === +s; add('🔗', '單字接龍', me ? '等別人接你的字' : `接 ${C.need.l || '任何'} 開頭的字`, openChain, C.my.d > 0 || me); const l = arTodo(O.arena).length; if (O.arena.L.length) add('🏟️', '擂台', l ? `${l} 座還沒過關` : '都打過了', () => openArena(), !l); }
-  if (CH.box && BX.m && BX.seat === s && EX.land && EX.land.jw) { const J = jmAll(); if (J.t) add('🗺️', '段考地圖', `答對過 ${Math.round(J.a / J.t * 100)}%`, () => goCard('jmCard'), J.b === J.t); }
+  if (CH.box && BX.m && BX.seat === s && EX.land && EX.land.jw) { const J = jmAll(), X = CH.exam, n = X ? Math.round((Date.parse(X[0]) - Date.parse(twToday())) / 864e5) : 0; if (J.t) add('🗺️', !X ? '段考地圖' : n > 0 ? `段考倒數 ${n} 天` : '段考加油', `U${JT_EXAM[0]}–U${JT_EXAM[1]} 答對過 ${Math.round(J.a / J.t * 100)}%`, () => goCard('jmCard'), J.b === J.t, X && n > 0 && J.a < J.t); }
   { const g = gmGet(), w = GMK.filter(k => (g[k] || '').length >= 4).map(k => [k, [...g[k]].filter(x => x === '1').length / g[k].length]).sort((a, b) => a[1] - b[1])[0]; if (w && w[1] < .75) add('📐', '文法小教室', `最近常錯：${WK[w[0]][0]}`, () => openGm(w[0]), g._d === twToday()); }
   if (CH.box && BX.m && BX.seat === s) { const d = bxToday(), w = [...BX.m].reverse().filter(([w, x]) => !x[0] && x[1] < d && x[1] > d - 5 && wbZh(w)).sort((a, b) => b[1][1] - a[1][1]).slice(0, 3).map(x => x[0]); if (w.length > 2) add('📖', '卡住的字', w.join(', '), () => openWb(0), wbSeen()); }
   if (CH.box && BX.m && BX.seat === s) add('📦', '回憶盒', BX.day === bxToday() ? '今天複習過了' : '10 個快忘記的字', () => startBox(), BX.day === bxToday());
@@ -7745,7 +7758,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '545ea67c'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = 'e876c840'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;

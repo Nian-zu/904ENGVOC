@@ -433,6 +433,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     thief: (function () { try { return thiefFor_(s, fresh); } catch (e) { return null; } })(),   // 守夜和夜賊
     year: yearOn_(s) ? YEAR.y : 0,   // 年度回顧開放中
     box: 1,   // 回憶盒：網頁看到這個才去拿、才顯示
+    exam: (function () { try { return examDay_(); } catch (e) { return null; } })(),   // 段考倒數
     kase: (function () { try { return caseFor_(s, fresh); } catch (e) { return null; } })(),   // 本週案件
     isle: (function () { try { return lampFor_(s, fresh); } catch (e) { return null; } })(),   // 燈塔、隱藏地圖、我的小島
     tour: (function () { try { return tourFor_(s); } catch (e) { return null; } })(),   // 寒假環島
@@ -1910,10 +1911,10 @@ function settings_() {
 }
 function setting_(name) { const v = settings_()[name]; return v == null ? '' : v; }
 // 每次開頁都要看的設定放快取一分鐘，不然每個人登入都為了這兩格去開一次試算表。密碼那些不放進快取
-const SETC = ['停課日', '夜賊'];
+const SETC = ['停課日', '夜賊', '段考日'];
 function settingC_(name) {
-  const c = CacheService.getScriptCache(), h = c.get('setc1'); if (h) return JSON.parse(h)[name] || '';
-  const o = {}; SETC.forEach(function (k) { o[k] = String(setting_(k)); }); c.put('setc1', JSON.stringify(o), 60); return o[name] || '';
+  const c = CacheService.getScriptCache(), h = c.get('setc2'); if (h) return JSON.parse(h)[name] || '';
+  const o = {}; SETC.forEach(function (k) { o[k] = String(setting_(k)); }); c.put('setc2', JSON.stringify(o), 60); return o[name] || '';
 }
 // 7:50、07:50、時間格式的儲存格 → "07:50"；看不懂就回空字串
 function hhmm_(v) {
@@ -5222,6 +5223,10 @@ function offLoad_() {   // 「設定」分頁的「停課日」：2027-03-12，�
   OFF_ = 1; OFFX.length = 0;
   const v = settingC_('停課日'), day = function (t) { const m = String(t).match(/(\d{4})\D(\d{1,2})\D(\d{1,2})/); return m ? m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : ''; };
   (v instanceof Date ? fmt_(v, 'yyyy-MM-dd') : String(v || '')).split(/[,，、;；\s]+/).forEach(function (x) { const a = x.split(/[~～至]/).map(day); if (a[0]) OFFX.push(a[1] ? a[0] + '~' + a[1] : a[0]); });
+}
+function examDay_() {   // 「設定」分頁的「段考日」：2027-01-13 或 2027-01-13~2027-01-14。填了首頁才會倒數，過了自己消失
+  const m = String(settingC_('段考日')).match(/(\d{4})\D(\d{1,2})\D(\d{1,2})/g), p = function (t) { const a = t.split(/\D/); return a[0] + '-' + ('0' + a[1]).slice(-2) + '-' + ('0' + a[2]).slice(-2); }; if (!m) return null;
+  const a = p(m[0]), b = m[1] ? p(m[1]) : a, t = fmt_(new Date(), 'yyyy-MM-dd'); return t <= b && shift_(t, 21) >= a ? [a, b] : null;
 }
 function beastFrom_() {   // 從哪天開始會餓：記在指令碼屬性。晚部署的話就往後延，才不會一部署牠就已經餓死了
   if (FROM_) return FROM_;
