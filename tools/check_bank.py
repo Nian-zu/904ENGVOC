@@ -268,8 +268,9 @@ for nm, fn in (('extra', 'answer-key-extra.json'), ('jt', 'answer-key-jt.json'),
     if os.path.exists(fp):
         spaces[nm] = {int(x) for x in json.load(open(fp, encoding='utf-8'))}
 spaces['read'] = {x for x in spaces.get('extra', ()) if 79000 <= x <= 79999}; spaces['extra'] = spaces.get('extra', set()) - spaces['read']   # 閱讀測驗的答案跟附加題型放同一個檔案
-_rd = {q['r']: q for p in json.load(open(os.path.join(ROOT, 'docs', 'reading.json'), encoding='utf-8'))['p'] for q in p['q']}
-if set(_rd) != spaces['read'] or any(KX[str(r)][0] != q['c'] for r, q in _rd.items()): E('閱讀測驗的題目和答案檔對不起來：跑 python3 tools/build_reading.py')
+_J = lambda f: json.load(open(os.path.join(ROOT, 'docs', f), encoding='utf-8'))
+_rd = {q['r']: q for p in _J('reading.json')['p'] for q in p['q']}; _rd.update({q['r']: q for q in _J('listen.json')['q']})
+if set(_rd) != spaces['read'] or any(KX[str(r)][0] != q['c'] for r, q in _rd.items()): E('閱讀、聽力的題目和答案檔對不起來：跑 python3 tools/build_reading.py 和 build_listen.py')
 for e in idspace.check(spaces):
     E(e)
 

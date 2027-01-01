@@ -11,7 +11,7 @@ build_extra.py 會重寫那個檔案，所以這支要排在它後面（build.sh
 import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, OUT, KEY = (os.path.join(ROOT, *p) for p in (('tools', 'reading', 'passages.txt'), ('docs', 'reading.json'), ('docs', 'answer-key-extra.json')))
-BASE = 79000
+BASE, END = 79000, 79500   # 79500 以後是聽力（build_listen.py）
 
 
 def parse(text):
@@ -37,6 +37,7 @@ def parse(text):
             P[-1]['tx'].append([a, z])
     zh = lambda s: bool(re.search(r'[\u4e00-\u9fff]', s))
     seen = set()
+    if len(P) > (END - BASE) // 10: bad.append('題號放不下了')
     for n, p in enumerate(P):
         T = f'〈{p["t"][1]}〉'
         if p['id'] in seen: bad.append(T + '代號重複')
@@ -59,7 +60,7 @@ def main():
     P, bad = parse(open(SRC, encoding='utf-8').read())
     if bad: print('\n'.join(bad)); sys.exit(1)
     json.dump({'p': P}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    K = {k: v for k, v in json.load(open(KEY, encoding='utf-8')).items() if not BASE <= int(k) < BASE + 1000}
+    K = {k: v for k, v in json.load(open(KEY, encoding='utf-8')).items() if not BASE <= int(k) < END}
     for p in P:
         for q in p['q']: K[str(q['r'])] = [q['c'], '', '閱讀']   # 單字那一格留空：填了標題，回憶盒會把它當成一個單字
     json.dump(K, open(KEY, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

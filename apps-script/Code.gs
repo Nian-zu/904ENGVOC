@@ -118,7 +118,7 @@ function doPost0_(e) {
     let key = loadKey_();
     // 新加的克漏字題號可能還不在快取裡：缺題號就重新抓一次答案檔
     if (answers.some(function (a) { return !key[parseInt(a[0], 10)]; })) key = loadKey_(true);
-    const kindZh = { word: '單字', verb: '動詞變化', prep: '介系詞', cloze: '克漏字', sense: '一字多義', phrase: '片語', cap: '會考文法', jt: '寂天', tb: '課本', read: '閱讀' };
+    const kindZh = { word: '單字', verb: '動詞變化', prep: '介系詞', cloze: '克漏字', sense: '一字多義', phrase: '片語', cap: '會考文法', jt: '寂天', tb: '課本', read: '閱讀', listen: '聽力' };
     let range = String(body.range || '').slice(0, 120);
     const redo = range.indexOf('錯題重做') >= 0 ? 1 : 0;
     let right = 0;
@@ -172,7 +172,7 @@ function doPost0_(e) {
     const total = Math.max(answered, planned);
     const score = Math.round(right / answered * 100);
     const seconds = Math.max(0, Math.min(36000, parseInt(body.seconds, 10) || 0));
-    const kinds = { all: '全部', word: '單字', verb: '動詞變化', prep: '介系詞', cloze: '克漏字', sense: '一字多義', phrase: '片語', cap: '會考文法', jt: '寂天', tb: '課本', read: '閱讀' };
+    const kinds = { all: '全部', word: '單字', verb: '動詞變化', prep: '介系詞', cloze: '克漏字', sense: '一字多義', phrase: '片語', cap: '會考文法', jt: '寂天', tb: '課本', read: '閱讀', listen: '聽力' };
 
     // 台灣時間
     const now = new Date();
@@ -535,7 +535,7 @@ function boardCore_(p) {
   const pk = period === 'lmonth' ? 'month' : period === 'lweek' || isW ? 'week' : period;   // 門檻、稱號用的期間種類
 
   // type=word|verb|prep|cloze：只算這種題型（用「作答明細」逐題資料）；不給就是全部題型（用「成績」）
-  const TYPE_ZH = { word: '單字', verb: '動詞變化', prep: '介系詞', cloze: '克漏字', sense: '一字多義', phrase: '片語', cap: '會考文法', jt: '寂天', tb: '課本', read: '閱讀' };
+  const TYPE_ZH = { word: '單字', verb: '動詞變化', prep: '介系詞', cloze: '克漏字', sense: '一字多義', phrase: '片語', cap: '會考文法', jt: '寂天', tb: '課本', read: '閱讀', listen: '聽力' };
   const type = TYPE_ZH[p.type] ? p.type : 'all';
   // 只看某一班（cls=904／916）：其他班和老師帳號都不列入
   const keep = CLASSES.indexOf(p.cls) >= 0 ? function (xs) { return xs.filter(function (r) { return classOf_(r.seat) === p.cls; }); } : function (xs) { return xs; };
@@ -2201,7 +2201,7 @@ function profiles_() {
 // 網頁 index.html 的 HST 是同樣的順序。職業階級看主能力（HERO_NEED），也在網頁算。
 function stats_(dk, pets, days) {
   const n = function (ks) { return ks.reduce(function (t, k) { return t + ((dk[k] || {}).right || 0); }, 0); }, v = function (x) { return Math.min(99, Math.floor(1.6 * Math.sqrt(x))); };
-  return [v(n(['單字', '片語'])), v(n(['動詞變化', '介系詞'])), v(n(['克漏字', '一字多義', '會考文法', '閱讀'])), v(n(['寂天', '課本'])),
+  return [v(n(['單字', '片語'])), v(n(['動詞變化', '介系詞'])), v(n(['克漏字', '一字多義', '會考文法', '閱讀', '聽力'])), v(n(['寂天', '課本'])),
     Math.min(99, 3 * Object.keys(pets).reduce(function (t, k) { return t + petLv_(pets[k] || 0); }, 0)), Math.min(99, Math.floor(1.5 * days))];
 }
 function avMap_() {
