@@ -877,7 +877,7 @@ document.getElementById('bdOpen').onclick = async () => {
 // 會考模擬卷、閱讀測驗的紙本：組成跟學生頁的「會考模擬卷」（docs/mock.js）一樣
 const pRnd = L => L.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]), pAbc = 'ABCD', pOp = (q, ord, c) => '<span class="op' + (c || '') + '">' + ord.map((k, i) => '<span>(' + pAbc[i] + ') ' + ruEsc(q.o[k]) + '</span>').join('') + '</span>', pAns = (q, ord, why) => '<b>' + pAbc[ord.indexOf(q.c)] + '</b>　' + ruEsc(q.o[q.c]) + '　<small>' + ruEsc(why || '') + '</small>';
 function pRead(P, n0){   // 文章照原樣印，表格的列收成表；題號從 n0 開始
-  let h = '', t = ''; const end = () => { if (t) { h += '<table>' + t + '</table>'; t = ''; } }, talk = P.tx.some(x => /^[A-Z][a-z]+(, [★☆]+)?: /.test(x[0])), po = /公告|徵人|菜單|時刻表|通知/.test(P.kind); let para = [];
+  let h = '', t = ''; const end = () => { if (t) { h += '<table>' + t + '</table>'; t = ''; } }, talk = P.tx.some(x => /^[A-Z][a-z]+(, [★☆]+)?: /.test(x[0])), po = /公告|徵人|菜單|時刻表|通知|海報|規則|食譜/.test(P.kind); let para = [];
   const fl = () => { if (para.length) { h += '<p class="ps">' + para.join(' ') + '</p>'; para = []; } };
   P.tx.forEach(([a]) => { if (a[0] === '~') { fl(); t += '<tr>' + a.slice(1).split('|').map(x => '<td>' + ruEsc(x.trim()) + '</td>').join('') + '</tr>'; } else { end(); para.push(ruEsc(a)); if (talk || po) fl(); } }); fl(); end();
   return {h: '<div class="bx' + (po ? ' po' : '') + '"><h3>' + ruEsc(P.t[0]) + '</h3>' + h + '</div>', L: P.q.map(q => { const o = pRnd([0, 1, 2, 3]); return {t: '(　　) ' + ruEsc(q.q) + '<br>' + pOp(q, o), a: pAns(q, o, q.y)}; })};

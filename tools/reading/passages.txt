@@ -521,3 +521,504 @@ Let it be your coach, not your hands. || 讓它當你的教練，不要當你的
 - Your brain is a machine.
 - Your brain is tired.
 ! 前一句 The paper is not the goal，這句省略了 the goal：你的腦袋才是目標。 @3
+
+# braille | 人物 | Six Little Dots | 六個小點
+When Louis Braille was three years old, he hurt his eye with one of his father's tools. || Louis Braille 三歲的時候，被爸爸的工具弄傷了眼睛。
+Soon he could not see anything. || 不久之後，他什麼都看不見了。
+At his school for blind children, the books had big raised letters. They were so heavy and slow to read that the school had only a few. || 在他就讀的盲人學校，書上的字母又大又凸起來。這種書很重，讀起來又慢，學校只有幾本。
+One day, he heard about a way for soldiers to read messages at night with their fingers. || 有一天，他聽說有一種方法，讓士兵晚上可以用手指讀訊息。
+He loved the idea, but it was too difficult. So he worked on it for three years and made it simple: only six dots for each letter. || 他很喜歡這個點子，可是太難了。所以他花了三年，把它變簡單：每個字母只用六個點。
+He was only fifteen. Today, people all over the world still read with his dots. || 他那時候才十五歲。今天，全世界的人還在用他的點字閱讀。
+? What was the problem with the books at Louis's school?
+= They were heavy and slow to read.
+- They were too expensive to buy.
+- They were written for soldiers.
+- They had too many pictures.
+! 第三句：so heavy and slow to read（又重、讀起來又慢）。 @2
+? Where did Louis get his idea?
+= From a way that soldiers read at night.
+- From his father's tools.
+- From a book in the library.
+- From a teacher at his school.
+! 第四句：他聽說士兵晚上用手指讀訊息的方法。 @3
+? Which is true about Louis Braille?
+= He finished his system when he was a teenager.
+- He was born blind.
+- He was a soldier.
+- He used three dots for each letter.
+! He was only fifteen：十五歲就做出來了。他是三歲受傷才看不見的；每個字母用六個點，三是他花的年數。 @5
+
+# mugcake | 食譜 | A Cake in Five Minutes | 五分鐘的蛋糕
+You don't need an oven to make a cake. All you need is a big cup and a microwave. || 做蛋糕不需要烤箱，只要一個大杯子和一台微波爐。
+~ Flour | 4 spoons || 麵粉｜4 匙
+~ Sugar | 2 spoons || 糖｜2 匙
+~ Milk | 3 spoons || 牛奶｜3 匙
+~ Oil | 1 spoon || 油｜1 匙
+~ Egg | 1 || 蛋｜1 顆
+Put the flour and sugar in the cup first. Then add the egg, milk, and oil, and mix well. || 先把麵粉和糖放進杯子，再加蛋、牛奶和油，攪拌均勻。
+Don't fill the cup more than halfway, or the cake will climb out! || 不要裝超過半杯，不然蛋糕會爬出來！
+Cook it for ninety seconds. Wait for two minutes before you eat it. The cup will be very hot. || 微波九十秒。等兩分鐘再吃，杯子會很燙。
+? What should you put in the cup first?
+= Flour and sugar.
+- Milk and oil.
+- The egg.
+- Hot water.
+! Put the flour and sugar in the cup first，first 就是「先」。 @6
+? Why shouldn't you fill the whole cup?
+= The cake gets bigger when it is cooked.
+- The cup will break.
+- The cake will not be sweet.
+- The microwave is too small.
+! the cake will climb out（蛋糕會爬出來）是好玩的說法，意思是蛋糕會膨脹、滿出來。 @7
+? Why should you wait for two minutes?
+= The cup is too hot to touch.
+- The cake needs more sugar.
+- You have to wash the microwave.
+- The egg is still cold.
+! 最後一句：The cup will be very hot。 @8
+
+# directions | 路線 | How to Get to My House | 怎麼到我家
+Hi, Leo! Here is how to get to my house from the MRT station. || 嗨，Leo！從捷運站到我家要這樣走。
+Take Exit 3 and go straight until you see a bakery. Don't go in, or you will never leave. || 從三號出口出來，直走到看見一家麵包店。不要進去，不然你會走不出來。
+Turn left at the bakery and walk past the park. || 在麵包店左轉，走過公園。
+You will come to a bridge. Don't cross it. Turn right before the bridge. || 你會走到一座橋。不要過橋，在橋前面右轉。
+My house is the third one on the right. It has a blue door and a fat orange cat in front of it. || 我家是右邊第三間，有藍色的門，門口有一隻胖橘貓。
+If you see a school, you have gone too far. || 如果看到學校，就是走過頭了。
+? Why does the writer say “you will never leave”?
+= The bakery is so good that Leo will want to stay.
+- The bakery has no door.
+- The bakery is very far away.
+- The bakery is closed today.
+! 這是開玩笑：麵包太好吃，進去就捨不得出來。 @1
+? What should Leo do when he comes to the bridge?
+= Turn right.
+- Turn left.
+- Cross it.
+- Go back to the station.
+! Don't cross it. Turn right before the bridge：不要過橋，右轉。 @3
+? What does it mean if Leo sees a school?
+= He has walked past the house.
+- He is almost at the bakery.
+- He should go into the school.
+- He took the wrong exit.
+! gone too far 是「走過頭」：學校在家的後面。 @5
+
+# nophone | 日記 | A Day Without My Phone | 沒有手機的一天
+Saturday, rainy. My phone fell into the toilet this morning. || 星期六，下雨。今天早上我的手機掉進馬桶了。
+For the first hour, I picked up my empty hand and looked at it eleven times. || 第一個小時，我把空空的手舉起來看了十一次。
+At lunch, I learned that my brother can draw. He has been drawing for two years! || 吃午餐的時候，我才知道我弟弟會畫畫。他已經畫兩年了！
+In the afternoon, I was so bored that I cleaned my desk. I found a letter from my best friend in elementary school. || 下午我無聊到去整理書桌，找到一封國小最好的朋友寫給我的信。
+I called her from the phone at home. We talked for an hour and laughed about our old teacher. || 我用家裡的電話打給她。我們聊了一個小時，笑以前的老師。
+Dad says the phone will be fixed on Monday. I told him there was no hurry. || 爸爸說手機星期一會修好。我跟他說不用急。
+? Why did the writer look at an empty hand?
+= The writer was used to looking at the phone.
+- The writer's hand was hurt.
+- The writer was learning to draw.
+- The writer wanted to wash it.
+! 手裡沒有手機，可是習慣還在，所以一直舉起手來看。 @1
+? What did the writer learn about the brother?
+= He can draw.
+- He broke the phone.
+- He writes letters.
+- He likes to clean.
+! 第三句：my brother can draw。住在一起兩年都沒發現。 @2
+? How did the writer feel at the end of the day?
+= It was not bad to have no phone.
+- It was terrible to have no phone.
+- Dad should fix the phone at once.
+- The writer wanted a new phone.
+! there was no hurry（不用急）：沒有手機的一天，其實過得很好。這題要從最後一句推論。 @5
+
+# honeybird | 短文 | The Bird That Shows the Way | 會帶路的鳥
+In some parts of Africa, there is a small brown bird called the honeyguide. || 在非洲的一些地方，有一種棕色的小鳥，叫做嚮蜜鴷。
+It loves to eat wax from bees' nests, but it cannot open the nests by itself. || 牠愛吃蜂巢裡的蠟，可是自己打不開蜂巢。
+So it looks for help from people. It makes a special sound and flies from tree to tree. || 所以牠找人幫忙。牠會發出特別的叫聲，從一棵樹飛到另一棵樹。
+People follow the bird until they find the nest. They use smoke to calm the bees and take the honey. || 人們跟著牠，直到找到蜂巢。他們用煙讓蜜蜂安靜下來，把蜂蜜拿走。
+Then the bird eats what is left. || 然後小鳥再吃剩下的。
+Nobody taught the bird to do this, and nobody keeps it in a cage. They are simply good partners. || 沒有人教牠這樣做，也沒有人把牠關在籠子裡。他們就是好夥伴。
+? Why does the bird need people?
+= It can't open the nests.
+- It can't fly very far.
+- It is afraid of smoke.
+- It can't find the nests.
+! 第二句：it cannot open the nests by itself。蜂巢是牠找到的，只是打不開。 @1
+? What does the bird eat in the end?
+= The wax that people leave behind.
+- The honey that people give it.
+- The bees in the nest.
+- The fruit on the tree.
+! 牠愛吃的是 wax（蠟），what is left 是人拿走蜂蜜以後剩下的東西。 @4
+? What is the best way to describe the bird and the people?
+= They help each other.
+- They are afraid of each other.
+- People catch the bird to sell it.
+- The bird steals honey from people.
+! 最後一句：good partners（好夥伴）。鳥帶路、人打開蜂巢，兩邊都有好處。 @5
+
+# clubs | 海報 | Join a Club! | 來參加社團！
+~ Club | Day | Place | Bring || 社團｜時間｜地點｜要帶的東西
+~ Cooking | Tuesday | Room 105 | An apron || 烹飪｜星期二｜105 教室｜圍裙
+~ Chess | Wednesday | The library | Nothing || 西洋棋｜星期三｜圖書館｜不用帶
+~ Hiking | Saturday | The school gate | Water and good shoes || 健行｜星期六｜校門口｜水和好走的鞋子
+~ Drama | Thursday | The music room | A loud voice || 戲劇｜星期四｜音樂教室｜大聲的嗓門
+All the clubs begin at 4:10 p.m., but the Hiking Club meets at 7 a.m. || 所有社團都是下午 4:10 開始，只有健行社是早上七點集合。
+You can try any club once before you join. Cooking Club members pay $200 for food. || 加入之前，每個社團都可以先試一次。烹飪社的社員要付 200 元材料費。
+? Mia has piano lessons every Tuesday and Thursday after school, and she doesn't like to get up early. Which club is best for her?
+= The Chess Club.
+- The Cooking Club.
+- The Hiking Club.
+- The Drama Club.
+! 星期二、四不行，烹飪和戲劇就不行；健行要早上七點，她不喜歡早起。只剩星期三的西洋棋。 @2
+? Which club costs money?
+= The Cooking Club.
+- The Chess Club.
+- The Hiking Club.
+- The Drama Club.
+! 最後一句：Cooking Club members pay $200。 @6
+? Why does the Drama Club ask people to bring “a loud voice”?
+= People need to speak loudly in a play.
+- The music room is very noisy.
+- They will sing songs together.
+- They want people to shout at each other.
+! 這是好玩的說法。演戲的時候聲音要大，台下才聽得到。 @4
+
+# baker | 訪問 | The Man Who Works While You Sleep | 你睡覺時他在工作
+Q: What time do you start work? || 問：你幾點開始工作？
+A: At one in the morning. When I go to work, some people are just going home. || 答：凌晨一點。我去上班的時候，有些人才正要回家。
+Q: Isn't it hard? || 問：不會很辛苦嗎？
+A: The first year was. I fell asleep on the bus and woke up in another city! || 答：第一年很辛苦。我在公車上睡著，醒來的時候已經到了另一個城市！
+Q: So why do you still do it? || 問：那你為什麼還繼續做？
+A: At six, the door opens, and the whole street smells like bread. An old man comes every day. He buys one bun, smells it, and smiles. He never says a word. || 答：六點開門的時候，整條街都是麵包香。有一位老先生每天都來，買一個麵包，聞一聞，然後笑一笑。他從來不說話。
+Q: And that is enough? || 問：這樣就夠了嗎？
+A: That is more than enough. || 答：這樣就非常夠了。
+? What happened in the baker's first year?
+= He slept past his stop on the bus.
+- He moved to another city.
+- He lost his job.
+- He opened a new bakery.
+! 在公車上睡著，醒來已經到別的城市，就是坐過站了。 @3
+? What does “That” mean in the last answer?
+= Seeing the old man's smile every day.
+- Getting a lot of money.
+- Sleeping during the day.
+- Talking to many people.
+! 前一段說的是老先生每天來買麵包、聞一聞、笑一笑。那個笑容對他來說就夠了。 @5
+? What do we know about the baker?
+= He likes his job.
+- He wants to change his job.
+- He works from six in the evening.
+- He goes to work by car.
+! more than enough（非常夠）表示他很滿足、喜歡這份工作。 @7
+
+# mirrors | 短文 | The Slow Elevator | 很慢的電梯
+People in a tall building were angry. “The elevator is too slow!” they said. || 一棟大樓裡的人很生氣。他們說：「電梯太慢了！」
+The owner asked some engineers for help. A faster elevator would cost a lot of money. || 屋主找工程師幫忙。換一台比較快的電梯要花很多錢。
+Then someone had a strange idea: put big mirrors next to the elevator doors. || 後來有人想到一個奇怪的點子：在電梯門旁邊放大鏡子。
+The elevator was still as slow as before, but people stopped complaining. || 電梯還是跟以前一樣慢，可是大家不再抱怨了。
+They were busy. They fixed their hair, checked their clothes, and looked at others without being noticed. || 他們很忙。他們整理頭髮、檢查衣服，還可以偷偷看別人。
+The real problem was not the time. It was having nothing to do. || 真正的問題不是時間，是沒事可做。
+? Why didn't the owner buy a faster elevator?
+= It was too expensive.
+- There was no space for it.
+- The engineers didn't know how to make one.
+- People liked the old one.
+! 第二句：would cost a lot of money（要花很多錢）。 @1
+? Why did people stop complaining?
+= The mirrors gave them something to do.
+- The elevator became faster.
+- They used the stairs.
+- The owner gave them money.
+! 電梯一樣慢，可是大家忙著照鏡子，就不覺得久了。 @4
+? What can we learn from this story?
+= Sometimes we need to find the real problem first.
+- New things are always better.
+- We should not look at mirrors too much.
+- Engineers are always right.
+! 最後兩句：真正的問題不是時間。找對問題，就不一定要花大錢。 @5
+
+# beachweather | 天氣預報 | This Week in Green Bay | 綠灣這一週
+~ Day | Weather | High | Wind || 星期｜天氣｜最高溫｜風
+~ Thursday | Rainy | 22°C | Strong || 星期四｜下雨｜22 度｜強風
+~ Friday | Cloudy | 25°C | Strong || 星期五｜多雲｜25 度｜強風
+~ Saturday | Sunny | 31°C | Light || 星期六｜晴天｜31 度｜微風
+~ Sunday | Sunny, rain at night | 30°C | Light || 星期日｜晴天，晚上有雨｜30 度｜微風
+Boats to Turtle Island will not go out when the wind is strong. || 風大的時候，到龜島的船不會開。
+On hot days, drink water often and don't stay in the sun from 11 a.m. to 2 p.m. || 天氣熱的時候要常喝水，早上十一點到下午兩點不要待在太陽下。
+? On which days can people take a boat to Turtle Island?
+= Saturday and Sunday.
+- Thursday and Friday.
+- Friday and Saturday.
+- Every day.
+! 風大船就不開。星期四、五是 Strong，六、日是 Light。 @5
+? The Lins want to camp on the beach for one night without getting wet. When should they go?
+= Saturday night.
+- Sunday night.
+- Thursday night.
+- Any night this week.
+! 星期日是白天晴天、晚上有雨，所以要選星期六晚上。 @4
+? What should people do on hot days?
+= Stay out of the sun around noon.
+- Swim from 11 a.m. to 2 p.m.
+- Drink water only at night.
+- Go out on a boat.
+! don't stay in the sun from 11 a.m. to 2 p.m.，就是中午前後不要曬太陽。 @6
+
+# beedance | 短文 | Dancing for Directions | 跳舞報路
+When a honeybee finds good flowers, it flies home to tell its sisters. But bees can't talk. They dance. || 蜜蜂發現好的花，會飛回家告訴姊妹們。可是蜜蜂不會說話，牠們用跳舞的。
+The bee runs in a straight line and shakes its body. Then it turns back and does it again. || 牠一邊走直線一邊搖身體，然後繞回來再做一次。
+The longer it shakes, the farther the flowers are. || 搖得越久，花就越遠。
+The line also shows the way. It tells the others which way to fly when they look at the sun. || 那條直線也指出方向，告訴大家看著太陽的時候要往哪裡飛。
+Inside the hive, it is completely dark, so the other bees can't see the dance. They feel it by standing very close. || 蜂巢裡面完全是黑的，所以其他蜜蜂看不見舞蹈。牠們站得很近，用感覺的。
+In a few minutes, hundreds of bees are on their way to the right flowers. || 幾分鐘之內，幾百隻蜜蜂就出發飛向正確的花。
+? What does it mean if the bee shakes for a long time?
+= The flowers are far away.
+- The flowers are very big.
+- The bee is tired.
+- The weather is bad.
+! 第三句：The longer…, the farther…（越久就越遠）。 @2
+? How do the other bees “read” the dance?
+= They stand close and feel it.
+- They watch it in the sun.
+- They listen to a song.
+- They smell the flowers.
+! 蜂巢裡是黑的，看不見，所以 They feel it by standing very close。 @4
+? What does the dance tell the other bees?
+= How far to fly and which way to go.
+- How many flowers there are.
+- What color the flowers are.
+- When the sun will go down.
+! 搖多久表示多遠（第三句），直線表示方向（第四句）。 @3
+
+# crackedpot | 故事 | The Pot with a Crack | 有裂縫的水罐
+Every day, a woman carried water home in two pots. One was perfect. The other had a crack, so half of its water was gone by the time she got home. || 每天，一個女人用兩個水罐挑水回家。一個完好無缺，另一個有裂縫，到家的時候水都漏掉一半了。
+The cracked pot felt sorry. “I am no good,” it said. “You work hard, but I lose your water.” || 有裂縫的水罐覺得很抱歉。它說：「我真沒用。你這麼辛苦，我卻把水漏掉了。」
+The woman smiled. “Look at the road when we walk home today.” || 女人笑了。「今天回家的時候，你看看路邊。」
+There were beautiful flowers, but only on the cracked pot's side. || 路邊有漂亮的花，可是只長在有裂縫的水罐那一邊。
+“I knew about your crack,” she said. “So I planted seeds on your side, and you watered them every day.” || 她說：「我知道你有裂縫，所以在你那一邊撒了種子，你每天都幫它們澆水。」
+“For two years, I have had fresh flowers on my table because of you.” || 「這兩年，因為有你，我的桌上一直有新鮮的花。」
+? Why did the cracked pot feel sorry?
+= It lost half of the water every day.
+- It was too heavy to carry.
+- It broke the other pot.
+- It didn't like the flowers.
+! 它有裂縫，到家的時候 half of its water was gone。 @0
+? Why were there flowers on only one side of the road?
+= The water from the cracked pot helped them grow.
+- The sun was stronger on that side.
+- People picked the flowers on the other side.
+- The perfect pot was on that side.
+! 女人在那一邊撒了種子，漏出來的水剛好幫花澆水。 @4
+? What does the story tell us?
+= A weak point can be useful in its own way.
+- We should buy a new pot when the old one breaks.
+- It is easy to grow flowers.
+- People should carry less water.
+! 裂縫本來是缺點，卻讓路邊開滿花。這題考整個故事的意思。 @5
+
+# poolrules | 規則 | Swimming Pool Rules | 游泳池規則
+1. Take a shower before you get into the pool. || 1. 下水之前先沖澡。
+2. Everyone must wear a swimming cap. You can borrow one for $20 at the front desk. || 2. 每個人都要戴泳帽。櫃檯可以租，20 元。
+3. Don't run. The floor is wet. || 3. 不要跑步，地板是濕的。
+4. Children under 12 must come with an adult. || 4. 未滿 12 歲的小孩要有大人陪。
+5. The deep pool is only for people who can swim 50 meters without stopping. || 5. 深水池只開放給可以一口氣游 50 公尺的人。
+6. Get out of the water when you hear the bell. We rest for ten minutes every hour. || 6. 聽到鈴聲就上岸。我們每小時休息十分鐘。
+? Sam forgot his swimming cap. What can he do?
+= Borrow one at the front desk.
+- Swim without a cap.
+- Use only the deep pool.
+- Take a shower first.
+! 第 2 條：忘了帶可以在櫃檯租，20 元。 @1
+? Who can use the deep pool?
+= Ella. She can swim 100 meters without a rest.
+- Jim. He is 11 and came by himself.
+- Kay. She can swim 30 meters.
+- Leo. He is learning to swim.
+! 第 5 條：要能一口氣游 50 公尺以上，只有 Ella 可以。 @4
+? What happens every hour?
+= Everyone leaves the water for a while.
+- The pool closes for the day.
+- Everyone has to take a shower.
+- The workers clean the front desk.
+! 第 6 條：聽到鈴聲要上岸，休息十分鐘。 @5
+
+# concert | 電子郵件 | About My Ticket | 關於我的票
+To: Star Hall. From: Nina Chen. || 收件人：星光廳。寄件人：Nina Chen。
+I bought two tickets for the show on May 20. My seats were C11 and C12. || 我買了五月二十日演出的兩張票，座位是 C11 和 C12。
+When we got there, a big pillar was right in front of C12. My sister listened to the whole show, but she only saw a piece of wood. || 我們到了才發現，C12 正前方有一根大柱子。我妹妹聽完整場演出，可是只看到一塊木頭。
+Nobody told us about it when we bought the tickets. || 買票的時候，沒有人告訴我們這件事。
+I don't want all my money back, because the music was wonderful. || 我沒有要全部退費，因為音樂很棒。
+But I think you should return half of the price of C12, and tell people about that seat before they buy it. || 可是我覺得你們應該退 C12 一半的錢，而且在別人買那個位子之前先說清楚。
+? What was wrong with seat C12?
+= People can't see the stage from there.
+- It was too far from C11.
+- It was broken.
+- Someone else was sitting there.
+! a big pillar was right in front of C12：前面有柱子擋住，只看得到木頭。 @2
+? What does Nina want?
+= Some money back for one seat.
+- All the money back for two seats.
+- Two free tickets for the next show.
+- A new seat for her sister.
+! 她說不要全部退，只要退 half of the price of C12（一張票的一半）。 @5
+? How did Nina feel about the music?
+= She loved it.
+- She thought it was too loud.
+- She couldn't hear it.
+- She was bored.
+! 第五句：the music was wonderful。 @4
+
+# bicycle | 年表 | How the Bicycle Grew Up | 腳踏車長大的過程
+~ 1817 | A man in Germany makes a bike with no pedals. People push the ground with their feet. || 1817｜德國有人做出沒有踏板的腳踏車，大家用腳推地前進。
+~ 1860s | Pedals are added to the front wheel. The ride is so rough that people call it “the boneshaker.” || 1860 年代｜前輪加上踏板。騎起來很顛，大家叫它「搖骨頭機」。
+~ 1870s | The front wheel becomes very big, so the bike goes faster. Falling off is dangerous. || 1870 年代｜前輪變得很大，所以騎得更快。摔下來很危險。
+~ 1885 | The “safety bicycle” has two wheels of the same size and a chain. It looks like the bikes we ride today. || 1885｜「安全腳踏車」有兩個一樣大的輪子，還有鏈條，看起來就像我們今天騎的。
+The safety bicycle changed people's lives. They could visit friends far away, and women could travel without asking for a ride. || 安全腳踏車改變了大家的生活。人們可以去看住得遠的朋友，女性也不用再拜託別人載。
+Not bad for a machine that began with no pedals. || 對一個一開始連踏板都沒有的機器來說，很不錯了。
+? Why did people call the bike of the 1860s “the boneshaker”?
+= It shook people a lot when they rode it.
+- It was made of bones.
+- It was very dangerous to fall off.
+- Only strong people could ride it.
+! The ride is so rough（很顛），顛到骨頭都在搖。 @1
+? Why did people make the front wheel bigger?
+= To go faster.
+- To make it safer.
+- To save money.
+- To carry more people.
+! 第三列：so the bike goes faster。大輪子轉一圈走得比較遠。 @2
+? Which bike is the most like our bikes today?
+= The one from 1885.
+- The one from 1817.
+- The one from the 1860s.
+- The one from the 1870s.
+! It looks like the bikes we ride today：兩個一樣大的輪子，加上鏈條。 @3
+
+# sloth | 短文 | Slow Is Smart | 慢就是聰明
+Sloths are so slow that small green plants grow on their hair. || 樹懶慢到毛上都長出了小小的綠色植物。
+It sounds lazy, but it is a good way to stay alive. || 聽起來很懶，其實是活下去的好方法。
+Sloths eat leaves, and leaves don't give much energy. Moving slowly saves it. || 樹懶吃葉子，葉子的能量不多。動得慢可以省力氣。
+Big birds and wild cats look for things that move. A slow, green sloth looks just like part of the tree. || 大鳥和野貓會找會動的東西。又慢又綠的樹懶，看起來就像樹的一部分。
+About once a week, a sloth climbs down to the ground to go to the bathroom. That is the most dangerous time of its week. || 大約一星期一次，樹懶會爬到地上上廁所。那是牠一星期裡最危險的時候。
+But sloths have a surprise: they are good swimmers! || 不過樹懶有一件讓人意外的事：牠們很會游泳！
+? Why is it good for sloths to have green hair?
+= It makes them look like part of a tree.
+- It keeps them warm at night.
+- It gives them something to drink.
+- It helps them swim.
+! 第四句：慢慢的、綠綠的，看起來就像樹的一部分，敵人不容易發現。 @3
+? Why do sloths move slowly?
+= Their food doesn't give them much energy.
+- They are afraid of falling.
+- They are always sick.
+- Their legs are too short.
+! leaves don't give much energy, Moving slowly saves it：吃的東西能量少，要省著用。 @2
+? When is a sloth in the most danger?
+= When it comes down to the ground.
+- When it is eating leaves.
+- When it is swimming.
+- When it is sleeping in a tree.
+! 第五句：一星期下來一次上廁所，是 the most dangerous time。 @4
+
+# cleaning | 兩種意見 | Should Students Clean Their School? | 學生應該打掃學校嗎？
+Every week, our school paper asks two students to write about the same question. || 每個星期，校刊都會請兩位學生寫同一個問題。
+Ivy: I think we should. When I have to clean the floor, I don't want to throw trash on it. || Ivy：我覺得應該。我自己要掃地的時候，就不會想亂丟垃圾。
+Ivy: We also learn to work with others. Nobody is too important to hold a broom. || Ivy：我們也學到跟別人合作。沒有人重要到不用拿掃把。
+Owen: I don't agree. We spend twenty minutes on it every day. That is more than an hour and a half a week. || Owen：我不同意。我們每天花二十分鐘打掃，一星期就超過一個半小時。
+Owen: I would like to use that time to rest or read. Also, cleaning the bathroom is not easy, and some things we use are not safe for kids. || Owen：我想用那些時間休息或看書。而且掃廁所不容易，有些用品對小孩也不安全。
+What do you think? Send your answer to the school paper before Friday. || 你覺得呢？請在星期五之前把你的答案寄給校刊。
+? What does Ivy mean by “Nobody is too important to hold a broom”?
+= Everyone should help with the cleaning.
+- Important people don't have to clean.
+- Brooms are very important.
+- Nobody wants to clean the school.
+! 意思是：再重要的人也應該一起打掃。 @2
+? Which is NOT one of Owen's reasons?
+= Cleaning makes students fight.
+- Cleaning takes a lot of time.
+- Cleaning the bathroom is hard.
+- Some cleaning things may be dangerous.
+! Owen 說了三件事：花時間、掃廁所不容易、有些用品不安全。沒有說會吵架。 @4
+? What can readers do?
+= Tell the school paper what they think.
+- Choose a new broom for the school.
+- Help Ivy clean the floor on Friday.
+- Ask Owen to read more books.
+! 最後一句：Send your answer to the school paper。 @5
+
+# lastquestion | 故事 | The Last Question | 最後一題
+The science test had ten questions. I knew the first nine. || 自然考卷有十題，前九題我都會。
+The last one said, “What is the name of the woman who cleans our classroom?” || 最後一題寫著：「打掃我們教室的阿姨叫什麼名字？」
+I thought it was a joke. I had seen her every day for two years. She was tall, with gray hair and a red bag. But I didn't know her name. || 我以為是開玩笑。兩年來我每天都看到她。她很高，頭髮灰灰的，背一個紅色的包包。可是我不知道她的名字。
+“Will the last question count?” someone asked. || 有人問：「最後一題算分嗎？」
+“Yes,” said the teacher. “You will meet many people in your life. They are all important, even if all you can do is smile and say hello.” || 老師說：「算。你們一輩子會遇到很多人，每個人都很重要，就算你只能對他笑一笑、說聲你好。」
+I got ninety. I also learned that her name is Mei-hua, and that she has a dog called Rocket. || 我考了九十分。我也知道了她的名字叫美華，她有一隻狗叫火箭。
+? How did the writer do on the last question?
+= The writer couldn't answer it.
+- The writer wrote a joke.
+- The writer got it right.
+- The writer asked the woman for help.
+! 第三句說不知道名字，最後考九十分：十題錯一題。 @2
+? Why did the teacher ask that question?
+= To teach students to care about the people around them.
+- To find out who cleaned the classroom.
+- To make the test easier.
+- To thank the students for cleaning.
+! 老師說每個人都很重要，就算只是笑一笑、打個招呼。 @4
+? What did the writer probably do after the test?
+= Talked to the woman.
+- Changed the answer.
+- Bought a dog.
+- Stopped talking to the teacher.
+! 後來連她的狗叫什麼名字都知道，表示去跟她聊過天了。文章沒有直接說，要推論。 @5
+
+# leaves | 短文 | Where Does the Yellow Come From? | 黃色是從哪裡來的？
+In autumn, green leaves turn yellow and red. Where does the yellow come from? || 秋天的時候，綠葉會變黃、變紅。黃色是從哪裡來的？
+The answer may surprise you: it was there all the time. || 答案可能會讓你嚇一跳：它一直都在。
+In summer, a leaf is a busy kitchen. It uses sunlight to make food, and the green in the leaf does this job. || 夏天的時候，葉子是一間忙碌的廚房。它用陽光製造食物，葉子裡的綠色就是做這個工作的。
+There is so much green that you can't see the yellow under it. || 綠色太多了，所以你看不見底下的黃色。
+When the days get shorter and colder, the tree closes the kitchen. The green goes away, and the yellow finally shows. || 白天變短、天氣變冷，樹就把廚房關起來。綠色消失了，黃色終於露出來。
+Red is different. Some trees make it only in autumn, when days are sunny and nights are cool. || 紅色不一樣。有些樹只有在秋天才會製造紅色，那時候白天晴朗、晚上涼爽。
+? Why can't we see the yellow in summer?
+= The green covers it.
+- It is made only in autumn.
+- The sun is too bright.
+- The leaves are too small.
+! 第四句：綠色太多，看不見底下的黃色。 @3
+? What does “the tree closes the kitchen” mean?
+= The leaves stop making food.
+- People stop cooking under the tree.
+- The tree dies.
+- The birds go away.
+! 前面把葉子比喻成廚房，關廚房就是不再製造食物。 @4
+? How is red different from yellow?
+= It is not in the leaves in summer.
+- It is always under the green.
+- It helps the tree make food.
+- It only shows on rainy days.
+! 黃色一直都在，紅色是有些樹到了秋天才製造的。 @5
+
+# bottle | 故事 | A Bottle from the Sea | 海上來的瓶子
+Jun found a bottle on the beach. There was a piece of paper inside. || 小俊在海灘上撿到一個瓶子，裡面有一張紙。
+It said, “I am nine years old. I live on a small island. There are only four children in my school. Is there anybody out there?” || 上面寫著：「我九歲，住在一個小島上。我們學校只有四個小孩。外面有人在嗎？」
+There was an address at the bottom, and the date was twenty-two years ago. || 最下面有一個地址，日期是二十二年前。
+Jun wrote back anyway. “Yes, there is,” he wrote. “Sorry I'm late.” || 小俊還是回信了。他寫道：「有。對不起，我遲到了。」
+A month later, he got a letter. The writer was now a teacher at the same little school. || 一個月後，他收到一封信。寫信的人現在是那間小學校的老師。
+“There are six children now,” she wrote, “and they all want to write to you.” || 她寫道：「現在有六個小孩了，他們都想寫信給你。」
+? How old was the writer of the bottle letter when Jun found it?
+= Thirty-one.
+- Nine.
+- Twenty-two.
+- Thirteen.
+! 寫的時候九歲，過了二十二年：9＋22＝31。 @2
+? Why did Jun say “Sorry I'm late”?
+= The question was asked twenty-two years ago.
+- He was late for school that day.
+- He forgot to send the letter.
+- He lost the bottle for a month.
+! 人家二十二年前問「有人在嗎」，他現在才回答，所以開玩笑說遲到了。 @3
+? What is true about the writer of the letter in the bottle?
+= She works at the school that she went to.
+- She left the island and never went back.
+- She has six children of her own.
+- She doesn't remember the bottle.
+! 第五句：a teacher at the same little school（同一間學校）。六個小孩是學生，不是她的孩子。 @4

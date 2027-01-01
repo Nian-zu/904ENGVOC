@@ -5481,7 +5481,7 @@ function drawStory(){
 }
 
 // ===================== 📝 會考模擬卷（docs/mock.js，按了才下載）=====================
-const MKV = 'a90d6d82';   // mock.js 的版本，split_bank.py 會換
+const MKV = '0d8bede9';   // mock.js 的版本，split_bank.py 會換
 let MKL = 0; const LSN = ['', '辨識句意', '基本問答', '言談理解'];
 const rdGot = () => { try { return JSON.parse(localStorage.getItem('read|' + $('seat').value) || '{}'); } catch (e) { return {}; } };
 const rdDay = () => { const L = (DATA && DATA.rd) || [], G = rdGot(); if (!L.length) return [-1, 0]; const k = Math.round(Date.parse(twToday()) / 864e5) % L.length; return [k, G[L[k][0]] != null]; };   // 今天的短文：全校同一篇，同學之間才聊得起來
@@ -7843,7 +7843,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = 'dbfb858d'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = 'c126e86a'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
