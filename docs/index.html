@@ -901,7 +901,7 @@ body:not(.tabs) #setup>.tp[data-tab="free"]{display:none}#loginBox{gap:14px}#lgT
 }
 .nmhero[data-hero]{cursor:pointer}.twpick button{color:#1c2321}
 .exmap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}.exmap button{font:inherit;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:0 0 7px;cursor:pointer;overflow:hidden;display:grid;gap:1px;line-height:1.35}.exmap button:disabled{opacity:.55;cursor:default}.exmap button.rec{border:2px solid #e0931a}.exmap .sc{position:relative;display:block;height:70px;margin-bottom:4px;background:#8fc7e8 50% 60%/cover}.exmap .sc i{position:absolute;right:6px;bottom:2px;font-style:normal;font-size:1.5rem;line-height:1;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}.exmap .sc em{position:absolute;left:5px;top:5px;font-style:normal;font-size:.7rem;font-weight:800;background:#ffd23f;color:#3d2212;border-radius:99px;padding:1px 8px}.exmap b,.exmap small,.exmap .qbar{margin:0 9px}.exmap b{font-size:.96rem}.exmap small{font-size:.76rem;color:var(--muted)}.exmap .qbar{height:6px;display:block;background:var(--line);border-radius:99px;overflow:hidden}.exmap .qbar i{display:block;height:100%}
-@media (max-width:640px){.exmap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.exmap{grid-template-columns:repeat(2,minmax(0,1fr))}.exmap .sc{height:50px}.exmap .sc i{font-size:1.2rem}}
 /* 旅程條：一般測驗的進度條變成一段路（trp-） */
 .trpbox{position:relative;display:flex;align-items:center;gap:8px}.trpbox .bar{flex:1}#tripBtn{font:inherit;font-size:1rem;line-height:1;width:38px;height:32px;padding:0;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:inherit;cursor:pointer}#tripBtn.hidden{display:none}.trip-on #tripBtn{position:absolute;top:5px;right:5px;z-index:5;background:rgba(255,255,255,.72);border-color:transparent;opacity:.85}
 .trip{position:relative;flex:1;min-width:0;height:98px;border-radius:14px;overflow:hidden;margin:0 0 10px;background:#8fd0f0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}.trip.hidden{display:none}#quiz.trip-on #qAv{display:none}#quiz.trip-on .bar{display:none}
@@ -7882,7 +7882,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = '602dfdb6'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = 'c1cf6387'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
