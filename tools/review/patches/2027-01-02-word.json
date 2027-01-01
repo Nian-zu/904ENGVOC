@@ -1,0 +1,1448 @@
+[
+{
+"key": "He is very |smart|. He gets full marks on every test.",
+"k": "word",
+"o": {
+"sharp": [
+"narrow",
+"thick",
+"thirsty",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "The baby likes to play with her |toes|.",
+"k": "word",
+"o": {
+"spoons": [
+"mistakes",
+"languages",
+"centuries",
+"kitchens",
+"pencils",
+"accidents"
+]
+}
+},
+{
+"key": "We |placed| the chairs around the table for the birthday party.",
+"k": "word",
+"o": {
+"collected": [
+"invited",
+"forgot"
+]
+}
+},
+{
+"key": "That was a |clever| way to open the jar.",
+"k": "word",
+"o": {
+"successful": [
+"hungry",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "I want to learn about Japanese |culture|.",
+"k": "word",
+"o": {
+"scenery": [
+"distance",
+"electricity",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+],
+"future": [
+"accident",
+"electricity",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich"
+]
+},
+"b": ", like its food and festivals.",
+"z": "我想了解日本文化，像是食物和節慶。"
+},
+{
+"key": "I couldn't |sleep| well last night.",
+"k": "word",
+"o": {
+"exercise": [
+"arrive",
+"borrow"
+],
+"park": [
+"borrow",
+"collect"
+]
+}
+},
+{
+"key": "It isn't |easy| to wake up early.",
+"k": "word",
+"o": {
+"terrible": [
+"thirsty",
+"delicious",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "The fire caused a lot of |damage|.",
+"k": "word",
+"o": {
+"danger": [
+"advice",
+"homework",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+],
+"garbage": [
+"advice",
+"homework",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "Harry is the |main| character of the story.",
+"k": "word",
+"o": {
+"mad": [
+"wet",
+"digital",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+],
+"wild": [
+"digital",
+"wet",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "The store sells many kinds of |products|.",
+"k": "word",
+"o": {
+"guides": [
+"accidents",
+"mistakes",
+"centuries",
+"kitchens",
+"pencils"
+],
+"projects": [
+"centuries",
+"mistakes",
+"kitchens",
+"pencils",
+"accidents"
+]
+}
+},
+{
+"key": "We must be ready for natural |disasters|.",
+"k": "word",
+"o": {
+"diseases": [
+"holidays",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
+]
+}
+},
+{
+"key": "Tell us about your |experience| in Japan.",
+"k": "word",
+"o": {
+"experiment": [
+"temperature",
+"electricity",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+],
+"center": [
+"temperature",
+"electricity",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+],
+"moment": [
+"distance",
+"electricity",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "He loves to |explore| new places.",
+"k": "word",
+"o": {
+"introduce": [
+"borrow",
+"melt"
+]
+}
+},
+{
+"key": "Something smells good in the |kitchen|.",
+"k": "word",
+"o": {
+"laundry": [
+"sentence",
+"century",
+"weather",
+"pencil",
+"sandwich",
+"accident"
+]
+},
+"b": ". What is Mom cooking?",
+"z": "廚房裡有東西好香，媽媽在煮什麼？"
+},
+{
+"key": "The food at this restaurant is |delicious|.",
+"k": "word",
+"o": {
+"rich": [
+"nervous",
+"careful",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Family is the most |important| thing to me.",
+"k": "word",
+"o": {
+"ordinary": [
+"nervous",
+"foreign",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Can you |arrange| a meeting for us?",
+"k": "word",
+"o": {
+"gather": [
+"borrow"
+]
+}
+},
+{
+"key": "Everyone makes mistakes. Nobody is |perfect|.",
+"k": "word",
+"o": {
+"excellent": [
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Please give me more |details|.",
+"k": "word",
+"o": {
+"deals": [
+"seasons",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
+]
+}
+},
+{
+"key": "Prices have gone up in |recent| years.",
+"k": "word",
+"o": {
+"difficult": [
+"angry",
+"hungry",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+],
+"present": [
+"hungry",
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+],
+"crazy": [
+"thirsty",
+"hungry",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "I use this |app| to learn English.",
+"k": "word",
+"o": {
+"newspaper": [
+"sandwich",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"accident"
+],
+"schedule": [
+"kitchen",
+"sandwich",
+"century",
+"weather",
+"pencil",
+"accident"
+]
+},
+"b": " on my phone to learn English.",
+"z": "我用手機上的這個應用程式學英文。"
+},
+{
+"key": "Which |company| do you work for?",
+"k": "word",
+"o": {
+"couple": [
+"weather",
+"season",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "Do you have any |plans| for tonight?",
+"k": "word",
+"o": {
+"courses": [
+"seasons",
+"languages",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
+]
+}
+},
+{
+"key": "This soap uses only |natural| ingredients.",
+"k": "word",
+"o": {
+"famous": [
+"angry",
+"hungry",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Don't worry about small |details|.",
+"k": "word",
+"o": {
+"emails": [
+"centuries",
+"oceans",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
+],
+"vehicles": [
+"centuries",
+"oceans",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
+]
+}
+},
+{
+"key": "The rules of this game are |simple|.",
+"k": "word",
+"o": {
+"fun": [
+"hungry",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+],
+"few": [
+"thirsty",
+"delicious",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Harry is the main |character| of the story.",
+"k": "word",
+"o": {
+"spirit": [
+"ticket",
+"kitchen",
+"century",
+"weather",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "He got his |education| in the U.S.",
+"k": "word",
+"o": {
+"vacation": [
+"weather",
+"temperature",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "We should |reduce| the use of plastic bags.",
+"k": "word",
+"o": {
+"announce": [
+"invite"
+]
+}
+},
+{
+"key": "This company makes high-quality |products|.",
+"k": "word",
+"o": {
+"projects": [
+"centuries",
+"mistakes",
+"kitchens",
+"pencils",
+"accidents"
+]
+}
+},
+{
+"key": "I |admire| my father for his hard work.",
+"k": "word",
+"o": {
+"understand": [
+"borrow",
+"deliver"
+]
+}
+},
+{
+"key": "The classroom is |empty|. Everyone went home.",
+"k": "word",
+"o": {
+"dirty": [
+"hungry",
+"nervous",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "|Anyway|, let's talk about something else.",
+"k": "word",
+"o": {
+"therefore": [
+"Yesterday",
+"Hardly"
+]
+}
+},
+{
+"key": "Mom gave me a big |hug|.",
+"k": "word",
+"o": {
+"hit": [
+"century",
+"season",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "If you have any |problems|, ask me.",
+"k": "word",
+"o": {
+"delays": [
+"centuries",
+"seasons",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
+]
+}
+},
+{
+"key": "He didn't study. |Instead|, he played games.",
+"k": "word",
+"o": {
+"indeed": [
+"Ago",
+"Hardly"
+]
+}
+},
+{
+"key": "|Almost| everyone came to the party.",
+"k": "word",
+"o": {
+"indeed": [
+"Tomorrow",
+"Yesterday"
+]
+}
+},
+{
+"key": "It's |illegal| to drive without a license.",
+"k": "word",
+"o": {
+"exciting": [
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "She is good at |art|.",
+"k": "word",
+"o": {
+"video": [
+"weather",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+},
+"b": ". She draws every day.",
+"z": "她擅長美術，每天都畫畫。"
+},
+{
+"key": "Are you |thirsty|? Here's some water.",
+"k": "word",
+"o": {
+"dirty": [
+"careful",
+"polite",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Don't leave |trash| on the beach.",
+"k": "word",
+"o": {
+"scissors": [
+"homework",
+"advice",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+],
+"cash": [
+"advice",
+"weather",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "|Nowadays|, many people shop online.",
+"k": "word",
+"o": {
+"therefore": [
+"Yesterday",
+"Hardly"
+]
+}
+},
+{
+"key": "He has a good |attitude| toward learning.",
+"k": "word",
+"o": {
+"mood": [
+"distance",
+"temperature",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "The night market is always |crowded|.",
+"k": "word",
+"o": {
+"narrow": [
+"thirsty",
+"careful",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Don't be |nervous|. Just relax.",
+"k": "word",
+"o": {
+"curious": [
+"delicious",
+"foreign",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Rain changed the |schedule| for the whole week.",
+"k": "word",
+"o": {
+"vacation": [
+"distance",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "We moved into a new |apartment|.",
+"k": "word",
+"o": {
+"church": [
+"mistake",
+"language",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+},
+"b": " on the third floor.",
+"z": "我們搬進三樓的新公寓。"
+},
+{
+"key": "New |technology| makes our lives easier.",
+"k": "word",
+"o": {
+"magic": [
+"weather",
+"homework",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "What is the |main| idea of this story?",
+"k": "word",
+"o": {
+"wrong": [
+"hungry",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "He gets |nervous| before every oral test.",
+"k": "word",
+"o": {
+"curious": [
+"delicious",
+"foreign",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Let's |review| what we learned today.",
+"k": "word",
+"o": {
+"enjoy": [
+"wear",
+"borrow"
+]
+}
+},
+{
+"key": "Look at that |cute| little puppy!",
+"k": "word",
+"o": {
+"hungry": [
+"correct",
+"expensive",
+"thirsty",
+"narrow",
+"delicious",
+"national"
+],
+"surprised": [
+"correct",
+"expensive",
+"thirsty",
+"narrow",
+"delicious",
+"national"
+]
+}
+},
+{
+"key": "Their second attempt was far more |successful|.",
+"k": "word",
+"o": {
+"valuable": [
+"hungry",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "I didn't want to hurt his |feelings|.",
+"k": "word",
+"o": {
+"injuries": [
+"tickets",
+"kitchens",
+"centuries",
+"pencils",
+"accidents",
+"mistakes"
+]
+}
+},
+{
+"key": "The |situation| is getting worse.",
+"k": "word",
+"o": {
+"solution": [
+"pencil",
+"sandwich",
+"century",
+"weather",
+"kitchen",
+"accident"
+]
+}
+},
+{
+"key": "\"How are you?\" \"I'm |fine|, thanks.\"",
+"k": "word",
+"o": {
+"cool": [
+"difficult",
+"necessary",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "The first question is very |easy|.",
+"k": "word",
+"o": {
+"ordinary": [
+"thirsty",
+"hungry",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "This book is really |interesting|.",
+"k": "word",
+"o": {
+"dangerous": [
+"thirsty",
+"hungry",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Students must wear their school |uniforms|.",
+"k": "word",
+"o": {
+"jackets": [
+"tickets",
+"mistakes",
+"centuries",
+"kitchens",
+"pencils",
+"accidents"
+]
+}
+},
+{
+"key": "The |noise| from the street kept him awake.",
+"k": "word",
+"o": {
+"stranger": [
+"century",
+"pencil",
+"weather",
+"kitchen",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "That was a |smart| way to save water.",
+"k": "word",
+"o": {
+"familiar": [
+"thirsty",
+"hungry",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "It was a hard |decision|.",
+"k": "word",
+"o": {
+"level": [
+"ocean",
+"noon",
+"moon",
+"mistake"
+]
+},
+"b": ". I thought about it for a week.",
+"z": "那是個困難的決定，我想了一個星期。"
+},
+{
+"key": "You can find more |information| online.",
+"k": "word",
+"o": {
+"trouble": [
+"kitchen",
+"century",
+"mistake"
+]
+}
+},
+{
+"key": "This is my favorite shoe |brand|.",
+"k": "word",
+"o": {
+"advertisement": [
+"weather",
+"accident",
+"century",
+"kitchen",
+"pencil",
+"sandwich"
+]
+}
+},
+{
+"key": "You can find anything on the |Internet|.",
+"k": "word",
+"o": {
+"cellphone": [
+"mistake",
+"sandwich",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"accident"
+]
+}
+},
+{
+"key": "He made a |rapid| recovery after the surgery.",
+"k": "word",
+"o": {
+"calm": [
+"delicious",
+"empty",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "They watched the |fireworks| from the flat roof.",
+"k": "word",
+"o": {
+"magic": [
+"mistakes",
+"languages",
+"centuries",
+"kitchens",
+"pencils",
+"accidents"
+]
+}
+},
+{
+"key": "The |national| exam is held twice a year.",
+"k": "word",
+"o": {
+"ordinary": [
+"thirsty",
+"narrow",
+"delicious",
+"expensive"
+]
+}
+},
+{
+"key": "This |app| works even without an internet signal.",
+"k": "word",
+"o": {
+"menu": [
+"accident",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich"
+]
+}
+},
+{
+"key": "What would you do in this |situation|?",
+"k": "word",
+"o": {
+"station": [
+"sandwich",
+"weather",
+"century",
+"kitchen",
+"pencil",
+"accident"
+]
+}
+},
+{
+"key": "After two hours, we |finally| got home.",
+"k": "word",
+"o": {
+"suddenly": [
+"yesterday",
+"tomorrow"
+]
+}
+},
+{
+"key": "She bought a new winter |coat|.",
+"k": "word",
+"o": {
+"cap": [
+"mistake",
+"language",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "Be |patient|. The bus will come soon.",
+"k": "word",
+"o": {
+"strong": [
+"delicious",
+"expensive",
+"thirsty",
+"narrow",
+"national"
+],
+"helpful": [
+"delicious",
+"expensive",
+"thirsty",
+"narrow",
+"national"
+]
+}
+},
+{
+"key": "Use this |coupon| to get a free drink.",
+"k": "word",
+"o": {
+"coin": [
+"mistake",
+"accident",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich"
+]
+}
+},
+{
+"key": "The final |exam| covers the last four units.",
+"k": "word",
+"o": {
+"quiz": [
+"accident",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich"
+]
+}
+},
+{
+"key": "I have |piano| lessons on Mondays.",
+"k": "word",
+"o": {
+"bicycle": [
+"weather",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "He gave me some |valuable| advice.",
+"k": "word",
+"o": {
+"generous": [
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "The streets are |quiet| early on Sunday morning.",
+"k": "word",
+"o": {
+"wet": [
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "I made a ham |sandwich| for lunch.",
+"k": "word",
+"o": {
+"soup": [
+"weather",
+"century",
+"kitchen",
+"pencil",
+"accident"
+]
+}
+},
+{
+"key": "Everything on the |menu| costs less before noon.",
+"k": "word",
+"o": {
+"shelf": [
+"accident",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich"
+]
+}
+},
+{
+"key": "They cooked a |traditional| dish for the festival.",
+"k": "word",
+"o": {
+"natural": [
+"thirsty",
+"careless",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "We waited an hour but |nothing| happened.",
+"k": "word",
+"o": {
+"everything": [
+"someone",
+"nobody"
+]
+}
+},
+{
+"key": "I'm |thirsty|. Can I have some water?",
+"k": "word",
+"o": {
+"dirty": [
+"careful",
+"expensive",
+"narrow",
+"delicious",
+"national"
+]
+}
+},
+{
+"key": "I don't like |crowded| places.",
+"k": "word",
+"o": {
+"complex": [
+"thirsty",
+"careless",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "She's a(n) |quick| learner and remembers everything.",
+"k": "word",
+"o": {
+"sharp": [
+"narrow",
+"wet",
+"thirsty",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "Each Pokémon (寶可夢) has a(n) |special| power.",
+"k": "word",
+"o": {
+"active": [
+"hungry",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "How |often| do you visit your grandma?",
+"k": "word",
+"o": {
+"early": [
+"already",
+"ago"
+]
+}
+},
+{
+"key": "Wear a helmet to stay |safe|.",
+"k": "word",
+"o": {
+"cute": [
+"delicious",
+"foreign",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "People go to the temple to |pray|.",
+"k": "word",
+"o": {
+"smoke": [
+"borrow"
+]
+}
+},
+{
+"key": "I bought two |tickets| for the concert.",
+"k": "word",
+"o": {
+"jackets": [
+"accidents",
+"centuries",
+"kitchens",
+"pencils",
+"mistakes"
+]
+}
+},
+{
+"key": "Who won the |race|?",
+"k": "word",
+"o": {
+"tour": [
+"weather",
+"kitchen",
+"century",
+"pencil",
+"sandwich",
+"accident"
+]
+},
+"b": "? I didn't see who ran the fastest.",
+"z": "誰贏了賽跑？我沒看到誰跑最快。"
+},
+{
+"key": "Every country has its own |customs|.",
+"k": "word",
+"o": {
+"mysteries": [
+"accidents",
+"centuries",
+"kitchens",
+"pencils",
+"mistakes"
+]
+}
+},
+{
+"key": "Taiwan has a long |history|.",
+"k": "word",
+"o": {
+"future": [
+"accident",
+"weather",
+"century",
+"kitchen",
+"pencil",
+"sandwich"
+]
+}
+},
+{
+"key": "I stayed home because I was |sick|.",
+"k": "word",
+"o": {
+"wet": [
+"delicious",
+"narrow",
+"thirsty",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "We walked along a(n) |narrow| path.",
+"k": "word",
+"o": {
+"empty": [
+"delicious",
+"thirsty",
+"national",
+"expensive"
+]
+}
+},
+{
+"key": "I had a strange |dream| last night.",
+"k": "word",
+"o": {
+"dress": [
+"century",
+"pencil",
+"mistake"
+]
+},
+"b": " last night and woke up at three.",
+"z": "我昨晚做了一個奇怪的夢，三點就醒了。"
+},
+{
+"key": "The two teams improved their |communication| this season.",
+"k": "word",
+"o": {
+"knowledge": [
+"weather",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+]
+}
+},
+{
+"key": "When did you start |collecting| stamps?",
+"k": "word",
+"o": {
+"saving": [
+"melting"
+]
+}
+}
+]

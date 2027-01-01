@@ -290,7 +290,13 @@
 ],
 "story": [
 "homework",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -382,7 +388,13 @@
 ],
 "nature": [
 "uniform",
-"headache"
+"headache",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -631,7 +643,12 @@
 ],
 "mouse": [
 "pencil",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -690,7 +707,12 @@
 ],
 "quality": [
 "weather",
-"umbrella"
+"umbrella",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -1245,7 +1267,13 @@
 ],
 "hospital": [
 "opinion",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -1336,7 +1364,12 @@
 ],
 "simple": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -1362,11 +1395,20 @@
 ],
 "helpful": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "careful": [
 "expensive",
-"ancient"
+"ancient",
+"thirsty",
+"narrow",
+"delicious",
+"national"
 ]
 }
 },
@@ -1562,7 +1604,13 @@
 ],
 "courage": [
 "noodle",
-"pumpkin"
+"pumpkin",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -2055,11 +2103,20 @@
 ],
 "jealous": [
 "salty",
-"delicious"
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ],
 "mad": [
 "salty",
-"digital"
+"digital",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2145,7 +2202,13 @@
 ],
 "seat": [
 "typhoon",
-"thunder"
+"thunder",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ],
 "end": "noodle"
 }
@@ -2306,6 +2369,14 @@
 "basic",
 "total",
 "valuable"
+],
+"successful": [
+"digital",
+"national",
+"thirsty",
+"narrow",
+"delicious",
+"expensive"
 ]
 }
 },
@@ -2342,7 +2413,21 @@
 ],
 "team": [
 "scissors",
-"umbrella"
+"umbrella",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
+],
+"subject": [
+"accident",
+"mistake",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich"
 ]
 }
 },
@@ -2472,7 +2557,13 @@
 ],
 "foreigner": [
 "vacation",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -2546,7 +2637,11 @@
 ],
 "boring": [
 "thirsty",
-"salty"
+"salty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2602,6 +2697,14 @@
 "deep",
 "late",
 "early"
+],
+"alive": [
+"empty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2790,7 +2893,11 @@
 "o": {
 "scared": [
 "delicious",
-"delicious"
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -2810,7 +2917,13 @@
 "o": {
 "mail": [
 "knowledge",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ],
 "exam": [
 "island",
@@ -2825,7 +2938,12 @@
 "o": {
 "fan": [
 "kitchen",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -2835,11 +2953,20 @@
 "o": {
 "lucky": [
 "cloudy",
-"cloudy"
+"cloudy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "confident": [
 "delicious",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -2849,12 +2976,26 @@
 "o": {
 "upset": [
 "snowy",
-"snowy"
+"snowy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "unhappy": [
 "digital",
 "convenient",
 "delicious"
+],
+"dizzy": [
+"careful",
+"polite",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2864,7 +3005,12 @@
 "o": {
 "center": [
 "weather",
-"umbrella"
+"umbrella",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -2874,7 +3020,12 @@
 "o": {
 "humorous": [
 "windy",
-"windy"
+"windy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2884,7 +3035,11 @@
 "o": {
 "dizzy": [
 "delicious",
-"delicious"
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -2894,7 +3049,12 @@
 "o": {
 "stupid": [
 "cloudy",
-"cloudy"
+"cloudy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2904,7 +3064,13 @@
 "o": {
 "record": [
 "bridge",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -2914,7 +3080,13 @@
 "o": {
 "material": [
 "throat",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -2924,7 +3096,12 @@
 "o": {
 "warm": [
 "rainy",
-"rainy"
+"rainy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2934,15 +3111,27 @@
 "o": {
 "last": [
 "sour",
-"sour"
+"sour",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "strong": [
 "delicious",
-"polite"
+"polite",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ],
 "traditional": [
 "delicious",
-"thirsty"
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -2952,7 +3141,12 @@
 "o": {
 "cheerful": [
 "cloudy",
-"cloudy"
+"cloudy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2962,7 +3156,12 @@
 "o": {
 "planet": [
 "kitchen",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -2972,7 +3171,12 @@
 "o": {
 "dangerous": [
 "honest",
-"cloudy"
+"cloudy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -2982,7 +3186,13 @@
 "o": {
 "gate": [
 "homework",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -2992,7 +3202,12 @@
 "o": {
 "rabbits": [
 "noises",
-"umbrella"
+"umbrella",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3002,7 +3217,12 @@
 "o": {
 "anxious": [
 "cloudy",
-"cloudy"
+"cloudy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3012,7 +3232,13 @@
 "o": {
 "floor": [
 "breakfast",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3022,7 +3248,11 @@
 "o": {
 "boring": [
 "thirsty",
-"cloudy"
+"cloudy",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3042,7 +3272,12 @@
 "o": {
 "useful": [
 "cloudy",
-"cloudy"
+"cloudy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "special": [
 "empty",
@@ -3057,7 +3292,11 @@
 "o": {
 "sharp": [
 "thirsty",
-"thirsty"
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3067,7 +3306,12 @@
 "o": {
 "wonderful": [
 "generous",
-"generous"
+"generous",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3087,7 +3331,13 @@
 "o": {
 "news": [
 "mountain",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3112,7 +3362,12 @@
 "o": {
 "bored": [
 "cheap",
-"cheap"
+"cheap",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "sad": [
 "digital",
@@ -3127,7 +3382,13 @@
 "o": {
 "route": [
 "opinion",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3147,7 +3408,12 @@
 "o": {
 "spirit": [
 "sandwich",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"accident"
 ]
 }
 },
@@ -3157,7 +3423,13 @@
 "o": {
 "schedule": [
 "umbrella",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3167,7 +3439,13 @@
 "o": {
 "search": [
 "furniture",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3177,7 +3455,12 @@
 "o": {
 "semester": [
 "weather",
-"umbrella"
+"umbrella",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3187,7 +3470,13 @@
 "o": {
 "laugh": [
 "cook",
-"cook"
+"cook",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3207,7 +3496,13 @@
 "o": {
 "heat": [
 "furniture",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3217,7 +3512,12 @@
 "o": {
 "familiar": [
 "difficult",
-"difficult"
+"difficult",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3227,7 +3527,12 @@
 "o": {
 "popular": [
 "lazy",
-"lazy"
+"lazy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3237,7 +3542,11 @@
 "o": {
 "tired": [
 "expensive",
-"expensive"
+"expensive",
+"thirsty",
+"narrow",
+"delicious",
+"national"
 ]
 }
 },
@@ -3247,7 +3556,13 @@
 "o": {
 "bee": [
 "umbrella",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3257,7 +3572,13 @@
 "o": {
 "comic": [
 "mountain",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3267,7 +3588,13 @@
 "o": {
 "knife": [
 "dentist",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3287,7 +3614,13 @@
 "o": {
 "magic": [
 "furniture",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3317,7 +3650,11 @@
 "o": {
 "weak": [
 "thirsty",
-"thirsty"
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3327,7 +3664,12 @@
 "o": {
 "young": [
 "cloudy",
-"cloudy"
+"cloudy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3337,11 +3679,20 @@
 "o": {
 "amazing": [
 "delicious",
-"delicious"
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ],
 "wild": [
 "polite",
-"honest"
+"honest",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3351,7 +3702,13 @@
 "o": {
 "choice": [
 "mountain",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3361,7 +3718,12 @@
 "o": {
 "boss": [
 "weather",
-"umbrella"
+"umbrella",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3381,7 +3743,13 @@
 "o": {
 "ticket": [
 "river",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3411,7 +3779,13 @@
 "o": {
 "contest": [
 "mountain",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3421,7 +3795,12 @@
 "o": {
 "young": [
 "cheap",
-"cheap"
+"cheap",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "dangerous": [
 "salty",
@@ -3436,7 +3815,13 @@
 "o": {
 "citizen": [
 "furniture",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3446,7 +3831,12 @@
 "o": {
 "mark": [
 "weather",
-"umbrella"
+"umbrella",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3456,7 +3846,13 @@
 "o": {
 "bedroom": [
 "vegetable",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3466,7 +3862,12 @@
 "o": {
 "prize": [
 "accident",
-"umbrella"
+"umbrella",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich"
 ]
 }
 },
@@ -3476,7 +3877,12 @@
 "o": {
 "sharp": [
 "sour",
-"sour"
+"sour",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3486,13 +3892,28 @@
 "ans": "insects",
 "o": {
 "victory": [
-"victories"
+"victories",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "robot": [
-"robots"
+"robots",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "freedom": [
-"freedoms"
+"freedoms",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3503,13 +3924,28 @@
 "a": "This recipe has been passed down for three ",
 "o": {
 "doorbell": [
-"doorbells"
+"doorbells",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "budget": [
-"budgets"
+"budgets",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "voice": [
-"voices"
+"voices",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3519,13 +3955,28 @@
 "ans": "tourists",
 "o": {
 "geography": [
-"umbrellas"
+"umbrellas",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "solution": [
-"solutions"
+"solutions",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "audience": [
-"audiences"
+"audiences",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3535,13 +3986,28 @@
 "ans": "vegetables",
 "o": {
 "opportunity": [
-"opportunities"
+"opportunities",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "belief": [
-"beliefs"
+"beliefs",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "symbol": [
-"symbols"
+"symbols",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3551,13 +4017,28 @@
 "ans": "dumplings",
 "o": {
 "decision": [
-"decisions"
+"decisions",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "vehicle": [
-"vehicles"
+"vehicles",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "education": [
-"umbrellas"
+"umbrellas",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3567,13 +4048,28 @@
 "ans": "bottles",
 "o": {
 "garbage": [
-"umbrellas"
+"umbrellas",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "memory": [
-"memories"
+"memories",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "ruler": [
-"rulers"
+"rulers",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "umbrellas": [
 "earthquakes",
@@ -3588,13 +4084,28 @@
 "ans": "visitors",
 "o": {
 "cough": [
-"coughs"
+"coughs",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "magic": [
-"umbrellas"
+"umbrellas",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "factory": [
-"factories"
+"factories",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3604,10 +4115,20 @@
 "ans": "minutes",
 "o": {
 "sock": [
-"socks"
+"socks",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "service": [
-"services"
+"services",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3617,13 +4138,28 @@
 "ans": "centimeters",
 "o": {
 "church": [
-"churches"
+"churches",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "ocean": [
-"oceans"
+"oceans",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "visitor": [
-"visitors"
+"visitors",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3633,10 +4169,20 @@
 "ans": "beans",
 "o": {
 "career": [
-"careers"
+"careers",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "thousand": [
-"thousands"
+"thousands",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3646,13 +4192,28 @@
 "ans": "lips",
 "o": {
 "textbook": [
-"textbooks"
+"textbooks",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "resource": [
-"resources"
+"resources",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "ocean": [
-"oceans"
+"oceans",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3662,10 +4223,20 @@
 "ans": "beans",
 "o": {
 "career": [
-"careers"
+"careers",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "thousand": [
-"thousands"
+"thousands",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3675,10 +4246,20 @@
 "ans": "noodles",
 "o": {
 "valentine": [
-"valentines"
+"valentines",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "flu": [
-"umbrellas"
+"umbrellas",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3689,13 +4270,28 @@
 "a": "His ",
 "o": {
 "vegetable": [
-"vegetables"
+"vegetables",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "citizen": [
-"citizens"
+"citizens",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "lecture": [
-"lectures"
+"lectures",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3705,13 +4301,28 @@
 "ans": "emotions",
 "o": {
 "schedule": [
-"schedules"
+"schedules",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "pumpkin": [
-"pumpkins"
+"pumpkins",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "case": [
-"cases"
+"cases",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3721,13 +4332,28 @@
 "ans": "emotions",
 "o": {
 "schedule": [
-"schedules"
+"schedules",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "pumpkin": [
-"pumpkins"
+"pumpkins",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "case": [
-"cases"
+"cases",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3737,13 +4363,28 @@
 "ans": "vegetables",
 "o": {
 "opportunity": [
-"opportunities"
+"opportunities",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "belief": [
-"beliefs"
+"beliefs",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "symbol": [
-"symbols"
+"symbols",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3753,10 +4394,20 @@
 "ans": "materials",
 "o": {
 "weekday": [
-"weekdays"
+"weekdays",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "mood": [
-"moods"
+"moods",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3766,13 +4417,28 @@
 "ans": "relatives",
 "o": {
 "stranger": [
-"strangers"
+"strangers",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "notebook": [
-"notebooks"
+"notebooks",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ],
 "media": [
-"umbrellas"
+"umbrellas",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -3824,7 +4490,13 @@
 "o": {
 "success": [
 "typhoon",
-"headache"
+"headache",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -3909,7 +4581,11 @@
 "o": {
 "recent": [
 "thirsty",
-"digital"
+"digital",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -3986,6 +4662,23 @@
 "pumpkin",
 "noodle",
 "forest"
+],
+"pilot": [
+"ticket",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+],
+"website": [
+"kitchen",
+"accident",
+"century",
+"weather",
+"pencil",
+"sandwich"
 ]
 }
 },
@@ -4029,9 +4722,27 @@
 ],
 "test": [
 "noodle",
-"pumpkin"
+"pumpkin",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
+],
+"contest": [
+"sandwich",
+"pencil",
+"mistake"
+],
+"competition": [
+"pencil",
+"sandwich",
+"mistake"
 ]
-}
+},
+"b": " mean? It's not in my dictionary.",
+"z": "這個術語是什麼意思？我的字典裡沒有。"
 },
 {
 "key": "Is my name on the |list|?",
@@ -4039,7 +4750,13 @@
 "o": {
 "post": [
 "river",
-"moon"
+"moon",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -4060,7 +4777,11 @@
 "o": {
 "total": [
 "salty",
-"thirsty"
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -4142,7 +4863,12 @@
 "o": {
 "angry": [
 "digital",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -4152,7 +4878,12 @@
 "o": {
 "jackets": [
 "earthquakes",
-"headaches"
+"headaches",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -4178,7 +4909,12 @@
 ],
 "direct": [
 "salty",
-"dizzy"
+"dizzy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -4320,7 +5056,12 @@
 "o": {
 "radio": [
 "weather",
-"uniform"
+"uniform",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -4374,7 +5115,12 @@
 "o": {
 "bored": [
 "digital",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -4432,7 +5178,11 @@
 ],
 "ugly": [
 "digital",
-"delicious"
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -4600,7 +5350,11 @@
 "o": {
 "awful": [
 "thirsty",
-"shy"
+"shy",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -4637,11 +5391,19 @@
 ],
 "huge": [
 "delicious",
-"available"
+"available",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ],
 "similar": [
 "thirsty",
-"salty"
+"salty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -4773,7 +5535,13 @@
 "o": {
 "dream": [
 "uniform",
-"noodle"
+"noodle",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -4783,7 +5551,13 @@
 "o": {
 "budget": [
 "noodle",
-"pumpkin"
+"pumpkin",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -4803,7 +5577,13 @@
 "o": {
 "route": [
 "pumpkin",
-"noodle"
+"noodle",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -4813,7 +5593,12 @@
 "o": {
 "wonderful": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -4850,7 +5635,11 @@
 ],
 "responsible": [
 "delicious",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -4893,7 +5682,11 @@
 "o": {
 "modern": [
 "thirsty",
-"salty"
+"salty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -4985,7 +5778,12 @@
 ],
 "neighbor": [
 "headache",
-"weather"
+"weather",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5052,8 +5850,15 @@
 "weather",
 "headache",
 "traffic"
+],
+"magic": [
+"century",
+"accident",
+"mistake"
 ]
-}
+},
+"b": " do you like, rock or pop?",
+"z": "你喜歡哪一種音樂，搖滾還是流行？"
 },
 {
 "key": "He has played |baseball| since the third grade.",
@@ -5082,7 +5887,13 @@
 "o": {
 "taxi": [
 "headache",
-"noodle"
+"noodle",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5097,7 +5908,12 @@
 ],
 "bitter": [
 "digital",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5160,7 +5976,12 @@
 "o": {
 "simple": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5181,11 +6002,21 @@
 "o": {
 "sale": [
 "weather",
-"headache"
+"headache",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ],
 "contest": [
 "weather",
-"headache"
+"headache",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5202,7 +6033,11 @@
 "o": {
 "lonely": [
 "thirsty",
-"digital"
+"digital",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "favorite": [
 "digital",
@@ -5217,7 +6052,12 @@
 "o": {
 "serious": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5256,7 +6096,11 @@
 "o": {
 "complex": [
 "thirsty",
-"salty"
+"salty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5292,15 +6136,26 @@
 "o": {
 "average": [
 "delicious",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ],
 "independent": [
 "thirsty",
-"salty"
+"salty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "unhappy": [
 "delicious",
-"thirsty"
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -5310,7 +6165,13 @@
 "o": {
 "matter": [
 "pumpkin",
-"noodle"
+"noodle",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5330,7 +6191,13 @@
 "o": {
 "area": [
 "pumpkin",
-"noodle"
+"noodle",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5340,7 +6207,20 @@
 "o": {
 "wonderful": [
 "angry",
-"tidy"
+"tidy",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
+],
+"extra": [
+"thirsty",
+"difficult",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5351,11 +6231,19 @@
 "generous": "digital",
 "jealous": [
 "salty",
-"delicious"
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ],
 "serious": [
 "convenient",
-"expensive"
+"expensive",
+"thirsty",
+"narrow",
+"delicious",
+"national"
 ],
 "wise": "delicious",
 "active": "digital"
@@ -5367,7 +6255,12 @@
 "o": {
 "convenient": [
 "jealous",
-"nervous"
+"nervous",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5410,7 +6303,18 @@
 "o": {
 "personal": [
 "delicious",
-"thirsty"
+"thirsty",
+"narrow",
+"national",
+"expensive"
+],
+"physical": [
+"thirsty",
+"hungry",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5420,7 +6324,12 @@
 "o": {
 "hungry": [
 "digital",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5430,7 +6339,11 @@
 "o": {
 "interesting": [
 "delicious",
-"digital"
+"digital",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -5466,7 +6379,12 @@
 "hungry": "digital",
 "blind": [
 "convenient",
-"crowded"
+"crowded",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5476,7 +6394,11 @@
 "o": {
 "wet": [
 "convenient",
-"digital"
+"digital",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5503,7 +6425,12 @@
 "o": {
 "thick": [
 "nervous",
-"honest"
+"honest",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "narrow": "polite"
 }
@@ -5525,7 +6452,11 @@
 "o": {
 "cool": [
 "delicious",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -5535,7 +6466,12 @@
 "o": {
 "angry": [
 "digital",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5545,7 +6481,13 @@
 "o": {
 "stranger": [
 "typhoon",
-"rainbow"
+"rainbow",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5555,7 +6497,13 @@
 "o": {
 "monkey": [
 "receipt",
-"subject"
+"subject",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5583,7 +6531,11 @@
 "o": {
 "scared": [
 "delicious",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -5604,7 +6556,11 @@
 "o": {
 "active": [
 "delicious",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ],
 "lonely": "expensive"
 }
@@ -5636,7 +6592,13 @@
 "o": {
 "respect": [
 "pumpkin",
-"rainbow"
+"rainbow",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5664,7 +6626,11 @@
 "o": {
 "illegal": [
 "thirsty",
-"salty"
+"salty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5674,7 +6640,12 @@
 "o": {
 "textbook": [
 "weather",
-"homework"
+"homework",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5684,7 +6655,12 @@
 "o": {
 "tourist": [
 "weather",
-"noodle"
+"noodle",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5699,7 +6675,25 @@
 ],
 "hungry": [
 "digital",
-"delicious"
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+],
+"curious": [
+"national",
+"delicious",
+"thirsty",
+"narrow",
+"expensive"
+],
+"serious": [
+"national",
+"thirsty",
+"narrow",
+"delicious",
+"expensive"
 ]
 }
 },
@@ -5719,7 +6713,11 @@
 "o": {
 "cool": [
 "thirsty",
-"salty"
+"salty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5740,7 +6738,12 @@
 "o": {
 "schedule": [
 "weather",
-"headache"
+"headache",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5750,7 +6753,11 @@
 "o": {
 "traditional": [
 "thirsty",
-"salty"
+"salty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5760,7 +6767,12 @@
 "o": {
 "thin": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5800,7 +6812,12 @@
 "o": {
 "app": [
 "weather",
-"noodle"
+"noodle",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5810,7 +6827,12 @@
 "o": {
 "quiz": [
 "weather",
-"noodle"
+"noodle",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5820,7 +6842,11 @@
 "o": {
 "valuable": [
 "thirsty",
-"nervous"
+"nervous",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5848,7 +6874,12 @@
 "o": {
 "party": [
 "weather",
-"holiday"
+"holiday",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5869,7 +6900,11 @@
 "o": {
 "recent": [
 "salty",
-"thirsty"
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -5879,7 +6914,12 @@
 "o": {
 "gate": [
 "headache",
-"weather"
+"weather",
+"century",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
@@ -5889,7 +6929,11 @@
 "o": {
 "wrong": [
 "polite",
-"thirsty"
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6042,8 +7086,19 @@
 "headache",
 "noodle",
 "weather"
+],
+"subway": [
+"mistake",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
-}
+},
+"b": " on New Year's Day to pray.",
+"z": "我們元旦去廟裡拜拜。"
 },
 {
 "key": "Excuse me, where is the |bathroom|?",
@@ -6126,7 +7181,11 @@
 "o": {
 "wild": [
 "delicious",
-"polite"
+"polite",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -6136,7 +7195,12 @@
 "o": {
 "spoons": [
 "headaches",
-"earthquakes"
+"earthquakes",
+"centuries",
+"kitchens",
+"pencils",
+"accidents",
+"mistakes"
 ]
 }
 },
@@ -6146,7 +7210,11 @@
 "o": {
 "sharp": [
 "thirsty",
-"dizzy"
+"dizzy",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6295,7 +7363,12 @@
 "o": {
 "polite": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6305,7 +7378,11 @@
 "o": {
 "sharp": [
 "polite",
-"thirsty"
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6315,7 +7392,11 @@
 "o": {
 "anxious": [
 "delicious",
-"digital"
+"digital",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -6325,7 +7406,11 @@
 "o": {
 "polite": [
 "delicious",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -6370,6 +7455,20 @@
 "delicious",
 "salty",
 "digital"
+],
+"anxious": [
+"delicious",
+"thirsty",
+"narrow",
+"national",
+"expensive"
+],
+"serious": [
+"delicious",
+"national",
+"thirsty",
+"narrow",
+"expensive"
 ]
 }
 },
@@ -6379,7 +7478,11 @@
 "o": {
 "valuable": [
 "thirsty",
-"dizzy"
+"dizzy",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6389,7 +7492,12 @@
 "o": {
 "famous": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6410,7 +7518,11 @@
 "o": {
 "ancient": [
 "thirsty",
-"nervous"
+"nervous",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6441,7 +7553,12 @@
 "o": {
 "unhappy": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6462,7 +7579,11 @@
 "o": {
 "wise": [
 "thirsty",
-"nervous"
+"nervous",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6500,11 +7621,21 @@
 "o": {
 "lazy": [
 "digital",
-"convenient"
+"convenient",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ],
 "shy": [
 "digital",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"delicious",
+"national",
+"expensive"
 ]
 }
 },
@@ -6550,7 +7681,11 @@
 "o": {
 "crowded": [
 "delicious",
-"salty"
+"salty",
+"thirsty",
+"narrow",
+"national",
+"expensive"
 ]
 }
 },
@@ -6570,7 +7705,13 @@
 "o": {
 "route": [
 "headache",
-"noodle"
+"noodle",
+"century",
+"weather",
+"kitchen",
+"pencil",
+"sandwich",
+"accident"
 ]
 }
 },
