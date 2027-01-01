@@ -5604,6 +5604,8 @@ function drawTop(){
   el.dataset.k = k; const big = innerWidth > 760, C = AV.campus({h: D.getHours(), m: D.getMonth() + 1, d: D.getDate()}), T = AV.treeOf(D.getMonth() + 1), L = hiList(D), n = CH && CH.streak || 0; let i = 0;
   el.className = C.t; el.innerHTML = C.svg + `<button type="button" class="tbtree" aria-label="這是什麼樹？"></button><button type="button" class="tbme" aria-label="我的角色">${heroPic(heroMe(), {size: big ? 172 : 124, mini: 1})}${ME.a && ME.a.pet && ME.a.pet !== 'none' && AV.petPic ? AV.petPic(ME.a.pet, ME.petLv, ME.petXp, ME.a.pacc, big ? 84 : 62) : ''}</button><button type="button" class="tbsay" aria-live="polite"><b lang="en"></b><small></small></button><div class="tbch"><span>Lv.${ME.lv}</span>${ME.coin != null ? `<span>🪙 ${ME.coin}</span>` : ''}${n > 0 ? `<span>${ico('🔥', 18)}${n} 天</span>` : ''}</div>`;
   const say = el.querySelector('.tbsay'), put = () => { say.querySelector('b').textContent = L[i % L.length][0]; say.querySelector('small').textContent = L[i % L.length][1]; }; put();
+  // 點第二下是一則字的故事：最近兩週教過的字優先，每天換一個
+  lkLoad().then(() => { const S = LKD && LKD.s; if (!S || !DATA || !DATA.words) return; const t = todayIdx(), W = DATA.words.slice(Math.max(0, t - 13), t + 1).flat().filter(stOf), P = W.length ? W : Object.keys(S), w = P[Math.round(Date.parse(twToday()) / 864e5) % P.length]; L.splice(i + 1, 0, [w, stOf(w)]); });
   say.onclick = () => { i++; put(); say.classList.remove('pop'); void say.offsetWidth; say.classList.add('pop'); TTS.say(L[i % L.length][0]); }; el.querySelector('.tbme').onclick = () => openHero();
   // 樹在 1000×240 的圖裡的 (458, 183)；圖靠下、置中裁切。點了在對話框裡說這是什麼樹
   const tr = el.querySelector('.tbtree'), W = el.clientWidth || 360, H = el.clientHeight || 184, z = Math.max(W / 1000, H / 240), w = z * 56; tr.style.cssText = `left:${(458 - 500) * z + W / 2 - w / 2}px;bottom:${57 * z}px;width:${w}px;height:${z * 90}px`;
@@ -7865,7 +7867,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = 'b26ae3e0'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = '27fd12ce'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
