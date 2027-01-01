@@ -380,7 +380,7 @@
 25|shark|A ___ has many sharp teeth and lives in the ocean.|shark|sand,liquid,pee|鯊魚有很多尖牙，住在海裡。
 25|horrible|The food was ___; I couldn't eat it at all.|horrible|edible,second-hand,regular|這食物太難吃了，我完全吃不下。
 25|deadly|Some mushrooms are ___, so never eat wild ones.|deadly|edible,tough,liquid|有些菇類有劇毒，所以千萬別吃野生的。
-25|edible|Is this flower ___? Can I eat it?|edible|deadly,tough,mental|這朵花可以吃嗎？我可以吃嗎？
+25|edible|Is this flower ___? Can I eat it?|edible|vertical,tough,mental|這朵花可以吃嗎？我可以吃嗎？
 25|sand|The children built a castle out of ___ at the beach.|sand|shark,liquid,pee|孩子們在海灘上用沙子堆城堡。
 25|squeeze|___ some lemon juice onto the fish.|Squeeze|Swallow=swallow,Hang=hang,Connect=connect|在魚上擠一些檸檬汁。
 25|liquid|Water and milk are ___, but ice is a solid.|liquids|sharks=shark,calories=calorie,screens=screen|水和牛奶是液體，但冰是固體。
@@ -619,7 +619,7 @@
 40|cabbage|Kimchi is usually made from Chinese ___.|cabbage|carrot,onion,vinegar|韓式泡菜通常是用大白菜做的。
 40|carrot|Rabbits love to eat ___.|carrots|onions=onion,needles=needle,helmets=helmet|兔子很愛吃胡蘿蔔。
 40|pepper|Green ___ are not my favorite vegetable; they taste a little bitter.|peppers|carrots=carrot,peanuts=peanut,nuts=nut|青椒不是我最愛的蔬菜，吃起來有點苦。
-40|onion|Cutting ___ always makes me cry.|onions|carrots=carrot,peppers=pepper,nuts=nut|切洋蔥總是讓我流淚。
+40|onion|Cutting ___ always makes me cry.|onions|carrots=carrot,needles=needle,nuts=nut|切洋蔥總是讓我流淚。
 40|nut|Squirrels collect ___ for the winter.|nuts|onions=onion,carrots=carrot,peppers=pepper|松鼠會收集堅果過冬。
 41|mend|Grandma ___ the hole in my sweater with a needle.|mended|decorated=decorate,cracked=crack,honored=honor|奶奶用針補好了我毛衣上的破洞。
 41|traditional|Zongzi is a ___ food for the Dragon Boat Festival.|traditional|bloody,peaceful,opposite|粽子是端午節的傳統食物。
@@ -3353,7 +3353,7 @@
 16|against|The rain beat ___ the windows all night.|against|plus,until,amid|雨整夜打在窗戶上。
 16|against|Our team will play ___ a team from Tainan on Saturday.|against|inside,beneath,below|我們隊星期六要和台南來的隊伍比賽。
 16|against|Doctors around the world are fighting ___ the new disease.|against|inside,beneath,below|世界各地的醫生都在對抗這種新疾病。
-16|against|It's hard to swim ___ the strong current.|against|inside,beneath,below|逆著強勁的水流游泳很難。
+16|against|It's hard to swim ___ the strong current.|against|until,onto,except|逆著強勁的水流游泳很難。
 17|host|She is the ___ of a popular TV cooking show.|host|female,solution,chat|她是一個熱門電視烹飪節目的主持人。
 17|host|The ___ welcomed all the guests at the door.|host|female,solution,chat|主人在門口歡迎所有客人。
 17|host|I stayed with a ___ family in Canada for a month.|host|female,solution,chat|我在加拿大的寄宿家庭住了一個月。
