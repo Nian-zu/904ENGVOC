@@ -1660,6 +1660,7 @@ function pool(){
     return {days: [a], all, sentences: keys.size, passages: jtP, words: keys.size};
   }
   const days = selectedDays(); const all = new Set(); const keys = new Set();
+  if (!days.every(itHas)) { ITW = 1; itRest(); session_days = new Set(); return {days: [], all: [], sentences: 0, passages: [], wait: 1}; }   // 選了還沒教到的天數：補好會自己重算
   days.forEach(i => DATA.days[i].forEach(qi => {
     const q = DATA.bank[qi];
     if (types.has(q.k)) { all.add(qi); keys.add(q.g); }
@@ -1732,7 +1733,7 @@ function update(){
     $('startBtn').disabled = true; $('startBtn').textContent = '題庫載入中…';
     return;
   }
-  const {days, sentences, passages} = pool();
+  const {days, sentences, passages, wait} = pool();
   const n = sentences + passages.length * 5;
   let msg = '';
   if (book === 'kb') {
@@ -1753,6 +1754,7 @@ function update(){
     if (!jtDirs.size) msg = '請至少勾選一種題型';
     else if (!sentences) msg = '這個範圍沒有勾選的題型，請換個範圍或改勾別的題型。';
   }
+  else if (wait) msg = '後面幾天的題目載入中…（好了會自己更新）';
   else if (!days.length) msg = '還沒有選天數';
   else if (!types.size) msg = '請至少勾選一種題型';
   else if (types.has('cloze') && !passages.length) msg = types.size === 1 ? '這個範圍還沒有克漏字文章，請換範圍或勾選其他題型。' : '這個範圍還沒有克漏字文章，這次只會出其他勾選的題型。';
@@ -4157,9 +4159,9 @@ function drawPet(){
 
 // ===================== 單字對戰 =====================
 let DUEL = null;
-function duelPool(){   // 單字書的單字／動詞／介系詞題（每天題目清單裡有出的題）
+function duelPool(){   // 單字書的單字／動詞／介系詞題，到今天教過的為止（2027-01-02 以前是 183 天全部，會考到還沒教的字）
   const seen = new Set(), out = [];
-  DATA.days.forEach(d => d.forEach(qi => { const q = DATA.bank[qi]; if (['word', 'verb', 'prep'].includes(q.k) && !seen.has(qi)) { seen.add(qi); out.push(qi); } }));
+  DATA.days.slice(0, todayIdx() + 1).forEach(d => d.forEach(qi => { const q = DATA.bank[qi]; if (['word', 'verb', 'prep'].includes(q.k) && !seen.has(qi)) { seen.add(qi); out.push(qi); } }));
   return out;
 }
 const qidOf = qi => DATA.bank[qi].r ?? qi;
@@ -4249,7 +4251,8 @@ $('duGo').onclick = async () => {
   } catch (e) { out.textContent = '⚠️ ' + e.message; }
   $('duGo').disabled = false;
 };
-function playDuel(id, ids, otherName){
+async function playDuel(id, ids, otherName){
+  if (DATA.up != null && ids.some(x => qiOf(x) == null)) { $('duMsg').textContent = '題目載入中…'; await itRest(); qiOf.m = null; }   // 舊的挑戰可能有還沒教到的題
   const items = ids.map(qiOf).filter(x => x != null);
   if (items.length !== ids.length) { $('duMsg').textContent = '⚠️ 題目載入失敗，請重新整理頁面'; return; }
   $('duelModal').classList.add('hidden');
@@ -7772,7 +7775,7 @@ bootAll();
 setTimeout(qFlush, 2500);          // 補送上次沒送成功的成績
 // 有新版本了嗎：有些人的分頁開著好幾天，一直用舊的網頁（12/30 部署後，下午還有人交回來的是早上的版本）。
 // 只在首頁提醒；離開超過 20 分鐘再回來、又沒有打開任何視窗的時候，自己換成新的（密碼會自動帶入）。
-const PGV = 'd2b5216b'; let PGN = '', PGA = Date.now(), PGH = 0;
+const PGV = 'dad2031e'; let PGN = '', PGA = Date.now(), PGH = 0;
 async function pgChk(){
   if (Date.now() - PGA > 6e5) { PGA = Date.now(); try { const v = (await fetch('ver.txt?' + PGA, {cache: 'no-store'}).then(r => r.ok ? r.text() : '')).trim(); if (/^[0-9a-f]{8}$/.test(v)) PGN = v === PGV ? '' : v; } catch (e) {} }
   $('pgBar').classList.toggle('hidden', !PGN); if (!PGN || !PGH || Date.now() - PGH < 12e5) return;
@@ -7784,8 +7787,18 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) PGH =
 $('countLbl').textContent = '題庫載入中…（載好就可以開始，不用重新整理）';
 
 // 開頁：先載 meta.json（約 0.6 MB）把範圍、天數格子畫出來，學生馬上看得到東西；
-// 題目本體 items.json（約 5.8 MB）背景載，載完才開放「開始測驗」。
-// 兩個檔案的 v 對不起來（我剛推新題庫、快取還是舊的）就退回整包 bank.json。
+// 題目本體照天數切成 docs/items/0.json、1.json…（一個檔案十天）。先載今天以前的就開放「開始測驗」（壓縮後 0.9 MB，以前要等 1.9 MB），
+// 還沒教到的等大家都載好了再背景補。還沒補的那幾格是空的：forEach、map、filter 會自己跳過；要拿某一天的題目先問 itHas()。
+// v 對不起來（我剛推新題庫、快取還是舊的）就退回整包 items.json、bank.json。
+const itPut = (c, B) => { let k = 0; for (let a = 0; a < c.i.length; a += 3) for (let j = 0; j < c.i[a + 1]; j++) { const q = c.q[k++]; q.d = c.i[a + 2]; if (q.g == null) q.g = q.r != null ? 'x' + q.r : ((q.a || '') + (q.b || '')).toLowerCase().replace(/[^a-z]/g, ''); B[c.i[a] + j] = q; } };   // 跟 tools/split_bank.py 的 unchunk 一樣
+const itGet = k => fetch('items/' + k + '.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(c => { if (c.v !== DATA.v) throw 0; return c; });
+let ITR = null, ITW = 0;   // ITR：正在補後面的；ITW：有人選了還沒載的天數，補好要重算
+const itHas = d => DATA.up == null || d <= DATA.up;
+function itRest(){   // 還沒教到的天數。補完把照題庫算好的東西清掉，下次用到再重算
+  return ITR || (ITR = (async () => { const L = []; for (let k = Math.floor(DATA.up / DATA.ch) + 1; k * DATA.ch < DATA.labels.length; k++) L.push(k);
+    for (let i = 0; i < L.length; i += 3) (await Promise.all(L.slice(i, i + 3).map(itGet))).forEach(c => itPut(c, DATA.bank));
+    DATA.up = null; TRAPS = SENSES = LNX = null; EX.kind = null; qiOf.m = null; if (ITW) { ITW = 0; update(); } })().catch(() => { ITR = null; if (ITW) { ITW = 0; $('countLbl').textContent = '後面幾天的題目載入失敗，檢查網路後再選一次。'; } }));
+}
 function bootMeta(){
   window.byDay = DATA.days;
   N = DATA.labels.length;
@@ -7809,8 +7822,14 @@ function bootBank(){
     DATA = meta; DATA.bank = []; GL = meta.gl || {};
     bootMeta();
     try {
+      if (meta.n && meta.ch) {
+        const K = Math.floor(todayIdx() / meta.ch), B = new Array(meta.n); (await Promise.all(Array.from({length: K + 1}, (_, k) => itGet(k)))).forEach(c => itPut(c, B));
+        const up = (K + 1) * meta.ch - 1; DATA.up = up < meta.labels.length - 1 ? up : null; DATA.bank = B; bootBank(); if (DATA.up != null) setTimeout(itRest, 12000); return;
+      }
+    } catch (e) {}
+    try {
       const it = await fetch('items.json').then(r => r.json());
-      if (it && it.bank && it.v === meta.v) { DATA.bank = it.bank; bootBank(); return; }
+      if (it && it.bank && it.v === meta.v) { DATA.up = null; DATA.bank = it.bank; bootBank(); return; }
     } catch (e) {}
   }
   try {                        // 退路：照舊整包載

@@ -28,6 +28,42 @@ def page_ver(html, v):
     return hashlib.sha1((re.sub(r"const PGV = '\w+'", "const PGV = ''", html) + v).encode('utf-8')).hexdigest()[:8]
 
 
+CHUNK = 10   # 一個檔案放幾天
+
+
+def gkey(q):
+    return re.sub(r'[^a-z]', '', (q.get('a', '') + q.get('b', '')).lower())
+
+
+def chunks(bank, v):
+    """題目照天數切開（docs/items/0.json 是最前面十天）。學生只用得到今天以前的，先載那幾個就能開始，其他背景再載。
+    i：[第幾題開始, 連續幾題, 哪一天, …]，所以題目裡不用再寫 d；g（同一句的代號）算得出來的也拿掉，網頁的 itPut 會補回來"""
+    out = {}
+    for n, q in enumerate(bank):
+        r, qs = out.setdefault(q['d'] // CHUNK, ([], []))
+        if r and r[-3] + r[-2] == n and r[-1] == q['d']: r[-2] += 1
+        else: r += [n, 1, q['d']]
+        x = {k: y for k, y in q.items() if k != 'd'}
+        if x.get('g') == 'x%s' % x.get('r'): del x['g']
+        elif 'r' not in x and x.get('g') == gkey(x): del x['g']
+        qs.append(x)
+    return {k: {'v': v, 'i': r, 'q': qs} for k, (r, qs) in out.items()}
+
+
+def unchunk(files, n):
+    """拼回來，跟網頁的 itPut 一樣的規則。check_bank.py 用它確認切開的和原本的一字不差"""
+    bank = [None] * n
+    for c in files:
+        k = 0
+        for a in range(0, len(c['i']), 3):
+            s, m, d = c['i'][a:a + 3]
+            for j in range(m):
+                q = dict(c['q'][k]); k += 1; q['d'] = d
+                if 'g' not in q: q['g'] = 'x%d' % q['r'] if 'r' in q else gkey(q)
+                bank[s + j] = q
+    return bank
+
+
 def main():
     src = os.path.join(DOCS, 'bank.json')
     d = json.load(open(src, encoding='utf-8'))
@@ -35,7 +71,7 @@ def main():
     blob = json.dumps(bank, ensure_ascii=False, separators=(',', ':'))
     v = hashlib.sha1(blob.encode('utf-8')).hexdigest()[:12]
 
-    meta = {'v': v}
+    meta = {'v': v, 'n': len(bank), 'ch': CHUNK}   # n 一共幾題、ch 一個檔案幾天：網頁要先知道才能照天數載
     for k in META_KEYS:
         if k in d:
             meta[k] = d[k]
@@ -49,6 +85,13 @@ def main():
         json.dump(meta, f, ensure_ascii=False, separators=(',', ':'))
     with open(ip, 'w', encoding='utf-8') as f:
         f.write('{"v":"' + v + '","bank":' + blob + '}')
+    cd = os.path.join(DOCS, 'items'); os.makedirs(cd, exist_ok=True)
+    C = chunks(bank, v)
+    for k, c in C.items():
+        with open(os.path.join(cd, f'{k}.json'), 'w', encoding='utf-8') as f:
+            json.dump(c, f, ensure_ascii=False, separators=(',', ':'))
+    for x in os.listdir(cd):
+        if int(x.split('.')[0]) not in C: os.remove(os.path.join(cd, x))
 
     mb, ib, sb = (os.path.getsize(p) / 1048576 for p in (mp, ip, src))
     print(f'v={v}  meta.json {mb:.2f} MB ＋ items.json {ib:.2f} MB'
