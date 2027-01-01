@@ -275,6 +275,8 @@ details.t-def ul{font-size:var(--t-small);color:var(--color-fg-muted);line-heigh
   <section class="t-sec" id="student">
     <h2>個別學生</h2>
     <div class="t-row"><select class="dash-select" data-draw="seatSelect" aria-label="選擇學生" data-source="c_students"></select></div>
+    <div class="exbar"><button type="button" class="rugo" id="myAll">🖨️ 印全班的個人練習卷</button><button type="button" class="rugo" id="myOne">🖨️ 只印這位學生</button><label>每張 <select id="myN"><option>10</option><option selected>15</option><option>20</option></select> 題</label><label><input type="checkbox" id="myZh" checked> 附中文提示</label></div>
+    <p class="t-note" id="myMsg" role="status">每個人考的字不一樣：自己最常錯的字，換一句話填空，一人一張，最後是答案。沒有作答紀錄的同學，考全班最常錯的字。</p>
     <div class="t-grid2">
       <div>
         <p class="t-note">這位學生每回的答對率（實線），和全班同一回的答對率（虛線）。</p>
@@ -840,6 +842,29 @@ function prSheet(t, how, H){   // 練習卷共用的版面：H 是 [題目, 答�
     + H.map(x => '<li>' + x[0] + '</li>').join('') + '</ol></section><section><h1>' + t + '　答案</h1><ol class="an">' + H.map(x => '<li>' + x[1] + '</li>').join('') + '</ol><p><small>題目本來是選擇題，改成填空以後，少數可能還有別的正確寫法。</small></p></section>';
   f.onload = () => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 60000); }; document.body.append(f);
 }
+
+// 個人練習卷：每個人考自己常錯的字。沒在用網站的同學也拿得到一張（考全班最常錯的字），所以可以當全班的作業
+let MYS = null;
+function mySent(w){   // 這個字可以拿來填空的句子：太長的、有換行的不用
+  if (!MYS) { MYS = new Map(); T904.OPT.forEach(L => L.forEach(q => { if (!(q.k === 'word' || q.k === 'jt' && q.j === 's') || !/^[A-Za-z][A-Za-z' -]{2,}$/.test(q.o[q.c]) || /\n/.test(q.a + q.b) || (q.a + q.b).length > 95) return; const k = String(q.w).toLowerCase(); (MYS.get(k) || MYS.set(k, []).get(k)).push(q); })); }
+  const L = (MYS.get(String(w).toLowerCase()) || []).slice().sort((a, b) => (a.a + a.b).length - (b.a + b.b).length); return L.length ? L[Math.floor(Math.random() * Math.min(4, L.length))] : null;
+}
+const myBlank = q => ruEsc(q.a) + '<u>' + q.o[q.c].split(' ').map(w => ruEsc(w[0]) + '_'.repeat(Math.max(4, w.length))).join(' ') + '</u>' + ruEsc(q.b);
+function myPrint(seats){
+  const M = document.getElementById('myMsg'), ww = dash.data('wrong_words'), cw = dash.data('c_words'), cs = dash.data('c_students'); if (!T904.OPT || ww.status !== 'ok' || cs.status !== 'ok') { M.textContent = '先輸入老師密碼，把資料載進來。'; return; }
+  const n = +document.getElementById('myN').value, zh = document.getElementById('myZh').checked, hard = (cw.status === 'ok' ? cw.data : []).filter(r => r['單字'] && r['作答次數'] >= 5).sort((a, b) => a['答對率'] - b['答對率']).map(r => r['單字']), ans = [];
+  const page = s => {
+    const me = ww.data.filter(r => r['座號'] === s).sort((a, b) => b['答錯次數'] - a['答錯次數']).map(r => r['單字']), nm = (cs.data.find(r => r['座號'] === s) || {})['姓名'] || '', Q = [], used = new Set(), add = (L, k) => pRnd(L).forEach(w => { if (Q.length >= k || used.has(w)) return; const q = mySent(w); if (q) { used.add(w); Q.push(q); } });
+    add(me.slice(0, Math.ceil(n * 1.6)), n); const own = Q.length; add(me, n); add(hard.slice(0, n * 2), n); add(hard, n);
+    const H = pRnd(Q); ans.push('<li><b>' + s + ' 號</b>　' + H.map((q, i) => (i + 1) + ' ' + ruEsc(q.o[q.c])).join('　') + '</li>');
+    return '<section><h1>個人練習卷</h1><p class="m">' + (T904.CLASS || '') + ' 班　' + s + ' 號　' + (nm ? ruEsc(nm) : '姓名 ____________') + '　　答對 ______ / ' + H.length + '</p><p class="m">' + (own * 2 > n ? '這些是你自己最常錯的字，換一句話再考一次。' : '這些是全班最常錯的字。') + '第一個字母已經給了，把單字寫完整。</p><ol>' + H.map(q => '<li>' + myBlank(q) + (zh && q.z ? '<br><small>' + ruEsc(q.z) + '</small>' : '') + '</li>').join('') + '</ol></section>';
+  };
+  const body = seats.map(page).join(''), f = document.createElement('iframe'); f.style.cssText = 'position:fixed;width:0;height:0;border:0'; f.id = 'exFrame';
+  f.srcdoc = '<!doctype html><meta charset="utf-8"><title>個人練習卷</title><style>@page{size:A4;margin:13mm 16mm}body{font:12pt/1.45 Georgia,"Noto Serif TC","PMingLiU",serif;color:#111}h1{font-size:17pt;margin:0 0 4pt}.m{margin:0 0 7pt}ol{margin:0;padding-left:22pt}li{margin:0 0 ' + (n > 15 ? 4 : 8) + 'pt;break-inside:avoid}u{text-decoration:none;white-space:nowrap}small{color:#333;font-size:10pt}section+section{break-before:page}.an{list-style:none;padding:0;font-size:10.5pt}.an li{margin-bottom:6pt}</style>' + body + '<section><h1>個人練習卷　答案</h1><ul class="an">' + ans.join('') + '</ul></section>';
+  f.onload = () => { f.contentWindow.focus(); f.contentWindow.print(); setTimeout(() => f.remove(), 60000); }; document.body.append(f); M.textContent = '印好了 ' + seats.length + ' 張，最後是答案。再按一次會換句子。';
+}
+document.getElementById('myAll').onclick = () => myPrint(T904.SEATS);
+document.getElementById('myOne').onclick = () => { const s = +(dash.params().seat || 0); if (!s) { document.getElementById('myMsg').textContent = '先在上面選一位學生。'; return; } myPrint([s]); };
 
 // 上課玩的搶答板（docs/board.js，按了才下載）
 document.getElementById('bdOpen').onclick = async () => {
