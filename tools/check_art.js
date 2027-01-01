@@ -7,7 +7,7 @@ const AV = ctx.window.AV, A = AV.art, bad = [], num = (t, re) => (t.match(re) ||
 const cat = k => J.cats.find(c => c.key === k).items, need = JSON.parse(num(gs, /const PET_NEED = (\[[\d, ]+\]);/) || '[]');
 AV.items = J; J.cats.forEach(c => { AV.map[c.key] = {}; c.items.forEach(i => { AV.map[c.key][i.id] = i; }); });
 // 0) 程式要讀得進去：少一個引號，整個網頁就打不開（2026-12-25 差點推上去）
-['avatar.js', 'case.js', 'grammar.js', 'isle.js', 'mystery.js', 'mystery-cases.js', 'mystery-room.js', 'story.js', 'world.js'].forEach(f => { try { new vm.Script(read('docs', f)); } catch (e) { say(0, `${f} 有語法錯誤：${e.message}`); } });
+['avatar.js', 'case.js', 'grammar.js', 'isle.js', 'mystery.js', 'mystery-cases.js', 'mystery-room.js', 'story.js', 'tour.js', 'world.js'].forEach(f => { try { new vm.Script(read('docs', f)); } catch (e) { say(0, `${f} 有語法錯誤：${e.message}`); } });
 [...web.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).concat(gs).forEach((t, i, L) => { try { new vm.Script(t); } catch (e) { say(0, `${i === L.length - 1 ? 'Code.gs' : 'index.html 的程式'}有語法錯誤：${e.message}`); } });
 // 同一個 id 用兩次：後面那個會一直沒反應（2026-12-25 廣場和押自己的卡片撞名）
 { const n = {}; for (const m of web.replace(/<script>[\s\S]*?<\/script>/g, '').matchAll(/ id="([\w-]+)"/g)) n[m[1]] = (n[m[1]] || 0) + 1; Object.keys(n).forEach(k => say(n[k] === 1, `index.html 有 ${n[k]} 個 id="${k}"`)); }
@@ -90,6 +90,13 @@ for (const c of Object.keys(vm.runInNewContext('(' + num(gs, /const BEASTS = (\{
 // 10) 圖示：ICOM 寫到的都要有圖；校園的四個時段、十二個月都畫得出來
 { const m = web.match(/const ICOM = (\{[\s\S]*?\});/); say(m, '找不到 ICOM'); if (m) for (const [e, id] of Object.entries(vm.runInContext('(' + m[1] + ')', ctx))) say(AV.ico(id, 20) && !/undefined|NaN/.test(AV.ico(id, 20)), `圖示 ${e} ${id} 沒有圖`);
   for (let mo = 1; mo <= 12; mo++) for (const h of [3, 6, 12, 18, 22]) say(!/undefined|NaN/.test(AV.campus({h, m: mo, d: 31}).svg), `校園 ${mo} 月 ${h} 點的圖裡有 undefined 或 NaN`); }
+// 12) 寒假環島：站名的順序和 index.html 一樣、站數和 Code.gs 一樣、每句有中文、兩題各四個不一樣的選項、證據那一句真的存在、圖畫得出來、獎勵在清單上、地點在地圖裡
+{ vm.runInContext(read('docs', 'tour.js'), ctx); const T = ctx.window.TOUR, zh = t => /[\u4e00-\u9fff]/.test(t), en = t => t && !/[\u4e00-\u9fff]/.test(t), srv = (gs.match(/TOUR = \{(.*?)\};/) || [])[1] || '';
+  say((num(web, /const TRN = \[([^\]]*)\]/) || '').replace(/['\s]/g, '') === T.ST.map(s => s.n[1]).join(), '寒假環島：index.html 的 TRN 和 tour.js 的站名不一樣'); say(+num(srv, /n: (\d+)/) === T.ST.length, '寒假環島：Code.gs 的站數不一樣');
+  for (const m of srv.matchAll(/(\d+): '(\w+):(\w+)'/g)) say(+m[1] <= T.ST.length && AV.map[m[2]] && AV.map[m[2]][m[3]] && AV.map[m[2]][m[3]].b === 'tour', `寒假環島的獎勵 ${m[2]}:${m[3]} 不在清單上`);
+  const seen = {}; T.ST.forEach((s, i) => { const n = `寒假環島「${s.n[1]}」`; say(!seen[s.id], n + ' id 重複'); seen[s.id] = 1; say(!i === !s.by && (!i || ['train', 'bus', 'boat', 'plane'].includes(s.by)), n + ' 的交通工具不對'); say(s.xy[0] > 10 && s.xy[0] < 390 && s.xy[1] > 10 && s.xy[1] < 530, n + ' 在地圖外面');
+    say(en(s.t[0]) && zh(s.t[1]) && s.tx.length === 5 && s.tx.every(x => en(x[0]) && zh(x[1])), n + ' 的文章要五句，每句都有英文和中文'); say(s.tx.map(x => x[0]).join(' ').split(' ').length <= 72, n + ' 的文章太長了');
+    say(s.q.length === 2 && s.ev.length === 2 && s.ev.every(k => s.tx[k]) && s.q.every(q => en(q.q) && q.o.length === 4 && new Set(q.o).size === 4 && q.o.every(en) && zh(q.w) && !/選項|\([A-D]\)/.test(q.w)), n + ' 的題目不完整'); say(!/undefined|NaN/.test(T.pic(s.id) + T.stamp(i, '2027-01-20', 90)), n + ' 的圖有 undefined 或 NaN'); }); }
 // 11) 劇本殺：每句都有英文和中文；說謊的那句和證物都真的存在；四個問題各只有一個答案、犯人對得起來；證物都在圖裡面；獎勵、開放的天數和 Code.gs、index.html 一樣
 { vm.runInContext(read('docs', 'mystery-cases.js'), ctx); vm.runInContext(read('docs', 'mystery.js'), ctx); const L = ctx.window.MYCASES, Y = ctx.window.MYST._, W0 = JSON.parse(read('docs', 'meta.json')).words, zh = t => typeof t === 'string' && /[\u4e00-\u9fff]/.test(t), en = t => typeof t === 'string' && t.length > 0 && !/[\u4e00-\u9fff]/.test(t), nz = t => zh(t) || /^[A-Z][\w. ]*$/.test(t);
   say((num(web, /const MYD = \[([^\]]*)\]/) || '').replace(/ /g, '') === L.map(k => k.d[1]).join(), '劇本殺：index.html 的 MYD 和每一案的天數不一樣');

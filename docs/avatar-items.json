@@ -1958,7 +1958,8 @@
      "name": "大南瓜湯",
      "b": "myst",
      "how": "劇本殺破了「一夜不見的大南瓜」"
-    }
+    },
+    {"id": "bento", "name": "鐵路便當", "b": "tour", "how": "寒假環島走了 7 站"}
    ]
   },
   {
@@ -2421,7 +2422,8 @@
      "name": "小駱駝 Biscuit",
      "b": "story",
      "how": "走完故事第 7 章「風沙之地」"
-    }
+    },
+    {"id": "sikadeer", "name": "小梅花鹿 Dotty", "b": "tour", "how": "寒假環島 21 站全部走完"}
    ]
   },
   {
@@ -2985,7 +2987,8 @@
      "name": "海底劇場",
      "b": "story",
      "how": "走完故事第 8 章「海底劇場」"
-    }
+    },
+    {"id": "seatrain", "name": "海邊的火車", "b": "tour", "how": "寒假環島走了 14 站"}
    ]
   },
   {
@@ -3788,6 +3791,15 @@
       "story8",
       "hi10"
      ],
+     "how": "集滿 3 個徽章"
+    },
+    {
+     "id": "islander",
+     "name": "環島旅人",
+     "en": "Island Traveler",
+     "r": 2,
+     "t": "ttl:islander",
+     "need": ["tour7", "tour21", "land500"],
      "how": "集滿 3 個徽章"
     },
     {

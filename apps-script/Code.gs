@@ -86,6 +86,7 @@ function doPost0_(e) {
     if (body.type === 'case') return out_(case_(seat, body));       // 本週案件：貼線索、指認
     if (body.type === 'year') return out_(year_(seat, body));             // 年度回顧
     if (body.type === 'isle') return out_(isle_(seat, body));       // 我的小島、隱藏地圖
+    if (body.type === 'tour') return out_(tour_(seat, body));     // 寒假環島：到站、蓋章
     if (body.type === 'myst') return out_(myst_(seat, body));     // 劇本殺・謎案館：存進度、領破案獎勵
     if (body.type === 'mroom') return out_(mroom_(seat, body));   // 劇本殺連線房間
     if (body.type === 'story') return out_(story_(seat, body));     // 故事「消失的字」：存進度、領章節獎勵
@@ -434,6 +435,7 @@ function dailyFor_(seat, fresh) {   // fresh：剛交卷的人要看到最新進
     box: 1,   // 回憶盒：網頁看到這個才去拿、才顯示
     kase: (function () { try { return caseFor_(s, fresh); } catch (e) { return null; } })(),   // 本週案件
     isle: (function () { try { return lampFor_(s, fresh); } catch (e) { return null; } })(),   // 燈塔、隱藏地圖、我的小島
+    tour: (function () { try { return tourFor_(s); } catch (e) { return null; } })(),   // 寒假環島
     myst: (function () { try { return mystFor_(s); } catch (e) { return null; } })(),   // 劇本殺・謎案館
     story: (function () { try { return storyFor_(s); } catch (e) { return null; } })(),   // 故事「消失的字」
     seen: (function () { try { return sawFor_(s); } catch (e) { return undefined; } })(),   // 看過的通知：沒有這一格＝舊伺服器，null＝還沒記過
@@ -1189,6 +1191,8 @@ const BADGE_DEFS = [
   { id: 'hard3s', icon: '💫', name: '無瑕', desc: '用三顆星打倒上面那六隻的其中一隻' },
   { id: 'story1', icon: '📖', name: '翻開故事', desc: '走完故事《消失的字》第一章' },
   { id: 'story5', icon: '🖋️', name: '把字找回來', desc: '走完故事《消失的字》全部五章' },
+  { id: 'tour7', icon: '🚂', name: '出發了', desc: '寒假環島走了 7 站' },
+  { id: 'tour21', icon: '🗺️', name: '環島一圈', desc: '寒假環島 21 站全部走完' },
   { id: 'story8', icon: '🐚', name: '把聲音帶回來', desc: '走完故事第二部《沒有聲音的早晨》' },
   { id: 'story6', icon: '🎭', name: '故事裡的對手', desc: '剪刀蟹、眨眼貓頭鷹、亂序指揮家、鏡子魔女、墨漬糊糊、無字王全部打倒' },
   { id: 'myst1', icon: '🔍', name: '初次破案', desc: '在劇本殺・謎案館破一個案子' },
@@ -1260,7 +1264,7 @@ const BADGE_SERIES = [
   ['題型大師', '🧩', [['word300', 'word1000'], ['verb200', 'verb600'], ['prep200', 'prep600'], ['cloze85', 'cloze200', 'cloze500'], ['sense100', 'sense300'], ['phrase100', 'phrase300'], ['cap80', 'cap200'], ['allkind']]],
   ['寂天', '📘', [['jt100', 'jt500', 'jt1500'], ['jtcover25', 'jtcover50']]],
   ['探索', '🗺️', [['cover50', 'cover100', 'cover183'], ['land500', 'land2000', 'land5000'], ['mem20', 'mem200']]],
-  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5', 'story8'], ['story6'], ['myst1', 'myst3', 'myst5'], ['myst3s'], ['mroom1', 'mroom3'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
+  ['BOSS 與冒險', '👹', [['boss1', 'boss5', 'boss10', 'boss15'], ['bossw20'], ['boss3s'], ['myth1'], ['hard6'], ['hard3s'], ['story1', 'story5', 'story8'], ['story6'], ['myst1', 'myst3', 'myst5'], ['myst3s'], ['mroom1', 'mroom3'], ['tour7', 'tour21'], ['mod1', 'mod15', 'mod40'], ['team1', 'team5'], ['raid3'], ['teamjob'], ['cross'], ['squad1'], ['squad4'], ['resc30'], ['tower5', 'tower10', 'tower20', 'tower30'], ['towerw4'], ['mini5', 'mini15'], ['miniw4']]],
   ['角色', '🦸', [['hex30', 'hex50'], ['peak75'], ['pledge1', 'pledge5'], ['turn1', 'turn5']]],
   ['挑戰', '💀', [['quest1', 'quest7', 'quest30', 'quest60', 'quest100'], ['surv20', 'surv50', 'surv100', 'surv150']]],
   ['班級', '⚔️', [['goal1', 'goal4', 'goal10'], ['win1', 'win4', 'win10'], ['mvp1', 'mvp4'], ['week', 'month'], ['feed1', 'feed20', 'feed60'], ['strike1', 'strike20'], ['pal1', 'pal5']]],
@@ -1352,7 +1356,7 @@ function improveEver_(rows, today) {
 
 // 新玩法的徽章要的數字：{座號: {…}}。每張表各讀一次，壞一張不影響別的
 function newPlay_() {
-  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0, mr: 0 }; };
+  const o = {}, T = function (s) { return o[s] = o[s] || { b: {}, b3: {}, bw: 0, tr: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0, mr: 0 }; };
   const safe = function (f) { try { f(); } catch (e) {} };
   safe(function () {
     const real = {}; BOSSES.forEach(function (b) { real[b.id] = 1; });
@@ -1362,6 +1366,7 @@ function newPlay_() {
       if (r.md) x.md += r.md.length;
       else if (r.boss.indexOf('myst:') === 0) { x.my++; if (r.star >= 3) x.my3++; }   // 一案只會有一列
       else if (r.boss.indexOf('mroom:') === 0) x.mr++;   // 一案只會有一列
+      else if (r.boss.indexOf('tour:') === 0) x.tr = Math.max(x.tr, parseInt(r.boss.slice(5), 10) || 0);
       else if (r.boss.indexOf('story:') === 0) x.st = Math.max(x.st, parseInt(r.boss.slice(6), 10) || 0);
       else if (r.boss === 'tower') { x.tw = Math.max(x.tw, r.star); if (r.star >= 10) x.twk[weekStart_(r.day)] = 1; }
       else if (g) { x.mi[g] = Math.max(x.mi[g] || 0, r.star); if (r.star) { const w = weekStart_(r.day); (x.mwk[w] = x.mwk[w] || {})[g] = 1; } }
@@ -1556,7 +1561,7 @@ function badges_() {
     const np = NP[seat] || { b: {}, b3: {}, bw: 0, tw: 0, twk: {}, mi: {}, mwk: {}, team: 0, raid: {}, job: {}, cross: 0, land: 0, pal: 0, hi: {}, bug: 0, ask: 0, pl: 0, sq: 0, sqw: 0, rs: 0, ch: 0, ah: 0, aw: 0, cs: 0, ct: 0, mem: 0, md: 0, st: 0, my: 0, my3: 0, mr: 0 }, cnt = function (x) { return Object.keys(x).length; };
     const s6 = stats_(dk, PAb[seat] || {}, dl.length), low6 = Math.min.apply(null, s6), minis = MINIS.map(function (m) { return np.mi[m.id] || 0; });
     const H6 = ['siren', 'blade', 'twins', 'sphinx', 'meteor', 'chronos'], has = function (o, L) { return L.filter(function (k) { return o[k]; }).length; };   // 寫死六隻，以後再加也不會收回
-    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5'], [8, 'story8']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.my, [[1, 'myst1'], [3, 'myst3'], [5, 'myst5']]], [np.my3, [[3, 'myst3s']]], [np.mr, [[1, 'mroom1'], [3, 'mroom3']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
+    [[has(np.b, ['meteor', 'chronos']), [[1, 'myth1']]], [has(np.b, H6), [[6, 'hard6']]], [has(np.b3, H6), [[1, 'hard3s']]], [np.st, [[1, 'story1'], [5, 'story5'], [8, 'story8']]], [has(np.b, ['snip', 'blink', 'muddle', 'mirra', 'smudge', 'blank']), [[6, 'story6']]], [np.my, [[1, 'myst1'], [3, 'myst3'], [5, 'myst5']]], [np.my3, [[3, 'myst3s']]], [np.mr, [[1, 'mroom1'], [3, 'mroom3']]], [np.tr, [[7, 'tour7'], [21, 'tour21']]], [np.md, [[1, 'mod1'], [15, 'mod15'], [40, 'mod40']]], [cnt(np.b), [[1, 'boss1'], [5, 'boss5'], [10, 'boss10'], [15, 'boss15']]], [np.bw, [[20, 'bossw20']]], [cnt(np.b3), [[5, 'boss3s']]],
      [np.team, [[1, 'team1'], [5, 'team5']]], [cnt(np.raid), [[3, 'raid3']]], [cnt(np.job), [[3, 'teamjob']]], [np.cross, [[1, 'cross']]],
      [np.sqw, [[1, 'squad1']]], [np.sq, [[4, 'squad4']]], [np.rs, [[30, 'resc30']]], [np.ch, [[10, 'chain10'], [60, 'chain60']]], [np.ah, [[3, 'arena3'], [8, 'arena8']]], [np.cs, [[1, 'case1'], [5, 'case5']]], [np.ct, [[15, 'clue15']]], [np.mem, [[20, 'mem20'], [200, 'mem200']]], [np.aw, [[10, 'dojo10']]],
      [np.tw, [[5, 'tower5'], [10, 'tower10'], [20, 'tower20'], [30, 'tower30']]], [cnt(np.twk), [[4, 'towerw4']]],
@@ -3836,6 +3841,55 @@ function story_(seat, b) {
       CacheService.getScriptCache().remove('story|' + seat);
     }
     return { ok: true, coin: coin, item: item, story: storyFor_(seat) };
+  } finally { lock.releaseLock(); }
+}
+
+// ===================== 寒假環島（1/20–2/28） =====================
+// 放假的時候一天只剩 7 個人左右，連續天數也都斷在放假。給一個「每天走一站」的理由：8 題沒做過的題 → 一段英文 → 蓋章，21 站繞台灣一圈。
+// 地圖、文章、印章都在網頁（docs/tour.js），練習走原本的「未踏地探險」，成績和雙倍代幣不用另外算。伺服器只記走到哪裡、給獎勵。
+//   · 一天最多 per 站，讓它走得久一點；漏掉幾天沒關係，不扣東西也不提醒
+//   · 走到哪裡是網頁說了算，**不可以拿來排名**。只說全校一共走了幾站，不要列誰走到哪裡、誰沒走
+//   · 沒送成功的章，網頁下次打開會帶著當天的日期補送，所以一天幾站是看那個日期算的
+// 明年要用：改 pre（開始預告）、open、end 三個日期，把「環島」分頁改名留著，「BOSS戰」的 tour: 也會擋住重領，代號要換一個
+const TOUR_NAME = '環島', TOUR = { pre: '2027-01-16', open: '2027-01-20', end: '2027-02-28', n: 21, per: 2, coin: 12, items: { 7: 'hold:bento', 14: 'scene:seatrain', 21: 'pet:sikadeer' } };
+function tourRow_(seat) {
+  const sh = ss_().getSheetByName(TOUR_NAME), n = sh ? sh.getLastRow() - 1 : 0; if (n < 1) return { row: 0, n: 0, g: -1, d: [] };
+  const V = sh.getRange(2, 1, n, 5).getValues();
+  for (let i = 0; i < n; i++) if (parseInt(V[i][0], 10) === seat) return { row: i + 2, n: parseInt(V[i][2], 10) || 0, g: V[i][3] === '' ? -1 : parseInt(V[i][3], 10) - 1, d: String(V[i][4]).replace(/^'/, '').split(' ').filter(String) };
+  return { row: 0, n: 0, g: -1, d: [] };
+}
+// n 蓋了幾個章、d 每個章是哪一天、g 到了還沒蓋章的那一站（0 起算，沒有是 -1）、all 全校一共幾站。不在期間內回傳 null，網頁就不會出現（老師隨時可以試玩）
+function tourFor_(seat) {
+  const today = fmt_(new Date(), 'yyyy-MM-dd'); if ((today < TOUR.pre || today > TOUR.end) && !isStaff_(seat)) return null;
+  const k = 'tour|' + seat, ca = CacheService.getScriptCache(), hit = ca.get(k); let o;
+  if (hit) o = JSON.parse(hit); else { const R = tourRow_(seat); o = { n: R.n, g: R.g, d: R.d }; try { ca.put(k, JSON.stringify(o), 21600); } catch (e) {} }
+  o.all = today < TOUR.open ? 0 : cachedSoft_('tourall', 900, 1800, function () { const sh = ss_().getSheetByName(TOUR_NAME), n = sh ? sh.getLastRow() - 1 : 0; return n < 1 ? 0 : sh.getRange(2, 3, n, 1).getValues().reduce(function (a, v) { return a + (parseInt(v[0], 10) || 0); }, 0); }) || 0;
+  o.pre = TOUR.pre; o.open = TOUR.open; o.end = TOUR.end; o.per = TOUR.per; o.coin = TOUR.coin; o.items = TOUR.items; return o;
+}
+function tour_(seat, b) {
+  const n = parseInt(b.n, 10), today = fmt_(new Date(), 'yyyy-MM-dd'), st = b.act === 'st', day = st && /^\d{4}-\d\d-\d\d$/.test(b.d) && b.d >= TOUR.open && b.d <= today ? b.d : today;
+  if (!(st ? n >= 1 && n <= TOUR.n : b.act === 'go' && n >= 0 && n < TOUR.n)) return { ok: false, error: '沒有這一站' };
+  if (seat === TEST_SEAT || isStaff_(seat) && today < TOUR.open) return { ok: true, test: 1 };
+  if (day < TOUR.open || day > TOUR.end) return { ok: false, error: '環島的時間過了' };
+  const lock = lk_(); lock.waitLock(20000);
+  try {
+    const R = tourRow_(seat); let coin = 0, item = '';
+    if (n <= (st ? R.n : R.n - 1)) return { ok: true, tour: tourFor_(seat) };   // 已經記過了（重送）
+    if (n > (st ? R.n + 1 : R.n)) return { ok: false, error: '前面還有一站沒走完', tour: tourFor_(seat) };
+    if (st && R.d.filter(function (x) { return x === day; }).length >= TOUR.per) return { ok: false, error: '今天走了 ' + TOUR.per + ' 站，明天再出發', tour: tourFor_(seat) };
+    if (st) {
+      R.n = n; R.g = -1; R.d.push(day); const had = bossRows_().filter(function (r) { return r.seat === seat; });
+      if (!had.some(function (r) { return r.boss === 'tour:' + n; })) {
+        coin = TOUR.coin; item = TOUR.items[n] && !had.some(function (r) { return r.drop === TOUR.items[n]; }) ? TOUR.items[n] : '';
+        append_(bossSheet_(), [[new Date(), seat, 'tour:' + n, 'win', '', '', '', item, coin, '', '寒假環島・第 ' + n + ' 站']]);
+        if (n === TOUR.n) try { newsAdd_(seat, 'boss', 'tour*end', '寒假環島一圈，21 站全部走完了！🗺️', ''); } catch (e) {}
+      }
+    } else R.g = n;
+    let sh = ss_().getSheetByName(TOUR_NAME); if (!sh) { sh = ss_().insertSheet(TOUR_NAME); sh.getRange(1, 1, 1, 5).setValues([['座號', '更新時間', '蓋了幾個章', '到了還沒蓋章的那一站', '每個章是哪一天']]).setFontWeight('bold'); sh.setFrozenRows(1); }
+    const row = [[seat, "'" + fmt_(new Date(), 'yyyy-MM-dd HH:mm:ss'), R.n, R.g < 0 ? '' : R.g + 1, "'" + R.d.join(' ')]];
+    if (R.row) sh.getRange(R.row, 1, 1, 5).setValues(row); else append_(sh, row);
+    SpreadsheetApp.flush(); CacheService.getScriptCache().remove('tour|' + seat); if (coin) bump_();
+    return { ok: true, coin: coin, item: item, tour: tourFor_(seat) };
   } finally { lock.releaseLock(); }
 }
 

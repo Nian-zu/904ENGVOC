@@ -30,6 +30,7 @@ airport	機場
 alarm	警報；鬧鐘
 album	專輯；相簿
 alien	外星人
+alishan	阿里山
 alive	活著的
 all	全部
 almost	幾乎
@@ -242,6 +243,7 @@ cancer	癌症
 candle	蠟燭
 candy	糖果
 cannot	不能
+capital	首都；大寫字母
 captain	隊長；船長
 car	車子
 carbon	碳
@@ -270,6 +272,7 @@ chain	鏈子；連鎖
 chair	椅子
 champion	冠軍
 championship	冠軍賽
+changhua	彰化
 charge	收費；充電
 chase	追趕
 chatgpt	AI 聊天機器人
@@ -392,6 +395,7 @@ dinosaur	恐龍
 dirty	髒的
 discovery	發現
 dish	盤子；菜
+diver	潛水的人
 divide	分開；除
 do	做；助動詞
 doctor	醫生
@@ -438,6 +442,7 @@ dug	挖（過去）
 dumpling	水餃
 during	在…期間
 dust	灰塵
+dutch	荷蘭人；荷蘭的
 dvd	影音光碟
 dynasty	朝代
 each	每一個
@@ -573,6 +578,7 @@ forgot	忘記（過去）
 forgotten	忘記（過去分詞）
 fork	叉子
 form	形成；表格
+fort	堡壘；城堡
 forth	向前（back and forth 來回）
 forty	四十
 forward	向前
@@ -673,6 +679,7 @@ grown	成長（過去分詞）
 guard	守衛；保護
 guest	客人
 guitar	吉他
+gun	槍
 gym	體育館；健身房
 had	有（過去）
 hadn't	還沒有（過去）
@@ -839,6 +846,7 @@ kind	親切的；種類
 kindness	善良；好意
 king	國王
 kingdom	王國
+kinmen	金門
 kitchen	廚房
 km	公里
 knew	知道（過去）
@@ -901,6 +909,7 @@ license	執照
 lie	躺；說謊
 life	生活；生命
 light	輕的；燈
+lighthouse	燈塔
 lightning	閃電
 like	喜歡；像
 line	線；隊伍
@@ -924,6 +933,7 @@ lose	輸；弄丟
 loss	損失；失敗
 lost	弄丟（過去）
 lot	很多
+lotus	蓮花；荷花
 loud	大聲的
 loudly	大聲地
 love	愛；喜愛
@@ -940,8 +950,10 @@ magazine	雜誌
 magician	魔術師
 magnetic	有磁性的
 magnitude	規模（地震）
+mailbox	郵筒；信箱
 main	主要的
 make	做；使
+maker	製造的人
 malala	馬拉拉（人名）
 mall	購物中心
 man	男人
@@ -955,6 +967,7 @@ marriage	婚姻
 mars	火星
 mate	夥伴
 math	數學
+matsu	馬祖
 may	可以；也許
 maybe	也許
 mazu	媽祖
@@ -973,6 +986,7 @@ met	遇見（過去）
 meter	公尺
 metre	公尺
 mexico	墨西哥
+miaoli	苗栗
 mice	老鼠（複數）
 mid-autumn	中秋
 middle	中間
@@ -1157,6 +1171,7 @@ percent	百分之…
 perfect	完美的
 performance	表演；表現
 perhaps	也許
+persimmon	柿子
 person	人
 philippines	菲律賓
 phone	電話；手機
@@ -1206,6 +1221,7 @@ popcorn	爆米花
 popular	受歡迎的
 population	人口
 pork	豬肉
+port	港口
 position	位置
 possible	可能的
 potato	馬鈴薯
@@ -1229,11 +1245,13 @@ proof	證據
 proud	驕傲的
 public	公共的
 pudding	布丁
+puppet	布偶；木偶
 purple	紫色
 purse	錢包
 put	放
 puzzle	謎題；拼圖
 pyramid	金字塔
+qixingtan	七星潭（花蓮的海灘）
 queen	女王
 question	問題
 quickly	很快地
@@ -1585,6 +1603,7 @@ tank	水槽；坦克
 taoyuan	桃園
 tape	膠帶
 target	目標
+taro	芋頭
 taught	教（過去）
 tea	茶
 teach	教
@@ -1884,6 +1903,7 @@ yours	你的（東西）
 yourself	你自己
 youtube	影音網站
 yuan	元
+yunlin	雲林
 yushan	玉山
 zealand	紐西蘭（New Zealand）
 zero	零

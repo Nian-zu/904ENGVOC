@@ -414,6 +414,7 @@ if "const ISV = '%s'" % _stamp(['isle.js']) not in _web: errs.append('isle.js �
 if "const V3V = '%s'" % _stamp(['stage3d.js']) not in _web: errs.append('stage3d.js 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 for _v, _f in (('STV', 'story.js'), ('GMV', 'grammar.js'), ('LKV', 'dict.json')):
     if "const %s = '%s'" % (_v, _stamp([_f])) not in _web: errs.append('%s 改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py' % _f)
+if "const TRV = '%s'" % _stamp(['tour.js']) not in _web: errs.append('寒假環島改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 if "const MYV = '%s'" % _stamp(['mystery.js', 'mystery-cases.js', 'mystery-room.js']) not in _web: errs.append('劇本殺改過了，index.html 還是舊的版本：先跑 python3 tools/split_bank.py')
 from split_bank import page_ver as _pv
 _pg = _pv(_web, json.load(open(os.path.join(ROOT, 'docs', 'meta.json'), encoding='utf-8'))['v'])
